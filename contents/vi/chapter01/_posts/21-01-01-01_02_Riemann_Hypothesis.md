@@ -230,6 +230,15 @@ $$
 
 *Hình. Không điểm không tầm thường trên $$\operatorname{Re}(s)=1/2$$ (Quanta).*
 
+### Video ngắn: Đồ thị và các không điểm của hàm zeta trên đường tới hạn
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1508125131204586&show_text=false&width=360" width="360" height="640" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border:none;border-radius:12px;overflow:hidden;background:#10121a;" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" loading="lazy" title="The Riemann Zeta Function: its graph and its roots (MathLive.com)"></iframe>
+<p style="margin-top:0.5rem;font-size:0.9rem;"><a href="https://www.facebook.com/reel/1508125131204586" target="_blank" rel="noopener noreferrer">Xem trực tiếp trên Facebook Reel (MathLive.com) ↗</a></p>
+</div>
+
+Video trực quan hóa chuỗi Dirichlet $$\zeta(s) = \sum_{n=1}^{\infty} \frac{1}{n^s}$$ cùng tích Euler $$\zeta(s) = \prod_{p\ \text{nguyên tố}} \frac{1}{1 - p^{-s}}$$, rồi cho điểm đầu vào quét dọc theo **đường thẳng tới hạn** $$s = \frac{1}{2} + it$$ (với $$t$$ từ $$0$$ đến $$60$$) song song với đồ thị đầu ra $$\zeta\!\left(\frac{1}{2} + it\right)$$ trên mặt phẳng $$(\operatorname{Re}(\zeta), \operatorname{Im}(\zeta))$$. Mỗi khi đường xoắn ốc đầu ra đi xuyên qua gốc tọa độ $$(0, 0)$$, cả hai đồ thị cùng đánh dấu đỏ một không điểm không tầm thường — bắt đầu từ không điểm đầu tiên tại $$s \approx \frac{1}{2} + 14.13\,i$$.
+
 **RH *không* nói gì.**
 
 - RH không cho một công thức sơ cấp dạng đóng cho số nguyên tố thứ $$n$$.  
@@ -475,3 +484,4 @@ Danh sách URL đầy đủ: `research/video-research/Riemann_Hypothesis/referen
 - **Xem trước:** [The Riemann Hypothesis, Explained](https://www.youtube.com/watch?v=zlm1aajH6gY) — Quanta Magazine, tiếng Anh. Giới thiệu hàm zeta, các không điểm và mối liên hệ với số nguyên tố; nên xem trước khi đọc bài.
 - [Riemann Hypothesis - Numberphile](https://www.youtube.com/watch?v=d6c6uIyieoo) — Numberphile, tiếng Anh. Edward Frenkel giải thích giả thuyết; nên xem sau khi đã nắm ý chính của bài.
 - [The Riemann Hypothesis - Jeff Vaaler (Millennium Prize Problem, Official Introduction) (2001)](https://www.youtube.com/watch?v=Lf3gli_fR2c) — Graduate Mathematics, tiếng Anh. Xem thêm sau hai video trên, để có phần trình bày đầy đủ hơn về nền tảng.
+- [The Riemann Zeta Function: its graph and its roots (Facebook Reel)](https://www.facebook.com/reel/1508125131204586) — MathLive.com, tiếng Anh. Minh họa trực quan đường xoắn ốc $$\zeta(1/2 + it)$$ đi qua gốc tọa độ $$(0,0)$$ khi quét đường tới hạn từ $$t = 0$$ đến $$60$$.
