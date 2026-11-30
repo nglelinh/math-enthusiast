@@ -89,6 +89,16 @@ $$
 
 *Hình. Kiểm tra trực quan định lý Stokes: lưu số trên biên (màu cam) bằng thông lượng của rota (màu xanh) qua mặt căng trên biên đó. Trường mẫu $$\mathbf F=(-y,x,0)$$. Nguồn: video ngắn phổ biến khoa học (Universo Matematico).*
 
+### Video ngắn: Định lý Stokes, từ lưu số và rota đến định lý Green
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#000;" src="{{ site.baseurl }}/public/videos/reels/stokes-theorem-circulation-curl_vi.mp4"></video>
+</div>
+
+Video dài khoảng 4 phút 19 giây, có nhạc nền (thuyết minh tiếng Việt sẽ được thêm sau): lưu số $$\oint_C\mathbf F\cdot d\mathbf r$$ khi một điểm chạy quanh đường cong $$C$$; rota là lưu số trên một ô nhỏ chia cho diện tích, với $$\mathbf F=(-y,x)$$ thì $$\partial Q/\partial x-\partial P/\partial y=2$$; chia miền thành nhiều ô thì các cạnh chung triệt tiêu, chỉ còn biên; định lý Green cho miền phẳng; định lý Stokes cho mặt cong với pháp tuyến $$\mathbf n$$ theo quy tắc bàn tay phải; hai mặt khác nhau (đĩa và nửa mặt cầu) có cùng biên cho cùng thông lượng; và ví dụ đường tròn đơn vị, cả ba cách tính đều ra $$2\pi\approx 6{,}28$$.
+
+<small>Nhạc nền: "Healing" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. <a href="http://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</a></small>
+
 **Green, Stokes, Gauss thuộc cùng một họ.** Trong ngôn ngữ **dạng vi phân**, các định lý này đều là trường hợp riêng của **định lý Stokes tổng quát**
 
 $$

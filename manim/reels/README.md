@@ -142,3 +142,13 @@ Same pipeline as Batch 3 (`python gamma_vo.py synth`, `REEL_LANG=vi manim -qh ga
 | `zelmanov_jordan.py` | `ZelmanovJordan` | `zelmanov-lie-jordan-proof_vi.mp4` | `02_31_Zelmanov_Burnside` |
 | `donaldson_intersection.py` | `DonaldsonIntersection` | `donaldson-intersection-form-e8_vi.mp4` | `02_32_Donaldson_Four_Manifolds` |
 | `donaldson_instanton.py` | `DonaldsonInstanton` | `donaldson-yang-mills-exotic-r4_vi.mp4` | `02_32_Donaldson_Four_Manifolds` |
+
+## Batch 6: Stokes theorem (vi only; music bed; Gemini TTS voiceover)
+
+| scene file | class | slug | lesson |
+|---|---|---|---|
+| stokes_reel.py (voice + music: stokes_vo.py, script: vo_scripts_stokes.py) | StokesReel | stokes-theorem-circulation-curl | chapter06 06_11 Mathematical Physics (Từ Stokes đến Maxwell) |
+
+Black background in the style of the Mathswithmuza Stokes reel (grey flow field, magenta curve C, orange surface S, rotating curl arrows). Formulas are Unicode `Text` (no LaTeX on this Mac). Numbers asserted in the scene (circulation = 2·area, 2π three ways).
+Pipeline: `REEL_LANG=vi manim -qh stokes_reel.py StokesReel` (writes `vo/stokes/starts_vi.json`) -> compress as above -> music only: `python stokes_vo.py music <compressed.mp4> ../../public/videos/reels/stokes-theorem-circulation-curl_vi.mp4`; with voice: `source ~/.config/gemini/tts.env && python stokes_vo.py synth`, re-render (scene waits for real durations), compress, `python stokes_vo.py mux <compressed.mp4> <out>`.
+Music: "Healing" by Kevin MacLeod, CC BY 4.0, see `music/MUSIC_CREDITS.md` (the mp3 itself is not committed).
