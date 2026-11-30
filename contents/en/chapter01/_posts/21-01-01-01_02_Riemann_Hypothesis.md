@@ -228,6 +228,15 @@ $$
 
 *Figure. Schematic zeros sitting on $$\operatorname{Re}(s)=1/2$$ inside the strip (source: Quanta).*
 
+### Short video: The Riemann Zeta Function — its graph and its roots
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1508125131204586&show_text=false&width=360" width="360" height="640" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border:none;border-radius:12px;overflow:hidden;background:#10121a;" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" loading="lazy" title="The Riemann Zeta Function: its graph and its roots (MathLive.com)"></iframe>
+<p style="margin-top:0.5rem;font-size:0.9rem;"><a href="https://www.facebook.com/reel/1508125131204586" target="_blank" rel="noopener noreferrer">Watch directly on Facebook Reel (MathLive.com) ↗</a></p>
+</div>
+
+This reel pairs the Dirichlet series $$\zeta(s) = \sum_{n=1}^{\infty} \frac{1}{n^s}$$ and Euler product $$\zeta(s) = \prod_{p\ \text{prime}} \frac{1}{1 - p^{-s}}$$ with a dual-plane animation: as the input sweeps up the **critical line** $$s = \frac{1}{2} + it$$ (for $$t$$ from $$0$$ to $$60$$), the output traces $$\zeta\!\left(\frac{1}{2} + it\right)$$ in the $$(\operatorname{Re}(\zeta), \operatorname{Im}(\zeta))$$ plane. Every time the output spiral passes through the origin $$(0, 0)$$, both plots mark a non-trivial zero in red—starting with the first root at $$s \approx \frac{1}{2} + 14.13\,i$$.
+
 **What RH does *not* say.**
 
 - It does not give a closed elementary formula for the $$n$$th prime.
@@ -476,3 +485,4 @@ Full URL bibliography from video research: `research/video-research/Riemann_Hypo
 - **xem trước** — [The Riemann Hypothesis, Explained](https://www.youtube.com/watch?v=zlm1aajH6gY) — Quanta Magazine, English. Watch first. “The Riemann Hypothesis, Explained” orients the lesson’s aim: State the Riemann Hypothesis in terms of non-trivial zeros of \zeta(s) and the critical line \operatorname{Re}(s)=1/2.
 - [Riemann Hypothesis - Numberphile](https://www.youtube.com/watch?v=d6c6uIyieoo) — Numberphile, English. A second pass once the main claim is in view: State the Riemann Hypothesis in terms of non-trivial zeros of \zeta(s) and the critical line \operatorname{Re}(s)=1/2.
 - [The Riemann Hypothesis - Jeff Vaaler (Millennium Prize Problem, Official Introduction) (2001)](https://www.youtube.com/watch?v=Lf3gli_fR2c) — Graduate Mathematics, English. Further depth after the first two, still tied to this lesson: State the Riemann Hypothesis in terms of non-trivial zeros of \zeta(s) and the critical line \operatorname{Re}(s)=1/2.
+- [The Riemann Zeta Function: its graph and its roots (Facebook Reel)](https://www.facebook.com/reel/1508125131204586) — MathLive.com, English. Visualizes the spiral $$\zeta(1/2 + it)$$ passing through $$(0,0)$$ as $$s = 1/2 + it$$ sweeps the critical line from $$t = 0$$ to $$60$$.
