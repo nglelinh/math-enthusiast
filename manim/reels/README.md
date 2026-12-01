@@ -161,3 +161,14 @@ Music: "Healing" by Kevin MacLeod, CC BY 4.0, see `music/MUSIC_CREDITS.md` (the 
 
 Points (r, θ) = (p, p) up to 620 000 are rasterised with numpy into an ImageMobject every frame (fast even for 50 612 primes). The scene asserts the numbers (φ(44) = 20, φ(710) = 280, 355 and 284 after removing evens and multiples of 5, every coprime class mod 710 has primes, 2506–2557 primes per class mod 44).
 Same pipeline as Batch 6, at 30 fps: `REEL_LANG=vi manim -qh --frame_rate 30 prime_spiral.py PrimeSpiral` -> compress -> `python prime_spiral_vo.py music <compressed.mp4> ../../public/videos/reels/prime-spirals-polar_vi.mp4`; later `synth`, re-render, compress, `mux`.
+
+## Batch 8: Riemann Hypothesis, from Euler's product to the Lean proof (vi only; music bed; Gemini TTS voiceover later)
+
+| scene file | class | slug | lesson |
+|---|---|---|---|
+| rh_lean.py (voice + music: rh_lean_vo.py, script: vo_scripts_rh_lean.py) | RHLean | rh-euler-zeta-lean | chapter01 01_11 Riemann Euler Zeta Lean (vi + en) |
+
+8 beats: Euler sieve, partial products at s = 2 -> π²/6, analytic continuation + trivial zeros, ζ(1/2+it) path and the first 10 zeros (mpmath),
+π(x) vs x/ln x vs li(x) and the Schoenfeld band, 10^13 zeros (Gourdon 2004), scrolling Lean lines (17,374,215 -> 76,149 code lines), recap.
+The scene asserts its numbers (π(10^6) = 78 498, li(10^6) ≈ 78 628, partial products, zeros, |π − li| inside the band up to 10^6).
+`REEL_LANG=vi manim -qh --frame_rate 30 rh_lean.py RHLean` -> compress -> `python rh_lean_vo.py music <compressed.mp4> ../../public/videos/reels/rh-euler-zeta-lean_vi.mp4`; later `synth`, re-render, compress, `mux`.
