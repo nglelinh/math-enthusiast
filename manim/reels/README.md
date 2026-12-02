@@ -172,3 +172,19 @@ Same pipeline as Batch 6, at 30 fps: `REEL_LANG=vi manim -qh --frame_rate 30 pri
 π(x) vs x/ln x vs li(x) and the Schoenfeld band, 10^13 zeros (Gourdon 2004), scrolling Lean lines (17,374,215 -> 76,149 code lines), recap.
 The scene asserts its numbers (π(10^6) = 78 498, li(10^6) ≈ 78 628, partial products, zeros, |π − li| inside the band up to 10^6).
 `REEL_LANG=vi manim -qh --frame_rate 30 rh_lean.py RHLean` -> compress -> `python rh_lean_vo.py music <compressed.mp4> ../../public/videos/reels/rh-euler-zeta-lean_vi.mp4`; later `synth`, re-render, compress, `mux`.
+
+## Hiệu ứng phát sáng (fx_glow.py)
+
+`fx_glow.py` gom các hiệu ứng dùng lại: `glow_dot` (chấm + quầng), `comet_trail` (vệt mờ dần), `lit_path` (đường được vẽ sáng),
+`PathFollower` (đi đều theo độ dài cung), `TimedPulse`/`flash` (chớp đồng bộ), `spectral` (màu phổ), `typewriter` (gõ chữ).
+Mọi thứ điều khiển bằng một `ValueTracker` t (giây): `self.play(t.animate.set_value(T), run_time=T, rate_func=linear)`.
+
+| scene file | class | slug |
+|---|---|---|
+| polygon_race.py | PolygonRace | polygon-race-glow |
+
+Render: `REEL_LANG=vi manim -qh --frame_rate 30 polygon_race.py PolygonRace` (24 s, 720 khung; xem trước một khung: `FX_T=3.5 manim -s -qh polygon_race.py PolygonRace`).
+Nén: `ffmpeg -i media/videos/polygon_race/1920p30/PolygonRace.mp4 -c:v libx264 -crf 24 -preset slow -pix_fmt yuv420p -movflags +faststart -an silent.mp4`
+(crf 24 thay vì 26 vì quầng sáng dễ bị vỡ bậc), rồi ghép nhạc nền 24 s (loudnorm -24 LUFS, fade 1,5 s vào / 2,5 s ra, bản "Healing" như các reel khác):
+`ffmpeg -i silent.mp4 -i music/stokes_bed.mp3 -filter_complex "[1:a]atrim=0:24,asetpts=N/SR/TB,aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-24:TP=-3:LRA=7,afade=t=in:st=0:d=1.5,afade=t=out:st=21.5:d=2.5[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 128k -movflags +faststart -shortest ../../public/videos/reels/polygon-race-glow_vi.mp4`
+Nhạc: "Healing" - Kevin MacLeod (incompetech.com), CC BY 4.0, xem `music/MUSIC_CREDITS.md` (không commit file mp3).

@@ -5,6 +5,7 @@
 | stokes-theorem-circulation-curl_vi.mp4 | `music/stokes_bed.mp3` | "Healing" | Kevin MacLeod (incompetech.com) | Creative Commons Attribution 4.0 (CC BY 4.0) |
 | rh-euler-zeta-lean_vi.mp4 | `music/stokes_bed.mp3` (cùng file) | "Healing" | Kevin MacLeod (incompetech.com) | Creative Commons Attribution 4.0 (CC BY 4.0) |
 | prime-spirals-polar_vi.mp4 | `music/stokes_bed.mp3` (cùng file) | "Healing" | Kevin MacLeod (incompetech.com) | Creative Commons Attribution 4.0 (CC BY 4.0) |
+| polygon-race-glow_vi.mp4 | `music/stokes_bed.mp3` (cùng file) | "Healing" | Kevin MacLeod (incompetech.com) | Creative Commons Attribution 4.0 (CC BY 4.0) |
 
 - Nguồn tải: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Healing.mp3
   (`curl -L -o music/stokes_bed.mp3 "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Healing.mp3"`, sha256 `7392a8a0b9c088d640e5c28f72d9f54a74cfa9344d41040e2058b998e3fc6987`, 8 phút 40 giây)
