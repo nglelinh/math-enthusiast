@@ -75,6 +75,14 @@ $$
 
 Người ta nhanh chóng quy bài toán về số mũ nguyên tố lẻ và $$n = 4$$: một phản ví dụ với $$n$$ hợp số sẽ cho một phản ví dụ với một ước của $$n$$ (ví dụ nếu $$a^6 + b^6 = c^6$$ thì $$(a^2)^3 + (b^2)^3 = (c^2)^3$$). Chính Fermat chứng minh trường hợp $$n=4$$ bằng phép xuống thang vô hạn. Euler và những người sau đó xử lý $$n=3$$ và các số nguyên tố nhỏ. Tuy vậy, một chứng minh chung cho mọi $$n$$ vẫn còn bỏ ngỏ suốt hơn ba thế kỷ.
 
+### Video ngắn: Mọi bộ ba Pythagore từ một đường thẳng, và vì sao bậc 3 thì không
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/pythagorean-triples-slope_vi.mp4"></video>
+</div>
+
+Video dài khoảng 4 phút 5 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: xếp $$9+16$$ ô vuông thành $$25$$ ô; chia hai vế cho $$c^2$$ để đưa $$a^2+b^2=c^2$$ về điểm hữu tỉ trên đường tròn đơn vị; đường thẳng hệ số góc $$t$$ qua $$(-1,0)$$ quay quanh đường tròn; thế $$y=t(x+1)$$ được $$(1+t^2)x^2+2t^2x+(t^2-1)=0$$; định lý Viète với nghiệm đã biết $$x=-1$$ cho $$x=\frac{1-t^2}{1+t^2}$$, $$y=\frac{2t}{1+t^2}$$; các ví dụ $$t=\tfrac12, \tfrac23, \tfrac35$$ cho $$(3,4,5), (5,12,13), (8,15,17)$$; điểm hữu tỉ phủ kín đường tròn; đặt $$t=n/m$$ để được $$(m^2-n^2,\ 2mn,\ m^2+n^2)$$; đường $$x^n+y^n=1$$ phồng dần thành hình vuông khi $$n$$ tăng; lần suýt trúng $$6^3+8^3=9^3-1$$; trò đùa $$1782^{12}+1841^{12}=1922^{12}$$ trong phim The Simpsons bị bác bằng tính chẵn lẻ; và phép quy $$a^6=(a^2)^3$$. Câu đố cuối: $$t=3/4$$ cho bộ ba nào?
+
 ---
 
 ## 2. Thế kỷ phương pháp sơ cấp không làm được gì
