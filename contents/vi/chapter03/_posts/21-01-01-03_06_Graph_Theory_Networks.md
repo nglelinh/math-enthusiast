@@ -92,6 +92,14 @@ Biểu diễn đồ thị bằng **ma trận kề** $$A$$ ($$A_{ij}=1$$ nếu c�
 
 Ngược lại, **chu trình** tạo ra đường dự phòng giúp mạng chịu lỗi (nếu 1 tuyến cáp biển đứt, gói tin đi vòng theo chiều còn lại), nhưng cũng làm bài toán phức tạp hơn hẳn: tìm chu trình đi qua mỗi đỉnh đúng một lần (**chu trình Hamilton**, nền tảng của bài toán người giao hàng TSP) là NP-đầy đủ — xem [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/).
 
+### Video ngắn: Bắt tay và công thức Euler
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/handshake-euler_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 56 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: đếm hai lần: cắt mỗi cạnh làm đôi, mỗi nửa về một đỉnh, nên $$\sum_v \deg v = 2E$$ (bổ đề bắt tay) và số đỉnh bậc lẻ là số chẵn; 7 người mỗi người bắt tay 3 người là không thể vì $$7\cdot 3=21$$ lẻ; công thức Euler $$V-E+F=2$$: xoá cạnh trên chu trình ($$E-1$$, $$F-1$$), rồi xoá lá ($$V-1$$, $$E-1$$) cho tới một đỉnh; biến đổi $$3F\le 2E \Rightarrow 3(2-V+E)\le 2E \Rightarrow E\le 3V-6$$; $$K_5$$: $$10>9$$; $$K_{3,3}$$: $$4F\le 2E \Rightarrow E\le 2V-4=8<9$$; các khối đa diện đều đều cho $$V-E+F=2$$. Câu đố cuối: đồ thị phẳng đơn 10 đỉnh có tối đa bao nhiêu cạnh?
+
 ---
 
 ## 4. Luồng và lát cắt

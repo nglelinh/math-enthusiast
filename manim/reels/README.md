@@ -224,3 +224,4 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | dirac_square_root.py | DiracSquareRoot | dirac-square-root_vi.mp4 (4:12) | 06_26 Spinors Clifford Dirac |
 | sat_to_clique.py | SatToClique | sat-to-clique_vi.mp4 (3:54) | 01_03 P vs NP |
 | gradient_descent_quadratic.py | GradientDescentQuadratic | gradient-descent-quadratic_vi.mp4 (3:40) | 03_07 Optimization |
+| handshake_euler.py | HandshakeEuler | handshake-euler_vi.mp4 (3:56) | 03_06 Graph Theory Networks |

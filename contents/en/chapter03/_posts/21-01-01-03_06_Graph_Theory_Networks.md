@@ -94,6 +94,14 @@ Cycles create redundancy (good for fault tolerance) and complexity (harder uniqu
 
 **Eulerian and Hamiltonian** stories (traversing edges vs vertices) are classical; the second is NP-hard in general and sits near [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/) culture when you scale to huge logistics.
 
+### Short video: Handshakes and Euler's formula
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/handshake-euler_vi.mp4"></video>
+</div>
+
+About 3 min 56 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers double counting: cut each edge in half and send each half to its vertex, so $$\sum_v \deg v = 2E$$ (handshake lemma) and the number of odd-degree vertices is even; 7 people each shaking 3 hands is impossible because $$7\cdot 3=21$$ is odd; Euler's formula $$V-E+F=2$$: delete a cycle edge ($$E-1$$, $$F-1$$), then delete leaves ($$V-1$$, $$E-1$$) down to one vertex; the chain $$3F\le 2E \Rightarrow 3(2-V+E)\le 2E \Rightarrow E\le 3V-6$$; $$K_5$$: $$10>9$$; $$K_{3,3}$$: $$4F\le 2E \Rightarrow E\le 2V-4=8<9$$; the Platonic solids all give $$V-E+F=2$$. Closing puzzle: at most how many edges can a simple planar graph on 10 vertices have?
+
 ---
 
 ## 4. Flows and cuts: capacity as mathematics
