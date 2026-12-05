@@ -121,6 +121,14 @@ Thành quả lịch sử của 8 ký hiệu này thật khó tin: từ thuần t
 
 Để đưa tương tác điện từ vào, ta thay $$\partial_\mu$$ bằng đạo hàm hiệp biến $$D_\mu=\partial_\mu+iqA_\mu$$; đây chính là phép ghép tối thiểu của hình học gauge ([hình học gauge]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/)).
 
+### Video ngắn: Căn bậc hai của $$x^2+y^2$$: từ ma trận Pauli đến phương trình Dirac
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/dirac-square-root_vi.mp4"></video>
+</div>
+
+Video dài khoảng 4 phút 12 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: với số thực, $$(ax+by)^2$$ trên đường tròn đơn vị luôn là hình số 8, không bao giờ là đường tròn; khai triển $$(ax+by)^2=a^2x^2+(ab+ba)xy+b^2y^2$$ (hình vuông chia bốn mảnh) đòi hỏi $$a^2=b^2=1$$ và $$ab+ba=0$$; nhân từng ô để thấy $$\sigma_1\sigma_2=i\sigma_3$$, $$\sigma_2\sigma_1=-i\sigma_3$$, tổng bằng $$0$$, và $$\sigma_j^2=I$$; hình ảnh phản giao hoán: $$\sigma_1$$ rồi $$\sigma_3$$ quay chữ F $$-90^\circ$$, đổi thứ tự thì quay $$+90^\circ$$; $$D=\sigma_1\partial_x+\sigma_2\partial_y+\sigma_3\partial_z$$ có $$D^2=\Delta$$ vì các số hạng chéo triệt tiêu; Dirac lấy căn $$E^2=p^2+m^2$$ thành $$E=\alpha p+\beta m$$, cần ma trận $$4\times4$$; spinor đổi dấu sau $$360^\circ$$ ($$U_z(2\pi)=-I$$) và trở lại sau $$720^\circ$$; hai nhánh $$E=\pm\sqrt{p^2+m^2}$$ và positron. Câu đố cuối: tìm hai ma trận thực $$2\times2$$ với $$a^2=b^2=I$$, $$ab+ba=0$$.
+
 ---
 
 ## 4. Hình học và lý thuyết chỉ số

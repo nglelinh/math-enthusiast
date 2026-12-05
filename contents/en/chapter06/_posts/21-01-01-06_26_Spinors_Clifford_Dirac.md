@@ -119,6 +119,14 @@ Squaring (by applying $$-i\gamma^\nu\partial_\nu - m$$ and using $$\{\gamma^\mu,
 
 Coupling to electromagnetism replaces $$\partial_\mu$$ by $$D_\mu=\partial_\mu+iqA_\mu$$—gauge covariance ([gauge geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/)).
 
+### Short video: A square root of $$x^2+y^2$$: from Pauli matrices to the Dirac equation
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/dirac-square-root_vi.mp4"></video>
+</div>
+
+About 4 min 12 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers with real numbers, $$(ax+by)^2$$ on the unit circle is always a figure eight, never a circle; expanding $$(ax+by)^2=a^2x^2+(ab+ba)xy+b^2y^2$$ (a square cut into four pieces) demands $$a^2=b^2=1$$ and $$ab+ba=0$$; multiplying entry by entry shows $$\sigma_1\sigma_2=i\sigma_3$$, $$\sigma_2\sigma_1=-i\sigma_3$$, summing to $$0$$, and $$\sigma_j^2=I$$; a picture of anticommuting: $$\sigma_1$$ then $$\sigma_3$$ turns the letter F by $$-90^\circ$$, the other order by $$+90^\circ$$; $$D=\sigma_1\partial_x+\sigma_2\partial_y+\sigma_3\partial_z$$ has $$D^2=\Delta$$ because the cross terms cancel; Dirac takes the square root of $$E^2=p^2+m^2$$ as $$E=\alpha p+\beta m$$, which needs $$4\times4$$ matrices; a spinor flips sign after $$360^\circ$$ ($$U_z(2\pi)=-I$$) and returns after $$720^\circ$$; the two branches $$E=\pm\sqrt{p^2+m^2}$$ and the positron. Closing puzzle: find two real $$2\times2$$ matrices with $$a^2=b^2=I$$, $$ab+ba=0$$.
+
 ---
 
 ## 4. Geometry and index theory
