@@ -76,3 +76,5 @@ manim/reels/.vo_cache/
 
 # nhạc nền tải về (xem manim/reels/music/MUSIC_CREDITS.md)
 manim/reels/music/*.mp3
+.dev.vars
+.wrangler/
