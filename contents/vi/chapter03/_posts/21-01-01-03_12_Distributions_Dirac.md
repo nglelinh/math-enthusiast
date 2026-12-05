@@ -122,6 +122,14 @@ Hệ quả tuyệt đẹp: hàm $$G(x) = -\frac{1}{2}\lvert x \rvert$$ chính l�
 
 **Kiểm tra nhanh.** Nghiệm yếu trong $$\mathcal{D}'$$ không phải là "nghiệm gần đúng kém chất lượng" — đó là ngôn ngữ chính xác làm nền cho phương pháp phần tử hữu hạn (FEM) và bài toán Thiên niên kỷ [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/).
 
+### Video ngắn: Xung Dirac: giới hạn của hình chuông
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/dirac-delta-limit_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 48 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: chuông $$g_\varepsilon$$ diện tích $$1$$ hẹp dần và cao vút; $$\int g_\varepsilon\varphi\,dx\to\varphi(0)$$ trên một hàm thử cụ thể; phép đổi biến $$x=\varepsilon u$$ biến tích phân thành $$\int g_1(u)\varphi(\varepsilon u)\,du\to\varphi(0)$$; định nghĩa $$\langle\delta,\varphi\rangle=\varphi(0)$$; tích phân từng phần $$\int f'\varphi=-\int f\varphi'$$ (số hạng biên bằng $$0$$) thành định nghĩa $$\langle T',\varphi\rangle=-\langle T,\varphi'\rangle$$; $$H'=\delta$$ với bậc thang làm trơn; $$\lvert x\rvert'=\operatorname{sgn}x$$ và $$\lvert x\rvert''=2\delta$$; hàm Green $$G=-\tfrac12\lvert x\rvert$$ và nghiệm $$u=G*f$$ của $$-u''=f$$ dựng bằng cách chồng các bản sao của $$G$$; $$\widehat{g_\varepsilon}\to 1$$; và vì sao $$\delta^2$$ vô nghĩa ($$\int g_\varepsilon^2=\tfrac{1}{2\sqrt\pi\,\varepsilon}\to\infty$$). Câu đố cuối: $$x\cdot\delta=\ ?$$
+
 ---
 
 ## 4. Phép nhân, tập sóng trước và vùng nguy hiểm

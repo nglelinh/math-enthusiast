@@ -110,6 +110,14 @@ How does distribution theory rigorously prove the engineer’s favorite slogan t
 
 **Quick check:** Weak solutions in $$\mathcal{D}'$$ are not “sloppy approximate solutions”—they are the rigorous backbone behind Finite Element engineering software and modern PDE theory.
 
+### Short video: The Dirac delta as a limit of bells
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/dirac-delta-limit_vi.mp4"></video>
+</div>
+
+About 3 min 48 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers the bell $$g_\varepsilon$$ of area $$1$$ narrowing and shooting up; $$\int g_\varepsilon\varphi\,dx\to\varphi(0)$$ on a concrete test function; the substitution $$x=\varepsilon u$$ turning the integral into $$\int g_1(u)\varphi(\varepsilon u)\,du\to\varphi(0)$$; the definition $$\langle\delta,\varphi\rangle=\varphi(0)$$; integration by parts $$\int f'\varphi=-\int f\varphi'$$ (boundary term $$0$$) becoming the definition $$\langle T',\varphi\rangle=-\langle T,\varphi'\rangle$$; $$H'=\delta$$ with smoothed steps; $$\lvert x\rvert'=\operatorname{sgn}x$$ and $$\lvert x\rvert''=2\delta$$; the Green's function $$G=-\tfrac12\lvert x\rvert$$ and the solution $$u=G*f$$ of $$-u''=f$$ built by stacking copies of $$G$$; $$\widehat{g_\varepsilon}\to 1$$; and why $$\delta^2$$ is meaningless ($$\int g_\varepsilon^2=\tfrac{1}{2\sqrt\pi\,\varepsilon}\to\infty$$). Closing puzzle: $$x\cdot\delta=\ ?$$
+
 ## 4. Multiplication, wavefronts, and danger zones
 
 You may multiply a distribution by a smooth function: $$\langle fT,\varphi\rangle=\langle T,f\varphi\rangle$$. Multiplying **two** arbitrary distributions is not always defined ($$\delta^2$$ is notorious). Hörmander’s wavefront-set calculus and microlocal analysis control when products and restrictions make sense—advanced territory that QFT renormalization brushes against when multiplying operator-valued distributions at coinciding points.

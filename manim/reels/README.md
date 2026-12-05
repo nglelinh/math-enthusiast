@@ -220,3 +220,4 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | eigen_diagonalize.py | EigenDiagonalize | eigen-diagonalize_vi.mp4 (4:04) | 03_03 Linear algebra AI |
 | geometric_series_shift.py | GeometricSeriesShift | geometric-series-shift_vi.mp4 (4:11) | 04_02 Infinity |
 | gaussian_fourier_width.py | GaussianFourierWidth | gaussian-fourier-width_vi.mp4 (3:54) | 06_29 Uncertainty Principles |
+| dirac_delta_limit.py | DiracDeltaLimit | dirac-delta-limit_vi.mp4 (3:47) | 03_12 Distributions Dirac |
