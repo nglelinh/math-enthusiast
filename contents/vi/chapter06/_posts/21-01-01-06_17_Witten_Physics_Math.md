@@ -142,6 +142,6 @@ Lời tuyên dương Fields dành cho Witten gần với ý "mở ra con đườ
 
 ## Video tham khảo
 
-- **Xem trước:** [Prof. Edward Witten | Duality, the Langlands Correspondence, and the Influence of Michael Atiyah](https://www.youtube.com/watch?v=fqHGe3acpC0) (INI Seminar Room 1, tiếng Anh). Witten nói về đối ngẫu, tương ứng Langlands và ảnh hưởng của Atiyah. Nên xem trước để thấy phong cách làm việc của ông.
+- **Xem trước:** [Prof. Edward Witten &#124; Duality, the Langlands Correspondence, and the Influence of Michael Atiyah](https://www.youtube.com/watch?v=fqHGe3acpC0) (INI Seminar Room 1, tiếng Anh). Witten nói về đối ngẫu, tương ứng Langlands và ảnh hưởng của Atiyah. Nên xem trước để thấy phong cách làm việc của ông.
 - [Edward Witten, Gauge theory and the analytic approach to geometric Langlands](https://www.youtube.com/watch?v=QOi_yBoE2kA) (Clay Mathematics Institute, tiếng Anh). Bài giảng về lý thuyết gauge và cách tiếp cận giải tích cho Langlands hình học. Xem sau khi đã đọc mục 3.
 - [The Universe Speaks in Numbers: Robbert Dijkgraaf and Edward Witten in Conversation](https://www.youtube.com/watch?v=RjthuCDzAnY) (Institute for Advanced Study, tiếng Anh). Cuộc trò chuyện về mối quan hệ giữa toán học và vật lý. Phù hợp để hiểu thêm bối cảnh.

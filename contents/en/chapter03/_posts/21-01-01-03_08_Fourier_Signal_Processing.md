@@ -304,6 +304,6 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ## Video tham khảo
 
-- **xem trước** — [But what is a Fourier series? From heat flow to drawing with circles | DE4](https://www.youtube.com/watch?v=r6sGWTCMz2k) — 3Blue1Brown, English. Watch first. “But what is a Fourier series? From heat flow to drawing with circles | DE4” orients the lesson’s aim: Explain a signal as a superposition of oscillatory modes (sines/cosines or complex exponentials).
+- **xem trước** — [But what is a Fourier series? From heat flow to drawing with circles &#124; DE4](https://www.youtube.com/watch?v=r6sGWTCMz2k) — 3Blue1Brown, English. Watch first. “But what is a Fourier series? From heat flow to drawing with circles &#124; DE4” orients the lesson’s aim: Explain a signal as a superposition of oscillatory modes (sines/cosines or complex exponentials).
 - [But what is the Fourier Transform? A visual introduction.](https://www.youtube.com/watch?v=spUNpyF58BY) — 3Blue1Brown, English. A second pass once the main claim is in view: Explain a signal as a superposition of oscillatory modes (sines/cosines or complex exponentials).
 - [The Most Underrated Algorithm](https://www.youtube.com/watch?v=nmgFG7PUHfo) — Veritasium, English. Further depth after the first two, still tied to this lesson: Explain a signal as a superposition of oscillatory modes (sines/cosines or complex exponentials).

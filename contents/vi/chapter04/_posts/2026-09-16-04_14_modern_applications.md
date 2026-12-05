@@ -107,5 +107,5 @@ Bài này không nhắc lại số học, đại số, hình học, xác suất,
 ## Video tham khảo
 
 - **Xem trước**: [Discovery of the Aperiodic Monotile - Numberphile](https://www.youtube.com/watch?v=_ZS3Oqg1AX0) (Numberphile, tiếng Anh). Câu chuyện phát hiện viên gạch hat. Nên xem trước khi đọc ví dụ 1.
-- [But how do AI images and videos actually work? | Guest video by Welch Labs](https://www.youtube.com/watch?v=iv-5mZ_9CPY) (3Blue1Brown, tiếng Anh). Giải thích trực quan cách mô hình khuếch tán tạo ảnh và video. Xem cùng ví dụ 2.
+- [But how do AI images and videos actually work? &#124; Guest video by Welch Labs](https://www.youtube.com/watch?v=iv-5mZ_9CPY) (3Blue1Brown, tiếng Anh). Giải thích trực quan cách mô hình khuếch tán tạo ảnh và video. Xem cùng ví dụ 2.
 - [Inventing Game of Life (John Conway) - Numberphile](https://www.youtube.com/watch?v=R9Plq-D1gEk) (Numberphile, tiếng Anh). John Conway kể về Game of Life, ví dụ kinh điển của hiện tượng nảy sinh. Góc nhìn bổ sung cho ví dụ 3.

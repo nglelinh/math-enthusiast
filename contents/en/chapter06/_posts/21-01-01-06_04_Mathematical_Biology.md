@@ -252,7 +252,7 @@ Use videos for **orientation and research culture**, not as substitutes for prim
 
 1. **Orientation** — 3Blue1Brown — Epidemic modeling / differential equations (related DE series): [https://www.youtube.com/watch?v=Kas0tIxDvrg](https://www.youtube.com/watch?v=Kas0tIxDvrg).  
 2. **Foundation** — 3Blue1Brown — Differential equations playlist entry points: [https://www.youtube.com/playlist?list=PLZHQObOWTQDDr3M1VmPZyiHkqHe7pf4Rs](https://www.youtube.com/playlist?list=PLZHQObOWTQDDr3M1VmPZyiHkqHe7pf4Rs).  
-3. **Orientation** — Dr. Trefor Bazett — The MATH of Pandemics | Intro to the SIR Model: [https://www.youtube.com/watch?v=Qrp40ck3WpI](https://www.youtube.com/watch?v=Qrp40ck3WpI).  
+3. **Orientation** — Dr. Trefor Bazett — The MATH of Pandemics &#124; Intro to the SIR Model: [https://www.youtube.com/watch?v=Qrp40ck3WpI](https://www.youtube.com/watch?v=Qrp40ck3WpI).  
 4. **Orientation** — Numberphile — The Coronavirus Curve (SIR): [https://www.youtube.com/watch?v=k6nLfCbAzgo](https://www.youtube.com/watch?v=k6nLfCbAzgo).  
 
 **Status reminder:** **Broad applied field.** ODE/PDE population models are classical; stochastic chemical kinetics, spatial pattern formation, and data-driven inference remain active.
@@ -286,7 +286,7 @@ Full URL bibliography from video research: `research/video-research/mathematical
 
 - 3Blue1Brown — Epidemic modeling / differential equations (related DE series) (ORIENTATION): https://www.youtube.com/watch?v=Kas0tIxDvrg
 - 3Blue1Brown — Differential equations playlist entry points (FOUNDATION): https://www.youtube.com/playlist?list=PLZHQObOWTQDDr3M1VmPZyiHkqHe7pf4Rs
-- Dr. Trefor Bazett — The MATH of Pandemics | Intro to the SIR Model (ORIENTATION): https://www.youtube.com/watch?v=Qrp40ck3WpI
+- Dr. Trefor Bazett — The MATH of Pandemics &#124; Intro to the SIR Model (ORIENTATION): https://www.youtube.com/watch?v=Qrp40ck3WpI
 
 ### Papers and web (from research pack)
 
@@ -312,5 +312,5 @@ Full URL bibliography from video research: `research/video-research/mathematical
 ## Video tham khảo
 
 - **xem trước** — [Exponential growth and epidemics](https://www.youtube.com/watch?v=Kas0tIxDvrg) — 3Blue1Brown, English. Watch first. “Exponential growth and epidemics” orients the lesson’s aim: Write and interpret a simple compartment ODE (e.g., logistic growth or SIR) and explain what “well-mixed” assumes.
-- [The MATH of Pandemics | Intro to the SIR Model](https://www.youtube.com/watch?v=Qrp40ck3WpI) — Dr. Trefor Bazett, English. A second pass once the main claim is in view: Write and interpret a simple compartment ODE (e.g., logistic growth or SIR) and explain what “well-mixed” assumes.
+- [The MATH of Pandemics &#124; Intro to the SIR Model](https://www.youtube.com/watch?v=Qrp40ck3WpI) — Dr. Trefor Bazett, English. A second pass once the main claim is in view: Write and interpret a simple compartment ODE (e.g., logistic growth or SIR) and explain what “well-mixed” assumes.
 - [The Coronavirus Curve - Numberphile](https://www.youtube.com/watch?v=k6nLfCbAzgo) — Numberphile, English. Further depth after the first two, still tied to this lesson: Write and interpret a simple compartment ODE (e.g., logistic growth or SIR) and explain what “well-mixed” assumes.

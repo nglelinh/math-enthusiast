@@ -299,5 +299,5 @@ Full URL bibliography from video research (including secondary finds): `research
 ## Video tham khảo
 
 - **xem trước** — [The Seven Bridges of Königsberg - Numberphile](https://www.youtube.com/watch?v=W18FDEA1jRQ) — Numberphile, English. Watch first. “The Seven Bridges of Königsberg - Numberphile” orients the lesson’s aim: Model a real system as a graph G=(V,E) (directed/undirected, weighted/unweighted) and state what nodes and edges represent.
-- [Eigenvectors and eigenvalues | Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) — 3Blue1Brown, English. A second pass once the main claim is in view: Model a real system as a graph G=(V,E) (directed/undirected, weighted/unweighted) and state what nodes and edges represent.
+- [Eigenvectors and eigenvalues &#124; Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) — 3Blue1Brown, English. A second pass once the main claim is in view: Model a real system as a graph G=(V,E) (directed/undirected, weighted/unweighted) and state what nodes and edges represent.
 - [PageRank: A Trillion Dollar Algorithm](https://www.youtube.com/watch?v=JGQe4kiPnrU) — Reducible, English. Further depth after the first two, still tied to this lesson: Model a real system as a graph G=(V,E) (directed/undirected, weighted/unweighted) and state what nodes and edges represent.

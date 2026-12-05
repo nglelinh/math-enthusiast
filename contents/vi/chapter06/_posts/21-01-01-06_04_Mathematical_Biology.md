@@ -254,7 +254,7 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 
 1. **Định hướng**: 3Blue1Brown, Exponential growth and epidemics (mô hình dịch bệnh, thuộc loạt về phương trình vi phân): [https://www.youtube.com/watch?v=Kas0tIxDvrg](https://www.youtube.com/watch?v=Kas0tIxDvrg).  
 2. **Nền tảng**: 3Blue1Brown, danh sách phát về phương trình vi phân: [https://www.youtube.com/playlist?list=PLZHQObOWTQDDr3M1VmPZyiHkqHe7pf4Rs](https://www.youtube.com/playlist?list=PLZHQObOWTQDDr3M1VmPZyiHkqHe7pf4Rs).  
-3. **Định hướng**: Dr. Trefor Bazett, The MATH of Pandemics | Intro to the SIR Model: [https://www.youtube.com/watch?v=Qrp40ck3WpI](https://www.youtube.com/watch?v=Qrp40ck3WpI).  
+3. **Định hướng**: Dr. Trefor Bazett, The MATH of Pandemics &#124; Intro to the SIR Model: [https://www.youtube.com/watch?v=Qrp40ck3WpI](https://www.youtube.com/watch?v=Qrp40ck3WpI).  
 4. **Định hướng**: Numberphile, The Coronavirus Curve (SIR): [https://www.youtube.com/watch?v=k6nLfCbAzgo](https://www.youtube.com/watch?v=k6nLfCbAzgo).  
 
 **Lưu ý về hiện trạng:** đây là một lĩnh vực ứng dụng rộng. Các mô hình quần thể bằng ODE và PDE là cổ điển; động học hóa học ngẫu nhiên, hình thành mẫu trong không gian và suy luận từ dữ liệu vẫn đang phát triển.
@@ -279,7 +279,7 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 
 - 3Blue1Brown, Exponential growth and epidemics (định hướng): https://www.youtube.com/watch?v=Kas0tIxDvrg
 - 3Blue1Brown, danh sách phát về phương trình vi phân (nền tảng): https://www.youtube.com/playlist?list=PLZHQObOWTQDDr3M1VmPZyiHkqHe7pf4Rs
-- Dr. Trefor Bazett, The MATH of Pandemics | Intro to the SIR Model (định hướng): https://www.youtube.com/watch?v=Qrp40ck3WpI
+- Dr. Trefor Bazett, The MATH of Pandemics &#124; Intro to the SIR Model (định hướng): https://www.youtube.com/watch?v=Qrp40ck3WpI
 
 ### Bài báo và web
 
@@ -301,5 +301,5 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 ## Video tham khảo
 
 - **Xem trước** — [Exponential growth and epidemics](https://www.youtube.com/watch?v=Kas0tIxDvrg) — 3Blue1Brown, tiếng Anh. Xem trước để hiểu vì sao dịch bệnh tăng theo hàm mũ và mô hình ngăn hình thành thế nào.
-- [The MATH of Pandemics | Intro to the SIR Model](https://www.youtube.com/watch?v=Qrp40ck3WpI) — Dr. Trefor Bazett, tiếng Anh. Xem lượt thứ hai, khi ý chính đã rõ, để theo dõi mô hình SIR từng bước.
+- [The MATH of Pandemics &#124; Intro to the SIR Model](https://www.youtube.com/watch?v=Qrp40ck3WpI) — Dr. Trefor Bazett, tiếng Anh. Xem lượt thứ hai, khi ý chính đã rõ, để theo dõi mô hình SIR từng bước.
 - [The Coronavirus Curve - Numberphile](https://www.youtube.com/watch?v=k6nLfCbAzgo) — Numberphile, tiếng Anh. Góc nhìn bổ sung sau hai video đầu, về đường cong dịch và việc làm phẳng nó.

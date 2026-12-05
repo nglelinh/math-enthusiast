@@ -230,4 +230,4 @@ Bài này không có bộ tài liệu video riêng của khóa học.
 
 - **Xem trước** — [Fields Medal: Hugo Duminil-Copin](https://www.youtube.com/watch?v=5dXulZVstbY) — Simons Foundation, tiếng Anh. Video giới thiệu ngắn về Duminil-Copin và các công trình về chuyển pha được trao giải. Nên xem trước khi đọc bài.
 - [Hugo DUMINIL-COPIN - Critical phenomena through the lens of the Ising model](https://www.youtube.com/watch?v=jNOffVsULVM) — Institut Fourier, tiếng Anh. Bài giảng của Duminil-Copin về hiện tượng tới hạn qua mô hình Ising, liên quan đến mục 1–3. Nên xem sau khi đọc bài.
-- [Lecture: Duminil-Copin | September 29](https://www.youtube.com/watch?v=s3KgdQXjsy8) — Heidelberg Laureate Forum, tiếng Anh. Bài giảng tại Heidelberg Laureate Forum, bổ sung thêm góc nhìn về chuyển pha. Dành cho người muốn tìm hiểu thêm.
+- [Lecture: Duminil-Copin &#124; September 29](https://www.youtube.com/watch?v=s3KgdQXjsy8) — Heidelberg Laureate Forum, tiếng Anh. Bài giảng tại Heidelberg Laureate Forum, bổ sung thêm góc nhìn về chuyển pha. Dành cho người muốn tìm hiểu thêm.

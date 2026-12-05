@@ -231,5 +231,5 @@ Video gợi ý, dùng để làm quen với bối cảnh chứ không thay cho c
 ## Video tham khảo
 
 - **Xem trước** — [Avi Wigderson Turing Award Lecture: “Alan Turing: A TCS Role Model”](https://www.youtube.com/watch?v=f2NiGO8zC1c) — Association for Computing Machinery (ACM), tiếng Anh. Xem trước để làm quen với chủ đề.
-- [Avi Wigderson, 2023 Turing Award Laureate, Q&A with David Nirenberg | Institute for Advanced Study](https://www.youtube.com/watch?v=TK_vD-VnsFw) — Institute for Advanced Study, tiếng Anh. Xem sau khi đã nắm ý chính.
+- [Avi Wigderson, 2023 Turing Award Laureate, Q&A with David Nirenberg &#124; Institute for Advanced Study](https://www.youtube.com/watch?v=TK_vD-VnsFw) — Institute for Advanced Study, tiếng Anh. Xem sau khi đã nắm ý chính.
 - [June 2024 CACM: Avi Wigderson, 2023 ACM A.M. Turing Awardee](https://www.youtube.com/watch?v=Ur9XNF6TeYw) — Association for Computing Machinery (ACM), tiếng Anh. Góc nhìn bổ sung.

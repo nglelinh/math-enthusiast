@@ -480,12 +480,12 @@ Dùng để có **trực giác**; định lý chính xác xem bài về Wang ở
 
 ### C. Giải thích hình học bằng tiếng Việt (Minkowski, Hausdorff)
 
-- **Nguồn:** [Giả Thuyết Kakeya… | Pham Manh Tuyen](https://www.youtube.com/watch?v=XUkfpgFakMQ) (khoảng 15 phút; 2026-08-03).  
+- **Nguồn:** [Giả Thuyết Kakeya… &#124; Pham Manh Tuyen](https://www.youtube.com/watch?v=XUkfpgFakMQ) (khoảng 15 phút; 2026-08-03).  
   Các mốc: Fields 2026; hình tròn và deltoid; cây Perron; định nghĩa tập; đếm hộp → Hausdorff; Davies và trường hợp 3 chiều; Wang–Zahl và trường hợp $$n\ge 4$$ còn mở.
 
 ### D. Video ngắn (lịch sử các chặn dưới, tiếng Việt)
 
-- **Nguồn:** [Phỏng Đoán Kakeya… | TOÁN PRO](https://www.youtube.com/watch?v=pxVMKoZsVc8) (khoảng 8,7 phút; 2026-08-03).  
+- **Nguồn:** [Phỏng Đoán Kakeya… &#124; TOÁN PRO](https://www.youtube.com/watch?v=pxVMKoZsVc8) (khoảng 8,7 phút; 2026-08-03).  
   Bắt đầu từ **t=3:38** (`&t=218s`): Besicovitch; sau đó Wolff và Bourgain → trường hợp "dính" → 2025.
 
 ![Diện tích tiến về 0]({{ site.baseurl }}/img/chapter_img/kakeya_area_to_zero_toanpro.jpg)

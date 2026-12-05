@@ -228,4 +228,4 @@ Read [Infinity]({{ site.baseurl }}/contents/en/chapter04/04_02_Infinity/) next i
 
 ## Video tham khảo
 
-- **xem trước** — [One of the world's greatest mathematicians explains 6 essential concepts of math | Terence Tao](https://www.youtube.com/watch?v=OOMx2BHHWtE) — Big Think, English. Watch first. “One of the world's greatest mathematicians explains 6 essential concepts of math | Tere…” orients the lesson’s aim: Name Tao’s six pillars and give one accessible example of each, without treating the list as a complete atlas of mathematics.
+- **xem trước** — [One of the world's greatest mathematicians explains 6 essential concepts of math &#124; Terence Tao](https://www.youtube.com/watch?v=OOMx2BHHWtE) — Big Think, English. Watch first. “One of the world's greatest mathematicians explains 6 essential concepts of math &#124; Tere…” orients the lesson’s aim: Name Tao’s six pillars and give one accessible example of each, without treating the list as a complete atlas of mathematics.

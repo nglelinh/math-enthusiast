@@ -136,5 +136,5 @@ Bài này không hình thức hóa FLT hay giả thuyết Poincaré (dù một d
 ## Video tham khảo
 
 - **Xem trước** — [Proving theorems with computers - Kevin Buzzard](https://www.youtube.com/watch?v=KccjCojGVO4) — Stony Brook Mathematics, tiếng Anh. Video định hướng cho mục tiêu của bài: dùng máy tính để kiểm chứng chứng minh.
-- [The AI that solved IMO Geometry Problems | Guest video by @Aleph0](https://www.youtube.com/watch?v=4NlrfOl0l8U) — 3Blue1Brown, tiếng Anh. Xem lượt thứ hai, khi ý chính đã rõ; nói về AlphaGeometry.
+- [The AI that solved IMO Geometry Problems &#124; Guest video by @Aleph0](https://www.youtube.com/watch?v=4NlrfOl0l8U) — 3Blue1Brown, tiếng Anh. Xem lượt thứ hai, khi ý chính đã rõ; nói về AlphaGeometry.
 - [Improving on AlphaProof: IMO 2024 Problem 2 in Lean 4](https://www.youtube.com/watch?v=5IARsdn78xE) — David Renshaw, tiếng Anh. Một bản hình thức hóa bằng Lean 4 cho bài IMO 2024, theo tinh thần của AlphaProof. Nên dùng cạnh chủ đề kiểm chứng của bài, vì đây không phải bài nói chính thức của DeepMind.

@@ -186,4 +186,4 @@ Video dài khoảng 49 giây (có thuyết minh tiếng Việt): không gian Foc
 ## Video tham khảo
 
 - **Xem trước**: [On the crossroads of enumerative geometry and representation theory – Andrei Okounkov – ICM2018](https://www.youtube.com/watch?v=zlQ23vRAOCQ) (Rio ICM2018, tiếng Anh). Bài giảng toàn thể của Okounkov tại ICM 2018 về chỗ giao nhau của hình học đếm và lý thuyết biểu diễn, đúng tinh thần "cây cầu" của lời trao giải.
-- [Andrei Okounkov | Classical and quantum integrable systems in enumerative geometry](https://www.youtube.com/watch?v=xZNGyBFR0ao) (Harvard CMSA, tiếng Anh). Bài giảng về các hệ khả tích cổ điển và lượng tử trong hình học đếm. Nên xem sau khi đọc mục 3, để thấy hướng phát triển về sau của các ý tưởng đó.
+- [Andrei Okounkov &#124; Classical and quantum integrable systems in enumerative geometry](https://www.youtube.com/watch?v=xZNGyBFR0ao) (Harvard CMSA, tiếng Anh). Bài giảng về các hệ khả tích cổ điển và lượng tử trong hình học đếm. Nên xem sau khi đọc mục 3, để thấy hướng phát triển về sau của các ý tưởng đó.

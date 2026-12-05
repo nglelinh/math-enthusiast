@@ -250,7 +250,7 @@ Use videos for **orientation and geometric/algorithmic intuition**, not as subst
 **Recommended order**
 
 1. **CORE** — 3Blue1Brown — Bayes theorem (the geometry of Bayesian update): [https://www.youtube.com/watch?v=HZGCoVF3YvM](https://www.youtube.com/watch?v=HZGCoVF3YvM).
-2. **FOUNDATION** — 3Blue1Brown — Binomial distributions | Probabilities of probabilities: [https://www.youtube.com/watch?v=8idr1WZ1A7Q](https://www.youtube.com/watch?v=8idr1WZ1A7Q).
+2. **FOUNDATION** — 3Blue1Brown — Binomial distributions &#124; Probabilities of probabilities: [https://www.youtube.com/watch?v=8idr1WZ1A7Q](https://www.youtube.com/watch?v=8idr1WZ1A7Q).
 3. **FOUNDATION** — Harvard Stat 110 (Blitzstein) — course / lecture portal: [https://stat110.net/](https://stat110.net/).
 4. **FOUNDATION** — Harvard Stat 110 YouTube playlist: [https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo](https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo).
 5. **ORIENTATION / hygiene** — Veritasium — The Bayesian trap (base rates): [https://www.youtube.com/watch?v=R13BD8qKeTg](https://www.youtube.com/watch?v=R13BD8qKeTg).
@@ -274,7 +274,7 @@ Full URL bibliography from video research (including secondary finds): `research
 ### Videos (primary path)
 
 1. 3Blue1Brown — Bayes theorem (the geometry of Bayesian update) — https://www.youtube.com/watch?v=HZGCoVF3YvM
-2. 3Blue1Brown — Binomial distributions | Probabilities of probabilities — https://www.youtube.com/watch?v=8idr1WZ1A7Q
+2. 3Blue1Brown — Binomial distributions &#124; Probabilities of probabilities — https://www.youtube.com/watch?v=8idr1WZ1A7Q
 3. Harvard Stat 110 (Blitzstein) — course / lecture portal — https://stat110.net/
 4. Harvard Stat 110 YouTube playlist — https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo
 5. Veritasium — The Bayesian trap (base rates) — https://www.youtube.com/watch?v=R13BD8qKeTg
@@ -308,4 +308,4 @@ Full URL bibliography from video research (including secondary finds): `research
 
 - **xem trước** — [Bayes theorem, the geometry of changing beliefs](https://www.youtube.com/watch?v=HZGCoVF3YvM) — 3Blue1Brown, English. Watch first. “Bayes theorem, the geometry of changing beliefs” orients the lesson’s aim: Distinguish data as fixed numbers from data as realizations of random variables (the modeling move).
 - [The Bayesian Trap](https://www.youtube.com/watch?v=R13BD8qKeTg) — Veritasium, English. A second pass once the main claim is in view: Distinguish data as fixed numbers from data as realizations of random variables (the modeling move).
-- [Binomial distributions | Probabilities of probabilities, part 1](https://www.youtube.com/watch?v=8idr1WZ1A7Q) — 3Blue1Brown, English. Further depth after the first two, still tied to this lesson: Distinguish data as fixed numbers from data as realizations of random variables (the modeling move).
+- [Binomial distributions &#124; Probabilities of probabilities, part 1](https://www.youtube.com/watch?v=8idr1WZ1A7Q) — 3Blue1Brown, English. Further depth after the first two, still tied to this lesson: Distinguish data as fixed numbers from data as realizations of random variables (the modeling move).

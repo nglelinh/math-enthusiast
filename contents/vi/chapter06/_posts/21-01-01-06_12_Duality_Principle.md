@@ -291,5 +291,5 @@ AdS/CFT                 hấp dẫn bulk ↔ QFT biên
 ## Video tham khảo
 
 - **Xem trước:** [Edward Witten: Mirror Symmetry & Geometric Langlands (2012)](https://www.youtube.com/watch?v=S02ghGCdNDo) (Graduate Mathematics, tiếng Anh). Witten nói về hai phép đối ngẫu lớn, đối xứng gương và Langlands hình học, và mối liên hệ giữa chúng. Nên xem trước khi đọc mục 5 và 6.
-- [HMS for local CY manifolds via SYZ | Kwokwai Chan](https://www.youtube.com/watch?v=Kz6Dj8KSFjM) (Harvard CMSA, tiếng Anh). Bài giảng chuyên sâu về đối xứng gương thuần nhất cho đa tạp Calabi–Yau địa phương qua bức tranh SYZ. Nên xem sau, khi đã đọc bài đối xứng gương.
-- [Lagrangian fillings what does the sheaf say? | Eric Zaslow](https://www.youtube.com/watch?v=Y3-sw3tjZiU) (Harvard CMSA, tiếng Anh). Bài giảng nghiên cứu về mặt lấp Lagrange nhìn qua lý thuyết bó; dành cho người muốn đi sâu vào hình học symplectic.
+- [HMS for local CY manifolds via SYZ &#124; Kwokwai Chan](https://www.youtube.com/watch?v=Kz6Dj8KSFjM) (Harvard CMSA, tiếng Anh). Bài giảng chuyên sâu về đối xứng gương thuần nhất cho đa tạp Calabi–Yau địa phương qua bức tranh SYZ. Nên xem sau, khi đã đọc bài đối xứng gương.
+- [Lagrangian fillings what does the sheaf say? &#124; Eric Zaslow](https://www.youtube.com/watch?v=Y3-sw3tjZiU) (Harvard CMSA, tiếng Anh). Bài giảng nghiên cứu về mặt lấp Lagrange nhìn qua lý thuyết bó; dành cho người muốn đi sâu vào hình học symplectic.

@@ -197,6 +197,6 @@ Mỗi mục gồm: dự định → việc đã làm → kết quả → nhãn �
 
 ## Video tham khảo
 
-- **Xem trước:** [Prof. Edward Witten | Duality, the Langlands Correspondence, and the Influence of Michael Atiyah](https://www.youtube.com/watch?v=fqHGe3acpC0) (INI Seminar Room 1, tiếng Anh). Witten nói về đối ngẫu và tương ứng Langlands, cùng ảnh hưởng của Atiyah. Xem trước khi chọn cặp đối ngẫu để có cái nhìn tổng quan.
+- **Xem trước:** [Prof. Edward Witten &#124; Duality, the Langlands Correspondence, and the Influence of Michael Atiyah](https://www.youtube.com/watch?v=fqHGe3acpC0) (INI Seminar Room 1, tiếng Anh). Witten nói về đối ngẫu và tương ứng Langlands, cùng ảnh hưởng của Atiyah. Xem trước khi chọn cặp đối ngẫu để có cái nhìn tổng quan.
 - [AdS/CFT Correspondence, Part 1 - Juan Maldacena](https://www.youtube.com/watch?v=sYqtGXN59uE) (Institute for Advanced Study, tiếng Anh). Bài giảng của người đề xuất tương ứng AdS/CFT. Nên xem sau khi đã nắm ý chính, nhất là nếu bạn chọn cặp AdS/CFT.
 - [Lecture 1: Geometric Langlands and S-duality in N = 4 SYM by Sergei Gukov](https://www.youtube.com/watch?v=bCpVL6flCxo) (International Centre for Theoretical Sciences, tiếng Anh). Bài giảng về mối liên hệ giữa Langlands hình học và đối ngẫu S. Xem thêm sau hai video trên nếu bạn chọn cặp Langlands.

@@ -335,5 +335,5 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 ## Video tham khảo
 
 - **Xem trước** — [Isadore Singer and Michael Atiyah - The Abel Prize interview 2004](https://www.youtube.com/watch?v=UOv9wJyPGUQ) — The Abel Prize, tiếng Anh. Buổi phỏng vấn giúp bạn hình dung toàn cảnh định lý chỉ số và cách hai tác giả nhìn về công trình của mình.
-- [Dan Freed | The Atiyah-Singer Index Theorem](https://www.youtube.com/watch?v=AJHKp9kYm90) — Harvard CMSA, tiếng Anh. Xem lượt thứ hai, khi ý chính đã rõ, để nghe cách trình bày định lý chỉ số và các hướng chứng minh.
+- [Dan Freed &#124; The Atiyah-Singer Index Theorem](https://www.youtube.com/watch?v=AJHKp9kYm90) — Harvard CMSA, tiếng Anh. Xem lượt thứ hai, khi ý chính đã rõ, để nghe cách trình bày định lý chỉ số và các hướng chứng minh.
 - [The Atiyah Singer Index Theorem - an Overview by Madabusi Raghunathan](https://www.youtube.com/watch?v=0M6iYaA67Mo) — International Centre for Theoretical Sciences, tiếng Anh. Góc nhìn bổ sung sau hai video đầu, một bài tổng quan về định lý.

@@ -273,4 +273,4 @@ Danh mục URL đầy đủ: `research/video-research/poincare-proof/references.
 
 - **Xem trước** — [Poincaré Conjecture - Numberphile](https://www.youtube.com/watch?v=GItmC9lxeco) — Numberphile, tiếng Anh. Video định hướng cho mục tiêu của bài: phát biểu giả thuyết Poincaré 3 chiều bằng lời thường và bằng phát biểu toán học chuẩn.
 - [Ricci Flow - Numberphile](https://www.youtube.com/watch?v=hwOCqA9Xw6A) — Numberphile, tiếng Anh. Xem lượt thứ hai, khi ý chính đã rõ.
-- [Poincare Conjecture and Ricci Flow | A Million Dollar Problem in Topology](https://www.youtube.com/watch?v=PwRl5W-whTs) — Aleph 0, tiếng Anh. Góc nhìn bổ sung sau hai video đầu.
+- [Poincare Conjecture and Ricci Flow &#124; A Million Dollar Problem in Topology](https://www.youtube.com/watch?v=PwRl5W-whTs) — Aleph 0, tiếng Anh. Góc nhìn bổ sung sau hai video đầu.

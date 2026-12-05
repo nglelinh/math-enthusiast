@@ -206,4 +206,4 @@ Huy chương năm 1998 tôn vinh những bộ **từ điển đồ thị–tích
 ## Video tham khảo
 
 - **Xem trước**: [HLF Laureate Portraits: Maxim Kontsevich](https://www.youtube.com/watch?v=1CXvSRQVoZY) (Heidelberg Laureate Forum, tiếng Anh). Video chân dung ngắn, Kontsevich kể về con đường và cách làm toán của mình. Phù hợp để làm quen trước khi đọc bài.
-- [Maxim Kontsevich | On the History of quantum cohomology and homological mirror symmetry](https://www.youtube.com/watch?v=Ml2x5NnEQ1I) (Harvard CMSA, tiếng Anh). Kontsevich kể lại lịch sử đối đồng điều lượng tử và đối xứng gương đồng điều. Nên xem sau khi đọc mục 5, để phân biệt rõ đề xuất HMS năm 1994 với ba kết quả của giải năm 1998.
+- [Maxim Kontsevich &#124; On the History of quantum cohomology and homological mirror symmetry](https://www.youtube.com/watch?v=Ml2x5NnEQ1I) (Harvard CMSA, tiếng Anh). Kontsevich kể lại lịch sử đối đồng điều lượng tử và đối xứng gương đồng điều. Nên xem sau khi đọc mục 5, để phân biệt rõ đề xuất HMS năm 1994 với ba kết quả của giải năm 1998.

@@ -276,7 +276,7 @@ Dùng video để **định hướng và trực giác**, không thay chứng min
 **Thứ tự xem gợi ý**
 
 1. **CORE** — 3Blue1Brown — Bayes theorem (the geometry of Bayesian update): [https://www.youtube.com/watch?v=HZGCoVF3YvM](https://www.youtube.com/watch?v=HZGCoVF3YvM).
-2. **FOUNDATION** — 3Blue1Brown — Binomial distributions | Probabilities of probabilities: [https://www.youtube.com/watch?v=8idr1WZ1A7Q](https://www.youtube.com/watch?v=8idr1WZ1A7Q).
+2. **FOUNDATION** — 3Blue1Brown — Binomial distributions &#124; Probabilities of probabilities: [https://www.youtube.com/watch?v=8idr1WZ1A7Q](https://www.youtube.com/watch?v=8idr1WZ1A7Q).
 3. **FOUNDATION** — Harvard Stat 110 (Blitzstein) — course / lecture portal: [https://stat110.net/](https://stat110.net/).
 4. **FOUNDATION** — Harvard Stat 110 YouTube playlist: [https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo](https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo).
 5. **ORIENTATION / hygiene** — Veritasium — The Bayesian trap (base rates): [https://www.youtube.com/watch?v=R13BD8qKeTg](https://www.youtube.com/watch?v=R13BD8qKeTg).
@@ -300,7 +300,7 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 ### Video (lộ trình chính)
 
 1. 3Blue1Brown — Bayes theorem (the geometry of Bayesian update) — https://www.youtube.com/watch?v=HZGCoVF3YvM
-2. 3Blue1Brown — Binomial distributions | Probabilities of probabilities — https://www.youtube.com/watch?v=8idr1WZ1A7Q
+2. 3Blue1Brown — Binomial distributions &#124; Probabilities of probabilities — https://www.youtube.com/watch?v=8idr1WZ1A7Q
 3. Harvard Stat 110 (Blitzstein) — course / lecture portal — https://stat110.net/
 4. Harvard Stat 110 YouTube playlist — https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo
 5. Veritasium — The Bayesian trap (base rates) — https://www.youtube.com/watch?v=R13BD8qKeTg
@@ -333,4 +333,4 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 
 - **Xem trước**: [Bayes theorem, the geometry of changing beliefs](https://www.youtube.com/watch?v=HZGCoVF3YvM) (3Blue1Brown, tiếng Anh). Giải thích công thức Bayes bằng hình học, với ví dụ về tỉ lệ nền. Nên xem trước khi đọc §5 và §7.
 - [The Bayesian Trap](https://www.youtube.com/watch?v=R13BD8qKeTg) (Veritasium, tiếng Anh). Ví dụ xét nghiệm bệnh cho thấy trực giác dễ sai khi bỏ qua tỉ lệ nền, và cách suy nghĩ theo Bayes. Hợp với §7.
-- [Binomial distributions | Probabilities of probabilities, part 1](https://www.youtube.com/watch?v=8idr1WZ1A7Q) (3Blue1Brown, tiếng Anh). Dùng phân phối nhị thức để so sánh các đánh giá có số lượt khác nhau. Góc nhìn bổ sung cho §1 và §5.
+- [Binomial distributions &#124; Probabilities of probabilities, part 1](https://www.youtube.com/watch?v=8idr1WZ1A7Q) (3Blue1Brown, tiếng Anh). Dùng phân phối nhị thức để so sánh các đánh giá có số lượt khác nhau. Góc nhìn bổ sung cho §1 và §5.

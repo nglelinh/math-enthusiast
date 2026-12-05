@@ -294,5 +294,5 @@ Nên kiểm tra danh sách người nhận giải Turing theo năm tại amturin
 ## Video tham khảo
 
 - **Xem trước** — [P vs NP Explained: Computer Science's Biggest Puzzle](https://www.youtube.com/watch?v=pQsdygaYcE4) — Quanta Magazine, tiếng Anh. Xem trước để làm quen với chủ đề.
-- [But what is a neural network? | Deep learning chapter 1](https://www.youtube.com/watch?v=aircAruvnKk) — 3Blue1Brown, tiếng Anh. Xem sau khi đã nắm ý chính.
+- [But what is a neural network? &#124; Deep learning chapter 1](https://www.youtube.com/watch?v=aircAruvnKk) — 3Blue1Brown, tiếng Anh. Xem sau khi đã nắm ý chính.
 - [How Does a Quantum Computer Work?](https://www.youtube.com/watch?v=g_IaVepNDT4) — Veritasium, tiếng Anh. Góc nhìn bổ sung.

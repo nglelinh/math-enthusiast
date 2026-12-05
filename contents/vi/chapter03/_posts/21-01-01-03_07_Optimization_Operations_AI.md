@@ -299,6 +299,6 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 
 ## Video tham khảo
 
-- **Xem trước**: [Gradient descent, how neural networks learn | Deep Learning Chapter 2](https://www.youtube.com/watch?v=IHZwWFHWa-w) (3Blue1Brown, tiếng Anh). Hàm mất mát và cách mạng nơ-ron học bằng gradient descent, minh họa bằng hình ảnh. Nên xem trước khi đọc §3.
+- **Xem trước**: [Gradient descent, how neural networks learn &#124; Deep Learning Chapter 2](https://www.youtube.com/watch?v=IHZwWFHWa-w) (3Blue1Brown, tiếng Anh). Hàm mất mát và cách mạng nơ-ron học bằng gradient descent, minh họa bằng hình ảnh. Nên xem trước khi đọc §3.
 - [Gradient Descent, Step-by-Step](https://www.youtube.com/watch?v=sDv4f4s2SB8) (StatQuest with Josh Starmer, tiếng Anh). Tính từng bước gradient descent trên một ví dụ hồi quy đơn giản. Hợp để luyện bài tập 3 và 4.
 - [The essence of calculus](https://www.youtube.com/watch?v=WUvTyaaNkzM) (3Blue1Brown, tiếng Anh). Ôn lại đạo hàm, nền tảng của gradient. Dành cho ai muốn củng cố kiến thức giải tích.

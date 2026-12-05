@@ -212,5 +212,5 @@ Trạng thái phụ đề: `research/video-research/mirror-symmetry/TRANSCRIPT_S
 ## Video tham khảo
 
 - **Xem trước:** [Edward Witten: Mirror Symmetry & Geometric Langlands (2012)](https://www.youtube.com/watch?v=S02ghGCdNDo) (Graduate Mathematics, tiếng Anh). Witten nối đối xứng gương với Langlands hình học, là nguồn của phần ghi chú ở trên. Nên xem trước để nắm bối cảnh.
-- [HMS for local CY manifolds via SYZ | Kwokwai Chan](https://www.youtube.com/watch?v=Kz6Dj8KSFjM) (Harvard CMSA, tiếng Anh). Bài giảng nghiên cứu về HMS cho Calabi–Yau địa phương thông qua SYZ. Xem sau khi đã đọc mục 4 và 5.
-- [Lagrangian fillings what does the sheaf say? | Eric Zaslow](https://www.youtube.com/watch?v=Y3-sw3tjZiU) (Harvard CMSA, tiếng Anh). Bài giảng nghiên cứu về các mặt lấp Lagrange và bó. Dành cho ai muốn đi sâu hơn.
+- [HMS for local CY manifolds via SYZ &#124; Kwokwai Chan](https://www.youtube.com/watch?v=Kz6Dj8KSFjM) (Harvard CMSA, tiếng Anh). Bài giảng nghiên cứu về HMS cho Calabi–Yau địa phương thông qua SYZ. Xem sau khi đã đọc mục 4 và 5.
+- [Lagrangian fillings what does the sheaf say? &#124; Eric Zaslow](https://www.youtube.com/watch?v=Y3-sw3tjZiU) (Harvard CMSA, tiếng Anh). Bài giảng nghiên cứu về các mặt lấp Lagrange và bó. Dành cho ai muốn đi sâu hơn.

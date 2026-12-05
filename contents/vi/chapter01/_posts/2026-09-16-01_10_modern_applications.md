@@ -140,4 +140,4 @@ Bài này không biến RH, BSD hay giả thuyết số nguyên tố sinh đôi 
 
 - **Xem trước:** [Donald Knuth: Talk on SAT Solving @ JKU Linz (Recorded with Google Hangouts)](https://www.youtube.com/watch?v=QFMERqvfzlc) — Martina Seidl, tiếng Anh. Donald Knuth nói chuyện về các bộ giải SAT; nên xem trước khi đọc bài.
 - [Fourier Neural Operator (FNO) (Physics Informed Machine Learning)](https://www.youtube.com/watch?v=W8PybqAk6Ik) — Steve Brunton, tiếng Anh. Giới thiệu toán tử nơ-ron Fourier; nên xem sau khi đã nắm ý chính của bài.
-- [The AI that solved IMO Geometry Problems | Guest video by @Aleph0](https://www.youtube.com/watch?v=4NlrfOl0l8U) — 3Blue1Brown, tiếng Anh. Xem thêm sau hai video trên; giải thích cách AlphaGeometry giải các bài hình học IMO.
+- [The AI that solved IMO Geometry Problems &#124; Guest video by @Aleph0](https://www.youtube.com/watch?v=4NlrfOl0l8U) — 3Blue1Brown, tiếng Anh. Xem thêm sau hai video trên; giải thích cách AlphaGeometry giải các bài hình học IMO.

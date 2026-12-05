@@ -317,5 +317,5 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 ## Video tham khảo
 
 - **Xem trước**: [The Seven Bridges of Königsberg - Numberphile](https://www.youtube.com/watch?v=W18FDEA1jRQ) (Numberphile, tiếng Anh). Bài toán bảy cây cầu Königsberg, khởi đầu lịch sử của lý thuyết đồ thị. Nên xem trước khi đọc §1.
-- [Eigenvectors and eigenvalues | Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) (3Blue1Brown, tiếng Anh). Giải thích trực quan vectơ riêng và giá trị riêng, cần cho §5 và §6.
+- [Eigenvectors and eigenvalues &#124; Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) (3Blue1Brown, tiếng Anh). Giải thích trực quan vectơ riêng và giá trị riêng, cần cho §5 và §6.
 - [PageRank: A Trillion Dollar Algorithm](https://www.youtube.com/watch?v=JGQe4kiPnrU) (Reducible, tiếng Anh). Trình bày PageRank qua bước ngẫu nhiên và chuỗi Markov. Xem sau khi đọc §5.

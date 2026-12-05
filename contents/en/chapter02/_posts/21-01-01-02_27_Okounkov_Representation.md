@@ -169,4 +169,4 @@ Okounkov did **not** classify all irreducible representations of all groups, did
 ## Video tham khảo
 
 - **xem trước** — [On the crossroads of enumerative geometry and representation theory – Andrei Okounkov – ICM2018](https://www.youtube.com/watch?v=zlQ23vRAOCQ) — Rio ICM2018, English. Watch first. “On the crossroads of enumerative geometry and representation theory – Andrei Okounkov –…” orients the lesson’s aim: Restate the 2006 IMU citation as a bridge, not as a classification theorem.
-- [Andrei Okounkov | Classical and quantum integrable systems in enumerative geometry](https://www.youtube.com/watch?v=xZNGyBFR0ao) — Harvard CMSA, English. A second pass once the main claim is in view: Restate the 2006 IMU citation as a bridge, not as a classification theorem.
+- [Andrei Okounkov &#124; Classical and quantum integrable systems in enumerative geometry](https://www.youtube.com/watch?v=xZNGyBFR0ao) — Harvard CMSA, English. A second pass once the main claim is in view: Restate the 2006 IMU citation as a bridge, not as a classification theorem.

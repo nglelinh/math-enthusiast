@@ -301,6 +301,6 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ## Video tham khảo
 
-- **xem trước** — [Gradient descent, how neural networks learn | Deep Learning Chapter 2](https://www.youtube.com/watch?v=IHZwWFHWa-w) — 3Blue1Brown, English. Watch first. “Gradient descent, how neural networks learn | Deep Learning Chapter 2” orients the lesson’s aim: Write a generic optimization problem $$\min_{x\in\mathcal{X}} f(x)$$ and identify objective, variables, and constraints in a word problem.
+- **xem trước** — [Gradient descent, how neural networks learn &#124; Deep Learning Chapter 2](https://www.youtube.com/watch?v=IHZwWFHWa-w) — 3Blue1Brown, English. Watch first. “Gradient descent, how neural networks learn &#124; Deep Learning Chapter 2” orients the lesson’s aim: Write a generic optimization problem $$\min_{x\in\mathcal{X}} f(x)$$ and identify objective, variables, and constraints in a word problem.
 - [Gradient Descent, Step-by-Step](https://www.youtube.com/watch?v=sDv4f4s2SB8) — StatQuest with Josh Starmer, English. A second pass once the main claim is in view: Write a generic optimization problem $$\min_{x\in\mathcal{X}} f(x)$$ and identify objective, variables, and constraints in a word problem.
 - [The essence of calculus](https://www.youtube.com/watch?v=WUvTyaaNkzM) — 3Blue1Brown, English. Further depth after the first two, still tied to this lesson: Write a generic optimization problem $$\min_{x\in\mathcal{X}} f(x)$$ and identify objective, variables, and constraints in a word problem.

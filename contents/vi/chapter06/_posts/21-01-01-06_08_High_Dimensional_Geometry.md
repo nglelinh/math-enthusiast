@@ -285,7 +285,7 @@ Danh mục URL đầy đủ: `research/video-research/high-dimensional-geometry/
 
 - [Lý thuyết học máy]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/); [Vận chuyển tối ưu]({{ site.baseurl }}/contents/vi/chapter06/06_09_Optimal_Transport/).
 - Bài chính của nhánh: [Toán AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/).
-- Thực hành: lấy mẫu vectơ Gauss ở chiều 2, 20, 200; vẽ biểu đồ tần suất của chuẩn và của |cosin|.
+- Thực hành: lấy mẫu vectơ Gauss ở chiều 2, 20, 200; vẽ biểu đồ tần suất của chuẩn và của &#124;cosin&#124;.
 - Lộ trình đọc: chương đầu sách Vershynin → bổ đề JL → một ví dụ về ma trận ngẫu nhiên.
 
 ## Video tham khảo

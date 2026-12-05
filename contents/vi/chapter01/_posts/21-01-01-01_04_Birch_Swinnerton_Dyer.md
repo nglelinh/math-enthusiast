@@ -315,4 +315,4 @@ Có thể chọn làm đề tài cho bài **A3**. So sánh ECC và BSD: "cùng c
 
 - **Xem trước:** [Manjul Bhargava: What is the Birch-Swinnerton-Dyer Conjecture, and what is known about it?](https://www.youtube.com/watch?v=_-feKGb6-gc) — The Abel Prize, tiếng Anh. Bhargava giới thiệu giả thuyết BSD và những gì đã biết; nên xem trước khi đọc bài.
 - [Birch Swinnerton-Dyer conjecture: Introduction](https://www.youtube.com/watch?v=3vGiWK_ZyKs) — Richard E Borcherds, tiếng Anh. Bài giảng nhập môn có nhiều chi tiết kỹ thuật hơn; nên xem sau khi đã nắm ý chính của bài.
-- [Barry Mazur | About the Birch and Swinnerton–Dyer Conjecture](https://www.youtube.com/watch?v=14-9iCoclFE) — Harvard CMSA, tiếng Anh. Xem thêm sau hai video trên, để nghe góc nhìn của Mazur về giả thuyết.
+- [Barry Mazur &#124; About the Birch and Swinnerton–Dyer Conjecture](https://www.youtube.com/watch?v=14-9iCoclFE) — Harvard CMSA, tiếng Anh. Xem thêm sau hai video trên, để nghe góc nhìn của Mazur về giả thuyết.

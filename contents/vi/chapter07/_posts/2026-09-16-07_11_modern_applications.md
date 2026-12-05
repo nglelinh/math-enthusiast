@@ -110,5 +110,5 @@ Bạn có thể áp dụng cùng kỷ luật "máy tính là kính hiển vi, kh
 ## Video tham khảo
 
 - **Xem trước:** [Discovery of the Aperiodic Monotile - Numberphile](https://www.youtube.com/watch?v=_ZS3Oqg1AX0) — Numberphile, tiếng Anh. Câu chuyện phát hiện viên lát đơn không tuần hoàn; nên xem trước khi đọc bài.
-- [The AI that solved IMO Geometry Problems | Guest video by @Aleph0](https://www.youtube.com/watch?v=4NlrfOl0l8U) — 3Blue1Brown, tiếng Anh. Giải thích cách AlphaGeometry giải bài hình học IMO; nên xem sau khi đã nắm ý chính của bài.
+- [The AI that solved IMO Geometry Problems &#124; Guest video by @Aleph0](https://www.youtube.com/watch?v=4NlrfOl0l8U) — 3Blue1Brown, tiếng Anh. Giải thích cách AlphaGeometry giải bài hình học IMO; nên xem sau khi đã nắm ý chính của bài.
 - [UNCRACKABLE? The Collatz Conjecture - Numberphile](https://www.youtube.com/watch?v=5mFpVDpKX70) — Numberphile, tiếng Anh. Xem thêm sau hai video trên, giới thiệu giả thuyết Collatz.

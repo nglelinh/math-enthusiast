@@ -314,5 +314,5 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 ## Video tham khảo
 
 - **Xem trước** — [New Frontiers in Mathematics: Professor Cédric Villani, “Optimal Transport Theory”](https://www.youtube.com/watch?v=6DZjBcDfPHs) — Imperial College London, tiếng Anh. Xem trước để nghe Villani giới thiệu bài toán Monge và vì sao ánh xạ vận chuyển có thể không tồn tại.
-- [Lecture 01 | Optimal Transportation, Geometry and Dynamics](https://www.youtube.com/watch?v=TAnoqeYfO1Y) — Fields Institute, tiếng Anh. Xem lượt thứ hai, khi ý chính đã rõ, để theo dõi phần mở đầu của một khóa học về OT.
+- [Lecture 01 &#124; Optimal Transportation, Geometry and Dynamics](https://www.youtube.com/watch?v=TAnoqeYfO1Y) — Fields Institute, tiếng Anh. Xem lượt thứ hai, khi ý chính đã rõ, để theo dõi phần mở đầu của một khóa học về OT.
 - [Crash Course on Optimal Transport](https://www.youtube.com/watch?v=GMC7uOPAa_Y) — Simons Institute for the Theory of Computing, tiếng Anh. Góc nhìn bổ sung sau hai video đầu, ở dạng bài giảng ngắn tập trung vào các công thức chính.

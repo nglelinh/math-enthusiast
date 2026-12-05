@@ -331,6 +331,6 @@ Chú thích tự động của video được tải về chỉ để điều hư
 
 ## Video tham khảo
 
-- **Xem trước** — [But what is a neural network? | Deep learning chapter 1](https://www.youtube.com/watch?v=aircAruvnKk) — 3Blue1Brown, tiếng Anh. Xem trước để nắm hình dung ban đầu về mạng nơ-ron như chuỗi các lớp tuyến tính xen phi tuyến.
-- [Gradient descent, how neural networks learn | Deep Learning Chapter 2](https://www.youtube.com/watch?v=IHZwWFHWa-w) — 3Blue1Brown, tiếng Anh. Xem lượt thứ hai, khi ý chính đã rõ, để hiểu mạng học bằng cách nào.
-- [One of the world's greatest mathematicians explains 6 essential concepts of math | Terence Tao](https://www.youtube.com/watch?v=OOMx2BHHWtE) — Big Think, tiếng Anh. Góc nhìn bổ sung sau hai video đầu, về cách một nhà toán học nhìn khoa học và vai trò của AI.
+- **Xem trước** — [But what is a neural network? &#124; Deep learning chapter 1](https://www.youtube.com/watch?v=aircAruvnKk) — 3Blue1Brown, tiếng Anh. Xem trước để nắm hình dung ban đầu về mạng nơ-ron như chuỗi các lớp tuyến tính xen phi tuyến.
+- [Gradient descent, how neural networks learn &#124; Deep Learning Chapter 2](https://www.youtube.com/watch?v=IHZwWFHWa-w) — 3Blue1Brown, tiếng Anh. Xem lượt thứ hai, khi ý chính đã rõ, để hiểu mạng học bằng cách nào.
+- [One of the world's greatest mathematicians explains 6 essential concepts of math &#124; Terence Tao](https://www.youtube.com/watch?v=OOMx2BHHWtE) — Big Think, tiếng Anh. Góc nhìn bổ sung sau hai video đầu, về cách một nhà toán học nhìn khoa học và vai trò của AI.

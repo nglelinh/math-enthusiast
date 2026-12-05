@@ -371,4 +371,4 @@ Danh sách URL đầy đủ (mọi đường dẫn tìm được khi nghiên c�
 
 - **Xem trước:** [Poincaré Conjecture - Numberphile](https://www.youtube.com/watch?v=GItmC9lxeco) — Numberphile, tiếng Anh. Giới thiệu giả thuyết Poincaré bằng hình ảnh trực quan; nên xem trước khi đọc bài.
 - [Ricci Flow - Numberphile](https://www.youtube.com/watch?v=hwOCqA9Xw6A) — Numberphile, tiếng Anh. Giải thích ý tưởng của dòng Ricci; nên xem sau khi đã nắm ý chính của bài.
-- [Poincare Conjecture and Ricci Flow | A Million Dollar Problem in Topology](https://www.youtube.com/watch?v=PwRl5W-whTs) — Aleph 0, tiếng Anh. Xem thêm sau hai video trên; tổng quan về giả thuyết Poincaré và dòng Ricci.
+- [Poincare Conjecture and Ricci Flow &#124; A Million Dollar Problem in Topology](https://www.youtube.com/watch?v=PwRl5W-whTs) — Aleph 0, tiếng Anh. Xem thêm sau hai video trên; tổng quan về giả thuyết Poincaré và dòng Ricci.

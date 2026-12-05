@@ -293,6 +293,6 @@ Chọn một hệ một chiều (dao động có cản, hoặc mô hình logisti
 
 ## Video tham khảo
 
-- **Xem trước**: [Differential equations, a tourist's guide | DE1](https://www.youtube.com/watch?v=p_di4Zn4wz4) (3Blue1Brown, tiếng Anh). Giới thiệu trực quan phương trình vi phân qua con lắc và không gian pha. Nên xem trước khi đọc §1 và §2.
+- **Xem trước**: [Differential equations, a tourist's guide &#124; DE1](https://www.youtube.com/watch?v=p_di4Zn4wz4) (3Blue1Brown, tiếng Anh). Giới thiệu trực quan phương trình vi phân qua con lắc và không gian pha. Nên xem trước khi đọc §1 và §2.
 - [2. First-Order Equations](https://www.youtube.com/watch?v=4X0SGGrXDiI) (MIT OpenCourseWare, tiếng Anh). Bài giảng về phương trình vi phân bậc nhất trong loạt bài của Gilbert Strang. Hợp với §2.
-- [Logistic Map Explained (Strogatz Ch. 10): Period-Doubling Route to Chaos | Part 1](https://www.youtube.com/watch?v=PVo1mHnU7WU) (Dr. Shane Ross, tiếng Anh). Ánh xạ logistic và con đường nhân đôi chu kỳ dẫn đến hỗn loạn. Lưu ý đây là hệ rời rạc (ánh xạ lặp), không phải ODE; dùng làm góc nhìn bổ sung cho §6.
+- [Logistic Map Explained (Strogatz Ch. 10): Period-Doubling Route to Chaos &#124; Part 1](https://www.youtube.com/watch?v=PVo1mHnU7WU) (Dr. Shane Ross, tiếng Anh). Ánh xạ logistic và con đường nhân đôi chu kỳ dẫn đến hỗn loạn. Lưu ý đây là hệ rời rạc (ánh xạ lặp), không phải ODE; dùng làm góc nhìn bổ sung cho §6.

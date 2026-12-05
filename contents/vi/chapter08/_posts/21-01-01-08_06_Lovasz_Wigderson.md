@@ -227,6 +227,6 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 
 ## Video tham khảo
 
-- **xem trước** — [VINIF 2021|BÀI GIẢNG ĐẠI CHÚNG VỀ GIẢI ABEL 2021-PGS. PHAN THỊ HÀ DƯƠNG: MỘT SỐ CT CỦA LÁSZLÓ LOVÁSZ](https://www.youtube.com/watch?v=ZKK46TpwscE) — VinBigData, tiếng Việt. Xem trước: bài giảng đại chúng tiếng Việt của PGS. Phan Thị Hà Dương về một số công trình Lovász (Abel 2021), trước các bài Abel Prize bằng tiếng Anh.
+- **xem trước** — [VINIF 2021&#124;BÀI GIẢNG ĐẠI CHÚNG VỀ GIẢI ABEL 2021-PGS. PHAN THỊ HÀ DƯƠNG: MỘT SỐ CT CỦA LÁSZLÓ LOVÁSZ](https://www.youtube.com/watch?v=ZKK46TpwscE) — VinBigData, tiếng Việt. Xem trước: bài giảng đại chúng tiếng Việt của PGS. Phan Thị Hà Dương về một số công trình Lovász (Abel 2021), trước các bài Abel Prize bằng tiếng Anh.
 - [The Abel lectures: László Lovász and Avi Wigderson](https://www.youtube.com/watch?v=zqiL57ebP-k) — The Abel Prize, tiếng Anh. Xem lượt thứ hai, khi ý chính đã rõ, để nghe chính hai laureate trình bày công trình của mình.
 - [Avi Wigderson & László Lovász - The Abel Prize interview 2021](https://www.youtube.com/watch?v=VAk0rtlKtMA) — The Abel Prize, tiếng Anh. Góc nhìn bổ sung sau hai video đầu, qua cuộc phỏng vấn hai laureate.

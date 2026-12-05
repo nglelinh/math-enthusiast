@@ -230,4 +230,4 @@ Dùng cuộc trò chuyện để **định hướng và lấy câu chuyện**, k
 
 ## Video tham khảo
 
-- **Xem trước**: [One of the world's greatest mathematicians explains 6 essential concepts of math | Terence Tao](https://www.youtube.com/watch?v=OOMx2BHHWtE) (Big Think, tiếng Anh). Terence Tao giới thiệu sáu trụ cột: số, đại số, hình học, xác suất, giải tích và động lực học, kèm nhiều câu chuyện lịch sử. Đây là nguồn chính của bài, nên xem trước khi đọc.
+- **Xem trước**: [One of the world's greatest mathematicians explains 6 essential concepts of math &#124; Terence Tao](https://www.youtube.com/watch?v=OOMx2BHHWtE) (Big Think, tiếng Anh). Terence Tao giới thiệu sáu trụ cột: số, đại số, hình học, xác suất, giải tích và động lực học, kèm nhiều câu chuyện lịch sử. Đây là nguồn chính của bài, nên xem trước khi đọc.

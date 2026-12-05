@@ -286,4 +286,4 @@ Full URL bibliography from video research (including secondary finds): `research
 
 - **xem trước** — [Poincaré Conjecture - Numberphile](https://www.youtube.com/watch?v=GItmC9lxeco) — Numberphile, English. Watch first. Intuitive visual introduction to the Poincaré conjecture.
 - [Ricci Flow - Numberphile](https://www.youtube.com/watch?v=hwOCqA9Xw6A) — Numberphile, English. Explains the smoothing idea of Ricci flow once the main claim is in view.
-- [Poincare Conjecture and Ricci Flow | A Million Dollar Problem in Topology](https://www.youtube.com/watch?v=PwRl5W-whTs) — Aleph 0, English. Further depth tying together topology, Ricci flow, and surgery.
+- [Poincare Conjecture and Ricci Flow &#124; A Million Dollar Problem in Topology](https://www.youtube.com/watch?v=PwRl5W-whTs) — Aleph 0, English. Further depth tying together topology, Ricci flow, and surgery.

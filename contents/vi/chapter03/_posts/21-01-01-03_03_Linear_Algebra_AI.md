@@ -349,6 +349,6 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 
 ## Video tham khảo
 
-- **Xem trước**: [But what is a neural network? | Deep learning chapter 1](https://www.youtube.com/watch?v=aircAruvnKk) (3Blue1Brown, tiếng Anh). Giới thiệu mạng nơ-ron qua bài toán nhận dạng chữ số viết tay, với các lớp là phép nhân ma trận cộng hệ số dịch. Nên xem trước khi đọc §1 đến §3.
-- [Gradient descent, how neural networks learn | Deep Learning Chapter 2](https://www.youtube.com/watch?v=IHZwWFHWa-w) (3Blue1Brown, tiếng Anh). Giải thích hàm mất mát và cách mạng học bằng gradient descent. Hợp với §5.
-- [Backpropagation, intuitively | Deep Learning Chapter 3](https://www.youtube.com/watch?v=Ilg3gGewQ5U) (3Blue1Brown, tiếng Anh). Giải thích trực quan thuật toán lan truyền ngược. Xem sau khi đã đọc §5.
+- **Xem trước**: [But what is a neural network? &#124; Deep learning chapter 1](https://www.youtube.com/watch?v=aircAruvnKk) (3Blue1Brown, tiếng Anh). Giới thiệu mạng nơ-ron qua bài toán nhận dạng chữ số viết tay, với các lớp là phép nhân ma trận cộng hệ số dịch. Nên xem trước khi đọc §1 đến §3.
+- [Gradient descent, how neural networks learn &#124; Deep Learning Chapter 2](https://www.youtube.com/watch?v=IHZwWFHWa-w) (3Blue1Brown, tiếng Anh). Giải thích hàm mất mát và cách mạng học bằng gradient descent. Hợp với §5.
+- [Backpropagation, intuitively &#124; Deep Learning Chapter 3](https://www.youtube.com/watch?v=Ilg3gGewQ5U) (3Blue1Brown, tiếng Anh). Giải thích trực quan thuật toán lan truyền ngược. Xem sau khi đã đọc §5.

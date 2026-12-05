@@ -330,6 +330,6 @@ Danh sách URL đầy đủ (mọi đường dẫn tìm được khi nghiên c�
 
 ## Video tham khảo
 
-- **Xem trước:** [But what is a Fourier series? From heat flow to drawing with circles | DE4](https://www.youtube.com/watch?v=r6sGWTCMz2k) — 3Blue1Brown, tiếng Anh. Giới thiệu chuỗi Fourier từ bài toán truyền nhiệt; nên xem trước khi đọc bài.
+- **Xem trước:** [But what is a Fourier series? From heat flow to drawing with circles &#124; DE4](https://www.youtube.com/watch?v=r6sGWTCMz2k) — 3Blue1Brown, tiếng Anh. Giới thiệu chuỗi Fourier từ bài toán truyền nhiệt; nên xem trước khi đọc bài.
 - [But what is the Fourier Transform? A visual introduction.](https://www.youtube.com/watch?v=spUNpyF58BY) — 3Blue1Brown, tiếng Anh. Giải thích trực quan biến đổi Fourier; nên xem sau khi đã nắm ý chính của bài.
 - [The Most Underrated Algorithm](https://www.youtube.com/watch?v=nmgFG7PUHfo) — Veritasium, tiếng Anh. Xem thêm sau hai video trên, về thuật toán FFT.

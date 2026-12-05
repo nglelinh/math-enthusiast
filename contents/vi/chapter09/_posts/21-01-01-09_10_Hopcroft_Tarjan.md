@@ -252,5 +252,5 @@ Các video gợi ý nằm ở phần *Video tham khảo* cuối bài. Hãy dùng
 ## Video tham khảo
 
 - **Xem trước** — [5.2 Articulation Point and Biconnected Components](https://www.youtube.com/watch?v=jFZsDDB0-vo) — Abdul Bari, tiếng Anh. Xem trước để làm quen với chủ đề.
-- [Lecture: Robert Endre Tarjan | September 19](https://www.youtube.com/watch?v=7vpTTH1_OCo) — Heidelberg Laureate Forum, tiếng Anh. Xem sau khi đã nắm ý chính.
+- [Lecture: Robert Endre Tarjan &#124; September 19](https://www.youtube.com/watch?v=7vpTTH1_OCo) — Heidelberg Laureate Forum, tiếng Anh. Xem sau khi đã nắm ý chính.
 - [Robert Tarjan: My Life with Data Structures #ICBS2025](https://www.youtube.com/watch?v=Iw486e6YKFo) — BIMSA, tiếng Anh. Góc nhìn bổ sung.
