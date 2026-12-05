@@ -212,3 +212,4 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | scene file | class | slug | lesson |
 |---|---|---|---|
 | euclid_product_plus_one.py | EuclidProductPlusOne | euclid-product-plus-one_vi.mp4 (5:17) | 05_02 Euclid |
+| pell_powers_sqrt2.py | PellPowersSqrt2 | pell-powers-sqrt2_vi.mp4 (4:01) | 04_13 Archimedes Pell |

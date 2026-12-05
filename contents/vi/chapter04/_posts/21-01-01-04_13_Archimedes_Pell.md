@@ -206,6 +206,14 @@ Ta bắt được ngay nghiệm cơ bản $$(x_1, y_1) = (8, 3)$$! Và bình ph�
 
 **Kiểm tra nhanh.** Vì sao $$x^2 - 3y^2 = -1$$ không có nghiệm nguyên? Chỉ cần xét modulo $$3$$: mọi bình phương $$x^2$$ chia $$3$$ chỉ dư $$0$$ hoặc $$1$$, không bao giờ dư $$-1 \equiv 2$$!
 
+### Video ngắn: Luỹ thừa của 3 + 2√2 sinh ra mọi nghiệm của x² − 2y² = 1
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/pell-powers-sqrt2_vi.mp4"></video>
+</div>
+
+Video dài khoảng 4 phút 1 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: đường hyperbol $$x^2-2y^2=1$$ trên lưới điểm nguyên; dò từng $$y$$ để thấy $$2y^2+1$$ chỉ chính phương tại $$y=2, 12, 70$$; các tỉ số $$3/2,\ 17/12,\ 99/70$$ tiến về $$\sqrt2$$; các phép biến đổi $$x^2-2y^2=(x+y\sqrt2)(x-y\sqrt2)$$ và $$(3+2\sqrt2)^2 = 9+12\sqrt2+8 = 17+12\sqrt2$$ (hình vuông chia bốn mảnh), kiểm tra $$17^2-2\cdot 12^2 = 289-288 = 1$$; vì sao tích liên hợp luôn bằng 1; đồng nhất thức Brahmagupta với $$(3,2)\ast(3,2)=(17,12)$$ và $$(17,12)\ast(3,2)=(99,70)$$; bước nhảy $$(x,y)\mapsto(3x+4y,\ 2x+3y)$$ dọc hyperbol; số chữ số tăng tuyến tính (khoảng $$0{,}7656$$ chữ số mỗi bước); $$d=60$$ so với $$d=61$$; và bài toán đàn bò ($$d=4\,729\,494$$, đàn nhỏ nhất có $$206\,545$$ chữ số). Câu đố cuối: $$(99+70\sqrt2)(3+2\sqrt2)=\ ?$$
+
 ---
 
 ## 5. Vì sao các con số tăng vọt
