@@ -1,0 +1,21 @@
+"""Lời dẫn tiếng Việt cho reel projectile_eliminate_t.py (projectile-eliminate-t_vi.mp4).
+
+Bản đầu: video câm. Lời đọc thu sau theo đúng các nhịp dưới đây.
+Định dạng: (giây bắt đầu, tên nhịp, lời nói). Mốc giây lấy từ dòng "BEAT" khi dựng bản 1080p30.
+"""
+
+BEATS = [
+    (0.0, "hook", "Ném bảy quả bóng với cùng vận tốc hai mươi mét mỗi giây, chỉ khác góc ném. Mỗi quả vẽ ra một đường cong. Đường cong đó là hình gì, và góc nào cho quả bóng bay xa nhất? Ta sẽ trả lời bằng đạo hàm và tích phân, từng bước một."),
+    (18.5, "newton", "Bắt đầu từ định luật Newton. Bỏ qua sức cản, lực duy nhất là trọng lực, hướng thẳng xuống. Vậy theo phương ngang không có gia tốc: x hai phẩy bằng không. Theo phương đứng, gia tốc bằng trừ g. Vận tốc ban đầu tách thành hai thành phần: v không cos theta theo phương ngang, v không sin theta theo phương đứng."),
+    (40.5, "integ1", "Tích phân một lần theo thời gian. Gia tốc ngang bằng không nên vận tốc ngang giữ nguyên, bằng v không cos theta. Gia tốc đứng là hằng số trừ g, nên vận tốc đứng giảm đều: v không sin theta trừ g t. Nhìn mũi tên vận tốc: phần ngang không đổi, phần đứng nhỏ dần, bằng không ở đỉnh, rồi đổi chiều."),
+    (62.8, "integ2", "Tích phân thêm lần nữa. Độ cao chính là diện tích dưới đồ thị vận tốc đứng. Diện tích hình thang cho y bằng v không sin theta nhân t, trừ một phần hai g t bình. Còn x bằng v không cos theta nhân t. Giờ ta có vị trí theo thời gian, nhưng chưa thấy hình dạng đường bay."),
+    (84.3, "elim", "Phép biến đổi quan trọng nhất: khử t. Từ phương trình của x, rút t bằng x chia v không cos theta. Thay t này vào phương trình của y. Số hạng thứ nhất thành x nhân tan theta. Số hạng thứ hai thành g x bình chia hai v không bình cos bình theta. Kết quả có dạng y bằng a x trừ b x bình. Đó là một parabol."),
+    (109.0, "land", "Quả bóng chạm đất khi y bằng không. Đặt x ra ngoài làm nhân tử chung. Nghiệm x bằng không là điểm ném, nghiệm còn lại là tầm xa: hai v không bình sin theta cos theta chia g. Dùng công thức nhân đôi, hai sin cos bằng sin hai theta. Vậy tầm xa bằng v không bình sin hai theta chia g. Với góc sáu mươi độ, ta được khoảng ba mươi bốn phẩy sáu mét."),
+    (136.4, "sweep", "Giờ cho góc ném chạy từ mười độ đến tám mươi độ và vẽ tầm xa theo góc. Sin hai theta lớn nhất khi hai theta bằng chín mươi độ, tức là theta bằng bốn mươi lăm độ, tầm xa bốn mươi mét. Và vì sin hai theta đối xứng quanh bốn lăm độ, góc ba mươi độ và sáu mươi độ rơi đúng cùng một chỗ."),
+    (159.9, "height", "Còn độ cao cực đại? Ở đỉnh, vận tốc đứng bằng không. Giải ra t bằng v không sin theta chia g. Thay vào y, ta được độ cao lớn nhất bằng v không bình sin bình theta chia hai g. Với sáu mươi độ, đỉnh cao mười lăm mét, đạt sau khoảng một phẩy bảy ba giây."),
+    (180.5, "envelope", "Một câu hỏi khác: với vận tốc hai mươi mét mỗi giây, những điểm nào có thể ném trúng? Vẽ thật nhiều quỹ đạo, ta thấy chúng bị chặn bởi một đường bao. Đặt u bằng tan theta, dùng một chia cos bình bằng một cộng u bình. Phương trình quỹ đạo thành phương trình bậc hai theo u. Điểm ném trúng được khi phương trình có nghiệm, tức là biệt thức không âm. Ta được đường bao: y bằng hai mươi trừ x bình chia tám mươi, cũng là một parabol."),
+    (212.3, "energy", "Kiểm tra bằng năng lượng. Bình phương độ lớn vận tốc là tổng bình phương hai thành phần. Khai triển rồi gom lại, ta thấy v bình bằng v không bình trừ hai g y. Nghĩa là động năng cộng thế năng không đổi. Hai cột màu đổi chỗ cho nhau khi bóng lên xuống, nhưng tổng luôn đứng yên."),
+    (233.5, "drag", "Ngoài đời có sức cản không khí, tỉ lệ với bình phương vận tốc. Lúc này không còn công thức gọn, ta giải bằng máy, từng bước nhỏ. Đường bay bị lệch, phần rơi xuống dốc hơn phần đi lên. Tầm xa tụt từ bốn mươi mét xuống khoảng hai mươi hai mét, và góc tốt nhất không còn là bốn lăm độ mà khoảng bốn mươi độ. Ba mươi độ giờ bay xa hơn sáu mươi độ."),
+    (260.7, "summary", "Tóm lại. Newton cho gia tốc. Tích phân hai lần cho vị trí theo thời gian. Khử t cho phương trình parabol. Cho y bằng không ra tầm xa v không bình sin hai theta chia g, lớn nhất ở bốn lăm độ. Biệt thức của phương trình bậc hai cho đường bao các điểm ném tới được."),
+    (280.6, "puzzle", "Câu đố: ném với vận tốc hai mươi mét mỗi giây, lấy g bằng mười. Muốn bóng rơi cách hai mươi mét thì phải ném ở góc nào? Gợi ý: có hai đáp án."),
+]
