@@ -195,6 +195,14 @@ Eigenvalues and eigenvectors appear when dynamics or quadratic forms matter:
 
 You do not need a full spectral theory course to use PyTorch—but when training diverges, representations collapse, or a graph smoother oversmooths, spectral intuition is the debugging language.
 
+### Short video: Eigenvectors and diagonalization: $$A = PDP^{-1}$$
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/eigen-diagonalize_vi.mp4"></video>
+</div>
+
+About 4 min 4 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers the matrix $$A$$ with rows $$(2,1)$$ and $$(1,2)$$ turns the unit circle into an ellipse, and only two directions are not rotated; $$Av=\lambda v \Rightarrow (A-\lambda I)v=0 \Rightarrow \det(A-\lambda I)=0$$ (for $$\lambda=3$$, $$A-3I$$ squashes the plane onto a line); $$(2-\lambda)^2-1=(1-\lambda)(3-\lambda)$$ gives $$\lambda=3,1$$ with $$v_1=(1,1)$$, $$v_2=(-1,1)$$; stacking them gives $$AP=PD$$ and then $$A=PDP^{-1}$$; read right to left it is: rotate $$-45^\circ$$, stretch $$\times 3$$, rotate back; $$A^2=PD(P^{-1}P)DP^{-1}=PD^2P^{-1}$$ and $$A^n=PD^nP^{-1}$$; power iteration pulls every vector toward $$v_1$$; Fibonacci: $$\lambda^2-\lambda-1=0$$ gives Binet's formula $$F_n=(\varphi^n-\psi^n)/\sqrt5$$; recurrent networks: spectral radius $$\rho>1$$ explodes, $$\rho<1$$ fades. Closing puzzle: the eigenvalues of the matrix with rows $$(4,1)$$ and $$(2,3)$$?
+
 ---
 
 ## 8. What linear algebra does not finish

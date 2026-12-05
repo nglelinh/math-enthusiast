@@ -217,3 +217,4 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | elliptic_chord_tangent.py | EllipticChordTangent | elliptic-chord-tangent_vi.mp4 (4:00) | 01_04 BSD |
 | damped_spring_characteristic.py | DampedSpringCharacteristic | damped-spring-characteristic_vi.mp4 (3:47) | 03_09 ODE |
 | projectile_eliminate_t.py | ProjectileEliminateT | projectile-eliminate-t_vi.mp4 (4:54) | 03_02 Calculus physics |
+| eigen_diagonalize.py | EigenDiagonalize | eigen-diagonalize_vi.mp4 (4:04) | 03_03 Linear algebra AI |

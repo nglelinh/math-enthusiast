@@ -229,6 +229,14 @@ Giá trị riêng và vectơ riêng xuất hiện ngay lập tức mỗi khi m�
 
 Bạn không cần thuộc hết lý thuyết phổ mới viết được mã PyTorch. Nhưng khi quá trình huấn luyện bỗng dưng ra `NaN`, khi biểu diễn bị sụp đổ về một điểm (representation collapse), hay khi mạng đồ thị làm mờ hết khác biệt giữa các nút (oversmoothing), trực giác về phổ chính là ống nghe của bác sĩ để chẩn đoán đúng bệnh.
 
+### Video ngắn: Vectơ riêng và chéo hoá: $$A = PDP^{-1}$$
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/eigen-diagonalize_vi.mp4"></video>
+</div>
+
+Video dài khoảng 4 phút 4 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: ma trận $$A$$ có hai hàng $$(2,1)$$ và $$(1,2)$$ biến đường tròn đơn vị thành elip, chỉ hai hướng không bị xoay; $$Av=\lambda v \Rightarrow (A-\lambda I)v=0 \Rightarrow \det(A-\lambda I)=0$$ (với $$\lambda=3$$, $$A-3I$$ ép mặt phẳng thành một đường); $$(2-\lambda)^2-1=(1-\lambda)(3-\lambda)$$ cho $$\lambda=3,1$$ và $$v_1=(1,1)$$, $$v_2=(-1,1)$$; ghép thành $$AP=PD$$ rồi $$A=PDP^{-1}$$; đọc hình học từ phải sang trái: xoay $$-45^\circ$$, giãn $$\times 3$$, xoay lại; $$A^2=PD(P^{-1}P)DP^{-1}=PD^2P^{-1}$$ và $$A^n=PD^nP^{-1}$$; phương pháp luỹ thừa kéo mọi vectơ về hướng $$v_1$$; Fibonacci: $$\lambda^2-\lambda-1=0$$ cho công thức Binet $$F_n=(\varphi^n-\psi^n)/\sqrt5$$; mạng hồi quy: bán kính phổ $$\rho>1$$ thì bùng nổ, $$\rho<1$$ thì tắt dần. Câu đố cuối: giá trị riêng của ma trận có hai hàng $$(4,1)$$ và $$(2,3)$$?
+
 ---
 
 ## 8. Những gì đại số tuyến tính không giải quyết hết
