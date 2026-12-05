@@ -66,13 +66,13 @@ Khi $$AB\neq BA$$, không còn một không gian điểm cổ điển nào có �
 
 C*-đại số mới chỉ cho ta *tô pô* (dáng mềm dẻo). Muốn có *hình học metric* (khoảng cách, độ cong), Alain Connes đặt ra một câu hỏi thiên tài: trên một đa tạp Riemann cổ điển $$M$$, làm thế nào đo khoảng cách giữa hai điểm $$p, q$$ mà **không dùng đường cong nối từ $$p$$ đến $$q$$** (vì không gian không giao hoán làm gì có đường cong đi qua các điểm!)?
 
-Câu trả lời nằm ở **công thức khoảng cách Connes**: thay vì lấy cực tiểu độ dài mọi đường đi từ $$p$$ đến $$q$$, hãy lấy cực đại độ chênh lệch $$|f(p) - f(q)|$$ trên mọi hàm trơn $$f$$ có độ dốc (gradient) không vượt quá 1:
+Câu trả lời nằm ở **công thức khoảng cách Connes**: thay vì lấy cực tiểu độ dài mọi đường đi từ $$p$$ đến $$q$$, hãy lấy cực đại độ chênh lệch $$\vert f(p) - f(q)\vert $$ trên mọi hàm trơn $$f$$ có độ dốc (gradient) không vượt quá 1:
 
 $$
 d(p, q) = \sup\bigl\{ |f(p) - f(q)| : \|\nabla f\|_\infty \le 1 \bigr\}.
 $$
 
-Trên đường thẳng $$\mathbb{R}$$, nếu $$|f'(x)| \le 1$$ ở mọi nơi, theo định lý giá trị trung bình $$|f(p) - f(q)| \le |p - q|$$, và dấu bằng đạt được với $$f(x) = x$$. Điều kỳ diệu là trên đa tạp spin, chuẩn cực đại của gradient $$\|\nabla f\|_\infty$$ lại bằng đúng chuẩn toán tử của giao hoán tử $$\|[D, f]\|$$ với $$D$$ là **toán tử Dirac**! Công thức $$d(\omega_1, \omega_2) = \sup \{ |\omega_1(a) - \omega_2(a)| : \|[D, a]\| \le 1 \}$$ hoàn toàn không cần đến đường cong — nó hoạt động ngon lành cả trên không gian rời rạc lẫn đại số không giao hoán!
+Trên đường thẳng $$\mathbb{R}$$, nếu $$\vert f'(x)\vert  \le 1$$ ở mọi nơi, theo định lý giá trị trung bình $$\vert f(p) - f(q)\vert  \le \vert p - q\vert $$, và dấu bằng đạt được với $$f(x) = x$$. Điều kỳ diệu là trên đa tạp spin, chuẩn cực đại của gradient $$\|\nabla f\|_\infty$$ lại bằng đúng chuẩn toán tử của giao hoán tử $$\|[D, f]\|$$ với $$D$$ là **toán tử Dirac**! Công thức $$d(\omega_1, \omega_2) = \sup \{ \vert \omega_1(a) - \omega_2(a)\vert  : \|[D, a]\| \le 1 \}$$ hoàn toàn không cần đến đường cong — nó hoạt động ngon lành cả trên không gian rời rạc lẫn đại số không giao hoán!
 
 Từ đó ra đời khái niệm trung tâm của NCG — một **bộ ba phổ (spectral triple)** $$(A, \mathcal{H}, D)$$, gồm:
 
@@ -91,11 +91,11 @@ Xét một không gian rời rạc chỉ gồm đúng **2 điểm** $$X = \{p_1,
    $$
    [D, a(f)] = \begin{pmatrix} 0 & m \\ m & 0 \end{pmatrix}\begin{pmatrix} f_1 & 0 \\ 0 & f_2 \end{pmatrix} - \begin{pmatrix} f_1 & 0 \\ 0 & f_2 \end{pmatrix}\begin{pmatrix} 0 & m \\ m & 0 \end{pmatrix} = \begin{pmatrix} 0 & m(f_2 - f_1) \\ m(f_1 - f_2) & 0 \end{pmatrix}.
    $$
-3. **Tính chuẩn toán tử $$\|[D, a(f)]\|$$:** Với mọi vectơ đơn vị $$(u, v)^T$$, ta có $$\|[D, a(f)](u,v)^T\|^2 = m^2|f_1 - f_2|^2(|v|^2 + |u|^2) = m^2|f_1 - f_2|^2$$, nên chuẩn toán tử bằng đúng
+3. **Tính chuẩn toán tử $$\|[D, a(f)]\|$$:** Với mọi vectơ đơn vị $$(u, v)^T$$, ta có $$\|[D, a(f)](u,v)^T\|^2 = m^2\vert f_1 - f_2\vert ^2(\vert v\vert ^2 + \vert u\vert ^2) = m^2\vert f_1 - f_2\vert ^2$$, nên chuẩn toán tử bằng đúng
    $$
    \|[D, a(f)]\| = m\,|f_1 - f_2|.
    $$
-4. **Rút ra khoảng cách Connes:** Điều kiện $$\|[D, a(f)]\| \le 1$$ tương đương $$|f_1 - f_2| \le \frac{1}{m}$$. Do đó:
+4. **Rút ra khoảng cách Connes:** Điều kiện $$\|[D, a(f)]\| \le 1$$ tương đương $$\vert f_1 - f_2\vert  \le \frac{1}{m}$$. Do đó:
    $$
    d(p_1, p_2) = \sup\bigl\{ |f_1 - f_2| : \|[D, a(f)]\| \le 1 \bigr\} = \frac{1}{m}!
    $$

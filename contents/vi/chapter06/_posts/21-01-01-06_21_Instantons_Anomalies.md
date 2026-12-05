@@ -53,7 +53,7 @@ $$
 k = \frac{1}{8\pi^2}\int \operatorname{tr}(F\wedge F)
 $$
 
-(tùy cách chuẩn hóa). Một bất đẳng thức sơ cấp kiểu hằng đẳng thức bình phương (chặn Bogomol'nyi) cho thấy tác dụng Yang–Mills luôn thỏa mãn $$S_E[A] \ge \frac{8\pi^2}{g^2}|k|$$, và dấu bằng xảy ra đúng khi độ cong thỏa điều kiện tự đối ngẫu (hoặc phản tự đối ngẫu) $$F = \pm \star F$$. Những liên thông đạt đúng chặn dưới tô pô của tác dụng ấy được gọi là **instanton** (tên gọi do Gerard 't Hooft đặt vì chúng định xứ cả trong không gian lẫn trong thời gian Euclid — xuất hiện như một "khoảnh khắc" chuyển pha ngắn ngủi).
+(tùy cách chuẩn hóa). Một bất đẳng thức sơ cấp kiểu hằng đẳng thức bình phương (chặn Bogomol'nyi) cho thấy tác dụng Yang–Mills luôn thỏa mãn $$S_E[A] \ge \frac{8\pi^2}{g^2}\vert k\vert $$, và dấu bằng xảy ra đúng khi độ cong thỏa điều kiện tự đối ngẫu (hoặc phản tự đối ngẫu) $$F = \pm \star F$$. Những liên thông đạt đúng chặn dưới tô pô của tác dụng ấy được gọi là **instanton** (tên gọi do Gerard 't Hooft đặt vì chúng định xứ cả trong không gian lẫn trong thời gian Euclid — xuất hiện như một "khoảnh khắc" chuyển pha ngắn ngủi).
 
 ### Giải thích: tự tay tìm một instanton 1 chiều và một chỉ số khác 0
 
@@ -87,7 +87,7 @@ $$
 
 Lý thuyết nhiễu loạn khai triển quanh một chân không duy nhất theo chuỗi lũy thừa của hằng số tương tác $$g$$. Hãy hình dung bạn đang đứng trong một thung lũng của dãy núi và chỉ đo độ cong mặt đất ngay dưới chân mình bằng khai triển Taylor: dù bạn tính đạo hàm tới bậc thứ một trăm, bạn vẫn không thể biết bên kia dãy núi còn có một thung lũng giống hệt và một đường hầm nối sang đó! Việc chuyển giữa các lớp tô pô và nhiều hiệu ứng toàn cục khác là **phi nhiễu loạn**: chúng nằm trong các thừa số dạng $$e^{-c/g^2}$$, nhỏ hơn bất kỳ lũy thừa dương nào $$g^n$$ khi $$g \to 0^+$$.
 
-**Cơ chế chính.** Tô pô chia không gian các cấu hình trường thành các thành phần liên thông rời nhau (các lớp đánh số bởi $$k \in \mathbb{Z}$$). Biên độ lượng tử là tổng trên tất cả các lớp này, với những trọng số dạng $$e^{ik\theta} e^{-8\pi^2|k|/g^2}$$ mà chuỗi lũy thừa quanh một điểm không bao giờ nhìn thấy được.
+**Cơ chế chính.** Tô pô chia không gian các cấu hình trường thành các thành phần liên thông rời nhau (các lớp đánh số bởi $$k \in \mathbb{Z}$$). Biên độ lượng tử là tổng trên tất cả các lớp này, với những trọng số dạng $$e^{ik\theta} e^{-8\pi^2\vert k\vert /g^2}$$ mà chuỗi lũy thừa quanh một điểm không bao giờ nhìn thấy được.
 
 ---
 

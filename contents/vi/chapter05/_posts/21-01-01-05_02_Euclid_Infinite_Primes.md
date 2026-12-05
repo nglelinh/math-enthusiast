@@ -9,7 +9,7 @@ categories:
 - chapter05
 ---
 
-Hãy hình dung một người tự tin đặt lên bàn hai cuốn danh bạ khổng lồ. Cuốn thứ nhất, họ tuyên bố, liệt kê **tất cả các số nguyên tố** trong vũ trụ — không thiếu một số nào. Cuốn thứ hai, dày vô tận với các trang đánh số $$1, 2, 3, \ldots$$, liệt kê **tất cả các số thực** nằm giữa $$0$$ và $$1$.
+Hãy hình dung một người tự tin đặt lên bàn hai cuốn danh bạ khổng lồ. Cuốn thứ nhất, họ tuyên bố, liệt kê **tất cả các số nguyên tố** trong vũ trụ — không thiếu một số nào. Cuốn thứ hai, dày vô tận với các trang đánh số $$1, 2, 3, \ldots$$, liệt kê **tất cả các số thực** nằm giữa $$0$$ và $$1$$.
 
 Bạn không cần tranh cãi dài dòng, cũng không cần lật hết từng trang để kiểm tra. Với mỗi cuốn danh bạ, toán học trao cho bạn đúng một "chiêu thoát ra" gọn gàng đến lạnh người: dùng chính cuốn danh bạ đó để chế tạo ra một đối tượng **chắc chắn không có mặt trong sách**.
 

@@ -73,11 +73,11 @@ To see FUP work with concrete numbers, take the 2nd-generation discrete Cantor s
    $$
    \hat{v}(k) = \frac{1}{6}\bigl(1 + e^{-4\pi i k/3}\bigr)\bigl(1 + e^{-4\pi i k/9}\bigr).
    $$
-3. **Evaluate the energy $$|\hat{v}(k)|^2$$ remaining on $$X = \{0, 2, 6, 8\}$$:**
-   - At $$k = 0$$: $$\hat{v}(0) = \frac{1}{6}(2)(2) = \frac{2}{3} \implies |\hat{v}(0)|^2 = \frac{4}{9} \approx 0.4444$$.
-   - At $$k = 6$$: $$|1 + e^{-8\pi i}| = 2$$ and $$|1 + e^{-8\pi i/3}| = |1 + e^{-2\pi i/3}| = 1 \implies |\hat{v}(6)|^2 = \bigl(\frac{2}{6}\bigr)^2 = \frac{1}{9} \approx 0.1111$$.
-   - At $$k = 2$$: $$|1 + e^{-8\pi i/3}| = 1$$ and $$|1 + e^{-8\pi i/9}| = 2\cos(80^\circ) \approx 0.3473 \implies |\hat{v}(2)|^2 = \frac{1}{9}\cos^2(80^\circ) \approx 0.0034$$.
-   - At $$k = 8$$: $$|1 + e^{-32\pi i/3}| = 1$$ and $$|1 + e^{-32\pi i/9}| = 2\cos(40^\circ) \approx 1.5321 \implies |\hat{v}(8)|^2 = \frac{1}{9}\cos^2(40^\circ) \approx 0.0652$$.
+3. **Evaluate the energy $$\vert \hat{v}(k)\vert ^2$$ remaining on $$X = \{0, 2, 6, 8\}$$:**
+   - At $$k = 0$$: $$\hat{v}(0) = \frac{1}{6}(2)(2) = \frac{2}{3} \implies \vert \hat{v}(0)\vert ^2 = \frac{4}{9} \approx 0.4444$$.
+   - At $$k = 6$$: $$\vert 1 + e^{-8\pi i}\vert  = 2$$ and $$\vert 1 + e^{-8\pi i/3}\vert  = \vert 1 + e^{-2\pi i/3}\vert  = 1 \implies \vert \hat{v}(6)\vert ^2 = \bigl(\frac{2}{6}\bigr)^2 = \frac{1}{9} \approx 0.1111$$.
+   - At $$k = 2$$: $$\vert 1 + e^{-8\pi i/3}\vert  = 1$$ and $$\vert 1 + e^{-8\pi i/9}\vert  = 2\cos(80^\circ) \approx 0.3473 \implies \vert \hat{v}(2)\vert ^2 = \frac{1}{9}\cos^2(80^\circ) \approx 0.0034$$.
+   - At $$k = 8$$: $$\vert 1 + e^{-32\pi i/3}\vert  = 1$$ and $$\vert 1 + e^{-32\pi i/9}\vert  = 2\cos(40^\circ) \approx 1.5321 \implies \vert \hat{v}(8)\vert ^2 = \frac{1}{9}\cos^2(40^\circ) \approx 0.0652$$.
 4. **Sum the surviving energy on $$X$$:**
    $$
    \sum_{k \in X} |\hat{v}(k)|^2 \approx 0.4444 + 0.1111 + 0.0034 + 0.0652 = 0.6241 < 1!

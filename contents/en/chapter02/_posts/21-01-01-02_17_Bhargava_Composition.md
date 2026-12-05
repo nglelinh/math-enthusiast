@@ -60,7 +60,7 @@ $$
 where $$r_E \ge 0$$ is the **rank**: $$r_E = 0$$ means only finitely many rational points; $$r_E \ge 1$$ means infinitely many!
 
 **What does it study?**
-- **Selmer groups $$\mathrm{Sel}_n(E)$$:** Directly computing $$r_E$$ is famously hard, so number theorists wrap $$E(\mathbb{Q})/nE(\mathbb{Q})$$ inside a finite, computable "shadow group" called the **$$n$$-Selmer group**—whose elements turn out to be parametrized by integer polynomials (binary quartics for $$n=2$, ternary cubics for $$n=3$, etc.)!
+- **Selmer groups $$\mathrm{Sel}_n(E)$$:** Directly computing $$r_E$$ is famously hard, so number theorists wrap $$E(\mathbb{Q})/nE(\mathbb{Q})$$ inside a finite, computable "shadow group" called the **$$n$$-Selmer group**—whose elements turn out to be parametrized by integer polynomials (binary quartics for $$n=2$$, ternary cubics for $$n=3$$, etc.)!
 
 ---
 

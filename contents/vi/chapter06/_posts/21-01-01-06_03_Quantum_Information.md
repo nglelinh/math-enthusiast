@@ -77,7 +77,7 @@ Hai nhánh dẫn tới $$\lvert 1\rangle$$ mang dấu trái ngược nhau ($$+1/
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/chsh-bell-game_vi.mp4"></video>
 </div>
 
-Mọi chiến lược cổ điển cố định đều cho $$|S| = 2$$, nên không hỗn hợp nào vượt 2. Với một cặp vướng víu đo ở 0°, 90°, 45° và −45°, lý thuyết lượng tử dự đoán $$S = 2\sqrt{2} \approx 2.83$$, và các thí nghiệm Bell quan sát thấy vi phạm giới hạn 2.
+Mọi chiến lược cổ điển cố định đều cho $$\vert S\vert  = 2$$, nên không hỗn hợp nào vượt 2. Với một cặp vướng víu đo ở 0°, 90°, 45° và −45°, lý thuyết lượng tử dự đoán $$S = 2\sqrt{2} \approx 2.83$$, và các thí nghiệm Bell quan sát thấy vi phạm giới hạn 2.
 
 
 ### Tự tay thử: Chơi với các góc CHSH
@@ -101,48 +101,26 @@ là ví dụ chuẩn. Thử kiểm tra nhanh bằng đại số: nếu $$\lvert\
 
 ### Giải thích: tự tay dựng trạng thái Bell và vượt ngưỡng cổ điển CHSH
 
-Để thấy "vướng víu lượng tử" không phải là câu chuyện siêu hình mà là phép nhân ma trận $$4	imes 4$$ rất cụ thể, hãy tự tay biến hai qubit độc lập $$\lvert 00
-angle$$ thành trạng thái vướng víu Bell $$\lvert \Phi^+
-angle$$, rồi kiểm tra tại sao nó phá vỡ giới hạn $$2$$ của mọi chiến lược cổ điển.
+Để thấy "vướng víu lượng tử" không phải là câu chuyện siêu hình mà là phép nhân ma trận $$4\times 4$$ rất cụ thể, hãy tự tay biến hai qubit độc lập $$\lvert 00\rangle$$ thành trạng thái vướng víu Bell $$\lvert \Phi^+\rangle$$, rồi kiểm tra tại sao nó phá vỡ giới hạn $$2$$ của mọi chiến lược cổ điển.
 
-1. **Dựng mạch Bell bằng ma trận:** Trong cơ sở $$\{\lvert 00
-angle, \lvert 01
-angle, \lvert 10
-angle, \lvert 11
-angle\}$$, trạng thái đầu là $$\lvert 00
-angle = (1, 0, 0, 0)^	op$$.
-   - **Bước 1 — Cổng Hadamard lên qubit thứ nhất ($$H \otimes I$$):** biến $$\lvert 0
-angle \mapsto rac{\lvert 0
-angle + \lvert 1
-angle}{\sqrt{2}}$$ và giữ nguyên qubit thứ hai:
-     $$\lvert \psi_1
-angle = rac{1}{\sqrt{2}}(\lvert 00
-angle + \lvert 10
-angle) = rac{1}{\sqrt{2}}(1, 0, 1, 0)^	op.$$
+1. **Dựng mạch Bell bằng ma trận:** Trong cơ sở $$\{\lvert 00\rangle, \lvert 01\rangle, \lvert 10\rangle, \lvert 11\rangle\}$$, trạng thái đầu là $$\lvert 00\rangle = (1, 0, 0, 0)^\top$$.
+   - **Bước 1 — Cổng Hadamard lên qubit thứ nhất ($$H \otimes I$$):** biến $$\lvert 0\rangle \mapsto \frac{\lvert 0\rangle + \lvert 1\rangle}{\sqrt{2}}$$ và giữ nguyên qubit thứ hai:
+     $$\lvert \psi_1\rangle = \frac{1}{\sqrt{2}}(\lvert 00\rangle + \lvert 10\rangle) = \frac{1}{\sqrt{2}}(1, 0, 1, 0)^\top.$$
      Lúc này hai qubit vẫn hoàn toàn tách rời (chưa vướng víu).
-   - **Bước 2 — Cổng CNOT (lật qubit 2 nếu qubit 1 bằng 1):** tác động lên $$\lvert 10
-angle \mapsto \lvert 11
-angle$$ và giữ nguyên $$\lvert 00
-angle$$:
-     $$\mathrm{CNOT}\,\lvert \psi_1
-angle = egin{pmatrix}1&0&0&0\0&1&0&0\0&0&0&1\0&0&1&0\end{pmatrix}rac{1}{\sqrt{2}}egin{pmatrix}1\0\1\0\end{pmatrix} = rac{1}{\sqrt{2}}egin{pmatrix}1\0\0\1\end{pmatrix} = rac{\lvert 00
-angle + \lvert 11
-angle}{\sqrt{2}} = \lvert \Phi^+
-angle.$$
+   - **Bước 2 — Cổng CNOT (lật qubit 2 nếu qubit 1 bằng 1):** tác động lên $$\lvert 10\rangle \mapsto \lvert 11\rangle$$ và giữ nguyên $$\lvert 00\rangle$$:
+     $$\mathrm{CNOT}\,\lvert \psi_1\rangle = \begin{pmatrix}1&0&0&0\0&1&0&0\0&0&0&1\0&0&1&0\end{pmatrix}\frac{1}{\sqrt{2}}\begin{pmatrix}1\0\1\0\end{pmatrix} = \frac{1}{\sqrt{2}}\begin{pmatrix}1\0\0\1\end{pmatrix} = \frac{\lvert 00\rangle + \lvert 11\rangle}{\sqrt{2}} = \lvert \Phi^+\rangle.$$
 
 2. **Kiểm tra bằng tay giới hạn CHSH $$2\sqrt{2} > 2$$:**
    - **Chiến lược cổ điển:** Alice chọn hai số định sẵn $$a_0, a_1 \in \{-1, +1\}$$ và Bob chọn $$b_0, b_1 \in \{-1, +1\}$$. Xét tổ hợp
      $$S = a_0 b_0 + a_0 b_1 + a_1 b_0 - a_1 b_1 = a_0(b_0 + b_1) + a_1(b_0 - b_1).$$
-     Vì $$b_0, b_1 \in \{\pm 1\}$$, một trong hai ngoặc $$(b_0 + b_1)$$ hoặc $$(b_0 - b_1)$$ bắt buộc bằng $$0$$, ngoặc còn lại bằng $$\pm 2$$. Do đó mọi chiến lược cổ điển (kể cả trộn ngẫu nhiên) luôn thỏa $$\lvert S 
-vert \le 2$$.
-   - **Chiến lược lượng tử trên cặp $$\lvert \Phi^+
-angle$$:** Nếu Alice đo theo góc $$lpha$$ và Bob đo theo góc $$eta$$ (quy ước góc spin trên mặt phẳng Bloch), kỳ vọng tích hai kết quả đo bằng $$E(lpha, eta) = \cos(lpha - eta)$$. Chọn đúng bốn góc trong video trên: $$lpha_0 = 0^\circ,\ lpha_1 = 90^\circ,\ eta_0 = 45^\circ,\ eta_1 = -45^\circ$$:
-     - $$E(0^\circ, 45^\circ) = \cos(-45^\circ) = rac{\sqrt{2}}{2}$$,
-     - $$E(0^\circ, -45^\circ) = \cos(45^\circ) = rac{\sqrt{2}}{2}$$,
-     - $$E(90^\circ, 45^\circ) = \cos(45^\circ) = rac{\sqrt{2}}{2}$$,
-     - $$E(90^\circ, -45^\circ) = \cos(135^\circ) = -rac{\sqrt{2}}{2}$$.
+     Vì $$b_0, b_1 \in \{\pm 1\}$$, một trong hai ngoặc $$(b_0 + b_1)$$ hoặc $$(b_0 - b_1)$$ bắt buộc bằng $$0$$, ngoặc còn lại bằng $$\pm 2$$. Do đó mọi chiến lược cổ điển (kể cả trộn ngẫu nhiên) luôn thỏa $$\lvert S \rvert \le 2$$.
+   - **Chiến lược lượng tử trên cặp $$\lvert \Phi^+\rangle$$:** Nếu Alice đo theo góc $$\alpha$$ và Bob đo theo góc $$\beta$$ (quy ước góc spin trên mặt phẳng Bloch), kỳ vọng tích hai kết quả đo bằng $$E(\alpha, \beta) = \cos(\alpha - \beta)$$. Chọn đúng bốn góc trong video trên: $$\alpha_0 = 0^\circ,\ \alpha_1 = 90^\circ,\ \beta_0 = 45^\circ,\ \beta_1 = -45^\circ$$:
+     - $$E(0^\circ, 45^\circ) = \cos(-45^\circ) = \frac{\sqrt{2}}{2}$$,
+     - $$E(0^\circ, -45^\circ) = \cos(45^\circ) = \frac{\sqrt{2}}{2}$$,
+     - $$E(90^\circ, 45^\circ) = \cos(45^\circ) = \frac{\sqrt{2}}{2}$$,
+     - $$E(90^\circ, -45^\circ) = \cos(135^\circ) = -\frac{\sqrt{2}}{2}$$.
      Cộng lại theo công thức CHSH:
-     $$S = rac{\sqrt{2}}{2} + rac{\sqrt{2}}{2} + rac{\sqrt{2}}{2} - \Bigl(-rac{\sqrt{2}}{2}\Bigr) = 2\sqrt{2} pprox 2.828 > 2.$$
+     $$S = \frac{\sqrt{2}}{2} + \frac{\sqrt{2}}{2} + \frac{\sqrt{2}}{2} - \Bigl(-\frac{\sqrt{2}}{2}\Bigr) = 2\sqrt{2} \approx 2.828 > 2.$$
 
 Chỉ bằng bốn dòng lượng giác cấp ba, bạn đã tự tay chứng minh điều làm Einstein trăn trở suốt đời: tương quan lượng tử vượt hẳn mọi mô hình biến ẩn cục bộ cổ điển.
 
@@ -246,12 +224,12 @@ Phần này dùng cho buổi seminar; hãy đối chiếu với nguồn gốc v�
 
 ### Phát biểu cốt lõi
 
-Trạng thái qubit $$|\psi\rangle=\alpha|0\rangle+\beta|1\rangle$$ trong $$\mathbb{C}^2$$; hệ nhiều phần dùng tích tensor. Tiến hóa unitary và các phép chiếu đo. Định lý không nhân bản là một định lý; tính phi địa phương Bell đã được xác nhận bằng thực nghiệm.
+Trạng thái qubit $$\vert \psi\rangle=\alpha\vert 0\rangle+\beta\vert 1\rangle$$ trong $$\mathbb{C}^2$$; hệ nhiều phần dùng tích tensor. Tiến hóa unitary và các phép chiếu đo. Định lý không nhân bản là một định lý; tính phi địa phương Bell đã được xác nhận bằng thực nghiệm.
 
 ### Định nghĩa cần nhớ
 
 - **Qubit.** Vector đơn vị trong $$\mathbb{C}^2$$ sai khác một pha toàn cục; trạng thái hỗn hợp dùng ma trận mật độ.
-- **Vướng víu.** Trạng thái nhiều phần không phải trạng thái tích; không thể viết thành $$|\psi\rangle\otimes|\phi\rangle$$.
+- **Vướng víu.** Trạng thái nhiều phần không phải trạng thái tích; không thể viết thành $$\vert \psi\rangle\otimes\vert \phi\rangle$$.
 
 ### Cần phân biệt rõ
 

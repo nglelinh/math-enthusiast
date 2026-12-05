@@ -64,7 +64,7 @@ $$
 
 Hai ví dụ nền tảng luôn đáng nhớ:
 1. **Không giao hoán:** $$B(\mathcal{H})$$ — đại số tất cả toán tử tuyến tính bị chặn trên một không gian Hilbert $$\mathcal{H}$$ (ví dụ hữu hạn chiều chính là $$M_n(\mathbb{C})$$).
-2. **Giao hoán:** $$C_0(X)$$ — đại số các hàm liên tục triệt tiêu ở vô cực trên một không gian Hausdorff compact địa phương $$X$$, với chuẩn cực đại $$\|f\| = \sup_{x\in X}|f(x)|$$ và phép đối hợp là liên hợp phức $$f^*(x) = \overline{f(x)}$$. **Định lý Gelfand–Naimark** khẳng định *mọi* C*-đại số giao hoán đều có dạng này!
+2. **Giao hoán:** $$C_0(X)$$ — đại số các hàm liên tục triệt tiêu ở vô cực trên một không gian Hausdorff compact địa phương $$X$$, với chuẩn cực đại $$\|f\| = \sup_{x\in X}\vert f(x)\vert $$ và phép đối hợp là liên hợp phức $$f^*(x) = \overline{f(x)}$$. **Định lý Gelfand–Naimark** khẳng định *mọi* C*-đại số giao hoán đều có dạng này!
 
 **Cầu nối sang hình học.** Hình học không giao hoán bắt đầu khi ta coi một C*-đại số không giao hoán như "đại số hàm trên một không gian lượng tử" (xem [bài tổng quan về NCG]({{ site.baseurl }}/contents/vi/chapter06/06_25_Noncommutative_Geometry_Map/)).
 
@@ -95,13 +95,13 @@ $$
 
 Phép dựng GNS nghe rất trừu tượng, nhưng trên đại số ma trận $$2\times 2$$ là $$\mathcal{A} = M_2(\mathbb{C})$$, bạn có thể làm từng bước bằng tay trong 4 dòng:
 
-1. **Chọn một trạng thái thuần $$\omega_1$$:** Với ma trận $$A = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$$, đặt $$\omega_1(A) = a$$ (lấy phần tử góc trên trái). Dễ kiểm tra $$\omega_1(I) = 1$$ và $$\omega_1(A^*A) = |a|^2 + |c|^2 \ge 0$$.
-2. **Định nghĩa nửa tích vô hướng và tìm phần tử "có độ dài 0":** Đặt $$\langle A, B\rangle_{\omega_1} = \omega_1(A^*B) = \overline{a_1}a_2 + \overline{c_1}c_2$$ — thực chất chính là tích vô hướng của **cột thứ nhất** của $$A$$ và $$B$$! Các ma trận có "độ dài 0" (tập hạt nhân $$\mathcal{N}_{\omega_1}$$) là những ma trận có $$|a|^2 + |c|^2 = 0$$, tức mọi ma trận dạng $$\begin{pmatrix} 0 & b \\ 0 & d \end{pmatrix}$$ (cột 1 bằng 0).
+1. **Chọn một trạng thái thuần $$\omega_1$$:** Với ma trận $$A = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$$, đặt $$\omega_1(A) = a$$ (lấy phần tử góc trên trái). Dễ kiểm tra $$\omega_1(I) = 1$$ và $$\omega_1(A^*A) = \vert a\vert ^2 + \vert c\vert ^2 \ge 0$$.
+2. **Định nghĩa nửa tích vô hướng và tìm phần tử "có độ dài 0":** Đặt $$\langle A, B\rangle_{\omega_1} = \omega_1(A^*B) = \overline{a_1}a_2 + \overline{c_1}c_2$$ — thực chất chính là tích vô hướng của **cột thứ nhất** của $$A$$ và $$B$$! Các ma trận có "độ dài 0" (tập hạt nhân $$\mathcal{N}_{\omega_1}$$) là những ma trận có $$\vert a\vert ^2 + \vert c\vert ^2 = 0$$, tức mọi ma trận dạng $$\begin{pmatrix} 0 & b \\ 0 & d \end{pmatrix}$$ (cột 1 bằng 0).
 3. **Lấy không gian thương $$\mathcal{H}_{\omega_1} = \mathcal{A}/\mathcal{N}_{\omega_1}$$:** Hai ma trận đồng dư nhau khi và chỉ khi có chung cột 1, nên $$\mathcal{H}_{\omega_1} \cong \mathbb{C}^2$$ với vectơ cyclic $$\Omega = [I] = \begin{pmatrix} 1 \\ 0 \end{pmatrix}$$! Phép nhân trái $$\pi_{\omega_1}(A)[B] = [AB]$$ chính là nhân ma trận $$A$$ vào cột 1, và ta kiểm tra ngay:
    $$
    \langle \Omega, \pi_{\omega_1}(A)\Omega \rangle = \begin{pmatrix} 1 & 0 \end{pmatrix}\begin{pmatrix} a & b \\ c & d \end{pmatrix}\begin{pmatrix} 1 \\ 0 \end{pmatrix} = a = \omega_1(A)!
    $$
-4. **Đổi sang trạng thái hỗn hợp $$\omega_{\mathrm{tr}}(A) = \frac{1}{2}\operatorname{tr}(A) = \frac{a+d}{2}$$:** Lúc này $$\omega_{\mathrm{tr}}(A^*A) = \frac{1}{2}(|a|^2+|b|^2+|c|^2+|d|^2) = 0 \iff A = 0$$! Hạt nhân rỗng, nên không gian Hilbert GNS thu được có tới **4 chiều** ($$\mathcal{H}_{\omega_{\mathrm{tr}}} \cong \mathbb{C}^4$$), hoàn toàn khác $$\mathbb{C}^2$$!
+4. **Đổi sang trạng thái hỗn hợp $$\omega_{\mathrm{tr}}(A) = \frac{1}{2}\operatorname{tr}(A) = \frac{a+d}{2}$$:** Lúc này $$\omega_{\mathrm{tr}}(A^*A) = \frac{1}{2}(\vert a\vert ^2+\vert b\vert ^2+\vert c\vert ^2+\vert d\vert ^2) = 0 \iff A = 0$$! Hạt nhân rỗng, nên không gian Hilbert GNS thu được có tới **4 chiều** ($$\mathcal{H}_{\omega_{\mathrm{tr}}} \cong \mathbb{C}^4$$), hoàn toàn khác $$\mathbb{C}^2$$!
 
 Điều kỳ diệu tương tự xảy ra ở vô hạn chiều: xét một chuỗi vô hạn các spin $$1/2$$ nằm dọc trục số nguyên $$\mathbb{Z}$$. Trạng thái $$\omega_\uparrow$$ (tất cả spin đều chỉ lên) và trạng thái $$\omega_\downarrow$$ (tất cả spin đều chỉ xuống) cùng xác định trên chung một C*-đại số các phép đo cục bộ. Nhưng khi dùng phép dựng GNS, hai không gian Hilbert $$\mathcal{H}_{\omega_\uparrow}$$ và $$\mathcal{H}_{\omega_\downarrow}$$ lại **không tương đương unita** — không có thao tác hữu hạn nào lật được cùng lúc vô hạn spin từ lên sang xuống! Trong ngôn ngữ vật lý, các biểu diễn không tương đương như vậy tách thế giới thành các **khu vực siêu chọn** (superselection sector), giải thích cả hiện tượng phá vỡ đối xứng tự phát lẫn sự bảo toàn tuyệt đối của điện tích.
 

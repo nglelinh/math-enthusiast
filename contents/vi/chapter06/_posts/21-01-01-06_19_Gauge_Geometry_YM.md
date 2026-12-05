@@ -107,7 +107,7 @@ $$
 S[A]\propto \int \operatorname{tr}(F\wedge\star F)
 $$
 
-là một phiếm hàm năng lượng cổ điển (tổng quát hóa trực tiếp của tích phân $$\int (|\mathbf{E}|^2 + |\mathbf{B}|^2)$$ trong điện từ học), có các điểm tới hạn là các liên thông Yang–Mills. Ở bốn chiều, các liên thông tự đối ngẫu (instanton) làm cực tiểu tác dụng trong từng lớp tô pô, ứng với các số Chern.
+là một phiếm hàm năng lượng cổ điển (tổng quát hóa trực tiếp của tích phân $$\int (\vert \mathbf{E}\vert ^2 + \vert \mathbf{B}\vert ^2)$$ trong điện từ học), có các điểm tới hạn là các liên thông Yang–Mills. Ở bốn chiều, các liên thông tự đối ngẫu (instanton) làm cực tiểu tác dụng trong từng lớp tô pô, ứng với các số Chern.
 
 ---
 

@@ -67,7 +67,7 @@ Measurement in the computational basis yields $$0$$ or $$1$$ with probabilities 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/chsh-bell-game_en.mp4"></video>
 </div>
 
-Any fixed classical strategy gives $$|S| = 2$$, so no mixture of strategies exceeds 2. For an entangled pair measured at 0°, 90°, 45° and −45°, quantum theory predicts $$S = 2\sqrt{2} \approx 2.83$$, and Bell experiments observe violations of the bound 2.
+Any fixed classical strategy gives $$\vert S\vert  = 2$$, so no mixture of strategies exceeds 2. For an entangled pair measured at 0°, 90°, 45° and −45°, quantum theory predicts $$S = 2\sqrt{2} \approx 2.83$$, and Bell experiments observe violations of the bound 2.
 
 
 ### Try it yourself: Play with the CHSH angles
@@ -210,12 +210,12 @@ Seminar-facing distillation (cross-checked against written sources; **no fabrica
 
 ### Core statement / slogan
 
-Qubit state $$|\psi\rangle=\alpha|0\rangle+\beta|1\rangle$$ in $$\mathbb{C}^2$$; multipartite systems use tensor products. Unitary evolution + measurement projectors. No-cloning is a theorem; Bell nonlocality is experimentally confirmed.
+Qubit state $$\vert \psi\rangle=\alpha\vert 0\rangle+\beta\vert 1\rangle$$ in $$\mathbb{C}^2$$; multipartite systems use tensor products. Unitary evolution + measurement projectors. No-cloning is a theorem; Bell nonlocality is experimentally confirmed.
 
 ### Definitions to freeze
 
 - **Qubit.** Unit vector in $$\mathbb{C}^2$$ up to global phase; density matrices for mixed states.
-- **Entanglement.** Non-product multipartite state; cannot write as $$|\psi\rangle\otimes|\phi\rangle$$.
+- **Entanglement.** Non-product multipartite state; cannot write as $$\vert \psi\rangle\otimes\vert \phi\rangle$$.
 
 ### Hygiene (from confusions log)
 
@@ -292,5 +292,5 @@ Full URL bibliography from video research: `research/video-research/quantum-info
 
 ## Video tham khảo
 
-- **xem trước** — [How Does a Quantum Computer Work?](https://www.youtube.com/watch?v=g_IaVepNDT4) — Veritasium, English. Watch first. “How Does a Quantum Computer Work?” orients the lesson’s aim: Represent a single qubit as a unit vector in \mathbb{C}^2 (up to phase) and a measurement in an orthonormal basis as a probabilistic collapse rule.
-- [How To Make a Quantum Bit](https://www.youtube.com/watch?v=zNzzGgr2mhk) — Veritasium, English. A second pass once the main claim is in view: Represent a single qubit as a unit vector in \mathbb{C}^2 (up to phase) and a measurement in an orthonormal basis as a probabilistic collapse rule.
+- **xem trước** — [How Does a Quantum Computer Work?](https://www.youtube.com/watch?v=g_IaVepNDT4) — Veritasium, English. Watch first. “How Does a Quantum Computer Work?” orients the lesson’s aim: Represent a single qubit as a unit vector in $$\mathbb{C}^2$$ (up to phase) and a measurement in an orthonormal basis as a probabilistic collapse rule.
+- [How To Make a Quantum Bit](https://www.youtube.com/watch?v=zNzzGgr2mhk) — Veritasium, English. A second pass once the main claim is in view: Represent a single qubit as a unit vector in $$\mathbb{C}^2$$ (up to phase) and a measurement in an orthonormal basis as a probabilistic collapse rule.

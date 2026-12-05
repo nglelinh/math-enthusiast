@@ -212,7 +212,7 @@ Concentration: Lipschitz functions on high-dimensional spheres/Gaussians are nea
 
 ### Definitions to freeze
 
-- **Concentration.** A r.v. $$X$$ concentrates if $$P(|X-\mathbb{E}X|>t)$$ decays rapidly in $$t$$.
+- **Concentration.** A r.v. $$X$$ concentrates if $$P(\vert X-\mathbb{E}X\vert >t)$$ decays rapidly in $$t$$.
 - **Intrinsic dimension.** Effective degrees of freedom of a data set, often $$\ll$$ ambient $$d$$.
 
 ### Hygiene (from confusions log)

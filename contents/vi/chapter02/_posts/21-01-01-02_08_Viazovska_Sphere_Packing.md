@@ -29,7 +29,7 @@ Sau bài học, bạn có thể:
 - Phân biệt định lý cho $$E_8$$ (Viazovska một mình) và định lý cho lưới Leech (công trình chung CKMRV).
 - Kể lại sơ lược cầu nối từ chồng đạn đại bác của Kepler đến mã sửa lỗi nhiều chiều mà không đánh đồng với nội dung lời trích dẫn giải Fields.
 
-**Kiến thức cần có.** Thể tích hình tròn/quả cầu, lưới trong $$\mathbb{R}^n$, và khái niệm biến đổi Fourier. Mọi phép tính chính đều được viết tường minh ngay bên dưới.
+**Kiến thức cần có.** Thể tích hình tròn/quả cầu, lưới trong $$\mathbb{R}^n$$, và khái niệm biến đổi Fourier. Mọi phép tính chính đều được viết tường minh ngay bên dưới.
 
 ---
 
@@ -39,7 +39,7 @@ Sau bài học, bạn có thể:
 Xếp các quả cầu đồng nhất bán kính $$r$$ không chồng lên nhau trong $$\mathbb{R}^n$$. Với một **lưới** $$\Lambda$$, mỗi ô cơ sở có thể tích $$\operatorname{Vol}(\mathbb{R}^n/\Lambda)$$ chứa đúng một quả cầu, nên mật độ là $$\delta = \frac{\operatorname{Vol}(B_r)}{\operatorname{Vol}(\mathbb{R}^n/\Lambda)}$$.
 
 - **Trong 2 chiều (đĩa tròn):**
-  - *Lưới ô vuông* $$\mathbb{Z}^2$$: khoảng cách ngắn nhất bằng $$1 \implies r = 1/2$$, diện tích ô vuông $$= 1$. Mật độ: $$\delta_{\text{vuông}} = \pi (1/2)^2 = \frac{\pi}{4} \approx \mathbf{78{,}54\%}$$.
+  - *Lưới ô vuông* $$\mathbb{Z}^2$$: khoảng cách ngắn nhất bằng $$1 \implies r = 1/2$$, diện tích ô vuông $$= 1$$. Mật độ: $$\delta_{\text{vuông}} = \pi (1/2)^2 = \frac{\pi}{4} \approx \mathbf{78{,}54\%}$$.
   - *Lưới lục giác (tổ ong)*: các tâm là đỉnh tam giác đều cạnh $$1 \implies r = 1/2$$, ô cơ sở là hình thoi diện tích $$\frac{\sqrt{3}}{2}$$. Mật độ: $$\delta_{\text{lục giác}} = \frac{\pi / 4}{\sqrt{3}/2} = \frac{\pi}{2\sqrt{3}} \approx \mathbf{90{,}69\%}$$ (tối ưu trong 2 chiều!).
 - **Trong 8 chiều — Tự tay đếm 240 hàng xóm và tính mật độ của lưới $$E_8$$:**
   Lưới $$E_8 \subset \mathbb{R}^8$$ được định nghĩa cực kỳ gọn: gồm mọi điểm $$(x_1, \dots, x_8) \in \mathbb{R}^8$$ có tọa độ **hoặc đều nguyên, hoặc đều bán nguyên** (dạng $$k + \frac{1}{2}$$), sao cho **tổng 8 tọa độ là số chẵn**!

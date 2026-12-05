@@ -38,7 +38,7 @@ Sau bài học, bạn có thể:
 
 - Phát biểu **bất đẳng thức bất định Fourier** (Pauli–Weyl) và biết hàm Gauss là hàm đạt cực tiểu.
 - Viết cận **Kennard** $$\sigma_x\sigma_p\ge\hbar/2$$ và nói rõ quy ước $$\hbar$$ đang dùng.
-- Phác họa cách suy ra hệ thức **Robertson** $$\sigma_A\sigma_B\ge\tfrac12\bigl|\langle[A,B]\rangle\bigr|$$ từ bất đẳng thức Cauchy–Schwarz (với các đại lượng quan sát đã trừ trung bình).
+- Phác họa cách suy ra hệ thức **Robertson** $$\sigma_A\sigma_B\ge\tfrac12\bigl\vert \langle[A,B]\rangle\bigr\vert $$ từ bất đẳng thức Cauchy–Schwarz (với các đại lượng quan sát đã trừ trung bình).
 - Phân biệt **hệ thức giao hoán chính tắc** với **dạng Weyl**, và biết phát biểu của định lý **Stone–von Neumann** về tính duy nhất (không cần tính toán đầy đủ).
 - Tránh ba nhầm lẫn: coi lập luận kính hiển vi "phép đo làm xáo trộn hạt" là định lý; coi hệ thức năng lượng–thời gian là cùng một hệ thức giao hoán; coi bất định là hỗn loạn hay entropy nhiệt.
 - Nêu một dạng **bất định entropy**, nối sang [thông tin lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_03_Quantum_Information/).
@@ -49,7 +49,7 @@ Sau bài học, bạn có thể:
 
 ## 1. Không chỉ là chuyện lượng tử
 
-Một sóng sin kéo dài vô hạn có tần số tuyệt đối chính xác nhưng hoàn toàn không định vị được trong thời gian. Một xung Dirac định vị thời gian hoàn hảo nhưng có phổ phẳng trải đều mọi tần số. Mọi tín hiệu thực tế nằm ở giữa: ép gói sóng hẹp lại ở miền này **buộc** nó phải phình rộng ra ở miền đối ngẫu — một tính chất co giãn trực tiếp của tích phân Fourier: nếu co hàm $$f(x)$$ thành $$f(ax)$$ (hẹp đi $$a$$ lần), thì biến đổi Fourier của nó giãn ra thành $$\frac{1}{|a|}\hat f(\xi/a)$$ (rộng ra đúng $$a$$ lần!).
+Một sóng sin kéo dài vô hạn có tần số tuyệt đối chính xác nhưng hoàn toàn không định vị được trong thời gian. Một xung Dirac định vị thời gian hoàn hảo nhưng có phổ phẳng trải đều mọi tần số. Mọi tín hiệu thực tế nằm ở giữa: ép gói sóng hẹp lại ở miền này **buộc** nó phải phình rộng ra ở miền đối ngẫu — một tính chất co giãn trực tiếp của tích phân Fourier: nếu co hàm $$f(x)$$ thành $$f(ax)$$ (hẹp đi $$a$$ lần), thì biến đổi Fourier của nó giãn ra thành $$\frac{1}{\vert a\vert }\hat f(\xi/a)$$ (rộng ra đúng $$a$$ lần!).
 
 ![Xung hẹp có phổ rộng; nốt dài có phổ sắc]({{ site.baseurl }}/img/chapter_img/uncertainty_time_freq_pairs.png)
 
@@ -67,7 +67,7 @@ $$
 \hat f(\xi)=\int_{-\infty}^{\infty} f(x)\,e^{-2\pi i x\xi}\,dx,
 $$
 
-với công thức ngược có cùng dạng (đổi dấu số mũ) trên các hàm Schwartz, rồi mở rộng sang $$L^2$$ bằng tính trù mật. Viết $$\|g\|_2^2=\int |g|^2$$. Bất đẳng thức **Heisenberg–Pauli–Weyl** nói rằng nếu $$f$$ đủ tốt để các moment tồn tại thì
+với công thức ngược có cùng dạng (đổi dấu số mũ) trên các hàm Schwartz, rồi mở rộng sang $$L^2$$ bằng tính trù mật. Viết $$\|g\|_2^2=\int \vert g\vert ^2$$. Bất đẳng thức **Heisenberg–Pauli–Weyl** nói rằng nếu $$f$$ đủ tốt để các moment tồn tại thì
 
 $$
 \Bigl(\int x^2|f(x)|^2\,dx\Bigr)^{1/2}
@@ -89,13 +89,13 @@ Nếu $$f$$ đã được căn tâm (trung bình của $$x$$ và của $$\xi$$ �
 
 ## 3. Vị trí, động lượng và cận Kennard
 
-Một hạt trên đường thẳng có hàm sóng chuẩn hóa $$\psi\in L^2(\mathbb{R})$$. Quy tắc Born coi $$|\psi(x)|^2$$ là mật độ xác suất của vị trí. Hàm sóng trong không gian động lượng là biến đổi Fourier, với tần số vật lý $$p/\hbar$$:
+Một hạt trên đường thẳng có hàm sóng chuẩn hóa $$\psi\in L^2(\mathbb{R})$$. Quy tắc Born coi $$\vert \psi(x)\vert ^2$$ là mật độ xác suất của vị trí. Hàm sóng trong không gian động lượng là biến đổi Fourier, với tần số vật lý $$p/\hbar$$:
 
 $$
 \phi(p)=\frac{1}{\sqrt{2\pi\hbar}}\int_{-\infty}^{\infty}\psi(x)\,e^{-ipx/\hbar}\,dx.
 $$
 
-Khi đó $$|\phi(p)|^2$$ là mật độ xác suất của động lượng. Vì $$\psi$$ và $$\phi$$ là một cặp Fourier, bất đẳng thức giải tích trở thành **dạng Kennard của nguyên lý Heisenberg** (Kennard 1927, Weyl trình bày gọn lại):
+Khi đó $$\vert \phi(p)\vert ^2$$ là mật độ xác suất của động lượng. Vì $$\psi$$ và $$\phi$$ là một cặp Fourier, bất đẳng thức giải tích trở thành **dạng Kennard của nguyên lý Heisenberg** (Kennard 1927, Weyl trình bày gọn lại):
 
 $$
 \sigma_x\,\sigma_p \ge \frac{\hbar}{2}.
@@ -129,7 +129,7 @@ Nếu $$[X,P]=i\hbar$$ thì vế phải bằng $$\hbar/2$$, và ta lấy lại c
 
 ![Bloch: trạng thái không thể nằm cả hai trục X và Z]({{ site.baseurl }}/img/chapter_img/uncertainty_robertson_pauli.png)
 
-*Hình. Ví dụ với một qubit. Các ma trận Pauli thỏa $$[X,Z]=-2iY$$, nên $$\sigma_X\sigma_Z\ge|\langle Y\rangle|$$. Trạng thái riêng của $$Z$$ có $$\sigma_Z=0$$ và độ trải theo $$X$$ lớn nhất.*
+*Hình. Ví dụ với một qubit. Các ma trận Pauli thỏa $$[X,Z]=-2iY$$, nên $$\sigma_X\sigma_Z\ge\vert \langle Y\rangle\vert $$. Trạng thái riêng của $$Z$$ có $$\sigma_Z=0$$ và độ trải theo $$X$$ lớn nhất.*
 
 ---
 
@@ -167,15 +167,15 @@ Có những phát biểu thay thế hữu ích, và chúng là các định lý 
 
 ## 7. Tính bổ sung theo entropy
 
-Phương sai có thể gây hiểu lầm. Hãy tưởng tượng một mật độ xác suất gồm hai mũi nhọn cực hẹp đặt ở $$x = -100$$ và $$x = +100$$: phương sai của nó khổng lồ ($$\sigma_x \approx 100$$), dù thực chất hạt gần như chắc chắn nằm trong hai chấm tí hon! **Entropy** đo độ bất định và kích thước miền tập trung trung thực hơn nhiều. Hirschman đưa ra phỏng đoán, Beckner và Białynicki-Birula–Mycielski chứng minh một bất đẳng thức entropy cho biến đổi Fourier: entropy vi phân của $$|\psi|^2$$ và của $$|\phi|^2$$ không thể cùng nhỏ.
+Phương sai có thể gây hiểu lầm. Hãy tưởng tượng một mật độ xác suất gồm hai mũi nhọn cực hẹp đặt ở $$x = -100$$ và $$x = +100$$: phương sai của nó khổng lồ ($$\sigma_x \approx 100$$), dù thực chất hạt gần như chắc chắn nằm trong hai chấm tí hon! **Entropy** đo độ bất định và kích thước miền tập trung trung thực hơn nhiều. Hirschman đưa ra phỏng đoán, Beckner và Białynicki-Birula–Mycielski chứng minh một bất đẳng thức entropy cho biến đổi Fourier: entropy vi phân của $$\vert \psi\vert ^2$$ và của $$\vert \phi\vert ^2$$ không thể cùng nhỏ.
 
-Trong trường hợp hữu hạn chiều, phát biểu gọn nhất là bất đẳng thức **Maassen–Uffink**. Nếu đo một trạng thái theo hai cơ sở trực chuẩn $$\{|a_i\rangle\}$$ và $$\{|b_j\rangle\}$$, và đặt $$c=\max_{i,j}|\langle a_i|b_j\rangle|$$, thì
+Trong trường hợp hữu hạn chiều, phát biểu gọn nhất là bất đẳng thức **Maassen–Uffink**. Nếu đo một trạng thái theo hai cơ sở trực chuẩn $$\{\vert a_i\rangle\}$$ và $$\{\vert b_j\rangle\}$$, và đặt $$c=\max_{i,j}\vert \langle a_i\vert b_j\rangle\vert $$, thì
 
 $$
 H(A)+H(B)\ge -2\log c,
 $$
 
-trong đó $$H$$ là entropy Shannon của phân bố kết quả đo. Với một qubit đo theo cơ sở tính toán $$\{|0\rangle, |1\rangle\}$$ và cơ sở Hadamard $$\{|+\rangle, |-\rangle\}$$, mọi tích vô hướng đều có độ lớn $$c=1/\sqrt{2}$$, nên $$H(A) + H(B) \ge 1\text{ bit}$$!
+trong đó $$H$$ là entropy Shannon của phân bố kết quả đo. Với một qubit đo theo cơ sở tính toán $$\{\vert 0\rangle, \vert 1\rangle\}$$ và cơ sở Hadamard $$\{\vert +\rangle, \vert -\rangle\}$$, mọi tích vô hướng đều có độ lớn $$c=1/\sqrt{2}$$, nên $$H(A) + H(B) \ge 1\text{ bit}$$!
 
 ### Giải thích: tự tay so sánh cận Robertson và cận entropy Maassen–Uffink trên một qubit
 
@@ -185,13 +185,13 @@ Hãy chọn một trạng thái qubit cụ thể: $$\psi = \begin{pmatrix} \sqrt
    - Với $$Z$$: $$\langle Z \rangle = \bigl(\frac{\sqrt{3}}{2}\bigr)^2 - \bigl(\frac{1}{2}\bigr)^2 = \frac{1}{2}$$; vì $$Z^2 = I$$ nên $$\sigma_Z = \sqrt{1 - (1/2)^2} = \frac{\sqrt{3}}{2} \approx 0.866$$.
    - Với $$X$$: $$\langle X \rangle = 2\cdot\frac{\sqrt{3}}{2}\cdot\frac{1}{2} = \frac{\sqrt{3}}{2}$$; vì $$X^2 = I$$ nên $$\sigma_X = \sqrt{1 - (\sqrt{3}/2)^2} = \frac{1}{2} = 0.5$$.
    - Tích $$\sigma_X\sigma_Z = \frac{\sqrt{3}}{4} \approx 0.433$$.
-2. **Kiểm tra vế phải của Robertson $$\frac{1}{2}|\langle [X,Z]\rangle| = |\langle Y\rangle|$$:** Vì $$\psi$$ có hai tọa độ thuần thực còn $$Y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}$$ là ma trận thuần ảo phản đối xứng, ta tính ngay $$\langle \psi|Y\psi\rangle = 0$$! Như vậy tại trạng thái này, bất đẳng thức Robertson chỉ nói một điều tầm thường là $$0.433 \ge 0$$ — **cận dưới bị sụp về 0**!
+2. **Kiểm tra vế phải của Robertson $$\frac{1}{2}\vert \langle [X,Z]\rangle\vert  = \vert \langle Y\rangle\vert $$:** Vì $$\psi$$ có hai tọa độ thuần thực còn $$Y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}$$ là ma trận thuần ảo phản đối xứng, ta tính ngay $$\langle \psi\vert Y\psi\rangle = 0$$! Như vậy tại trạng thái này, bất đẳng thức Robertson chỉ nói một điều tầm thường là $$0.433 \ge 0$$ — **cận dưới bị sụp về 0**!
 3. **Bây giờ tính entropy Shannon (cơ số 2) cho cùng trạng thái đó:**
    - Phép đo $$Z$$ cho hai kết quả với xác suất $$(3/4,\ 1/4)$$:
      $$
      H(Z) = -\frac{3}{4}\log_2\frac{3}{4} - \frac{1}{4}\log_2\frac{1}{4} \approx 0.811\text{ bit}.
      $$
-   - Phép đo $$X$$ (chiếu lên $$|\pm\rangle = \frac{1}{\sqrt{2}}(1, \pm 1)^T$$) cho hai xác suất $$\frac{1 \pm \sqrt{3}/2}{2} \approx (0.933,\ 0.067)$$:
+   - Phép đo $$X$$ (chiếu lên $$\vert \pm\rangle = \frac{1}{\sqrt{2}}(1, \pm 1)^T$$) cho hai xác suất $$\frac{1 \pm \sqrt{3}/2}{2} \approx (0.933,\ 0.067)$$:
      $$
      H(X) \approx -0.933\log_2(0.933) - 0.067\log_2(0.067) \approx 0.355\text{ bit}.
      $$

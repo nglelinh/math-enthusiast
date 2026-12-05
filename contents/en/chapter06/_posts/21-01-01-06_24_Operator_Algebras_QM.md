@@ -76,13 +76,13 @@ A **state** on a C*-algebra $$\mathcal{A}$$ is a positive normalized linear func
 
 GNS sounds abstract, yet on $$2 \times 2$$ matrices $$\mathcal{A} = M_2(\mathbb{C})$$ you can execute every single step by hand in four lines:
 
-1. **Pick a pure state $$\omega_1$$:** For $$A = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$$, define $$\omega_1(A) = a$$ (the top-left entry). Check immediately: $$\omega_1(I) = 1$$ and $$\omega_1(A^*A) = |a|^2 + |c|^2 \ge 0$$.
-2. **Form the inner product and find the zero-length null space $$\mathcal{N}_{\omega_1}$$:** Set $$\langle A, B \rangle_{\omega_1} = \omega_1(A^*B) = \overline{a_1}a_2 + \overline{c_1}c_2$$—simply the standard inner product of the **first columns** of $$A$$ and $$B$$! Matrices of "length zero" satisfy $$|a|^2 + |c|^2 = 0$$, i.e., all matrices $$\begin{pmatrix} 0 & b \\ 0 & d \end{pmatrix}$$ with vanishing first column.
+1. **Pick a pure state $$\omega_1$$:** For $$A = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$$, define $$\omega_1(A) = a$$ (the top-left entry). Check immediately: $$\omega_1(I) = 1$$ and $$\omega_1(A^*A) = \vert a\vert ^2 + \vert c\vert ^2 \ge 0$$.
+2. **Form the inner product and find the zero-length null space $$\mathcal{N}_{\omega_1}$$:** Set $$\langle A, B \rangle_{\omega_1} = \omega_1(A^*B) = \overline{a_1}a_2 + \overline{c_1}c_2$$—simply the standard inner product of the **first columns** of $$A$$ and $$B$$! Matrices of "length zero" satisfy $$\vert a\vert ^2 + \vert c\vert ^2 = 0$$, i.e., all matrices $$\begin{pmatrix} 0 & b \\ 0 & d \end{pmatrix}$$ with vanishing first column.
 3. **Quotient out the null space to get $$\mathcal{H}_{\omega_1} = \mathcal{A}/\mathcal{N}_{\omega_1}$$:** Two matrices lie in the same equivalence class iff they share the same first column, so $$\mathcal{H}_{\omega_1} \cong \mathbb{C}^2$$ with cyclic vector $$\Omega = [I] = \begin{pmatrix} 1 \\ 0 \end{pmatrix}$$! Left multiplication $$\pi_{\omega_1}(A)[B] = [AB]$$ acts by multiplying $$A$$ onto the first column, and
    $$
    \langle \Omega, \pi_{\omega_1}(A)\Omega \rangle = \begin{pmatrix} 1 & 0 \end{pmatrix}\begin{pmatrix} a & b \\ c & d \end{pmatrix}\begin{pmatrix} 1 \\ 0 \end{pmatrix} = a = \omega_1(A)!
    $$
-4. **Now switch to the mixed trace state $$\omega_{\mathrm{tr}}(A) = \frac{1}{2}\operatorname{tr}(A) = \frac{a+d}{2}$$:** Here $$\omega_{\mathrm{tr}}(A^*A) = \frac{1}{2}(|a|^2+|b|^2+|c|^2+|d|^2) = 0 \iff A = 0$$! The null space is trivial, so the GNS Hilbert space has **4 dimensions** ($$\mathcal{H}_{\omega_{\mathrm{tr}}} \cong \mathbb{C}^4$$)—completely different from $$\mathbb{C}^2$$!
+4. **Now switch to the mixed trace state $$\omega_{\mathrm{tr}}(A) = \frac{1}{2}\operatorname{tr}(A) = \frac{a+d}{2}$$:** Here $$\omega_{\mathrm{tr}}(A^*A) = \frac{1}{2}(\vert a\vert ^2+\vert b\vert ^2+\vert c\vert ^2+\vert d\vert ^2) = 0 \iff A = 0$$! The null space is trivial, so the GNS Hilbert space has **4 dimensions** ($$\mathcal{H}_{\omega_{\mathrm{tr}}} \cong \mathbb{C}^4$$)—completely different from $$\mathbb{C}^2$$!
 
 In infinite dimensions, the exact same mechanism splits an infinite spin chain's "all-up" state $$\omega_\uparrow$$ and "all-down" state $$\omega_\downarrow$$ into **unitarily inequivalent Hilbert spaces**—**superselection sectors** in physics language, explaining both spontaneous symmetry breaking and exact charge conservation.
 

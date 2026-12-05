@@ -56,7 +56,7 @@ Nói ngắn gọn: **tự nhiên hiếm khi viết ra đáp án cuối cùng; t�
 
 **Tích phân** trả lời câu hỏi ngược lại: nếu biết tốc độ thay đổi ở từng khoảnh khắc nhỏ, thì sau cả một khoảng thời gian, tổng cộng đại lượng đó đã tích lũy được bao nhiêu? Quãng đường là tích phân của vận tốc; công cơ học là tích phân của lực dọc theo đường đi; tổng nhiệt lượng là tích phân của mật độ nhiệt trên toàn bộ vật thể.
 
-**Ví dụ trực quan bằng số.** Giả sử một chiếc ô tô tăng tốc đều từ trạng thái đứng yên với vận tốc $$v(t) = 2t\text{ (m/s)}$$. Sau $$t=5$$ giây, vận tốc tức thời là $$10\text{ m/s}$$, nhưng quãng đường đi được không phải $$10 \times 5 = 50\text{ m}$$, mà là diện tích tam giác dưới đường thẳng $$v(t)$$: $$\int_0^5 2t\,dt = \left. t^2 \right|_0^5 = 25\text{ m}$$. Nhờ biết nguyên hàm $$F(t)=t^2$$ có đạo hàm đúng bằng $$2t$$, ta không cần cộng hàng triệu đoạn đường siêu nhỏ bằng tay.
+**Ví dụ trực quan bằng số.** Giả sử một chiếc ô tô tăng tốc đều từ trạng thái đứng yên với vận tốc $$v(t) = 2t\text{ (m/s)}$$. Sau $$t=5$$ giây, vận tốc tức thời là $$10\text{ m/s}$$, nhưng quãng đường đi được không phải $$10 \times 5 = 50\text{ m}$$, mà là diện tích tam giác dưới đường thẳng $$v(t)$$: $$\int_0^5 2t\,dt = \left. t^2 \right\vert _0^5 = 25\text{ m}$$. Nhờ biết nguyên hàm $$F(t)=t^2$$ có đạo hàm đúng bằng $$2t$$, ta không cần cộng hàng triệu đoạn đường siêu nhỏ bằng tay.
 
 **Định lý cơ bản của giải tích** nối hai ý tưởng này thành một bộ máy duy nhất: với các giả thiết phù hợp, lấy đạo hàm và lấy tích phân là hai phép toán ngược nhau:
 

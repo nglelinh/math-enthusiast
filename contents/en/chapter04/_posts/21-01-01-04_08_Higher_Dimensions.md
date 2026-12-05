@@ -63,7 +63,7 @@ Linear subspaces, orthogonality ($$\langle x,y\rangle = 0$$), and orthogonal pro
 
 ## 2. Hypercubes and the tyranny of exponents
 
-The unit hypercube $$[0,1]^n$$ has $$2^n$$ vertices and $$n\cdot 2^{n-1}$$ edges. A cube of side length $$a$$ has volume $$a^n$$: if $$a=0.99$$, $$a^n\to 0$$; if $$a=1.01$$, $$a^n\to\infty$. Already this tells you the #1 rule of high dimensions: **exponents in $$n$$ crush 3D intuition.**
+The unit hypercube $$[0,1]^n$$ has $$2^n$$ vertices and $$n\cdot 2^{n-1}$$ edges. A cube of side length $$a$$ has volume $$a^n$$: if $$a=0.99$$, $$a^n\to 0$$; if $$a=1.01$$, $$a^n\to\infty$$. Already this tells you the #1 rule of high dimensions: **exponents in $$n$$ crush 3D intuition.**
 
 The skeleton of the $$n$$-cube is also a workhorse in computer science: every vertex is an $$n$$-bit binary string, and **Gray codes** trace a Hamiltonian path along its edges by flipping one bit at a time.
 
@@ -278,6 +278,6 @@ Hands-on prompts: [Explore the fourth dimension]({{ site.baseurl }}/contents/en/
 
 ## Video tham khảo
 
-- **xem trước** — [Thinking outside the 10-dimensional box](https://www.youtube.com/watch?v=zwAD6dRSVyI) — 3Blue1Brown, English. Watch first. “Thinking outside the 10-dimensional box” orients the lesson’s aim: Use coordinates and the Euclidean norm on \mathbb{R}^n confidently.
-- [Perfect Shapes in Higher Dimensions - Numberphile](https://www.youtube.com/watch?v=2s4TqVAbfz4) — Numberphile, English. A second pass once the main claim is in view: Use coordinates and the Euclidean norm on \mathbb{R}^n confidently.
-- [The Puzzling Fourth Dimension (and exotic shapes) - Numberphile](https://www.youtube.com/watch?v=CVOr7f_VALc) — Numberphile, English. Further depth after the first two, still tied to this lesson: Use coordinates and the Euclidean norm on \mathbb{R}^n confidently.
+- **xem trước** — [Thinking outside the 10-dimensional box](https://www.youtube.com/watch?v=zwAD6dRSVyI) — 3Blue1Brown, English. Watch first. “Thinking outside the 10-dimensional box” orients the lesson’s aim: Use coordinates and the Euclidean norm on $$\mathbb{R}^n$$ confidently.
+- [Perfect Shapes in Higher Dimensions - Numberphile](https://www.youtube.com/watch?v=2s4TqVAbfz4) — Numberphile, English. A second pass once the main claim is in view: Use coordinates and the Euclidean norm on $$\mathbb{R}^n$$ confidently.
+- [The Puzzling Fourth Dimension (and exotic shapes) - Numberphile](https://www.youtube.com/watch?v=CVOr7f_VALc) — Numberphile, English. Further depth after the first two, still tied to this lesson: Use coordinates and the Euclidean norm on $$\mathbb{R}^n$$ confidently.

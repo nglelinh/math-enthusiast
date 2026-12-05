@@ -145,7 +145,7 @@ One common variant uses $$N = p_1\cdots p_k - 1$$ when that is larger than 1; th
 
 ### From Hilbert’s Infinite Hotel to a Shocking Theorem
 
-Before the late nineteenth century, most thinkers treated "infinity" as a single undifferentiated size. **Hilbert’s Hotel** illustrates why: a hotel with infinitely many rooms numbered $$1, 2, 3, \ldots$$—even when completely full—can always accommodate one more guest (move guest $$n$$ to room $$n+1$$), or even an infinite busload of new guests (move guest $$n$$ to room $$2n$, freeing every odd room). Using clever room assignments, we can fit all integers $$\mathbb{Z}$$ and even all rational numbers $$\mathbb{Q}$$ into rooms $$1, 2, 3, \ldots$$.
+Before the late nineteenth century, most thinkers treated "infinity" as a single undifferentiated size. **Hilbert’s Hotel** illustrates why: a hotel with infinitely many rooms numbered $$1, 2, 3, \ldots$$—even when completely full—can always accommodate one more guest (move guest $$n$$ to room $$n+1$$), or even an infinite busload of new guests (move guest $$n$$ to room $$2n$$, freeing every odd room). Using clever room assignments, we can fit all integers $$\mathbb{Z}$$ and even all rational numbers $$\mathbb{Q}$$ into rooms $$1, 2, 3, \ldots$$.
 
 The natural question followed: *can we check every real number in $$(0, 1)$$ into Hilbert’s Hotel too?* Georg Cantor proved **no**—the real continuum is so vast that it breaks the hotel completely.
 

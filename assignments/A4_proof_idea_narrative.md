@@ -18,7 +18,7 @@ Choose **one** proof/breakthrough idea treated in the course, for example:
 
 - Euclid: infinitely many primes  
 - Cantor: uncountability / diagonal argument  
-- Irrationality of \(\sqrt{2}\)  
+- Irrationality of $$\sqrt{2}$$  
 - Königsberg / Eulerian paths (model + degree condition)  
 - Idea-level sketch of a modern result **only if** you stick to idea-not-details (e.g. FLT modularity *story*, not a fake proof)
 

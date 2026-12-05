@@ -134,7 +134,7 @@ PDE slogan: constant-coefficient linear operators become multiplication by polyn
 
 ## 6. Quantum mechanics and field theory notation
 
-Position kets $$|x\rangle$$ and $$\langle x|x'\rangle=\delta(x-x')$$ are formal; a rigorous reading uses spectral measures of the position operator or rigged Hilbert spaces (Gelfand triples) that place $$\mathcal{S}\subset L^2\subset\mathcal{S}'$$ ([Hilbert / QM]({{ site.baseurl }}/contents/en/chapter06/06_18_Hilbert_Spectral_QM/)).
+Position kets $$\vert x\rangle$$ and $$\langle x\vert x'\rangle=\delta(x-x')$$ are formal; a rigorous reading uses spectral measures of the position operator or rigged Hilbert spaces (Gelfand triples) that place $$\mathcal{S}\subset L^2\subset\mathcal{S}'$$ ([Hilbert / QM]({{ site.baseurl }}/contents/en/chapter06/06_18_Hilbert_Spectral_QM/)).
 
 In quantum field theory, Wightman distributions and time-ordered products again live in distribution language; the hard analytic problem is often **defining nonlinear functionals of those distributions** (renormalization)—see [path integrals]({{ site.baseurl }}/contents/en/chapter06/06_20_Path_Integrals_Math_Status/) and [renormalization group]({{ site.baseurl }}/contents/en/chapter06/06_22_Renormalization_Group/).
 

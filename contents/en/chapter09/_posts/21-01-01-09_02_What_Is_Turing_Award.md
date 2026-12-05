@@ -170,7 +170,7 @@ Use videos for **orientation and research culture**, not as proof substitutes. F
 **From the research pack (must-know slogans)**
 
 - ACM A.M. Turing Award: highest distinction in computing; often called “Nobel of computing.”
-- Named after Alan Turing; administered by ACM; $1M prize (Google support historically).
+- Named after Alan Turing; administered by ACM; \$1M prize (Google support historically).
 - Contrast Fields / Abel (math) vs Turing (computing) — overlapping people (e.g. Wigderson Abel+Turing).
 - Official: amturing.acm.org
 

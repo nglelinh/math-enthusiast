@@ -35,7 +35,7 @@ Trong cơ học lượng tử, không chỉ độ lớn mà cả **pha** $$e^{i\
 Sau bài học, bạn có thể:
 
 - Định nghĩa **không gian Hilbert** ở mức đại học (có tích vô hướng và đầy đủ), và cho ví dụ $$\mathbb{C}^n$$, $$L^2(\mathbb{R})$$.
-- Giải thích ý chính của quy tắc Born: xác suất được tính bằng $$|\langle\phi|\psi\rangle|^2$$ với các vectơ đơn vị.
+- Giải thích ý chính của quy tắc Born: xác suất được tính bằng $$\vert \langle\phi\vert \psi\rangle\vert ^2$$ với các vectơ đơn vị.
 - Giải thích vì sao **đại lượng quan sát được** được mô hình bằng toán tử tự liên hợp (phổ thực, độ đo phổ gồm các phép chiếu trực giao).
 - Phác thảo **định lý phổ** cho ma trận Hermite, và ý chính của phiên bản vô hạn chiều cho toán tử không bị chặn.
 - Mô tả sự tiến hóa theo thời gian như một **nhóm unita** $$e^{-itH/\hbar}$$ sinh bởi Hamiltonian.
@@ -49,7 +49,7 @@ Sau bài học, bạn có thể:
 
 Một qubit được mô tả trong $$\mathbb{C}^2$$: trạng thái thuần là một vectơ đơn vị, sai khác một pha tổng thể. Hai qubit được mô tả trong $$\mathbb{C}^2\otimes\mathbb{C}^2\cong\mathbb{C}^4$$. Ở đây, cơ học lượng tử hữu hạn chiều thực chất là đại số tuyến tính quen thuộc với ma trận Hermite và phép quay unita.
 
-Các hệ liên tục cần không gian vô hạn chiều. Một hạt chuyển động trên đường thẳng có hàm sóng $$\psi\in L^2(\mathbb{R})$$ — tập các hàm bình phương khả tích $$\int_{-\infty}^{\infty} |\psi(x)|^2\,dx < \infty$$ — với tích vô hướng
+Các hệ liên tục cần không gian vô hạn chiều. Một hạt chuyển động trên đường thẳng có hàm sóng $$\psi\in L^2(\mathbb{R})$$ — tập các hàm bình phương khả tích $$\int_{-\infty}^{\infty} \vert \psi(x)\vert ^2\,dx < \infty$$ — với tích vô hướng
 
 $$
 \langle\phi|\psi\rangle = \int_{-\infty}^{\infty} \overline{\phi(x)}\,\psi(x)\,dx.
@@ -61,7 +61,7 @@ Chính **tính đầy đủ** (mọi dãy Cauchy đều hội tụ trong $$L^2$$
 
 ## 2. Trạng thái, tia và toán tử mật độ
 
-**Trạng thái thuần** là một vectơ đơn vị $$\psi$$, hay nói chính xác hơn là một **tia** $$\{e^{i\theta}\psi\}$$ (vì nhân toàn bộ vectơ với một số phức có môđun 1 không làm thay đổi bất kỳ xác suất đo nào). Một **đại lượng quan sát** $$A$$ là một ma trận Hermite trên $$\mathbb{C}^n$$, có các trị riêng thực $$a_k$$ và các vectơ riêng trực chuẩn $$u_k$$. Đo $$A$$ ở trạng thái $$\psi$$ cho kết quả $$a_k$$ với xác suất $$|\langle u_k|\psi\rangle|^2$$ (trong trường hợp không suy biến).
+**Trạng thái thuần** là một vectơ đơn vị $$\psi$$, hay nói chính xác hơn là một **tia** $$\{e^{i\theta}\psi\}$$ (vì nhân toàn bộ vectơ với một số phức có môđun 1 không làm thay đổi bất kỳ xác suất đo nào). Một **đại lượng quan sát** $$A$$ là một ma trận Hermite trên $$\mathbb{C}^n$$, có các trị riêng thực $$a_k$$ và các vectơ riêng trực chuẩn $$u_k$$. Đo $$A$$ ở trạng thái $$\psi$$ cho kết quả $$a_k$$ với xác suất $$\vert \langle u_k\vert \psi\rangle\vert ^2$$ (trong trường hợp không suy biến).
 
 **Trạng thái hỗn hợp** xuất hiện khi ta không biết chắc hệ đang ở trạng thái thuần nào (ví dụ do tương tác với môi trường hoặc vướng víu với hệ khác mà ta bỏ qua). Khi đó ta dùng **toán tử mật độ** $$\rho\geq 0$$, $$\operatorname{tr}\rho=1$$, với giá trị kỳ vọng $$\operatorname{tr}(\rho A)$$. Thông tin lượng tử hữu hạn chiều gần như hoàn toàn dùng ngôn ngữ này.
 
@@ -123,8 +123,8 @@ $$
    $$
    Kiểm tra ngay tính bảo toàn chuẩn: $$\|\psi(t)\|^2 = \cos^2(\omega t) + |-i\sin(\omega t)|^2 = 1$$ ở mọi thời điểm $$t$$!
 4. **Đo đại lượng $$A = \sigma_z = \operatorname{diag}(1, -1)$$ tại thời điểm $$t = \frac{\pi}{6\omega}$$ (Quy tắc Born):** Khi đó $$\omega t = \frac{\pi}{6}$$, nên $$\psi(t) = \bigl(\frac{\sqrt{3}}{2},\ -\frac{i}{2}\bigr)^T$$.
-   - Xác suất đo ra $$+1$$ (trạng thái $$|0\rangle$$): $$|\langle 0|\psi(t)\rangle|^2 = \bigl(\frac{\sqrt{3}}{2}\bigr)^2 = \frac{3}{4}$$.
-   - Xác suất đo ra $$-1$$ (trạng thái $$|1\rangle$$): $$|\langle 1|\psi(t)\rangle|^2 = \bigl|-\frac{i}{2}\bigr|^2 = \frac{1}{4}$$.
+   - Xác suất đo ra $$+1$$ (trạng thái $$\vert 0\rangle$$): $$\vert \langle 0\vert \psi(t)\rangle\vert ^2 = \bigl(\frac{\sqrt{3}}{2}\bigr)^2 = \frac{3}{4}$$.
+   - Xác suất đo ra $$-1$$ (trạng thái $$\vert 1\rangle$$): $$\vert \langle 1\vert \psi(t)\rangle\vert ^2 = \bigl\vert -\frac{i}{2}\bigr\vert ^2 = \frac{1}{4}$$.
    - Giá trị kỳ vọng: $$\langle \sigma_z \rangle = (+1)\cdot\frac{3}{4} + (-1)\cdot\frac{1}{4} = \frac{1}{2} = \cos(2\omega t)$$.
 
 Đó chính là toàn bộ cỗ máy của cơ học lượng tử thu nhỏ trong 4 bước — ở vô hạn chiều, mọi bước vẫn y hệt, chỉ thay tổng $$\sum$$ bằng tích phân theo độ đo phổ $$\int dE(\lambda)$$!
@@ -133,13 +133,13 @@ $$
 
 ## 4b. Đại lượng quan sát không giao hoán (gợi ý đọc thêm)
 
-Tính tự liên hợp bảo đảm từng đại lượng quan sát riêng lẻ hoạt động đúng. Nhưng một **cặp** đại lượng thì khác: nếu $$[A,B]\neq 0$$, hai toán tử không có chung một cơ sở gồm các vectơ riêng (chúng chỉ có thể có vectơ riêng chung trong hạch của giao hoán tử), và bất đẳng thức Robertson chặn dưới tích các độ lệch chuẩn bởi $$\tfrac12\bigl|\langle[A,B]\rangle\bigr|$$. Vị trí và xung lượng thỏa $$[X,P]=i\hbar$$, nên bất đẳng thức Fourier $$\sigma_x\sigma_p\ge\hbar/2$$ thực chất là một hệ quả trực tiếp của giao hoán tử. Bài đọc hiểu đầy đủ, gồm bất đẳng thức Kennard, dạng Weyl, ý chính của định lý Stone–von Neumann, và những thận trọng với hệ thức năng lượng–thời gian, là bài [Nguyên lý bất định]({{ site.baseurl }}/contents/vi/chapter06/06_29_Uncertainty_Principles/).
+Tính tự liên hợp bảo đảm từng đại lượng quan sát riêng lẻ hoạt động đúng. Nhưng một **cặp** đại lượng thì khác: nếu $$[A,B]\neq 0$$, hai toán tử không có chung một cơ sở gồm các vectơ riêng (chúng chỉ có thể có vectơ riêng chung trong hạch của giao hoán tử), và bất đẳng thức Robertson chặn dưới tích các độ lệch chuẩn bởi $$\tfrac12\bigl\vert \langle[A,B]\rangle\bigr\vert $$. Vị trí và xung lượng thỏa $$[X,P]=i\hbar$$, nên bất đẳng thức Fourier $$\sigma_x\sigma_p\ge\hbar/2$$ thực chất là một hệ quả trực tiếp của giao hoán tử. Bài đọc hiểu đầy đủ, gồm bất đẳng thức Kennard, dạng Weyl, ý chính của định lý Stone–von Neumann, và những thận trọng với hệ thức năng lượng–thời gian, là bài [Nguyên lý bất định]({{ site.baseurl }}/contents/vi/chapter06/06_29_Uncertainty_Principles/).
 
 ---
 
 ## 5. Delta Dirac, phân bố và sự trung thực
 
-Trong giáo trình vật lý, ta rất hay gặp ký hiệu $$|x\rangle$$ cho "trạng thái có vị trí chính xác tại $$x$$" với $$\langle x|x'\rangle = \delta(x-x')$$. Thực tế, hàm delta Dirac và sóng phẳng $$e^{ipx/\hbar}$$ **không nằm trong $$L^2(\mathbb{R})$$** (vì tích phân bình phương của chúng phân kỳ). Chúng là những lý tưởng hóa cực kỳ tiện dụng cho tính toán, nhưng không phải vectơ thật của không gian Hilbert.
+Trong giáo trình vật lý, ta rất hay gặp ký hiệu $$\vert x\rangle$$ cho "trạng thái có vị trí chính xác tại $$x$$" với $$\langle x\vert x'\rangle = \delta(x-x')$$. Thực tế, hàm delta Dirac và sóng phẳng $$e^{ipx/\hbar}$$ **không nằm trong $$L^2(\mathbb{R})$$** (vì tích phân bình phương của chúng phân kỳ). Chúng là những lý tưởng hóa cực kỳ tiện dụng cho tính toán, nhưng không phải vectơ thật của không gian Hilbert.
 
 **Lý thuyết phân bố** của Laurent Schwartz và **không gian Hilbert trang bị** (rigged Hilbert space — bộ ba $$\Phi \subset \mathcal{H} \subset \Phi'$$, với $$\Phi$$ là không gian các hàm thử rất mịn và $$\Phi'$$ là không gian các phiếm hàm tuyến tính trên đó) làm cho nhiều thao tác của Dirac trở nên chặt chẽ. Bài học ở đây là:
 

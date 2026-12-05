@@ -128,7 +128,7 @@ $$
 \frac{d}{dt}\left(\frac{1}{2}\int_{\mathbb{R}^3} |u(x,t)|^2\,dx\right) = -\nu \int_{\mathbb{R}^3} |\nabla u(x,t)|^2\,dx.
 $$
 
-In plain words: kinetic energy $$E(t) = \frac{1}{2}\int |u|^2\,dx$$ can only decrease, and the rate of loss equals viscosity times the total squared velocity gradient (**enstrophy**). That single conservation-dissipation law is strong enough to construct global weak solutions—yet, as we are about to calculate by hand, it is *not* strong enough to stop gradients from concentrating at tiny scales in 3D.
+In plain words: kinetic energy $$E(t) = \frac{1}{2}\int \vert u\vert ^2\,dx$$ can only decrease, and the rate of loss equals viscosity times the total squared velocity gradient (**enstrophy**). That single conservation-dissipation law is strong enough to construct global weak solutions—yet, as we are about to calculate by hand, it is *not* strong enough to stop gradients from concentrating at tiny scales in 3D.
 
 ---
 

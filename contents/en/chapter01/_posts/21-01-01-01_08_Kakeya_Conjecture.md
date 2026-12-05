@@ -623,6 +623,6 @@ Optional media: start with [Quanta Kakeya 2025 story](https://www.youtube.com/wa
 
 ## Video tham khảo
 
-- **xem trước** — [The Kakeya needle problem (the squeegee approach)](https://www.youtube.com/watch?v=IM-n9c-ARHU) — Mathologer, English. Watch first. “The Kakeya needle problem (the squeegee approach)” orients the lesson’s aim: Define a Kakeya (Besicovitch) set in \mathbb{R}^n.
-- [What is Hausdorff Dimension? Intuition, Gauge Functions, and Hausdorff Measures](https://www.youtube.com/watch?v=LJcWhcM4okQ) — CHALK, English. A second pass once the main claim is in view: Define a Kakeya (Besicovitch) set in \mathbb{R}^n.
-- [Methods for Estimating Hausdorff Dimension: Bounds and The Mass Distribution Principle](https://www.youtube.com/watch?v=FQXbRGmAbUY) — CHALK, English. Further depth after the first two, still tied to this lesson: Define a Kakeya (Besicovitch) set in \mathbb{R}^n.
+- **xem trước** — [The Kakeya needle problem (the squeegee approach)](https://www.youtube.com/watch?v=IM-n9c-ARHU) — Mathologer, English. Watch first. “The Kakeya needle problem (the squeegee approach)” orients the lesson’s aim: Define a Kakeya (Besicovitch) set in $$\mathbb{R}^n$$.
+- [What is Hausdorff Dimension? Intuition, Gauge Functions, and Hausdorff Measures](https://www.youtube.com/watch?v=LJcWhcM4okQ) — CHALK, English. A second pass once the main claim is in view: Define a Kakeya (Besicovitch) set in $$\mathbb{R}^n$$.
+- [Methods for Estimating Hausdorff Dimension: Bounds and The Mass Distribution Principle](https://www.youtube.com/watch?v=FQXbRGmAbUY) — CHALK, English. Further depth after the first two, still tied to this lesson: Define a Kakeya (Besicovitch) set in $$\mathbb{R}^n$$.

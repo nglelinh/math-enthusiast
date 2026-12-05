@@ -38,7 +38,7 @@ After this lecture you should be able to:
 
 - State a **Fourier uncertainty inequality** (Pauli–Weyl) and name Gaussians as minimizers.
 - Write the **Kennard** bound $$\sigma_x\sigma_p\ge\hbar/2$$ and say which convention on $$\hbar$$ you are using.
-- Derive the **Robertson** slogan $$\sigma_A\sigma_B\ge\tfrac12\bigl|\langle[A,B]\rangle\bigr|$$ from Cauchy–Schwarz (centered observables).
+- Derive the **Robertson** slogan $$\sigma_A\sigma_B\ge\tfrac12\bigl\vert \langle[A,B]\rangle\bigr\vert $$ from Cauchy–Schwarz (centered observables).
 - Distinguish **canonical commutation relations** from the **Weyl** form and quote **Stone–von Neumann** as a uniqueness slogan, not a calculation you must finish.
 - Refuse three mixups: observer-effect microscope as the theorem; energy–time as the same CCR; uncertainty as chaos or as thermodynamic entropy.
 - State one **entropic** complementarity slogan that links to [quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/).
@@ -49,7 +49,7 @@ After this lecture you should be able to:
 
 ## 1. Not only quantum
 
-A sinusoid that lasts forever is a spike in frequency and is nowhere localized in time. A Dirac pulse is perfectly timed and has a flat spectrum. Any honest interpolation lives in between: squeezing $$f(x)$$ to $$f(ax)$$ (narrower by $$a$$) stretches its Fourier transform to $$\frac{1}{|a|}\hat f(\xi/a)$$ (wider by $$a$$).
+A sinusoid that lasts forever is a spike in frequency and is nowhere localized in time. A Dirac pulse is perfectly timed and has a flat spectrum. Any honest interpolation lives in between: squeezing $$f(x)$$ to $$f(ax)$$ (narrower by $$a$$) stretches its Fourier transform to $$\frac{1}{\vert a\vert }\hat f(\xi/a)$$ (wider by $$a$$).
 
 ![A narrow pulse has a wide spectrum; a long tone has a sharp spectrum]({{ site.baseurl }}/img/chapter_img/uncertainty_time_freq_pairs.png)
 
@@ -67,7 +67,7 @@ $$
 \hat f(\xi)=\int_{-\infty}^{\infty} f(x)\,e^{-2\pi i x\xi}\,dx,
 $$
 
-with inversion the same formula up to a sign in the exponent (on Schwartz functions, then by density on $$L^2$$). Write $$\|g\|_2^2=\int |g|^2$$. The **Heisenberg–Pauli–Weyl** inequality says that if $$f$$ is nice enough that the moments exist,
+with inversion the same formula up to a sign in the exponent (on Schwartz functions, then by density on $$L^2$$). Write $$\|g\|_2^2=\int \vert g\vert ^2$$. The **Heisenberg–Pauli–Weyl** inequality says that if $$f$$ is nice enough that the moments exist,
 
 $$
 \Bigl(\int x^2|f(x)|^2\,dx\Bigr)^{1/2}
@@ -89,13 +89,13 @@ If $$f$$ is centered so that the means of $$x$$ and $$\xi$$ vanish, the two fact
 
 ## 3. Position, momentum, Kennard
 
-A particle on the line has a unit wavefunction $$\psi\in L^2(\mathbb{R})$$. Born’s rule reads $$|\psi(x)|^2$$ as a probability density for position. The momentum-space wavefunction is the Fourier transform with the physical frequency $$p/\hbar$$:
+A particle on the line has a unit wavefunction $$\psi\in L^2(\mathbb{R})$$. Born’s rule reads $$\vert \psi(x)\vert ^2$$ as a probability density for position. The momentum-space wavefunction is the Fourier transform with the physical frequency $$p/\hbar$$:
 
 $$
 \phi(p)=\frac{1}{\sqrt{2\pi\hbar}}\int_{-\infty}^{\infty}\psi(x)\,e^{-ipx/\hbar}\,dx.
 $$
 
-Then $$|\phi(p)|^2$$ is the probability density for momentum. Because $$\psi$$ and $$\phi$$ are a Fourier pair, the analysis inequality becomes **Kennard’s form of Heisenberg’s principle** (1927, cleaned by Kennard and Weyl):
+Then $$\vert \phi(p)\vert ^2$$ is the probability density for momentum. Because $$\psi$$ and $$\phi$$ are a Fourier pair, the analysis inequality becomes **Kennard’s form of Heisenberg’s principle** (1927, cleaned by Kennard and Weyl):
 
 $$
 \sigma_x\,\sigma_p \ge \frac{\hbar}{2}.
@@ -129,7 +129,7 @@ If $$[X,P]=i\hbar$$, the right-hand side is $$\hbar/2$$ and Kennard returns. If 
 
 ![Bloch-plane cartoon: a state cannot sit on both the X and Z axes]({{ site.baseurl }}/img/chapter_img/uncertainty_robertson_pauli.png)
 
-*Figure. Qubit toy. Pauli matrices satisfy $$[X,Z]=-2iY$$, so $$\sigma_X\sigma_Z\ge|\langle Y\rangle|$$. An eigenstate of $$Z$$ has $$\sigma_Z=0$$ and maximal spread in $$X$$.*
+*Figure. Qubit toy. Pauli matrices satisfy $$[X,Z]=-2iY$$, so $$\sigma_X\sigma_Z\ge\vert \langle Y\rangle\vert $$. An eigenstate of $$Z$$ has $$\sigma_Z=0$$ and maximal spread in $$X$$.*
 
 ---
 
@@ -165,9 +165,9 @@ Useful replacements exist and are different theorems. **Mandelstam–Tamm**, for
 
 ## 7. Entropic complementarity
 
-Variances can mislead. A density with two distant spikes has huge variance while still being “localized on a small set.” **Entropy** sees support size more honestly. Hirschman conjectured, and Beckner and Białynicki-Birula–Mycielski proved, an entropic Fourier inequality: the Shannon entropies of $$|\psi|^2$$ and $$|\phi|^2$$ cannot both be small.
+Variances can mislead. A density with two distant spikes has huge variance while still being “localized on a small set.” **Entropy** sees support size more honestly. Hirschman conjectured, and Beckner and Białynicki-Birula–Mycielski proved, an entropic Fourier inequality: the Shannon entropies of $$\vert \psi\vert ^2$$ and $$\vert \phi\vert ^2$$ cannot both be small.
 
-In finite dimensions the clean statement is **Maassen–Uffink**. If you measure a state in two orthonormal bases $$\{|a_i\rangle\}$$ and $$\{|b_j\rangle\}$$, and if $$c=\max_{i,j}|\langle a_i|b_j\rangle|$$, then
+In finite dimensions the clean statement is **Maassen–Uffink**. If you measure a state in two orthonormal bases $$\{\vert a_i\rangle\}$$ and $$\{\vert b_j\rangle\}$$, and if $$c=\max_{i,j}\vert \langle a_i\vert b_j\rangle\vert $$, then
 
 $$
 H(A)+H(B)\ge -2\log c,
@@ -183,13 +183,13 @@ Pick a concrete qubit state $$\psi = \begin{pmatrix} \sqrt{3}/2 \\ 1/2 \end{pmat
    - For $$Z$$: $$\langle Z \rangle = \frac{3}{4} - \frac{1}{4} = \frac{1}{2}$$; since $$Z^2 = I$$, $$\sigma_Z = \sqrt{1 - (1/2)^2} = \frac{\sqrt{3}}{2} \approx 0.866$$.
    - For $$X$$: $$\langle X \rangle = 2\cdot\frac{\sqrt{3}}{2}\cdot\frac{1}{2} = \frac{\sqrt{3}}{2}$$; since $$X^2 = I$$, $$\sigma_X = \sqrt{1 - 3/4} = \frac{1}{2} = 0.5$$.
    - Product: $$\sigma_X\sigma_Z = \frac{\sqrt{3}}{4} \approx 0.433$$.
-2. **Check Robertson's right-hand side $$\frac{1}{2}|\langle[X,Z]\rangle| = |\langle Y\rangle|$$:** Because $$\psi$$ is purely real while $$Y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}$$ is purely imaginary and skew-symmetric, $$\langle \psi|Y\psi\rangle = 0$$! So at this state, Robertson collapses to the trivial statement $$0.433 \ge 0$$!
+2. **Check Robertson's right-hand side $$\frac{1}{2}\vert \langle[X,Z]\rangle\vert  = \vert \langle Y\rangle\vert $$:** Because $$\psi$$ is purely real while $$Y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}$$ is purely imaginary and skew-symmetric, $$\langle \psi\vert Y\psi\rangle = 0$$! So at this state, Robertson collapses to the trivial statement $$0.433 \ge 0$$!
 3. **Now compute base-2 Shannon entropies for the exact same state:**
    - Measuring $$Z$$ gives outcome probabilities $$(3/4,\ 1/4)$$:
      $$
      H(Z) = -\frac{3}{4}\log_2\frac{3}{4} - \frac{1}{4}\log_2\frac{1}{4} \approx 0.811\text{ bit}.
      $$
-   - Measuring $$X$$ (projecting onto $$|\pm\rangle = \frac{1}{\sqrt{2}}(1,\pm 1)^T$$) gives probabilities $$\frac{1\pm\sqrt{3}/2}{2} \approx (0.933,\ 0.067)$$:
+   - Measuring $$X$$ (projecting onto $$\vert \pm\rangle = \frac{1}{\sqrt{2}}(1,\pm 1)^T$$) gives probabilities $$\frac{1\pm\sqrt{3}/2}{2} \approx (0.933,\ 0.067)$$:
      $$
      H(X) \approx -0.933\log_2(0.933) - 0.067\log_2(0.067) \approx 0.355\text{ bit}.
      $$

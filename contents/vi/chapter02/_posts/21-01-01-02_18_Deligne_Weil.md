@@ -147,7 +147,7 @@ với $$P_i(T) \in \mathbb{Z}[T]$$, $$P_0(T) = 1 - T$$ và $$P_{2n}(T) = 1 - q^n
 **Cuộc chạy tiếp sức ba chặng:**
 - **Bernard Dwork (1960):** Gây bất ngờ lớn khi chứng minh **tính hữu tỷ** bằng giải tích $$p$$-adic, hoàn toàn không cần xây dựng đối đồng điều.
 - **Grothendieck, Michael Artin và trường phái SGA (thập niên 1960):** Xây dựng **đối đồng điều étale** $$\ell$$-adic, chứng minh công thức vết Lefschetz và đối ngẫu Poincaré, qua đó hoàn tất tính hữu tỷ, phương trình hàm và liên hệ số Betti. Grothendieck kỳ vọng suy ra mảnh ghép cuối cùng (tính thuần khiết) từ **các giả thuyết chuẩn** về chu trình đại số — nhưng các giả thuyết chuẩn đến nay vẫn còn mở!
-- **Pierre Deligne (*Weil I*, 1974):** Đi một con đường hoàn toàn bất ngờ, vòng qua các giả thuyết chuẩn để chứng minh trọn vẹn **tính thuần khiết** $$|\alpha_{i,j}| = q^{i/2}$$!
+- **Pierre Deligne (*Weil I*, 1974):** Đi một con đường hoàn toàn bất ngờ, vòng qua các giả thuyết chuẩn để chứng minh trọn vẹn **tính thuần khiết** $$\vert \alpha_{i,j}\vert  = q^{i/2}$$!
 
 ---
 

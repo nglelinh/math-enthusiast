@@ -47,7 +47,7 @@ Sau bài này, bạn có thể:
 
 ## 1. Bài toán, thể hiện và tài nguyên
 
-Bài toán quyết định là một ngôn ngữ $$L\subseteq\{0,1\}^*$$: với đầu vào $$x$$, thuật toán chấp nhận nếu $$x\in L$$. Độ phức tạp nhóm các ngôn ngữ theo chi phí của thuật toán tốt nhất trong một mô hình (máy Turing tất định, họ mạch, mạch lượng tử, …). Thời gian $$T(n)$$ là hàm của độ dài đầu vào $$n=|x|$$.
+Bài toán quyết định là một ngôn ngữ $$L\subseteq\{0,1\}^*$$: với đầu vào $$x$$, thuật toán chấp nhận nếu $$x\in L$$. Độ phức tạp nhóm các ngôn ngữ theo chi phí của thuật toán tốt nhất trong một mô hình (máy Turing tất định, họ mạch, mạch lượng tử, …). Thời gian $$T(n)$$ là hàm của độ dài đầu vào $$n=\vert x\vert $$.
 
 **P** là lớp các bài toán quyết định giải được tất định trong thời gian đa thức, nghĩa là tồn tại $$c$$ và một máy chạy trong $$O(n^c)$$. Thời gian đa thức là một thước đo thô nhưng bền cho khái niệm “hiệu quả”, giữ nguyên giữa các mô hình hợp lý (luận đề Cobham–Edmonds, không phải một định lý phổ quát). Hãy cảm nhận khoảng cách giữa đa thức và hàm mũ: với $$n = 60$$, một thuật toán $$O(n^2)$$ chỉ cần $$3{,}600$$ bước (chưa tới một phần triệu giây), trong khi thuật toán $$O(2^n)$$ đòi $$2^{60} \approx 10^{18}$$ bước (hàng chục năm trên một CPU đơn lẻ).
 
@@ -57,7 +57,7 @@ Bài toán tìm kiếm và tối ưu gắn với phiên bản quyết định c�
 
 ## 2. NP và việc kiểm chứng
 
-**NP** là lớp các bài toán có **chứng cứ** (witness) ngắn mà ta kiểm tra được tất định trong thời gian đa thức. Chính xác hơn: $$x\in L$$ khi và chỉ khi tồn tại $$w$$ với $$|w|\le\operatorname{poly}(|x|)$$ sao cho bộ kiểm tra $$V(x,w)$$ chấp nhận trong thời gian đa thức.
+**NP** là lớp các bài toán có **chứng cứ** (witness) ngắn mà ta kiểm tra được tất định trong thời gian đa thức. Chính xác hơn: $$x\in L$$ khi và chỉ khi tồn tại $$w$$ với $$\vert w\vert \le\operatorname{poly}(\vert x\vert )$$ sao cho bộ kiểm tra $$V(x,w)$$ chấp nhận trong thời gian đa thức.
 
 Ví dụ cụ thể với bài toán **3-SAT**: cho một công thức logic như
 

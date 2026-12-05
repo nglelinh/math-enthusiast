@@ -141,7 +141,7 @@ Giả sử có cặp số nguyên dương nhỏ nhất $$(a, b)$$ thỏa $$a^2 =
 
 ### Góc nhìn 3: Bài kiểm tra ngược — vì sao chứng minh gãy ngay với $$\sqrt{4}$$?
 Nếu ta cố áp dụng máy móc lập luận cổ điển cho $$p^2 = 4q^2$$:
-- Vế phải chia hết cho $$4 \implies 4 \mid p^2$.
+- Vế phải chia hết cho $$4 \implies 4 \mid p^2$$.
 - Nhưng bước chuyển "$$4 \mid p^2 \Rightarrow 4 \mid p$$" **SAI!** (Ví dụ $$p = 2, q = 1$$ có $$p^2 = 4$$ chia hết cho $$4$$, nhưng $$p = 2$$ không chia hết cho $$4$$.)
 - Dùng ngôn ngữ định giá $$v_2$$: $$v_2(4q^2) = 2 + 2v_2(q)$$ là **số chẵn**, khớp hoàn toàn với $$v_2(p^2) = 2v_2(p)$$ — không có mâu thuẫn nào xảy ra!
 

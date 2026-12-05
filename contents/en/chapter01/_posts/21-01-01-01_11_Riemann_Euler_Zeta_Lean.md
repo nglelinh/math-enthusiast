@@ -112,7 +112,7 @@ The real question is **how large is $$\pi(x) - \operatorname{li}(x)$$?** Riemann
 
 $$\pi(x) = \operatorname{li}(x) + O\bigl(\sqrt{x}\,\ln x\bigr).$$
 
-Schoenfeld (1976) made it explicit: if RH holds then $$|\pi(x) - \operatorname{li}(x)| < \frac{\sqrt{x}\,\ln x}{8\pi}$$ for all $$x \ge 2657$$.
+Schoenfeld (1976) made it explicit: if RH holds then $$\vert \pi(x) - \operatorname{li}(x)\vert  < \frac{\sqrt{x}\,\ln x}{8\pi}$$ for all $$x \ge 2657$$.
 </div>
 
 In short: RH says the primes are "as random as possible" — the error is no worse than square-root size.

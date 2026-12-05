@@ -188,7 +188,7 @@ JL cho $$k\sim C\varepsilon^{-2}\log N$$. Với $$N=10^6$$, $$\varepsilon=0.1$$:
 
 ### Bài thực hành thảo luận
 
-Lấy mẫu 200 vectơ Gauss ở các chiều $$d\in\{2,20,200\}$$. Vẽ biểu đồ tần suất của $$\|X\|_2/\sqrt{d}$$ và của $$|\cos|$$ giữa các cặp vectơ độc lập. Thảo luận: khẳng định "mọi điểm trong dữ liệu nhiều chiều đều cách đều nhau" đúng dưới mô hình nào, và sai khi dữ liệu không đẳng hướng hoặc có cấu trúc?
+Lấy mẫu 200 vectơ Gauss ở các chiều $$d\in\{2,20,200\}$$. Vẽ biểu đồ tần suất của $$\|X\|_2/\sqrt{d}$$ và của $$\vert \cos\vert $$ giữa các cặp vectơ độc lập. Thảo luận: khẳng định "mọi điểm trong dữ liệu nhiều chiều đều cách đều nhau" đúng dưới mô hình nào, và sai khi dữ liệu không đẳng hướng hoặc có cấu trúc?
 
 ---
 
@@ -218,7 +218,7 @@ Tập trung: hàm Lipschitz trên mặt cầu nhiều chiều hoặc với phân
 
 ### Định nghĩa cần nắm chắc
 
-- **Tập trung.** Biến ngẫu nhiên $$X$$ tập trung nếu $$P(|X-\mathbb{E}X|>t)$$ giảm nhanh theo $$t$$.
+- **Tập trung.** Biến ngẫu nhiên $$X$$ tập trung nếu $$P(\vert X-\mathbb{E}X\vert >t)$$ giảm nhanh theo $$t$$.
 - **Số chiều nội tại.** Số bậc tự do hiệu dụng của một tập dữ liệu, thường $$\ll$$ số chiều $$d$$ của không gian chứa.
 
 ### Những hiểu lầm cần tránh

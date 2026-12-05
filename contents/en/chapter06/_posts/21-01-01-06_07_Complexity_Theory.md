@@ -45,7 +45,7 @@ After this lecture you should be able to:
 
 ## 1. Problems, instances, and resources
 
-A **decision problem** is a language $$L\subseteq\{0,1\}^*$$: on input $$x$$, accept if $$x\in L$$. Complexity groups languages by the cost of the best algorithm in a model (deterministic Turing machine, circuit family, quantum circuit, …). Time complexity $$T(n)$$ is a function of input length $$n=|x|$$.
+A **decision problem** is a language $$L\subseteq\{0,1\}^*$$: on input $$x$$, accept if $$x\in L$$. Complexity groups languages by the cost of the best algorithm in a model (deterministic Turing machine, circuit family, quantum circuit, …). Time complexity $$T(n)$$ is a function of input length $$n=\vert x\vert $$.
 
 **P** is the class of languages decidable in deterministic polynomial time: there exists $$c$$ and a machine running in $$O(n^c)$$. Polynomial time is a coarse but robust proxy for “efficient” across reasonable models (Cobham–Edmonds thesis as a working convention—not a theorem about the physical universe).
 
@@ -55,7 +55,7 @@ Search and optimization problems are related via decision versions (e.g., “doe
 
 ## 2. NP and verification
 
-**NP** consists of languages for which membership has short **witnesses** checkable in deterministic polynomial time. Formally, $$x\in L$$ iff there exists a witness $$w$$ with $$|w|\le\operatorname{poly}(|x|)$$ such that a verifier $$V(x,w)$$ accepts in poly time. Satisfiability of Boolean formulas (**SAT**) is the canonical example: a satisfying assignment is a witness.
+**NP** consists of languages for which membership has short **witnesses** checkable in deterministic polynomial time. Formally, $$x\in L$$ iff there exists a witness $$w$$ with $$\vert w\vert \le\operatorname{poly}(\vert x\vert )$$ such that a verifier $$V(x,w)$$ accepts in poly time. Satisfiability of Boolean formulas (**SAT**) is the canonical example: a satisfying assignment is a witness.
 
 **Important.** $$\mathbf{NP}$$ is *not* “non-polynomial.” It is “nondeterministic polynomial” in the classical naming, or equivalently “poly-time verifiable.” Every language in **P** is in **NP** (ignore the witness). Whether $$\mathbf{P}=\mathbf{NP}$$ is open.
 

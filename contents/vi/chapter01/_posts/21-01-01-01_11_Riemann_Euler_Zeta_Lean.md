@@ -112,7 +112,7 @@ Câu hỏi thật sự là: **sai số $$\pi(x) - \operatorname{li}(x)$$ lớn c
 
 $$\pi(x) = \operatorname{li}(x) + O\bigl(\sqrt{x}\,\ln x\bigr).$$
 
-Schoenfeld (1976) cho hằng số cụ thể: nếu RH đúng thì $$|\pi(x) - \operatorname{li}(x)| < \frac{\sqrt{x}\,\ln x}{8\pi}$$ với mọi $$x \ge 2657$$.
+Schoenfeld (1976) cho hằng số cụ thể: nếu RH đúng thì $$\vert \pi(x) - \operatorname{li}(x)\vert  < \frac{\sqrt{x}\,\ln x}{8\pi}$$ với mọi $$x \ge 2657$$.
 </div>
 
 Nói gọn: RH nghĩa là các số nguyên tố "ngẫu nhiên vừa đủ" — sai số không lớn hơn cỡ căn bậc hai.

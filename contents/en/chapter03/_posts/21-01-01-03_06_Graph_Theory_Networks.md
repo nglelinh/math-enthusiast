@@ -88,7 +88,7 @@ A **path** is a walk without repeated vertices (definitions vary slightly by aut
 
 ## 3. Trees, spanning structure, and cycles
 
-A **tree** is a connected acyclic graph: uniquely path-connected pairs, $$|E|=|V|-1$$. **Spanning trees** of a network are backbones without redundancy; **minimum spanning trees (MST)** (Kruskal, Prim) design cheap connecting infrastructure when cycles are optional.
+A **tree** is a connected acyclic graph: uniquely path-connected pairs, $$\vert E\vert =\vert V\vert -1$$. **Spanning trees** of a network are backbones without redundancy; **minimum spanning trees (MST)** (Kruskal, Prim) design cheap connecting infrastructure when cycles are optional.
 
 Cycles create redundancy (good for fault tolerance) and complexity (harder uniqueness of paths). In dependency graphs, cycles can mean deadlock or circular imports. In chemistry, cycles mean rings. In algebraic topology’s discrete cousin, cycles generate homology—optional depth for later.
 

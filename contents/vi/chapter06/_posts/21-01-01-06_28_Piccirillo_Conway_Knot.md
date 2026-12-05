@@ -200,7 +200,7 @@ Cùng với **Allison Miller**, Piccirillo đã chỉ ra rằng hai nút cùng v
 **Định lý (Rasmussen).** Nếu $$K$$ slice trơn thì $$s(K)=0$$.
 </div>
 
-(Tổng quát hơn, $$|s(K)|/2$$ cho cận dưới của giống slice trơn; ở đây ta chỉ cần nó phải bằng không khi nút slice.)
+(Tổng quát hơn, $$\vert s(K)\vert /2$$ cho cận dưới của giống slice trơn; ở đây ta chỉ cần nó phải bằng không khi nút slice.)
 
 ### 6.2. Tính toán cho nút sinh đôi
 

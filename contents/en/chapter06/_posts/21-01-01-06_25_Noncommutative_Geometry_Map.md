@@ -62,7 +62,7 @@ Gelfand–Naimark: a commutative C*-algebra is isomorphic to continuous function
 
 ## 2. Spectral triples (metric idea)
 
-How do you measure the distance between two points $$p$$ and $$q$$ **without drawing any curve between them**? Connes' distance formula flips the definition: instead of minimizing path length from $$p$$ to $$q$$, maximize the difference $$|f(p) - f(q)|$$ over all functions whose slope (gradient) never exceeds $$1$$:
+How do you measure the distance between two points $$p$$ and $$q$$ **without drawing any curve between them**? Connes' distance formula flips the definition: instead of minimizing path length from $$p$$ to $$q$$, maximize the difference $$\vert f(p) - f(q)\vert $$ over all functions whose slope (gradient) never exceeds $$1$$:
 
 $$
 d(p, q) = \sup\bigl\{ |f(p) - f(q)| : \|\nabla f\|_\infty \le 1 \bigr\}.
@@ -87,11 +87,11 @@ Take a discrete space of just **two points** $$X = \{p_1, p_2\}$$—with zero cu
    $$
    [D, a(f)] = \begin{pmatrix} 0 & m \\ m & 0 \end{pmatrix}\begin{pmatrix} f_1 & 0 \\ 0 & f_2 \end{pmatrix} - \begin{pmatrix} f_1 & 0 \\ 0 & f_2 \end{pmatrix}\begin{pmatrix} 0 & m \\ m & 0 \end{pmatrix} = \begin{pmatrix} 0 & m(f_2 - f_1) \\ m(f_1 - f_2) & 0 \end{pmatrix}.
    $$
-3. **Find its operator norm:** For any unit vector $$(u, v)^T$$, $$\|[D, a(f)](u, v)^T\|^2 = m^2|f_1 - f_2|^2(|v|^2 + |u|^2) = m^2|f_1 - f_2|^2$$, so
+3. **Find its operator norm:** For any unit vector $$(u, v)^T$$, $$\|[D, a(f)](u, v)^T\|^2 = m^2\vert f_1 - f_2\vert ^2(\vert v\vert ^2 + \vert u\vert ^2) = m^2\vert f_1 - f_2\vert ^2$$, so
    $$
    \|[D, a(f)]\| = m\,|f_1 - f_2|.
    $$
-4. **Read off the Connes distance:** The slope constraint $$\|[D, a(f)]\| \le 1$$ says $$|f_1 - f_2| \le \frac{1}{m}$$, hence
+4. **Read off the Connes distance:** The slope constraint $$\|[D, a(f)]\| \le 1$$ says $$\vert f_1 - f_2\vert  \le \frac{1}{m}$$, hence
    $$
    d(p_1, p_2) = \sup\bigl\{ |f_1 - f_2| : \|[D, a(f)]\| \le 1 \bigr\} = \frac{1}{m}!
    $$

@@ -53,7 +53,7 @@ $$
 k = \frac{1}{8\pi^2}\int \operatorname{tr}(F\wedge F)
 $$
 
-(up to standard normalizations). A completing-the-square inequality (the Bogomol'nyi bound) guarantees $$S_E[A] \ge \frac{8\pi^2}{g^2}|k|$$, with equality precisely for self-dual or anti-self-dual connections $$F = \pm \star F$$—called **instantons** (coined by Gerard 't Hooft because they are localized in both space and Euclidean time).
+(up to standard normalizations). A completing-the-square inequality (the Bogomol'nyi bound) guarantees $$S_E[A] \ge \frac{8\pi^2}{g^2}\vert k\vert $$, with equality precisely for self-dual or anti-self-dual connections $$F = \pm \star F$$—called **instantons** (coined by Gerard 't Hooft because they are localized in both space and Euclidean time).
 
 ### Explanation: Finding a 1D Instanton and a Nonzero Index by Hand
 
@@ -87,7 +87,7 @@ To experience both "completing the square for a topological lower bound" and "a 
 
 Perturbation theory expands around a fixed vacuum sector in powers of a coupling $$g$$. Topological transitions and many global effects are **non-perturbative**: they sit in $$e^{-c/g^2}$$ packages, smaller than any positive power $$g^n$$ as $$g \to 0^+$$. That is why “we summed all Feynman diagrams” (even formally) is not the same as “we understand the vacuum structure.”
 
-**Core mechanism.** Topology labels connected components / sectors of field space; quantum amplitudes can sum over sectors with weights $$e^{ik\theta} e^{-8\pi^2|k|/g^2}$$ invisible to local power series.
+**Core mechanism.** Topology labels connected components / sectors of field space; quantum amplitudes can sum over sectors with weights $$e^{ik\theta} e^{-8\pi^2\vert k\vert /g^2}$$ invisible to local power series.
 
 ---
 

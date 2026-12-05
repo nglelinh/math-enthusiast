@@ -170,7 +170,7 @@ For flows, max-flow min-cut is a duality theorem in combinatorial clothing.
 
 Whenever you face an optimization problem in engineering or AI, follow four steps—and see how **duality certifies optimality** on a concrete 2-variable Linear Program:
 
-1. **Translate the problem into $$(x, f, \mathcal{X})$$:** Suppose a small workshop builds $$x_1$$ tables ($3 profit each) and $$x_2$$ chairs ($2 profit each), using wood ($$x_1 + x_2 \le 4$$) and labor hours ($$2x_1 + x_2 \le 6$$), with $$x_1, x_2 \ge 0$$.
+1. **Translate the problem into $$(x, f, \mathcal{X})$$:** Suppose a small workshop builds $$x_1$$ tables (\$3 profit each) and $$x_2$$ chairs (\$2 profit each), using wood ($$x_1 + x_2 \le 4$$) and labor hours ($$2x_1 + x_2 \le 6$$), with $$x_1, x_2 \ge 0$$.
 2. **Check convexity and find the primal optimum:** Both the objective $$3x_1 + 2x_2$$ and the feasible polygon are convex (linear!). Testing the four corners of the feasible polygon:
    - $$(0,0) \to 0$$,
    - $$(0,4) \to 8$$,
@@ -179,7 +179,7 @@ Whenever you face an optimization problem in engineering or AI, follow four step
 3. **Certify optimality with dual shadow prices:** Assign shadow price $$y_1 \ge 0$$ to wood and $$y_2 \ge 0$$ to labor so the imputed resource cost covers every product’s profit ($$y_1 + 2y_2 \ge 3$$ and $$y_1 + y_2 \ge 2$$), while minimizing total resource valuation $$4y_1 + 6y_2$$.
    - Try **$$(y_1^*, y_2^*) = (1, 1)$$**: check feasibility $$1 + 2(1) = 3 \ge 3$$ and $$1 + 1 = 2 \ge 2$$.
    - Dual value: $$4(1) + 6(1) = 10$$!
-   - Because any feasible primal profit $$\le$$ any feasible dual cost, hitting $$10 = 10$$ is an **airtight mathematical certificate** that $$(2, 2)$$ is globally optimal—and tells management immediately that buying 1 extra unit of wood or labor increases profit by exactly **$1**!
+   - Because any feasible primal profit $$\le$$ any feasible dual cost, hitting $$10 = 10$$ is an **airtight mathematical certificate** that $$(2, 2)$$ is globally optimal—and tells management immediately that buying 1 extra unit of wood or labor increases profit by exactly **\$1**!
 4. **Match solver to regime:** For structured convex/MIP problems, use interior-point or branch-and-bound solvers; for billion-parameter nonconvex neural nets, use SGD/Adam and validate generalization on held-out data.
 
 **Quick check:** “Optimal” in operations research (an LP with a matching dual certificate) and “training converged” in deep learning (SGD settling in a flat basin) are two very different levels of guarantee.
@@ -301,6 +301,6 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ## Video tham khảo
 
-- **xem trước** — [Gradient descent, how neural networks learn | Deep Learning Chapter 2](https://www.youtube.com/watch?v=IHZwWFHWa-w) — 3Blue1Brown, English. Watch first. “Gradient descent, how neural networks learn | Deep Learning Chapter 2” orients the lesson’s aim: Write a generic optimization problem \min{x\in\mathcal{X}} f(x) and identify objective, variables, and constraints in a word problem.
-- [Gradient Descent, Step-by-Step](https://www.youtube.com/watch?v=sDv4f4s2SB8) — StatQuest with Josh Starmer, English. A second pass once the main claim is in view: Write a generic optimization problem \min{x\in\mathcal{X}} f(x) and identify objective, variables, and constraints in a word problem.
-- [The essence of calculus](https://www.youtube.com/watch?v=WUvTyaaNkzM) — 3Blue1Brown, English. Further depth after the first two, still tied to this lesson: Write a generic optimization problem \min{x\in\mathcal{X}} f(x) and identify objective, variables, and constraints in a word problem.
+- **xem trước** — [Gradient descent, how neural networks learn | Deep Learning Chapter 2](https://www.youtube.com/watch?v=IHZwWFHWa-w) — 3Blue1Brown, English. Watch first. “Gradient descent, how neural networks learn | Deep Learning Chapter 2” orients the lesson’s aim: Write a generic optimization problem $$\min_{x\in\mathcal{X}} f(x)$$ and identify objective, variables, and constraints in a word problem.
+- [Gradient Descent, Step-by-Step](https://www.youtube.com/watch?v=sDv4f4s2SB8) — StatQuest with Josh Starmer, English. A second pass once the main claim is in view: Write a generic optimization problem $$\min_{x\in\mathcal{X}} f(x)$$ and identify objective, variables, and constraints in a word problem.
+- [The essence of calculus](https://www.youtube.com/watch?v=WUvTyaaNkzM) — 3Blue1Brown, English. Further depth after the first two, still tied to this lesson: Write a generic optimization problem $$\min_{x\in\mathcal{X}} f(x)$$ and identify objective, variables, and constraints in a word problem.

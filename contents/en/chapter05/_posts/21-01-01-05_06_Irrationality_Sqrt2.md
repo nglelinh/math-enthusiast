@@ -131,7 +131,7 @@ Suppose $$(a, b)$$ is the *smallest* positive integer pair satisfying $$a^2 = 2b
 
 ### Perspective 3: Sanity Check — Why Does the Proof Break for $$\sqrt{4}$$?
 Try running the same argument on $$p^2 = 4q^2$$:
-- The right side is divisible by $$4 \implies 4 \mid p^2$.
+- The right side is divisible by $$4 \implies 4 \mid p^2$$.
 - But "$$4 \mid p^2 \Rightarrow 4 \mid p$$" is **FALSE!** (For $$p = 2, q = 1$$, $$p^2 = 4$$ is divisible by $$4$$ even though $$p = 2$$ is not.)
 - In valuation language: $$v_2(4q^2) = 2 + 2v_2(q)$$ is **even**, matching $$v_2(p^2) = 2v_2(p)$$—so $$\sqrt{4} = 2$$ safely survives!
 
@@ -271,5 +271,5 @@ Full URL bibliography from video research: `research/video-research/irrationalit
 
 ## Video tham khảo
 
-- **xem trước** — [The Most Beautiful Proof sqrt(2) is Irrational](https://www.youtube.com/watch?v=NegYPgMAua4) — Wrath of Math, English. Watch first. “The Most Beautiful Proof sqrt(2) is Irrational” orients the lesson’s aim: State and prove that \sqrt{2} is irrational via the even-even contradiction in lowest terms.
-- [The 5 Best Proofs that the Square Root of 2 is Irrational](https://www.youtube.com/watch?v=zEXcsZo4hOQ) — Tipping Point Math, English. A second pass once the main claim is in view: State and prove that \sqrt{2} is irrational via the even-even contradiction in lowest terms.
+- **xem trước** — [The Most Beautiful Proof sqrt(2) is Irrational](https://www.youtube.com/watch?v=NegYPgMAua4) — Wrath of Math, English. Watch first. “The Most Beautiful Proof sqrt(2) is Irrational” orients the lesson’s aim: State and prove that $$\sqrt{2}$$ is irrational via the even-even contradiction in lowest terms.
+- [The 5 Best Proofs that the Square Root of 2 is Irrational](https://www.youtube.com/watch?v=zEXcsZo4hOQ) — Tipping Point Math, English. A second pass once the main claim is in view: State and prove that $$\sqrt{2}$$ is irrational via the even-even contradiction in lowest terms.

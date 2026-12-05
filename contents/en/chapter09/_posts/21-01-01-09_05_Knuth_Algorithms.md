@@ -72,7 +72,7 @@ $$
 f(n) = O(g(n))
 $$
 
-when there exist constants $$C > 0$$ and $$n_0$$ such that $$|f(n)| \le C\, g(n)$$ for all $$n \ge n_0$$. Informally, $$f$$ grows at most as fast as $$g$$ up to a constant factor. $$\Omega$$ is a lower-bound twin; $$\Theta$$ is “both $$O$$ and $$\Omega$$.”
+when there exist constants $$C > 0$$ and $$n_0$$ such that $$\vert f(n)\vert  \le C\, g(n)$$ for all $$n \ge n_0$$. Informally, $$f$$ grows at most as fast as $$g$$ up to a constant factor. $$\Omega$$ is a lower-bound twin; $$\Theta$$ is “both $$O$$ and $$\Omega$$.”
 
 **Why asymptotics?** Exact operation counts are brittle across machines; leading-term growth separates $$n \log n$$ sorts from $$n^2$$ sorts as $$n \to \infty$$. Complexity theory’s P vs NP poly-time boundary is a coarse cousin of the same asymptotic mindset.
 
