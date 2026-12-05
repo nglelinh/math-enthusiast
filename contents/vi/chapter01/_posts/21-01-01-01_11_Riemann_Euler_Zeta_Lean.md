@@ -159,7 +159,7 @@ def RiemannHypothesis : Prop :=
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#000;" src="{{ site.baseurl }}/public/videos/reels/rh-euler-zeta-lean_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 45 giây, có nhạc nền; thuyết minh tiếng Việt sẽ được thêm sau. Video đi qua sàng Euler, tích riêng phần hội tụ về $\pi^2/6$, thác triển giải tích, các không điểm trên đường $\operatorname{Re} s = 1/2$, đồ thị $\pi(x)$ so với $x/\ln x$ và $\operatorname{li}(x)$, $10^{13}$ không điểm đã kiểm tra, và các dòng Lean của chứng minh.
+Video dài khoảng 3 phút 45 giây, có nhạc nền; thuyết minh tiếng Việt sẽ được thêm sau. Video đi qua sàng Euler, tích riêng phần hội tụ về $$\pi^2/6$$, thác triển giải tích, các không điểm trên đường $$\operatorname{Re} s = 1/2$$, đồ thị $$\pi(x)$$ so với $$x/\ln x$$ và $$\operatorname{li}(x)$$, $10^{13}$ không điểm đã kiểm tra, và các dòng Lean của chứng minh.
 
 <small>Nhạc nền: "Healing" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. <a href="http://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</a></small>
 

@@ -100,7 +100,7 @@ Ví dụ nhỏ $$27$$ phần tử này hé lộ trọn vẹn chiến lược c�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/zelmanov-three-burnside-problems_vi.mp4"></video>
 </div>
 
-Video dài khoảng 45 giây (có thuyết minh tiếng Việt): phân biệt ba bài toán Burnside, ví dụ $B(d,2)$ cấp $2^d$ và $B(2,3)$ cấp $27$ cùng đồng nhất thức Engel.
+Video dài khoảng 45 giây (có thuyết minh tiếng Việt): phân biệt ba bài toán Burnside, ví dụ $$B(d,2)$$ cấp $$2^d$$ và $$B(2,3)$$ cấp $27$ cùng đồng nhất thức Engel.
 
 ## 2. Giải thích: Con đường 4 bước từ Hall–Higman và Kostrikin đến định lý Zelmanov
 
@@ -137,7 +137,7 @@ $$
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/zelmanov-lie-jordan-proof_vi.mp4"></video>
 </div>
 
-Video dài khoảng 30 giây (có thuyết minh tiếng Việt): con đường 4 bước từ Hall–Higman, Kostrikin ($n=p$) đến đột phá đại số Jordan của Zelmanov ($n=p^k$, Fields 1994).
+Video dài khoảng 30 giây (có thuyết minh tiếng Việt): con đường 4 bước từ Hall–Higman, Kostrikin ($$n=p$$) đến đột phá đại số Jordan của Zelmanov ($$n=p^k$$, Fields 1994).
 
 ## 3. Bảng tổng hợp ba bài toán Burnside và vì sao là Huy chương Fields
 

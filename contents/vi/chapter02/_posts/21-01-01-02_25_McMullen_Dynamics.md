@@ -86,7 +86,7 @@ Bers đặt câu hỏi này năm 1970. Trong bài báo *"Cusps are dense"* (*Ann
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/mcmullen-mandelbrot-renorm_vi.mp4"></video>
 </div>
 
-Video dài khoảng 44 giây (có thuyết minh tiếng Việt): lặp $f_c(z)=z^2+c$ tại $c=0, -2, -1$, cơ chế tái chuẩn hóa sinh bản sao Mandelbrot tí hon và Từ điển Sullivan 2D–3D.
+Video dài khoảng 44 giây (có thuyết minh tiếng Việt): lặp $$f_c(z)=z^2+c$$ tại $$c=0, -2, -1$$, cơ chế tái chuẩn hóa sinh bản sao Mandelbrot tí hon và Từ điển Sullivan 2D–3D.
 
 ## 2. Giả thuyết hàm theta của Kra: tiêu chuẩn khả trung bình sắc bén
 
@@ -136,7 +136,7 @@ $$
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/mcmullen-bers-kra-cusp_vi.mp4"></video>
 </div>
 
-Video dài khoảng 50 giây (có thuyết minh tiếng Việt): bóp thắt mặt giống $g=2$ thành điểm cusp trù mật trên biên Bers và tiêu chuẩn khả trung bình cho giả thuyết hàm theta Kra.
+Video dài khoảng 50 giây (có thuyết minh tiếng Việt): bóp thắt mặt giống $$g=2$$ thành điểm cusp trù mật trên biên Bers và tiêu chuẩn khả trung bình cho giả thuyết hàm theta Kra.
 
 ## 4. Dòng truyền thừa và vì sao là Huy chương Fields
 

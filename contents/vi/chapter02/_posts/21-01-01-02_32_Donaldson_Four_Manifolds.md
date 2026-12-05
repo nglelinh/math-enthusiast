@@ -107,7 +107,7 @@ Và khi đặt chính sự va chạm đó vào phần "đầu mở" của mặt 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/donaldson-intersection-form-e8_vi.mp4"></video>
 </div>
 
-Video dài khoảng 37 giây (có thuyết minh tiếng Việt): dạng giao $Q_X$ ($\mathbb{CP}^2$, $S^2\times S^2$, lưới $E_8$) và cuộc va chạm giữa định lý Freedman (tôpô) với Donaldson (trơn).
+Video dài khoảng 37 giây (có thuyết minh tiếng Việt): dạng giao $$Q_X$$ ($$\mathbb{CP}^2$$, $$S^2\times S^2$$, lưới $$E_8$$) và cuộc va chạm giữa định lý Freedman (tôpô) với Donaldson (trơn).
 
 ## 2. Giải thích: Làm sao phương trình Yang–Mills ép dạng giao phải chéo hóa?
 
@@ -146,7 +146,7 @@ $$
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/donaldson-yang-mills-exotic-r4_vi.mp4"></video>
 </div>
 
-Video dài khoảng 39 giây (có thuyết minh tiếng Việt): không gian moduli instanton 5D, hiện tượng sủi bọt Uhlenbeck và vô hạn cấu trúc trơn ngoại lai trên $\mathbb{R}^4$.
+Video dài khoảng 39 giây (có thuyết minh tiếng Việt): không gian moduli instanton 5D, hiện tượng sủi bọt Uhlenbeck và vô hạn cấu trúc trơn ngoại lai trên $$\mathbb{R}^4$$.
 
 ## 3. Những phát triển về sau và vì sao là Huy chương Fields 1986
 

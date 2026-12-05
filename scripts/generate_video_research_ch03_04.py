@@ -73,7 +73,7 @@ TOPICS: list[dict[str, Any]] = [
         ],
         "path": [
             ("0 Orientation", "3B1B Essence of calculus ch.1", "Derivative as instantaneous rate; integral as accumulation."),
-            ("1 Core toolkit", "Brain Station grad/div/curl", "State slogans for $$\nabla f$$, div, curl with one example each."),
+            ("1 Core toolkit", "Brain Station grad/div/curl", r"State slogans for $$\nabla f$$, div, curl with one example each."),
             ("2 Continuum", "MIT 18.02 / 18.03 samples", "Heat/wave slogans; Newton as ODE."),
             ("3 Course", "Ch.3 calculus essay + DE essay", "FEM weak form sketch; engineering audit exercise."),
         ],

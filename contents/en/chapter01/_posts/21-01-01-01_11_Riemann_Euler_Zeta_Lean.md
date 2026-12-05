@@ -157,7 +157,7 @@ def RiemannHypothesis : Prop :=
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#000;" src="{{ site.baseurl }}/public/videos/reels/rh-euler-zeta-lean_vi.mp4"></video>
 </div>
 
-The video (about 3 min 45 s, music bed; on-screen text is in Vietnamese, narration will be added later) walks through the Euler sieve, partial products converging to $\pi^2/6$, analytic continuation, zeros on $\operatorname{Re} s = 1/2$, $\pi(x)$ against $x/\ln x$ and $\operatorname{li}(x)$, the $10^{13}$ checked zeros, and the scrolling Lean proof.
+The video (about 3 min 45 s, music bed; on-screen text is in Vietnamese, narration will be added later) walks through the Euler sieve, partial products converging to $$\pi^2/6$$, analytic continuation, zeros on $$\operatorname{Re} s = 1/2$$, $$\pi(x)$$ against $$x/\ln x$$ and $$\operatorname{li}(x)$$, the $10^{13}$ checked zeros, and the scrolling Lean proof.
 
 <small>Music: "Healing" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. <a href="http://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</a></small>
 
