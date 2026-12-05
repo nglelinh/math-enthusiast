@@ -225,3 +225,4 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | sat_to_clique.py | SatToClique | sat-to-clique_vi.mp4 (3:54) | 01_03 P vs NP |
 | gradient_descent_quadratic.py | GradientDescentQuadratic | gradient-descent-quadratic_vi.mp4 (3:40) | 03_07 Optimization |
 | handshake_euler.py | HandshakeEuler | handshake-euler_vi.mp4 (3:56) | 03_06 Graph Theory Networks |
+| dft_roots_of_unity.py | DftRootsOfUnity | dft-roots-of-unity_vi.mp4 (3:37) | 06_16 Pontryagin Fourier Duality |

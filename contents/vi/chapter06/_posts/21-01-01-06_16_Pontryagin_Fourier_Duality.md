@@ -122,6 +122,14 @@ Hãy tự tay kiểm tra toàn bộ cơ chế đối ngẫu Pontryagin trên nh�
 
 Đó là lý do Fourier giúp giải phương trình đạo hàm riêng và lọc tín hiệu: một phép toán khó ở phía này trở thành phép nhân đơn giản ở phía kia. Chẳng hạn, làm mờ một bức ảnh bằng bộ lọc Gauss trong miền không gian đòi hỏi phép tích chập nặng nề; nhưng sang miền tần số đối ngẫu, ta chỉ việc *nhân từng điểm* phổ ảnh với một đường cong Gauss rồi biến đổi ngược lại.
 
+### Video ngắn: Căn của đơn vị và biến đổi Fourier rời rạc
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/dft-roots-of-unity_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 37 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: tám căn bậc tám của $$1$$, $$\omega=e^{2\pi i/8}$$, $$\omega^8=1$$ (nhóm $$\mathbb{Z}/8$$ viết bằng phép quay); đặc trưng $$\chi_j(k)=\omega^{jk}$$ với $$\omega^{j(a+b)}=\omega^{ja}\omega^{jb}$$; tổng các vectơ nối đuôi khép kín: $$\sum_k\omega^{jk}=\frac{1-\omega^{jN}}{1-\omega^j}=0$$ khi $$N$$ không chia hết $$j$$, bằng $$N$$ khi chia hết; $$F(j)=\sum_k f(k)\omega^{-jk}$$ như phép quấn tín hiệu quanh đường tròn; công thức ngược $$f(k)=\frac1N\sum_j F(j)\omega^{jk}$$ bằng cách đổi thứ tự tổng; định lý tích chập: đặt $$k=m+n$$, tách $$\omega^{-j(m+n)}=\omega^{-jm}\omega^{-jn}$$, được $$\widehat{f*g}=F\cdot G$$; $$12\times 13$$ là tích chập các chữ số $$[1,5,6]$$; FFT: $$N\log N$$ thay vì $$N^2$$. Câu đố cuối: với $$N=6$$, tính $$\sum_k\omega^{2k}$$ và $$\sum_k\omega^{6k}$$.
+
 ---
 
 ## 4. Ba ví dụ

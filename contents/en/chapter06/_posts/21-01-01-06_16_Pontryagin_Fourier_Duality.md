@@ -120,6 +120,14 @@ Let us verify the entire Pontryagin machine by hand on the smallest finite group
 
 That table is why Fourier methods solve PDEs and filter signals: hard operations on one side become simple multiplications on the other.
 
+### Short video: Roots of unity and the discrete Fourier transform
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/dft-roots-of-unity_vi.mp4"></video>
+</div>
+
+About 3 min 37 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers the eight eighth roots of $$1$$, $$\omega=e^{2\pi i/8}$$, $$\omega^8=1$$ (the group $$\mathbb{Z}/8$$ written as rotations); characters $$\chi_j(k)=\omega^{jk}$$ with $$\omega^{j(a+b)}=\omega^{ja}\omega^{jb}$$; head-to-tail vector sums close up: $$\sum_k\omega^{jk}=\frac{1-\omega^{jN}}{1-\omega^j}=0$$ unless $$N$$ divides $$j$$, in which case it is $$N$$; $$F(j)=\sum_k f(k)\omega^{-jk}$$ as winding the signal around the circle; the inverse formula $$f(k)=\frac1N\sum_j F(j)\omega^{jk}$$ by swapping the sums; convolution theorem: set $$k=m+n$$, split $$\omega^{-j(m+n)}=\omega^{-jm}\omega^{-jn}$$, get $$\widehat{f*g}=F\cdot G$$; $$12\times 13$$ as a convolution of digits $$[1,5,6]$$; FFT: $$N\log N$$ instead of $$N^2$$. Closing puzzle: for $$N=6$$, compute $$\sum_k\omega^{2k}$$ and $$\sum_k\omega^{6k}$$.
+
 ---
 
 ## 4. Three laboratory examples
