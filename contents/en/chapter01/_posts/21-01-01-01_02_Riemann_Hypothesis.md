@@ -11,7 +11,7 @@ categories:
 
 In the autumn of 1859, the young German mathematician Bernhard Riemann submitted a memoir just eight pages long to the Berlin Academy of Sciences. He could hardly have imagined that those eight pages would become the most celebrated unsolved mystery in pure mathematics. Looking at the prime numbers—the discrete "atoms" of arithmetic scattered seemingly at random along the number line—Riemann heard a symphony. He discovered that the rhythm of the primes is governed by the zeros of a single complex function: the **Riemann zeta function**, $$\zeta(s)$$.
 
-More than a century and a half later, the **Riemann Hypothesis (RH)** stands as the crown jewel of the Clay Millennium Prize Problems. It is far more than a million-dollar puzzle about a complex function; it is the decisive question about how much deep order lives inside the integers.
+More than a century and a half later, the **Riemann Hypothesis (RH)** stands as the crown jewel of the Clay Millennium Prize Problems. It is far more than a million-dollar puzzle about a complex function; it is the decisive question about how much deep order lives inside the integers. On 20 November 2026 Levent Alpöge released a machine-checked Lean proof of RH; as of 4 December 2026 the Clay Institute is still monitoring it and has not awarded the prize (see *Status* near the end and the [Lean proof lesson]({{ site.baseurl }}/contents/en/chapter01/01_11_Riemann_Euler_Zeta_Lean/)).
 
 This is the **Section 1 flagship** reading for the Math Enthusiast seminar: a careful, intuition-first tour of **what RH says**, **why zeros of a complex function control the primes**, **what evidence and partial theorems exist**, and **what mathematics blossomed around the question**.
 
@@ -169,7 +169,7 @@ The series $$\sum n^{-s}$$ only converges when $$\operatorname{Re}(s)>1$$. Plugg
    $$
    For $$\operatorname{Re}(s) > 1$$, a quick algebraic check shows $$\eta(s) = (1 - 2^{1-s})\zeta(s)$$, so $$\zeta(s) = \frac{\eta(s)}{1 - 2^{1-s}}$$. Because the signs alternate, $$\eta(s)$$ converges for **all $$\operatorname{Re}(s) > 0$$**! With one line of algebra, the door into the entire critical strip $$0 < \operatorname{Re}(s) < 1$$ swings wide open.
 
-With deeper tools, Riemann extended $$\zeta(s)$$ to a **meromorphic** function on the entire complex plane: holomorphic everywhere except for a **simple pole at $$s=1$$**. He also proved a **functional equation** linking $$\zeta(s)$$ to $$\zeta(1-s)$$ (packaged with a Gamma factor into a completed xi-function symmetric across $$\operatorname{Re}(s)=1/2$$). What matters most:
+With deeper tools, Riemann extended $$\zeta(s)$$ to a **meromorphic** function on the entire complex plane: holomorphic everywhere except for a **simple pole at $$s=1$$**. He also proved a **functional equation** linking $$\zeta(s)$$ to $$\zeta(1-s)$$ (packaged with a Gamma factor into the completed xi-function $$\xi(s)=\tfrac12 s(s-1)\pi^{-s/2}\Gamma(s/2)\zeta(s)$$, which satisfies $$\xi(s)=\xi(1-s)$$). Note that $$|\zeta(\sigma+it)|$$ itself is **not** symmetric across $$\operatorname{Re}(s)=1/2$$ (the left side is usually larger); $$|\xi|$$ is mirror-symmetric because $$\xi(1-\sigma+it)=\xi(\sigma-it)=\overline{\xi(\sigma+it)}$$. So the **locations of the zeros** are symmetric across that line. What matters most:
 
 1. Zeta is well-defined across the entire plane, far beyond the original series.
 2. The reflection symmetry $$s \leftrightarrow 1-s$$ makes the vertical line $$\operatorname{Re}(s)=1/2$$ the natural mirror axis.
@@ -243,7 +243,7 @@ This reel pairs the Dirichlet series $$\zeta(s) = \sum_{n=1}^{\infty} \frac{1}{n
 - It does not claim that primes are “random” in a naive sense—though random models are useful heuristics.
 - It is not settled by computing the first $$N$$ zeros on the line, for any finite $$N$$.
 
-**What RH *does* say.** Among all zeros that affect prime distribution through explicit formulas, none sit off the line of symmetry. Even a single off-line zero (say at $$\beta = 0.6$$) would inject dramatically larger oscillations into $$\pi(x)-\operatorname{li}(x)$$.
+**What RH *does* say.** Among all zeros that affect prime distribution through explicit formulas, none sit off the line of symmetry. Even a single off-line zero with real part $$\beta>1/2$$ (say $$\beta = 0.6$$) would make $$\pi(x)-\operatorname{li}(x)$$ oscillate with size about $$x^{\beta}$$ (up to log factors), far larger than $$\sqrt{x}$$. The primes would not become "chaotic": their density would still be about $$1/\log x$$ by the prime number theorem; only the fluctuations around $$\operatorname{li}(x)$$ would be larger.
 
 ---
 
@@ -277,9 +277,25 @@ $$
 
 **Harmonics picture (Quanta / Kontorovich).** Think of a modified prime-counting staircase (stepping by $$\log p$$ at prime powers). Riemann showed this staircase can be rebuilt by summing **oscillatory harmonics** attached to the zeta zeros: a main contribution associated with the pole at $$s=1$$, plus corrections from each non-trivial zero—just like summing sine waves in a Fourier series to reconstruct a step function. **Where** those zeros sit (how large $$\beta=\operatorname{Re}(\rho)$$ can be) controls how large the remaining error can be—hence RH’s grip on prime distribution.
 
+**Stated precisely.** The staircase stepping by $$\log p$$ is Chebyshev's $$\psi(x)$$, and von Mangoldt's explicit formula (1895) is an **exact identity** (with the mean value at jumps):
+
+$$
+\psi(x) = x - \sum_{\rho} \frac{x^{\rho}}{\rho} - \log 2\pi - \tfrac12 \log\bigl(1-x^{-2}\bigr).
+$$
+
+Riemann's original 1859 formula is for $$J(x)=\sum_{n\ge 1} \tfrac1n \pi(x^{1/n})$$: $$J(x)=\operatorname{Li}(x)-\sum_{\rho}\operatorname{Li}(x^{\rho})-\log 2+\int_x^\infty \frac{dt}{t(t^2-1)\log t}$$, and $$\pi(x)$$ is recovered from $$J$$ by Möbius inversion. The popular form $$\pi(x)\approx\operatorname{Li}(x)-\sum_\rho \operatorname{Li}(x^{\rho})$$ is only shorthand for the leading terms, not an exact identity for $$\pi(x)$$.
+
 ![Prime-counting staircase vs smooth approximation]({{ site.baseurl }}/img/chapter_img/rh_prime_counting_harmonics_quanta.jpg)
 
 *Figure. Staircase of primes (or a close relative) versus a smooth main term; zeros supply the “music” of the error (source: Quanta).*
+
+### Short video: The zeta landscape and its zero valleys
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/zeta-landscape-valleys_vi.mp4"></video>
+</div>
+
+About 5 min 19 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers the primes on the number line and their gaps; the Euler product at $$s=2$$; $$\zeta(x)$$ on the real axis with the pole at $$x=1$$ and the trivial zeros $$-2,-4,-6,-8$$; a wireframe of $$|\zeta(\sigma+it)|$$ built from computed values, flying along the critical line through the zeros at $$t\approx 14.13,\ 21.02,\ 25.01,\ 30.42,\ 32.94,\ldots$$; a morph to $$|\xi|$$ (log scale, normalised per row $$t$$) that shows the mirror symmetry $$\xi(s)=\xi(1-s)$$; von Mangoldt's explicit formula for $$\psi(x)$$ with 1 to 200 zeros; the error $$\pi(x)-\operatorname{li}(x)$$ up to $$10^6$$ against the amplitude $$x^{\beta}$$ of a hypothetical off-line zero; the machine checks (Gourdon 2004; Platt & Trudgian 2021); the status of the Lean proof and the Clay prize as of 4 December 2026; and a symmetry puzzle.
 
 ---
 
@@ -301,7 +317,7 @@ Hardness here means **resistance of the exact statement**, not lack of progress.
 
 ### Numerical evidence
 
-More than $$10^{13}$$ (ten trillion) non-trivial zeros have been computed and verified to lie on the critical line. This is strong evidence and a technological achievement; it is **not** a proof. In number theory, patterns can hold up to staggering heights before breaking (remember Littlewood's theorem that $$\pi(x) - \operatorname{li}(x)$$ eventually changes sign!). A single counterexample at enormous height would disprove RH; brute-force checking cannot reach infinity.
+In 2004 Gourdon (with Demichel) checked the first $$10^{13}$$ zeros (up to height about $$2.44\cdot 10^{12}$$), but that computation was not published in a refereed journal. The rigorous published record is by **Platt and Trudgian** (*Bull. London Math. Soc.* 53, 2021; arXiv:2004.09765): using interval arithmetic they proved RH up to height $$3\,000\,175\,332\,800$$, i.e. the first $$12\,363\,153\,437\,138$$ non-trivial zeros all have real part $$1/2$$. This is strong evidence and a technological achievement; it is **not** a proof. In number theory, patterns can hold up to staggering heights before breaking (remember Littlewood's theorem that $$\pi(x) - \operatorname{li}(x)$$ eventually changes sign!). A single counterexample at enormous height would disprove RH; brute-force checking cannot reach infinity.
 
 ### Theoretical partial results
 
@@ -365,9 +381,9 @@ Popular lectures (Quanta/Kontorovich; Conrey; Vaaler) and surveys (Bombieri Clay
 | Zero-free regions near $$\operatorname{Re}(s)=1$$ | Classical and modern refinements control some error terms | Width still far from the critical line |
 | Zeros *on* the critical line | Positive proportion results (Hardy–Littlewood → Selberg → Levinson → Conrey lineage) | **100%** of non-trivial zeros on the line |
 | Function-field / finite-field analogues | Weil / Deligne: RH-type statements **proved** for zeta of curves (and more) over finite fields | Does not automatically transfer to $$\zeta(s)$$ |
-| Numerical verification | Trillions of zeros checked on the line | Evidence, **not** a proof |
+| Numerical verification | Over 12 trillion zeros checked on the line (Platt–Trudgian 2021) | Evidence, **not** a proof |
 
-**Status (as of 2026):** the Riemann Hypothesis for the classical zeta function remains **open**—one of the six unsolved Clay Millennium problems.
+**Status (as of 4 December 2026):** on 20 November 2026 Levent Alpöge released a proof of the Riemann Hypothesis (together with GRH for Dirichlet $$L$$-functions) as a Lean library of about 17.37 million lines. On 21 November 2026 the Lean FRO and the Mathlib Initiative confirmed that the proved statement is Mathlib's `RiemannHypothesis` and that several independent proof checkers accept the exported proof. The Clay Mathematics Institute's statement of 4 December 2026 says it is monitoring the claim and awaits a rigorous human understanding of the proof; the one-million-dollar prize has **not** been awarded. See the [Lean proof lesson]({{ site.baseurl }}/contents/en/chapter01/01_11_Riemann_Euler_Zeta_Lean/).
 
 **Note-taking tip after videos:** write two sentences after any talk: (1) what RH *says*; (2) what kind of "evidence" the talk presented (computation, density theorem, or analogue)—never "they checked many zeros, so RH is true."
 

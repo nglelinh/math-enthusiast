@@ -173,6 +173,20 @@ Same pipeline as Batch 6, at 30 fps: `REEL_LANG=vi manim -qh --frame_rate 30 pri
 The scene asserts its numbers (π(10^6) = 78 498, li(10^6) ≈ 78 628, partial products, zeros, |π − li| inside the band up to 10^6).
 `REEL_LANG=vi manim -qh --frame_rate 30 rh_lean.py RHLean` -> compress -> `python rh_lean_vo.py music <compressed.mp4> ../../public/videos/reels/rh-euler-zeta-lean_vi.mp4`; later `synth`, re-render, compress, `mux`.
 
+## Batch 9: Zeta landscape, the valleys of the zeros (vi only; silent first, Gemini TTS / ElevenLabs voiceover later)
+
+| scene file | class | slug | lesson |
+|---|---|---|---|
+| zeta_landscape.py (data: zeta_landscape_math.py, voice: zeta_landscape_vo.py, script: vo_scripts_zeta_landscape.py) | ZetaLandscape | zeta-landscape-valleys | chapter01 01_02 Riemann Hypothesis (vi + en) |
+
+11 beats (about 5 min 19 s): prime gaps, Euler sum vs product -> π²/6, ζ on the real axis (pole, trivial zeros), 3D terrain of |ζ(σ+it)| for −0,5 ≤ σ ≤ 1,5, 0 ≤ t ≤ 45
+(custom numpy projection, rotating camera), flyover along σ = 1/2 with a comet pen and a mini |ζ(1/2+it)| plot, morph to |ξ| with the mirror line and the cut at σ = 1/2,
+explicit formula ψ(x) with 1…200 zero waves, the x^β error (β slider, π − li inside the Schoenfeld band, von Koch 1901), numerics on a log ruler (Gourdon 2004 not refereed; Platt–Trudgian 2021:
+T = 3 000 175 332 800, 12 363 153 437 138 zeros), status timeline as of 04/12/2026 (Lean 20/11, Lean FRO & Mathlib 21/11, Clay 04/12: prize not awarded), symmetry puzzle.
+`zeta_landscape_math.py` computes the grid with mpmath (cached in `vo/zeta_landscape/cache.npz`, ~30 s to rebuild) and asserts its numbers (8 zeros below t = 45, ξ mirror symmetry, Euler sums, π(10^6), band, N(T)).
+Test one beat: `ZL_ONLY=flyover REEL_LANG=vi manim -ql zeta_landscape.py ZetaLandscape`.
+`REEL_LANG=vi manim -qh --frame_rate 30 zeta_landscape.py ZetaLandscape` -> compress (crf 24) -> `../../public/videos/reels/zeta-landscape-valleys_vi.mp4`; later `python zeta_landscape_vo.py synth`, re-render, compress, `mux`.
+
 ## Hiệu ứng phát sáng (fx_glow.py)
 
 `fx_glow.py` gom các hiệu ứng dùng lại: `glow_dot` (chấm + quầng), `comet_trail` (vệt mờ dần), `lit_path` (đường được vẽ sáng),
