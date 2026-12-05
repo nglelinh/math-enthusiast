@@ -116,7 +116,9 @@ First great paradox of Kakeya theory: **empty of area, full of dimension**. **Mi
 
 ### 1.4 The Kakeya set conjecture and status
 
+<div class="textbook-statement" markdown="1">
 **Conjecture (slogan).** Every Kakeya set in $$\mathbb{R}^n$$ has Hausdorff (and Minkowski) dimension $$n$$.
+</div>
 
 | Dimension | Status (studio-level) |
 |-----------|------------------------|

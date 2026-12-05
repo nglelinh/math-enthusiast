@@ -73,7 +73,7 @@ nối giá trị tại $$s$$ với giá trị tại $$1 - s$$. Thừa số $$\si
 
 Mọi không điểm còn lại (gọi là **không điểm không tầm thường**) nằm trong **dải tới hạn** $$0 < \operatorname{Re} s < 1$$, và đối xứng qua đường $$\operatorname{Re} s = \tfrac12$$.
 
-<div class="textbook-definition" markdown="1">
+<div class="textbook-statement" markdown="1">
 **Giả thuyết Riemann (RH).** Mọi không điểm không tầm thường của $$\zeta(s)$$ đều có phần thực bằng $$\tfrac12$$.
 </div>
 

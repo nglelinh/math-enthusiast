@@ -73,7 +73,7 @@ relating $$s$$ and $$1-s$$. The factor $$\sin(\pi s/2)$$ vanishes at $$s = -2, -
 
 All other zeros (the **nontrivial zeros**) lie in the **critical strip** $$0 < \operatorname{Re} s < 1$$, symmetric about the line $$\operatorname{Re} s = \tfrac12$$.
 
-<div class="textbook-definition" markdown="1">
+<div class="textbook-statement" markdown="1">
 **Riemann Hypothesis (RH).** Every nontrivial zero of $$\zeta(s)$$ has real part $$\tfrac12$$.
 </div>
 

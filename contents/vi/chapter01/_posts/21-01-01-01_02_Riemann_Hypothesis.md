@@ -210,7 +210,9 @@ Video dài khoảng 3 phút 35 giây, có thuyết minh tiếng Việt: các đi
 
 ## 4. Phát biểu giả thuyết Riemann
 
+<div class="textbook-statement" markdown="1">
 **Giả thuyết Riemann.** Mọi không điểm không tầm thường của $$\zeta(s)$$ đều có phần thực bằng đúng $$1/2$$.
+</div>
 
 Nói cách khác, mọi không điểm không tầm thường đều đứng thẳng hàng trên **đường thẳng tới hạn**
 

@@ -342,7 +342,9 @@ Then $$\mathcal{H}^s(A)\ge \mu(A)/C>0$$, and therefore $$\dim_H(A)\ge s$$.
 
 ## 3. The Kakeya set conjecture
 
+<div class="textbook-statement" markdown="1">
 **Conjecture.** Every Kakeya set $$K\subset\mathbb{R}^n$$ satisfies $$\dim_H(K)=\dim_M(K)=n$$.
+</div>
 
 | $$n$$ | Status |
 |-------|--------|

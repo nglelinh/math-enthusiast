@@ -208,7 +208,9 @@ About 4 minutes (silent, with on-screen captions): the factorial points $$n!=\Ga
 
 ## 4. Statement of the Riemann Hypothesis
 
+<div class="textbook-statement" markdown="1">
 **Riemann Hypothesis.** Every non-trivial zero of $$\zeta(s)$$ has real part exactly $$1/2$$.
+</div>
 
 Equivalently: every non-trivial zero lies on the **critical line**
 
