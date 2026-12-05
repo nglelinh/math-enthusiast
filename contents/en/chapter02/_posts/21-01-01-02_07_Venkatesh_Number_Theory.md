@@ -102,7 +102,9 @@ The geometry of $$\Gamma\backslash G/K$$ carries three interlocking layers of ar
 - **Closed geodesics and periodic orbits:** Their lengths and distributions encode class numbers and periods of quadratic fields.
 - **Cohomology and homology:** Topological invariants of $$\Gamma\backslash G/K$$ carry Galois representations and special $$L$$-values.
 
+<div class="textbook-statement" markdown="1">
 **Takeaway.** Number-theoretic objects (modular forms, $$L$$-functions) are simultaneously spectral and geometric objects on arithmetic quotients. Venkatesh’s work exploits that dictionary in both directions.
+</div>
 
 ---
 

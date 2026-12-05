@@ -103,7 +103,9 @@ Hai bài toán này liên quan nhưng không giống nhau. Có những vùng cho
 
 Chỉ sau **một nhát cắt và một cú trượt**, bạn đã giảm ngay **25% diện tích** mà không đánh mất một độ góc nào! Nếu tiếp tục chia nhỏ đáy thành $$2^k$$ tam giác mảnh và trượt chồng chúng theo quy tắc **cây Perron** (giống như xếp các nan mành sáo đan chéo nhau), tổng diện tích có thể co nhỏ hơn bất kỳ $$\varepsilon > 0$$ nào (giảm chậm theo cỡ $$1/\log k$$). Ghép ba cây Perron thành hình "con cá" để phủ đủ $$180^\circ$$, ta thu được vùng quay cây kim có diện tích nhỏ tùy ý.
 
+<div class="textbook-statement" markdown="1">
 **Ý chính.** Chồng lấn không phải là lỗi; đó là cơ chế hình học để tiết kiệm diện tích.
+</div>
 
 ### 1.3 Số chiều khác với độ đo
 

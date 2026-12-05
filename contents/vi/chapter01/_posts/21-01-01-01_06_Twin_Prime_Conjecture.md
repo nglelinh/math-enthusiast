@@ -215,7 +215,11 @@ Có thể làm toán "xung quanh" giả thuyết sinh đôi cả đời (sàng, 
 
 ## 7. Polignac, các bộ số nguyên tố, và bài thực hành với dữ liệu
 
-**Giả thuyết de Polignac:** mọi số chẵn dương $$2k$$ đều xuất hiện vô hạn lần dưới dạng hiệu của hai số nguyên tố. Sinh đôi là trường hợp $$k=1$$. Các định lý về khoảng cách bị chặn cho thấy *ít nhất một* hiệu chẵn trong một tập chấp nhận được hữu hạn xuất hiện vô hạn lần, nhưng chưa xác định được hiệu đó bằng 2.
+<div class="textbook-statement" markdown="1">
+**Giả thuyết de Polignac.** Mọi số chẵn dương $$2k$$ đều xuất hiện vô hạn lần dưới dạng hiệu của hai số nguyên tố.
+</div>
+
+Sinh đôi là trường hợp $$k=1$$. Các định lý về khoảng cách bị chặn cho thấy *ít nhất một* hiệu chẵn trong một tập chấp nhận được hữu hạn xuất hiện vô hạn lần, nhưng chưa xác định được hiệu đó bằng 2.
 
 **Bộ số nguyên tố.** Tổng quát hơn: xét bộ $$n+h_1,\ldots,n+h_m$$ đồng thời là số nguyên tố, với các độ dịch $$h_i$$ chấp nhận được (không phủ hết mọi lớp thặng dư modulo một số nguyên tố nhỏ nào). Hardy–Littlewood dự đoán công thức tiệm cận cho số bộ như vậy. Định lý Green–Tao (có cấp số cộng dài tùy ý gồm toàn số nguyên tố) là một thành công rực rỡ khác, dựa nhiều vào tổ hợp cộng tính hơn là sàng thuần túy, nhưng cùng thuộc chủ đề "số nguyên tố chứa nhiều cấu trúc phong phú".
 

@@ -58,11 +58,15 @@ Nói ngắn gọn: **tự nhiên hiếm khi viết ra đáp án cuối cùng; t�
 
 **Ví dụ trực quan bằng số.** Giả sử một chiếc ô tô tăng tốc đều từ trạng thái đứng yên với vận tốc $$v(t) = 2t\text{ (m/s)}$$. Sau $$t=5$$ giây, vận tốc tức thời là $$10\text{ m/s}$$, nhưng quãng đường đi được không phải $$10 \times 5 = 50\text{ m}$$, mà là diện tích tam giác dưới đường thẳng $$v(t)$$: $$\int_0^5 2t\,dt = \left. t^2 \right\vert _0^5 = 25\text{ m}$$. Nhờ biết nguyên hàm $$F(t)=t^2$$ có đạo hàm đúng bằng $$2t$$, ta không cần cộng hàng triệu đoạn đường siêu nhỏ bằng tay.
 
-**Định lý cơ bản của giải tích** nối hai ý tưởng này thành một bộ máy duy nhất: với các giả thiết phù hợp, lấy đạo hàm và lấy tích phân là hai phép toán ngược nhau:
+Định lý cơ bản của giải tích nối hai ý tưởng này thành một bộ máy duy nhất.
+
+<div class="textbook-theorem" markdown="1">
+**Định lý cơ bản của giải tích.** Với các giả thiết phù hợp, lấy đạo hàm và lấy tích phân là hai phép toán ngược nhau:
 
 $$
 \int_a^b f(x)\,dx = F(b)-F(a)\quad\text{khi }F'=f.
 $$
+</div>
 
 **Vì sao định lý này lại hữu ích đến thế?** Vì trước Newton và Leibniz, muốn tính diện tích một hình cong hay thể tích một thùng rượu, người ta phải nghĩ ra một mẹo hình học riêng cho từng hình. Định lý cơ bản biến bài toán cộng dồn vô hạn cực khó thành bài toán tìm ngược đạo hàm — và đặt nền móng cho toàn bộ vật lý hiện đại.
 
@@ -74,13 +78,15 @@ Tóm lại: **giải tích là ngôn ngữ toán học của sự thay đổi li
 
 Về lịch sử, giải tích ra đời từ các bài toán hình học (vẽ tiếp tuyến, đo diện tích) rồi nhanh chóng trở thành động cơ của **động lực học**. Newton và Leibniz không chỉ nghĩ ra vài mẹo tính toán; họ tạo ra một ngôn ngữ để biến các định luật tự nhiên thành phương trình có thể giải được.
 
-**Định luật hai Newton** trong một chiều,
+<div class="textbook-statement" markdown="1">
+**Định luật hai Newton** (một chiều).
 
 $$
-m \frac{d^2 x}{dt^2} = F\bigl(x,\tfrac{dx}{dt},t\bigr),
+m \frac{d^2 x}{dt^2} = F\bigl(x,\tfrac{dx}{dt},t\bigr).
 $$
+</div>
 
-đã là một phương trình vi phân: ẩn số không còn là một con số mà là cả một *hàm số* $$x(t)$$.
+Đây đã là một phương trình vi phân: ẩn số không còn là một con số mà là cả một *hàm số* $$x(t)$$.
 
 **Ví dụ cụ thể: hệ giảm xóc ô tô.** Khi bánh xe đi qua một gờ giảm tốc, lò xo kéo bánh xe về vị trí cân bằng với lực $$-kx$$, còn ống giảm chấn cản chuyển động với lực $$-c\frac{dx}{dt}$$. Định luật Newton lập tức cho ra phương trình:
 

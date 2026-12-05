@@ -268,7 +268,9 @@ Bài này không có bộ tài liệu video riêng của khóa học.
 5. Tìm trên arXiv: [Deligne Weil](https://arxiv.org/search/?query=Deligne+Weil&searchtype=all).
 6. Trong khóa học: [RH]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/); [Tổng quan về Giải Abel]({{ site.baseurl }}/contents/vi/chapter08/08_02_Giai_Abel_la_gi/).
 
+<div class="textbook-statement" markdown="1">
 **Ghi nhớ:** Đây là tương tự giả thuyết Riemann của Weil trên trường hữu hạn, **không** phải giả thuyết Riemann cổ điển, **không** phải giả thuyết Hodge, **không** phải các giả thuyết chuẩn.
+</div>
 
 ---
 

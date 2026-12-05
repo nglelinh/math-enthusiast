@@ -93,7 +93,9 @@ $$
 
 Các điểm tới hạn của $$S$$ thỏa mãn phương trình Yang–Mills, một dạng tổng quát phi tuyến của phương trình Maxwell. **Instanton** là các nghiệm có tác dụng hữu hạn trên những đa tạp 4 chiều thích hợp; tôpô (số Chern) đã nối giải tích PDE với lý thuyết các lớp đặc trưng và dẫn tới những đột phá vĩ đại trong hình học 4 chiều (Donaldson, Uhlenbeck).
 
+<div class="textbook-statement" markdown="1">
 **Ý chính hình học:** Tính dư thừa chuẩn địa phương (biến đổi $$A$$ bởi $$g(x)\in G$$ mà không làm thay đổi nội dung vật lý) buộc ta phải dùng ngôn ngữ hình học của **phân thớ chính và liên thông**. Đó là lý do vật lý hạt và hình học vi phân chia sẻ chung một bộ từ vựng.
+</div>
 
 ---
 

@@ -55,7 +55,9 @@ Hãy kiểm tra trực giác "vòng dây" ở hai chiều quen thuộc:
 
 Ở hai chiều, định lý phân loại các mặt cho biết mặt đóng đơn liên duy nhất là mặt cầu $$S^2$$ (với mặt định hướng được: giống 0). Ở ba chiều, Poincaré hỏi:
 
-**Giả thuyết Poincaré (3 chiều).** Mọi đa tạp 3 chiều đóng (compact, không biên) và đơn liên đều đồng phôi với $$S^3$$.
+<div class="textbook-theorem" markdown="1">
+**Giả thuyết Poincaré (3 chiều, nay là định lý Perelman).** Mọi đa tạp 3 chiều đóng (compact, không biên) và đơn liên đều đồng phôi với $$S^3$$.
+</div>
 
 ---
 
@@ -68,7 +70,13 @@ Một nghịch lý trớ trêu bậc nhất của lịch sử toán học là **
 
 Vì sao chiều 3 lại ngoan cố đến thế? Ở chiều $$\ge 5$$, không gian có đủ "chỗ trống" để các vòng dây và mảnh phẫu thuật trượt tránh nhau không bị vướng nút; còn ở chiều 2 thì đủ đơn giản để cắt dán bằng tay. Chiều 3 rơi đúng vào vùng kẹt ở giữa: quá chật cho kỹ thuật của chiều cao, nhưng quá phức tạp cho cắt dán của chiều 2.
 
-**Giả thuyết hình học hóa** của William Thurston đề xuất một định lý cấu trúc toàn diện cho mọi đa tạp 3 chiều đóng: sau khi cắt theo một số mặt cầu và torus nhất định (phân rã nguyên tố và phân rã JSJ), mỗi mảnh nhận một trong tám cấu trúc hình học. Giả thuyết Poincaré là trường hợp đặc biệt: đa tạp 3 chiều đóng đơn liên thì nhận hình học cầu, nên là $$S^3$$.
+William Thurston đề xuất một định lý cấu trúc toàn diện cho mọi đa tạp 3 chiều đóng:
+
+<div class="textbook-theorem" markdown="1">
+**Giả thuyết hình học hóa (Thurston; Perelman chứng minh).** Sau khi cắt một đa tạp 3 chiều đóng theo một số mặt cầu và torus nhất định (phân rã nguyên tố và phân rã JSJ), mỗi mảnh nhận một trong tám cấu trúc hình học.
+</div>
+
+Giả thuyết Poincaré là trường hợp đặc biệt: đa tạp 3 chiều đóng đơn liên thì nhận hình học cầu, nên là $$S^3$$.
 
 ---
 

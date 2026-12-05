@@ -89,7 +89,11 @@ $$
 
 The final layer often is linear (or softmax-linear) for classification: scores $$Wh+b$$ over classes. Softmax turns scores into a probability vector; the linear algebra produced the scores.
 
-**Universal approximation** theorems say shallow wide networks can approximate continuous functions on compact sets, but depth often yields better *inductive bias* and parameter efficiency for the same accuracy. Linear algebra alone does not pick the architecture; it *implements* whatever architecture you chose.
+<div class="textbook-theorem" markdown="1">
+**Universal approximation theorem.** A shallow network (one hidden layer) that is wide enough can approximate any continuous function on a compact set.
+</div>
+
+Depth still matters: it often yields better *inductive bias* and parameter efficiency for the same accuracy. Linear algebra alone does not pick the architecture; it *implements* whatever architecture you chose.
 
 ---
 

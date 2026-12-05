@@ -65,8 +65,10 @@ Tích vô hướng $$\langle u,v\rangle=u^\top v$$ và độ tương đồng cos
 
 Ánh xạ $$x\mapsto Ax$$ có thể xoay, co giãn, làm trượt hoặc chiếu cả đám mây dữ liệu để các nhóm giống nhau xích lại gần nhau hơn.
 
+<div class="textbook-statement" markdown="1">
 **Ý chính.**  
 *Học máy biến dữ liệu thô thành vectơ, rồi học một chuỗi biến đổi hình học sao cho bài toán phân loại hay dự đoán trở nên dễ giải chỉ bằng một lát cắt phẳng.*
+</div>
 
 ---
 
@@ -111,7 +113,11 @@ $$
 
 Với bài toán phân loại, lớp cuối cùng thường là tuyến tính rồi qua softmax: điểm số (logit) cho các lớp là $$Wh+b$$, và softmax biến các điểm số này thành một vectơ xác suất dương có tổng bằng 1. Phần tạo ra ranh giới phân tách vẫn là đại số tuyến tính; xác suất chỉ là cách đọc kết quả dễ hiểu cho con người.
 
-**Định lý xấp xỉ phổ quát** nói rằng một mạng nông (chỉ một tầng ẩn) nhưng đủ rộng có thể xấp xỉ mọi hàm liên tục trên một tập đóng bị chặn. Vậy tại sao thực tế người ta vẫn xây mạng sâu hàng chục, hàng trăm tầng? Vì mạng sâu khai thác được **cấu trúc phân cấp** của thế giới thật (pixel → cạnh → bộ phận → vật thể) nên thường cần ít tham số hơn theo cấp số mũ so với mạng nông để đạt cùng độ chính xác. Bản thân đại số tuyến tính không tự chọn kiến trúc; nó là bộ máy *thực thi* thiên hướng quy nạp (inductive bias) mà con người thiết kế.
+<div class="textbook-theorem" markdown="1">
+**Định lý xấp xỉ phổ quát.** Một mạng nông (chỉ một tầng ẩn) nhưng đủ rộng có thể xấp xỉ mọi hàm liên tục trên một tập đóng bị chặn.
+</div>
+
+Vậy tại sao thực tế người ta vẫn xây mạng sâu hàng chục, hàng trăm tầng? Vì mạng sâu khai thác được **cấu trúc phân cấp** của thế giới thật (pixel → cạnh → bộ phận → vật thể) nên thường cần ít tham số hơn theo cấp số mũ so với mạng nông để đạt cùng độ chính xác. Bản thân đại số tuyến tính không tự chọn kiến trúc; nó là bộ máy *thực thi* thiên hướng quy nạp (inductive bias) mà con người thiết kế.
 
 ---
 
@@ -131,8 +137,10 @@ Nếu chỉ giữ lại $$k$$ giá trị kỳ dị lớn nhất và bỏ phần 
 
 **PCA (phân tích thành phần chính)** chính là ứng dụng của SVD vào bảng dữ liệu đã trừ trung bình: tìm các hướng trực giao mà dữ liệu biến thiên mạnh nhất. Trong hệ gợi ý phim (như bài toán Netflix Prize), ma trận đánh giá người dùng – phim khổng lồ được xấp xỉ bằng tích hạng thấp $$UV^\top$$ (mỗi người dùng và mỗi phim chỉ cần một vectơ 20–50 "sở thích ẩn"). Ngay cả kỹ thuật tinh chỉnh LLM hiện đại như **LoRA** cũng dựa trực tiếp vào ý tưởng cập nhật trọng số bằng ma trận hạng thấp $$\Delta W = AB$$ để tiết kiệm bộ nhớ GPU!
 
+<div class="textbook-statement" markdown="1">
 **Ý chính.**  
 *Dữ liệu nhiều chiều ngoài đời thật hiếm khi lấp đầy cả không gian; nó thường nằm sát một cấu trúc ít chiều, và SVD/PCA tìm ra đúng các trục xương sống đó.*
+</div>
 
 ---
 
@@ -155,8 +163,10 @@ Vì $$L$$ là hàm hợp của các phép nhân ma trận và các hàm phi tuy�
 
 Không có phép toán nào mới ngoài giải tích nhiều biến và nhân ma trận. Nhưng *đồ thị tính toán* có hàng tỷ nút, nên các công cụ tự động lấy đạo hàm (auto-diff như PyTorch, JAX) mới trở thành xương sống kỹ thuật. Các lỗi quen thuộc khi huấn luyện (gradient triệt tiêu, gradient bùng nổ, tràn số khi dùng độ chính xác FP16/BF16) thực chất đều là bài toán số điều kiện và thang đo trong đại số tuyến tính số.
 
+<div class="textbook-statement" markdown="1">
 **Ý chính.**  
 *Học là tối ưu một hàm số thực trên không gian tham số khổng lồ; gradient là xấp xỉ tuyến tính cục bộ chỉ đường xuống dốc.*
+</div>
 
 Xem [Tối ưu]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/) (khi nào phương pháp gradient hội tụ, chọn bước nhảy) và [Xác suất]({{ site.baseurl }}/contents/vi/chapter03/03_04_Probability_Data_Science/) (rủi ro kỳ vọng so với mẫu hữu hạn).
 

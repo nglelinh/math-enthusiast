@@ -68,7 +68,11 @@ Take a closed genus-2 surface $$S$$. Cutting along $$3g - 3 = 3$$ disjoint simpl
 - Pinching a waist curve’s length down to $$0$$ stretches the surface into two infinite funnels (**cusps**), landing on the **Bers boundary** $$\partial\mathcal{T}(S)$$.
 - Pinching all $$3$$ waist curves simultaneously produces a **maximal cusp**.
 
-**Bers’s conjecture (1970)** asked whether maximal cusps are **dense** across the entire Bers boundary. In *"Cusps are dense"* (*Ann. of Math.* 133, 1991), **McMullen proved yes!** Degeneration is not exceptional on the edge of Teichmüller space—it is dense everywhere.
+<div class="textbook-theorem" markdown="1">
+**McMullen’s theorem (1991; Bers’s conjecture).** Maximal cusps are **dense** in the entire Bers boundary.
+</div>
+
+Bers asked this in 1970. In *"Cusps are dense"* (*Ann. of Math.* 133, 1991), **McMullen proved yes!** Degeneration is not exceptional on the edge of Teichmüller space—it is dense everywhere.
 
 ---
 

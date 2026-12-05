@@ -46,7 +46,9 @@ Hãy xem một **ví dụ đồ chơi bằng số thật** cho Diffie–Hellman 
 
 **Mã đối xứng** (AES, …): cùng khóa $$k$$ để mã và giải. Hiệu quả tuyệt vời cho luồng dữ liệu lớn. Yếu điểm kiến trúc: phải có $$k$$ chung **trước** khi nói chuyện an toàn. Trên mạng mở, gửi $$k$$ thô qua kênh bị nghe lén là tự sát mật mã.
 
+<div class="textbook-statement" markdown="1">
 **Nguyên lý Kerckhoffs:** an ninh dựa trên bí mật **khóa**, không dựa trên giấu thuật toán. Thuật toán công khai, peer-reviewed; chỉ key material là bí mật.
+</div>
 
 **Khóa công khai** tách cặp: khóa **công khai** $$pk$$ mọi người dùng để mã hóa (hoặc kiểm chữ ký); khóa **bí mật** $$sk$$ chỉ chủ sở hữu giữ để giải (hoặc ký). Cần **hàm một chiều có cửa sập**: dễ tính theo một chiều, khó đảo không có $$sk$$, dễ đảo với $$sk$$.
 

@@ -87,11 +87,13 @@ $$
 
 Kiểm tra trực tiếp: $$\left(\frac{129}{100}\right)^3 - 2 = \frac{2\,146\,689 - 2\,000\,000}{1\,000\,000} = \frac{146\,689}{1\,000\,000} = \left(-\frac{383}{1000}\right)^2$$! Chỉ từ một điểm nguyên nhỏ xíu $$(3,5)$$, phép cộng hình học lập tức đẻ ra một nghiệm hữu tỷ mới với mẫu số lên tới 1.000 — và cứ tiếp tục tính $$3P, 4P, \ldots$$ ta sinh ra vô hạn nghiệm hữu tỷ có độ phức tạp tăng vọt. (Một bài toán cổ điển nổi tiếng khác — *bài toán số đồng dư*: số nguyên dương $$n$$ nào là diện tích của một tam giác vuông có ba cạnh hữu tỷ? — hóa ra tương đương chính xác với câu hỏi đường cong elliptic $$y^2 = x^3 - n^2 x$$ có điểm hữu tỷ cấp vô hạn hay không! Chẳng hạn $$n=6$$ tương ứng với tam giác vuông $$3\text{-}4\text{-}5$$ kinh điển.)
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Mordell–Weil.** Dù tập nghiệm có thể vô hạn, cấu trúc đại số của nó lại gọn gàng đáng kinh ngạc — $$E(\mathbb{Q})$$ luôn là một **nhóm hữu hạn sinh**:
 
 $$
 E(\mathbb{Q}) \cong \mathbb{Z}^{r} \oplus E(\mathbb{Q})_{\mathrm{tors}}.
 $$
+</div>
 
 Ở đây $$E(\mathbb{Q})_{\mathrm{tors}}$$ là **nhóm xoắn** hữu hạn gồm các điểm mà cộng với chính nó hữu hạn lần sẽ quay về $$\mathcal{O}$$ (trên $$\mathbb{Q}$$, định lý Mazur chứng minh nhóm xoắn này chỉ có tối đa 16 phần tử), còn số nguyên $$r\ge 0$$ là **hạng (rank)**, đo số lượng các điểm hữu tỷ cấp vô hạn *độc lập* sinh ra phần còn lại. Hạng bằng 0 nghĩa là chỉ có hữu hạn điểm hữu tỷ; hạng dương nghĩa là có vô hạn điểm, tất cả đều dựng được từ $$r$$ điểm cơ bản ban đầu cùng với phần xoắn.
 

@@ -48,7 +48,9 @@ Sau bài học, bạn có thể:
 
 Trên $$\mathbb{C}^n$$, các đại lượng quan sát được là các ma trận Hermite ($$A = A^*$$). Tập các ma trận Hermite là một không gian vectơ thực, đóng với phép lấy đa thức của từng ma trận, nhưng chú ý rằng tích $$AB$$ của hai ma trận Hermite nói chung không còn Hermite nếu $$AB \neq BA$$ — nên muốn có phép nhân đầy đủ, ta làm việc trong toàn bộ đại số phức $$M_n(\mathbb{C})$$ chứa chúng. Ở dạng trừu tượng, khái niệm **\*-đại số có đơn vị** gói gọn đúng các phép toán đó: cộng, nhân, phần tử đơn vị, và phép đối hợp $$a\mapsto a^*$$ (những phần tử tự liên hợp $$a = a^*$$ chính là các đại lượng quan sát).
 
+<div class="textbook-statement" markdown="1">
 **Ý chính về mặt vật lý.** Những gì phòng thí nghiệm đo được và kết hợp được với nhau mới là thực thể cơ bản; không gian Hilbert chỉ là một **biểu diễn** của đại số đó, chứ không phải là đối tượng duy nhất định trước cho mọi pha vật lý.
+</div>
 
 ---
 

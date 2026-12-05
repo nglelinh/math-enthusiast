@@ -63,7 +63,9 @@ Theo nghĩa cổ điển, một nút là tầm thường trong không gian 3 chi
 
 Có nhiều nút slice khác nút tầm thường (chẳng hạn nối nút ba lá với ảnh gương của chính nó tạo thành nút vuông — *square knot* — luôn slice trơn), và có nhiều nút slice tôpô nhưng **không** slice trơn. Sự khác biệt này là dấu hiệu, ở chiều thấp, của cùng hiện tượng làm cho đa tạp 4 chiều trơn "hoang dã" hơn đa tạp tôpô; xem §8 và [Donaldson–SW]({{ site.baseurl }}/contents/vi/chapter06/06_23_Donaldson_Seiberg_Witten/).
 
+<div class="textbook-statement" markdown="1">
 **Ý chính.** *Nút slice là nút trở thành "nút tầm thường khi nhìn từ bốn chiều"; nhưng phải nói rõ đĩa có trơn hay không.*
+</div>
 
 ---
 
@@ -124,7 +126,9 @@ Hãy coi mỗi công cụ phát hiện tính slice như một dụng cụ có **
 
 Joshua Greene (trích trên Quanta) gọi đây là "nút mà ta không xử lý nổi", một phép thử cho mọi bất biến mới. Mạng nơ-ron của Mark Hughes từng đoán khả năng nút Conway slice là khoảng **50–50**. Đây là giai thoại về độ "cứng đầu" của bài toán, không phải định lý.
 
+<div class="textbook-statement" markdown="1">
 **Bài học nghiên cứu.** Khi một đối tượng nổi tiếng như được thiết kế để đánh lừa mọi thước đo chuẩn, hãy **đổi sang một đối tượng khác** vẫn giữ tính chất bốn chiều mà ta quan tâm.
+</div>
 
 ---
 

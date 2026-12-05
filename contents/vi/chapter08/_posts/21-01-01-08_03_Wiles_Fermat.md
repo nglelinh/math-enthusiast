@@ -52,7 +52,9 @@ Lý thuyết số nghiên cứu các quy luật ẩn giấu của số nguyên v
 
 ## 1. Bài toán chờ hơn ba thế kỷ
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Cuối cùng của Fermat.** Với mọi số nguyên $$n \ge 3$$, không tồn tại các số nguyên dương $$a,b,c$$ thỏa mãn
+</div>
 
 $$
 a^n + b^n = c^n.
@@ -90,13 +92,15 @@ Hãy dừng lại một nhịp để cảm nhận bước ngoặt tư duy ở đ
 
 ## 3. Tính modular là động lực chính
 
-**Định lý modular** (trước đây gọi là giả thuyết Taniyama–Shimura–Weil) khẳng định rằng mọi đường cong elliptic $$E$$ định nghĩa trên $$\mathbb{Q}$$ đều tương ứng với một **dạng modular** $$f$$—tức một hàm giải tích trên nửa mặt phẳng trên
+<div class="textbook-theorem" markdown="1">
+**Định lý modular** (trước đây gọi là giả thuyết Taniyama–Shimura–Weil). Mọi đường cong elliptic $$E$$ định nghĩa trên $$\mathbb{Q}$$ đều tương ứng với một **dạng modular** $$f$$—tức một hàm giải tích trên nửa mặt phẳng trên
 
 $$
 \mathbb{H} = \{ z\in\mathbb{C} : \operatorname{Im}(z)>0 \}
 $$
 
 thỏa mãn các quy luật đối xứng cực chặt dưới một nhóm con đồng dư $$\Gamma_0(N)$$ của $$\mathrm{SL}_2(\mathbb{Z})$$, với $$N$$ gọi là **cấp (level)** của dạng modular.
+</div>
 
 ### Giải thích: Tự tay kiểm chứng "mã ADN trùng khớp" giữa đường cong elliptic và dạng modular
 
@@ -143,9 +147,11 @@ $$
 #### Bước 3: Đối chiếu từng con số!
 Nhìn vào hệ số đứng trước $$q^2, q^3, q^5$$ của $$f(q)$$: chúng là **$$-2,\ -1,\ +1$$** — trùng khớp từng dấu một với $$a_2 = -2,\ a_3 = -1,\ a_5 = +1$$ mà bạn vừa tự tay đếm ở Bước 1! Và sự trùng khớp này tiếp diễn mãi mãi tới mọi số nguyên tố $$p$$!
 
+<div class="textbook-theorem" markdown="1">
 **Định lý hạ cấp (level-lowering) của Ken Ribet.** Ribet chứng minh rằng nếu đường cong Frey là modular ở một cấp $$N$$ nào đó, thì nhờ biệt thức của nó là lũy thừa bậc $$2p$$, ta có thể liên tục "lột bỏ" các ước nguyên tố khỏi cấp $$N$$ cho đến khi hạ xuống tận **cấp $$N = 2$$**. Thế nhưng một định lý cổ điển đã biết từ lâu: **không hề tồn tại dạng modular nào (loại cusp form trọng số 2) ở cấp $$N = 2$$!** Không gian đó hoàn toàn trống rỗng. Từ đó ta có mũi tên sắc lẹm:
 
 > Nếu đường cong Frey là modular, ta sẽ suy ra một đối tượng không thể tồn tại. Vậy đường cong Frey **không thể là modular**.
+</div>
 
 Nhờ Ribet, bài toán Fermat 350 tuổi đột nhiên nối thẳng vào giả thuyết Taniyama–Shimura–Weil: **chỉ cần chứng minh được tính modular cho lớp đường cong chứa đường cong Frey, Định lý Fermat sẽ lập tức trở thành hệ quả.**
 

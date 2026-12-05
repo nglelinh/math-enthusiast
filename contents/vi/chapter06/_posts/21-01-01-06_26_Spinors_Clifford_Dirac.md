@@ -150,7 +150,9 @@ Trong hình học không giao hoán, $$D$$ được nâng lên thành thước �
 
 *Nguồn:* [Phương Trình Dirac — 8 Ký Hiệu Đoán Trước Nửa Vũ Trụ (giải thích bằng ](https://www.youtube.com/watch?v=eu90bfsM-0E) (khoảng 635 giây, tiếng Việt). Phần dưới đây được **viết lại** từ phụ đề, không chép nguyên văn. Với các khẳng định kỹ thuật, hãy đối chiếu với nguồn gốc.
 
+<div class="textbook-statement" markdown="1">
 **Ý chính.** Video mở đầu bằng việc phương trình Dirac được khắc lên sàn một nơi tưởng niệm. Tác giả của nó khi mới 25 tuổi, chỉ với giấy và bút, đã dự đoán sự tồn tại của phản vật chất, "một nửa vũ trụ" mà lúc đó chưa ai từng quan sát. Video cũng nhắc lại bối cảnh năm 1926: vật lý khi đó có hai lý thuyết lớn (cơ học lượng tử và thuyết tương đối hẹp), mỗi lý thuyết đúng trong phạm vi riêng của nó.
+</div>
 
 *Gói nghiên cứu:* `research/video-research/thelanmath/eu90bfsM-0E/`
 

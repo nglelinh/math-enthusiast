@@ -59,7 +59,9 @@ Bất đẳng thức Pauli–Weyl cổ điển cấm một hàm tập trung đ�
 
 *Hình. Ở mọi thang đo, tập thiếu một tỉ lệ cố định của mỗi khoảng còn lại. Đó là tính xốp, chứ không chỉ là "nhỏ".*
 
+<div class="textbook-statement" markdown="1">
 **Ý chính của FUP (một chiều).** Nếu bạn cố dựng một hàm có khối lượng tập trung gần một tập kiểu Cantor, thì biến đổi Fourier của nó **không thể** cũng tập trung gần một tập kiểu Cantor. Cộng các sóng có tần số nằm trên một bụi fractal sẽ không thể tạo ra một đường bao khớp sạch vào các khoảng còn lại của fractal: các lỗ hổng tất yếu bị sóng "tràn vào" lấp đầy.
+</div>
 
 ### Giải thích: tự tay đo "năng lượng rò rỉ vào lỗ trống" trên tập Cantor rời rạc $$N = 9$$
 

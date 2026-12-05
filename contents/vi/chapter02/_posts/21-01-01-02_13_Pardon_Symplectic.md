@@ -197,7 +197,9 @@ Chi tiết: `research/video-research/Pardon_Symplectic/`.
 2. Lời trích dẫn của IMU (PDF): [link](https://www.mathunion.org/fileadmin/documents/2026-07/John_Pardon_Citations.pdf).  
 3. Reel ICM: [Facebook](https://www.facebook.com/reel/1666056391140628).
 
+<div class="textbook-statement" markdown="1">
 **Ghi nhớ:** Chu trình ảo là nền tảng để đếm đường cong khi điều kiện hoành không thỏa.
+</div>
 
 ---
 

@@ -106,7 +106,9 @@ Vì $$X$$ là số nguyên không âm mà giá trị trung bình nhỏ hơn $$1$
 
 ### 1.4 Định lý cấu trúc: mật độ buộc phải có trật tự
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Roth:** với mọi $$\delta>0$$, nếu $$N$$ đủ lớn (phụ thuộc $$\delta$$) thì mọi tập con của $$\{1,\ldots,N\}$$ có mật độ $$\ge \delta > 0$$ đều chứa một 3-AP. Chính mật độ, chứ không phải tính ngẫu nhiên, buộc phải có cấu trúc cộng. **Định lý Szemerédi** mở rộng kết quả này cho $$k$$-AP với mọi $$k$$ cố định. Câu hỏi định lượng "mật độ nhỏ đến mức nào thì vẫn buộc có 3-AP" vẫn đang được nghiên cứu sôi nổi (Bloom–Sisask, Kelley–Meka 2023 và nhiều người khác). Trong bài này, bạn chỉ cần ý định tính và cảm nhận về thang đo qua mô phỏng.
+</div>
 
 **Định lý Green–Tao** đưa ý tưởng này sang số nguyên tố. Dù số nguyên tố có mật độ bằng 0, chúng vẫn đủ dày *bên trong một hàm trội giả ngẫu nhiên* (pseudorandom majorant) để có các cấu hình kiểu Szemerédi. Ý tưởng sâu xa là sự phân đôi giữa cấu trúc và giả ngẫu nhiên: một tập hoặc có tính gần tuần hoàn (có cấu trúc), hoặc trông ngẫu nhiên khi đo bằng các chuẩn Gowers (giả ngẫu nhiên). Trong cả hai trường hợp đều có cấp số cộng, nhưng theo những cơ chế khác nhau.
 

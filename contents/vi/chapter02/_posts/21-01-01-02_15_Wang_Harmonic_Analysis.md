@@ -211,7 +211,9 @@ Chi tiết: `research/video-research/Wang_Harmonic_Analysis/`.
 4. Tiếng Việt: [Pham Manh Tuyen](https://www.youtube.com/watch?v=XUkfpgFakMQ) · [TOÁN PRO](https://www.youtube.com/watch?v=pxVMKoZsVc8).  
 5. arXiv:2502.17655 · PDF lời trích dẫn của IMU cho Wang.
 
+<div class="textbook-statement" markdown="1">
 **Ghi nhớ:** Bài toán Kakeya ba chiều **đã được chứng minh**; ở chiều cao hơn vẫn **còn mở**.
+</div>
 
 ---
 

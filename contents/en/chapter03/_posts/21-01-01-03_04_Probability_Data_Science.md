@@ -83,7 +83,9 @@ In data science:
 
 ## 3. Law of large numbers: why averages settle
 
+<div class="textbook-statement" markdown="1">
 **Law of large numbers (informal).** If $$X_1,X_2,\ldots$$ are i.i.d. with finite expectation $$\mu=\mathbb{E}[X_1]$$, then the sample mean
+</div>
 
 $$
 \bar{X}_n=\frac1n\sum_{i=1}^n X_i

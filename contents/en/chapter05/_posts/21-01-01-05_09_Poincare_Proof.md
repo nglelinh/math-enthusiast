@@ -55,7 +55,9 @@ Test loop intuition in two dimensions first:
 
 In 2D, the sphere $$S^2$$ is the unique closed, simply connected surface. In 3D, Poincaré asked:
 
-**Poincaré conjecture (3D).** Every closed (compact, without boundary), simply connected 3-manifold is homeomorphic to $$S^3$$.
+<div class="textbook-theorem" markdown="1">
+**Poincaré conjecture (3D; now Perelman’s theorem).** Every closed (compact, without boundary), simply connected 3-manifold is homeomorphic to $$S^3$$.
+</div>
 
 ---
 
@@ -68,7 +70,13 @@ One of mathematics’ great ironies is that **higher dimensions surrendered firs
 
 Why? In dimensions $$\ge 5$$, there is enough "elbow room" for loops and surgery handles to slip past one another without knotting; in dimension 2, surfaces are simple enough to cut and paste by hand. Dimension 3 sits right in the crunch zone—too tight for high-dimensional surgery, too rich for 2D cut-and-paste.
 
-William Thurston’s **geometrization conjecture** proposed a grand structure theorem for *all* closed 3-manifolds: after canonical cuts along spheres and tori, every piece admits one of eight uniform geometries. Poincaré is the special case where simple connectivity forces spherical geometry, yielding $$S^3$$.
+William Thurston proposed a grand structure theorem for *all* closed 3-manifolds:
+
+<div class="textbook-theorem" markdown="1">
+**Geometrization conjecture (Thurston; proved by Perelman).** After canonical cuts along spheres and tori, every piece of a closed 3-manifold admits one of eight uniform geometries.
+</div>
+
+Poincaré is the special case where simple connectivity forces spherical geometry, yielding $$S^3$$.
 
 ---
 

@@ -60,7 +60,9 @@ Xét lớp thuật toán deterministic $$\mathcal{A}$$ cho bài toán, và lớp
 - **Chi phí deterministic trung bình** trên phân phối input $$D$$:  
   $$\displaystyle \mathbb{E}_{x\sim D}[C(A,x)].$$
 
+<div class="textbook-statement" markdown="1">
 **Nguyên lý Yao** (dạng minimax cổ điển áp vào complexity): trong thiết lập zero-sum hữu hạn thích hợp,
+</div>
 
 $$
 \min_R \max_x \mathbb{E}_{A\sim R} C(A,x)

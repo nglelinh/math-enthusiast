@@ -74,7 +74,11 @@ Hãy cầm một mặt đóng giống $$g = 2$$ (chiếc bánh vòng 2 lỗ). Ta
 - Khi ta siết chặt một vòng eo cho độ dài tiến về $$0$$, phần mặt quanh vòng eo bị kéo thành hai cái phễu nhọn vô tận (**cusp**), đẩy ta ra **biên Bers** $$\partial\mathcal{T}(S)$$.
 - Khi siết chặt đồng thời cả $$3$$ vòng eo cực đại, ta được một **cusp cực đại**!
 
-**Giả thuyết Bers (1970)** hỏi liệu những điểm cusp cực đại bị bóp thắt hoàn toàn đó có nằm **trù mật** khắp toàn bộ biên Bers hay không. Trong bài báo *"Cusps are dense"* (*Ann. of Math.* 133, 1991), **McMullen chứng minh câu trả lời là CÓ!** Trên mép của không gian các mặt hyperbolic, sự suy biến không hề hiếm — nó nằm sát rạt mọi điểm biên!
+<div class="textbook-theorem" markdown="1">
+**Định lý McMullen (1991, giả thuyết Bers).** Các điểm cusp cực đại nằm **trù mật** trên toàn bộ biên Bers.
+</div>
+
+Bers đặt câu hỏi này năm 1970. Trong bài báo *"Cusps are dense"* (*Ann. of Math.* 133, 1991), **McMullen chứng minh câu trả lời là CÓ!** Trên mép của không gian các mặt hyperbolic, sự suy biến không hề hiếm — nó nằm sát rạt mọi điểm biên!
 
 ---
 

@@ -70,7 +70,9 @@ Hãy chọn ví dụ cụ thể nhỏ nhất: lấy $$A = \mathbb{C}e_1 \oplus \
 
 Vai trò đặc biệt của Witten nằm ở khả năng biến những trực giác như vậy thành **các chương trình toán học** có mục tiêu hình học rõ ràng. Các cộng sự và thế hệ nhà toán học sau đó đã chứng minh chặt chẽ được nhiều mảng rất lớn; chính phương pháp tư duy "dịch vật lý thành cấu trúc hình học" ấy có ảnh hưởng lâu dài hơn bất kỳ một bài báo riêng lẻ nào.
 
+<div class="textbook-statement" markdown="1">
 **Bài học.** Khi một phép đối ngẫu xuất hiện trước trong vật lý, hãy hỏi: *phát biểu dạng định lý nào sẽ làm cho nó chặt chẽ?* Câu hỏi đó chính là cây cầu.
+</div>
 
 ---
 

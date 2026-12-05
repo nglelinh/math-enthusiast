@@ -202,7 +202,9 @@ Bài này không có bộ tài liệu video riêng của khóa học.
 5. Tìm trên arXiv: [Duminil-Copin Ising](https://arxiv.org/search/?query=Duminil-Copin+Ising&searchtype=all); bản tiền ấn phẩm về bất biến dưới phép quay [arXiv:2012.11672](https://arxiv.org/abs/2012.11672).
 6. Các bài liên quan trong chương này: [Smirnov]({{ site.baseurl }}/contents/vi/chapter02/02_28_Smirnov_Percolation/), [Werner]({{ site.baseurl }}/contents/vi/chapter02/02_30_Werner_SLE/), [Maynard]({{ site.baseurl }}/contents/vi/chapter02/02_09_Maynard_Primes/).
 
+<div class="textbook-statement" markdown="1">
 **Ghi nhớ:** Tính liên tục, tính sắc ở chiều ba và tính tầm thường ở chiều bốn, cùng các cộng sự. **Không** phải tính bất biến bảo giác ở chiều ba.
+</div>
 
 ---
 

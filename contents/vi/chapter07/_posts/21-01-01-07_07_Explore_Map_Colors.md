@@ -63,7 +63,9 @@ Một **bản đồ** (theo nghĩa của bài toán bốn màu) là một cách 
 
 Ta dựng **đồ thị đối ngẫu** $$G$$: mỗi nước là một đỉnh; hai đỉnh nối với nhau khi hai nước có chung biên. Tô màu bản đồ chính là **tô màu đỉnh** của $$G$$. Với bản đồ hợp lệ, $$G$$ là đồ thị phẳng (và là đồ thị đơn dưới các giả thiết thông thường). **Sắc số** $$\chi(G)$$ là số màu ít nhất cần dùng.
 
+<div class="textbook-theorem" markdown="1">
 **Định lý bốn màu (4CT):** mọi đồ thị phẳng đều tô được bằng 4 màu; tương đương, mọi bản đồ phẳng đều tô được bằng 4 màu.
+</div>
 
 ### 1.2 Vì sao năm màu dễ hơn
 

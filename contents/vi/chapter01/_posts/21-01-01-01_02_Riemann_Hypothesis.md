@@ -62,13 +62,17 @@ $$
 - Tại $$x = 10^6$$ (một triệu): thực tế có $$\pi(10^6) = 78\,498$$ số nguyên tố; $$10^6/\log(10^6) \approx 72\,382$$ (lệch hơn 6.000), nhưng $$\operatorname{li}(10^6) \approx 78\,628$$ — **chỉ lệch đúng 130**, chưa tới $$0.17\%$$!
 - Tại $$x = 10^9$$ (một tỷ): $$\pi(10^9) = 50\,847\,534$$, trong khi $$\operatorname{li}(10^9) \approx 50\,849\,235$$ — sai số chỉ khoảng $$1\,701$$ trên hơn 50 triệu số nguyên tố!
 
-**Định lý số nguyên tố (PNT)**, được Hadamard và de la Vallée Poussin chứng minh độc lập năm 1896, khẳng định số hạng chính:
+<div class="textbook-theorem" markdown="1">
+**Định lý số nguyên tố (PNT).** Khi $$x\to\infty$$,
 
 $$
 \pi(x) \sim \operatorname{li}(x) \qquad (x\to\infty),
 $$
 
 nghĩa là tỷ số $$\pi(x)/\operatorname{li}(x)$$ tiến tới $$1$$.
+</div>
+
+Định lý này được Hadamard và de la Vallée Poussin chứng minh độc lập năm 1896.
 
 RH nằm ở **mức chính xác tiếp theo**: sau khi trừ đi số hạng chính trơn tru $$\operatorname{li}(x)$$, **phần sai số $$\pi(x) - \operatorname{li}(x)$$ còn lại có thể lớn đến đâu?** Hãy nhớ lại quy luật tung đồng xu trong xác suất cơ bản: nếu bạn tung đồng xu cân bằng $$N$$ lần, số mặt ngửa lệch khỏi $$N/2$$ một khoảng cỡ $$\sqrt{N}$$. Điều kỳ diệu là RH khẳng định sai số đếm số nguyên tố cũng hành xử đẹp gần như một quá trình ngẫu nhiên lý tưởng — độ lệch chỉ cỡ $$\sqrt{x}$$ (nhân thêm thừa số $$\log x$$)! Tóm tắt:
 

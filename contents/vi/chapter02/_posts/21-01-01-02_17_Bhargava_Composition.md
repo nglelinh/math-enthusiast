@@ -190,7 +190,9 @@ Bài này không có bộ tài liệu video riêng của khóa học.
 5. Tìm trên arXiv: [Bhargava composition](https://arxiv.org/search/?query=Bhargava+composition&searchtype=all); [Bhargava Shankar elliptic](https://arxiv.org/search/?query=Bhargava+Shankar+elliptic&searchtype=all).
 6. Bài đọc sâu trong khóa học về hạng và hàm $$L$$: [BSD]({{ site.baseurl }}/contents/vi/chapter01/01_04_Birch_Swinnerton_Dyer/).
 
+<div class="textbook-statement" markdown="1">
 **Ghi nhớ:** Đây là các định lý về kích thước Selmer trung bình và hạng trung bình, **không** phải lời giải của BSD.
+</div>
 
 ---
 

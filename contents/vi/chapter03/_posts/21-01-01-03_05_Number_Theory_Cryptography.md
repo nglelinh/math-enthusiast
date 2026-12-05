@@ -76,7 +76,9 @@ Vành $$\mathbb{Z}/n\mathbb{Z}$$ là cấu trúc đại số cơ bản trong m�
 
 Với số mũ $$e$$ có 2.048 bit, phương pháp này chỉ cần khoảng $$O(\log e)$$ — vài nghìn phép nhân, chạy trong chưa tới 1 mili-giây! Ngược lại, biết $$3^x \equiv 12 \pmod{17}$$ mà tìm lại $$x$$ (bài toán *logarit rời rạc*) lại cực kỳ khó khi modulo dài hàng nghìn bit. Sự bất đối xứng cực đoan này chính là nhiên liệu của mật mã khóa công khai.
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Fermat và Euler.** Nếu $$p$$ là số nguyên tố và $$p\nmid a$$ thì $$a^{p-1}\equiv 1\pmod p$$ (định lý Fermat nhỏ). Tổng quát hơn, định lý Euler dùng hàm $$\varphi(n)$$, số các số nguyên dương nhỏ hơn $$n$$ và nguyên tố cùng nhau với $$n$$: $$a^{\varphi(n)}\equiv 1\pmod n$$ khi $$\gcd(a,n)=1$$. Tính đúng đắn của RSA dựa vào việc số mũ tự "triệt tiêu" theo chu kỳ $$\varphi(n)$$ như vậy.
+</div>
 
 **Thuật toán Euclid mở rộng** tìm ước chung lớn nhất và nghịch đảo theo modulo trong thời gian logarit — một kết quả 2.300 năm tuổi trở thành hàm con thiết yếu trong mọi thư viện bảo mật thế kỷ XXI.
 
@@ -90,7 +92,9 @@ Với số mũ $$e$$ có 2.048 bit, phương pháp này chỉ cần khoảng $$O
 
 Ý tưởng toán học cốt lõi là **hàm một chiều có cửa sập**: dễ tính xuôi, bất khả thi tính ngược nếu chỉ biết thông tin công khai, nhưng lại dễ tính ngược nếu nắm giữ bí mật "cửa sập".
 
+<div class="textbook-statement" markdown="1">
 **Nguyên lý Kerckhoffs.** Độ an toàn của hệ mật phải dựa hoàn toàn vào việc giữ bí mật *khóa*, tuyệt đối không dựa vào việc giấu *thuật toán*. Mọi hệ mật đáng tin cậy ngày nay đều công khai mã nguồn để hàng nghìn chuyên gia toàn cầu kiểm chứng.
+</div>
 
 ---
 
@@ -171,8 +175,10 @@ Làm sao hai người chưa từng gặp nhau có thể thống nhất một m�
 
 **Bài toán logarit rời rạc (DLP):** kẻ nghe lén thấy rõ $$g=5, p=23, A=8, B=19$$, nhưng muốn tìm lại $$a$$ từ $$5^a \equiv 8 \pmod{23}$$ thì phải giải logarit rời rạc. Khi $$p$$ là số nguyên tố 2048–3072 bit, việc tính ngược lại là bất khả thi với máy tính cổ điển (chính xác hơn, độ an toàn gắn với giả định CDH/DDH).
 
+<div class="textbook-statement" markdown="1">
 **Ý chính.**  
 *Các giá trị truyền công khai là lũy thừa trong nhóm; bí mật chung có số mũ là tích của hai số bí mật, nên chỉ người biết ít nhất một trong hai số mũ mới tính được.*
+</div>
 
 **Hạn chế về kích thước.** Diffie–Hellman trên trường hữu hạn $$\mathbb{F}_p^\times$$ chịu áp lực từ các thuật toán kiểu index-calculus nên phải dùng khóa rất dài (2048–3072 bit). Đó là lý do công nghệ hiện đại chuyển mạnh sang đường cong elliptic.
 
@@ -199,8 +205,10 @@ Phép nhân vô hướng $$P \mapsto aP = \underbrace{P + P + \dots + P}_{a\text
 
 Điện thoại của bạn khi kết nối HTTPS (TLS 1.3) ngày nay gần như chắc chắn đang dùng **ECDHE** (Diffie–Hellman tạm thời trên đường cong elliptic).
 
+<div class="textbook-statement" markdown="1">
 **Ý chính.**  
 *ECC giữ nguyên kịch bản Diffie–Hellman nhưng thay "sân chơi" từ nhóm nhân của trường hữu hạn sang nhóm điểm trên đường cong elliptic; mỗi bit khóa mang lại hiệu suất bảo mật cao vượt trội.*
+</div>
 
 Hình học số học — một lĩnh vực từng được xem là đỉnh cao trừu tượng — đã âm thầm đi vào từng chiếc điện thoại thông minh.
 

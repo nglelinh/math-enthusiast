@@ -63,7 +63,9 @@ Hãy thử tự tay vẽ một bản đồ cần nhiều màu nhất có thể t
 
 ### Phát biểu chuẩn
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Bốn Màu.** Các "nước" trên mọi bản đồ chính trị vẽ trên mặt phẳng (hoặc mặt cầu) có thể được tô bằng bốn màu sao cho hai nước kề nhau có màu khác nhau. Ở đây mỗi nước là một miền liên thông, và "kề nhau" nghĩa là có chung một đoạn biên có độ dài dương (không chỉ chung một điểm).
+</div>
 
 Theo ngôn ngữ đồ thị: mọi đồ thị phẳng đều **tô được bằng 4 màu**. Năm màu thì đủ theo định lý cổ điển của Heawood (1890). Ba màu **không** đủ (vì $$K_4$$ là đồ thị phẳng nhưng cần 4 màu). Vậy bốn là con số chính xác cho mặt phẳng.
 

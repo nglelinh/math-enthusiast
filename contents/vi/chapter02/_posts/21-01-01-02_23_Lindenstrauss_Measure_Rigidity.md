@@ -68,13 +68,17 @@ Xét ánh xạ $$T_2(x) = 2x \bmod 1$$ trên vòng tròn $$[0, 1)$$.
 - Bây giờ thử áp thêm phép $$T_3(x) = 3x \bmod 1$$: điểm $$1/3$$ bị kéo thẳng về $$0$$ (phá vỡ quỹ đạo tuần hoàn trên), còn cấu trúc bit nhị phân của đồng xu lệch $$0.7$$ bị xé nát hoàn toàn dưới phép nhân $$3$$! **Định lý Rudolph (1990)** chứng minh: nếu một độ đo xác suất trên vòng tròn bất biến dưới *cả* $$T_2$$ lẫn $$T_3$$ và có **entropy dương**, thì nó *bắt buộc* phải là độ đo Lebesgue đều trên $$[0, 1)$$!
 
 ### Ví dụ 2: Dịch giả thuyết Littlewood sang quỹ đạo ma trận $$3\times 3$$
-**Giả thuyết Littlewood (1930)** hỏi liệu với mọi cặp số thực $$(\alpha, \beta)$$, ta có:
+<div class="textbook-statement" markdown="1">
+**Giả thuyết Littlewood (1930).** Với mọi cặp số thực $$(\alpha, \beta)$$, ta có
 
 $$
 \liminf_{n\to\infty}\, n\,\|n\alpha\|\,\|n\beta\| = 0,
 $$
 
-trong đó $$\|y\|$$ là khoảng cách từ $$y$$ tới số nguyên gần nhất. Hãy thử gài $$(\alpha, \beta)$$ vào ma trận $$3\times 3$$:
+trong đó $$\|y\|$$ là khoảng cách từ $$y$$ tới số nguyên gần nhất.
+</div>
+
+Hãy thử gài $$(\alpha, \beta)$$ vào ma trận $$3\times 3$$:
 
 $$
 u_{\alpha,\beta} = \begin{pmatrix} 1 & \alpha & \beta \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix} \in \mathrm{SL}_3(\mathbb{R}),

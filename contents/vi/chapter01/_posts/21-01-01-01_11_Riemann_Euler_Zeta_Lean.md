@@ -57,7 +57,9 @@ $$\zeta(s) = \sum_{n \ge 1} \frac{1}{n^s} = \prod_{p \text{ nguyên tố}} \frac
 
 Tích tăng dần về $$1{,}6449$$. Vế trái chỉ có số nguyên, vế phải chỉ có số nguyên tố.
 
+<div class="textbook-theorem" markdown="1">
 **Hệ quả nhỏ.** Khi $$s \to 1^+$$, vế trái tiến ra vô cùng (chuỗi điều hoà), nên vế phải cũng phải vô hạn: **có vô hạn số nguyên tố**.
+</div>
 
 ---
 

@@ -123,11 +123,13 @@ Cách xếp lục giác là tối ưu trong mặt phẳng (kết quả cổ đi�
 
 ### 1.3 Ba chiều và số tiếp xúc
 
-**Giả thuyết Kepler** khẳng định không có cách xếp nào trong $$\mathbb{R}^3$$ dày hơn mật độ của cách xếp lập phương tâm mặt (FCC) hay lục giác xếp chặt (HCP)
+<div class="textbook-theorem" markdown="1">
+**Giả thuyết Kepler (nay là định lý Hales).** Không có cách xếp nào trong $$\mathbb{R}^3$$ dày hơn mật độ của cách xếp lập phương tâm mặt (FCC) hay lục giác xếp chặt (HCP)
 
 $$
 \delta_{\mathrm{FCC}}=\frac{\pi}{3\sqrt{2}}\approx 0.74048.
 $$
+</div>
 
 Điều thú vị là có **vô số** cách xếp khác nhau cùng đạt mật độ tối ưu $$74.05\%$$ này: khi đặt từng lớp cam hình lục giác chồng lên nhau, tại mỗi lớp mới ta luôn có hai lựa chọn vị trí khe hở (kiểu `ABCABC...` cho FCC, kiểu `ABABAB...` cho HCP, hoặc trộn lẫn ngẫu nhiên).
 

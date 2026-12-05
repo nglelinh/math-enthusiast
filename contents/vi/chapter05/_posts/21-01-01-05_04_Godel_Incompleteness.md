@@ -68,11 +68,13 @@ Một **hệ tiên đề hình thức** cho số học (theo nghĩa cần dùng 
 
 ## 2. Các định lý (phát biểu ở mức ý tưởng)
 
+<div class="textbook-theorem" markdown="1">
 **Định lý bất toàn thứ nhất (không hình thức).**
 Cho $$T$$ là lý thuyết nhất quán, có tiên đề cho được hiệu quả, và đủ mạnh để biểu đạt một phần số học sơ cấp (kiểu Peano hoặc tương đương). Khi đó tồn tại câu $$G$$ trong ngôn ngữ của $$T$$ sao cho $$T$$ không chứng minh $$G$$ và cũng không chứng minh $$\neg G$$. Nói riêng, $$T$$ bất toàn.
 
 **Định lý bất toàn thứ hai (không hình thức).**
 Dưới các giả thiết tương tự, nếu $$T$$ nhất quán thì $$T$$ không chứng minh được $$\mathrm{Con}(T)$$, tức câu số học biểu đạt tính nhất quán của $$T$$. Nói gọn: một lý thuyết đủ mạnh không thể tự bảo đảm tính nhất quán của mình từ bên trong.
+</div>
 
 ---
 

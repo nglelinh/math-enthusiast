@@ -112,7 +112,11 @@ So infinity has **scales**: $$\lvert\mathbb{N}\rvert=\aleph_0$$ and $$\lvert\mat
 
 ### 1.4 Continuum Hypothesis (status awareness)
 
-**CH:** no cardinal strictly between $$\aleph_0$$ and $$2^{\aleph_0}$$. Independent of standard ZFC set theory (Gödel, Cohen). For this studio, CH is a **status icon**: some precise infinity questions are independent, not merely unsolved.
+<div class="textbook-statement" markdown="1">
+**Continuum hypothesis (CH).** There is no cardinal strictly between $$\aleph_0$$ and $$2^{\aleph_0}$$.
+</div>
+
+CH is independent of standard ZFC set theory (Gödel, Cohen). For this studio, CH is a **status icon**: some precise infinity questions are independent, not merely unsolved.
 
 ### 1.5 Ordinals versus cardinals
 

@@ -241,7 +241,11 @@ Bounded gaps prove that primes cluster tightly infinitely often. Twin primes dem
 
 ## 7. Polignac, prime tuples, and the wider landscape
 
-**de Polignac’s conjecture** predicts that every positive even gap $$2k$$ occurs infinitely often between consecutive primes; twin primes are the case $$k = 1$$. Bounded-gap theorems prove that *at least one* even gap in a finite admissible set occurs infinitely often, without yet pinning it to $$2$$.
+<div class="textbook-statement" markdown="1">
+**de Polignac’s conjecture.** Every positive even gap $$2k$$ occurs infinitely often between consecutive primes.
+</div>
+
+Twin primes are the case $$k = 1$$. Bounded-gap theorems prove that *at least one* even gap in a finite admissible set occurs infinitely often, without yet pinning it to $$2$$.
 
 **Prime tuples.** More generally, the Hardy–Littlewood $$k$$-tuple conjecture predicts that *every* admissible tuple $$\{h_1,\ldots,h_k\}$$ generates infinitely many simultaneous prime constellations. Meanwhile, the **Green–Tao theorem** (arbitrarily long arithmetic progressions of primes) attacks prime patterns from additive combinatorics rather than sieves.
 

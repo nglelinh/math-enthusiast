@@ -79,7 +79,11 @@ The tautological intersection numbers $$\langle\tau_{d_1}\cdots\tau_{d_n}\rangle
 - For $$g = 0, n = 3$$: $$\dim\overline{\mathcal{M}}_{0,3} = 0$$ (a single point), so $$\langle\tau_0^3\rangle_0 = 1$$.
 - For $$g = 1, n = 1$$: $$\dim\overline{\mathcal{M}}_{1,1} = 1$$, and the orbifold integral gives $$\langle\tau_1\rangle_1 = \frac{1}{24}$$.
 
-**Witten’s conjecture** asserted that the generating function of *all* these numbers is a tau-function of the **KdV hierarchy**—meaning the KdV / Virasoro recursion uniquely computes every single number in every genus starting solely from $$\langle\tau_0^3\rangle_0 = 1$$!
+<div class="textbook-theorem" markdown="1">
+**Witten’s conjecture (proved by Kontsevich, 1992).** The generating function of *all* these numbers is a tau-function of the **KdV hierarchy**.
+</div>
+
+This means the KdV / Virasoro recursion uniquely computes every single number in every genus starting solely from $$\langle\tau_0^3\rangle_0 = 1$$!
 
 ---
 

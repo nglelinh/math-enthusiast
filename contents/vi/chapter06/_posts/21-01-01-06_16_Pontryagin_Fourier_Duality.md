@@ -62,7 +62,9 @@ $$
 
 Tập tất cả các đặc trưng, với phép nhân từng điểm $$(\chi_1\chi_2)(g) = \chi_1(g)\chi_2(g)$$, tạo thành một nhóm $$\widehat G$$, gọi là **nhóm đối ngẫu Pontryagin**. Với tô pô compact-mở, $$\widehat G$$ lại là một nhóm abel compact địa phương.
 
+<div class="textbook-statement" markdown="1">
 **Ý chính.** Đặc trưng là "phép đo tuyến tính lấy giá trị trên đường tròn". Nó tổng quát hóa $$V^*=\mathrm{Hom}(V,K)$$, trong đó phép cộng vectơ được thay bằng phép toán nhóm và trường vô hướng được thay bằng $$S^1$$.
+</div>
 
 ---
 

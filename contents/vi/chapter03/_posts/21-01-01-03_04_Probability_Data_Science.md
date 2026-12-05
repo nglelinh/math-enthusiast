@@ -56,8 +56,10 @@ $$
 f(x)=\frac{1}{\sqrt{2\pi}\sigma}\exp\Bigl(-\frac{(x-\mu)^2}{2\sigma^2}\Bigr).
 $$
 
+<div class="textbook-statement" markdown="1">
 **Ý chính.**  
 *Xác suất chuyển câu hỏi tĩnh "điều gì đã xảy ra trong bảng Excel này?" thành câu hỏi động "quá trình nào đã sinh ra dữ liệu này, và ngày mai điều gì có khả năng xảy ra tiếp theo?"*
+</div>
 
 ---
 
@@ -121,8 +123,10 @@ $$
 \sqrt{n}\,\frac{\bar{X}_n-\mu}{\sigma}\ \xrightarrow{d}\ N(0,1).
 $$
 
+<div class="textbook-statement" markdown="1">
 **Ý chính.**  
 *Dù phân phối gốc của từng quan sát méo mó, rời rạc hay phẳng lì như con xúc xắc, tổng (và trung bình) của nhiều tác động nhỏ, độc lập luôn hội tụ về hình chuông chuẩn (Gauss).*
+</div>
 
 **Ví dụ ứng dụng thực tế (thử nghiệm A/B).** Một trang web đo tỉ lệ mua hàng của giao diện mới trên $$n=1{.}000$$ lượt khách và thấy $$\hat{p} = 10\%$$ ($$0{,}10$$). Độ lệch chuẩn của mỗi lượt Bernoulli là $$\sqrt{0{,}1 \times 0{,}9} = 0{,}3$$, nên sai số chuẩn của trung bình mẫu là $$0{,}3 / \sqrt{1000} \approx 0{,}0095 \approx 1\%$$. Nhờ CLT, ta biết ngay khoảng tin cậy 95% (xấp xỉ $$\pm 2$$ lần sai số chuẩn) nằm quanh $$[8\%, 12\%]$$. Vì thế nếu giao diện cũ đạt $$9{,}5\%$$, mức tăng lên $$10\%$$ hoàn toàn có thể chỉ là nhiễu ngẫu nhiên — chưa đủ bằng chứng để kết luận giao diện mới tốt hơn!
 
@@ -187,8 +191,10 @@ $$
 
 Lý thuyết tổng quát hóa (chiều VC, độ phức tạp Rademacher, PAC-Bayes, và các nghiên cứu hiện đại về "double descent") trả lời câu hỏi cốt lõi: *khi nào thì việc làm nhỏ mất mát huấn luyện đảm bảo rủi ro ngoài đời thật cũng nhỏ?* Xem thêm [Tối ưu]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/) và [Lý thuyết ML]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/).
 
+<div class="textbook-statement" markdown="1">
 **Ý chính.**  
 *"Độ chính xác trên tập huấn luyện" chỉ là một giá trị mẫu; "hiệu quả ngoài đời thật" là kỳ vọng. Xác suất là chiếc cầu nối hai thứ đó, đồng thời là còi báo động chống ảo tưởng.*
+</div>
 
 ---
 

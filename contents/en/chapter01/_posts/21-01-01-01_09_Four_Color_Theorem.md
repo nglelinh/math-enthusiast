@@ -122,7 +122,9 @@ Why can’t five countries all touch one another on a flat map (which would imme
    - Combining with $$3f \le 2e$$ gives a relaxed bound: $$e \le 3v$$ (we gained 6 extra edges!).
    - Test **$$K_7$$** (7 mutually adjacent countries): $$v = 7$$, edges $$e = \binom{7}{2} = 21$$, and $$3v = 3(7) = 21$$! Indeed, $$K_7$$ embeds cleanly on a torus—so toroidal maps genuinely require **7 colors**!
 
+<div class="textbook-statement" markdown="1">
 **Takeaway:** A single arithmetic constant—the $$2$$ in $$v - e + f = 2$$—explains why $$K_5$$ cannot exist on a plane while $$K_7$$ thrives on a donut. (Note: forbidding $$K_5$$ alone does *not* prove 4CT, because planar graphs without $$K_5$$ could still theoretically have chromatic number 5—that is why 4CT was so much harder!)
+</div>
 
 ---
 

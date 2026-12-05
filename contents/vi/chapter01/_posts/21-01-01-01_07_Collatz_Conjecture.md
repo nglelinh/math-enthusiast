@@ -239,7 +239,9 @@ Quỹ đạo đầy đủ theo $$T$$ mất tới 16 bước mới chạm 1, như
 | Allouche / Korec | Hầu hết $$N$$: $$\operatorname{Col}_{\min}(N)<N^\theta$$ ($$\theta$$ có thể gần đến $$\log 3/\log 4$$) | mật độ tự nhiên |
 | **Tao (2019)** | Hầu hết $$N$$: $$\operatorname{Col}_{\min}(N)<f(N)$$ với **mọi** hàm $$f\to\infty$$, dù tăng chậm đến đâu | **mật độ logarit** |
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Tao (blog/arXiv).** Với mọi hàm $$f\to\infty$$,
+</div>
 
 $$
 \operatorname{Col}_{\min}(N)<f(N)

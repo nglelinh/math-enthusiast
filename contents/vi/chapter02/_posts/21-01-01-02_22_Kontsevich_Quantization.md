@@ -81,7 +81,11 @@ Các số giao tautological trên $$\overline{\mathcal{M}}_{g,n}$$ được đ�
 - Với $$g = 0, n = 3$$: chiều phức là $$3(0) - 3 + 3 = 0$$, không gian $$\overline{\mathcal{M}}_{0,3}$$ chỉ là một điểm duy nhất, nên $$\langle\tau_0^3\rangle_0 = 1$$.
 - Với $$g = 1, n = 1$$: chiều phức là $$3(1) - 3 + 1 = 1$$, và phép tính hình học cho $$\langle\tau_1\rangle_1 = \frac{1}{24}$$ (hệ số $$1/24$$ xuất hiện vì đường cong elliptic có nhóm tự đẳng cấu cấp $$2$$ và liên hệ với dạng modular!).
 
-**Giả thuyết Witten** dự đoán hàm sinh $$F(t_0, t_1, \ldots)$$ của toàn bộ vô hạn các số giao này thỏa hệ phương trình **KdV** — chỉ từ hai phương trình dây và giãn (ràng buộc Virasoro) cùng điều kiện ban đầu $$\langle\tau_0^3\rangle_0 = 1$$, ta tính đệ quy ra *tất cả* các số giao ở mọi giống $$g$$!
+<div class="textbook-theorem" markdown="1">
+**Giả thuyết Witten (Kontsevich chứng minh năm 1992).** Hàm sinh $$F(t_0, t_1, \ldots)$$ của toàn bộ vô hạn các số giao này thỏa hệ phương trình **KdV**.
+</div>
+
+Nghĩa là chỉ từ hai phương trình dây và giãn (ràng buộc Virasoro) cùng điều kiện ban đầu $$\langle\tau_0^3\rangle_0 = 1$$, ta tính đệ quy ra *tất cả* các số giao ở mọi giống $$g$$!
 
 ---
 

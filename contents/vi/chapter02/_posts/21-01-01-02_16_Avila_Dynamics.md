@@ -149,7 +149,9 @@ Bài này không có bộ tài liệu video riêng của khóa học. Nên ưu t
 5. Tìm trên arXiv (renormalization + Avila): [query](https://arxiv.org/search/?query=Avila+renormalization&searchtype=all).
 6. Avila–Jitomirskaya, *The Ten Martini Problem*, *Annals of Mathematics* (2009): [trang Annals](https://annals.math.princeton.edu/2009/170-1/p08).
 
+<div class="textbook-statement" markdown="1">
 **Ghi nhớ:** Tái chuẩn hóa là phương pháp thống nhất; bài toán Ten Martini là công trình chung; không có phân loại cho mọi hệ động lực.
+</div>
 
 ---
 

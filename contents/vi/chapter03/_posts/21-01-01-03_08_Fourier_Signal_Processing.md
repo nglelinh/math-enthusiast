@@ -53,7 +53,9 @@ Tùy loại tín hiệu, ngành này chia thành bốn công cụ cùng một h�
 
 Một âm thanh thuần là một sóng sin. Một mẫu sọc thuần trong ảnh là một sóng sin hai chiều. Tín hiệu thật là tổ hợp của nhiều sóng như vậy. Giải tích Fourier cho ta một **cơ sở trực giao gồm các dao động** cùng với hệ số cho biết mỗi tần số đóng góp bao nhiêu biên độ và pha. Phép đổi cơ sở này hoàn toàn khả nghịch (không làm mất một bit thông tin nào); nó chỉ **sắp xếp lại** thông tin sao cho những gì ta cần làm (lọc nhiễu rè ở tần số cao, nén ảnh, giải phương trình vi phân) trở nên cực kỳ dễ dàng.
 
+<div class="textbook-statement" markdown="1">
 **Ý chính.** *Nhiều phép toán phức tạp trong miền thời gian hoặc không gian trở thành phép nhân hay phép che (mask) đơn giản trong miền tần số, và ngược lại (định lý tích chập).*
+</div>
 
 ---
 
@@ -181,7 +183,11 @@ Video dài khoảng 2 phút 50 giây, có thuyết minh tiếng Việt. Ta lấy
 
 Để lưu sóng âm thanh liên tục vào bộ nhớ số, micro phải **lấy mẫu** (đo biên độ) định kỳ với tốc độ $$f_s$$ lần mỗi giây. Câu hỏi sinh tử là: *cần lấy mẫu nhanh bao nhiêu để không mất thông tin?*
 
-**Định lý lấy mẫu Nyquist–Shannon** đưa ra câu trả lời chính xác đến kinh ngạc: nếu tín hiệu không chứa tần số nào vượt quá $$B\text{ Hz}$$, chỉ cần lấy mẫu nhanh hơn $$2B$$ lần/giây là có thể **khôi phục lại chính xác 100%** đường cong liên tục ban đầu!
+Định lý lấy mẫu Nyquist–Shannon đưa ra câu trả lời chính xác đến kinh ngạc.
+
+<div class="textbook-theorem" markdown="1">
+**Định lý lấy mẫu Nyquist–Shannon.** Nếu tín hiệu không chứa tần số nào vượt quá $$B\text{ Hz}$$, chỉ cần lấy mẫu nhanh hơn $$2B$$ lần/giây là có thể **khôi phục chính xác** đường cong liên tục ban đầu.
+</div>
 
 **Ví dụ số quen thuộc: vì sao nhạc CD lấy mẫu ở 44,1 kHz?** Tai người khỏe mạnh nghe được âm thanh tối đa khoảng $$B = 20\text{ kHz}$$. Theo Nyquist, tốc độ lấy mẫu tối thiểu là $$2 \times 20 = 40\text{ kHz}$$. Kỹ sư âm thanh chọn $$44{,}1\text{ kHz}$$ để có thêm khoảng đệm an toàn cho bộ lọc chống chồng phổ thực tế.
 

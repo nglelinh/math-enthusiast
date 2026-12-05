@@ -83,7 +83,9 @@ với ngân sách tính toán cố định $$C = 6ND$$ (mỗi token đi qua $$N$
    - **Cách chia lệch kiểu "quá lớn, thiếu dữ liệu"** (tăng $$N$$ gấp 4 lần lên $$4\times 10^{11}$$, nên $$D$$ giảm 4 lần còn $$2.5\times 10^{10}$$):
      $$L = 1.69 + \frac{400}{\sqrt{4\times 10^{11}}} + \frac{400}{\sqrt{2.5\times 10^{10}}} \approx 1.69 + 0.00063 + 0.00253 = 1.69316 > 1.69253.$$
 
+<div class="textbook-statement" markdown="1">
 **Bài học cần rút ra:** Toàn bộ phép giải tích trên hoàn toàn chặt chẽ, nhưng **đầu vào** (công thức $$L(N,D)$$ và các hằng số $$A, B, \alpha, \beta$$) lại là đường khớp thực nghiệm từ 400 lần huấn luyện. Đó là lý do Chinchilla là một **quy luật thực nghiệm được tối ưu bằng giải tích**, chứ không phải định lý phổ quát cho mọi kiến trúc hay mọi bộ dữ liệu.
+</div>
 
 ## Bốn kết quả cụ thể
 

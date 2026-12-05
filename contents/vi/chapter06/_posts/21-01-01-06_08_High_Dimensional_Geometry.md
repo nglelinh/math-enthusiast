@@ -93,7 +93,9 @@ $$
 
 ## 4. Giảm chiều: Johnson–Lindenstrauss
 
+<div class="textbook-theorem" markdown="1">
 **Bổ đề JL (không hình thức).** Với $$0<\varepsilon<1$$ và mọi tập $$N$$ điểm trong không gian Euclid có số chiều bất kỳ, tồn tại một ánh xạ tuyến tính vào không gian có số chiều
+</div>
 
 $$
 k=O(\varepsilon^{-2}\log N)

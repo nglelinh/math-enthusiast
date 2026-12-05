@@ -111,7 +111,9 @@ Trước khi viết mã cho $$X = 10^6$$, hãy dành 2 phút tự kiểm tra b�
 
 ### 1.4 Định lý Green–Tao
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Green–Tao:** tập các số nguyên tố chứa những cấp số cộng có độ dài hữu hạn tùy ý. Với mọi $$k$$, tồn tại $$a,d$$ sao cho
+</div>
 
 $$
 a,\;a+d,\;\ldots,\;a+(k-1)d

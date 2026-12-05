@@ -66,13 +66,15 @@ The slogan for this course: **calculus is the algebra of continuous change**. On
 
 Historically, calculus emerged from geometry (tangents, areas) and became the tool of **dynamics**. Newton and Leibniz did not invent “tricks for exams”; they invented a language for continuous change.
 
-**Newton’s second law** in one dimension,
+<div class="textbook-statement" markdown="1">
+**Newton’s second law** (one dimension).
 
 $$
-m \frac{d^2 x}{dt^2} = F\bigl(x,\tfrac{dx}{dt},t\bigr),
+m \frac{d^2 x}{dt^2} = F\bigl(x,\tfrac{dx}{dt},t\bigr).
 $$
+</div>
 
-is already a differential equation: the unknown is a *function* $$x(t)$$, constrained by its second derivative. Classical mechanics is a universe of such equations—with vectors, constraints, and Lagrangian/Hamiltonian reformulations in higher dimensions.
+This is already a differential equation: the unknown is a *function* $$x(t)$$, constrained by its second derivative. Classical mechanics is a universe of such equations—with vectors, constraints, and Lagrangian/Hamiltonian reformulations in higher dimensions.
 
 **Mechanism in one sentence.**  
 *Physical laws often state how rates of change of state depend on the state itself; solving the resulting differential equations predicts future behavior from initial data.*

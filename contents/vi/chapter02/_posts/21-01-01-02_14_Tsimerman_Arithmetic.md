@@ -63,7 +63,11 @@ Tại sao logic o-tối tiểu lại đếm được nghiệm số học? Hãy n
 
 **Đa tạp Shimura** là tổng quát hóa nhiều chiều của đường cong modular (điển hình nhất là **đa tạp modular Siegel** $$\mathcal{A}_g$$ — không gian moduli của mọi đa tạp abel $$g$$ chiều). Trên đó có các **điểm đặc biệt** (điểm CM) và **đa tạp con đặc biệt**.
 
-**Giả thuyết André–Oort** (trường hợp trọng tâm của chương trình **Zilber–Pink** về *giao không điển hình*) phát biểu: nếu một đa tạp con đại số $$V \subset S$$ chứa một tập điểm đặc biệt trù mật theo Zariski ("quá nhiều" điểm đặc biệt!), thì bản thân $$V$$ **bắt buộc phải là một đa tạp con đặc biệt**.
+Giả thuyết André–Oort là trường hợp trọng tâm của chương trình **Zilber–Pink** về *giao không điển hình*:
+
+<div class="textbook-statement" markdown="1">
+**Giả thuyết André–Oort.** Nếu một đa tạp con đại số $$V \subset S$$ chứa một tập điểm đặc biệt trù mật theo Zariski ("quá nhiều" điểm đặc biệt!), thì bản thân $$V$$ **bắt buộc phải là một đa tạp con đặc biệt**.
+</div>
 
 Song song đó, **Giả thuyết Griffiths** hỏi về **ánh xạ chu kỳ** (*period map*) gắn mỗi đa tạp trong một họ đại số với tọa độ là các tích phân siêu việt (như tích phân elliptic $$\int_\gamma \frac{dx}{y}$$): dù xây bằng giải tích siêu việt, ảnh của ánh xạ chu kỳ có luôn là một **tập đại số** không?
 
@@ -157,7 +161,9 @@ Chi tiết: `research/video-research/Tsimerman_Arithmetic/`.
 2. Thông cáo của Đại học Toronto và Harvard.  
 3. Wikipedia: André–Oort, o-minimality.
 
+<div class="textbook-statement" markdown="1">
 **Ghi nhớ:** Tính o-tối tiểu là công cụ cho số học; giả thuyết Zilber–Pink rộng hơn và vẫn còn mở.
+</div>
 
 ---
 

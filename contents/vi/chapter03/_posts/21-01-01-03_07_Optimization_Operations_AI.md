@@ -58,7 +58,9 @@ $$
 
 Trong đó $$x$$ là **biến quyết định** (số lượng hàng sản xuất, trọng số mạng nơ-ron), $$f(x)$$ là **hàm mục tiêu** (chi phí, thời gian trễ, sai số dự đoán), và $$\mathcal{X}$$ là **miền ràng buộc** (ngân sách, công suất nhà máy, luật lao động). Kỹ năng **mô hình hóa** — chuyển một bài toán kinh doanh lộn xộn thành đúng biến, mục tiêu và ràng buộc — chiếm một nửa thành công của cả ngành.
 
+<div class="textbook-statement" markdown="1">
 **Ý chính.** *Một hệ thống trở nên "tối ưu" khi quyết định được phát biểu thành mục tiêu kèm ràng buộc, rồi giải bằng thuật toán có bảo đảm toán học hoặc hiệu quả thực nghiệm rõ ràng.*
+</div>
 
 ---
 
@@ -160,7 +162,9 @@ $$
 
 Dù MIP tổng quát là NP-khó, các bộ giải công nghiệp hiện đại (như Gurobi, CPLEX, HiGHS) giải trơn tru những bài toán hàng trăm nghìn biến mỗi ngày nhờ **nhánh cận (branch-and-bound)** và **mặt phẳng cắt (cutting planes)**: dùng nghiệm **nới lỏng LP** làm cận dưới để cắt tỉa hàng tỷ nhánh vô vọng mà không cần duyệt qua chúng.
 
+<div class="textbook-statement" markdown="1">
 **Ý chính.** *Vận trù học thành công nhờ nghệ thuật mô hình hóa chặt chẽ để bộ giải MIP thu hẹp nhanh khoảng cách giữa cận trên và cận dưới; độ khó trong trường hợp xấu nhất không ngăn cản ta tối ưu hóa nền kinh tế thực.*
+</div>
 
 ---
 

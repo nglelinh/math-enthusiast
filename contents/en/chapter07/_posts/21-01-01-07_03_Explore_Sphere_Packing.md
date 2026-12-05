@@ -121,11 +121,13 @@ Hexagonal packing is globally optimal in the plane (classical). Your first exper
 
 ### 1.3 Three dimensions and kissing
 
-**Kepler’s conjecture** asserts that no packing of equal balls in $$\mathbb{R}^3$$ exceeds the face-centered cubic (FCC) / hexagonal close packing (HCP) density
+<div class="textbook-theorem" markdown="1">
+**Kepler’s conjecture (now Hales’s theorem).** No packing of equal balls in $$\mathbb{R}^3$$ exceeds the face-centered cubic (FCC) / hexagonal close packing (HCP) density
 
 $$
 \delta_{\mathrm{FCC}}=\frac{\pi}{3\sqrt{2}}\approx 0.74048.
 $$
+</div>
 
 **Thomas Hales** proved this (with substantial computer assistance); the result is now also formalized in a proof assistant (Flyspeck, 2014). The **kissing number** in 3D is 12: a central ball can touch at most twelve equal balls (though the arrangement is subtle—there is “wiggle room” that sparked the famous 1694 Newton–Gregory debate over whether a 13th ball could squeeze in).
 

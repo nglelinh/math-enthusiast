@@ -99,7 +99,9 @@ $$
 
 đều hoàn toàn phân biệt, cứ trôi dạt mãi trên mặt cầu mà không bao giờ quay lại thăm một miền nào cũ?
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Sullivan (1985):** Với mọi ánh xạ hữu tỉ $$f:\widehat{\mathbb{C}}\to\widehat{\mathbb{C}}$$ bậc $$d \ge 2$$, **không tồn tại miền lang thang**. Mọi thành phần Fatou sau hữu hạn bước đều phải rơi vào một chu kỳ tuần hoàn!
+</div>
 
 ### Giải thích: Tự tay tính quỹ đạo $$f(z)=z^2-1$$ và cơ chế "đếm số chiều" của Sullivan
 

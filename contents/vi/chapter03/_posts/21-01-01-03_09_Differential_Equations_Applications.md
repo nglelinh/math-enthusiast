@@ -52,7 +52,9 @@ Khi giải một phương trình đại số như $$x^2 - 5x + 6 = 0$$, đáp á
 
 Một mô hình phương trình vi phân hoàn chỉnh luôn có đủ ba mảnh ghép: (1) **biến trạng thái** (dân số, nhiệt độ, vận tốc), (2) **quy luật tốc độ thay đổi** (bản thân phương trình vi phân), và (3) **điều kiện bổ sung** để chốt ra đúng một quỹ đạo vật lý — gồm **bài toán giá trị ban đầu (IVP)** (cho trạng thái lúc $$t=0$$) và/hoặc **bài toán biên (BVP)** (cho nhiệt độ, lực kéo ở vỏ ngoài của miền không gian).
 
+<div class="textbook-statement" markdown="1">
 **Ý chính.** *Dự đoán tương lai là bài toán xuôi (giải phương trình vi phân); còn thiết kế kỹ thuật thường là bài toán ngược: tìm tham số vật liệu hoặc tín hiệu điều khiển sao cho nghiệm đi đúng quỹ đạo mong muốn.*
+</div>
 
 ---
 
@@ -67,7 +69,9 @@ $$
 $$
 trong đó $$S, I, R$$ là số người cảm nhiễm, đang nhiễm và đã hồi phục. Chỉ nhìn phương trình thứ hai ta đã thấy ngay khái niệm nổi tiếng **hệ số lây nhiễm cơ bản** $$R_0 = \frac{\beta S_0}{\gamma}$$: nếu $$R_0 > 1$$ thì $$\dot{I} > 0$$ (dịch bùng phát), nếu $$R_0 < 1$$ thì $$\dot{I} < 0$$ (dịch tự tắt)!
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Picard–Lindelöf và cảnh báo "nổ nghiệm".** Nếu $$f$$ đủ trơn (Lipschitz theo $$x$$), nghiệm chắc chắn tồn tại và duy nhất trong một khoảng thời gian ngắn. Nhưng đừng tưởng nghiệm luôn sống mãi! Xét phương trình vô hại $$\dot{x}=x^2$$ với $$x(0)=1$$: nghiệm chính xác là $$x(t)=\frac{1}{1-t}$$, **bùng nổ ra vô cực ngay tại thời điểm hữu hạn $$t=1$$** dù phương trình không có điểm kỳ dị nào!
+</div>
 
 ---
 
@@ -107,7 +111,9 @@ Bài toán không đặt chỉnh xuất hiện đầy rẫy trong thực tế (c
 
 Với phương trình tuyến tính thuần nhất, nếu $$u_1$$ và $$u_2$$ là nghiệm thì mọi tổ hợp $$c_1 u_1 + c_2 u_2$$ cũng là nghiệm (**nguyên lý chồng chất**). Nhờ đó ta có thể bẻ một bài toán phức tạp thành tổng của những **mode riêng** đơn giản: ODE hệ số hằng tách thành các hàm mũ $$e^{\lambda t}$$, còn PDE trên miền đơn giản tách bằng **phương pháp tách biến** thành chuỗi hàm riêng (chuỗi Fourier, hàm điều hòa cầu).
 
+<div class="textbook-statement" markdown="1">
 **Ý chính.** *Phép biến đổi [Fourier]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/) chéo hóa nhiều toán tử PDE tuyến tính hệ số hằng; mỗi mode tần số tiến hóa hoàn toàn độc lập theo một ODE vô hướng.*
+</div>
 
 Trong cơ khí kết cấu, tìm tần số cộng hưởng nguy hiểm của một cây cầu hay cánh tua-bin chính là giải bài toán trị riêng tổng quát $$K\phi=\omega^2 M\phi$$ sau khi rời rạc hóa bằng phần tử hữu hạn.
 

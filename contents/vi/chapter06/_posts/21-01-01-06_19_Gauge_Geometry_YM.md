@@ -173,7 +173,9 @@ Cả hai đều nói "tương tác ↔ hình học", nhưng hình học hóa tr�
 
 ## 7. Giải tích cổ điển: những gì toán học thuần túy đã nắm được
 
+<div class="textbook-theorem" markdown="1">
 **Định lý compact của Uhlenbeck.** Một dãy liên thông có năng lượng Yang–Mills bị chặn chỉ có thể bùng nổ theo cách được kiểm soát; năng lượng có thể tập trung tại hữu hạn điểm thành các "bọt" (instanton) mang lượng năng lượng rời rạc ([Uhlenbeck]({{ site.baseurl }}/contents/vi/chapter08/08_04_Uhlenbeck_Gauge/)).
+</div>
 
 **Lý thuyết Donaldson.** Không gian moduli các liên thông phản tự đối ngẫu cho ta các bất biến của đa tạp trơn 4 chiều: tô pô được viết lại bằng phương trình đạo hàm riêng của lý thuyết gauge. Sau đó, phương trình Seiberg–Witten làm đơn giản nhiều phần của bức tranh này. Đây là câu chuyện "vật lý viết lại tô pô" tiêu biểu nhất cuối thế kỷ 20, và được trình bày kỹ hơn trong bài tổng quan về Donaldson–Seiberg–Witten.
 

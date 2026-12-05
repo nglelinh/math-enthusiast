@@ -73,7 +73,9 @@ $$
 \iint_{S} (\nabla\times\mathbf F)\cdot d\mathbf S.
 $$
 
+<div class="textbook-statement" markdown="1">
 **Ý chính:** *lưu số của $$\mathbf F$$ dọc theo biên bằng thông lượng của rota qua mặt.* Mọi mặt có cùng biên định hướng cho cùng một thông lượng của $$\nabla\times\mathbf F$$. Đó là sức mạnh của đẳng thức này.
+</div>
 
 **Ví dụ nhỏ (đường tròn đơn vị và chỏm cầu).** Lấy $$\mathbf F=(-y,x,0)$$. Khi đó $$\nabla\times\mathbf F=(0,0,2)$$. Trên đường tròn đơn vị trong mặt phẳng $$xy$$:
 

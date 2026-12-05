@@ -64,11 +64,15 @@ Sự nghiệp của László Lovász trải rộng từ lý thuyết đồ thị
 
 Trong tổ hợp, một vũ khí cực mạnh là **phương pháp xác suất** của Paul Erdős: muốn chứng minh tồn tại một cấu hình "tốt" (ví dụ một cách tô màu đồ thị không có tam giác đơn sắc), ta cứ tô màu ngẫu nhiên rồi chứng minh xác suất xảy ra "sự kiện xấu" nhỏ hơn 1. Nhưng phương pháp ngây thơ (dùng bất đẳng thức cộng xác suất—*union bound*) lập tức thất bại khi số sự kiện xấu lên đến hàng tỷ!
 
-**Bổ đề địa phương** (Erdős–Lovász, 1975) giải quyết ngoạn mục thế bế tắc này. Giả sử có rất nhiều "sự kiện xấu" $$A_1, A_2, \dots, A_m$$, mỗi sự kiện có xác suất xảy ra nhỏ ($$\le p$$) và chỉ phụ thuộc vào tối đa $$d$$ sự kiện xấu khác (tức là *phụ thuộc cục bộ*). Bổ đề khẳng định: miễn là $$e \cdot p \cdot (d + 1) \le 1$$, thì dù $$m$$ lớn đến hàng nghìn tỷ đi nữa, xác suất để **không một sự kiện xấu nào xảy ra** vẫn chắc chắn dương:
+Bổ đề địa phương Lovász (Erdős–Lovász, 1975) giải quyết ngoạn mục thế bế tắc này.
+
+<div class="textbook-theorem" markdown="1">
+**Bổ đề địa phương Lovász.** Giả sử có rất nhiều "sự kiện xấu" $$A_1, A_2, \dots, A_m$$, mỗi sự kiện có xác suất xảy ra nhỏ ($$\le p$$) và chỉ phụ thuộc vào tối đa $$d$$ sự kiện xấu khác (tức là *phụ thuộc cục bộ*). Khi đó, miễn là $$e \cdot p \cdot (d + 1) \le 1$$, thì dù $$m$$ lớn đến hàng nghìn tỷ đi nữa, xác suất để **không một sự kiện xấu nào xảy ra** vẫn chắc chắn dương:
 
 $$
 \mathbb{P}\Big(\bigcap_{i=1}^m A_i^c\Big) > 0.
 $$
+</div>
 
 ### Giải thích: Tự tay so sánh Union Bound với Bổ đề Lovász và khoảng cách phổ đồ thị
 

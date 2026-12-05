@@ -113,7 +113,11 @@ Vậy vô hạn có **nhiều bậc**. Ta viết $$\lvert\mathbb{N}\rvert=\aleph
 
 ### 1.4 Giả thuyết continuum (về trạng thái của một mệnh đề)
 
-**Giả thuyết continuum (CH):** không có bản số nào nằm thực sự giữa $$\aleph_0$$ và $$2^{\aleph_0}$$. Mệnh đề này độc lập với hệ tiên đề ZFC (Gödel, Cohen). Trong bài này, CH là ví dụ tiêu biểu về **trạng thái**: một số câu hỏi về vô hạn được chứng minh là độc lập, chứ không chỉ là "chưa giải được".
+<div class="textbook-statement" markdown="1">
+**Giả thuyết continuum (CH).** Không có bản số nào nằm thực sự giữa $$\aleph_0$$ và $$2^{\aleph_0}$$.
+</div>
+
+Giả thuyết này độc lập với hệ tiên đề ZFC (Gödel, Cohen). Trong bài này, CH là ví dụ tiêu biểu về **trạng thái**: một số câu hỏi về vô hạn được chứng minh là độc lập, chứ không chỉ là "chưa giải được".
 
 ### 1.5 Số thứ tự và bản số
 

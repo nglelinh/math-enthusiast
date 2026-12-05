@@ -66,13 +66,17 @@ Consider $$T_2(x) = 2x \bmod 1$$ on $$[0, 1)$$:
 - Now impose invariance under $$T_3(x) = 3x \bmod 1$$ as well: $$1/3$$ is sent to $$0$$ (destroying the 2-cycle), and multiplying by $$3$$ scrambles binary digits completely! **Rudolph’s theorem (1990)** proved that any probability measure on the circle invariant under *both* $$T_2$$ and $$T_3$$ with **positive entropy** *must* be Lebesgue measure!
 
 ### Example 2: Translating Littlewood’s conjecture into a $$3\times 3$$ matrix orbit
-**Littlewood’s conjecture (1930s)** asks whether every pair of real numbers $$(\alpha, \beta)$$ satisfies
+<div class="textbook-statement" markdown="1">
+**Littlewood’s conjecture (1930s).** Every pair of real numbers $$(\alpha, \beta)$$ satisfies
 
 $$
 \liminf_{n\to\infty}\, n\,\|n\alpha\|\,\|n\beta\| = 0,
 $$
 
-where $$\|\cdot\|$$ is distance to the nearest integer. Encode $$(\alpha, \beta)$$ into the $$3\times 3$$ lattice matrix
+where $$\|\cdot\|$$ is distance to the nearest integer.
+</div>
+
+Encode $$(\alpha, \beta)$$ into the $$3\times 3$$ lattice matrix
 
 $$
 u_{\alpha,\beta} = \begin{pmatrix} 1 & 0 & 0 \\ \alpha & 1 & 0 \\ \beta & 0 & 1 \end{pmatrix} \in \mathrm{SL}_3(\mathbb{R}),

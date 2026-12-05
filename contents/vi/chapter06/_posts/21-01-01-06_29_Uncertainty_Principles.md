@@ -149,7 +149,9 @@ $$
 
 (Dấu trong số mũ phụ thuộc quy ước. Với quy ước $$U(a)$$ dịch hàm sóng sang phải một đoạn $$a$$, tính trực tiếp cho thừa số mũ với dấu cộng thay vì dấu trừ.)
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Stone–von Neumann (ý chính).** Mọi biểu diễn bất khả quy của hệ thức Weyl trên một không gian Hilbert khả ly đều tương đương unita với biểu diễn Schrödinger trên $$L^2(\mathbb{R}^n)$$. Theo nghĩa đó, "vị trí và động lượng trên đường thẳng" chỉ có một lý thuyết lượng tử duy nhất.
+</div>
 
 **Điều định lý không nói.** Với vô hạn bậc tự do (lý thuyết trường), tính duy nhất này mất đi. Đó là một lý do khiến [đại số toán tử]({{ site.baseurl }}/contents/vi/chapter06/06_24_Operator_Algebras_QM/) xuất hiện. Các vấn đề về miền xác định, tính tự liên hợp cốt yếu, và sự khác nhau giữa hệ thức giao hoán hình thức với hệ thức Weyl đúng nghĩa đã được nêu trong [bài Hilbert]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/).
 
