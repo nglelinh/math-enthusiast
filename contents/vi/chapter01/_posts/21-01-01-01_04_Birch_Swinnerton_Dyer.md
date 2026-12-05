@@ -101,6 +101,14 @@ $$
 
 Với ví dụ $$y^2=x^3-2$$ ở trên, vì $$P=(3,5)$$ có cấp vô hạn nên hạng ít nhất bằng 1 (thực tế đúng bằng 1). BSD sẽ *dự đoán* hạng từ dáng điệu giải tích của hàm $$L$$, đôi khi trước cả khi ta tìm nổi các phần tử sinh!
 
+### Video ngắn: Cộng điểm trên đường cong elliptic: dây cung, tiếp tuyến và Viète
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/elliptic-chord-tangent_vi.mp4"></video>
+</div>
+
+Video dài khoảng 4 phút 0 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: trên $$y^2=x^3+17$$, đường thẳng qua $$(-2,3)$$ và $$(-1,4)$$ cắt đường cong tại điểm thứ ba $$(4,9)$$, lấy đối xứng được $$P+Q=(4,-9)$$; phép thế $$y=x+5$$ cho $$x^3-x^2-10x-8=0$$; Viète cho $$x_3=m^2-x_1-x_2$$ mà không cần giải phương trình bậc ba, kiểm tra bằng $$(x+2)(x+1)(x-4)$$; trên $$y^2=x^3-2$$ với $$P=(3,5)$$, tiếp tuyến có hệ số góc $$m=27/10$$, nghiệm kép $$x=3$$ cho $$2P=(129/100,\ -383/1000)$$; số chữ số ở mẫu của $$nP$$ tăng rất nhanh; định lý Mordell (1922) và hạng; đếm điểm modulo $$p$$ và tích $$\prod N_p/p$$ của hai đường cong hạng 1 và hạng 0 (ý tưởng của BSD). Câu đố cuối: trên $$y^2=x^3+17$$, $$(2,5)+(4,9)=\ ?$$
+
 ---
 
 ## 2. Hàm $$L$$ của đường cong elliptic

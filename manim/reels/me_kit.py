@@ -17,7 +17,7 @@ import os
 import re
 import numpy as np
 from manim import *
-from fx_glow import SPECTRAL_STOPS, spectral, spectral_n, glow_dot, comet_trail, flash, smooth
+from fx_glow import SPECTRAL_STOPS, spectral, spectral_n, glow_dot, comet_trail, flash, smooth, PathFollower, lit_path, TimedPulse
 
 config.pixel_width = 1080
 config.pixel_height = 1920

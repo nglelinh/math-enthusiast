@@ -214,3 +214,4 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | euclid_product_plus_one.py | EuclidProductPlusOne | euclid-product-plus-one_vi.mp4 (5:17) | 05_02 Euclid |
 | pell_powers_sqrt2.py | PellPowersSqrt2 | pell-powers-sqrt2_vi.mp4 (4:01) | 04_13 Archimedes Pell |
 | pythagorean_triples_slope.py | PythagoreanTriplesSlope | pythagorean-triples-slope_vi.mp4 (4:05) | 05_08 Fermat |
+| elliptic_chord_tangent.py | EllipticChordTangent | elliptic-chord-tangent_vi.mp4 (4:00) | 01_04 BSD |
