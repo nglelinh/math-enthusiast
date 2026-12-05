@@ -215,3 +215,4 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | pell_powers_sqrt2.py | PellPowersSqrt2 | pell-powers-sqrt2_vi.mp4 (4:01) | 04_13 Archimedes Pell |
 | pythagorean_triples_slope.py | PythagoreanTriplesSlope | pythagorean-triples-slope_vi.mp4 (4:05) | 05_08 Fermat |
 | elliptic_chord_tangent.py | EllipticChordTangent | elliptic-chord-tangent_vi.mp4 (4:00) | 01_04 BSD |
+| damped_spring_characteristic.py | DampedSpringCharacteristic | damped-spring-characteristic_vi.mp4 (3:47) | 03_09 ODE |

@@ -126,6 +126,14 @@ Linear homogeneous DEs obey **superposition**: sums of solutions are solutions. 
 
 Eigenvalues determine decay (heat), oscillation (wave), or instability (positive real parts). Modal analysis in mechanical engineering is exactly this: natural frequencies and mode shapes from a discrete $$K\phi=\omega^2 M\phi$$ generalized eigenproblem after FEM discretization.
 
+### Short video: Damped spring: guessing $$e^{rt}$$ and the characteristic equation
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/damped-spring-characteristic_vi.mp4"></video>
+</div>
+
+About 3 min 47 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers from Newton's law $$mx''=-kx-cx'$$ to $$x''+2\gamma x'+\omega^2x=0$$; the guess $$x=e^{rt}$$ gives $$x'=re^{rt}$$, $$x''=r^2e^{rt}$$ (slope proportional to height); factoring out $$e^{rt}$$ gives $$r^2+2\gamma r+\omega^2=0$$ and $$r=-\gamma\pm\sqrt{\gamma^2-\omega^2}$$; the two roots moving in the complex plane as $$\gamma$$ grows; the three regimes underdamped $$Ae^{-\gamma t}\cos(\omega_d t+\varphi)$$, critical $$(A+Bt)e^{-\omega t}$$, overdamped $$Ae^{r_1t}+Be^{r_2t}$$, run side by side on three springs; multiplying by $$x'$$ to see energy drop at rate $$2\gamma x'^2$$; linearity lets solutions add. Closing puzzle: which regime is $$x''+6x'+9x=0$$?
+
 ---
 
 ## 6. Nonlinear behavior: the reason closed forms fail
