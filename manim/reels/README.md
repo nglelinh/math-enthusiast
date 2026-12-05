@@ -222,3 +222,4 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | gaussian_fourier_width.py | GaussianFourierWidth | gaussian-fourier-width_vi.mp4 (3:54) | 06_29 Uncertainty Principles |
 | dirac_delta_limit.py | DiracDeltaLimit | dirac-delta-limit_vi.mp4 (3:47) | 03_12 Distributions Dirac |
 | dirac_square_root.py | DiracSquareRoot | dirac-square-root_vi.mp4 (4:12) | 06_26 Spinors Clifford Dirac |
+| sat_to_clique.py | SatToClique | sat-to-clique_vi.mp4 (3:54) | 01_03 P vs NP |
