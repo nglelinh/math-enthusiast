@@ -101,6 +101,14 @@ Các biến thể như **Momentum** (tích lũy quán tính như hòn bi lăn đ
 
 Liên hệ với [xác suất]({{ site.baseurl }}/contents/vi/chapter03/03_04_Probability_Data_Science/): hàm mất mát trên tập huấn luyện chỉ là rủi ro thực nghiệm, còn cái ta thực sự muốn nhỏ là rủi ro kỳ vọng ngoài đời thật.
 
+### Video ngắn: Gradient trên hàm bậc hai: mỗi bước là một phép nhân
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/gradient-descent-quadratic_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 40 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: với $$f(x)=x^2$$: $$x_{\text{mới}}=x-\eta f'(x)=x-2\eta x=(1-2\eta)x$$, nên $$x_k=(1-2\eta)^k x_0$$ và hội tụ khi và chỉ khi $$0<\eta<1$$; năm giá trị $$\eta=0{,}1;\ 0{,}4;\ 0{,}5;\ 0{,}9;\ 1{,}1$$ cho năm kiểu chuyển động; hai chiều $$f=\tfrac12(x^2+10y^2)$$ tách thành $$(1-\eta)x$$ và $$(1-10\eta)y$$, cần $$\eta<2/10$$, đường đi zigzag; $$\eta^*=2/(\lambda_{\min}+\lambda_{\max})$$ cho thừa số $$(\kappa-1)/(\kappa+1)\approx 0{,}818$$ (80 bước); hàm bậc hai bất kỳ: xoay về trục vectơ riêng, hội tụ khi $$0<\eta<2/\lambda_{\max}$$; quả cầu nặng: $$(\sqrt\kappa-1)/(\sqrt\kappa+1)\approx 0{,}52$$ (29 bước). Câu đố cuối: với $$f=x^2+4y^2$$, $$\eta$$ lớn nhất còn hội tụ và $$\eta$$ tốt nhất là bao nhiêu?
+
 ---
 
 ## 4. Ràng buộc: phép chiếu, hàm chắn, nhân tử Lagrange

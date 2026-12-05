@@ -108,6 +108,14 @@ Noise is not only a bug: it can help escape sharp bad regions and is computation
 **Mechanism for AI.**  
 *Training a neural net is large-scale nonlinear optimization of empirical risk; backprop supplies gradients; SGD-family methods update parameters.*
 
+### Short video: Gradient descent on a quadratic: every step is a multiplication
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/gradient-descent-quadratic_vi.mp4"></video>
+</div>
+
+About 3 min 40 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers for $$f(x)=x^2$$: $$x_{\text{new}}=x-\eta f'(x)=x-2\eta x=(1-2\eta)x$$, so $$x_k=(1-2\eta)^k x_0$$, which converges if and only if $$0<\eta<1$$; five values $$\eta=0.1,\ 0.4,\ 0.5,\ 0.9,\ 1.1$$ give five kinds of motion; in two dimensions $$f=\tfrac12(x^2+10y^2)$$ splits into $$(1-\eta)x$$ and $$(1-10\eta)y$$, needs $$\eta<2/10$$, and zigzags; $$\eta^*=2/(\lambda_{\min}+\lambda_{\max})$$ gives the factor $$(\kappa-1)/(\kappa+1)\approx 0.818$$ (80 steps); any quadratic: rotate to the eigenvector axes, converge when $$0<\eta<2/\lambda_{\max}$$; heavy ball: $$(\sqrt\kappa-1)/(\sqrt\kappa+1)\approx 0.52$$ (29 steps). Closing puzzle: for $$f=x^2+4y^2$$, what is the largest convergent $$\eta$$ and the best $$\eta$$?
+
 ---
 
 ## 4. Constraints: projections, barriers, Lagrange
