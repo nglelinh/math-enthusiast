@@ -202,3 +202,13 @@ Nén: `ffmpeg -i media/videos/polygon_race/1920p30/PolygonRace.mp4 -c:v libx264 
 (crf 24 thay vì 26 vì quầng sáng dễ bị vỡ bậc), rồi ghép nhạc nền 24 s (loudnorm -24 LUFS, fade 1,5 s vào / 2,5 s ra, bản "Healing" như các reel khác):
 `ffmpeg -i silent.mp4 -i music/stokes_bed.mp3 -filter_complex "[1:a]atrim=0:24,asetpts=N/SR/TB,aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-24:TP=-3:LRA=7,afade=t=in:st=0:d=1.5,afade=t=out:st=21.5:d=2.5[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 128k -movflags +faststart -shortest ../../public/videos/reels/polygon-race-glow_vi.mp4`
 Nhạc: "Healing" - Kevin MacLeod (incompetech.com), CC BY 4.0, xem `music/MUSIC_CREDITS.md` (không commit file mp3).
+
+## Batch 6: reel "phép biến đổi" ≥ 3 phút (kit `me_kit.py`, bản tiếng Việt câm, lời đọc chờ lồng tiếng)
+
+`me_kit.py`: nền navy + dải phổ, `X()` công thức nhiều mảnh có khoá (Text Unicode, không cần LaTeX), `morph()` biến hình từng bước (mảnh trùng khoá trượt theo cung, mảnh mới bay ra từ mảnh nguồn, khoanh sáng phần thay đổi), `BeatScene` (nhịp theo lời, in `BEAT <tên> <giây>`).
+Dựng: `REEL_FONT="Liberation Sans" manim -qh --frame_rate 30 --disable_caching <file>.py <Scene>`; nén: `ffmpeg -vf "format=gbrp,split[a][b];[b]gblur=sigma=14[bl];[a][bl]blend=all_mode=screen:all_opacity=0.35" -c:v libx264 -crf 24 -preset medium -pix_fmt yuv420p -movflags +faststart -an`.
+Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
+
+| scene file | class | slug | lesson |
+|---|---|---|---|
+| euclid_product_plus_one.py | EuclidProductPlusOne | euclid-product-plus-one_vi.mp4 (5:17) | 05_02 Euclid |

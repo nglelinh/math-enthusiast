@@ -88,6 +88,14 @@ Vì $$N>1$$ nên $$N$$ có ít nhất một ước nguyên tố $$q$$. Mỗi $$p
 
 *Hình. Từ mọi danh sách hữu hạn, số $$N$$ dựng được buộc phải có một ước nguyên tố mới.*
 
+### Video ngắn: Nhân hết danh sách rồi cộng 1: vì sao số nguyên tố không bao giờ hết
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/euclid-product-plus-one_vi.mp4"></video>
+</div>
+
+Video dài khoảng 5 phút 17 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: số nguyên tố sáng lên dọc trục số và sàng Eratosthenes đến 100 (25 số); các phép biến đổi $$2\cdot 3\cdot 5 \to 30 \to 30+1=31$$ và $$31 = 2\cdot 15+1 = 3\cdot 10+1 = 5\cdot 6+1$$ (xếp chấm thành nhóm, luôn thừa 1); dạng tổng quát $$N=p_1p_2\cdots p_n+1 = p_2\cdot K+1$$; vì sao ước nhỏ nhất lớn hơn 1 luôn là số nguyên tố (ví dụ $$91 = 7\cdot 13$$); tích cộng 1 không phải lúc nào cũng nguyên tố: $$30031 = 59\cdot 509$$; dãy Euclid–Mullin $$2, 3, 7, 43, 13, 53, 5,\ldots$$; biến thể $$4k+3$$ trên đồng hồ số dư ($$4\cdot(3\cdot 7\cdot 11)-1 = 923 = 13\cdot 71$$); và bậc thang $$\pi(x)$$ đến 1000 so với $$x/\ln x$$. Câu đố cuối: $$2\cdot 3\cdot 5\cdot 7\cdot 11\cdot 13\cdot 17+1 = 510511$$ có phải số nguyên tố không?
+
 ### Giải thích: kiểm tra bằng tay cỗ máy Euclid và mở rộng sang cấp số cộng
 
 Để thấy rõ vì sao "dư 1" đánh sập mọi danh sách hữu hạn — và vì sao $$N$$ **không cần** phải là số nguyên tố — hãy cầm bút tính trực tiếp từng trường hợp:
