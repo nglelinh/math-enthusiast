@@ -85,6 +85,14 @@ Nếu $$f$$ đã được căn tâm (trung bình của $$x$$ và của $$\xi$$ �
 
 **Trực giác chứng minh.** Sau biến đổi Fourier, phép lấy đạo hàm theo $$x$$ trở thành phép nhân với tần số ($$f'\leftrightarrow 2\pi i\xi\hat f$$). Lấy tích phân từng phần cho thấy $$\|f\|_2^2 = -2\operatorname{Re}\langle xf, f'\rangle \le 2\|xf\|_2 \|f'\|_2$$ theo bất đẳng thức Cauchy–Schwarz — và định lý Plancherel đổi $$\|f'\|_2$$ thành $$2\pi\|\xi\hat f\|_2$$, cho ra ngay hệ số $$1/(4\pi)$$!
 
+### Video ngắn: Hàm Gauss, biến đổi Fourier và tích hai độ rộng
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/gaussian-fourier-width_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 54 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: bóp xung hẹp thì phổ phình rộng, còn tích $$\sigma_x\sigma_\xi$$ đứng yên; tính $$\widehat{e^{-\pi x^2}}$$ bằng cách gộp số mũ và hoàn thành bình phương $$x^2+2ix\xi=(x+i\xi)^2+\xi^2$$ (kèm hình vuông thiếu góc), tách $$e^{-\pi\xi^2}$$ ra ngoài, phần tích phân còn lại bằng $$1$$, nên hàm Gauss là ảnh Fourier của chính nó; đổi biến $$u=ax$$ cho $$f(ax)\mapsto \tfrac1a\hat f(\xi/a)$$; $$\sigma_x=\tfrac{1}{2a\sqrt\pi}$$, $$\sigma_\xi=\tfrac{a}{2\sqrt\pi}$$, nhân lại $$a$$ triệt tiêu và còn $$\tfrac{1}{4\pi}$$; so sánh với $$e^{-\lvert x\rvert}$$ (tích lớn hơn khoảng $$\sqrt2$$ lần); nốt nhạc ngắn có phổ loe rộng; ý chứng minh bằng tích phân từng phần, Cauchy–Schwarz và Plancherel; và $$p=h\xi$$ cho $$\sigma_x\sigma_p\ge\hbar/2$$. Câu đố cuối: bóp xung Gauss hẹp $$3$$ lần thì độ rộng phổ và tích hai độ rộng thay đổi thế nào?
+
 ---
 
 ## 3. Vị trí, động lượng và cận Kennard

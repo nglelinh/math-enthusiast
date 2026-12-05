@@ -85,6 +85,14 @@ If $$f$$ is centered so that the means of $$x$$ and $$\xi$$ vanish, the two fact
 
 **Intuition.** Integration by parts gives $$\|f\|_2^2 = -2\operatorname{Re}\langle xf, f'\rangle \le 2\|xf\|_2 \|f'\|_2$$ by Cauchy–Schwarz; Plancherel converts $$\|f'\|_2$$ into $$2\pi\|\xi\hat f\|_2$$, yielding $$1/(4\pi)$$ on the spot.
 
+### Short video: The Gaussian, the Fourier transform and the product of widths
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/gaussian-fourier-width_vi.mp4"></video>
+</div>
+
+About 3 min 54 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers squeeze a pulse and its spectrum spreads while $$\sigma_x\sigma_\xi$$ stays put; computing $$\widehat{e^{-\pi x^2}}$$ by merging exponents and completing the square $$x^2+2ix\xi=(x+i\xi)^2+\xi^2$$ (with the square-missing-a-corner picture), pulling out $$e^{-\pi\xi^2}$$, and noting the remaining integral is $$1$$, so the Gaussian is its own Fourier transform; the substitution $$u=ax$$ gives $$f(ax)\mapsto \tfrac1a\hat f(\xi/a)$$; $$\sigma_x=\tfrac{1}{2a\sqrt\pi}$$, $$\sigma_\xi=\tfrac{a}{2\sqrt\pi}$$, and in the product $$a$$ cancels, leaving $$\tfrac{1}{4\pi}$$; a comparison with $$e^{-\lvert x\rvert}$$ (product about $$\sqrt2$$ times larger); short musical notes have wide spectra; the proof idea via integration by parts, Cauchy–Schwarz and Plancherel; and $$p=h\xi$$ giving $$\sigma_x\sigma_p\ge\hbar/2$$. Closing puzzle: squeeze a Gaussian pulse 3 times; what happens to the spectral width and to the product?
+
 ---
 
 ## 3. Position, momentum, Kennard
