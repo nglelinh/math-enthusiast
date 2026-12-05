@@ -129,12 +129,14 @@ Measure is a blunt yes/no scale at top dimension; **Hausdorff and Minkowski dime
 
 ## 4. The Kakeya set conjecture
 
+<div class="textbook-statement" markdown="1">
 **Conjecture (Kakeya set conjecture in $$\mathbb{R}^n$$).**  
 Every Kakeya set $$K\subset\mathbb{R}^n$$ has Hausdorff and Minkowski dimension $$n$$:
 
 $$
 \dim_H(K) = \dim_M(K) = n.
 $$
+</div>
 
 | Ambient dimension | Status |
 |-------------------|--------|

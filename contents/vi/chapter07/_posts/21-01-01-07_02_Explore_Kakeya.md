@@ -120,7 +120,9 @@ $$
 
 ### 1.4 Giả thuyết và tình trạng hiện nay
 
+<div class="textbook-statement" markdown="1">
 **Giả thuyết (phát biểu gọn).** Mọi tập Kakeya trong $$\mathbb{R}^n$$ có số chiều Hausdorff (và Minkowski) bằng $$n$$.
+</div>
 
 | Số chiều | Tình trạng (ở mức bài thực hành) |
 |-------|-------------------------|

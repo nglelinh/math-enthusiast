@@ -58,7 +58,9 @@ Multiplication defines primes, yet asking for $$p$$ and $$p+2$$ both to be prime
 
 ## 1. Statement and first examples
 
+<div class="textbook-statement" markdown="1">
 **Twin Prime Conjecture.** There are infinitely many primes $$p$$ such that $$p+2$$ is also prime.
+</div>
 
 Equivalently, the equation $$p' - p = 2$$ has infinitely many solutions in prime pairs $$(p, p')$$.
 

@@ -74,7 +74,9 @@ Lặp lại: $$n,\; T(n),\; T(T(n)),\; \ldots$$
 
 **Ví dụ.** $$6 \to 3 \to 10 \to 5 \to 16 \to 8 \to 4 \to 2 \to 1 \to 4 \to \cdots$$
 
+<div class="textbook-statement" markdown="1">
 **Giả thuyết Collatz.** Mọi số nguyên dương sau một số bước đều đi vào chu trình $$4 \to 2 \to 1$$.
+</div>
 
 Có những phát biểu tương đương nói về việc đi đến số 1, hoặc về việc chu trình duy nhất trong các số dương là chu trình tầm thường (tùy theo dùng ánh xạ $$3n+1$$ đầy đủ hay ánh xạ rút gọn, trong đó các bước chia 2 được gộp lại).
 

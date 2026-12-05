@@ -308,7 +308,9 @@ Phác thảo: $$\mathcal{H}^{\delta_k}_s(A)\le N_k\delta_k^s$$; nếu $$s$$ lớ
 
 ## 3. Giả thuyết
 
+<div class="textbook-statement" markdown="1">
 **Giả thuyết (tập Kakeya).** Mọi tập Kakeya $$K\subset\mathbb{R}^n$$ đều thỏa mãn $$\dim_H(K)=\dim_M(K)=n$$.
+</div>
 
 | $$n$$ | Tình trạng |
 |-------|------------|

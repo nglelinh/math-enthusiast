@@ -70,7 +70,9 @@ $$
 
 Start at any seed $$n_0$$ and iterate: $$n_0,\; n_1 = T(n_0),\; n_2 = T(n_1),\; \ldots$$ The rule is **100% deterministic**: there is no coin flipping anywhere in $$T$$—randomness appears only in the probabilistic *models* mathematicians invent to approximate typical orbits.
 
+<div class="textbook-statement" markdown="1">
 **Collatz conjecture.** Every positive integer eventually reaches the cycle $$4 \to 2 \to 1 \to 4 \to \cdots$$
+</div>
 
 Writing the orbit minimum as
 

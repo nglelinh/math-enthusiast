@@ -57,7 +57,9 @@ Muốn sàng hoạt động chính xác, ta cần biết số nguyên tố phân
 
 ## 1. Phát biểu
 
+<div class="textbook-statement" markdown="1">
 **Giả thuyết số nguyên tố sinh đôi.** Có vô hạn số nguyên tố $$p$$ sao cho $$p+2$$ cũng là số nguyên tố.
+</div>
 
 Nói cách khác: phương trình $$p'-p=2$$ có vô hạn nghiệm trong tập số nguyên tố.
 
