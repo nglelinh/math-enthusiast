@@ -246,4 +246,5 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | pearl_backdoor.py | PearlBackdoor | pearl-backdoor-simpson_vi.mp4 (3:53) | Reel pearl-backdoor-simpson (09_11, 3:53, silent vi): nghịch lý Simpson, do(x), back-door 83,3% vs 77,9% |
 | quicksort_average.py | QuicksortAverage | quicksort-average-comparisons_vi.mp4 (3:59) | Reel quicksort-average-comparisons (09_05, 3:59, silent vi): C_n=2(n+1)H_n−4n, kiểm tra tay và mô phỏng |
 | subset_sum_verify.py | SubsetSumVerify | subset-sum-verify_vi.mp4 (3:15) | Reel subset-sum-verify (06_07, 3:15, silent vi): kiểm tra nhanh, vét cạn 2^n, chia đôi, quy hoạch động, NP |
+| ml_union_bound.py | MlUnionBound | ml-union-bound-overfit_vi.mp4 (3:14) | Reel ml-union-bound-overfit (06_10, 3:14, silent vi): Hoeffding, cận hợp, cỡ mẫu theo ln|H| |
 | euler_product_sieve.py | EulerProductSieve | euler-product-sieve_vi.mp4 (4:26) | 01_02 Riemann Hypothesis |
