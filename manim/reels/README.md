@@ -237,4 +237,5 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | congruent_number_curve.py | CongruentNumberCurve | congruent-number-curve_vi.mp4 (4:05) | 01_04 Birch Swinnerton-Dyer |
 | hilbert_hotel_maps.py | HilbertHotelMaps | hilbert-hotel-maps_vi.mp4 (3:03) | 04_02 Infinity |
 | energy_from_newton.py | EnergyFromNewton | energy-from-newton_vi.mp4 (3:13) | 03_02 Calculus Physics Engineering |
+| least_squares_normal_eq.py | LeastSquaresNormalEq | least-squares-normal-eq_vi.mp4 (3:30) | 03_03 Linear Algebra AI |
 | euler_product_sieve.py | EulerProductSieve | euler-product-sieve_vi.mp4 (4:26) | 01_02 Riemann Hypothesis |

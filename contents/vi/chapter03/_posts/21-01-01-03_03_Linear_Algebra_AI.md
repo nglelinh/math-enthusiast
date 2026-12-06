@@ -142,6 +142,14 @@ Nếu chỉ giữ lại $$k$$ giá trị kỳ dị lớn nhất và bỏ phần 
 *Dữ liệu nhiều chiều ngoài đời thật hiếm khi lấp đầy cả không gian; nó thường nằm sát một cấu trúc ít chiều, và SVD/PCA tìm ra đúng các trục xương sống đó.*
 </div>
 
+### Video ngắn: Bình phương tối thiểu và phương trình chuẩn
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/least-squares-normal-eq_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 30 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: khai triển $$\|Ax-b\|^2=x^TA^TAx-2b^TAx+b^Tb$$, gradient bằng $$0$$ cho $$A^TAx=A^Tb$$; với bốn điểm $$(0,1),(1,2),(2,2),(3,4)$$ ra $$y=0{,}9+0{,}9x$$; phần dư vuông góc với các cột của $$A$$. Câu đố cuối: ba điểm $$(0,1),(1,1),(2,4)$$.
+
 ---
 
 ## 5. Gradient: giải tích trên không gian tham số

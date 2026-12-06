@@ -143,6 +143,14 @@ $$
 
 In recommender systems, user–item matrices are approximated as low-rank products $$UV^\top$$—collaborative filtering as linear algebra. In word embeddings and topic models, similar low-rank and factorization ideas recur.
 
+### Short video: Least squares and the normal equations
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/least-squares-normal-eq_vi.mp4"></video>
+</div>
+
+About 3 min 30 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers expand $$\|Ax-b\|^2=x^TA^TAx-2b^TAx+b^Tb$$, set the gradient to $$0$$ to get $$A^TAx=A^Tb$$; for the four points $$(0,1),(1,2),(2,2),(3,4)$$ this gives $$y=0.9+0.9x$$; the residual is orthogonal to the columns of $$A$$. Closing puzzle: the three points $$(0,1),(1,1),(2,4)$$.
+
 ---
 
 ## 5. Gradients: calculus on parameter space
