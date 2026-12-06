@@ -150,13 +150,13 @@ class MlUnionBound(BeatScene):
         self.cap("n = 40, δ = 0,05: cận so với thực nghiệm")
         self.play(FadeIn(T("khoảng cách R − R̂ của bộ tốt nhất", 26, SOFT).move_to([0, 5.0, 0])), run_time=0.4)
         for k, hh in enumerate(HS):
-            y = 3.2 - 1.5 * k
-            wb = 6.0 * BOUND[hh] / 0.5; wg = 6.0 * GAP[hh] / 0.5
-            b1 = Rectangle(width=wb, height=0.42, stroke_width=0, fill_color=GOLD, fill_opacity=0.65).move_to([-3.2 + wb / 2, y + 0.28, 0])
-            b2 = Rectangle(width=wg, height=0.42, stroke_width=0, fill_color=MINT, fill_opacity=0.75).move_to([-3.2 + wg / 2, y - 0.28, 0])
-            lh = T("H = %s" % ("{:,}".format(hh).replace(",", " ")), 24, INK); lh.move_to([-3.2 + lh.width / 2, y + 0.95, 0])
-            t1 = T(vn(BOUND[hh]), 22, GOLD).move_to([-3.2 + wb + 0.5, y + 0.28, 0])
-            t2 = T(vn(GAP[hh]), 22, MINT).move_to([-3.2 + wg + 0.5, y - 0.28, 0])
+            y = 3.3 - 1.45 * k
+            wb = 5.0 * BOUND[hh] / 0.5; wg = max(5.0 * GAP[hh] / 0.5, 0.03)
+            b1 = Rectangle(width=wb, height=0.42, stroke_width=0, fill_color=GOLD, fill_opacity=0.65).move_to([-2.3 + wb / 2, y + 0.28, 0])
+            b2 = Rectangle(width=wg, height=0.42, stroke_width=0, fill_color=MINT, fill_opacity=0.75).move_to([-2.3 + wg / 2, y - 0.28, 0])
+            lh = T("H = %s" % ("{:,}".format(hh).replace(",", " ")), 24, INK); lh.move_to([-4.3 + lh.width / 2, y, 0])
+            t1 = T(vn(BOUND[hh]), 22, GOLD).move_to([-2.3 + wb + 0.5, y + 0.28, 0])
+            t2 = T(vn(GAP[hh]), 22, MINT).move_to([-2.3 + wg + 0.5, y - 0.28, 0])
             self.play(FadeIn(lh), GrowFromEdge(b1, LEFT), GrowFromEdge(b2, LEFT), FadeIn(t1), FadeIn(t2), run_time=1.1)
             self.wait(1.2)
         self.play(FadeIn(T("vàng: cận      xanh: đo được", 24, SOFT).move_to([0, -2.9, 0])), run_time=0.4)
@@ -172,12 +172,12 @@ class MlUnionBound(BeatScene):
         show_box(self, stmt_box(S0, "Cỡ mẫu cho lớp hữu hạn"))
         self.play(FadeIn(fitw(T("ε = 0,1,  δ = 0,05", 32, SOFT), 8.2).move_to([0, 1.8, 0])), run_time=0.4)
         for k, (hh, lbl) in enumerate(((10 ** 3, "10³"), (10 ** 6, "10⁶"), (10 ** 9, "10⁹"))):
-            y = 0.7 - 1.3 * k
+            y = 0.8 - 1.3 * k
             n_ = nmin(hh)
-            w = 5.5 * n_ / 1300
-            b = Rectangle(width=w, height=0.55, stroke_width=0, fill_color=C2, fill_opacity=0.75).move_to([-3.0 + w / 2, y, 0])
-            lb_ = T("|H| = " + lbl, 28, INK); lb_.move_to([-3.0 + lb_.width / 2, y + 0.65, 0])
-            self.play(FadeIn(lb_), GrowFromEdge(b, LEFT), FadeIn(T("n ≥ %d" % n_, 28, GOLD).move_to([-3.0 + w + 1.0, y, 0])), run_time=1.0)
+            w = 4.6 * n_ / 1300
+            b = Rectangle(width=w, height=0.55, stroke_width=0, fill_color=C2, fill_opacity=0.75).move_to([-2.0 + w / 2, y, 0])
+            lb_ = T("|H| = " + lbl, 28, INK); lb_.move_to([-4.3 + lb_.width / 2, y, 0])
+            self.play(FadeIn(lb_), GrowFromEdge(b, LEFT), FadeIn(T("n ≥ %d" % n_, 28, GOLD).move_to([-2.0 + w + 0.9, y, 0])), run_time=1.0)
             self.wait(1.0)
         self.play(FadeIn(fitw(T("nhân |H| lên 10³ lần: chỉ thêm khoảng 350 mẫu", 30, MINT), 8.2).move_to([0, -3.4, 0])), run_time=0.6)
         self.play(FadeIn(fitw(T("số mẫu tăng theo logarit của |H|", 32, GOLD), 8.2).move_to([0, -4.5, 0])), run_time=0.6)
