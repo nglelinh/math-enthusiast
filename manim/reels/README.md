@@ -250,4 +250,5 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | talagrand_lipschitz.py | TalagrandLipschitz | lipschitz-concentration-gauss_vi.mp4 (3:10) | Reel lipschitz-concentration-gauss (08_09, 3:10, silent vi): tập trung Gauss cho hàm Lipschitz |
 | ergodic_rotation.py | ErgodicRotation | birkhoff-rotation-equidistribution_vi.mp4 (3:12) | Reel birkhoff-rotation-equidistribution (08_05, 3:12, silent vi): phép quay vô tỉ, Birkhoff, phân bố đều, Szemerédi |
 | valiant_pac.py | ValiantPac | pac-learning-threshold_vi.mp4 (3:09) | Reel pac-learning-threshold (09_09, 3:09, silent vi): học PAC một ngưỡng, m ≥ (1/ε)ln(1/δ) |
+| index_poincare_hopf.py | PoincareHopfIndex | poincare-hopf-index_vi.mp4 (3:13) | Reel poincare-hopf-index (08_11, 3:13, silent vi): chỉ số điểm không, Poincaré–Hopf, V−E+F, ind A = n−m, Gauss–Bonnet |
 | euler_product_sieve.py | EulerProductSieve | euler-product-sieve_vi.mp4 (4:26) | 01_02 Riemann Hypothesis |

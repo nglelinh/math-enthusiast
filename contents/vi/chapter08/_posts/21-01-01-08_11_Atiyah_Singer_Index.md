@@ -159,6 +159,14 @@ Nói theo khẩu hiệu: giải tích hỏi “nghiệm là gì?”; tôpô hỏ
 
 Đếm đa diện trực quan → tôpô toàn cục của Poincaré → chỉ số trường vector của Hopf → lớp đặc trưng và tôpô vi phân hiện đại (René Thom, Fields 1958; John Milnor, Fields 1962, với các mặt cầu kỳ lạ; Stephen Smale, Fields 1966) → định lý chỉ số Atiyah–Singer vào đầu thập niên 1960 (Atiyah, Fields 1966; Singer; cùng nhận giải Abel năm **2004**) → đối thoại về sau với vật lý và những nhân vật như Edward Witten, người đưa nhiều ý tưởng vật lý vào tôpô hiện đại. Cây phả hệ này đi từ việc chải lông quả bóng đến một trong những cây cầu trung tâm của toán học thế kỷ XX.
 
+### Video ngắn: Chỉ số: từ Poincaré–Hopf đến Atiyah–Singer
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/poincare-hopf-index_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 13 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: chỉ số của một điểm không là số vòng quay của trường vectơ; Poincaré–Hopf: tổng chỉ số bằng đặc trưng Euler $$\chi=V-E+F$$; ma trận $$A:\mathbb{R}^n\to\mathbb{R}^m$$ có chỉ số $$n-m$$; Atiyah–Singer nối chỉ số giải tích với số tôpô, ví dụ Gauss–Bonnet $$\frac{1}{2\pi}\int K\,dA=\chi$$. Câu đố: mặt hai lỗ, $$\chi=-2$$.
+
 ---
 
 ## 3. Các trường hợp cổ điển (để cảm nhận định lý)

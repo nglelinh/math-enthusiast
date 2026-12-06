@@ -159,6 +159,14 @@ In slogan form: analysis asks “what are the solutions?”; topology asks “wh
 
 Intuitive counting of polyhedra → Poincaré’s global topology → Hopf and vector-field indices → characteristic classes and modern differential topology (René Thom, Fields 1958; John Milnor, Fields 1962, exotic spheres; Stephen Smale, Fields 1966) → the Atiyah–Singer index theorem of the early 1960s (Atiyah, Fields 1966; Singer; Abel Prize jointly in **2004**) → later dialogue with physics and with figures such as Edward Witten, who carried physical ideas into modern topology. The family tree runs from combing hair on a ball to one of the central bridges of twentieth-century mathematics.
 
+### Short video: The index: from Poincaré–Hopf to Atiyah–Singer
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/poincare-hopf-index_vi.mp4"></video>
+</div>
+
+About 3 min 13 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers the index of a zero is the winding number of the vector field; Poincaré–Hopf: the sum of indices equals the Euler characteristic $$\chi=V-E+F$$; a matrix $$A:\mathbb{R}^n\to\mathbb{R}^m$$ has index $$n-m$$; Atiyah–Singer ties the analytic index to a topological number, for example Gauss–Bonnet $$\frac{1}{2\pi}\int K\,dA=\chi$$. Puzzle: a double torus, $$\chi=-2$$.
+
 ---
 
 ## 3. Classical special cases (feel the theorem)
