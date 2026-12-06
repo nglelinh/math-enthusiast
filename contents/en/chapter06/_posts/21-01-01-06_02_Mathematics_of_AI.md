@@ -133,6 +133,14 @@ $$
 
 There is no mystery here: backpropagation simply caches intermediate values ($$h, z_1$$) during the forward pass so that computing gradients for a billion weights costs roughly the same as two forward passes instead of a billion separate perturbations.
 
+### Short video: Backpropagation is the chain rule
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/backprop-chain-rule_vi.mp4"></video>
+</div>
+
+About 3 min 54 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers a small network $$a=w_1x+b_1,\ h=a^2,\ y=w_2h,\ L=(y-t)^2$$; the forward pass gives $$L=0.64$$, the backward pass multiplies local derivatives $$1.6\cdot0.8\cdot3\cdot2=7.68=\partial L/\partial w_1$$; it matches finite differences; one backward pass gives every partial derivative; then $$\theta\leftarrow\theta-\eta\nabla L$$. Closing puzzle: change $$w_2=0.5$$.
+
 ## 4. Probability, statistics, and generalization
 
 Data are modeled as samples from an unknown distribution $$\mathcal{D}$$. **True risk** is expected loss on a fresh sample; **empirical risk** averages loss on the training set. The central drama of learning is:

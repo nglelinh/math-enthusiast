@@ -239,4 +239,5 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | energy_from_newton.py | EnergyFromNewton | energy-from-newton_vi.mp4 (3:13) | 03_02 Calculus Physics Engineering |
 | least_squares_normal_eq.py | LeastSquaresNormalEq | least-squares-normal-eq_vi.mp4 (3:30) | 03_03 Linear Algebra AI |
 | logistic_separation.py | LogisticSeparation | logistic-separation_vi.mp4 (3:25) | 03_09 Differential Equations Applications |
+| backprop_chain_rule.py | BackpropChainRule | backprop-chain-rule_vi.mp4 (3:54) | 06_02 Mathematics of AI |
 | euler_product_sieve.py | EulerProductSieve | euler-product-sieve_vi.mp4 (4:26) | 01_02 Riemann Hypothesis |

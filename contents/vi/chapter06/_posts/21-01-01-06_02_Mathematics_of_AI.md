@@ -137,6 +137,14 @@ $$
 
 Nhìn vào phép tính trên, bạn thấy ngay: backpropagation không hề có phép màu nào, nó chỉ lưu sẵn $$h$$ và $$z_1$$ từ lượt tiến để tránh tính đi tính lại đạo hàm khi mạng có hàng tỷ tham số.
 
+### Video ngắn: Backpropagation là quy tắc chuỗi
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/backprop-chain-rule_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 54 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: mạng nhỏ $$a=w_1x+b_1,\ h=a^2,\ y=w_2h,\ L=(y-t)^2$$; chạy tiến cho $$L=0{,}64$$, chạy ngược nhân các đạo hàm cục bộ $$1{,}6\cdot0{,}8\cdot3\cdot2=7{,}68=\partial L/\partial w_1$$; khớp với sai phân; một lượt ngược cho mọi đạo hàm riêng; rồi $$\theta\leftarrow\theta-\eta\nabla L$$. Câu đố cuối: đổi $$w_2=0{,}5$$.
+
 ## 4. Xác suất, thống kê và khả năng tổng quát hóa
 
 Dữ liệu là mẫu lấy từ một phân phối $$\mathcal{D}$$ chưa biết. **Rủi ro thật** là kỳ vọng của mất mát trên mẫu mới; **rủi ro thực nghiệm** là mất mát trung bình trên tập huấn luyện:
