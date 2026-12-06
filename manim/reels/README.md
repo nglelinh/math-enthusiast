@@ -247,4 +247,5 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | quicksort_average.py | QuicksortAverage | quicksort-average-comparisons_vi.mp4 (3:59) | Reel quicksort-average-comparisons (09_05, 3:59, silent vi): C_n=2(n+1)H_n−4n, kiểm tra tay và mô phỏng |
 | subset_sum_verify.py | SubsetSumVerify | subset-sum-verify_vi.mp4 (3:15) | Reel subset-sum-verify (06_07, 3:15, silent vi): kiểm tra nhanh, vét cạn 2^n, chia đôi, quy hoạch động, NP |
 | ml_union_bound.py | MlUnionBound | ml-union-bound-overfit_vi.mp4 (3:14) | Reel ml-union-bound-overfit (06_10, 3:14, silent vi): Hoeffding, cận hợp, cỡ mẫu theo ln|H| |
+| talagrand_lipschitz.py | TalagrandLipschitz | lipschitz-concentration-gauss_vi.mp4 (3:10) | Reel lipschitz-concentration-gauss (08_09, 3:10, silent vi): tập trung Gauss cho hàm Lipschitz |
 | euler_product_sieve.py | EulerProductSieve | euler-product-sieve_vi.mp4 (4:26) | 01_02 Riemann Hypothesis |
