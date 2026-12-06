@@ -227,3 +227,4 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | handshake_euler.py | HandshakeEuler | handshake-euler_vi.mp4 (3:56) | 03_06 Graph Theory Networks |
 | dft_roots_of_unity.py | DftRootsOfUnity | dft-roots-of-unity_vi.mp4 (3:37) | 06_16 Pontryagin Fourier Duality |
 | paradox_broken_steps.py | ParadoxBrokenSteps | paradox-broken-steps_vi.mp4 (3:46) | 04_07 Paradoxes |
+| vorticity_from_velocity.py | VorticityFromVelocity | vorticity-from-velocity_vi.mp4 (3:38) | 01_05 Navier Stokes |

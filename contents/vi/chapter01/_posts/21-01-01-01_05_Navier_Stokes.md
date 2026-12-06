@@ -110,6 +110,14 @@ $$
 
 (khi $$f=0$$). Động năng toàn phần luôn bị chặn và giảm dần do ma sát nhớt.
 
+### Video ngắn: Độ xoáy: từ vận tốc đến Navier–Stokes
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/vorticity-from-velocity_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 38 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: bánh xe cánh quạt trong dòng quay tròn và dòng trượt; $$\omega=\partial_x v-\partial_y u$$: dòng $$(-y,x)$$ có $$\omega=2$$, dòng $$(y,0)$$ có $$\omega=-1$$, bánh xe tự quay với tốc độ $$\omega/2$$; xoáy điểm $$(-y,x)/r^2$$ có $$\omega=0$$ khi $$r>0$$ (đi vòng tròn mà không tự quay); không nén $$\operatorname{div} u=0$$ giữ nguyên diện tích; nhân Navier–Stokes với $$u$$ và tích phân, hai số hạng phi tuyến và áp suất triệt tiêu nhờ $$\operatorname{div} u=0$$, còn $$\frac{d}{dt}\tfrac12\int \vert u\vert^2=-\nu\int\vert\nabla u\vert^2\le 0$$; xoáy Taylor–Green $$\omega=2\sin x\sin y\,e^{-2\nu t}$$; 2 chiều $$D\omega/Dt=\nu\Delta\omega$$, 3 chiều thêm số hạng kéo giãn $$(\omega\cdot\nabla)u$$. Câu đố cuối: với $$u=(x,-y)$$, tính độ phân kỳ và độ xoáy.
+
 ---
 
 ## 2. Bài toán Thiên niên kỷ hỏi gì

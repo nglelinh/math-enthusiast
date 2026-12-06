@@ -130,6 +130,14 @@ $$
 
 In plain words: kinetic energy $$E(t) = \frac{1}{2}\int \vert u\vert ^2\,dx$$ can only decrease, and the rate of loss equals viscosity times the total squared velocity gradient (**enstrophy**). That single conservation-dissipation law is strong enough to construct global weak solutions—yet, as we are about to calculate by hand, it is *not* strong enough to stop gradients from concentrating at tiny scales in 3D.
 
+### Short video: Vorticity: from velocity to Navier–Stokes
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/vorticity-from-velocity_vi.mp4"></video>
+</div>
+
+About 3 min 38 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers a paddle wheel in a rotating flow and in a shear flow; $$\omega=\partial_x v-\partial_y u$$: the flow $$(-y,x)$$ has $$\omega=2$$, the flow $$(y,0)$$ has $$\omega=-1$$, and the wheel spins at rate $$\omega/2$$; the point vortex $$(-y,x)/r^2$$ has $$\omega=0$$ for $$r>0$$ (circling without spinning); incompressibility $$\operatorname{div} u=0$$ preserves area; multiplying Navier–Stokes by $$u$$ and integrating, the nonlinear and pressure terms vanish because $$\operatorname{div} u=0$$, leaving $$\frac{d}{dt}\tfrac12\int \vert u\vert^2=-\nu\int\vert\nabla u\vert^2\le 0$$; the Taylor–Green vortex $$\omega=2\sin x\sin y\,e^{-2\nu t}$$; in 2D $$D\omega/Dt=\nu\Delta\omega$$, while 3D adds the stretching term $$(\omega\cdot\nabla)u$$. Closing puzzle: for $$u=(x,-y)$$, compute the divergence and the vorticity.
+
 ---
 
 ## 3. What the Millennium problem asks
