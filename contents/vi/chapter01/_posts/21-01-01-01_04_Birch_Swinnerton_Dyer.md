@@ -109,6 +109,14 @@ Với ví dụ $$y^2=x^3-2$$ ở trên, vì $$P=(3,5)$$ có cấp vô hạn nên
 
 Video dài khoảng 4 phút 0 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: trên $$y^2=x^3+17$$, đường thẳng qua $$(-2,3)$$ và $$(-1,4)$$ cắt đường cong tại điểm thứ ba $$(4,9)$$, lấy đối xứng được $$P+Q=(4,-9)$$; phép thế $$y=x+5$$ cho $$x^3-x^2-10x-8=0$$; Viète cho $$x_3=m^2-x_1-x_2$$ mà không cần giải phương trình bậc ba, kiểm tra bằng $$(x+2)(x+1)(x-4)$$; trên $$y^2=x^3-2$$ với $$P=(3,5)$$, tiếp tuyến có hệ số góc $$m=27/10$$, nghiệm kép $$x=3$$ cho $$2P=(129/100,\ -383/1000)$$; số chữ số ở mẫu của $$nP$$ tăng rất nhanh; định lý Mordell (1922) và hạng; đếm điểm modulo $$p$$ và tích $$\prod N_p/p$$ của hai đường cong hạng 1 và hạng 0 (ý tưởng của BSD). Câu đố cuối: trên $$y^2=x^3+17$$, $$(2,5)+(4,9)=\ ?$$
 
+### Video ngắn: Số đồng dư và đường cong elliptic
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/congruent-number-curve_vi.mp4"></video>
+</div>
+
+Video dài khoảng 4 phút 5 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: tam giác vuông hữu tỷ diện tích $$n$$ ứng với điểm $$(x,y)=\left(\tfrac{n(a+c)}{b},\tfrac{2n^2(a+c)}{b^2}\right)$$ trên $$y^2=x^3-n^2x$$; với $$n=5$$ điểm $$(25/4,\,75/8)$$ cho tam giác $$(3/2,\,20/3,\,41/6)$$; phép nhân đôi điểm bằng tiếp tuyến sinh tam giác mới với tử và mẫu ngày càng lớn. Câu đố cuối là một điểm hữu tỷ khác.
+
 ---
 
 ## 2. Hàm $$L$$ của đường cong elliptic

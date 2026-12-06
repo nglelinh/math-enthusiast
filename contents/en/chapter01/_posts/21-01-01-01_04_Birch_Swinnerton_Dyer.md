@@ -71,6 +71,14 @@ $$
 
 If $$\Delta = 0$$, the curve develops a sharp cusp or self-intersection that breaks the group law. “Elliptic” does **not** mean “ellipse”—the name comes historically from elliptic integrals measuring arc length of ellipses.
 
+### Short video: Congruent numbers and the elliptic curve
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/congruent-number-curve_vi.mp4"></video>
+</div>
+
+About 4 min 5 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers a rational right triangle of area $$n$$ corresponds to the point $$(x,y)=\left(\tfrac{n(a+c)}{b},\tfrac{2n^2(a+c)}{b^2}\right)$$ on $$y^2=x^3-n^2x$$; for $$n=5$$ the point $$(25/4,\,75/8)$$ gives the triangle $$(3/2,\,20/3,\,41/6)$$; doubling a point by the tangent produces new triangles with ever larger numerators and denominators.
+
 ---
 
 ## 2. The group law: chord, tangent, and infinity

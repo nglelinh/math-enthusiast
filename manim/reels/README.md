@@ -234,4 +234,5 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | prime_gaps_factorial.py | PrimeGapsFactorial | prime-gaps-factorial_vi.mp4 (3:08) | 05_02 Euclid Infinite Primes |
 | fermat_n4_descent.py | FermatN4Descent | fermat-n4-descent_vi.mp4 (3:41) | 05_08 Fermat Last Theorem |
 | pell_continued_fraction_7.py | PellContinuedFraction7 | pell-continued-fraction-7_vi.mp4 (3:49) | 04_13 Archimedes Pell |
+| congruent_number_curve.py | CongruentNumberCurve | congruent-number-curve_vi.mp4 (4:05) | 01_04 Birch Swinnerton-Dyer |
 | euler_product_sieve.py | EulerProductSieve | euler-product-sieve_vi.mp4 (4:26) | 01_02 Riemann Hypothesis |
