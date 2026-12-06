@@ -133,6 +133,14 @@ An exact fraction-for-fraction match! And since $$H_n \approx \ln n$$, we see im
 
 Empirical benchmarks remain useful; they do not replace theorems. A single laptop timing is a data point, not an asymptotic class membership.
 
+### Short video: Quicksort: average number of comparisons
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/quicksort-average-comparisons_vi.mp4"></video>
+</div>
+
+About 3 min 59 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers count comparisons of quicksort on one permutation; a random pivot gives $$C_n=(n-1)+\frac{2}{n}\sum_{k<n}C_k$$; multiply by $$n$$, subtract consecutive equations, divide by $$n(n+1)$$ to get $$C_n=2(n+1)H_n-4n\approx 2n\ln n\approx 1.39\,n\log_2 n$$; checked by hand ($$C_4=29/6$$) and by simulation. Puzzle: $$C_5=7.4$$.
+
 ---
 
 ## 4. MIX, MMIX, and honest operation counting

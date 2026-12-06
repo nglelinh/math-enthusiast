@@ -111,6 +111,14 @@ Khớp từng phân số một! Và vì $$H_n \approx \ln n$$, ta thấy ngay Qu
 
 BFS/DFS trên đồ thị $$G=(V,E)$$ với biểu diễn danh sách kề: thời gian $$\Theta(\lvert V\rvert+\lvert E\rvert)$$. Đây là mẫu “tuyến tính theo kích thước input”—nền cho shortest paths không trọng số, kiểm tra liên thông, sắp xếp topo. Trên đồ thị dày $$\lvert E\rvert\sim \lvert V\rvert^2$$, chi phí là $$\Theta(\lvert V\rvert^2)$$; cấu trúc thưa cứu thời gian.
 
+### Video ngắn: Quicksort: số phép so sánh trung bình
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/quicksort-average-comparisons_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 59 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: đếm phép so sánh của quicksort trên một hoán vị cụ thể; chọn chốt ngẫu nhiên cho $$C_n=(n-1)+\frac{2}{n}\sum_{k<n}C_k$$; nhân $$n$$, trừ hai đẳng thức liên tiếp, chia $$n(n+1)$$ để được $$C_n=2(n+1)H_n-4n\approx 2n\ln n\approx 1{,}39\,n\log_2 n$$; kiểm tra tay $$C_4=29/6$$ và bằng mô phỏng. Câu đố: $$C_5=7{,}4$$.
+
 ---
 
 ## 4. Cấu trúc dữ liệu như định lý kỹ nghệ
