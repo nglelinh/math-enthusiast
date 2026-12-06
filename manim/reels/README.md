@@ -243,4 +243,5 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | high_dim_concentration.py | HighDimConcentration | high-dim-concentration_vi.mp4 (3:28) | Reel high-dim-concentration (06_08, 3:28, silent vi): lớp vỏ 1−0,95^n, tập trung độ dài và góc, Johnson–Lindenstrauss |
 | lwe_noise_toy.py | LweNoiseToy | lwe-noise-toy_vi.mp4 (3:44) | Reel lwe-noise-toy (06_06, 3:44, silent vi): nhiễu làm khử Gauss sụp đổ, mã hoá LWE nhỏ mod 17, lưới CVP |
 | shannon_capacity_c5.py | ShannonCapacityC5 | shannon-capacity-c5_vi.mp4 (3:23) | Reel shannon-capacity-c5 (08_06, 3:23, silent vi): α(C5⊠C5)=5, ϑ(C5)=√5, chu trình lẻ |
+| pearl_backdoor.py | PearlBackdoor | pearl-backdoor-simpson_vi.mp4 (3:53) | Reel pearl-backdoor-simpson (09_11, 3:53, silent vi): nghịch lý Simpson, do(x), back-door 83,3% vs 77,9% |
 | euler_product_sieve.py | EulerProductSieve | euler-product-sieve_vi.mp4 (4:26) | 01_02 Riemann Hypothesis |

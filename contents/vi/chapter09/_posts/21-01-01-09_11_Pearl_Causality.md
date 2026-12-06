@@ -140,6 +140,14 @@ Pearl cho **ba quy tắc** viết lại biểu thức $$do$$ thành xác suất 
 
 Identification theory (cũng với instrumental variables, front-door, …) là toán logic–xác suất, không phải “chạy regression mạnh hơn”.
 
+### Video ngắn: Nghịch lý Simpson và hiệu chỉnh back-door
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/pearl-backdoor-simpson_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 53 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: bảng 700 bệnh nhân: gộp thô thì B hơn A, nhưng từng tầng A hơn B; Z gây nhiễu, can thiệp $$do(x)$$ là cắt mũi tên $$Z\to X$$; công thức back-door $$p(Y\mid do(x))=\sum_z p(Y\mid x,z)\,p(z)$$ cho $$83{,}3\%$$ với A và $$77{,}9\%$$ với B; hiệu chỉnh nhầm biến trung gian sẽ chặn mất tác dụng. Câu đố: $$p(Z=\text{nhỏ})=0{,}3$$, tính $$p(\text{khỏi}\mid do(B))$$.
+
 ---
 
 ## 4. Structural Causal Models (SCM)

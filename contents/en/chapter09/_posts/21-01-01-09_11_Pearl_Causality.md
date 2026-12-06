@@ -127,6 +127,14 @@ And in two lines, here is **Rung 3 (Counterfactual)** on a linear SCM $$Y := 2X 
 
 **Causal identification** asks whether $$P(Y\mid do(X=x))$$ is a functional of the observational distribution given the graph. Sometimes yes (back-door adjustment, front-door criterion, …); sometimes no, without experiments or extra assumptions. Graphs make non-identifiability visible.
 
+### Short video: Simpson's paradox and back-door adjustment
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/pearl-backdoor-simpson_vi.mp4"></video>
+</div>
+
+About 3 min 53 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers 700-patient table: pooled, B beats A, but within each stratum A beats B; Z is a confounder and $$do(x)$$ cuts the arrow $$Z\to X$$; the back-door formula $$p(Y\mid do(x))=\sum_z p(Y\mid x,z)\,p(z)$$ gives $$83.3\%$$ for A and $$77.9\%$$ for B; adjusting for a mediator would block the real effect. Puzzle: $$p(Z=\text{small})=0.3$$, find $$p(\text{cure}\mid do(B))$$.
+
 ---
 
 ## 4. Do-calculus (slogan level)
