@@ -125,6 +125,14 @@ Trong cơ khí kết cấu, tìm tần số cộng hưởng nguy hiểm của m�
 
 Video dài khoảng 3 phút 47 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: từ định luật Newton $$mx''=-kx-cx'$$ đến $$x''+2\gamma x'+\omega^2x=0$$; đoán $$x=e^{rt}$$ nên $$x'=re^{rt}$$, $$x''=r^2e^{rt}$$ (độ dốc tỉ lệ với độ cao); đặt $$e^{rt}$$ ra ngoài được $$r^2+2\gamma r+\omega^2=0$$ và $$r=-\gamma\pm\sqrt{\gamma^2-\omega^2}$$; hai nghiệm di chuyển trên mặt phẳng phức khi $$\gamma$$ tăng; ba chế độ thiếu cản $$Ae^{-\gamma t}\cos(\omega_d t+\varphi)$$, tới hạn $$(A+Bt)e^{-\omega t}$$, quá cản $$Ae^{r_1t}+Be^{r_2t}$$, chạy song song với ba lò xo; nhân hai vế với $$x'$$ để thấy năng lượng giảm với tốc độ $$2\gamma x'^2$$; tính tuyến tính cho phép cộng nghiệm. Câu đố cuối: $$x''+6x'+9x=0$$ thuộc chế độ nào?
 
+### Video ngắn: Tách biến cho phương trình logistic
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/logistic-separation_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 25 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: tách biến $$\dfrac{dP}{P(1-P)}=r\,dt$$, phân tích thành phân thức $$\tfrac1P+\tfrac1{1-P}$$, lấy tích phân và giải ra $$P(t)=\dfrac{1}{1+Ae^{-rt}}$$; kiểm tra với $$P_0=0{,}1$$ cho $$A=9$$.
+
 ---
 
 ## 6. Phi tuyến: vì sao hiếm khi có nghiệm tường minh
