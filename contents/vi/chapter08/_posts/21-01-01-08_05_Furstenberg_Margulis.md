@@ -97,6 +97,14 @@ Ta muốn thử xem có thể chọn các bộ số nguyên $$(x, y, z) \neq (0,
 
 Nếu ngồi mò bằng tay, càng muốn tiến sát $$0$$ (ví dụ nhỏ hơn $$10^{-50}$$) thì các số nguyên $$x, y, z$$ càng phình to khổng lồ và ta không bao giờ chắc liệu quá trình có dừng ở một ngưỡng dương nào đó không. Phép màu của Margulis là dịch câu hỏi số nguyên này sang **quỹ đạo của nhóm đối xứng $$\mathrm{SO}(2,1)$$** trên không gian các mạng lưới $$\mathrm{SL}_3(\mathbb{R})/\mathrm{SL}_3(\mathbb{Z})$$: chứng minh quỹ đạo không bị khóa trong tập compact là lập tức bảo đảm $$\lvert Q(x,y,z)\rvert$$ nhỏ tùy ý!
 
+### Video ngắn: Trung bình thời gian và phân bố đều của phép quay
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/birkhoff-rotation-equidistribution_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 12 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: với phép quay $$x\mapsto x+\alpha$$ và $$\alpha$$ vô tỉ, tỉ lệ thời gian điểm rơi vào cung $$A$$ tiến về độ dài $$\lvert A\rvert$$ (Birkhoff, Weyl) với sai số không quá $$1/N$$; với $$\alpha=2/5$$ kết quả phụ thuộc điểm xuất phát; ý tưởng này dẫn tới chứng minh ergodic của định lý Szemerédi (Furstenberg). Câu đố: $$\alpha=1/4$$, $$x_0=0{,}1$$, $$A=[0;0{,}3)$$.
+
 ---
 
 ## 3. Furstenberg: tái hồi, cấu trúc và biên

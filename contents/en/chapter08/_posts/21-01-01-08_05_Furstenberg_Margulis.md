@@ -99,6 +99,14 @@ Can we choose nonzero integer triples $$(x, y, z)$$ to push $$\lvert Q(x, y, z)\
 
 By brute force, trying to push $$\lvert Q\rvert < 10^{-50}$$ makes $$x, y, z$$ explode, and you never know whether values secretly hit a positive floor. Margulis’s miracle was to translate this integer hunt into the **orbit of the symmetry group $$\mathrm{SO}(2, 1)$$** acting on the space of 3D lattices $$\mathrm{SL}_3(\mathbb{R})/\mathrm{SL}_3(\mathbb{Z})$$: proving that the orbit cannot stay trapped in a compact set immediately guarantees $$\lvert Q(x, y, z)\rvert$$ gets arbitrarily small!
 
+### Short video: Time averages and equidistribution of a rotation
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/birkhoff-rotation-equidistribution_vi.mp4"></video>
+</div>
+
+About 3 min 12 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers for the rotation $$x\mapsto x+\alpha$$ with $$\alpha$$ irrational, the fraction of time spent in an arc $$A$$ tends to $$\lvert A\rvert$$ (Birkhoff, Weyl) with error at most $$1/N$$ in the count; for $$\alpha=2/5$$ the answer depends on the starting point; the same idea leads to Furstenberg's ergodic proof of Szemerédi's theorem. Puzzle: $$\alpha=1/4$$, $$x_0=0.1$$, $$A=[0,0.3)$$.
+
 ---
 
 ## 3. Furstenberg: recurrence, structure, boundaries
