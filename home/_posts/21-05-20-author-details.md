@@ -14,7 +14,7 @@ hidden: true
 ### Nguyen Le Linh
 
 **Email**: your.email@example.com  
-**Course repository**: [https://github.com/nglelinh/math-enthusiast](https://github.com/nglelinh/math-enthusiast)
+**Course
 
 #### About Math Enthusiast
 
@@ -34,5 +34,4 @@ We welcome contributions. If you improve an essay, add an example, or translate 
 
 ## Contact
 
-- **Course content**: open an issue on [GitHub](https://github.com/nglelinh/math-enthusiast)
 - **Technical issues**: same repository issues tracker
