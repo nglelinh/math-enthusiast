@@ -122,6 +122,14 @@ Ngoài ra, trên mặt phẳng, vì tổng bậc bằng $$2e$$ nên **bậc trun
 
 Tóm tắt dễ nhớ: **năm màu = quy nạp + công thức Euler + chuỗi Kempe**; **bốn màu = cấu trúc sâu + hàng trăm cấu hình cục bộ**.
 
+### Video ngắn: Định lý năm màu và chuỗi Kempe
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/five-color-kempe_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 27 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: bản đồ thành đồ thị phẳng; bổ đề: $$\sum\deg=2E\le 2(3V-6)=6V-12$$ nên bậc trung bình nhỏ hơn $$6$$ và có đỉnh bậc $$\le 5$$; quy nạp: bỏ đỉnh $$v$$, tô phần còn lại, đặt lại; trường hợp khó: năm hàng xóm dùng đủ năm màu; chuỗi Kempe màu 1–3 không chạm hàng xóm màu 3 thì đảo màu trên chuỗi; nếu chạm thì chuỗi cùng $$v$$ tạo vòng tách hàng xóm màu 2 khỏi màu 4, đảo màu 2–4 trên chuỗi của hàng xóm màu 2; vì sao ý tưởng này thất bại với bốn màu (Kempe 1879, Heawood 1890). Câu đố cuối: đồ thị phẳng nào có mọi đỉnh bậc đúng $$5$$?
+
 ---
 
 ## 4. Phản ví dụ nhỏ nhất và chiến lược của Appel–Haken
