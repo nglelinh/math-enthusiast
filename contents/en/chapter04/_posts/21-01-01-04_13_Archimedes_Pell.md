@@ -185,6 +185,14 @@ $$
 
 About 4 min 1 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers the hyperbola $$x^2-2y^2=1$$ over the integer lattice; scanning $$y$$ to see that $$2y^2+1$$ is a square only at $$y=2, 12, 70$$; the ratios $$3/2,\ 17/12,\ 99/70$$ closing in on $$\sqrt2$$; the steps $$x^2-2y^2=(x+y\sqrt2)(x-y\sqrt2)$$ and $$(3+2\sqrt2)^2 = 9+12\sqrt2+8 = 17+12\sqrt2$$ (a square cut into four pieces), with the check $$17^2-2\cdot 12^2 = 289-288 = 1$$; why the conjugate product is always 1; Brahmagupta's identity with $$(3,2)\ast(3,2)=(17,12)$$ and $$(17,12)\ast(3,2)=(99,70)$$; the hop $$(x,y)\mapsto(3x+4y,\ 2x+3y)$$ along the hyperbola; the digit count growing linearly (about $$0.7656$$ digits per step); $$d=60$$ versus $$d=61$$; and the cattle problem ($$d=4\,729\,494$$, smallest herd with $$206\,545$$ digits). Closing puzzle: $$(99+70\sqrt2)(3+2\sqrt2)=\ ?$$
 
+### Short video: Pell x² − 7y² = 1 and the continued fraction of √7
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/pell-continued-fraction-7_vi.mp4"></video>
+</div>
+
+About 3 min 49 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers factoring $$x^2-7y^2=(x-y\sqrt7)(x+y\sqrt7)=1$$ gives $$\tfrac xy-\sqrt7=\tfrac{1}{y(x+y\sqrt7)}$$; expanding $$\sqrt7=[2;\overline{1,1,1,4}]$$ by inverting and rationalising; the convergents $$2/1,\ 3/1,\ 5/2,\ 8/3$$ with $$p_n^2-7q_n^2=-3,\ 2,\ -3,\ 1$$, which equal $$\pm$$ the denominators of the algorithm; the smallest solution $$(8,3)$$, then $$(8+3\sqrt7)^2=127+48\sqrt7$$ gives $$(127,48)$$; the longer the period, the larger the smallest solution can be ($$d=61$$ gives $$x=1766319049$$). Closing puzzle: the smallest solution of $$x^2-3y^2=1$$.
+
 ---
 
 ## 5. Why the numbers explode: $$d=60$$ vs. $$d=61$$

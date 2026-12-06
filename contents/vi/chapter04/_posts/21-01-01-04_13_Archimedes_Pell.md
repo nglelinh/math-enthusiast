@@ -214,6 +214,14 @@ Ta bắt được ngay nghiệm cơ bản $$(x_1, y_1) = (8, 3)$$! Và bình ph�
 
 Video dài khoảng 4 phút 1 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: đường hyperbol $$x^2-2y^2=1$$ trên lưới điểm nguyên; dò từng $$y$$ để thấy $$2y^2+1$$ chỉ chính phương tại $$y=2, 12, 70$$; các tỉ số $$3/2,\ 17/12,\ 99/70$$ tiến về $$\sqrt2$$; các phép biến đổi $$x^2-2y^2=(x+y\sqrt2)(x-y\sqrt2)$$ và $$(3+2\sqrt2)^2 = 9+12\sqrt2+8 = 17+12\sqrt2$$ (hình vuông chia bốn mảnh), kiểm tra $$17^2-2\cdot 12^2 = 289-288 = 1$$; vì sao tích liên hợp luôn bằng 1; đồng nhất thức Brahmagupta với $$(3,2)\ast(3,2)=(17,12)$$ và $$(17,12)\ast(3,2)=(99,70)$$; bước nhảy $$(x,y)\mapsto(3x+4y,\ 2x+3y)$$ dọc hyperbol; số chữ số tăng tuyến tính (khoảng $$0{,}7656$$ chữ số mỗi bước); $$d=60$$ so với $$d=61$$; và bài toán đàn bò ($$d=4\,729\,494$$, đàn nhỏ nhất có $$206\,545$$ chữ số). Câu đố cuối: $$(99+70\sqrt2)(3+2\sqrt2)=\ ?$$
 
+### Video ngắn: Pell x² − 7y² = 1 và phân số liên tục của √7
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/pell-continued-fraction-7_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 49 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: phân tích $$x^2-7y^2=(x-y\sqrt7)(x+y\sqrt7)=1$$ cho $$\tfrac xy-\sqrt7=\tfrac{1}{y(x+y\sqrt7)}$$; khai triển $$\sqrt7=[2;\overline{1,1,1,4}]$$ bằng cách nghịch đảo rồi nhân liên hợp; các phân số xấp xỉ $$2/1,\ 3/1,\ 5/2,\ 8/3$$ với $$p_n^2-7q_n^2=-3,\ 2,\ -3,\ 1$$ chính là $$\pm$$ các mẫu số của thuật toán; nghiệm nhỏ nhất $$(8,3)$$, rồi $$(8+3\sqrt7)^2=127+48\sqrt7$$ cho $$(127,48)$$; chu kỳ càng dài thì nghiệm nhỏ nhất càng có thể lớn ($$d=61$$ cho $$x=1766319049$$). Câu đố cuối: nghiệm nhỏ nhất của $$x^2-3y^2=1$$.
+
 ---
 
 ## 5. Vì sao các con số tăng vọt
