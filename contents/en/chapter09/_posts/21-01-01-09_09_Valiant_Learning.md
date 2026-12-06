@@ -101,6 +101,14 @@ for realizable PAC (again: schematic literacy, not a claim about neural nets’ 
 
 Seminar discipline: when a blog says “learning theory is obsolete,” ask which theorem was tested against which model class.
 
+### Short video: PAC-learning a threshold and the sample size
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/pac-learning-threshold_vi.mp4"></video>
+</div>
+
+About 3 min 9 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers learn a hidden threshold using the smallest positive example: $$\mathbb{P}(\text{error}>\varepsilon)=(1-\varepsilon)^m\le e^{-\varepsilon m}\le\delta$$ for $$m\ge \frac{1}{\varepsilon}\ln\frac{1}{\delta}$$ (for example $$60$$ samples for $$\varepsilon=\delta=0.05$$); the result holds for every distribution. Puzzle: $$\varepsilon=0.1$$, $$\delta=0.01$$.
+
 ---
 
 ## 4. Computational learning: not only samples, but time
