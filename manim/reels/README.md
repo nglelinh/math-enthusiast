@@ -241,4 +241,5 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | logistic_separation.py | LogisticSeparation | logistic-separation_vi.mp4 (3:25) | 03_09 Differential Equations Applications |
 | backprop_chain_rule.py | BackpropChainRule | backprop-chain-rule_vi.mp4 (3:54) | 06_02 Mathematics of AI |
 | high_dim_concentration.py | HighDimConcentration | high-dim-concentration_vi.mp4 (3:28) | Reel high-dim-concentration (06_08, 3:28, silent vi): lớp vỏ 1−0,95^n, tập trung độ dài và góc, Johnson–Lindenstrauss |
+| lwe_noise_toy.py | LweNoiseToy | lwe-noise-toy_vi.mp4 (3:44) | Reel lwe-noise-toy (06_06, 3:44, silent vi): nhiễu làm khử Gauss sụp đổ, mã hoá LWE nhỏ mod 17, lưới CVP |
 | euler_product_sieve.py | EulerProductSieve | euler-product-sieve_vi.mp4 (4:26) | 01_02 Riemann Hypothesis |

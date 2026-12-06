@@ -128,6 +128,14 @@ Mật mã hậu lượng tử dựa trên LWE (*Learning With Errors*, nền t�
 
 **Tại sao an toàn khi tăng lên 500–1000 chiều?** Với Bob biết $$s$$, tích vô hướng $$u^\top s$$ triệt tiêu sạch phần lớn, chỉ chừa lại tổng vài số nhiễu rất nhỏ $$e_1 + e_2$$ cộng với $$8m$$. Còn với kẻ nghe lén không biết $$s$$, việc khử nhiễu để tìm $$s$$ từ hàng trăm phương trình tuyến tính nhiễu đồng nghĩa với tìm điểm lưới gần nhất trong không gian hàng trăm chiều — bài toán hiện vẫn đứng vững trước cả máy tính cổ điển lẫn thuật toán Shor.
 
+### Video ngắn: Nhiễu nhỏ phá khử Gauss: LWE cỡ đồ chơi
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/lwe-noise-toy_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 44 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: với $$q=17,\ s=(3,5)$$, hệ sạch giải ra $$s$$ ngay, còn hệ có nhiễu cho $$(5,2)$$ sai; mã hoá $$m=1$$ với tập $$\{1,2\}$$: $$u=(6,4),\ v=12$$; giải mã $$d=v-u^{\top}s=8=\sum e_i+8m$$; kẻ nghe lén phải tìm điểm lưới gần nhất. Câu đố cuối: $$m=0$$ với tập $$\{2,3\}$$.
+
 ## 5. QKD và PQC
 
 **QKD** dùng trạng thái lượng tử để việc nghe lén gây ra nhiễu mà ta phát hiện được bằng thống kê, theo một mô hình vật lý được nêu rõ; thường vẫn cần một kênh cổ điển đã xác thực và các biện pháp chống kênh phụ. **PQC** chạy trên mạng cổ điển với thuật toán mới.

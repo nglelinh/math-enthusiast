@@ -122,6 +122,14 @@ Lattice-based post-quantum cryptography (LWE—*Learning With Errors*, the core 
 
 **Why does scaling to 500–1000 dimensions defeat both classical and quantum attackers?** Knowing $$s$$ lets Bob strip away the huge $$u^\top s$$ term and read off $$8m$$ above a tiny sum of errors. Without $$s$$, Gaussian elimination amplifies the errors exponentially at every row operation, leaving the attacker with a high-dimensional closest-lattice-vector problem that Shor’s algorithm cannot crack.
 
+### Short video: A little noise breaks Gaussian elimination: toy LWE
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/lwe-noise-toy_vi.mp4"></video>
+</div>
+
+About 3 min 44 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers with $$q=17,\ s=(3,5)$$ a clean system reveals $$s$$ at once while the noisy one gives the wrong $$(5,2)$$; encrypting $$m=1$$ with the subset $$\{1,2\}$$ gives $$u=(6,4),\ v=12$$; decrypting gives $$d=v-u^{\top}s=8=\sum e_i+8m$$; an eavesdropper must find the closest lattice point. Closing puzzle: $$m=0$$ with the subset $$\{2,3\}$$.
+
 ## 5. Quantum key distribution vs PQC
 
 **QKD** uses quantum states so that eavesdropping on the quantum channel disturbs statistics, enabling detection under stated physical models. It typically still needs classical authenticated channels and careful engineering against side channels. **PQC** runs on classical networks with new algorithms.
