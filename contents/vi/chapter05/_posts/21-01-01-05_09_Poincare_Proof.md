@@ -119,6 +119,14 @@ Thử số cụ thể: nếu chiếc cổ có bán kính nhỏ $$r_0 = 1$$ trong
 
 Phép tính 2 dòng đó giải thích trọn vẹn vì sao Hamilton bị kẹt tại các điểm kỳ dị, và vì sao Perelman thực hiện **phẫu thuật toán học**: dừng dòng ngay trước $$t = 0.5$$ khi bán kính cổ chạm ngưỡng cực nhỏ $$\varepsilon$$, **cắt** bỏ chiếc cổ hẹp, **bịt** hai miệng cắt bằng hai nắp tròn chuẩn, rồi cho dòng Ricci tiếp tục chạy trên hai mảnh rời cho đến khi cả hai co rút trơn tru về mặt cầu!
 
+### Video ngắn: Đặc trưng Euler: mặt cầu, mặt xuyến, Poincaré
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/euler-characteristic-surfaces_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 18 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: lập phương phủ mặt cầu: $$8-12+6=2$$, định nghĩa $$\chi=V-E+F$$; ba phép chia nhỏ (điểm giữa cạnh, đường chéo, đỉnh giữa mặt) giữ nguyên $$\chi$$; mặt xuyến dán từ hình vuông: $$9-18+9=0$$; mỗi quai bớt hai mặt và thêm ống trụ $$\chi=0$$ nên $$\chi=2-2g$$; Gauss–Bonnet $$\int K\,dA=2\pi\chi$$ (mặt cầu $$\tfrac1{R^2}\cdot 4\pi R^2=4\pi$$, xuyến: phần cong dương và âm triệt tiêu); $$\chi$$ phân loại mặt đóng định hướng được, nhưng trong 3 chiều $$\chi=0$$ cho mọi đa tạp đóng nên cần ý tưởng khác: giả thuyết Poincaré và dòng Ricci $$\partial_t g=-2\,\mathrm{Ric}$$, minh hoạ bằng dòng làm đều độ cong của một đường cong. Câu đố cuối: lập phương khoan một hầm vuông xuyên qua có $$\chi$$ bằng bao nhiêu?
+
 ---
 
 ## 4. Ý tưởng của Perelman

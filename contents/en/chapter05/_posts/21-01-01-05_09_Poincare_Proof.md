@@ -119,6 +119,14 @@ Plug in concrete numbers: suppose the neck starts thin at $$r_0 = 1$$ while the 
 
 That two-line calculation shows *exactly* why Hamilton’s flow develops finite-time singularities—and why Perelman’s **surgery** works: pause the flow just before $$t = 0.5$$ when the neck narrows to radius $$\varepsilon$$, **slice** out the thin neck, **cap** the two spherical openings with standard round caps, and restart Ricci flow on the two pieces until both shrink smoothly to spheres!
 
+### Short video: Euler characteristic: sphere, torus, Poincaré
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/euler-characteristic-surfaces_vi.mp4"></video>
+</div>
+
+About 3 min 18 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers a cube covering the sphere: $$8-12+6=2$$, the definition $$\chi=V-E+F$$; three subdivision moves (edge midpoint, diagonal, face centre) leave $$\chi$$ unchanged; the torus glued from a square: $$9-18+9=0$$; each handle removes two faces and adds a tube with $$\chi=0$$, so $$\chi=2-2g$$; Gauss–Bonnet $$\int K\,dA=2\pi\chi$$ (sphere: $$\tfrac1{R^2}\cdot 4\pi R^2=4\pi$$; torus: positive and negative curvature cancel); $$\chi$$ classifies closed orientable surfaces, but in dimension 3 every closed manifold has $$\chi=0$$, so a new idea is needed: the Poincaré conjecture and Ricci flow $$\partial_t g=-2\,\mathrm{Ric}$$, illustrated by a flow that evens out the curvature of a curve. Closing puzzle: what is $$\chi$$ of a cube with a square tunnel drilled through it?
+
 ---
 
 ## 4. Perelman’s ideas (seminar-level)
