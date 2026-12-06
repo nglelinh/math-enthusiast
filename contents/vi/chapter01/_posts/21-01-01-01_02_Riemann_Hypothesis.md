@@ -128,6 +128,26 @@ Khi bạn nhân bung các ngoặc này ra, mỗi số hạng nhận được b�
 
 Nhờ Định lý cơ bản của Số học (mỗi số nguyên dương phân tích duy nhất thành tích các số nguyên tố), mọi $$n^{-s}$$ đều xuất hiện đúng một lần. Như vậy, **$$\zeta(s)$$ chính là cây cầu vàng nối thế giới dễ tính "tất cả các số nguyên" với thế giới bí ẩn "tất cả các số nguyên tố".**
 
+<div class="textbook-statement" markdown="1">
+**Định lý (Tích Euler).** Với mọi $$s>1$$ (tổng quát hơn, $$\operatorname{Re}(s)>1$$),
+
+$$
+\sum_{n=1}^{\infty} \frac{1}{n^{s}} = \prod_{p\ \text{nguyên tố}} \frac{1}{1-p^{-s}}.
+$$
+
+Điều kiện $$s>1$$ là cần thiết: tại $$s=1$$ chuỗi điều hòa phân kỳ.
+</div>
+
+Có một cách chứng minh khác, đúng theo cách Euler làm, nhìn như một cái **sàng**. Nhân $$\zeta(s)$$ với $$2^{-s}$$ rồi trừ đi: mọi số hạng chẵn triệt tiêu, còn $$(1-2^{-s})\zeta(s)=\sum_{n\ \text{lẻ}} n^{-s}$$. Nhân tiếp với $$3^{-s}$$ rồi trừ: các bội lẻ của $$3$$ biến mất. Mỗi số $$n>1$$ bị xoá đúng một lần, ở ước nguyên tố nhỏ nhất của nó (nhờ phân tích duy nhất). Sau khi sàng hết các số nguyên tố $$p\le P$$, chỉ còn $$1$$ cộng các số hạng của những $$n>P$$, tổng này nhỏ hơn đuôi chuỗi $$\sum_{n>P}n^{-s}\to 0$$. Vậy $$\zeta(s)\prod_{p}(1-p^{-s})=1$$. Tại $$s=1$$, chuỗi điều hòa phân kỳ nên tích $$\prod_{p\le N}\frac{p}{p-1}$$ cũng phải tăng không giới hạn: **có vô hạn số nguyên tố** (lập luận của Euler).
+
+### Video ngắn: Tích Euler bằng chiếc sàng
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/euler-product-sieve_vi.mp4"></video>
+</div>
+
+Video dài khoảng 4 phút 26 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: tổng $$\sum 1/n^2$$ nối đuôi dần tới $$\pi^2/6\approx 1{,}6449$$, còn tổng riêng phần của $$s=1$$ tăng mãi nên chỉ xét $$s>1$$; nhân $$\zeta(s)$$ với $$2^{-s}$$ rồi trừ để mọi số chẵn biến mất ($$(1-2^{-s})\zeta(s)$$, với $$s=2$$ còn $$1{,}2337$$); lặp với $$3,5,7$$ (còn $$1{,}0966$$, $$1{,}0528$$, $$1{,}0313$$, tức $$8/35$$ số nguyên còn sống); mỗi số bị xoá ở ước nguyên tố nhỏ nhất của nó và phần thừa nhỏ hơn $$1/P$$; chia hai vế được $$\zeta(s)=\prod_p(1-p^{-s})^{-1}$$, nhìn như các cột cấp số nhân ($$84=2^2\cdot 3\cdot 7$$ chỉ được chọn đúng một cách); $$s=1$$: $$\sum_{n\le N}1/n\le\prod_{p\le N}p/(p-1)$$ nên có vô hạn số nguyên tố và tích bám đường $$e^{\gamma}\ln P$$; xác suất hai số nguyên dương nguyên tố cùng nhau $$=\prod_p(1-1/p^2)=1/\zeta(2)=6/\pi^2\approx 0{,}6079$$; Euler làm với $$s$$ thực, Riemann (1859) mở rộng sang $$s$$ phức. Câu đố cuối: $$\prod_p(1+1/p^2)$$ bằng bao nhiêu?
+
 ### Giải thích: vì sao số nguyên tố liên quan đến không điểm
 
 Người học thường gặp hai câu có vẻ không liên quan: (A) "RH nói về không điểm của hàm zeta" và (B) "RH nói về số nguyên tố". Dưới đây là chuỗi lập luận nối hai câu đó, không cần đến công thức tường minh đầy đủ.

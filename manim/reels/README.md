@@ -231,3 +231,4 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | five_color_kempe.py | FiveColorKempe | five-color-kempe_vi.mp4 (3:27) | 01_09 Four Color Theorem |
 | euler_characteristic_surfaces.py | EulerCharacteristicSurfaces | euler-characteristic-surfaces_vi.mp4 (3:18) | 05_09 Poincare Proof |
 | rsa_euler_theorem.py | RsaEulerTheorem | rsa-euler-theorem_vi.mp4 (3:10) | 09_06 Public Key Crypto |
+| euler_product_sieve.py | EulerProductSieve | euler-product-sieve_vi.mp4 (4:26) | 01_02 Riemann Hypothesis |

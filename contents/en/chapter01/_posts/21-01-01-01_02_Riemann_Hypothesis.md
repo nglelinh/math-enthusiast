@@ -125,6 +125,26 @@ $$
 
 When you multiply these parentheses out, how can you produce the term $$12^{-s}$$? Since $$12 = 2^2 \cdot 3$$ has a **unique prime factorization**, there is **exactly one way**: pick $$4^{-s} = (2^2)^{-s}$$ from the first factor, $$3^{-s}$$ from the second factor, and $$1$$ from every remaining factor! By the Fundamental Theorem of Arithmetic, every $$n^{-s}$$ appears once and only once. Thus **$$\zeta(s)$$ is a golden bridge between "all integers" and "all primes."**
 
+<div class="textbook-statement" markdown="1">
+**Theorem (Euler product).** For every $$s>1$$ (more generally, $$\operatorname{Re}(s)>1$$),
+
+$$
+\sum_{n=1}^{\infty} \frac{1}{n^{s}} = \prod_{p\ \text{prime}} \frac{1}{1-p^{-s}}.
+$$
+
+The condition $$s>1$$ is necessary: at $$s=1$$ the harmonic series diverges.
+</div>
+
+There is another proof, the way Euler did it, which looks like a **sieve**. Multiply $$\zeta(s)$$ by $$2^{-s}$$ and subtract: every even term cancels, leaving $$(1-2^{-s})\zeta(s)=\sum_{n\ \text{odd}} n^{-s}$$. Multiply by $$3^{-s}$$ and subtract: the odd multiples of $$3$$ disappear. Each $$n>1$$ is removed exactly once, at its smallest prime factor (this is unique factorization). After sieving all primes $$p\le P$$, what is left is $$1$$ plus the terms for $$n>P$$, which is smaller than the tail $$\sum_{n>P}n^{-s}\to 0$$. Hence $$\zeta(s)\prod_{p}(1-p^{-s})=1$$. At $$s=1$$ the harmonic series diverges, so $$\prod_{p\le N}\frac{p}{p-1}$$ must grow without bound: **there are infinitely many primes** (Euler's argument).
+
+### Short video: The Euler product as a sieve
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/euler-product-sieve_vi.mp4"></video>
+</div>
+
+About 4 min 26 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It shows: the sum $$\sum 1/n^2$$ built segment by segment up to $$\pi^2/6\approx 1.6449$$, while the partial sums at $$s=1$$ grow forever, so only $$s>1$$ is allowed; multiplying $$\zeta(s)$$ by $$2^{-s}$$ and subtracting so every even number disappears ($$(1-2^{-s})\zeta(s)$$, which at $$s=2$$ leaves $$1.2337$$); repeating with $$3,5,7$$ (leaving $$1.0966$$, $$1.0528$$, $$1.0313$$, with $$8/35$$ of the integers still alive); each number removed at its smallest prime factor, with the leftover smaller than $$1/P$$; dividing to get $$\zeta(s)=\prod_p(1-p^{-s})^{-1}$$, read as geometric-series columns ($$84=2^2\cdot 3\cdot 7$$ can be picked in exactly one way); at $$s=1$$, $$\sum_{n\le N}1/n\le\prod_{p\le N}p/(p-1)$$ so there are infinitely many primes and the product tracks $$e^{\gamma}\ln P$$; the probability that two positive integers are coprime $$=\prod_p(1-1/p^2)=1/\zeta(2)=6/\pi^2\approx 0.6079$$; Euler worked with real $$s$$, Riemann (1859) extended to complex $$s$$. Closing puzzle: what is $$\prod_p(1+1/p^2)$$?
+
 ### Explanation: Why Primes Talk to Zeros
 
 Students often encounter two slogans that feel worlds apart: (A) "RH is about zeros of zeta," and (B) "RH is about primes." Here is the four-step chain linking them—no full explicit formula required:
