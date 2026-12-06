@@ -89,6 +89,14 @@ Once that is accepted, catalogs open: mass–spring–damper systems, idealized 
 
 About 4 min 54 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers seven balls thrown at $$20$$ m/s at seven angles; Newton gives $$x''=0,\ y''=-g$$; one integration gives $$x'=v_0\cos\theta,\ y'=v_0\sin\theta-gt$$ (velocity arrows ride along with the ball); a second integration (area under the velocity graph) gives $$y=v_0\sin\theta\,t-\tfrac12 gt^2$$; eliminating $$t=x/(v_0\cos\theta)$$ gives $$y=x\tan\theta-\dfrac{gx^2}{2v_0^2\cos^2\theta}$$, a parabola; setting $$y=0$$ and using $$2\sin\theta\cos\theta=\sin2\theta$$ gives the range $$R=v_0^2\sin2\theta/g$$, largest at $$45^\circ$$, with $$30^\circ$$ and $$60^\circ$$ landing at the same spot; maximum height $$v_0^2\sin^2\theta/(2g)$$; the envelope of reachable points (discriminant of a quadratic in $$\tan\theta$$); an energy check $$v^2=v_0^2-2gy$$; and air drag solved numerically: the range drops to about $$22$$ m and the best angle to about $$40^\circ$$. Closing puzzle: at $$20$$ m/s, which angle lands the ball $$20$$ m away?
 
+### Short video: Energy conservation from Newton's law
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/energy-from-newton_vi.mp4"></video>
+</div>
+
+About 3 min 13 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers multiply $$m\ddot x=-kx$$ by $$\dot x$$ and recognise the derivatives: $$\tfrac{d}{dt}\left(\tfrac12m\dot x^2+\tfrac12kx^2\right)=0$$; with friction $$E'=-c\dot x^2\le0$$.
+
 ---
 
 ## 3. Ordinary vs partial: when space enters

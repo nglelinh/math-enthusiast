@@ -107,6 +107,14 @@ Chỉ cần nhìn vào tỉ lệ giữa hệ số cản $$c$$ và độ cứng l
 
 Video dài khoảng 4 phút 54 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: bảy quả bóng ném cùng vận tốc $$20$$ m/s ở bảy góc; định luật Newton cho $$x''=0,\ y''=-g$$; tích phân một lần được $$x'=v_0\cos\theta,\ y'=v_0\sin\theta-gt$$ (mũi tên vận tốc chạy theo quả bóng); tích phân lần nữa (diện tích dưới đồ thị vận tốc) được $$y=v_0\sin\theta\,t-\tfrac12 gt^2$$; khử $$t=x/(v_0\cos\theta)$$ để được $$y=x\tan\theta-\dfrac{gx^2}{2v_0^2\cos^2\theta}$$, một parabol; cho $$y=0$$ và dùng $$2\sin\theta\cos\theta=\sin2\theta$$ ra tầm xa $$R=v_0^2\sin2\theta/g$$, lớn nhất ở $$45^\circ$$, góc $$30^\circ$$ và $$60^\circ$$ rơi cùng chỗ; độ cao cực đại $$v_0^2\sin^2\theta/(2g)$$; đường bao các điểm ném tới được (biệt thức của phương trình bậc hai theo $$\tan\theta$$); kiểm tra bằng năng lượng $$v^2=v_0^2-2gy$$; và khi có sức cản không khí (giải số): tầm xa còn khoảng $$22$$ m, góc tốt nhất khoảng $$40^\circ$$. Câu đố cuối: ném $$20$$ m/s, muốn rơi cách $$20$$ m thì góc nào?
 
+### Video ngắn: Bảo toàn năng lượng từ định luật Newton
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/energy-from-newton_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 13 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: nhân $$m\ddot x=-kx$$ với $$\dot x$$ và nhận ra đạo hàm hai vế: $$\tfrac{d}{dt}\left(\tfrac12m\dot x^2+\tfrac12kx^2\right)=0$$; với ma sát $$E'=-c\dot x^2\le0$$.
+
 ---
 
 ## 3. ODE và PDE: khi có thêm biến không gian
