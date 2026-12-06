@@ -3,7 +3,7 @@
     export PATH=~/venvs/manim/bin:$PATH REEL_FONT="Liberation Sans"
     manim -qh --frame_rate 30 --disable_caching pearl_backdoor.py PearlBackdoor
 Bảng 700 bệnh nhân của bài (sỏi nhỏ/lớn, A/B):  gộp thô A 78,0% < B 82,6%;  từng tầng A > B;
-p(Y|do(x)) = Σ_z p(Y|x,z) p(z):  do(A) = 83,3%,  do(B) = 77,9%.   Lời dẫn: vo_scripts_pearl_backdoor.py.
+p(Y|do(x)) = Σ_{z} p(Y|x,z) p(z):  do(A) = 83,3%,  do(B) = 77,9%.   Lời dẫn: vo_scripts_pearl_backdoor.py.
 """
 from fractions import Fraction as Fr
 from me_kit import *
@@ -127,12 +127,12 @@ class PearlBackdoor(BeatScene):
         # ---------- công thức ----------
         e = self.beat("formula")
         self.cap("Back-door: thay trọng số p(z | x) bằng p(z)")
-        F0 = X("{a|p(Y | x)} {eq|=} {b|Σ_z p(Y | x, z) p(z | x)}", 44, cols={"b": RED}).move_to([0, 4.4, 0])
-        fitw(F0, 8.4).move_to([0, 4.4, 0])
+        F0 = X("{a|p(Y | x)} {eq|=} {b|Σ_{z} p(Y | x, z) p(z | x)}", 44, cols={"b": RED}).move_to([0, 4.4, 0])
+        fitw(F0, 7.6).move_to([0, 4.4, 0])
         self.play(FadeIn(F0), run_time=0.9)
         self.play(FadeIn(fitw(T("quan sát: trọng số lệch theo x", 26, RED), 8.0).move_to([0, 3.4, 0])), run_time=0.4)
-        F1 = X("{a|p(Y | do(x))} {eq|=} {b|Σ_z p(Y | x, z) p(z)}", 44, cols={"b": MINT}).move_to([0, 1.4, 0])
-        fitw(F1, 8.4).move_to([0, 1.4, 0])
+        F1 = X("{a|p(Y | do(x))} {eq|=} {b|Σ_{z} p(Y | x, z) p(z)}", 44, cols={"b": MINT}).move_to([0, 0.7, 0])
+        fitw(F1, 7.6).move_to([0, 0.7, 0])
         F0b = F0.copy(); self.add(F0b)
         self.play(FadeIn(step_tag("cắt Z → X: z độc lập với x", 2.4, SOFT, 26)), run_time=0.3)
         morph(self, F0b, F1, hl=["b"], rt=1.5)
@@ -234,7 +234,7 @@ class PearlBackdoor(BeatScene):
         e = self.beat("summary")
         self.cap("Tóm tắt")
         rws = [("gộp thô có thể đảo ngược so với từng tầng", SOFT), ("do(X): cắt mũi tên Z → X", GOLD),
-               ("Σ_z p(Y | x, z) p(z): trọng số toàn dân", MINT), ("điều chỉnh sai biến cũng gây hại", RED)]
+               ("Σ p(Y | x, z) p(z) theo z: trọng số toàn dân", MINT), ("điều chỉnh sai biến cũng gây hại", RED)]
         grp = VGroup(*[fitw(T(s, 30, c), 7.8) for s, c in rws]).arrange(DOWN, buff=1.0).move_to([0, 1.4, 0])
         for r in grp:
             self.play(FadeIn(r, shift=0.2 * UP), run_time=0.6)
