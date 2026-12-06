@@ -98,6 +98,14 @@ Xét ma trận kề $$A$$ của một đồ thị $$d$$-chính quy (mọi đỉn
 
 Vượt lên từng định lý cụ thể, Lovász đã thiết lập chuẩn mực chứng minh, xây cầu nối vững chắc giữa toán rời rạc với hình học, tối ưu và giải tích, đồng thời dẫn dắt cộng đồng toán học quốc tế (ông từng là Chủ tịch Liên đoàn Toán học Quốc tế IMU). Cụm *"leading role"* trong lời trao giải Abel chính là sự ghi nhận xứng đáng cho tầm vóc đó.
 
+### Video ngắn: Dung lượng Shannon của chu trình 5 đỉnh
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/shannon-capacity-c5_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 23 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: một lần dùng kênh có tối đa $$\alpha(C_5)=2$$ từ mã an toàn, hai lần có $$\alpha(C_5\boxtimes C_5)=5$$ (tập $$\{(i,2i)\}$$), nên mỗi lần gửi được $$\sqrt5>2$$; cận trên $$\vartheta(C_5)=\tfrac{5\cos(\pi/5)}{1+\cos(\pi/5)}=\sqrt5$$ nên $$\Theta(C_5)=\sqrt5$$ (Lovász, 1979). Câu đố cuối: $$\vartheta(C_3)$$.
+
 ---
 
 ## 3. Wigderson: tính ngẫu nhiên, độ phức tạp, giả ngẫu nhiên
