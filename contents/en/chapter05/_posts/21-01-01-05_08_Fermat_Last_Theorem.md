@@ -81,6 +81,14 @@ That is the allure of Fermat’s Last Theorem: for $$n = 1$$ and $$n = 2$$, posi
 
 About 4 min 5 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers rearranging $$9+16$$ unit squares into $$25$$; dividing by $$c^2$$ to turn $$a^2+b^2=c^2$$ into a rational point on the unit circle; a line of slope $$t$$ through $$(-1,0)$$ sweeping around the circle; substituting $$y=t(x+1)$$ to get $$(1+t^2)x^2+2t^2x+(t^2-1)=0$$; Vieta with the known root $$x=-1$$ giving $$x=\frac{1-t^2}{1+t^2}$$, $$y=\frac{2t}{1+t^2}$$; the cases $$t=\tfrac12, \tfrac23, \tfrac35$$ giving $$(3,4,5), (5,12,13), (8,15,17)$$; rational points filling the circle; setting $$t=n/m$$ to get $$(m^2-n^2,\ 2mn,\ m^2+n^2)$$; the curves $$x^n+y^n=1$$ squaring off as $$n$$ grows; the near miss $$6^3+8^3=9^3-1$$; The Simpsons joke $$1782^{12}+1841^{12}=1922^{12}$$ refuted by parity; and the reduction $$a^6=(a^2)^3$$. Closing puzzle: which triple does $$t=3/4$$ give?
 
+### Short video: Fermat: x⁴ + y⁴ = z² has no solutions, by infinite descent
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/fermat-n4-descent_vi.mp4"></video>
+</div>
+
+About 3 min 41 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers take a solution with the smallest $$z$$; write $$(x^2)^2+(y^2)^2=z^2$$ and use the Pythagorean parametrisation $$x^2=m^2-n^2,\ y^2=2mn,\ z=m^2+n^2$$; the first line is again a Pythagorean triple $$x^2+n^2=m^2$$, so $$x=r^2-s^2,\ n=2rs,\ m=r^2+s^2$$; from $$(y/2)^2=rs(r^2+s^2)$$ with three pairwise coprime factors, each factor is a square: $$r=a^2,\ s=b^2$$ and $$a^4+b^4=c^2$$ with $$c<z$$, a contradiction; consequences: $$x^4+y^4=z^4$$ has no solutions, and the area of an integer right triangle is never a square. Closing puzzle: which solution of $$x^4+y^4=w^2$$ follows from a solution of $$x^4+y^4=z^4$$?
+
 ---
 
 ## 2. What an elementary century could not finish

@@ -83,6 +83,14 @@ Người ta nhanh chóng quy bài toán về số mũ nguyên tố lẻ và $$n 
 
 Video dài khoảng 4 phút 5 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: xếp $$9+16$$ ô vuông thành $$25$$ ô; chia hai vế cho $$c^2$$ để đưa $$a^2+b^2=c^2$$ về điểm hữu tỉ trên đường tròn đơn vị; đường thẳng hệ số góc $$t$$ qua $$(-1,0)$$ quay quanh đường tròn; thế $$y=t(x+1)$$ được $$(1+t^2)x^2+2t^2x+(t^2-1)=0$$; định lý Viète với nghiệm đã biết $$x=-1$$ cho $$x=\frac{1-t^2}{1+t^2}$$, $$y=\frac{2t}{1+t^2}$$; các ví dụ $$t=\tfrac12, \tfrac23, \tfrac35$$ cho $$(3,4,5), (5,12,13), (8,15,17)$$; điểm hữu tỉ phủ kín đường tròn; đặt $$t=n/m$$ để được $$(m^2-n^2,\ 2mn,\ m^2+n^2)$$; đường $$x^n+y^n=1$$ phồng dần thành hình vuông khi $$n$$ tăng; lần suýt trúng $$6^3+8^3=9^3-1$$; trò đùa $$1782^{12}+1841^{12}=1922^{12}$$ trong phim The Simpsons bị bác bằng tính chẵn lẻ; và phép quy $$a^6=(a^2)^3$$. Câu đố cuối: $$t=3/4$$ cho bộ ba nào?
 
+### Video ngắn: Fermat: x⁴ + y⁴ = z² vô nghiệm, bằng lùi vô hạn
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/fermat-n4-descent_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 41 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: lấy nghiệm có $$z$$ nhỏ nhất; viết $$(x^2)^2+(y^2)^2=z^2$$ và tham số hoá Pitago $$x^2=m^2-n^2,\ y^2=2mn,\ z=m^2+n^2$$; dòng đầu lại là bộ ba Pitago $$x^2+n^2=m^2$$ nên $$x=r^2-s^2,\ n=2rs,\ m=r^2+s^2$$; từ $$(y/2)^2=rs(r^2+s^2)$$ với ba thừa số đôi một nguyên tố cùng nhau, mỗi thừa số là chính phương: $$r=a^2,\ s=b^2$$ và $$a^4+b^4=c^2$$ với $$c<z$$, mâu thuẫn; hệ quả $$x^4+y^4=z^4$$ vô nghiệm và diện tích tam giác vuông cạnh nguyên không là số chính phương. Câu đố cuối: từ nghiệm của $$x^4+y^4=z^4$$ suy ra nghiệm nào của $$x^4+y^4=w^2$$?
+
 ---
 
 ## 2. Thế kỷ phương pháp sơ cấp không làm được gì
