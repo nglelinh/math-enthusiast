@@ -59,6 +59,14 @@ Search and optimization problems are related via decision versions (e.g., “doe
 
 **Important.** $$\mathbf{NP}$$ is *not* “non-polynomial.” It is “nondeterministic polynomial” in the classical naming, or equivalently “poly-time verifiable.” Every language in **P** is in **NP** (ignore the witness). Whether $$\mathbf{P}=\mathbf{NP}$$ is open.
 
+### Short video: Easy to check, hard to find: subset sum
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/subset-sum-verify_vi.mp4"></video>
+</div>
+
+About 3 min 15 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers with eight numbers and target $$90$$, checking an answer takes a few additions while brute force tries $$2^n$$ subsets ($$n=60$$ takes about 36 years at $$10^9$$ steps per second); meet-in-the-middle cuts this to $$2\cdot 2^{n/2}$$, still exponential; dynamic programming needs a table of size about $$n\cdot T$$; this is the picture behind NP and P versus NP. Puzzle: how long for $$n=40$$?
+
 ---
 
 ## 3. Reductions and NP-completeness
