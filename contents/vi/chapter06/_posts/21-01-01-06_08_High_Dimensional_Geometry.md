@@ -75,14 +75,6 @@ Con số cụ thể: trong $$\mathbb{R}^{1000}$$, $$1/\sqrt{1000} \approx 0.0316
 
 Đây là một hiện tượng có định lý đi kèm, dưới các giả thiết rõ ràng về phân phối (với các cận tập trung định lượng), chứ không phải điều huyền bí của "dữ liệu lớn".
 
-### Video ngắn: Tập trung độ đo trong không gian nhiều chiều
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/high-dim-concentration_vi.mp4"></video>
-</div>
-
-Video dài khoảng 3 phút 28 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: thể tích dồn ra lớp vỏ: phần vỏ dày $$5\%$$ chiếm $$1-0{,}95^n$$ (đủ $$99\%$$ khi $$n\ge 90$$); độ dài $$\|x\|/\sqrt n\to1$$; góc giữa hai vectơ ngẫu nhiên dồn về $$90^\circ$$ vì $$\operatorname{Var}\cos\theta\approx 1/n$$; khoảng cách giữa các điểm gần như bằng nhau; chiếu ngẫu nhiên giữ khoảng cách (Johnson–Lindenstrauss). Câu đố cuối: $$n=100$$, vỏ dày $$2\%$$.
-
 ---
 
 ## 3. Tập trung độ đo
@@ -96,6 +88,14 @@ $$
 (có nhiều dạng phát biểu tương đương). Điểm đáng kinh ngạc của bất đẳng thức này là **số chiều $$n$$ hoàn toàn biến mất ở vế phải**! Miễn là hàm $$f$$ không thay đổi quá gắt ($$L$$ nhỏ), dù bạn đang ở 10 chiều hay 10 triệu chiều, xác suất lệch khỏi trung vị hơn $$t$$ đều bị chặn bởi cùng một đường cong Gauss hẹp. Kết quả tương tự đúng trên mặt cầu nhiều chiều (bổ đề Lévy) và với một số độ đo tích.
 
 **Vì sao quan trọng.** Ở nhiều chiều, các đối tượng *ngẫu nhiên* thường trở nên **cứng nhắc**: khoảng cách, giá trị kỳ dị của ma trận ngẫu nhiên, trung bình thực nghiệm đều trở nên dự đoán được. Lý thuyết ma trận ngẫu nhiên (định luật Marchenko–Pastur, định luật nửa đường tròn) là chủ đề họ hàng.
+
+### Video ngắn: Tập trung độ đo trong không gian nhiều chiều
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/high-dim-concentration_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 28 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: thể tích dồn ra lớp vỏ: phần vỏ dày $$5\%$$ chiếm $$1-0{,}95^n$$ (đủ $$99\%$$ khi $$n\ge 90$$); độ dài $$\|x\|/\sqrt n\to1$$; góc giữa hai vectơ ngẫu nhiên dồn về $$90^\circ$$ vì $$\operatorname{Var}\cos\theta\approx 1/n$$; khoảng cách giữa các điểm gần như bằng nhau; chiếu ngẫu nhiên giữ khoảng cách (Johnson–Lindenstrauss). Câu đố cuối: $$n=100$$, vỏ dày $$2\%$$.
 
 ---
 
