@@ -152,6 +152,14 @@ Correctness follows from Euler/Fermat-type cancellation when $$\gcd(m,n)=1$$ (an
 
 The **2002 Turing Award** honors RSA as a practical public-key cryptosystem that helped create an industry and a mathematical research field.
 
+### Short video: RSA: why decryption always works
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/rsa-euler-theorem_vi.mp4"></video>
+</div>
+
+About 3 min 10 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers powers of $$3$$ modulo $$7$$ cycle with period $$6$$; multiplying $$\{1,\dots,6\}$$ by $$3$$ only permutes the residues, so $$3^6\cdot 6!\equiv 6!$$, and cancelling gives Fermat's little theorem $$a^{p-1}\equiv 1 \pmod p$$; for $$n=15$$ there are $$\varphi(15)=8=(3-1)(5-1)$$ residues coprime to $$n$$, and the same trick gives Euler's theorem $$a^{\varphi(n)}\equiv 1 \pmod n$$; RSA keys with $$p=5,\ q=11$$: $$n=55,\ \varphi=40,\ e=3$$, Euclid $$40=13\cdot 3+1$$ gives $$d=27$$; encrypt $$7^3\equiv 13$$, decrypt $$13^{27}\equiv 7$$ by repeated squaring ($$27=11011_2$$); why it works: $$m^{ed}=m\cdot(m^{\varphi})^k\equiv m$$; security rests on factoring a large $$n$$ being hard. Closing puzzle: with $$p=3,\ q=11,\ e=3$$, find $$d$$.
+
 ---
 
 ## 5. Hardness culture: not the same as P vs NP

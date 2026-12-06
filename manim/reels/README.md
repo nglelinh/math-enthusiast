@@ -230,3 +230,4 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | vorticity_from_velocity.py | VorticityFromVelocity | vorticity-from-velocity_vi.mp4 (3:38) | 01_05 Navier Stokes |
 | five_color_kempe.py | FiveColorKempe | five-color-kempe_vi.mp4 (3:27) | 01_09 Four Color Theorem |
 | euler_characteristic_surfaces.py | EulerCharacteristicSurfaces | euler-characteristic-surfaces_vi.mp4 (3:18) | 05_09 Poincare Proof |
+| rsa_euler_theorem.py | RsaEulerTheorem | rsa-euler-theorem_vi.mp4 (3:10) | 09_06 Public Key Crypto |

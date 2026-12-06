@@ -111,6 +111,14 @@ $$
 
 **Padding bắt buộc.** RSA textbook không an toàn triển khai: cần OAEP (mã hóa) / PSS (chữ ký) và RNG chất lượng. Side channel (timing, power), modulus dùng chung xấu, và tham số yếu đã phá hệ “đúng công thức” ngoài đời.
 
+### Video ngắn: RSA: vì sao giải mã luôn đúng
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/rsa-euler-theorem_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 10 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: luỹ thừa của $$3$$ theo modulo $$7$$ quay vòng với chu kỳ $$6$$; nhân $$\{1,\dots,6\}$$ với $$3$$ chỉ hoán vị các số dư nên $$3^6\cdot 6!\equiv 6!$$, giản ước được định lý Fermat nhỏ $$a^{p-1}\equiv 1 \pmod p$$; với $$n=15$$ có $$\varphi(15)=8=(3-1)(5-1)$$ số nguyên tố cùng nhau với $$n$$, cùng mẹo cho định lý Euler $$a^{\varphi(n)}\equiv 1 \pmod n$$; khoá RSA với $$p=5,\ q=11$$: $$n=55,\ \varphi=40,\ e=3$$, Euclid $$40=13\cdot 3+1$$ cho $$d=27$$; mã hoá $$7^3\equiv 13$$, giải mã $$13^{27}\equiv 7$$ bằng bình phương liên tiếp ($$27=11011_2$$); vì sao đúng: $$m^{ed}=m\cdot(m^{\varphi})^k\equiv m$$; an toàn dựa vào việc phân tích $$n$$ lớn rất khó. Câu đố cuối: với $$p=3,\ q=11,\ e=3$$, tìm $$d$$.
+
 ---
 
 ## 4. ECC: cùng hình, nhóm khác
