@@ -141,6 +141,14 @@ Video dài khoảng 5 phút 17 giây, bản đầu chưa có lời (thuyết min
 
 Cần rất ít định nghĩa mà hiệu quả về khái niệm thì rất lớn. Phong cách của Euclid (dựng một đối tượng làm chứng thoát khỏi mọi danh sách hữu hạn) lặp lại khắp lý thuyết số. Định lý Dirichlet về số nguyên tố trong cấp số cộng khó hơn nhiều, nhưng *ý tưởng thoát ra* thì vẫn quen thuộc.
 
+### Video ngắn: Khoảng trống giữa các số nguyên tố dài tuỳ ý
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/prime-gaps-factorial_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 8 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: ở đây ta đặt $$k$$ làm thừa số chung: $$n!+k=k\left(\tfrac{n!}{k}+1\right)$$ với $$2\le k\le n$$ nên $$n!+2,\dots,n!+n$$ là $$n-1$$ hợp số liên tiếp (ví dụ $$7!+k$$ từ $$5042$$ đến $$5047$$); khoảng cách thật giữa các số nguyên tố (kỷ lục $$6$$ sau $$23$$, $$8$$ sau $$89$$, $$14$$ sau $$113$$); cách dùng tích các số nguyên tố $$7\#=210$$ thay cho $$7!$$; định lý Bertrand $$n<p<2n$$. Câu đố cuối: bốn hợp số liên tiếp bắt đầu từ $$5!+2$$.
+
 ---
 
 ## Phần II. Cantor: tập số thực không đếm được

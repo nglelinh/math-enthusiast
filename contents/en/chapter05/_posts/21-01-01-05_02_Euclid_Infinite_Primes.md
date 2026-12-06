@@ -147,6 +147,14 @@ Minimal definitions, maximal conceptual punch. It is often the first proof that 
 
 One common variant uses $$N = p_1\cdots p_k - 1$$ when that is larger than 1; the modular obstruction is then remainder $$-1$$ rather than $$1$$. Another pedagogical move is to prove “there is a prime larger than $$n$$” for every $$n$$ by taking $$n! + 1$$—reframing infinitude as “primes are unbounded.” The underlying escape idea is unchanged.
 
+### Short video: Prime gaps of any length
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/prime-gaps-factorial_vi.mp4"></video>
+</div>
+
+About 3 min 8 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers pulling out $$k$$ as a common factor: $$n!+k=k\left(\tfrac{n!}{k}+1\right)$$ for $$2\le k\le n$$, so $$n!+2,\dots,n!+n$$ are $$n-1$$ consecutive composites (for example $$7!+k$$ from $$5042$$ to $$5047$$); the real gaps between primes (records $$6$$ after $$23$$, $$8$$ after $$89$$, $$14$$ after $$113$$); using the product of primes $$7\#=210$$ instead of $$7!$$; Bertrand's postulate $$n<p<2n$$. Closing puzzle: four consecutive composites starting at $$5!+2$$.
+
 ---
 
 ## Part II — Cantor: the reals are uncountable
