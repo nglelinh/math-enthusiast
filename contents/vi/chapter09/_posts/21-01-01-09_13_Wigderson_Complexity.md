@@ -145,6 +145,14 @@ Một họ vô hạn các đồ thị $$d$$-chính quy là **họ đồ thị gi
 
 Trong thế giới của Wigderson, đồ thị giãn là công cụ chuẩn, giống như cơ sở Fourier đối với người làm giải tích. Xem thêm phần về đồ thị giãn trong [bài về giải Abel của Lovász–Wigderson]({{ site.baseurl }}/contents/vi/chapter08/08_06_Lovasz_Wigderson/).
 
+### Video ngắn: Đồ thị giãn: thưa mà trộn nhanh
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/expander-random-walk-mixing_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 6 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: bước đi ngẫu nhiên lười trên vòng 20 đỉnh và trên vòng đó cộng 10 dây cung; đồ thị có dây cung trộn tới sai lệch $$5\%$$ sau khoảng 20 bước, vòng tròn cần hơn 100 bước; tốc độ trộn do $$\lambda_2$$ quyết định ($$0{,}976$$ so với $$0{,}870$$); đi bộ trên đồ thị giãn tiết kiệm bit ngẫu nhiên; tích zig-zag của Reingold–Vadhan–Wigderson. Câu đố: $$0{,}87^t=1/100$$.
+
 ---
 
 ## 6. Độ phức tạp như hình học của tính toán hiệu quả

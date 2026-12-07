@@ -137,6 +137,14 @@ Uses include:
 
 Wigderson’s world treats expanders as standard tools, the way analysts treat Fourier bases. See also the expander section of the [Abel Lovász–Wigderson lecture]({{ site.baseurl }}/contents/en/chapter08/08_06_Lovasz_Wigderson/).
 
+### Short video: Expanders: sparse yet fast mixing
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/expander-random-walk-mixing_vi.mp4"></video>
+</div>
+
+About 3 min 6 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers a lazy random walk on a 20-cycle and on the cycle plus 10 chords; the chorded graph mixes to $$5\%$$ distance in about 20 steps, the cycle needs more than 100; the mixing rate is set by $$\lambda_2$$ ($$0.976$$ versus $$0.870$$); walks on expanders save random bits; the zig-zag product of Reingold–Vadhan–Wigderson. Puzzle: $$0.87^t=1/100$$.
+
 ---
 
 ## 6. Complexity as geometry of efficient computation
