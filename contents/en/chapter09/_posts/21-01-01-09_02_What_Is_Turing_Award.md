@@ -121,6 +121,14 @@ A mathematics student might ask: *If this is a computing prize, why is it in a m
 
 **Fifth, shared open problems.** Whether randomness is essential, how quantum computers reshape hardness, whether P equals NP—these are mathematical questions with engineering stakes. Reading Turing citations trains you to see **mechanisms**, which is this course’s permanent habit.
 
+### Short video: Turing machines and the busy beaver
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/turing-machine-busy-beaver_vi.mp4"></video>
+</div>
+
+About 3 min 12 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers a Turing machine is a tape, a head and a rule table; the increment machine turns $$1011$$ into $$1100$$; the 2-state busy beaver runs 6 steps and leaves 4 ones, the 3-state one leaves 6 ones; the maximal step counts $$S(n)=1, 6, 21, 107, 47\,176\,870, \dots$$ outgrow every computable function; the Church–Turing thesis. Puzzle: the tape $$111$$.
+
 ---
 
 ## 5. A mini-tour of this chapter’s arc

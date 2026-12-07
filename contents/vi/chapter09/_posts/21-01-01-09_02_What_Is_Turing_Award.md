@@ -113,6 +113,14 @@ Những ví dụ trong chương (sẽ được trình bày ở các bài sau): m
 
 Có thể tự hỏi: *nếu xóa công trình này khỏi tài liệu, định lý hay hệ thống nào sau đó sẽ khó phát biểu hơn nhiều?* Đó là cách hiểu thực dụng về "nền tảng".
 
+### Video ngắn: Máy Turing và hải ly bận rộn
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/turing-machine-busy-beaver_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 12 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: máy Turing gồm băng, đầu đọc và bảng quy tắc; máy cộng một biến $$1011$$ thành $$1100$$; hải ly bận rộn 2 trạng thái chạy 6 bước để lại 4 số một, 3 trạng thái để lại 6 số một; số bước tối đa $$S(n)=1, 6, 21, 107, 47\,176\,870, \dots$$ tăng nhanh hơn mọi hàm tính được; luận đề Church–Turing. Câu đố: băng $$111$$.
+
 ---
 
 ## 5. Cách học chương này
