@@ -86,6 +86,14 @@ Hãy tưởng tượng $$n=1$$ và $$S(x) = x^2$$. Khi $$\hbar$$ rất nhỏ, �
 
 Trong tích phân đường, điều tương tự xảy ra khi thay biến $$x$$ bằng cả một đường đi $$q(\cdot)$$: điểm tới hạn $$\delta S[q] = 0$$ chính là phương trình Euler–Lagrange của cơ học cổ điển! Khi $$\hbar \to 0$$, mọi đường đi ngoằn ngoèo đều tự triệt tiêu vì lệch pha, chỉ để lại một dải hẹp quanh quỹ đạo cổ điển.
 
+### Video ngắn: Tổng trên mọi đường đi
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/path-sum-heat-kernel_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 8 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: đường đi ngẫu nhiên $$\pm1$$ và hệ số nhị thức $$\binom{n}{(n+k)/2}$$; giới hạn là nhân nhiệt $$e^{-x^2/4t}/\sqrt{4\pi t}$$; chuyển động Brown liên tục nhưng không khả vi; cộng các pha $$e^{iS/\hbar}$$ và nguyên lý pha dừng; thể tích cầu đơn vị theo số chiều tiến về 0; công thức Feynman–Kac kiểm tra bằng 1500 đường đi. Câu đố: số đường 10 bước từ 0 về 0.
+
 ---
 
 ## 3. Độ đo gặp vấn đề ở đâu?

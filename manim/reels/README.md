@@ -270,4 +270,5 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | particle_box_spectrum.py | ParticleBoxSpectrum | particle-box-spectrum_vi.mp4 (3:12) | Reel particle-box-spectrum (06_18, 3:12, silent vi): sóng dừng sin(nπx), trị riêng n²π², ma trận sai phân, chồng chập, tấm thảm lượng tử, hồi sinh tại t = 2π |
 | winding_instanton.py | WindingInstanton | winding-number-instanton_vi.mp4 (3:14) | Reel winding-number-instanton (06_21, 3:14, silent vi): số quấn, xoáy, kink, instanton chui hầm, số Chern, dòng phổ và định lý chỉ số |
 | modular_s_duality.py | ModularSDuality | modular-sl2z-s-duality_vi.mp4 (3:29) | Reel modular-sl2z-s-duality (06_15, 3:29, silent vi): lưới và τ, S/T sinh SL(2, Z), đưa về miền cơ bản, lát nửa mặt phẳng, đối ngẫu S điện ↔ từ, Langlands B₂ ↔ C₂ |
+| path_sum_heat.py | PathSumHeat | path-sum-heat-kernel_vi.mp4 (3:08) | Reel path-sum-heat-kernel (06_20, 3:08, silent vi): bước ngẫu nhiên, nhị thức, nhân nhiệt, Brown, pha dừng, Feynman–Kac |
 | euler_product_sieve.py | EulerProductSieve | euler-product-sieve_vi.mp4 (4:26) | 01_02 Riemann Hypothesis |

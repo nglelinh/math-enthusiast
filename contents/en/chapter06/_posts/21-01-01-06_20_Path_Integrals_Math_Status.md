@@ -84,6 +84,14 @@ $$
 
 are classical analysis. Stationary phase says leading asymptotics as $$\hbar\to 0$$ come from critical points of $$S$$—the “classical paths.” Path integrals try to run the same story when $$x$$ is replaced by a path $$q(\cdot)$$ and $$n\to\infty$$.
 
+### Short video: Summing over all paths
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/path-sum-heat-kernel_vi.mp4"></video>
+</div>
+
+About 3 min 8 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers random $$\pm1$$ walks and the binomial count $$\binom{n}{(n+k)/2}$$; the limit is the heat kernel $$e^{-x^2/4t}/\sqrt{4\pi t}$$; Brownian paths are continuous but nowhere differentiable; summing phases $$e^{iS/\hbar}$$ and stationary phase; the volume of the unit ball goes to 0 with the dimension; the Feynman–Kac formula checked with 1500 paths. Puzzle: the number of 10-step paths from 0 back to 0.
+
 ---
 
 ## 3. What goes wrong measure-theoretically?
