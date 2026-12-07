@@ -92,6 +92,14 @@ $$
 
 với một số mũ cải thiện $$\beta > 0$$ nào đó. Ở mức bài học, chỉ cần nắm ý chính cùng các giả thiết hình học; các ước lượng kỹ thuật nằm trong bài báo.
 
+### Video ngắn: Bất định fractal trên tập Cantor
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/fractal-uncertainty-cantor_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 41 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: dựng tập Cantor và tính xốp; nguyên lý bất định cổ điển $$\Delta x\,\Delta\xi\ge$$ hằng số; ví dụ $$N=9$$ với $$X=\{0,2,6,8\}$$: chỉ khoảng $$62\%$$ năng lượng của $$\hat v$$ còn trên $$X$$; chuẩn $$\lVert 1_X\mathcal F_N 1_X\rVert$$ với $$N=3^n$$ giảm như $$N^{-\beta}$$ (Bourgain–Dyatlov); bàn bi-a ba đĩa và tập bị giam fractal; sóng không trốn khỏi miền mở (Dyatlov–Jin); đường thẳng và định lý Cohen. Câu đố: $$\lvert\hat v(0)\rvert^2$$ khi $$N=27$$.
+
 ---
 
 ## 2. Vì sao nhà vật lý quan tâm: bụi bị giam giữ

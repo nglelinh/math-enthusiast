@@ -90,6 +90,14 @@ $$
 
 for some improvement exponent $$\beta > 0$$. Literacy is the slogan plus the geometric hypothesis; the estimates live in the paper.
 
+### Short video: Fractal uncertainty on the Cantor set
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/fractal-uncertainty-cantor_vi.mp4"></video>
+</div>
+
+About 3 min 41 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers building the Cantor set and porosity; the classical uncertainty principle $$\Delta x\,\Delta\xi\ge$$ const; the $$N=9$$ example with $$X=\{0,2,6,8\}$$: only about $$62\%$$ of the energy of $$\hat v$$ stays on $$X$$; the norm $$\lVert 1_X\mathcal F_N 1_X\rVert$$ for $$N=3^n$$ decays like $$N^{-\beta}$$ (Bourgain–Dyatlov); the three-disk billiard and its fractal trapped set; waves cannot hide from open sets (Dyatlov–Jin); lines and Cohen's theorem. Puzzle: $$\lvert\hat v(0)\rvert^2$$ for $$N=27$$.
+
 ---
 
 ## 2. Why physicists wanted this: trapped dust
