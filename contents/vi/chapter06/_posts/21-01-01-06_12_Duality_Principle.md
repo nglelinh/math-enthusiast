@@ -3,7 +3,6 @@ layout: post
 title: "Đối ngẫu như một nguyên lý (Toán & Vật lý)"
 chapter: '06'
 order: 12
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

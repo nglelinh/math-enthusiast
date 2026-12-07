@@ -3,7 +3,6 @@ layout: post
 title: "Chủ đề Hiện đại: Thuật toán, Hệ thống và Biên Toán–CS"
 chapter: '09'
 order: 14
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter09

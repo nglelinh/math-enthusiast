@@ -3,7 +3,6 @@ layout: post
 title: "Pontryagin Duality & Fourier Analysis (Bridge)"
 chapter: '06'
 order: 16
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

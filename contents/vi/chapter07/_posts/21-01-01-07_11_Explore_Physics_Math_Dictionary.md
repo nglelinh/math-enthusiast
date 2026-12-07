@@ -3,7 +3,6 @@ layout: post
 title: "Studio: Từ điển Vật lý ↔ Toán"
 chapter: '07'
 order: 11
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter07

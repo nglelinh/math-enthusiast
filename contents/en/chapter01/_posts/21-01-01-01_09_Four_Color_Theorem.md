@@ -3,7 +3,6 @@ layout: post
 title: "The Four Color Theorem"
 chapter: '01'
 order: 9
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter01

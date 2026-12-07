@@ -3,7 +3,6 @@ layout: post
 title: "Gödel’s Incompleteness Theorems"
 chapter: '05'
 order: 4
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter05

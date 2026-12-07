@@ -3,7 +3,6 @@ layout: post
 title: "Path Integrals: Idea, Power, and Mathematical Status"
 chapter: '06'
 order: 20
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

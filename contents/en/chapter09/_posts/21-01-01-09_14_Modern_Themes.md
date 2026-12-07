@@ -3,7 +3,6 @@ layout: post
 title: "Modern Themes: Algorithms, Systems, and the Math–CS Border"
 chapter: '09'
 order: 14
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter09

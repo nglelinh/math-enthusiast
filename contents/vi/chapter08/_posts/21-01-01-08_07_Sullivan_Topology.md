@@ -3,7 +3,6 @@ layout: post
 title: "Dennis Sullivan: Tôpô, Động lực và Hình học (Abel 2022)"
 chapter: '08'
 order: 7
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter08

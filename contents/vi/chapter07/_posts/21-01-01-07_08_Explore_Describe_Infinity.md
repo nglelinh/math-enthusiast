@@ -3,7 +3,6 @@ layout: post
 title: "Toán học có mô tả được vô hạn không?"
 chapter: '07'
 order: 8
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter07

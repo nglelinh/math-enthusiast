@@ -3,7 +3,6 @@ layout: post
 title: "The Kakeya Conjecture"
 chapter: '01'
 order: 8
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter01

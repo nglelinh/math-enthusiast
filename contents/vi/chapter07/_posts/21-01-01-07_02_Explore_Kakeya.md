@@ -3,7 +3,6 @@ layout: post
 title: "Tập Kakeya nhỏ nhất có thể là gì?"
 chapter: '07'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter07

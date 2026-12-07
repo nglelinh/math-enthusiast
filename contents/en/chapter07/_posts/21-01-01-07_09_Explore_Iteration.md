@@ -3,7 +3,6 @@ layout: post
 title: "Exploration Studio: Iteration and the Collatz Map"
 chapter: '07'
 order: 9
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter07

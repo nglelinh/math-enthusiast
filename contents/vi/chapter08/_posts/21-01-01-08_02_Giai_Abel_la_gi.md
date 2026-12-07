@@ -3,7 +3,6 @@ layout: post
 title: "Giải Abel là gì?"
 chapter: '08'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter08

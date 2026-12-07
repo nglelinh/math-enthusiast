@@ -3,7 +3,6 @@ layout: post
 title: "Valiant và Lý thuyết Học Tính toán (Turing 2010)"
 chapter: '09'
 order: 9
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter09

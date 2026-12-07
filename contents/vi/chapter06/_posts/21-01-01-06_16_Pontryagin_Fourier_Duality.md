@@ -3,7 +3,6 @@ layout: post
 title: "Đối ngẫu Pontryagin & Fourier (Cầu nối)"
 chapter: '06'
 order: 16
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

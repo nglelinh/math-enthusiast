@@ -3,7 +3,6 @@ layout: post
 title: "Nhóm renormalization: Tỉ lệ như một ý tưởng toán"
 chapter: '06'
 order: 22
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

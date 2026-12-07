@@ -3,7 +3,6 @@ layout: post
 title: "Lý thuyết Đồ thị → Mạng"
 chapter: '03'
 order: 6
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter03

@@ -3,7 +3,6 @@ layout: post
 title: "Bengio, Hinton, LeCun: Nền tảng Deep Learning (Turing 2018)"
 chapter: '09'
 order: 12
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter09

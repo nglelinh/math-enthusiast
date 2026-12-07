@@ -3,7 +3,6 @@ layout: post
 title: "The Yang–Mills Existence and Mass Gap Problem"
 chapter: '01'
 order: 10
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter01

@@ -3,7 +3,6 @@ layout: post
 title: "Ứng dụng hiện đại: Ý tưởng chứng minh trong tính toán"
 chapter: '05'
 order: 10
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter05

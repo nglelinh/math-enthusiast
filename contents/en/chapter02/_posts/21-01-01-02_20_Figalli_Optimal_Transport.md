@@ -3,7 +3,6 @@ layout: post
 title: "Figalli’s Optimal Transport and Regularity (Fields Medal 2018)"
 chapter: '02'
 order: 20
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

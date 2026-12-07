@@ -3,7 +3,6 @@ layout: post
 title: "Sáu Điều Cốt Yếu Của Toán Học (theo Terence Tao)"
 chapter: '04'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter04

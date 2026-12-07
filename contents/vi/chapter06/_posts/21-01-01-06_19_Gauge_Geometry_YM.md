@@ -3,7 +3,6 @@ layout: post
 title: "Lý thuyết gauge như hình học"
 chapter: '06'
 order: 19
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

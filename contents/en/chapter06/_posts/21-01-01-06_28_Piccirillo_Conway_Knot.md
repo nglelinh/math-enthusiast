@@ -3,7 +3,6 @@ layout: post
 title: "Piccirillo and the Conway Knot: When ‘Homework’ Was Annals Material"
 chapter: '06'
 order: 28
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

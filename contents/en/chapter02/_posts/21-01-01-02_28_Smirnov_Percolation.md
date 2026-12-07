@@ -3,7 +3,6 @@ layout: post
 title: "Smirnov’s Percolation and the Planar Ising Model (Fields Medal 2010)"
 chapter: '02'
 order: 28
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

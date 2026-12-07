@@ -3,7 +3,6 @@ layout: post
 title: "Vận chuyển Tối ưu"
 chapter: '06'
 order: 9
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

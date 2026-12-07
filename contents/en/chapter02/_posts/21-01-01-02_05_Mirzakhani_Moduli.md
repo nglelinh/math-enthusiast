@@ -3,7 +3,6 @@ layout: post
 title: "Mirzakhani and Moduli Spaces (Fields Medal 2014)"
 chapter: '02'
 order: 5
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

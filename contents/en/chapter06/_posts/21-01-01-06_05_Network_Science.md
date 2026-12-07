@@ -3,7 +3,6 @@ layout: post
 title: "Network Science"
 chapter: '06'
 order: 5
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

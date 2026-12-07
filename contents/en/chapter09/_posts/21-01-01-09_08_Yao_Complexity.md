@@ -3,7 +3,6 @@ layout: post
 title: "Yao: Minimax, Communication Complexity, and Foundations (Turing 2000)"
 chapter: '09'
 order: 8
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter09

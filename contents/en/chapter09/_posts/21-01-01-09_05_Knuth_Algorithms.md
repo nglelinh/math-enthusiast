@@ -3,7 +3,6 @@ layout: post
 title: "Knuth and the Analysis of Algorithms (Turing 1974)"
 chapter: '09'
 order: 5
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter09

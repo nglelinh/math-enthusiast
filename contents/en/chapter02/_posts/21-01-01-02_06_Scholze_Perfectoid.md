@@ -3,7 +3,6 @@ layout: post
 title: "Scholze’s Perfectoid Spaces (Fields Medal 2018)"
 chapter: '02'
 order: 7
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

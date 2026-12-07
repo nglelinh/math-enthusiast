@@ -3,7 +3,6 @@ layout: post
 title: "Michel Talagrand: Concentration, Xác suất, Spin Glass (Abel 2024)"
 chapter: '08'
 order: 9
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter08

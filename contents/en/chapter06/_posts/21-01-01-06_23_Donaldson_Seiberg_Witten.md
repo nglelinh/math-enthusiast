@@ -3,7 +3,6 @@ layout: post
 title: "When Physics Rewrote Topology: Donaldson to Seiberg–Witten"
 chapter: '06'
 order: 23
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

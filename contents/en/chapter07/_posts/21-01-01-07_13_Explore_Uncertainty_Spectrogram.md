@@ -3,7 +3,6 @@ layout: post
 title: "Studio: Spectrograms, Gaussians, and Uncertainty"
 chapter: '07'
 order: 13
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter07

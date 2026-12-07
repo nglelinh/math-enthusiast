@@ -3,7 +3,6 @@ layout: post
 title: "Jacob Tsimerman: O-Minimality và Hình học Số học (Huy chương Fields 2026)"
 chapter: '02'
 order: 13
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

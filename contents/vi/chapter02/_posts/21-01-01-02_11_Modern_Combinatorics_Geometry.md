@@ -3,7 +3,6 @@ layout: post
 title: "June Huh và Tổ hợp–Hình học Hiện đại (Huy chương Fields 2022)"
 chapter: '02'
 order: 15
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

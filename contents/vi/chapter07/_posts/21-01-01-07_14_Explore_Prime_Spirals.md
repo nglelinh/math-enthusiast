@@ -3,7 +3,6 @@ layout: post
 title: "Studio: Xoắn ốc số nguyên tố trong toạ độ cực"
 chapter: '07'
 order: 14
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter07

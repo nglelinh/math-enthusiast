@@ -3,7 +3,6 @@ layout: post
 title: "Mathematical Physics"
 chapter: '06'
 order: 11
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

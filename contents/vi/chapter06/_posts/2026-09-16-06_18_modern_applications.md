@@ -3,7 +3,6 @@ layout: post
 title: "Ứng dụng hiện đại: Toán biên giới ngoài đời, 2022–2026"
 chapter: '06'
 order: 18
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

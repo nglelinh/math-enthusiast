@@ -3,7 +3,6 @@ layout: post
 title: "Graph Theory → Networks"
 chapter: '03'
 order: 6
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter03

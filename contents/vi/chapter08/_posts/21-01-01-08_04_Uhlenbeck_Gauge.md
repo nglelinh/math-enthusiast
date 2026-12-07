@@ -3,7 +3,6 @@ layout: post
 title: "Karen Uhlenbeck: Phân tích Hình học và Gauge Theory (Abel 2019)"
 chapter: '08'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter08

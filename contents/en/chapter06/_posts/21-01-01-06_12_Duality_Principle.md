@@ -3,7 +3,6 @@ layout: post
 title: "Duality as a Principle (Math & Physics)"
 chapter: '06'
 order: 12
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

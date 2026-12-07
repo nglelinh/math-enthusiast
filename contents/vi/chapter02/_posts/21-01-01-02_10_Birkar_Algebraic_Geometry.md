@@ -3,7 +3,6 @@ layout: post
 title: "Công trình của Birkar trong Hình học Đại số (Huy chương Fields 2018)"
 chapter: '02'
 order: 6
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

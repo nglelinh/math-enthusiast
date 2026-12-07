@@ -3,7 +3,6 @@ layout: post
 title: "Nguyên lý bất định: Fourier, Heisenberg và thông tin"
 chapter: '06'
 order: 29
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

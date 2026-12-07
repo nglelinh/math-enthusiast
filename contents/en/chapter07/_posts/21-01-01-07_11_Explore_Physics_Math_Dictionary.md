@@ -3,7 +3,6 @@ layout: post
 title: "Studio: Physics ↔ Math Dictionary"
 chapter: '07'
 order: 11
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter07

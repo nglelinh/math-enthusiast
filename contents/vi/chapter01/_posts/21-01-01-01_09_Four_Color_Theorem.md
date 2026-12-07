@@ -3,7 +3,6 @@ layout: post
 title: "Định lý Bốn Màu"
 chapter: '01'
 order: 9
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter01

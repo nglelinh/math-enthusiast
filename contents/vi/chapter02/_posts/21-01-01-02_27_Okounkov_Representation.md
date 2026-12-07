@@ -3,7 +3,6 @@ layout: post
 title: "Những cây cầu của Okounkov: xác suất, biểu diễn, và hình học (Huy chương Fields 2006)"
 chapter: '02'
 order: 27
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

@@ -3,7 +3,6 @@ layout: post
 title: "Public-Key Cryptography: Diffie, Hellman, and RSA (Turing 2015 / 2002)"
 chapter: '09'
 order: 6
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter09

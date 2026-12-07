@@ -3,7 +3,6 @@ layout: post
 title: "Luis Caffarelli: Free Boundaries and Nonlinear PDE (Abel 2023)"
 chapter: '08'
 order: 8
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter08

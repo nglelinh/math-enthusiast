@@ -3,7 +3,6 @@ layout: post
 title: "Studio: Prime Spirals in Polar Coordinates"
 chapter: '07'
 order: 14
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter07

@@ -3,7 +3,6 @@ layout: post
 title: "Euclid and Cantor: Two Ideas of Proof"
 chapter: '05'
 order: 2
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter05

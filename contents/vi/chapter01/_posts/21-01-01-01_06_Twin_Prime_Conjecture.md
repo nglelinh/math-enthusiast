@@ -3,7 +3,6 @@ layout: post
 title: "Giả thuyết Số nguyên tố sinh đôi"
 chapter: '01'
 order: 6
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter01

@@ -3,7 +3,6 @@ layout: post
 title: "Deligne’s Proof of the Weil Conjectures (Fields Medal 1978)"
 chapter: '02'
 order: 18
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

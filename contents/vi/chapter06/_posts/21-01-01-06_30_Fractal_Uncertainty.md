@@ -3,7 +3,6 @@ layout: post
 title: "Nguyên lý bất định fractal"
 chapter: '06'
 order: 30
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

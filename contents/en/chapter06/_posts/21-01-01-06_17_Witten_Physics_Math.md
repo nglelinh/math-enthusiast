@@ -3,7 +3,6 @@ layout: post
 title: "Edward Witten: Physics into Modern Geometry"
 chapter: '06'
 order: 17
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

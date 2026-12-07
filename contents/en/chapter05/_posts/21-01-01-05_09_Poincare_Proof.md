@@ -3,7 +3,6 @@ layout: post
 title: "The Poincaré Conjecture (Proof Ideas)"
 chapter: '05'
 order: 9
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter05

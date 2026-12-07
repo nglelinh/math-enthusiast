@@ -3,7 +3,6 @@ layout: post
 title: "Xác suất → Khoa học dữ liệu"
 chapter: '03'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter03

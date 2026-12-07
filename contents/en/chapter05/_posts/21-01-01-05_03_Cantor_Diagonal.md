@@ -3,7 +3,6 @@ layout: post
 title: "Cantor’s Diagonal Argument"
 chapter: '05'
 order: 3
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter05

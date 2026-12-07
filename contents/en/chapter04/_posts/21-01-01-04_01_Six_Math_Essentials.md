@@ -3,7 +3,6 @@ layout: post
 title: "Six Math Essentials (after Terence Tao)"
 chapter: '04'
 order: 2
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter04

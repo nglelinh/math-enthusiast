@@ -3,7 +3,6 @@ layout: post
 title: "Atiyah & Singer: The Index Theorem (Abel 2004)"
 chapter: '08'
 order: 11
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter08

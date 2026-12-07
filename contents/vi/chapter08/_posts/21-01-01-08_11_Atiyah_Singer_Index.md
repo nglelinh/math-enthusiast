@@ -3,7 +3,6 @@ layout: post
 title: "Atiyah & Singer: Định lý chỉ số (Abel 2004)"
 chapter: '08'
 order: 11
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter08

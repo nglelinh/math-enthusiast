@@ -3,7 +3,6 @@ layout: post
 title: "Wigderson: Ngẫu nhiên, Chứng minh và Độ phức tạp (Turing 2023)"
 chapter: '09'
 order: 13
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter09

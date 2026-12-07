@@ -3,7 +3,6 @@ layout: post
 title: "Hopcroft, Tarjan, and Algorithmic Graph Theory (Turing 1986)"
 chapter: '09'
 order: 10
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter09

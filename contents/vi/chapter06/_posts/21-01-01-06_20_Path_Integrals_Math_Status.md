@@ -3,7 +3,6 @@ layout: post
 title: "Tích phân đường: Ý tưởng, sức mạnh và địa vị toán học"
 chapter: '06'
 order: 20
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

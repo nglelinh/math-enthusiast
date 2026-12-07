@@ -3,7 +3,6 @@ layout: post
 title: "Giả thuyết Riemann: từ tích Euler đến chứng minh bằng Lean (11/2026)"
 chapter: '01'
 order: 11
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter01

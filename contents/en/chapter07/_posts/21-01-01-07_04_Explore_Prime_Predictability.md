@@ -3,7 +3,6 @@ layout: post
 title: "How predictable are prime numbers?"
 chapter: '07'
 order: 4
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter07

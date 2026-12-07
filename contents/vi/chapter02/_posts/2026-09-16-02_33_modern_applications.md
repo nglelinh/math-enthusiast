@@ -3,7 +3,6 @@ layout: post
 title: "Ứng dụng hiện đại: Ý tưởng Fields trong khoa học máy tính"
 chapter: '02'
 order: 33
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

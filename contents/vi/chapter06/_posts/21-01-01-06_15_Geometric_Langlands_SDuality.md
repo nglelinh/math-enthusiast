@@ -3,7 +3,6 @@ layout: post
 title: "Geometric Langlands & S-Duality (Deep Dive)"
 chapter: '06'
 order: 15
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

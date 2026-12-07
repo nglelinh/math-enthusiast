@@ -3,7 +3,6 @@ layout: post
 title: "McMullen’s Holomorphic Dynamics and Teichmüller Geometry (Fields Medal 1998)"
 chapter: '02'
 order: 25
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

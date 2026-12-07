@@ -3,7 +3,6 @@ layout: post
 title: "Zelmanov and the Restricted Burnside Problem (Fields Medal 1994)"
 chapter: '02'
 order: 31
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

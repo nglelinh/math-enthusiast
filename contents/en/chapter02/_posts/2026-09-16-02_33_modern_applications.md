@@ -3,7 +3,6 @@ layout: post
 title: "Modern Applications: Fields Ideas in Computer Science"
 chapter: '02'
 order: 33
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

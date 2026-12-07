@@ -3,7 +3,6 @@ layout: post
 title: "Giả thuyết Kakeya"
 chapter: '01'
 order: 8
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter01

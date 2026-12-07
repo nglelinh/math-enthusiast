@@ -3,7 +3,6 @@ layout: post
 title: "Landau damping phi tuyến và phương trình Boltzmann của Villani (Huy chương Fields 2010)"
 chapter: '02'
 order: 29
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

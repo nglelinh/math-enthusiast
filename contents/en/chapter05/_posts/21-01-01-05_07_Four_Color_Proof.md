@@ -3,7 +3,6 @@ layout: post
 title: "The Four Color Theorem (Proof Ideas)"
 chapter: '05'
 order: 7
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter05

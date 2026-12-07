@@ -3,7 +3,6 @@ layout: post
 title: "Ngô Bảo Châu và Bổ đề Cơ bản (Huy chương Fields 2010)"
 chapter: '02'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

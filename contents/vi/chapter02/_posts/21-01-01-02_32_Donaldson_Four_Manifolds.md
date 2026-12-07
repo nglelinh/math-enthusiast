@@ -3,7 +3,6 @@ layout: post
 title: "Đa tạp bốn chiều và cấu trúc trơn ngoại lai của Donaldson (Huy chương Fields 1986)"
 chapter: '02'
 order: 32
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

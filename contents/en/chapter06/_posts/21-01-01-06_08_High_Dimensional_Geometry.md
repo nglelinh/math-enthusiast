@@ -3,7 +3,6 @@ layout: post
 title: "High-Dimensional Geometry"
 chapter: '06'
 order: 8
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

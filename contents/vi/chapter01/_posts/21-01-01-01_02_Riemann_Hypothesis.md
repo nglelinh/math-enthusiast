@@ -3,7 +3,6 @@ layout: post
 title: "Giả thuyết Riemann"
 chapter: '01'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter01

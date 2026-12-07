@@ -3,7 +3,6 @@ layout: post
 title: "Động lực chỉnh hình và hình học Teichmüller của McMullen (Huy chương Fields 1998)"
 chapter: '02'
 order: 25
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

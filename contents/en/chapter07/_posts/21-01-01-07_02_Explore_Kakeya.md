@@ -3,7 +3,6 @@ layout: post
 title: "What is the smallest possible Kakeya set?"
 chapter: '07'
 order: 2
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter07

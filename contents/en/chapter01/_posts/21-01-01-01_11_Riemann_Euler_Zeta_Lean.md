@@ -3,7 +3,6 @@ layout: post
 title: "The Riemann Hypothesis: from Euler's product to a Lean proof (Nov 2026)"
 chapter: '01'
 order: 11
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter01

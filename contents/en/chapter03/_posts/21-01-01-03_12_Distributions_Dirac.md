@@ -3,7 +3,6 @@ layout: post
 title: "Distributions: Making Dirac Honest"
 chapter: '03'
 order: 12
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter03

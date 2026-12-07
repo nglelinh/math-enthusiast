@@ -3,7 +3,6 @@ layout: post
 title: "Lập luận Đường chéo Cantor"
 chapter: '05'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter05

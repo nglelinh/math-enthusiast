@@ -3,7 +3,6 @@ layout: post
 title: "Công trình của Maynard về Số nguyên tố (Huy chương Fields 2022)"
 chapter: '02'
 order: 9
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

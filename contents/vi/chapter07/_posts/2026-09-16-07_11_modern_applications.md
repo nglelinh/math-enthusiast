@@ -3,7 +3,6 @@ layout: post
 title: "Ứng dụng hiện đại: Máy tính trong studio"
 chapter: '07'
 order: 11
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter07

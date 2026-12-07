@@ -3,7 +3,6 @@ layout: post
 title: "Operator Algebras from Quantum Theory"
 chapter: '06'
 order: 24
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

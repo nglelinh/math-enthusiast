@@ -3,7 +3,6 @@ layout: post
 title: "Wigderson: Randomness, Proofs, and Complexity (Turing 2023)"
 chapter: '09'
 order: 13
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter09

@@ -3,7 +3,6 @@ layout: post
 title: "Turing, Tính được và Bất khả quyết định"
 chapter: '09'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter09

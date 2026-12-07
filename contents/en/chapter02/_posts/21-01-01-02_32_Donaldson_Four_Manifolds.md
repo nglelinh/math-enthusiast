@@ -3,7 +3,6 @@ layout: post
 title: "Donaldson’s Four-Manifolds and Exotic Smooth Structures (Fields Medal 1986)"
 chapter: '02'
 order: 32
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

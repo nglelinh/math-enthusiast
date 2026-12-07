@@ -3,7 +3,6 @@ layout: post
 title: "Chứng minh các giả thuyết Weil của Deligne (Huy chương Fields 1978)"
 chapter: '02'
 order: 18
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

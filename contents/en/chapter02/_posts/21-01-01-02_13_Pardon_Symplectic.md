@@ -3,7 +3,6 @@ layout: post
 title: "John Pardon: Symplectic Geometry and Topology (Fields Medal 2026)"
 chapter: '02'
 order: 12
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

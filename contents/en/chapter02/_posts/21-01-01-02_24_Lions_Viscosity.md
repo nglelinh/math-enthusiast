@@ -3,7 +3,6 @@ layout: post
 title: "Lions’s Viscosity Solutions and Nonlinear PDE (Fields Medal 1994)"
 chapter: '02'
 order: 24
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

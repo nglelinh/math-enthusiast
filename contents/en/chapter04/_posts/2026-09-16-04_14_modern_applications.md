@@ -3,7 +3,6 @@ layout: post
 title: "Modern Applications: Beauty That Ships"
 chapter: '04'
 order: 14
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter04

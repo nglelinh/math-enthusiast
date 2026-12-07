@@ -3,7 +3,6 @@ layout: post
 title: "Sinh học Toán học"
 chapter: '06'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

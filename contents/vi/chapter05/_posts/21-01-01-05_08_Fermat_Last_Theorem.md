@@ -3,7 +3,6 @@ layout: post
 title: "Định lý Cuối cùng của Fermat"
 chapter: '05'
 order: 8
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter05

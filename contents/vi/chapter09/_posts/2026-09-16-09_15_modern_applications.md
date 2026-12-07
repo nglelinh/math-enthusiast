@@ -3,7 +3,6 @@ layout: post
 title: "Ứng dụng hiện đại: Chủ đề Turing, 2022–2026"
 chapter: '09'
 order: 15
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter09

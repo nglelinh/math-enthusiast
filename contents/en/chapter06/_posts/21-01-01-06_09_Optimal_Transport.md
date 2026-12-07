@@ -3,7 +3,6 @@ layout: post
 title: "Optimal Transport"
 chapter: '06'
 order: 9
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

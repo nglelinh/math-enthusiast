@@ -3,7 +3,6 @@ layout: post
 title: "Hình học Cao chiều"
 chapter: '06'
 order: 8
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

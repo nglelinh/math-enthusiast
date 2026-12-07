@@ -3,7 +3,6 @@ layout: post
 title: "Giả thuyết Birch và Swinnerton-Dyer"
 chapter: '01'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter01

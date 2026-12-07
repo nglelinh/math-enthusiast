@@ -3,7 +3,6 @@ layout: post
 title: "Lovász & Wigderson: Toán rời rạc và TCS (Abel 2021)"
 chapter: '08'
 order: 6
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter08

@@ -3,7 +3,6 @@ layout: post
 title: "Giả thuyết Collatz"
 chapter: '01'
 order: 7
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter01

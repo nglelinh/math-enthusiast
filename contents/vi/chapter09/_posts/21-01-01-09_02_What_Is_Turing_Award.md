@@ -3,7 +3,6 @@ layout: post
 title: "Giải Turing là gì?"
 chapter: '09'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter09

@@ -3,7 +3,6 @@ layout: post
 title: "How many colors are really needed to color a map?"
 chapter: '07'
 order: 7
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter07

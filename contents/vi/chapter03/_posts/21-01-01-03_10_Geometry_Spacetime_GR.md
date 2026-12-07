@@ -3,7 +3,6 @@ layout: post
 title: "Từ hình học không–thời gian đến hấp dẫn"
 chapter: '03'
 order: 10
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter03

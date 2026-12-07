@@ -3,7 +3,6 @@ layout: post
 title: "Modern Applications: Great Problems Meet Computer Science"
 chapter: '01'
 order: 10
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter01

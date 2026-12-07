@@ -3,7 +3,6 @@ layout: post
 title: "Spinors, Clifford Algebras, and the Dirac Equation"
 chapter: '06'
 order: 26
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

@@ -29,9 +29,6 @@ t:
     chapters: "Các phần"
     language: "Ngôn ngữ"
     switch_language: "Chuyển sang tiếng Anh"
-# About/contact
-author:
-  name:              Nguyen Le Linh
 
 # Gems
 plugins:
@@ -60,6 +57,11 @@ exclude:
   - tests
   - MEZON_LOGIN.md
   - "2026"
+  - README.md
+  - AGENTS.md
+  - SETUP.md
+  - CONTRIBUTING.md
+  - DEPLOYMENT.md
 
 # Login with Mezon (Cloudflare Pages Functions in functions/; see MEZON_LOGIN.md).
 # _config.cloudflare.yml turns it on for the Cloudflare build.

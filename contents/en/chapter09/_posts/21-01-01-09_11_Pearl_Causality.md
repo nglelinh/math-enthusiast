@@ -3,7 +3,6 @@ layout: post
 title: "Pearl and the Mathematics of Causality (Turing 2011)"
 chapter: '09'
 order: 11
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter09

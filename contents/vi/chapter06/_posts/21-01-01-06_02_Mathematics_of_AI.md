@@ -3,7 +3,6 @@ layout: post
 title: "Toán học của AI"
 chapter: '06'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

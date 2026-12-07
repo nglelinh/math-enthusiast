@@ -3,7 +3,6 @@ layout: post
 title: "Lý thuyết Số → Mật mã học"
 chapter: '03'
 order: 5
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter03

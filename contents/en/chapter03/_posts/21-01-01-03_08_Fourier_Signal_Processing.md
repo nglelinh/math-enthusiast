@@ -3,7 +3,6 @@ layout: post
 title: "Fourier Analysis → Signal Processing"
 chapter: '03'
 order: 8
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter03

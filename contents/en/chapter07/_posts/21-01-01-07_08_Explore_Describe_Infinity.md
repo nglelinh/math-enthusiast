@@ -3,7 +3,6 @@ layout: post
 title: "Can mathematics describe infinity?"
 chapter: '07'
 order: 8
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter07

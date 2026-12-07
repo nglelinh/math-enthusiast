@@ -3,7 +3,6 @@ layout: post
 title: "Lý thuyết Độ phức tạp"
 chapter: '06'
 order: 7
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

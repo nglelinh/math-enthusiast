@@ -3,7 +3,6 @@ layout: post
 title: "Lượng tử hóa, đường cong và nút của Kontsevich (Huy chương Fields 1998)"
 chapter: '02'
 order: 22
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

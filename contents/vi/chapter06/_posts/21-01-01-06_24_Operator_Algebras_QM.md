@@ -3,7 +3,6 @@ layout: post
 title: "Đại số toán tử từ lý thuyết lượng tử"
 chapter: '06'
 order: 24
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

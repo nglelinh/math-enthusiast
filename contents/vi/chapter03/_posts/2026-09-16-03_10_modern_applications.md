@@ -3,7 +3,6 @@ layout: post
 title: "Ứng dụng hiện đại: Cập nhật 2022–2026"
 chapter: '03'
 order: 10
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter03

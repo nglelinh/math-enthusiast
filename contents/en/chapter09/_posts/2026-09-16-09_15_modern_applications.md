@@ -3,7 +3,6 @@ layout: post
 title: "Modern Applications: Turing Themes, 2022–2026"
 chapter: '09'
 order: 15
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter09

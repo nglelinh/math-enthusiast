@@ -3,7 +3,6 @@ layout: post
 title: "Hình học không giao hoán trong một giờ seminar"
 chapter: '06'
 order: 25
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

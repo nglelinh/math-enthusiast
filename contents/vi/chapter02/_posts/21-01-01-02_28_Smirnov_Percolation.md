@@ -3,7 +3,6 @@ layout: post
 title: "Percolation và mô hình Ising phẳng của Smirnov (Huy chương Fields 2010)"
 chapter: '02'
 order: 28
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

@@ -3,7 +3,6 @@ layout: post
 title: "Renormalization Group: Scale as a Mathematical Idea"
 chapter: '06'
 order: 22
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

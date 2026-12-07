@@ -3,7 +3,6 @@ layout: post
 title: "Gauge Theory as Geometry"
 chapter: '06'
 order: 19
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

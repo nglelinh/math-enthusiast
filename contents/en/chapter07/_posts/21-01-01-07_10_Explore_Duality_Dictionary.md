@@ -3,7 +3,6 @@ layout: post
 title: "Studio: Draw a Duality Dictionary"
 chapter: '07'
 order: 10
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter07

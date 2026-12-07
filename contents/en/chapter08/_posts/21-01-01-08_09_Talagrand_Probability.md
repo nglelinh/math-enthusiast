@@ -3,7 +3,6 @@ layout: post
 title: "Michel Talagrand: Concentration, Probability, Spin Glasses (Abel 2024)"
 chapter: '08'
 order: 9
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter08

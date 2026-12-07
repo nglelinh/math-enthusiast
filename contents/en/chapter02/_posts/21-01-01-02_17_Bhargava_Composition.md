@@ -3,7 +3,6 @@ layout: post
 title: "Bhargava’s Composition Laws and Average Ranks (Fields Medal 2014)"
 chapter: '02'
 order: 17
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

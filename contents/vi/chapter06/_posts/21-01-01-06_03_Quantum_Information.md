@@ -3,7 +3,6 @@ layout: post
 title: "Thông tin Lượng tử"
 chapter: '06'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

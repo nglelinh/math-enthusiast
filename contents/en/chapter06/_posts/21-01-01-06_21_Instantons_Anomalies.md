@@ -3,7 +3,6 @@ layout: post
 title: "Instantons, Topology, and Anomalies"
 chapter: '06'
 order: 21
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

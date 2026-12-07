@@ -3,7 +3,6 @@ layout: post
 title: "The Twin Prime Conjecture"
 chapter: '01'
 order: 6
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter01

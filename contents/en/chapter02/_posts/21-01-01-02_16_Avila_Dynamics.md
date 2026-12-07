@@ -3,7 +3,6 @@ layout: post
 title: "Avila’s Renormalization in Dynamical Systems (Fields Medal 2014)"
 chapter: '02'
 order: 16
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

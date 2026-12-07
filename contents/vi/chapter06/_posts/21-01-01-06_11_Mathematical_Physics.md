@@ -3,7 +3,6 @@ layout: post
 title: "Vật lý Toán học"
 chapter: '06'
 order: 11
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

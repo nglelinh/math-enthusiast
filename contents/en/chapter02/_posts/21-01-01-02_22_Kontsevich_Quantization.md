@@ -3,7 +3,6 @@ layout: post
 title: "Kontsevich’s Quantization, Curves, and Knots (Fields Medal 1998)"
 chapter: '02'
 order: 22
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

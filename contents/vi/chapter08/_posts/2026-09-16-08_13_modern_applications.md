@@ -3,7 +3,6 @@ layout: post
 title: "Ứng dụng hiện đại: Ý tưởng trọn đời trong hệ thống hiện nay"
 chapter: '08'
 order: 13
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter08

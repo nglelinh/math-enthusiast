@@ -3,7 +3,6 @@ layout: post
 title: "Studio: Spectrograms, Gaussian và bất định"
 chapter: '07'
 order: 13
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter07

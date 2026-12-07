@@ -3,7 +3,6 @@ layout: post
 title: "Turing, Computability, and Undecidability"
 chapter: '09'
 order: 3
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter09

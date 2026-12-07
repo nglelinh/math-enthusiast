@@ -3,7 +3,6 @@ layout: post
 title: "Không gian Perfectoid của Scholze (Huy chương Fields 2018)"
 chapter: '02'
 order: 7
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

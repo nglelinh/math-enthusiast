@@ -3,7 +3,6 @@ layout: post
 title: "Lovász & Wigderson: Discrete Math and Theoretical CS (Abel 2021)"
 chapter: '08'
 order: 6
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter08

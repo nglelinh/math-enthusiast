@@ -3,7 +3,6 @@ layout: post
 title: "Goldwasser, Micali, and Foundations of Modern Cryptography (Turing 2012)"
 chapter: '09'
 order: 7
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter09

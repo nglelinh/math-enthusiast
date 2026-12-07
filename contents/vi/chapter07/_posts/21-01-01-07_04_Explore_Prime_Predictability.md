@@ -3,7 +3,6 @@ layout: post
 title: "Số nguyên tố có dự đoán được không?"
 chapter: '07'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter07

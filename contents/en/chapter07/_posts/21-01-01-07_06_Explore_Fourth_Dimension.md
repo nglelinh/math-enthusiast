@@ -3,7 +3,6 @@ layout: post
 title: "What does a fourth dimension look like?"
 chapter: '07'
 order: 6
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter07

@@ -3,7 +3,6 @@ layout: post
 title: "Spinor, đại số Clifford và phương trình Dirac"
 chapter: '06'
 order: 26
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

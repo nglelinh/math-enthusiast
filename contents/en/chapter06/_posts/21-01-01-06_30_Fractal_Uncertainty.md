@@ -3,7 +3,6 @@ layout: post
 title: "The Fractal Uncertainty Principle"
 chapter: '06'
 order: 30
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

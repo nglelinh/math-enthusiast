@@ -3,7 +3,6 @@ layout: post
 title: "Andrew Wiles: Modularity và Định lý Cuối Fermat (Abel 2016)"
 chapter: '08'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter08

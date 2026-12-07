@@ -3,7 +3,6 @@ layout: post
 title: "Perelman and the Poincaré Conjecture (Fields Medal 2006)"
 chapter: '02'
 order: 2
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

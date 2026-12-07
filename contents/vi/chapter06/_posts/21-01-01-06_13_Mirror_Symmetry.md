@@ -3,7 +3,6 @@ layout: post
 title: "Mirror Symmetry (Deep Dive)"
 chapter: '06'
 order: 13
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

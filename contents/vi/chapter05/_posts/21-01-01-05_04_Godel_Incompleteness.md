@@ -3,7 +3,6 @@ layout: post
 title: "Định lý Bất toàn Gödel"
 chapter: '05'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter05

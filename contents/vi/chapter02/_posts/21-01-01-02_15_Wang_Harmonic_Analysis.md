@@ -3,7 +3,6 @@ layout: post
 title: "Hong Wang: Giải tích Điều hòa và Lý thuyết Độ đo Hình học (Huy chương Fields 2026)"
 chapter: '02'
 order: 14
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

@@ -3,7 +3,6 @@ layout: post
 title: "Edward Witten: Vật lý đi vào hình học hiện đại"
 chapter: '06'
 order: 17
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

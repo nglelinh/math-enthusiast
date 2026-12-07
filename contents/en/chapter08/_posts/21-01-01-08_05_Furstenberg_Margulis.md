@@ -3,7 +3,6 @@ layout: post
 title: "Furstenberg & Margulis: Dynamics, Ergodic Theory, Rigidity (Abel 2020)"
 chapter: '08'
 order: 5
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter08

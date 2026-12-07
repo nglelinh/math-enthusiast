@@ -3,7 +3,6 @@ layout: post
 title: "Mật mã (Tiên phong)"
 chapter: '06'
 order: 6
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

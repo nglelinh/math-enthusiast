@@ -3,7 +3,6 @@ layout: post
 title: "Vận chuyển tối ưu và tính chính quy của Figalli (Huy chương Fields 2018)"
 chapter: '02'
 order: 20
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

@@ -3,7 +3,6 @@ layout: post
 title: "Phương trình Vi phân → Ứng dụng"
 chapter: '03'
 order: 9
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter03

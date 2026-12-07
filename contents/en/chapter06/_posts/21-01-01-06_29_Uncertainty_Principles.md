@@ -3,7 +3,6 @@ layout: post
 title: "Uncertainty Principles: Fourier, Heisenberg, and Information"
 chapter: '06'
 order: 29
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

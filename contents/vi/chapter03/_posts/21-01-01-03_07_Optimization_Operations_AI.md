@@ -3,7 +3,6 @@ layout: post
 title: "Tối ưu → Vận hành & AI"
 chapter: '03'
 order: 7
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter03

@@ -3,7 +3,6 @@ layout: post
 title: "Ngẫu nhiên có tạo ra trật tự không?"
 chapter: '07'
 order: 5
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter07

@@ -3,7 +3,6 @@ layout: post
 title: "Modern Applications: Frontier Math in the Wild, 2022–2026"
 chapter: '06'
 order: 18
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

@@ -3,7 +3,6 @@ layout: post
 title: "Fermat’s Last Theorem"
 chapter: '05'
 order: 8
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter05

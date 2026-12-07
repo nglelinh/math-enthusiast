@@ -78,7 +78,6 @@ Site identity in `_config.yml` (already set for Math Enthusiast):
 - `url`: `https://nglelinh.github.io`
 - `languages` / `default_lang` — `["en", "vi"]`, default `"en"`
 - `t.en.*` / `t.vi.*` — UI translation strings
-- `author.name` — Nguyen Le Linh
 
 Also keep in sync:
 

@@ -3,7 +3,6 @@ layout: post
 title: "Masaki Kashiwara: D-Modules, Crystals, Representation Theory (Abel 2025)"
 chapter: '08'
 order: 10
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter08

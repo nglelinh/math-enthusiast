@@ -1973,7 +1973,7 @@ Phân loại số phận dài hạn: hội tụ, chu trình, quỹ đạo trù m
 ]
 
 
-OWNER = "Nguyen Le Linh"
+OWNER = ""
 
 
 def write_index(lang: str, num: str, title: str) -> None:
@@ -1985,7 +1985,6 @@ layout: page
 lang: {lang}
 title: "{title}"
 chapter: "{num}"
-owner: "{OWNER}"
 ---
 """,
         encoding="utf-8",
@@ -2052,7 +2051,6 @@ layout: post
 title: "{title_full}"
 chapter: '{num}'
 order: 1
-owner: {OWNER}
 lang: {lang}
 categories:
 - chapter{num}
@@ -2098,7 +2096,6 @@ layout: post
 title: "{title}"
 chapter: '{num}'
 order: {order}
-owner: {OWNER}
 lang: {lang}
 categories:
 - chapter{num}

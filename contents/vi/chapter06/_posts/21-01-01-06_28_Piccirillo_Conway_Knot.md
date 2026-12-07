@@ -3,7 +3,6 @@ layout: post
 title: "Piccirillo và nút Conway: Khi ‘bài tập về nhà’ thành Annals"
 chapter: '06'
 order: 28
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

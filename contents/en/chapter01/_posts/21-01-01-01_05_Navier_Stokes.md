@@ -3,7 +3,6 @@ layout: post
 title: "The Navier–Stokes Problem"
 chapter: '01'
 order: 5
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter01

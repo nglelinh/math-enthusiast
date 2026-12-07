@@ -3,7 +3,6 @@ layout: post
 title: "Phân bố: Làm cho Dirac trung thực"
 chapter: '03'
 order: 12
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter03

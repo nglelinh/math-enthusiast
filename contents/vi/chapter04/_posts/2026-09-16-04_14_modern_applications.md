@@ -3,7 +3,6 @@ layout: post
 title: "Ứng dụng hiện đại: Vẻ đẹp đi vào sản phẩm"
 chapter: '04'
 order: 14
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter04

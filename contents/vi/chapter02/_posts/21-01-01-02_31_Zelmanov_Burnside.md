@@ -3,7 +3,6 @@ layout: post
 title: "Zelmanov và bài toán Burnside hạn chế (Huy chương Fields 1994)"
 chapter: '02'
 order: 31
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

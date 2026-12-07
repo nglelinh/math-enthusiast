@@ -3,7 +3,6 @@ layout: post
 title: "Modern Applications: Lifetime Ideas in Current Systems"
 chapter: '08'
 order: 13
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter08

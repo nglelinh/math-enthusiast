@@ -3,7 +3,6 @@ layout: post
 title: "Hilbert Space and the Spectral Language of Quantum Mechanics"
 chapter: '06'
 order: 18
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

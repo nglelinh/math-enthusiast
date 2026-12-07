@@ -3,7 +3,6 @@ layout: post
 title: "Masaki Kashiwara: D-Module, Crystal, Lý thuyết Biểu diễn (Abel 2025)"
 chapter: '08'
 order: 10
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter08

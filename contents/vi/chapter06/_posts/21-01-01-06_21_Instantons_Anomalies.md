@@ -3,7 +3,6 @@ layout: post
 title: "Instanton, topology và anomaly"
 chapter: '06'
 order: 21
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

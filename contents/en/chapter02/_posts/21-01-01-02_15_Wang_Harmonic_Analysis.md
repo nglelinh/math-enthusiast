@@ -3,7 +3,6 @@ layout: post
 title: "Hong Wang: Harmonic Analysis and Geometric Measure Theory (Fields Medal 2026)"
 chapter: '02'
 order: 14
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

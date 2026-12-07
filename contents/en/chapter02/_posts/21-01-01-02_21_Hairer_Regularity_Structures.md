@@ -3,7 +3,6 @@ layout: post
 title: "Hairer’s Regularity Structures (Fields Medal 2014)"
 chapter: '02'
 order: 21
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

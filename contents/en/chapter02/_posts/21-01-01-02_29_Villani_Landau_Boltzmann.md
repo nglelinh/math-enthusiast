@@ -3,7 +3,6 @@ layout: post
 title: "Villani’s Nonlinear Landau Damping and the Boltzmann Equation (Fields Medal 2010)"
 chapter: '02'
 order: 29
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

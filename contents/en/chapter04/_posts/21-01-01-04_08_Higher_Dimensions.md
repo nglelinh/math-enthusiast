@@ -3,7 +3,6 @@ layout: post
 title: "Higher Dimensions"
 chapter: '04'
 order: 9
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter04

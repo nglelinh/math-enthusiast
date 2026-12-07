@@ -3,7 +3,6 @@ layout: post
 title: "From Spacetime Geometry to Gravity"
 chapter: '03'
 order: 10
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter03

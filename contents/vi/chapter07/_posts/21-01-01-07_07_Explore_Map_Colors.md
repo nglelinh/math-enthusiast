@@ -3,7 +3,6 @@ layout: post
 title: "Cần bao nhiêu màu để tô bản đồ?"
 chapter: '07'
 order: 7
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter07

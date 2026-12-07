@@ -3,7 +3,6 @@ layout: post
 title: "June Huh and Modern Combinatorics–Geometry (Fields Medal 2022)"
 chapter: '02'
 order: 15
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

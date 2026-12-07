@@ -3,7 +3,6 @@ layout: post
 title: "Complexity Theory"
 chapter: '06'
 order: 7
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

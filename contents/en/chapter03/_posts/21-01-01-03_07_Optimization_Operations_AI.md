@@ -3,7 +3,6 @@ layout: post
 title: "Optimization → Operations & AI"
 chapter: '03'
 order: 7
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter03

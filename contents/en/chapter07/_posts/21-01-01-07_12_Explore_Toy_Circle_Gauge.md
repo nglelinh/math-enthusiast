@@ -3,7 +3,6 @@ layout: post
 title: "Studio: Toy Circle Gauge and Aharonov–Bohm Intuition"
 chapter: '07'
 order: 12
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter07

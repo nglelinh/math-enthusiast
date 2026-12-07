@@ -3,7 +3,6 @@ layout: post
 title: "Furstenberg & Margulis: Động lực, Ergodic, Rigidity (Abel 2020)"
 chapter: '08'
 order: 5
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter08

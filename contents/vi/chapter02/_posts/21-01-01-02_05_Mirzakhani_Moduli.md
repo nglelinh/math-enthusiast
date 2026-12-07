@@ -3,7 +3,6 @@ layout: post
 title: "Mirzakhani và Không gian Mô-đun (Huy chương Fields 2014)"
 chapter: '02'
 order: 5
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

@@ -3,7 +3,6 @@ layout: post
 title: "Luis Caffarelli: Free Boundary và PDE Phi tuyến (Abel 2023)"
 chapter: '08'
 order: 8
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter08

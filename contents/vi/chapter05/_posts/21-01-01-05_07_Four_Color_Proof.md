@@ -3,7 +3,6 @@ layout: post
 title: "Định lý Bốn Màu (Ý tưởng Chứng minh)"
 chapter: '05'
 order: 7
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter05

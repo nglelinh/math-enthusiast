@@ -3,7 +3,6 @@ layout: post
 title: "Valiant and Computational Learning Theory (Turing 2010)"
 chapter: '09'
 order: 9
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter09

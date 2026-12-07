@@ -3,7 +3,6 @@ layout: post
 title: "Studio: Gauge vòng tròn đồ chơi và trực giác Aharonov–Bohm"
 chapter: '07'
 order: 12
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter07

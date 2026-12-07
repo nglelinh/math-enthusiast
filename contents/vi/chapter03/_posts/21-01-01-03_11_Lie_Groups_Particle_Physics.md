@@ -3,7 +3,6 @@ layout: post
 title: "Đối xứng, nhóm Lie và vật lý hạt"
 chapter: '03'
 order: 11
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter03

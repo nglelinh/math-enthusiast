@@ -3,7 +3,6 @@ layout: post
 title: "Jacob Tsimerman: O-Minimality and Arithmetic Geometry (Fields Medal 2026)"
 chapter: '02'
 order: 13
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

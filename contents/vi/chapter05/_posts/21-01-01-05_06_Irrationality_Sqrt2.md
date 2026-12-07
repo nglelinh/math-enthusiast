@@ -3,7 +3,6 @@ layout: post
 title: "Tính Vô tỷ của √2"
 chapter: '05'
 order: 6
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter05

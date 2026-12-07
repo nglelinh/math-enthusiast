@@ -3,7 +3,6 @@ layout: post
 title: "Khi vật lý viết lại topology: Donaldson đến Seiberg–Witten"
 chapter: '06'
 order: 23
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

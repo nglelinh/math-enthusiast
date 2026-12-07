@@ -3,7 +3,6 @@ layout: post
 title: "Độ cứng độ đo của Lindenstrauss (Huy chương Fields 2010)"
 chapter: '02'
 order: 23
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

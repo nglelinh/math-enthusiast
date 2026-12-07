@@ -3,7 +3,6 @@ layout: post
 title: "Chuyển pha của Duminil-Copin (Huy chương Fields 2022)"
 chapter: '02'
 order: 19
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

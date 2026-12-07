@@ -3,7 +3,6 @@ layout: post
 title: "Mặt tối thiểu"
 chapter: '04'
 order: 10
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter04

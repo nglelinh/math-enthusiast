@@ -3,7 +3,6 @@ layout: post
 title: "Viazovska and Sphere Packing (Fields Medal 2022)"
 chapter: '02'
 order: 10
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

@@ -3,7 +3,6 @@ layout: post
 title: "Studio: Vẽ từ điển đối ngẫu"
 chapter: '07'
 order: 10
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter07

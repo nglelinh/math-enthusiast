@@ -3,7 +3,6 @@ layout: post
 title: "Bài toán đàn bò của Archimedes và phương trình Pell"
 chapter: '04'
 order: 13
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter04

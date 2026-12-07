@@ -3,7 +3,6 @@ layout: post
 title: "Chiều thứ tư trông như thế nào?"
 chapter: '07'
 order: 6
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter07

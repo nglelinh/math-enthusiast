@@ -3,7 +3,6 @@ layout: post
 title: "Euclid và Cantor: Hai Ý tưởng Chứng minh"
 chapter: '05'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter05

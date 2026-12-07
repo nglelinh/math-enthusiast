@@ -3,7 +3,6 @@ layout: post
 title: "Differential Equations → Applications"
 chapter: '03'
 order: 9
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter03

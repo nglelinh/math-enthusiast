@@ -3,7 +3,6 @@ layout: post
 title: "Ngô Bảo Châu and the Fundamental Lemma (Fields Medal 2010)"
 chapter: '02'
 order: 4
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

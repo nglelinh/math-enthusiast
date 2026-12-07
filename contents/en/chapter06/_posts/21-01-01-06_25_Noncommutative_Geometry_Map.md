@@ -3,7 +3,6 @@ layout: post
 title: "Noncommutative Geometry in One Seminar Hour"
 chapter: '06'
 order: 25
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

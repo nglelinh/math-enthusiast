@@ -3,7 +3,6 @@ layout: post
 title: "Làm sao xếp cầu hiệu quả nhất?"
 chapter: '07'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter07

@@ -3,7 +3,6 @@ layout: post
 title: "Luật hợp thành của Bhargava và hạng trung bình (Huy chương Fields 2014)"
 chapter: '02'
 order: 17
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

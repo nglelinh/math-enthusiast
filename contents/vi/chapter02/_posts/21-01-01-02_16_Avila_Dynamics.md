@@ -3,7 +3,6 @@ layout: post
 title: "Tái chuẩn hóa của Avila trong các hệ động lực (Huy chương Fields 2014)"
 chapter: '02'
 order: 16
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

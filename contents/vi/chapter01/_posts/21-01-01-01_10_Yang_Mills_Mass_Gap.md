@@ -3,7 +3,6 @@ layout: post
 title: "Bài toán tồn tại Yang–Mills và khe khối lượng"
 chapter: '01'
 order: 10
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter01

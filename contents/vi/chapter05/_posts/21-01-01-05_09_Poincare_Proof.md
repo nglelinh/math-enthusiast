@@ -3,7 +3,6 @@ layout: post
 title: "Giả thuyết Poincaré (Ý tưởng Chứng minh)"
 chapter: '05'
 order: 9
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter05

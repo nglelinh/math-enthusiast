@@ -3,7 +3,6 @@ layout: post
 title: "Cơ học thống kê và xác suất"
 chapter: '06'
 order: 27
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

@@ -3,7 +3,6 @@ layout: post
 title: "Venkatesh: Lý thuyết Số gặp Lý thuyết Biểu diễn (Huy chương Fields 2018)"
 chapter: '02'
 order: 8
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

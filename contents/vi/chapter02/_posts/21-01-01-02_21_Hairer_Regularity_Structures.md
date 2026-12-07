@@ -3,7 +3,6 @@ layout: post
 title: "Cấu trúc chính quy của Hairer (Huy chương Fields 2014)"
 chapter: '02'
 order: 21
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

@@ -3,7 +3,6 @@ layout: post
 title: "Hopcroft, Tarjan và Thuật toán Đồ thị (Turing 1986)"
 chapter: '09'
 order: 10
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter09

@@ -3,7 +3,6 @@ layout: post
 title: "Maynard’s Work on Prime Numbers (Fields Medal 2022)"
 chapter: '02'
 order: 9
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

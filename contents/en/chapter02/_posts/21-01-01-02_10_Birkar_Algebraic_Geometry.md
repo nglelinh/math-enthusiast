@@ -3,7 +3,6 @@ layout: post
 title: "Birkar’s Work in Algebraic Geometry (Fields Medal 2018)"
 chapter: '02'
 order: 6
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

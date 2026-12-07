@@ -3,7 +3,6 @@ layout: post
 title: "Nghiệm nhớt của Lions và PDE phi tuyến (Huy chương Fields 1994)"
 chapter: '02'
 order: 24
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

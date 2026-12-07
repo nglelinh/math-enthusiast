@@ -3,7 +3,6 @@ layout: post
 title: "Dennis Sullivan: Topology, Dynamics, and Geometry (Abel 2022)"
 chapter: '08'
 order: 7
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter08

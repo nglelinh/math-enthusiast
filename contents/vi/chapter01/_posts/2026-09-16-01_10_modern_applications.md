@@ -3,7 +3,6 @@ layout: post
 title: "Ứng dụng hiện đại: Bài toán lớn gặp khoa học máy tính"
 chapter: '01'
 order: 10
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter01

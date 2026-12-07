@@ -3,7 +3,6 @@ layout: post
 title: "Pearl và Toán học Nhân quả (Turing 2011)"
 chapter: '09'
 order: 11
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter09

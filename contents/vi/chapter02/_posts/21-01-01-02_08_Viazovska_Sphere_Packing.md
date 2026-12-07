@@ -3,7 +3,6 @@ layout: post
 title: "Viazovska và Bài toán Xếp cầu (Huy chương Fields 2022)"
 chapter: '02'
 order: 10
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

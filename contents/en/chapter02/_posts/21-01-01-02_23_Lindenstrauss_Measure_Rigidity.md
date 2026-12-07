@@ -3,7 +3,6 @@ layout: post
 title: "Lindenstrauss’s Measure Rigidity (Fields Medal 2010)"
 chapter: '02'
 order: 23
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

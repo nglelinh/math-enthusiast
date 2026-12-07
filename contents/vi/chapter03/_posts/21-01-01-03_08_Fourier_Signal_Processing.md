@@ -3,7 +3,6 @@ layout: post
 title: "Phân tích Fourier → Xử lý tín hiệu"
 chapter: '03'
 order: 8
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter03

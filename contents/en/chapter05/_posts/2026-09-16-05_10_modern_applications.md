@@ -3,7 +3,6 @@ layout: post
 title: "Modern Applications: Proof Ideas in Computing"
 chapter: '05'
 order: 10
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter05

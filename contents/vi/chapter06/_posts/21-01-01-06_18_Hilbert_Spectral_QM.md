@@ -3,7 +3,6 @@ layout: post
 title: "Không gian Hilbert và ngôn ngữ phổ của cơ học lượng tử"
 chapter: '06'
 order: 18
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

@@ -3,7 +3,6 @@ layout: post
 title: "Duminil-Copin’s Phase Transitions (Fields Medal 2022)"
 chapter: '02'
 order: 19
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

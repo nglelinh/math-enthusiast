@@ -3,7 +3,6 @@ layout: post
 title: "Chiều cao hơn"
 chapter: '04'
 order: 9
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter04

@@ -3,7 +3,6 @@ layout: post
 title: "Modern Applications: 2022–2026 Updates"
 chapter: '03'
 order: 10
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter03

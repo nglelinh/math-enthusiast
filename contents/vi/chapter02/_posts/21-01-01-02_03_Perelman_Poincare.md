@@ -3,7 +3,6 @@ layout: post
 title: "Perelman và Giả thuyết Poincaré (Huy chương Fields 2006)"
 chapter: '02'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

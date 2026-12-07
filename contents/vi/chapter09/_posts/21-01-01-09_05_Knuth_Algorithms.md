@@ -3,7 +3,6 @@ layout: post
 title: "Knuth và Phân tích Thuật toán (Turing 1974)"
 chapter: '09'
 order: 5
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter09

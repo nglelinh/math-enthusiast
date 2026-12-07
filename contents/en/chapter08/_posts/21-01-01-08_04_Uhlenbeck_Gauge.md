@@ -3,7 +3,6 @@ layout: post
 title: "Karen Uhlenbeck: Geometric Analysis and Gauge Theory (Abel 2019)"
 chapter: '08'
 order: 4
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter08

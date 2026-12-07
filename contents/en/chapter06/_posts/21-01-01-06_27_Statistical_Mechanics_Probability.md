@@ -3,7 +3,6 @@ layout: post
 title: "Statistical Mechanics and Probability"
 chapter: '06'
 order: 27
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

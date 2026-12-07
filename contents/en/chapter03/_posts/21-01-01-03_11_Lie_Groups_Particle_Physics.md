@@ -3,7 +3,6 @@ layout: post
 title: "Symmetry, Lie Groups, and Particle Physics"
 chapter: '03'
 order: 11
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter03

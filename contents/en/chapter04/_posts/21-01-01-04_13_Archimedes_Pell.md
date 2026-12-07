@@ -3,7 +3,6 @@ layout: post
 title: "Archimedes' Cattle Problem and Pell's Equation"
 chapter: '04'
 order: 13
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter04

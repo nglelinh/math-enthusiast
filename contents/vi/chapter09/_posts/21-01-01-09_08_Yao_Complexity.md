@@ -3,7 +3,6 @@ layout: post
 title: "Yao: Minimax, Độ phức tạp Giao tiếp (Turing 2000)"
 chapter: '09'
 order: 8
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter09

@@ -3,7 +3,6 @@ layout: post
 title: "John Pardon: Hình học Symplectic và Tôpô (Huy chương Fields 2026)"
 chapter: '02'
 order: 12
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02
