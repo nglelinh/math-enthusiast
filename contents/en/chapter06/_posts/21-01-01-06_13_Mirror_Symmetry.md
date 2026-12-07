@@ -108,6 +108,14 @@ Six-real-dimensional Calabi–Yau threefolds are impossible to picture directly.
    $$
    For the quintic threefold $$X \subset \mathbb{P}^4$$, $$h^{1,1}(X) = 1$$ and $$h^{2,1}(X) = 101$$, so $$\chi(X) = 2(1 - 101) = -200$$. Its mirror $$\check X$$ swaps the two numbers to $$h^{1,1}(\check X) = 101,\ h^{2,1}(\check X) = 1$$, giving $$\chi(\check X) = 2(101 - 1) = +200$$. Because their Euler characteristics have opposite signs, $$X$$ and $$\check X$$ are **not even topologically homeomorphic**—mirror symmetry genuinely bridges two distinct geometries.
 
+### Short video: T-duality: radius R and 1/R
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/t-duality-circle-spectrum_vi.mp4"></video>
+</div>
+
+About 3 min 15 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers a string on a circle of radius $$R$$ has energy $$E=n^2/R^2+w^2R^2$$ (momentum $$n$$, winding $$w$$); sweeping $$R$$ on a log scale shows the spectrum at $$R$$ equals the spectrum at $$1/R$$ with $$n\leftrightarrow w$$; $$R=1$$ is self-dual; SYZ: mirror symmetry is T-duality on torus fibres. Puzzle: the lowest nonzero level at $$R=2$$.
+
 ## 5. Homological mirror symmetry (Kontsevich)
 
 **Kontsevich (1994)** upgraded enumerative matching to a categorical statement—**homological mirror symmetry (HMS)**:

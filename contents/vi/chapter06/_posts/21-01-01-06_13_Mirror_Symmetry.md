@@ -112,6 +112,14 @@ Các đa tạp Calabi–Yau 3 chiều phức (6 chiều thực) quá khó hình 
    $$
    Với đa tạp bậc năm quintic $$X \subset \mathbb{P}^4$$, ta có $$h^{1,1}(X) = 1$$ và $$h^{2,1}(X) = 101$$, nên $$\chi(X) = 2(1 - 101) = -200$$. Đa tạp gương $$\check X$$ hoán đổi hai số này thành $$h^{1,1}(\check X) = 101,\ h^{2,1}(\check X) = 1$$, suy ra $$\chi(\check X) = 2(101 - 1) = +200$$. Đặc trưng Euler đổi dấu ngay lập tức chứng tỏ $$X$$ và $$\check X$$ **không thể đồng phôi** với nhau — đối xứng gương thật sự nối hai không gian khác hẳn nhau về tôpô.
 
+### Video ngắn: Đối ngẫu T: bán kính R và 1/R
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/t-duality-circle-spectrum_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 15 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: dây trên vòng tròn bán kính $$R$$ có năng lượng $$E=n^2/R^2+w^2R^2$$ (sóng $$n$$, số vòng quấn $$w$$); quét $$R$$ trên thang lôga và thấy phổ tại $$R$$ trùng phổ tại $$1/R$$ khi đổi $$n\leftrightarrow w$$; $$R=1$$ là bán kính tự đối ngẫu; SYZ: đối xứng gương là đối ngẫu T trên các thớ xuyến. Câu đố: mức năng lượng khác 0 thấp nhất khi $$R=2$$.
+
 ## 5. Đối xứng gương đồng điều (Kontsevich)
 
 **Kontsevich (1994)** nâng sự trùng khớp trong hình học đếm lên thành một phát biểu về phạm trù, gọi là **HMS**:

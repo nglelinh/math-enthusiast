@@ -263,4 +263,5 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | expander_walk.py | ExpanderWalk | expander-random-walk-mixing_vi.mp4 (3:06) | Reel expander-random-walk-mixing (09_13, 3:06, silent vi): bước đi ngẫu nhiên trên vòng và đồ thị giãn, λ₂, khe phổ, tiết kiệm bit, zig-zag |
 | randomized_response.py | RandomizedResponse | randomized-response-privacy_vi.mp4 (3:10) | Reel randomized-response-privacy (09_14, 3:10, silent vi): tung xu, ε = ln 3, mô phỏng 400 sinh viên, sai số 1/√n, Dwork et al. 2006 |
 | legendre_duality.py | LegendreDuality | legendre-transform-duality_vi.mp4 (3:12) | Reel legendre-transform-duality (06_12, 3:12, silent vi): quét hệ số góc, f* của cosh, f** = f, Fenchel–Young, bao lồi, L ↔ H |
+| t_duality_spectrum.py | TDualitySpectrum | t-duality-circle-spectrum_vi.mp4 (3:15) | Reel t-duality-circle-spectrum (06_13, 3:15, silent vi): E = n²/R² + w²R², phổ tại R = phổ tại 1/R, R = 1 tự đối ngẫu, SYZ |
 | euler_product_sieve.py | EulerProductSieve | euler-product-sieve_vi.mp4 (4:26) | 01_02 Riemann Hypothesis |
