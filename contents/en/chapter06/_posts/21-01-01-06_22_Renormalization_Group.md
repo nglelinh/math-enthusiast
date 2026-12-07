@@ -100,6 +100,14 @@ Iterating $$R$$ yields a **flow**. **Fixed points** $$R(g_*)=g_*$$ describe scal
 
 **Core mechanism.** Universality classes exist because many microscopic models flow toward the **same** fixed point; only relevant directions distinguish macroscopic phases.
 
+### Short video: Renormalization group: block spins
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/rg-block-spin-flow_vi.mp4"></video>
+</div>
+
+About 3 min 10 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers majority-rule $$2\times2$$ blocking of 2D Ising snapshots at low, critical and high temperature; 1D decimation $$K'=\tfrac12\ln\cosh 2K$$ sends every $$K$$ to 0; the Migdal–Kadanoff approximation $$K'=\tfrac12\ln\cosh 4K$$ has a fixed point $$K^*\approx 0.305$$; the exponent $$\nu=\ln 2/\ln\lambda\approx 1.34$$ (exact: 1); universality. Puzzle: $$K'$$ when $$K=1$$.
+
 ---
 
 ## 4. Callan–Symanzik and running couplings (QFT slogan)
