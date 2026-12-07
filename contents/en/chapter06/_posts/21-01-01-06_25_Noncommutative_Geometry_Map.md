@@ -98,6 +98,14 @@ Take a discrete space of just **two points** $$X = \{p_1, p_2\}$$—with zero cu
 
 Notice how the parameter $$m$$ inside $$D$$ acts as the *inverse distance* between the two discrete sheets—the exact prototype behind Connes' geometric interpretation of the Higgs field when 4D spacetime is multiplied by a finite discrete space! Index pairings of $$(A, \mathcal{H}, D)$$ likewise recover K-homological invariants in the spirit of Atiyah–Singer.
 
+### Short video: The Hofstadter butterfly
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/hofstadter-butterfly_vi.mp4"></video>
+</div>
+
+About 3 min 13 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers an electron on a lattice with flux $$\theta$$ per cell; the right step $$U$$ and the up step $$V$$ satisfy $$UV=e^{2\pi i\theta}VU$$ (the noncommutative torus); the Harper spectrum has $$q$$ bands when $$\theta=p/q$$; the Hofstadter butterfly computed for all $$q\le 42$$; gap labels $$m+n\theta$$ and the Hall conductance; Connes's distance formula. Puzzle: the number of bands when $$\theta=1/5$$.
+
 ---
 
 ## 3. Physics interfaces (labeled)

@@ -102,6 +102,14 @@ Xét một không gian rời rạc chỉ gồm đúng **2 điểm** $$X = \{p_1,
 
 Chỉ bằng 4 bước đại số $$2\times 2$$, ta thấy hằng số $$m$$ trong toán tử Dirac đóng vai trò nghịch đảo khoảng cách giữa hai "tấm" rời rạc — chính ý tưởng nhân không–thời gian 4 chiều với một không gian hữu hạn hai tấm kiểu này là cách Connes diễn giải hình học **trường Higgs** (nơi $$m$$ liên hệ trực tiếp với khối lượng fermion)! Đồng thời, phép ghép cặp chỉ số của $$(A, \mathcal{H}, D)$$ cho lại thông tin về K-đồng điều, cùng tinh thần với định lý Atiyah–Singer.
 
+### Video ngắn: Con bướm Hofstadter
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/hofstadter-butterfly_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 13 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: electron trên lưới với từ thông $$\theta$$ mỗi ô; bước phải $$U$$ và bước lên $$V$$ thoả $$UV=e^{2\pi i\theta}VU$$ (xuyến không giao hoán); phổ Harper có $$q$$ dải khi $$\theta=p/q$$; con bướm Hofstadter tính cho mọi $$q\le 42$$; nhãn khe $$m+n\theta$$ và độ dẫn Hall; công thức khoảng cách Connes. Câu đố: số dải khi $$\theta=1/5$$.
+
 ---
 
 ## 3. Liên hệ với vật lý (có ghi trạng thái)
