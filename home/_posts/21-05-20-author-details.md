@@ -1,37 +1,14 @@
 ---
 layout: post
 title: author details
-order: 5
 chapter: home
+order: 5
 owner: Nguyen Le Linh
 hidden: true
 ---
 
-# About the Authors
+# Feedback and Discussion
 
-## Lead Instructor
+Questions, corrections, and ideas for new topics are welcome. Join the [Mezon clan for the math courses](https://mezon.ai/invite/2129788545399787520) to discuss the essays with other learners, or email [nglelinh@gmail.com](mailto:nglelinh@gmail.com).
 
-### Nguyen Le Linh
-
-**Email**: your.email@example.com  
-**Course
-
-#### About Math Enthusiast
-
-Math Enthusiast is organized around questions, discoveries, and mathematical ideas rather than traditional technical chapters:
-
-**Famous Problems → Mathematical Fields → Breakthroughs → Beautiful Ideas → Open Questions**
-
-The goal is to give learners a map of modern mathematics and help them discover which areas they want to explore more deeply.
-
----
-
-## Contributors
-
-We welcome contributions. If you improve an essay, add an example, or translate content, please open a pull request and add yourself to [AUTHORS.md]({{ site.baseurl }}/AUTHORS.html).
-
----
-
-## Contact
-
-- **Technical issues**: same repository issues tracker
+*Tiếng Việt: có câu hỏi, phát hiện lỗi hay muốn đề xuất chủ đề mới, bạn vào [clan Mezon của các khóa học toán](https://mezon.ai/invite/2129788545399787520) hoặc gửi email tới nglelinh@gmail.com.*
