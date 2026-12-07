@@ -92,6 +92,14 @@ Một điểm rất đáng chú ý ở bảng trên là sự lặp lại của c
 
 Bạn **không** cần thành thạo tất cả các lý thuyết này. Điều quan trọng là nhận ra **khuôn mẫu chung**: phép đối ngẫu hoặc tích phân đường → phạm trù hoặc bất biến hình học → một chương trình chứng minh định lý.
 
+### Video ngắn: Ngoặc Kauffman của nút ba lá
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/kauffman-bracket-trefoil_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 18 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: tách mỗi chỗ bắt chéo theo hai cách A, B; $$2^3=8$$ trạng thái và số vòng của từng trạng thái; cộng có trọng số được $$\langle K\rangle=-A^5-A^{-3}+A^{-7}$$; chuẩn hoá theo độ xoắn được đa thức Jones $$V(t)=t+t^3-t^4$$, khác vòng tròn ($$V=1$$) và khác ảnh gương ($$t\leftrightarrow 1/t$$); Witten: vòng Wilson trong lý thuyết Chern–Simons cho đa thức Jones. Câu đố: ngoặc Kauffman của vòng tròn có một chỗ xoắn.
+
 ---
 
 ## 3. Ví dụ cụ thể: Kapustin–Witten

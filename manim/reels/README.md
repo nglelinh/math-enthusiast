@@ -266,4 +266,5 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | t_duality_spectrum.py | TDualitySpectrum | t-duality-circle-spectrum_vi.mp4 (3:15) | Reel t-duality-circle-spectrum (06_13, 3:15, silent vi): E = n²/R² + w²R², phổ tại R = phổ tại 1/R, R = 1 tự đối ngẫu, SYZ |
 | poincare_disk_holography.py | PoincareDiskHolography | poincare-disk-holography_vi.mp4 (3:06) | Reel poincare-disk-holography (06_14, 3:06, silent vi): đĩa Poincaré, hình tròn cùng bán kính hyperbolic, trắc địa, Ryu–Takayanagi, S = (c/3) ln(ℓ/ε) |
 | sphere_holonomy.py | SphereHolonomy | sphere-holonomy-curvature_vi.mp4 (3:11) | Reel sphere-holonomy-curvature (06_19, 3:11, silent vi): vận chuyển song song trên mặt cầu, góc lệch = diện tích chỏm, Aharonov–Bohm, F = dA + A∧A |
+| kauffman_trefoil.py | KauffmanTrefoil | kauffman-bracket-trefoil_vi.mp4 (3:18) | Reel kauffman-bracket-trefoil (06_17, 3:18, silent vi): quy tắc tách A/B, 8 trạng thái, ngoặc Kauffman, đa thức Jones, ảnh gương, Witten–Chern–Simons |
 | euler_product_sieve.py | EulerProductSieve | euler-product-sieve_vi.mp4 (4:26) | 01_02 Riemann Hypothesis |

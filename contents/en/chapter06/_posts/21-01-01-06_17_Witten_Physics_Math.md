@@ -86,6 +86,14 @@ Witten’s distinctive role was to turn many of those insights into **mathematic
 
 You are **not** asked to master these theories. You are asked to recognize the **pattern**: duality or path integral → geometric category or invariant → theorem program.
 
+### Short video: The Kauffman bracket of the trefoil
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/kauffman-bracket-trefoil_vi.mp4"></video>
+</div>
+
+About 3 min 18 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers split each crossing in two ways A and B; $$2^3=8$$ states and the loop count of each; the weighted sum gives $$\langle K\rangle=-A^5-A^{-3}+A^{-7}$$; normalising by the writhe gives the Jones polynomial $$V(t)=t+t^3-t^4$$, different from the unknot ($$V=1$$) and from the mirror image ($$t\leftrightarrow 1/t$$); Witten: a Wilson loop in Chern–Simons theory gives the Jones polynomial. Puzzle: the bracket of a circle with one kink.
+
 ---
 
 ## 3. Kapustin–Witten as a case study
