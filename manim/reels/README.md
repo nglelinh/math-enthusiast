@@ -256,4 +256,5 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | equality_fingerprint.py | EqualityFingerprint | equality-fingerprint-yao_vi.mp4 (3:09) | Reel equality-fingerprint-yao (09_08, 3:09, silent vi): bài EQ, ma trận đơn vị, vân tay x mod p (28 bit), sai ≤ 21/1229, minimax Yao |
 | obstacle_free_boundary.py | ObstacleFreeBoundary | obstacle-free-boundary_vi.mp4 (3:05) | Reel obstacle-free-boundary (08_08, 3:05, silent vi): bài toán chướng ngại 1D, Gauss–Seidel có chiếu, biên tự do x = 1/(2√2), u ∈ C^{1,1}, Caffarelli |
 | weyl_bernstein_sato.py | WeylBS | weyl-algebra-bernstein-sato_vi.mp4 (3:22) | Reel weyl-algebra-bernstein-sato (08_10, 3:22, silent vi): ∂x − x∂ = 1, D-module, hàm b của x² và x^k, định lý Kashiwara |
+| elliptic_ap_hasse.py | EllipticAp | elliptic-ap-hasse_vi.mp4 (3:09) | Reel elliptic-ap-hasse (08_12, 3:09, silent vi): đếm điểm y² = x³ + x + 1 trên F_p, a_p, định lý Hasse, Sato–Tate, #E(F_p²), Weil–Serre |
 | euler_product_sieve.py | EulerProductSieve | euler-product-sieve_vi.mp4 (4:26) | 01_02 Riemann Hypothesis |
