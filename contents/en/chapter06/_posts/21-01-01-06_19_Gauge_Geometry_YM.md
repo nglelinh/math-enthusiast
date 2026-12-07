@@ -109,6 +109,14 @@ $$
 
 is the classical energy functional whose critical points are Yang–Mills connections. In four dimensions, self-dual connections (instantons) minimize action in topological sectors labeled by Chern numbers.
 
+### Short video: Parallel transport and curvature
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/sphere-holonomy-curvature_vi.mp4"></video>
+</div>
+
+About 3 min 11 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers carry an arrow around the octant triangle on the sphere without turning it, and it comes back rotated by $$\pi/2$$; around the circle at polar angle $$\theta$$ the rotation equals the cap area $$2\pi(1-\cos\theta)$$; the Aharonov–Bohm phase equals the flux; non-commuting rotations lead to the Yang–Mills curvature $$F=dA+A\wedge A$$; the dictionary of connection, curvature, holonomy and Wilson loop. Puzzle: the circle at latitude $$60^\circ$$ North.
+
 ---
 
 ## 3. Bundle language (seminar geometry)
