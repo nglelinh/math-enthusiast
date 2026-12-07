@@ -52,6 +52,14 @@ Trên $$\mathbb{C}^n$$, các đại lượng quan sát được là các ma tr�
 **Ý chính về mặt vật lý.** Những gì phòng thí nghiệm đo được và kết hợp được với nhau mới là thực thể cơ bản; không gian Hilbert chỉ là một **biểu diễn** của đại số đó, chứ không phải là đối tượng duy nhất định trước cho mọi pha vật lý.
 </div>
 
+### Video ngắn: Kính lọc phân cực và toán tử
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/polarizer-noncommuting-observables_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 9 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: ba kính lọc ngang, chéo, dọc cho lại $$1/8$$ cường độ; định luật Malus $$I=\tfrac12\cos^2\theta\sin^2\theta$$; phép chiếu ngang và chéo không giao hoán; vết của giao hoán tử bằng 0 nên $$xp-px=i\hbar$$ cần vô hạn chiều; ma trận đồng hồ và dịch với $$ZX=\omega XZ$$; đẳng thức C* $$\lVert A^*A\rVert=\lVert A\rVert^2$$ và phép dựng GNS. Câu đố: kính lọc $$0^\circ, 30^\circ, 90^\circ$$.
+
 ---
 
 ## 2. C*-đại số (kiểm soát bằng chuẩn)

@@ -50,6 +50,14 @@ On $$\mathbb{C}^n$$, observables are Hermitian matrices; they form a real vector
 
 **Physical slogan.** What you can measure and combine is primary; a Hilbert space is a **representation** of that algebra, not a single pre-ordained container for every phase.
 
+### Short video: Polarizers and operators
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/polarizer-noncommuting-observables_vi.mp4"></video>
+</div>
+
+About 3 min 9 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers three polarizers horizontal, diagonal, vertical pass $$1/8$$ of the light; Malus's law $$I=\tfrac12\cos^2\theta\sin^2\theta$$; the horizontal and diagonal projections do not commute; a commutator has trace 0, so $$xp-px=i\hbar$$ needs infinite dimensions; clock and shift matrices with $$ZX=\omega XZ$$; the C* identity $$\lVert A^*A\rVert=\lVert A\rVert^2$$ and the GNS construction. Puzzle: polarizers at $$0^\circ, 30^\circ, 90^\circ$$.
+
 ---
 
 ## 2. C*-algebras (norm control)
