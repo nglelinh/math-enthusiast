@@ -274,4 +274,5 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | rg_block_spin.py | RGBlockSpin | rg-block-spin-flow_vi.mp4 (3:10) | Reel rg-block-spin-flow (06_22, 3:10, silent vi): gộp khối Ising, dòng RG 1D, Migdal–Kadanoff K* ≈ 0,305, số mũ ν, tính phổ quát |
 | polarizer_operators.py | PolarizerOperators | polarizer-noncommuting-observables_vi.mp4 (3:09) | Reel polarizer-noncommuting-observables (06_24, 3:09, silent vi): ba kính lọc, định luật Malus, phép chiếu không giao hoán, vết ⇒ vô hạn chiều, đồng hồ và dịch, C*-đại số và GNS |
 | percolation_threshold.py | PercolationThreshold | percolation-threshold_vi.mp4 (3:06) | Reel percolation-threshold (06_27, 3:06, silent vi): cụm theo p, xác suất vượt qua L = 16/32/64, cụm lớn nhất, cháy rừng, đối ngẫu Kesten pᶜ = 1/2, Smirnov–Cardy |
+| conway_skein.py | ConwaySkein | conway-skein-slice_vi.mp4 (3:11) | Reel conway-skein-slice (06_28, 3:11, silent vi): quy tắc skein, cây skein nút ba lá ∇ = 1 + z², Fox–Milnor, đột biến Kinoshita–Terasaka, nút sinh đôi K' và s = 2 |
 | euler_product_sieve.py | EulerProductSieve | euler-product-sieve_vi.mp4 (4:26) | 01_02 Riemann Hypothesis |

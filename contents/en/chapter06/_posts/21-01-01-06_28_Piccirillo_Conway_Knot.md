@@ -111,6 +111,14 @@ To feel firsthand how a knot invariant catches (or misses!) non-slice knots, com
 
 Earlier non-slice mutants of slice knots were detected by metabelian methods that also obstruct *topological* sliceness—so they could not catch a Freedman-slice knot like Conway.
 
+### Short video: Skein relation and the Conway knot
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/conway-skein-slice_vi.mp4"></video>
+</div>
+
+About 3 min 11 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers the skein relation $$\nabla_{L_+}-\nabla_{L_-}=z\,\nabla_{L_0}$$ computes the Conway polynomial; the skein tree of the trefoil gives $$\nabla=1+z^2$$; the Fox–Milnor condition $$\Delta(t)=f(t)f(t^{-1})$$; the Conway knot has $$\nabla=1$$ like the unknot; mutation from the Kinoshita–Terasaka knot; Piccirillo's twin $$K'$$ with the same 0-trace and $$s(K')=2$$. Puzzle: the Alexander polynomial of the figure-eight knot.
+
 ---
 
 ## 3. Why direct invariants kept failing

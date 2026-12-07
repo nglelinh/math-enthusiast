@@ -113,6 +113,14 @@ Có nhiều nút slice khác nút tầm thường (chẳng hạn nối nút ba l
 
 Các ví dụ đột biến không slice trước đó (Kirk–Livingston, …) dùng phương pháp metabel, vốn cũng cản trở tính slice *tôpô*. Vì thế chúng không áp dụng được cho những nút đã slice tôpô theo Freedman như nút Conway.
 
+### Video ngắn: Quy tắc skein và nút Conway
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/conway-skein-slice_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 11 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: quy tắc skein $$\nabla_{L_+}-\nabla_{L_-}=z\,\nabla_{L_0}$$ tính đa thức Conway; cây skein của nút ba lá cho $$\nabla=1+z^2$$; điều kiện Fox–Milnor $$\Delta(t)=f(t)f(t^{-1})$$; nút Conway có $$\nabla=1$$ như vòng tròn; đột biến từ nút Kinoshita–Terasaka; nút sinh đôi $$K'$$ cùng 0-vết và $$s(K')=2$$. Câu đố: đa thức Alexander của nút hình số tám.
+
 ---
 
 ## 3. Vì sao các bất biến dùng trực tiếp liên tục thất bại
