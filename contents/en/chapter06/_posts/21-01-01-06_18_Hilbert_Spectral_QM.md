@@ -133,6 +133,14 @@ In infinite dimensions, the exact same four steps govern every atom and wavepack
 
 Self-adjointness makes each observable separately honest. **Pairs** of observables are another story: if $$[A,B]\neq 0$$, no state can be a simultaneous eigenstate of both, and Robertson’s inequality bounds the product of standard deviations by $$\tfrac12\bigl\vert \langle[A,B]\rangle\bigr\vert $$. Position and momentum satisfy $$[X,P]=i\hbar$$, so the Fourier fact $$\sigma_x\sigma_p\ge\hbar/2$$ is a commutator fact. The full literacy essay—Kennard, Weyl form, Stone–von Neumann slogan, energy–time caveats—is [Uncertainty principles]({{ site.baseurl }}/contents/en/chapter06/06_29_Uncertainty_Principles/).
 
+### Short video: Particle in a box: spectrum and revival
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/particle-box-spectrum_vi.mp4"></video>
+</div>
+
+About 3 min 12 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers standing waves $$\psi_n(x)=\sqrt2\sin(n\pi x)$$ with eigenvalues $$(n\pi)^2$$ of the self-adjoint operator $$-d^2/dx^2$$; the tridiagonal difference matrix has eigenvalues converging to $$n^2\pi^2$$; the superposition $$(\psi_1+\psi_2)/\sqrt2$$ oscillates with period $$2\pi/(E_2-E_1)$$; the quantum carpet and the revival of a wave packet when $$E_n=n^2$$. Puzzle: the period of $$(\psi_1+\psi_3)/\sqrt2$$.
+
 ---
 
 ## 5. Dirac’s delta, distributions, and honesty

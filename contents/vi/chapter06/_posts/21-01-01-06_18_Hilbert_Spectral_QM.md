@@ -135,6 +135,14 @@ $$
 
 Tính tự liên hợp bảo đảm từng đại lượng quan sát riêng lẻ hoạt động đúng. Nhưng một **cặp** đại lượng thì khác: nếu $$[A,B]\neq 0$$, hai toán tử không có chung một cơ sở gồm các vectơ riêng (chúng chỉ có thể có vectơ riêng chung trong hạch của giao hoán tử), và bất đẳng thức Robertson chặn dưới tích các độ lệch chuẩn bởi $$\tfrac12\bigl\vert \langle[A,B]\rangle\bigr\vert $$. Vị trí và xung lượng thỏa $$[X,P]=i\hbar$$, nên bất đẳng thức Fourier $$\sigma_x\sigma_p\ge\hbar/2$$ thực chất là một hệ quả trực tiếp của giao hoán tử. Bài đọc hiểu đầy đủ, gồm bất đẳng thức Kennard, dạng Weyl, ý chính của định lý Stone–von Neumann, và những thận trọng với hệ thức năng lượng–thời gian, là bài [Nguyên lý bất định]({{ site.baseurl }}/contents/vi/chapter06/06_29_Uncertainty_Principles/).
 
+### Video ngắn: Hạt trong hộp: phổ và hồi sinh
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/particle-box-spectrum_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 12 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: sóng dừng $$\psi_n(x)=\sqrt2\sin(n\pi x)$$ với trị riêng $$(n\pi)^2$$ của toán tử tự liên hợp $$-d^2/dx^2$$; ma trận sai phân ba đường chéo cho trị riêng hội tụ về $$n^2\pi^2$$; chồng chập $$(\psi_1+\psi_2)/\sqrt2$$ dao động với chu kỳ $$2\pi/(E_2-E_1)$$; tấm thảm lượng tử và hồi sinh của gói sóng khi $$E_n=n^2$$. Câu đố: chu kỳ của $$(\psi_1+\psi_3)/\sqrt2$$.
+
 ---
 
 ## 5. Delta Dirac, phân bố và sự trung thực
