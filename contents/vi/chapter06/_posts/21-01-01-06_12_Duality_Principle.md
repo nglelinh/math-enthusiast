@@ -92,6 +92,14 @@ $$
 
 qua đẳng cấu tự nhiên $$G\cong\widehat{\widehat G}$$. Nhóm rời rạc đối ngẫu với nhóm compact và ngược lại (chẳng hạn vòng tròn $$S^1$$ đối ngẫu với tập số nguyên $$\mathbb{Z}$$ — đó chính là lý do hàm tuần hoàn khai triển thành chuỗi Fourier rời rạc!). Đây là nền tảng cấu trúc của giải tích điều hòa cổ điển, và là khuôn mẫu cho ý "không gian ↔ hàm trên đối ngẫu".
 
+### Video ngắn: Biến đổi Legendre: điểm và tiếp tuyến
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/legendre-transform-duality_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 12 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: quét hệ số góc $$p$$ của tiếp tuyến với $$f=\cosh$$ để vẽ $$f^*(p)=\max_x(px-f(x))$$; biến đổi hai lần trả lại $$f^{**}=f$$ khi $$f$$ lồi; bất đẳng thức Fenchel–Young $$f(x)+f^*(p)\ge px$$; với hàm không lồi, $$f^{**}$$ là bao lồi; Lagrangian và Hamiltonian $$H=pv-L$$. Câu đố: tìm $$f^*$$ của $$e^x$$.
+
 ---
 
 ## 3. Tầng B: Hình học và tôpô (đổi sang chiều bù)

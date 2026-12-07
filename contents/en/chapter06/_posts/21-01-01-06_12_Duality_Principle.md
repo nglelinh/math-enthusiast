@@ -89,6 +89,14 @@ $$
 
 via a natural isomorphism $$G\cong\widehat{\widehat G}$$. Discrete groups dualize to compact ones and vice versa. This is the structural home of classical harmonic analysis—and a template for “space ↔ functions on the dual.”
 
+### Short video: Legendre transform: points and tangents
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/legendre-transform-duality_vi.mp4"></video>
+</div>
+
+About 3 min 12 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers sweeping the tangent slope $$p$$ of $$f=\cosh$$ to draw $$f^*(p)=\max_x(px-f(x))$$; transforming twice gives back $$f^{**}=f$$ for convex $$f$$; the Fenchel–Young inequality $$f(x)+f^*(p)\ge px$$; for a nonconvex function $$f^{**}$$ is the convex hull; Lagrangian and Hamiltonian $$H=pv-L$$. Puzzle: find $$f^*$$ for $$e^x$$.
+
 ---
 
 ## 3. Layer B — Geometry and topology (dimension flip)
