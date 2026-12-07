@@ -99,6 +99,14 @@ Tỉ số giữa hai xác suất là $$\dfrac{0{,}75}{0{,}25} = 3 = e^{\ln 3}$$,
 
 **Kiểm tra nhanh.** Trong Phép tính 2 (Randomized Response), nếu ta đổi đồng xu lần 1 sao cho người tham gia trả lời thật với xác suất $$20\%$$ (thay vì $$50\%$$) và trả lời ngẫu nhiên $$80\%$$, quyền riêng tư $$\varepsilon$$ tăng hay giảm? Ta có $$\Pr[\text{báo Có}\mid \text{Có}] = 0{,}2 + 0{,}8\times 0{,}5 = 0{,}6$$ và $$\Pr[\text{báo Có}\mid \text{Không}] = 0{,}4$$, nên $$\varepsilon = \ln(0{,}6/0{,}4) = \ln(1{,}5) \approx 0{,}405$$ — riêng tư **mạnh hơn nhiều**, nhưng phương sai ước lượng $$\hat{p}$$ sẽ lớn hơn (cần mẫu đông hơn). Đó chính là đường đánh đổi *quyền riêng tư – độ chính xác* cốt lõi của DP.
 
+### Video ngắn: Tung đồng xu để bảo vệ riêng tư
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/randomized-response-privacy_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 10 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: cơ chế hai đồng xu: $$P(\text{Có}\mid\text{thật})=3/4$$, $$P(\text{Có}\mid\text{không})=1/4$$, tỉ số bằng 3 nên $$\varepsilon=\ln 3$$; mô phỏng 400 sinh viên và ước lượng $$\hat p=2\hat y-\tfrac12$$; sai số giảm theo $$1/\sqrt n$$; định nghĩa của Dwork, McSherry, Nissim, Smith (2006). Câu đố: đồng xu thứ nhất nói thật với xác suất $$3/4$$.
+
 ---
 
 ## 3. Tối ưu hóa liên tục, vận chuyển tối ưu, không gian nhiều chiều

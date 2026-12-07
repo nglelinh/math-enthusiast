@@ -101,6 +101,14 @@ DP brings composition theorems, group privacy, conversion between divergence not
 
 Statistics and [probability]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/); cryptographic threat models ([crypto]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/)); critical scrutiny whenever a product claims “privacy-preserving AI” without a DP (or similar) definition.
 
+### Short video: Flipping coins to protect privacy
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/randomized-response-privacy_vi.mp4"></video>
+</div>
+
+About 3 min 10 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers the two-coin mechanism: $$P(\text{yes}\mid\text{true})=3/4$$, $$P(\text{yes}\mid\text{false})=1/4$$, the ratio is 3 so $$\varepsilon=\ln 3$$; a simulation of 400 students and the estimate $$\hat p=2\hat y-\tfrac12$$; the error shrinks like $$1/\sqrt n$$; the definition of Dwork, McSherry, Nissim and Smith (2006). Puzzle: the first coin tells the truth with probability $$3/4$$.
+
 ---
 
 ## 3. Optimization and ML theory
