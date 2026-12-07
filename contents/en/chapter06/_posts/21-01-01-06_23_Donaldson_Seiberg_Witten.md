@@ -115,6 +115,14 @@ Why the revolution? Whereas Donaldson's non-abelian $$SU(2)$$ moduli space is no
 
 The intellectual pattern is pure Bridge track: **quantum-field dualities → classical PDE → topology**.
 
+### Short video: Seiberg–Witten: the u-plane
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/seiberg-witten-u-plane_vi.mp4"></video>
+</div>
+
+About 3 min 7 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers the classical point $$u=0$$ splits into $$u=\pm1$$ where the monopole and the dyon become massless; the four branch points $$\pm\sqrt{u\pm1}$$ and two of them colliding as $$u\to1$$; the monopole mass goes to 0; the monodromies $$M_1M_{-1}=M_\infty$$; the Seiberg–Witten equations and the Thom conjecture: minimal genus $$(d-1)(d-2)/2$$. Puzzle: a degree 8 surface in $$\mathbb{CP}^2$$.
+
 ---
 
 ## 5. Relation to the rest of the course
