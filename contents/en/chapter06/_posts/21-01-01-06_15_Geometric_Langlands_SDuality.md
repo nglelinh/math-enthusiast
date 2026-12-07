@@ -83,6 +83,14 @@ A classical form emphasizes **Hecke eigensheaves**: sheaves that are eigenvector
 
 For $$\mathcal N=4$$ super Yang–Mills in four dimensions, S-duality is especially sharp: the coupling $$\tau$$ transforms under $$\mathrm{SL}(2,\mathbb{Z})$$-type actions, and dual theories share the same BPS spectrum in controlled ways.
 
+### Short video: The modular group and S-duality
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/modular-sl2z-s-duality_vi.mp4"></video>
+</div>
+
+About 3 min 29 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers the lattice spanned by $$1$$ and $$\tau$$; the moves $$T:\tau\mapsto\tau+1$$ and $$S:\tau\mapsto-1/\tau$$ generate $$SL(2,\mathbb Z)$$ with $$S^2=(ST)^3=-I$$; the algorithm that brings $$\tau$$ into the fundamental domain $$\lvert\mathrm{Re}\,\tau\rvert\le\tfrac12$$, $$\lvert\tau\rvert\ge 1$$; its copies tile the half-plane; S-duality swaps $$g\leftrightarrow 4\pi/g$$ and electric ↔ magnetic; the Kapustin–Witten bridge. Puzzle: reduce $$\tau=0.3+0.2i$$ to the fundamental domain.
+
 ---
 
 ## 4. Kapustin–Witten bridge
