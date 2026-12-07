@@ -268,4 +268,5 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | sphere_holonomy.py | SphereHolonomy | sphere-holonomy-curvature_vi.mp4 (3:11) | Reel sphere-holonomy-curvature (06_19, 3:11, silent vi): vận chuyển song song trên mặt cầu, góc lệch = diện tích chỏm, Aharonov–Bohm, F = dA + A∧A |
 | kauffman_trefoil.py | KauffmanTrefoil | kauffman-bracket-trefoil_vi.mp4 (3:18) | Reel kauffman-bracket-trefoil (06_17, 3:18, silent vi): quy tắc tách A/B, 8 trạng thái, ngoặc Kauffman, đa thức Jones, ảnh gương, Witten–Chern–Simons |
 | particle_box_spectrum.py | ParticleBoxSpectrum | particle-box-spectrum_vi.mp4 (3:12) | Reel particle-box-spectrum (06_18, 3:12, silent vi): sóng dừng sin(nπx), trị riêng n²π², ma trận sai phân, chồng chập, tấm thảm lượng tử, hồi sinh tại t = 2π |
+| winding_instanton.py | WindingInstanton | winding-number-instanton_vi.mp4 (3:14) | Reel winding-number-instanton (06_21, 3:14, silent vi): số quấn, xoáy, kink, instanton chui hầm, số Chern, dòng phổ và định lý chỉ số |
 | euler_product_sieve.py | EulerProductSieve | euler-product-sieve_vi.mp4 (4:26) | 01_02 Riemann Hypothesis |

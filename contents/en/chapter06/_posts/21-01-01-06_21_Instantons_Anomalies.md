@@ -81,6 +81,14 @@ To experience both "completing the square for a topological lower bound" and "a 
 
 **Math use.** Instanton moduli spaces are geometric objects; their analysis needs Uhlenbeck-type compactness ([Uhlenbeck]({{ site.baseurl }}/contents/en/chapter08/08_04_Uhlenbeck_Gauge/)) and feeds Donaldson theory ([Donaldson–SW essay]({{ site.baseurl }}/contents/en/chapter06/06_23_Donaldson_Seiberg_Witten/)).
 
+### Short video: Winding number and instantons
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/winding-number-instanton_vi.mp4"></video>
+</div>
+
+About 3 min 14 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers the winding number $$n=\frac{1}{2\pi}\oint d\theta$$ is unchanged by continuous deformation; vortex fields with $$n=1,2,-1$$; the kink $$\theta(x)=4\arctan e^x$$; an instanton tunnels between two vacua with amplitude $$\propto e^{-S/\hbar}$$; the Chern number $$\frac{1}{8\pi^2}\int\mathrm{tr}(F\wedge F)\in\mathbb Z$$; spectral flow: the number of levels crossing 0 equals the winding. Puzzle: join an $$n=2$$ loop with an $$n=-3$$ loop.
+
 ---
 
 ## 2. Why topology cannot be seen order-by-order
