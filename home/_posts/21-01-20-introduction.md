@@ -27,7 +27,7 @@ Along the way you will meet theorems that reshaped technology, proofs that rewir
 This site is both a **public map** of modern mathematics and the reading base for an **undergraduate seminar with deliverables**. When taught as a seminar:
 
 - Weekly meetings center on **one flagship deep read per section** (not every short page).
-- Graded work includes reading responses, an open-problem brief, a proof-idea narrative, an exploration portfolio, and a synthesis essay (see `course_passport.yaml`).
+- Graded work includes reading responses, an open-problem brief, a proof-idea narrative, an exploration portfolio, and a synthesis essay.
 - Bilingual materials (English / Vietnamese) support language switching; instruction language is set by the offering.
 
 ## What You Will Find Here
@@ -44,7 +44,7 @@ This site is both a **public map** of modern mathematics and the reading base fo
 
 ## How to Use This Course
 
-**If you are in the taught seminar:** use the course repository files `syllabus.md` and `assignments/` (flagship deep reads + deliverables). Instructors: design of record in `course_passport.yaml`. Browse short map pages for context; grade-bearing work targets the learning outcomes, not every page.
+**If you are in the taught seminar:** follow the weekly plan from your instructor (one flagship deep read per section, plus the graded deliverables). Browse short map pages for context; grade-bearing work targets the learning outcomes, not every page.
 
 **If you are self-studying:**
 

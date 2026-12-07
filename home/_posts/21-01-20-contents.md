@@ -10,7 +10,7 @@ Math Enthusiast is organized around **questions, discoveries, and mathematical i
 
 # Learning Outcomes
 
-For the **undergraduate seminar** version of this course (see `course_passport.yaml`), students who complete the work should be able to:
+For the **undergraduate seminar** version of this course, students who complete the work should be able to:
 
 1. **Explain** a major open or recently resolved mathematical problem: precise statement, why it is hard, and one theory grown around it (without solving it).
 2. **Distinguish** notions of mathematical size (e.g. measure vs dimension) and avoid common confusions such as “measure zero ⇒ lower dimension.”
@@ -19,7 +19,7 @@ For the **undergraduate seminar** version of this course (see `course_passport.y
 5. **Design and document** a small mathematical exploration (question, experiments, including failed attempts).
 6. **Critique** popular writing about mathematics for precision versus hype.
 
-Self-learners using the public site can treat these as optional goals; graded deliverables apply when the seminar is taught. Seminar students: see repository files `syllabus.md` and `assignments/` for the weekly plan, weights, and briefs.
+Self-learners using the public site can treat these as optional goals; graded deliverables apply when the seminar is taught. Seminar students receive the weekly plan, grading weights, and assignment briefs from the instructor.
 
 ## Course Outline
 
