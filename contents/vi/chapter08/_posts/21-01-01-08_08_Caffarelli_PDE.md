@@ -98,6 +98,14 @@ Trước Caffarelli (thập niên 1970), người ta biết bài toán chướng
 
 Chính bước nhảy $$-2 \to 0$$ ấy giải thích vì sao độ trơn cao nhất có thể của nghiệm bài toán chướng ngại là **$$C^{1,1}$$** (đạo hàm bậc nhất Lipschitz, đạo hàm bậc hai bị chặn nhưng không liên tục)! Ở nhiều chiều ($$n \ge 2$$), sợi dây trở thành tấm màng cực tiểu hóa năng lượng Dirichlet $$\int \lvert\nabla v\rvert^2 dx$$ dưới ràng buộc $$v \ge \varphi$$, và mô thức của Caffarelli trở thành sách giáo khoa cho cả ngành: đặt tâm tại một điểm $$x_0$$ trên biên tự do, **phóng to liên tục** (đổi tỉ lệ), phân loại các nghiệm giới hạn thuần nhất cực kỳ đơn giản (chẳng hạn nửa không gian hoặc paraboloid), rồi dùng định lý cải thiện độ phẳng (*improvement of flatness*) để kéo tính trơn trở lại thang ban đầu.
 
+### Video ngắn: Bài toán chướng ngại và biên tự do
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/obstacle-free-boundary_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 5 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: dây căng trên vật chướng ngại $$\varphi(x)=1-8(x-\tfrac12)^2$$: lặp Gauss–Seidel có chiếu hội tụ về nghiệm gồm hai đoạn thẳng và một đoạn trùng vật; biên tự do tại $$x=\tfrac{1}{2\sqrt2}$$; $$u'$$ liên tục, $$u''$$ nhảy, nên $$u\in C^{1,1}$$; nâng vật lên thì biên dịch chuyển theo $$x=\sqrt{(2-h)/8}$$; định lý Caffarelli về biên tự do. Câu đố: $$h=1{,}5$$.
+
 ---
 
 ## 4. Hoàn toàn phi tuyến và Monge–Ampère

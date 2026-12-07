@@ -104,6 +104,14 @@ To see concretely what "an unknown free boundary" means—and why optimal regula
 
 That exact $$-2 \to 0$$ jump explains why the sharpest possible regularity for the obstacle problem is **$$C^{1,1}$$** (Lipschitz first derivative, bounded but discontinuous second derivative)! In higher dimensions ($$n \ge 2$$), Caffarelli’s textbook template takes over: center at a free-boundary point $$x_0$$, zoom in via rescaling, classify the simple homogeneous limit profiles (half-spaces or paraboloids), and feed flatness back to the original scale.
 
+### Short video: The obstacle problem and its free boundary
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/obstacle-free-boundary_vi.mp4"></video>
+</div>
+
+About 3 min 5 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers a string stretched over the obstacle $$\varphi(x)=1-8(x-\tfrac12)^2$$: projected Gauss–Seidel converges to two line segments plus a contact arc; the free boundary is at $$x=\tfrac{1}{2\sqrt2}$$; $$u'$$ is continuous while $$u''$$ jumps, so $$u\in C^{1,1}$$; raising the obstacle moves the boundary to $$x=\sqrt{(2-h)/8}$$; Caffarelli's free-boundary regularity. Puzzle: $$h=1.5$$.
+
 ---
 
 ## 4. Fully nonlinear equations and Monge–Ampère
