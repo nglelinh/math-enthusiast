@@ -108,6 +108,14 @@ Interesting singularities (first-order jumps, critical points) typically appear 
 
 Statistical mechanics is thus a **source of probability theorems**, not only an application of undergrad combinatorics.
 
+### Short video: Percolation threshold
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/percolation-threshold_vi.mp4"></video>
+</div>
+
+About 3 min 6 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers open each site with probability $$p$$ and colour the clusters; crossing probabilities for $$L=16, 32, 64$$ sharpen around $$p_c\approx 0.593$$; the largest-cluster fraction jumps past the threshold; edge duality on the square lattice and Kesten's theorem $$p_c=1/2$$; scale invariance at the threshold, Smirnov and Cardy's formula. Puzzle: $$p=0.3$$, the probability that all 4 neighbours are closed.
+
 ---
 
 ## 4. Bridge to QFT and RG

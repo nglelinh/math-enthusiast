@@ -108,6 +108,14 @@ Với bất kỳ hệ **hữu hạn** nào (dù $$N = 10^{23}$$), hàm phân ho�
 
 Cơ học thống kê là **nguồn sinh ra hàng loạt định lý xác suất hiện đại**, chứ không chỉ là nơi áp dụng bài toán đếm tổ hợp ở trình độ đại học.
 
+### Video ngắn: Percolation: ngưỡng thấm
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/percolation-threshold_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 6 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: mở mỗi ô với xác suất $$p$$ và tô màu các cụm; xác suất vượt qua với $$L=16, 32, 64$$ dốc dần quanh $$p_c\approx 0{,}593$$; tỉ lệ cụm lớn nhất tăng vọt sau ngưỡng; đối ngẫu cạnh trên lưới vuông và định lý Kesten $$p_c=1/2$$; bất biến thang đo tại ngưỡng, Smirnov và công thức Cardy. Câu đố: $$p=0{,}3$$, xác suất cả 4 ô kề đều đóng.
+
 ---
 
 ## 4. Cầu nối với lý thuyết trường lượng tử và nhóm tái chuẩn hóa
