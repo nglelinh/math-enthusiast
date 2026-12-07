@@ -124,6 +124,14 @@ Remarkably, unlike Equality, even when coin flips are allowed, $$\mathrm{DISJ}$$
 
 A deterministic protocol transcript induces a partition of the input space $$\{0,1\}^n\times\{0,1\}^n$$ into **combinatorial rectangles** $$A\times B$$ (Alice’s inputs consistent with the transcript form $$A$$; Bob’s form $$B$$). Correct protocols cannot mix 0- and 1-inputs of $$f$$ inside one monochromatic rectangle. Counting or measuring rectangles yields lower bounds. Randomized and quantum variants refine the geometry (distributions over rectangles; quantum messages), but the rectangle intuition remains the first picture to own.
 
+### Short video: Are two strings equal? Fingerprints modulo a prime
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/equality-fingerprint-yao_vi.mp4"></video>
+</div>
+
+About 3 min 9 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers a deterministic protocol for EQ needs $$n$$ bits since the EQ matrix is the identity; randomized: send $$(p, x \bmod p)$$ with a prime $$p<10^4$$, only 28 bits; an error needs $$p$$ to divide $$x-y$$, probability $$\le 21/1229\approx 1.7\%$$; Yao's minimax principle. Puzzle: $$p<10^6$$.
+
 ---
 
 ## 4. From communication to the rest of theory

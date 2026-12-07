@@ -253,4 +253,5 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | index_poincare_hopf.py | PoincareHopfIndex | poincare-hopf-index_vi.mp4 (3:13) | Reel poincare-hopf-index (08_11, 3:13, silent vi): chỉ số điểm không, Poincaré–Hopf, V−E+F, ind A = n−m, Gauss–Bonnet |
 | gauge_plaquette.py | GaugePlaquette | gauge-plaquette-invariance_vi.mp4 (3:05) | Reel gauge-plaquette-invariance (08_04, 3:05, silent vi): trường U(1) trên lưới, plaquette bất biến chuẩn, Stokes rời rạc, năng lượng Yang–Mills, Uhlenbeck |
 | rp2_betti.py | RP2Betti | rational-betti-rp2_vi.mp4 (3:08) | Reel rational-betti-rp2 (08_07, 3:08, silent vi): RP² 6 đỉnh, Betti trên Q (1,0,0) và F₂ (1,1,1), xoắn Z/2, đồng luân hữu tỉ Sullivan |
+| equality_fingerprint.py | EqualityFingerprint | equality-fingerprint-yao_vi.mp4 (3:09) | Reel equality-fingerprint-yao (09_08, 3:09, silent vi): bài EQ, ma trận đơn vị, vân tay x mod p (28 bit), sai ≤ 21/1229, minimax Yao |
 | euler_product_sieve.py | EulerProductSieve | euler-product-sieve_vi.mp4 (4:26) | 01_02 Riemann Hypothesis |
