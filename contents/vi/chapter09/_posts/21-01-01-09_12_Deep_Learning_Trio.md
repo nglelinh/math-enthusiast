@@ -141,6 +141,14 @@ Việc dùng chung một nhân ở mọi vị trí (chia sẻ trọng số) làm
 
 LeCun nhấn mạnh việc học biểu diễn với rất ít nhãn: học đối sánh (contrastive learning), nhúng chung (joint embedding), mô hình thế giới (world models). Chương trình “máy học như động vật” này dùng ngôn ngữ của lý thuyết thông tin và của năng lượng. Cần nhớ đây là một **chương trình nghiên cứu**: một phần đã thành kỹ thuật vững chắc, một phần vẫn còn là giả thuyết.
 
+### Video ngắn: Tích chập: bộ lọc trượt trên ảnh
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/conv-filter-feature-map_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 7 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: ảnh $$10\times 10$$ chữ L; bộ lọc $$3\times 3$$ trượt khắp ảnh cho bản đồ đặc trưng $$8\times 8$$ sáng ở cạnh dọc, bộ lọc ngang làm sáng cạnh ngang; ReLU và gộp cực đại $$2\times 2$$; 9 trọng số dùng chung thay vì 6400, và đồng biến với phép dịch; giải Turing 2018 cho LeCun, Hinton, Bengio. Câu đố: ảnh $$28\times 28$$, bộ lọc $$5\times 5$$.
+
 ---
 
 ## 4. Hinton: từ máy Boltzmann đến “tri thức”

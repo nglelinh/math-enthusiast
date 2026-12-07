@@ -259,4 +259,5 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | elliptic_ap_hasse.py | EllipticAp | elliptic-ap-hasse_vi.mp4 (3:09) | Reel elliptic-ap-hasse (08_12, 3:09, silent vi): đếm điểm y² = x³ + x + 1 trên F_p, a_p, định lý Hasse, Sato–Tate, #E(F_p²), Weil–Serre |
 | turing_machine_beaver.py | TuringBeaver | turing-machine-busy-beaver_vi.mp4 (3:12) | Reel turing-machine-busy-beaver (09_02, 3:12, silent vi): máy Turing cộng 1, hải ly bận rộn 2 và 3 trạng thái, S(n), Church–Turing |
 | sat_to_3color.py | SatTo3Color | sat-to-3color-gadget_vi.mp4 (3:10) | Reel sat-to-3color-gadget (09_04, 3:10, silent vi): quy dẫn 3SAT → tô 3 màu, bảng màu, cổng HOẶC, 8 phép gán, cây Karp |
+| conv_feature_map.py | ConvFeatureMap | conv-filter-feature-map_vi.mp4 (3:07) | Reel conv-filter-feature-map (09_12, 3:07, silent vi): bộ lọc 3×3 trượt trên ảnh, cạnh dọc/ngang, ReLU, max-pool, 9 vs 6400 trọng số, đồng biến dịch |
 | euler_product_sieve.py | EulerProductSieve | euler-product-sieve_vi.mp4 (4:26) | 01_02 Riemann Hypothesis |
