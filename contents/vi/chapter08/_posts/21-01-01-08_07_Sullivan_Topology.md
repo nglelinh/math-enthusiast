@@ -80,6 +80,14 @@ Một ánh xạ **bảo giác** (*conformal*) biến hình tròn cực nhỏ th�
 
 Trong động lực phức, việc lặp một ánh xạ hữu tỉ trên mặt cầu Riemann chia mặt cầu thành tập Fatou (trật tự) và tập Julia (hỗn độn). Năm 1985, Sullivan dùng chính công cụ ánh xạ tựa bảo giác để chứng minh rằng **ánh xạ hữu tỉ không bao giờ có miền lang thang**, hoàn tất mảnh ghép cuối cùng trong bức tranh phân loại Fatou–Julia sau hơn 65 năm chờ đợi.
 
+### Video ngắn: Betti trên $$\mathbb{Q}$$ và trên $$\mathbb{F}_2$$: phần xoắn biến mất
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/rational-betti-rp2_vi.mp4"></video>
+</div>
+
+Video dài khoảng 3 phút 8 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: mặt phẳng xạ ảnh: đĩa có biên $$a+a$$ nên $$2a=0$$; tam giác hoá 6 đỉnh, 15 cạnh, 10 mặt, $$\chi=1$$; hạng ma trận biên cho Betti $$(1,0,0)$$ trên $$\mathbb{Q}$$ và $$(1,1,1)$$ trên $$\mathbb{F}_2$$, vì $$H_1=\mathbb{Z}/2$$; đồng luân hữu tỉ của Sullivan bỏ qua phần xoắn. Câu đố: mặt xuyến.
+
 ---
 
 ## 3. Động lực gặp tôpô: không có miền lang thang

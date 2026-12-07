@@ -80,6 +80,14 @@ Quasiconformal maps distort angles in a controlled way; they are flexible enough
 
 In complex dynamics, iteration of rational maps on the Riemann sphere produces Fatou sets (order) and Julia sets (chaos). Sullivan proved that **rational maps have no wandering domains**, solving a long-standing conjecture and linking complex dynamics to topological rigidity.
 
+### Short video: Betti numbers over $$\mathbb{Q}$$ and $$\mathbb{F}_2$$: torsion disappears
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/rational-betti-rp2_vi.mp4"></video>
+</div>
+
+About 3 min 8 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers the projective plane: a disc with boundary $$a+a$$, so $$2a=0$$; a 6-vertex triangulation with 15 edges and 10 faces, $$\chi=1$$; ranks of boundary matrices give Betti numbers $$(1,0,0)$$ over $$\mathbb{Q}$$ and $$(1,1,1)$$ over $$\mathbb{F}_2$$, because $$H_1=\mathbb{Z}/2$$; Sullivan's rational homotopy ignores torsion. Puzzle: the torus.
+
 ---
 
 ## 3. Dynamics meets topology: no wandering domains
