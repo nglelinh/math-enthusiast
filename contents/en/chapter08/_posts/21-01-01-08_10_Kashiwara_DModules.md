@@ -125,6 +125,14 @@ Modern Riemann–Hilbert correspondences relate analytic PDE data to topological
 
 Kashiwara’s development of $$D$$-module theory is foundational infrastructure used across several fields.
 
+### Short video: The Weyl algebra and the Bernstein–Sato polynomial
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/weyl-algebra-bernstein-sato_vi.mp4"></video>
+</div>
+
+About 3 min 22 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers on monomials $$x^n$$ we get $$\partial x-x\partial=1$$; differential equations are elements of the Weyl algebra and functions become $$D$$-modules; for $$f=x^2$$: $$\partial^2 f^{s+1}=4(s+1)(s+\tfrac12)f^s$$; for $$f=x^k$$ the roots of $$b(s)$$ are $$-j/k$$; Kashiwara's theorem: the roots are always negative rationals. Puzzle: $$f=x^4$$.
+
 ---
 
 ## 3. Riemann–Hilbert philosophy (deeper map)

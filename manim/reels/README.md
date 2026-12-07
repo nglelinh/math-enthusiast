@@ -255,4 +255,5 @@ Lời dẫn kèm mốc giây: `vo_scripts_<file>.py`.
 | rp2_betti.py | RP2Betti | rational-betti-rp2_vi.mp4 (3:08) | Reel rational-betti-rp2 (08_07, 3:08, silent vi): RP² 6 đỉnh, Betti trên Q (1,0,0) và F₂ (1,1,1), xoắn Z/2, đồng luân hữu tỉ Sullivan |
 | equality_fingerprint.py | EqualityFingerprint | equality-fingerprint-yao_vi.mp4 (3:09) | Reel equality-fingerprint-yao (09_08, 3:09, silent vi): bài EQ, ma trận đơn vị, vân tay x mod p (28 bit), sai ≤ 21/1229, minimax Yao |
 | obstacle_free_boundary.py | ObstacleFreeBoundary | obstacle-free-boundary_vi.mp4 (3:05) | Reel obstacle-free-boundary (08_08, 3:05, silent vi): bài toán chướng ngại 1D, Gauss–Seidel có chiếu, biên tự do x = 1/(2√2), u ∈ C^{1,1}, Caffarelli |
+| weyl_bernstein_sato.py | WeylBS | weyl-algebra-bernstein-sato_vi.mp4 (3:22) | Reel weyl-algebra-bernstein-sato (08_10, 3:22, silent vi): ∂x − x∂ = 1, D-module, hàm b của x² và x^k, định lý Kashiwara |
 | euler_product_sieve.py | EulerProductSieve | euler-product-sieve_vi.mp4 (4:26) | 01_02 Riemann Hypothesis |
