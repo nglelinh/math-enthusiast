@@ -128,7 +128,7 @@ $$
 E_{\text{Frey}}:\quad y^2 \;=\; x\bigl(x - a^n\bigr)\bigl(x + b^n\bigr).
 $$
 
-Ba nghiệm của vế phải là $$0,\ a^n,\ -b^n$$. Biệt thức tối giản của đường cong này tỉ lệ với tích bình phương các hiệu nghiệm:
+Ba nghiệm của vế phải là $$0,\ a^n,\ -b^n$$. Biệt thức tối giản của đường cong này tỷ lệ với tích bình phương các hiệu nghiệm:
 
 $$
 \bigl(a^n - 0\bigr)^2 \bigl(0 - (-b^n)\bigr)^2 \bigl(a^n - (-b^n)\bigr)^2 \;=\; a^{2n} b^{2n} (a^n + b^n)^2 \;=\; (abc)^{2n}!

@@ -58,7 +58,7 @@ trong đó giao hoán tử là $$[A, B] = AB - BA$$. Khi $$A$$ và $$B$$ **khôn
 
 ### 3. Nguyên lý bất định rời rạc và Fractal (mở rộng hiện đại)
 
-Ngay cả trên tín hiệu rời rạc hữu hạn (DFT cỡ $$N$$), một vectơ có $$s$$ thành phần khác 0 và phổ của nó có $$\hat s$$ thành phần khác 0 luôn phải thỏa $$s \cdot \hat s \ge N$$ (và với $$N$$ nguyên tố, Terence Tao chứng minh chặt hơn: $$s + \hat s \ge N + 1$$). Ý tưởng này là trái tim của công nghệ **nén cảm biến (Compressed Sensing)** trong chụp cộng hưởng từ MRI.
+Ngay cả trên tín hiệu rời rạc hữu hạn (DFT cỡ $$N$$), một vector có $$s$$ thành phần khác 0 và phổ của nó có $$\hat s$$ thành phần khác 0 luôn phải thỏa $$s \cdot \hat s \ge N$$ (và với $$N$$ nguyên tố, Terence Tao chứng minh chặt hơn: $$s + \hat s \ge N + 1$$). Ý tưởng này là trái tim của công nghệ **nén cảm biến (Compressed Sensing)** trong chụp cộng hưởng từ MRI.
 
 ---
 
@@ -129,7 +129,7 @@ Cho $$X,Z$$ là các ma trận Pauli và $$\psi_\theta=(\cos(\theta/2),\,\sin(\t
 
 ### Việc D: DFT của tập Cantor (không bắt buộc, 15 phút)
 
-Tạo một vectơ độ dài $$N=3^5$$, bằng 1 trên tập Cantor rời rạc (lặp lại việc bỏ một phần ba ở giữa của các chỉ số còn lại) và bằng 0 ở các vị trí khác. Vẽ môđun của DFT. Bạn **không** chứng minh nguyên lý bất định fractal (FUP). Bạn chỉ quan sát: phổ có những "lỗ hổng" giống như tập ban đầu không?
+Tạo một vector độ dài $$N=3^5$$, bằng 1 trên tập Cantor rời rạc (lặp lại việc bỏ một phần ba ở giữa của các chỉ số còn lại) và bằng 0 ở các vị trí khác. Vẽ môđun của DFT. Bạn **không** chứng minh nguyên lý bất định fractal (FUP). Bạn chỉ quan sát: phổ có những "lỗ hổng" giống như tập ban đầu không?
 
 ### Việc E: Nhật ký
 

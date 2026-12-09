@@ -92,7 +92,7 @@ Cộng hai kết quả lại: $$H = \frac{\kappa_1 + \kappa_2}{2} = 0$$ **triệ
 
 Tại sao một câu hỏi hình học cực kỳ đơn giản ("diện tích nhỏ nhất") lại biến thành phương trình độ cong trung bình $$H = 0$$? Hãy đi chậm qua 4 bước:
 
-1. **Viết diện tích như một phiếm hàm năng lượng:** Sức căng bề mặt tỉ lệ trực tiếp với diện tích $$A[S] = \iint \sqrt{1 + u_x^2 + u_y^2}\,dx\,dy$$. Màng xà phòng tự co lại để giảm $$A[S]$$.
+1. **Viết diện tích như một phiếm hàm năng lượng:** Sức căng bề mặt tỷ lệ trực tiếp với diện tích $$A[S] = \iint \sqrt{1 + u_x^2 + u_y^2}\,dx\,dy$$. Màng xà phòng tự co lại để giảm $$A[S]$$.
 2. **Đẩy nhẹ mặt cong theo phương pháp tuyến:** Tạo họ mặt lân cận $$S_t$$ bằng cách dịch chuyển mỗi điểm trên $$S$$ đi một đoạn nhỏ $$t\cdot f$$ theo hướng pháp tuyến (giữ cố định khung dây biên).
 3. **Tính tốc độ thay đổi diện tích ở bậc nhất (Công thức biến phân bậc nhất):** Tích phân từng phần cho thấy $$\left.\frac{d}{dt}\mathrm{Area}(S_t)\right\vert_{t=0} = -2\iint_S H f\,dA$$. Để diện tích dừng với *mọi* cách đẩy $$f$$, bắt buộc $$H \equiv 0$$ khắp mặt!
 4. **Kiểm tra độ bền bằng biến phân bậc hai và cực tiểu toàn cục:** $$H=0$$ mới là điều kiện cần (điểm dừng). Như trong video catenoid bên dưới, khi kéo hai vòng vượt quá $$d \approx 1{,}06$$ bán kính, catenoid vẫn thỏa $$H=0$$ nhưng hai đĩa rời đã có diện tích nhỏ hơn; vượt quá $$d \approx 1{,}325$$, nghiệm catenoid biến mất và màng vỡ tức thì.

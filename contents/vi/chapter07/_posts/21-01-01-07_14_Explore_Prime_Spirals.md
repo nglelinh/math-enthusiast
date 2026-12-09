@@ -183,7 +183,7 @@ for R in (400, 20_000, N):
 
 **B — Tìm phân số khác (20 phút).** Các phân số liên tục của $$2\pi$$ là $$6, \tfrac{19}{3}, \tfrac{25}{4}, \tfrac{44}{7}, \tfrac{333}{53}, \tfrac{710}{113}, \dots$$ Thử vẽ ở các mức thu phóng khác nhau. Mức nào cho thấy cấu trúc modulo 25 hay modulo 333? Tại sao các mẫu số $$3,4,53$$ ít khi thấy rõ?
 
-**C — Đếm theo lớp (15 phút).** Với $$m=44$$ và $$m=710$$, đếm $$\pi(x;m,a)$$ với $$x=10^4,10^5,6\cdot10^5$$. Tỉ lệ giữa cột cao nhất và thấp nhất thay đổi thế nào khi $$x$$ tăng?
+**C — Đếm theo lớp (15 phút).** Với $$m=44$$ và $$m=710$$, đếm $$\pi(x;m,a)$$ với $$x=10^4,10^5,6\cdot10^5$$. Tỷ lệ giữa cột cao nhất và thấp nhất thay đổi thế nào khi $$x$$ tăng?
 
 ---
 

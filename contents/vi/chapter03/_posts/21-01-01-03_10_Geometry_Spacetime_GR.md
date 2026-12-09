@@ -83,7 +83,7 @@ $$
 
 (sai khác hằng số $$c$$ và cách tham số hóa). **Đường trắc địa (geodesic)** là đường làm cực trị thời gian riêng (tương đương: đường "không bẻ lái", thỏa mãn phương trình trắc địa với các ký hiệu Christoffel tính từ $$g$$ và đạo hàm $$\partial g$$).
 
-**Các tensor độ cong** (tensor Riemann $$R^\rho{}_{\sigma\mu\nu}$$, tensor Ricci $$R_{\mu\nu}$$, độ cong vô hướng $$R$$) đo mức độ không giao hoán khi dời song song một vectơ quanh một vòng khép kín và mức độ thể tích của một đám mây hạt rơi tự do bị co bóp. Không cần thuộc lòng công thức chỉ số; chỉ cần khắc cốt câu tổng kết nổi tiếng của nhà vật lý John Wheeler:
+**Các tensor độ cong** (tensor Riemann $$R^\rho{}_{\sigma\mu\nu}$$, tensor Ricci $$R_{\mu\nu}$$, độ cong vô hướng $$R$$) đo mức độ không giao hoán khi dời song song một vector quanh một vòng khép kín và mức độ thể tích của một đám mây hạt rơi tự do bị co bóp. Không cần thuộc lòng công thức chỉ số; chỉ cần khắc cốt câu tổng kết nổi tiếng của nhà vật lý John Wheeler:
 
 > **Vật chất cho không–thời gian biết phải cong như thế nào; không–thời gian cong cho vật chất biết phải chuyển động như thế nào.**
 

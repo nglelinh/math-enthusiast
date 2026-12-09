@@ -8,7 +8,7 @@ categories:
 - chapter06
 ---
 
-Hãy thử một trò ảo thuật ngay trên bàn tay của bạn (trò "chiếc cốc cà phê" hay *Dirac belt trick*): đặt lòng bàn tay ngửa lên như đang bưng một tách trà, rồi xoay bàn tay đúng **một vòng $$360^\circ$$** mà không làm đổ tách trà. Tay bạn lúc này bị xoắn vặn khó chịu — nó *chưa* trở về trạng thái ban đầu! Thế nhưng nếu bạn tiếp tục xoay thêm **một vòng $$360^\circ$$ nữa** (tổng cộng $$720^\circ$$) theo cùng một chiều, cánh tay bỗng tự tháo xoắn một cách kỳ diệu và trở về y hệt tư thế xuất phát! Đó không chỉ là trò vui về giải phẫu khớp vai: **electron, proton, neutron và mọi hạt vật chất (fermion) trong vũ trụ đều hành xử đúng như cánh tay ấy.** Quay một vectơ $$360^\circ$$ thì nó trở về chính nó, nhưng quay một **spinor** $$360^\circ$$ thì nó bị nhân với dấu $$-1$$; phải quay đủ $$720^\circ$$ nó mới trở lại trạng thái ban đầu.
+Hãy thử một trò ảo thuật ngay trên bàn tay của bạn (trò "chiếc cốc cà phê" hay *Dirac belt trick*): đặt lòng bàn tay ngửa lên như đang bưng một tách trà, rồi xoay bàn tay đúng **một vòng $$360^\circ$$** mà không làm đổ tách trà. Tay bạn lúc này bị xoắn vặn khó chịu — nó *chưa* trở về trạng thái ban đầu! Thế nhưng nếu bạn tiếp tục xoay thêm **một vòng $$360^\circ$$ nữa** (tổng cộng $$720^\circ$$) theo cùng một chiều, cánh tay bỗng tự tháo xoắn một cách kỳ diệu và trở về y hệt tư thế xuất phát! Đó không chỉ là trò vui về giải phẫu khớp vai: **electron, proton, neutron và mọi hạt vật chất (fermion) trong vũ trụ đều hành xử đúng như cánh tay ấy.** Quay một vector $$360^\circ$$ thì nó trở về chính nó, nhưng quay một **spinor** $$360^\circ$$ thì nó bị nhân với dấu $$-1$$; phải quay đủ $$720^\circ$$ nó mới trở lại trạng thái ban đầu.
 
 Bí mật hình học của phép quay $$720^\circ$$ nằm ở **nhóm Spin**, **đại số Clifford**, và **toán tử Dirac** — toán tử mà Paul Dirac phát minh năm 1928 ở tuổi 25 khi tìm cách "lấy căn bậc hai" của phương trình sóng tương đối tính, và từ 8 ký hiệu ngắn ngủi ấy ông tiên đoán luôn sự tồn tại của phản vật chất! Bài tổng quan này nối lý thuyết biểu diễn, hình học và loại toán tử elliptic được giới toán học yêu thích nhất trong định lý chỉ số. Nên đọc kèm các bài [nhóm Lie]({{ site.baseurl }}/contents/vi/chapter03/03_11_Lie_Groups_Particle_Physics/), [không gian Hilbert và cơ học lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/), [định lý chỉ số Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/).
 
@@ -39,7 +39,7 @@ Sau bài học, bạn có thể:
 - Giải thích vì sao toán tử Dirac giữ vai trò trung tâm trong **lý thuyết chỉ số** và hình học phổ.
 - Tránh các cách hiểu sai: "spinor chỉ là một mũi tên nhỏ" hoặc "phương trình Dirac chỉ dùng cho hóa học của electron".
 
-**Kiến thức nền.** Ma trận, vectơ phức; nên đọc trước bài [nhóm Lie]({{ site.baseurl }}/contents/vi/chapter03/03_11_Lie_Groups_Particle_Physics/).
+**Kiến thức nền.** Ma trận, vector phức; nên đọc trước bài [nhóm Lie]({{ site.baseurl }}/contents/vi/chapter03/03_11_Lie_Groups_Particle_Physics/).
 
 ---
 
@@ -53,7 +53,7 @@ $$
 U_z(\theta) = \begin{pmatrix} e^{-i\theta/2} & 0 \\ 0 & e^{i\theta/2} \end{pmatrix}.
 $$
 
-Thay $$\theta = 2\pi$$ ($$360^\circ$$), ta thu được $$U_z(2\pi) = -I$$ — cả vectơ spinor đổi dấu! Phải thay $$\theta = 4\pi$$ ($$720^\circ$$), ta mới thu lại $$U_z(4\pi) = +I$$.
+Thay $$\theta = 2\pi$$ ($$360^\circ$$), ta thu được $$U_z(2\pi) = -I$$ — cả vector spinor đổi dấu! Phải thay $$\theta = 4\pi$$ ($$720^\circ$$), ta mới thu lại $$U_z(4\pi) = +I$$.
 
 **Cơ chế chính.** Biên độ lượng tử của hạt spin-$$1/2$$ biến đổi theo $$SU(2)$$, chứ không chỉ theo các ma trận quay $$3\times 3$$. Dấu trừ sau vòng quay $$360^\circ$$ không phải trò ký hiệu trên giấy: nó đã được đo trực tiếp từ thập niên 1970 bằng thí nghiệm giao thoa kế neutron (tách chùm neutron thành hai nhánh, cho một nhánh đi qua từ trường xoay đúng $$360^\circ$$ rồi cho giao thoa lại — kết quả là vân giao thoa đảo ngược hoàn toàn từ sáng thành tối!).
 
@@ -61,7 +61,7 @@ Thay $$\theta = 2\pi$$ ($$360^\circ$$), ta thu được $$U_z(2\pi) = -I$$ — c
 
 ## 2. Đại số Clifford
 
-Cho một không gian vectơ với dạng toàn phương (Euclid hoặc Minkowski), **đại số Clifford** là đại số kết hợp sinh bởi các vectơ với quy tắc phản giao hoán cốt lõi:
+Cho một không gian vector với dạng toàn phương (Euclid hoặc Minkowski), **đại số Clifford** là đại số kết hợp sinh bởi các vector với quy tắc phản giao hoán cốt lõi:
 
 $$
 vw+wv=2\langle v,w\rangle.

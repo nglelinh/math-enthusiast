@@ -33,7 +33,7 @@ Sau bài học, bạn có thể:
 ## Kiến thức cần nhớ: Động lực học thuần nhất, Hàm $$L$$ và Phân bố đều là gì?
 
 ### 1. Không gian thuần nhất $$G/\Gamma$$ là gì? (Tính tay với ma trận $$2\times 2$$)
-Một **lưới** (*lattice*) trên mặt phẳng $$\mathbb{R}^2$$ có diện tích ô cơ sở bằng $$1$$ là tập hợp các tổ hợp nguyên $$\mathbb{Z}v_1 + \mathbb{Z}v_2$$ với hai vectơ cơ sở $$(v_1, v_2)$$ có định thức $$\det(v_1, v_2) = 1$$. Mọi lưới như vậy đều nhận được từ lưới vuông chuẩn $$\mathbb{Z}^2$$ bằng cách nhân với một ma trận $$g \in \mathrm{SL}_2(\mathbb{R})$$.
+Một **lưới** (*lattice*) trên mặt phẳng $$\mathbb{R}^2$$ có diện tích ô cơ sở bằng $$1$$ là tập hợp các tổ hợp nguyên $$\mathbb{Z}v_1 + \mathbb{Z}v_2$$ với hai vector cơ sở $$(v_1, v_2)$$ có định thức $$\det(v_1, v_2) = 1$$. Mọi lưới như vậy đều nhận được từ lưới vuông chuẩn $$\mathbb{Z}^2$$ bằng cách nhân với một ma trận $$g \in \mathrm{SL}_2(\mathbb{R})$$.
 
 Nhưng hãy thử kiểm tra với ma trận nguyên $$\gamma = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix} \in \mathrm{SL}_2(\mathbb{Z})$$: cặp cột $$(1, 0)$$ và $$(1, 1)$$ vẫn sinh ra **chính xác cùng tập điểm $$\mathbb{Z}^2$$**! Tổng quát, hai ma trận $$g$$ và $$g\gamma$$ (với $$\gamma \in \mathrm{SL}_2(\mathbb{Z})$$) sinh ra *cùng một lưới*. Do đó không gian thương
 
@@ -63,7 +63,7 @@ Xét phương trình biểu diễn số nguyên dương $$D$$ thành tổng ba b
 - Với $$D = 5$$: có $$24$$ nghiệm (hoán vị của $$(\pm 2, \pm 1, 0)$$).
 - Với $$D = 14$$: có $$48$$ nghiệm (hoán vị của $$(\pm 3, \pm 2, \pm 1)$$).
 
-Khi $$D \to \infty$$ (với $$D \not\equiv 0, 4, 7 \pmod 8$$), các điểm $$\frac{1}{\sqrt{D}}(x, y, z)$$ có **trải đều** khắp mặt cầu $$S^2$$ không (tức số điểm rơi vào bất kỳ chỏm cầu nào có tỉ lệ đúng bằng diện tích chỏm cầu đó không)? Câu trả lời là **Có** (Định lý Duke, 1988) — và hóa ra bài toán hình học–số học này **tương đương chính xác** với một ước lượng dưới lồi cho hàm $$L$$!
+Khi $$D \to \infty$$ (với $$D \not\equiv 0, 4, 7 \pmod 8$$), các điểm $$\frac{1}{\sqrt{D}}(x, y, z)$$ có **trải đều** khắp mặt cầu $$S^2$$ không (tức số điểm rơi vào bất kỳ chỏm cầu nào có tỷ lệ đúng bằng diện tích chỏm cầu đó không)? Câu trả lời là **Có** (Định lý Duke, 1988) — và hóa ra bài toán hình học–số học này **tương đương chính xác** với một ước lượng dưới lồi cho hàm $$L$$!
 
 ---
 

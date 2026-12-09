@@ -23,7 +23,7 @@ Các bài bắt buộc về vẻ đẹp toán học, đặc biệt là [lát g�
 
 Với người đã qua bậc đại học, khoảng cách giữa một định lý thuần túy và một sản phẩm công nghệ không nằm ở phép màu, mà nằm ở **khâu mô hình hóa, thuật toán hóa và đo đạc** — nơi ba nhánh toán học hiện đại gặp khoa học máy tính:
 - **Hình học rời rạc $$\to$$ Bộ giải SAT (Combinatorial Optimization):** Khi không gian cấu hình quá lớn để vẽ tay, các ràng buộc khớp cạnh của bài toán lát gạch được dịch thành công thức logic mệnh đề (Boolean satisfiability) để máy tính rà soát hàng triệu ứng viên — nhưng chứng minh toàn cục vẫn cần tư duy toán học chặt chẽ.
-- **Hệ động lực & Phương trình vi phân $$\to$$ Mô hình sinh (Generative AI):** Thay vì mô phỏng hành tinh hay thời tiết, các mô hình khuếch tán (diffusion) huấn luyện mạng nơ-ron học chính *trường vectơ score* kéo một đám mây nhiễu ngẫu nhiên trôi ngược về bức ảnh sắc nét hoặc cấu trúc protein 3D (như trong AlphaFold 3).
+- **Hệ động lực & Phương trình vi phân $$\to$$ Mô hình sinh (Generative AI):** Thay vì mô phỏng hành tinh hay thời tiết, các mô hình khuếch tán (diffusion) huấn luyện mạng nơ-ron học chính *trường vector score* kéo một đám mây nhiễu ngẫu nhiên trôi ngược về bức ảnh sắc nét hoặc cấu trúc protein 3D (như trong AlphaFold 3).
 - **Cơ học thống kê $$\to$$ Đánh giá mô hình ngôn ngữ lớn (AI Evaluation):** Mượn từ vựng "hiện tượng nảy sinh" và "chuyển pha" vào AI là rất gợi mở, nhưng toán học nhắc ta phải kiểm tra xem "bước nhảy đột ngột" đó là bản chất của hệ hay chỉ là ảo giác do thước đo không liên tục gây ra.
 
 ## Mở đầu
@@ -42,7 +42,7 @@ Smith, Myers, Kaplan và Goodman-Strauss (2023/2024) giới thiệu "hat", một
 
 ### 2. Khuếch tán như một hệ động lực được huấn luyện
 
-Hãy hình dung quá trình "phá hủy" một bức ảnh đẹp $$x_0$$: ở mỗi bước nhỏ, bạn rắc thêm một chút nhiễu Gauss cho đến khi bức ảnh biến thành nhiễu tuyết trắng $$x_T$$ hoàn toàn vô nghĩa. Mô hình khuếch tán làm điều ngược lại: nó huấn luyện một mạng nơ-ron học **hàm score** $$\nabla_x \log p_t(x)$$ — về mặt hình học, đó là một *trường vectơ* chỉ về phía những bức ảnh có xác suất "trông như thật" cao hơn. Khi tạo ảnh mới, ta lấy một điểm nhiễu ngẫu nhiên rồi giải ngược phương trình vi phân theo trường vectơ đó.
+Hãy hình dung quá trình "phá hủy" một bức ảnh đẹp $$x_0$$: ở mỗi bước nhỏ, bạn rắc thêm một chút nhiễu Gauss cho đến khi bức ảnh biến thành nhiễu tuyết trắng $$x_T$$ hoàn toàn vô nghĩa. Mô hình khuếch tán làm điều ngược lại: nó huấn luyện một mạng nơ-ron học **hàm score** $$\nabla_x \log p_t(x)$$ — về mặt hình học, đó là một *trường vector* chỉ về phía những bức ảnh có xác suất "trông như thật" cao hơn. Khi tạo ảnh mới, ta lấy một điểm nhiễu ngẫu nhiên rồi giải ngược phương trình vi phân theo trường vector đó.
 
 **Ví dụ tính toán làm từng bước — hàm score 1 chiều kéo điểm nhiễu về dữ liệu thật:**
 Giả sử "tập dữ liệu thật" của ta chỉ gồm đúng hai điểm $$x = -1$$ và $$x = +1$$. Sau khi thêm nhiễu Gauss phương sai $$\sigma^2 = 1$$, mật độ xác suất là hỗn hợp hai đường cong hình chuông:
@@ -53,12 +53,12 @@ $$
 s(x) = \frac{d}{dx}\log p(x) = \tanh(x) - x.
 $$
 
-Thử thay ba điểm $$x$$ cụ thể để xem trường vectơ $$s(x)$$ đẩy điểm đi đâu:
+Thử thay ba điểm $$x$$ cụ thể để xem trường vector $$s(x)$$ đẩy điểm đi đâu:
 - Tại $$x = +2{,}0$$: $$s(2{,}0) = \tanh(2) - 2 \approx 0{,}964 - 2 = \mathbf{-1{,}036}$$ (đẩy mạnh sang trái về gần điểm dữ liệu $$+1$$!).
 - Tại $$x = +0{,}5$$: $$s(0{,}5) = \tanh(0{,}5) - 0{,}5 \approx 0{,}462 - 0{,}5 = \mathbf{-0{,}038}$$ (gần như cân bằng, nhưng khi giảm nhiễu $$\sigma \to 0$$ nó kéo dứt khoát về $$+1$$!).
 - Tại $$x = -2{,}0$$: $$s(-2{,}0) \approx \mathbf{+1{,}036}$$ (đẩy mạnh sang phải về điểm dữ liệu $$-1$$!).
 
-Mạng nơ-ron tạo ảnh hiện đại làm đúng công việc đó, chỉ thay trục 1 chiều bằng không gian ảnh hàng trăm nghìn chiều! Karras, Aittala, Aila và Laine (2022) tách riêng các lựa chọn thiết kế của mô hình sinh dựa trên score (tiền điều kiện, lịch nhiễu, bộ lấy mẫu ODE bậc cao) và đạt chỉ số FID rất tốt chỉ với vài chục lần gọi mạng nơ-ron thay vì hàng nghìn bước như trước. Đối tượng ở đây là một phương trình vi phân (tất định hoặc ngẫu nhiên) có trường vectơ được học. Đó chính là cách nghĩ về hỗn độn và động lực học của chương này, nay trở thành mô hình tạo ảnh trong sản phẩm thật (và sau đó là một phần của mô-đun dựng cấu trúc phân tử trong AlphaFold 3).
+Mạng nơ-ron tạo ảnh hiện đại làm đúng công việc đó, chỉ thay trục 1 chiều bằng không gian ảnh hàng trăm nghìn chiều! Karras, Aittala, Aila và Laine (2022) tách riêng các lựa chọn thiết kế của mô hình sinh dựa trên score (tiền điều kiện, lịch nhiễu, bộ lấy mẫu ODE bậc cao) và đạt chỉ số FID rất tốt chỉ với vài chục lần gọi mạng nơ-ron thay vì hàng nghìn bước như trước. Đối tượng ở đây là một phương trình vi phân (tất định hoặc ngẫu nhiên) có trường vector được học. Đó chính là cách nghĩ về hỗn độn và động lực học của chương này, nay trở thành mô hình tạo ảnh trong sản phẩm thật (và sau đó là một phần của mô-đun dựng cấu trúc phân tử trong AlphaFold 3).
 
 ### 3. Hiện tượng nảy sinh, kèm cảnh báo về thước đo
 

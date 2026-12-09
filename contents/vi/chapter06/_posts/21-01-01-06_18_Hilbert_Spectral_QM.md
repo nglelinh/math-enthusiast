@@ -10,19 +10,19 @@ categories:
 
 Giữa thập niên 1920, vật lý học rơi vào một tình huống lạ lùng: cùng một nguyên tử hydro mà có tới hai lý thuyết trông chẳng giống nhau chút nào. Werner Heisenberg mô tả electron bằng những bảng số vô hạn nhân với nhau không giao hoán (cơ học ma trận), còn Erwin Schrödinger lại viết ra một phương trình sóng liên tục trông như phương trình truyền sóng trên mặt nước (cơ học sóng). Cả hai đều cho ra đúng các vạch quang phổ đo được trong phòng thí nghiệm! Chính nhà toán học John von Neumann đã bước vào và chỉ ra bí mật đằng sau: hai lý thuyết ấy thực ra chỉ là **hai hệ tọa độ khác nhau của cùng một không gian hình học vô hạn chiều** — **không gian Hilbert**.
 
-Nếu cơ học cổ điển theo dõi một điểm chuyển động trong không gian pha, thì cơ học lượng tử chuyển toàn bộ câu chuyện sang hình học tuyến tính: **trạng thái là một vectơ** (hoặc toán tử mật độ), **đại lượng đo được là một toán tử tuyến tính**, còn kết quả và xác suất đo được đọc ra từ **phổ** và các phép chiếu trực giao. Bài này nối trực tiếp từ thế giới hữu hạn chiều của [Thông tin lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_03_Quantum_Information/) sang các hệ liên tục vô hạn chiều và [bài trung tâm về vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).
+Nếu cơ học cổ điển theo dõi một điểm chuyển động trong không gian pha, thì cơ học lượng tử chuyển toàn bộ câu chuyện sang hình học tuyến tính: **trạng thái là một vector** (hoặc toán tử mật độ), **đại lượng đo được là một toán tử tuyến tính**, còn kết quả và xác suất đo được đọc ra từ **phổ** và các phép chiếu trực giao. Bài này nối trực tiếp từ thế giới hữu hạn chiều của [Thông tin lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_03_Quantum_Information/) sang các hệ liên tục vô hạn chiều và [bài trung tâm về vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).
 
 ---
 
 ## Kiến thức cần nhớ: Giải tích hàm, Không gian Hilbert và Lý thuyết phổ nghiên cứu những gì?
 
-Với nền tảng đại số tuyến tính (vectơ trong $$\mathbb{R}^3$$, tích vô hướng, trị riêng – vectơ riêng) và giải tích, bạn có thể nhìn rõ ba trụ cột toán học của cơ học lượng tử:
+Với nền tảng đại số tuyến tính (vector trong $$\mathbb{R}^3$$, tích vô hướng, trị riêng – vector riêng) và giải tích, bạn có thể nhìn rõ ba trụ cột toán học của cơ học lượng tử:
 
 ### 1. Giải tích hàm và Không gian Hilbert
-Khi đối tượng không còn là mũi tên 3 tọa độ mà là **một hàm số** $$\psi(x)$$ (vectơ vô hạn thành phần), **giải tích hàm** hỏi: *những tính chất nào của hình học Euclid còn sống sót?* **Không gian Hilbert** là phiên bản vô hạn chiều "ngoan ngoãn" nhất của $$\mathbb{C}^n$$: nó có **tích vô hướng** (nên vẫn có độ dài, góc vuông, định lý Pythagoras và chuỗi trực chuẩn như chuỗi Fourier) và có **tính đầy đủ** (mọi dãy Cauchy đều hội tụ về một phần tử nằm bên trong không gian, không bị "rơi ra lỗ thủng"). Ngoài cơ học lượng tử, không gian Hilbert là nền tảng của phương trình đạo hàm riêng (không gian Sobolev), xử lý tín hiệu và phương pháp hạt nhân (kernel methods) trong học máy.
+Khi đối tượng không còn là mũi tên 3 tọa độ mà là **một hàm số** $$\psi(x)$$ (vector vô hạn thành phần), **giải tích hàm** hỏi: *những tính chất nào của hình học Euclid còn sống sót?* **Không gian Hilbert** là phiên bản vô hạn chiều "ngoan ngoãn" nhất của $$\mathbb{C}^n$$: nó có **tích vô hướng** (nên vẫn có độ dài, góc vuông, định lý Pythagoras và chuỗi trực chuẩn như chuỗi Fourier) và có **tính đầy đủ** (mọi dãy Cauchy đều hội tụ về một phần tử nằm bên trong không gian, không bị "rơi ra lỗ thủng"). Ngoài cơ học lượng tử, không gian Hilbert là nền tảng của phương trình đạo hàm riêng (không gian Sobolev), xử lý tín hiệu và phương pháp hạt nhân (kernel methods) trong học máy.
 
 ### 2. Lý thuyết phổ và Toán tử tự liên hợp
-Với ma trận Hermite $$n \times n$$, ta luôn chéo hóa được nó bằng các trị riêng thực. Nhưng ở vô hạn chiều, một toán tử tự nhiên như toán tử vị trí $$(X\psi)(x) = x\psi(x)$$ trên $$L^2(\mathbb{R})$$ lại **không có bất kỳ vectơ riêng nào nằm trong $$L^2$$**! **Lý thuyết phổ** thay tập trị riêng rời rạc bằng **phổ** $$\sigma(A)$$ (gồm cả phần rời rạc như mức năng lượng nguyên tử hydro lẫn phần liên tục như hạt bay tự do), và đòi hỏi điều kiện **tự liên hợp** (chặt hơn đối xứng hình thức về miền xác định) để phổ luôn thực và có độ đo phổ chiếu trực giao.
+Với ma trận Hermite $$n \times n$$, ta luôn chéo hóa được nó bằng các trị riêng thực. Nhưng ở vô hạn chiều, một toán tử tự nhiên như toán tử vị trí $$(X\psi)(x) = x\psi(x)$$ trên $$L^2(\mathbb{R})$$ lại **không có bất kỳ vector riêng nào nằm trong $$L^2$$**! **Lý thuyết phổ** thay tập trị riêng rời rạc bằng **phổ** $$\sigma(A)$$ (gồm cả phần rời rạc như mức năng lượng nguyên tử hydro lẫn phần liên tục như hạt bay tự do), và đòi hỏi điều kiện **tự liên hợp** (chặt hơn đối xứng hình thức về miền xác định) để phổ luôn thực và có độ đo phổ chiếu trực giao.
 
 ### 3. Động lực học unita và Phân bố suy rộng
 Trong cơ học lượng tử, không chỉ độ lớn mà cả **pha** $$e^{i\theta}$$ tạo ra giao thoa, nên ta làm việc trên số phức. **Định lý Stone** nối một–một toán tử năng lượng tự liên hợp $$H$$ với nhóm phép quay bảo toàn độ dài $$U(t) = e^{-itH/\hbar}$$. Còn những đối tượng lý tưởng như hàm delta Dirac $$|x\rangle$$ hay sóng phẳng $$e^{ipx/\hbar}$$ (nằm ngoài $$L^2$$) được đặt trên nền tảng chặt chẽ nhờ **lý thuyết phân bố** của Schwartz và **không gian Hilbert trang bị**.
@@ -34,7 +34,7 @@ Trong cơ học lượng tử, không chỉ độ lớn mà cả **pha** $$e^{i\
 Sau bài học, bạn có thể:
 
 - Định nghĩa **không gian Hilbert** ở mức đại học (có tích vô hướng và đầy đủ), và cho ví dụ $$\mathbb{C}^n$$, $$L^2(\mathbb{R})$$.
-- Giải thích ý chính của quy tắc Born: xác suất được tính bằng $$\vert \langle\phi\vert \psi\rangle\vert ^2$$ với các vectơ đơn vị.
+- Giải thích ý chính của quy tắc Born: xác suất được tính bằng $$\vert \langle\phi\vert \psi\rangle\vert ^2$$ với các vector đơn vị.
 - Giải thích vì sao **đại lượng quan sát được** được mô hình bằng toán tử tự liên hợp (phổ thực, độ đo phổ gồm các phép chiếu trực giao).
 - Phác thảo **định lý phổ** cho ma trận Hermite, và ý chính của phiên bản vô hạn chiều cho toán tử không bị chặn.
 - Mô tả sự tiến hóa theo thời gian như một **nhóm unita** $$e^{-itH/\hbar}$$ sinh bởi Hamiltonian.
@@ -46,7 +46,7 @@ Sau bài học, bạn có thể:
 
 ## 1. Từ ma trận hữu hạn đến không gian Hilbert
 
-Một qubit được mô tả trong $$\mathbb{C}^2$$: trạng thái thuần là một vectơ đơn vị, sai khác một pha tổng thể. Hai qubit được mô tả trong $$\mathbb{C}^2\otimes\mathbb{C}^2\cong\mathbb{C}^4$$. Ở đây, cơ học lượng tử hữu hạn chiều thực chất là đại số tuyến tính quen thuộc với ma trận Hermite và phép quay unita.
+Một qubit được mô tả trong $$\mathbb{C}^2$$: trạng thái thuần là một vector đơn vị, sai khác một pha tổng thể. Hai qubit được mô tả trong $$\mathbb{C}^2\otimes\mathbb{C}^2\cong\mathbb{C}^4$$. Ở đây, cơ học lượng tử hữu hạn chiều thực chất là đại số tuyến tính quen thuộc với ma trận Hermite và phép quay unita.
 
 Các hệ liên tục cần không gian vô hạn chiều. Một hạt chuyển động trên đường thẳng có hàm sóng $$\psi\in L^2(\mathbb{R})$$ — tập các hàm bình phương khả tích $$\int_{-\infty}^{\infty} \vert \psi(x)\vert ^2\,dx < \infty$$ — với tích vô hướng
 
@@ -60,7 +60,7 @@ Chính **tính đầy đủ** (mọi dãy Cauchy đều hội tụ trong $$L^2$$
 
 ## 2. Trạng thái, tia và toán tử mật độ
 
-**Trạng thái thuần** là một vectơ đơn vị $$\psi$$, hay nói chính xác hơn là một **tia** $$\{e^{i\theta}\psi\}$$ (vì nhân toàn bộ vectơ với một số phức có môđun 1 không làm thay đổi bất kỳ xác suất đo nào). Một **đại lượng quan sát** $$A$$ là một ma trận Hermite trên $$\mathbb{C}^n$$, có các trị riêng thực $$a_k$$ và các vectơ riêng trực chuẩn $$u_k$$. Đo $$A$$ ở trạng thái $$\psi$$ cho kết quả $$a_k$$ với xác suất $$\vert \langle u_k\vert \psi\rangle\vert ^2$$ (trong trường hợp không suy biến).
+**Trạng thái thuần** là một vector đơn vị $$\psi$$, hay nói chính xác hơn là một **tia** $$\{e^{i\theta}\psi\}$$ (vì nhân toàn bộ vector với một số phức có môđun 1 không làm thay đổi bất kỳ xác suất đo nào). Một **đại lượng quan sát** $$A$$ là một ma trận Hermite trên $$\mathbb{C}^n$$, có các trị riêng thực $$a_k$$ và các vector riêng trực chuẩn $$u_k$$. Đo $$A$$ ở trạng thái $$\psi$$ cho kết quả $$a_k$$ với xác suất $$\vert \langle u_k\vert \psi\rangle\vert ^2$$ (trong trường hợp không suy biến).
 
 **Trạng thái hỗn hợp** xuất hiện khi ta không biết chắc hệ đang ở trạng thái thuần nào (ví dụ do tương tác với môi trường hoặc vướng víu với hệ khác mà ta bỏ qua). Khi đó ta dùng **toán tử mật độ** $$\rho\geq 0$$, $$\operatorname{tr}\rho=1$$, với giá trị kỳ vọng $$\operatorname{tr}(\rho A)$$. Thông tin lượng tử hữu hạn chiều gần như hoàn toàn dùng ngôn ngữ này.
 
@@ -68,7 +68,7 @@ Chính **tính đầy đủ** (mọi dãy Cauchy đều hội tụ trong $$L^2$$
 
 ## 3. Tính tự liên hợp và định lý phổ
 
-**Vì sao cần tự liên hợp?** Trong thực nghiệm, kết quả đo một đại lượng vật lý (năng lượng, vị trí, spin) phải là số thực. Một ma trận Hermite ($$A = A^\dagger$$) trên $$\mathbb{C}^n$$ luôn có các trị riêng thực và một cơ sở trực chuẩn gồm các vectơ riêng:
+**Vì sao cần tự liên hợp?** Trong thực nghiệm, kết quả đo một đại lượng vật lý (năng lượng, vị trí, spin) phải là số thực. Một ma trận Hermite ($$A = A^\dagger$$) trên $$\mathbb{C}^n$$ luôn có các trị riêng thực và một cơ sở trực chuẩn gồm các vector riêng:
 
 $$
 A = \sum_k a_k |u_k\rangle\langle u_k|.
@@ -98,7 +98,7 @@ $$
 i\hbar \frac{d}{dt}\psi(t) = H\psi(t) \quad\Longleftrightarrow\quad \psi(t)= e^{-itH/\hbar}\psi(0)
 $$
 
-với $$\psi(0)$$ nằm trong miền thích hợp (hoặc mở rộng liên tục cho mọi vectơ trong $$\mathcal{H}$$ nhờ nhóm unita $$U(t)=e^{-itH/\hbar}$$). Bảo toàn tổng xác suất theo thời gian chính là tính unita: $$\|\psi(t)\|=\|\psi(0)\|$$. Về trực giác hình học, tiến hóa lượng tử của một hệ cô lập chỉ là một **phép quay đều trong không gian Hilbert phức** — độ dài vectơ trạng thái không bao giờ đổi, chỉ có pha tương đối giữa các thành phần riêng xoay với các tần số khác nhau $$e^{-iE_k t/\hbar}$$.
+với $$\psi(0)$$ nằm trong miền thích hợp (hoặc mở rộng liên tục cho mọi vector trong $$\mathcal{H}$$ nhờ nhóm unita $$U(t)=e^{-itH/\hbar}$$). Bảo toàn tổng xác suất theo thời gian chính là tính unita: $$\|\psi(t)\|=\|\psi(0)\|$$. Về trực giác hình học, tiến hóa lượng tử của một hệ cô lập chỉ là một **phép quay đều trong không gian Hilbert phức** — độ dài vector trạng thái không bao giờ đổi, chỉ có pha tương đối giữa các thành phần riêng xoay với các tần số khác nhau $$e^{-iE_k t/\hbar}$$.
 
 ### Giải thích: từ Hamiltonian đến xác suất đo tại thời điểm $$t$$
 
@@ -108,7 +108,7 @@ $$
 H = \hbar\omega\,\sigma_x = \hbar\omega\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \qquad \psi(0) = |0\rangle = \begin{pmatrix} 1 \\ 0 \end{pmatrix}.
 $$
 
-1. **Chéo hóa $$H$$ (Định lý phổ):** Giải $$\det(H - E I) = 0$$ cho hai trị riêng thực $$E_+ = +\hbar\omega$$ và $$E_- = -\hbar\omega$$, với hai vectơ riêng trực chuẩn:
+1. **Chéo hóa $$H$$ (Định lý phổ):** Giải $$\det(H - E I) = 0$$ cho hai trị riêng thực $$E_+ = +\hbar\omega$$ và $$E_- = -\hbar\omega$$, với hai vector riêng trực chuẩn:
    $$
    |+\rangle = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ 1 \end{pmatrix}, \qquad |-\rangle = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ -1 \end{pmatrix}.
    $$
@@ -132,7 +132,7 @@ $$
 
 ## 4b. Đại lượng quan sát không giao hoán (gợi ý đọc thêm)
 
-Tính tự liên hợp bảo đảm từng đại lượng quan sát riêng lẻ hoạt động đúng. Nhưng một **cặp** đại lượng thì khác: nếu $$[A,B]\neq 0$$, hai toán tử không có chung một cơ sở gồm các vectơ riêng (chúng chỉ có thể có vectơ riêng chung trong hạch của giao hoán tử), và bất đẳng thức Robertson chặn dưới tích các độ lệch chuẩn bởi $$\tfrac12\bigl\vert \langle[A,B]\rangle\bigr\vert $$. Vị trí và xung lượng thỏa $$[X,P]=i\hbar$$, nên bất đẳng thức Fourier $$\sigma_x\sigma_p\ge\hbar/2$$ thực chất là một hệ quả trực tiếp của giao hoán tử. Bài đọc hiểu đầy đủ, gồm bất đẳng thức Kennard, dạng Weyl, ý chính của định lý Stone–von Neumann, và những thận trọng với hệ thức năng lượng–thời gian, là bài [Nguyên lý bất định]({{ site.baseurl }}/contents/vi/chapter06/06_29_Uncertainty_Principles/).
+Tính tự liên hợp bảo đảm từng đại lượng quan sát riêng lẻ hoạt động đúng. Nhưng một **cặp** đại lượng thì khác: nếu $$[A,B]\neq 0$$, hai toán tử không có chung một cơ sở gồm các vector riêng (chúng chỉ có thể có vector riêng chung trong hạch của giao hoán tử), và bất đẳng thức Robertson chặn dưới tích các độ lệch chuẩn bởi $$\tfrac12\bigl\vert \langle[A,B]\rangle\bigr\vert $$. Vị trí và xung lượng thỏa $$[X,P]=i\hbar$$, nên bất đẳng thức Fourier $$\sigma_x\sigma_p\ge\hbar/2$$ thực chất là một hệ quả trực tiếp của giao hoán tử. Bài đọc hiểu đầy đủ, gồm bất đẳng thức Kennard, dạng Weyl, ý chính của định lý Stone–von Neumann, và những thận trọng với hệ thức năng lượng–thời gian, là bài [Nguyên lý bất định]({{ site.baseurl }}/contents/vi/chapter06/06_29_Uncertainty_Principles/).
 
 ### Video ngắn: Hạt trong hộp: phổ và hồi sinh
 
@@ -146,7 +146,7 @@ Video dài khoảng 3 phút 12 giây, bản đầu chưa có lời (thuyết min
 
 ## 5. Delta Dirac, phân bố và sự trung thực
 
-Trong giáo trình vật lý, ta rất hay gặp ký hiệu $$\vert x\rangle$$ cho "trạng thái có vị trí chính xác tại $$x$$" với $$\langle x\vert x'\rangle = \delta(x-x')$$. Thực tế, hàm delta Dirac và sóng phẳng $$e^{ipx/\hbar}$$ **không nằm trong $$L^2(\mathbb{R})$$** (vì tích phân bình phương của chúng phân kỳ). Chúng là những lý tưởng hóa cực kỳ tiện dụng cho tính toán, nhưng không phải vectơ thật của không gian Hilbert.
+Trong giáo trình vật lý, ta rất hay gặp ký hiệu $$\vert x\rangle$$ cho "trạng thái có vị trí chính xác tại $$x$$" với $$\langle x\vert x'\rangle = \delta(x-x')$$. Thực tế, hàm delta Dirac và sóng phẳng $$e^{ipx/\hbar}$$ **không nằm trong $$L^2(\mathbb{R})$$** (vì tích phân bình phương của chúng phân kỳ). Chúng là những lý tưởng hóa cực kỳ tiện dụng cho tính toán, nhưng không phải vector thật của không gian Hilbert.
 
 **Lý thuyết phân bố** của Laurent Schwartz và **không gian Hilbert trang bị** (rigged Hilbert space — bộ ba $$\Phi \subset \mathcal{H} \subset \Phi'$$, với $$\Phi$$ là không gian các hàm thử rất mịn và $$\Phi'$$ là không gian các phiếm hàm tuyến tính trên đó) làm cho nhiều thao tác của Dirac trở nên chặt chẽ. Bài học ở đây là:
 
@@ -163,7 +163,7 @@ Tích phân đường (Feynman) là một cách trình bày khác, tương đư�
 | Không gian Hilbert, toán tử | Trạng thái và đại lượng quan sát trong cơ học lượng tử |
 | Định lý phổ | Phép đo và động lực học |
 | Đại số toán tử (von Neumann, C*) | Hệ vô hạn, lý thuyết trường lượng tử đại số |
-| Không gian Hilbert trang bị | Vectơ riêng suy rộng |
+| Không gian Hilbert trang bị | Vector riêng suy rộng |
 | Lý thuyết nửa nhóm | Hệ mở, động lực học tiêu tán |
 
 Hệ tiên đề của von Neumann đã biến cơ học ma trận và cơ học sóng, vốn ban đầu còn mang tính trực quan rời rạc, thành một khung giải tích thống nhất có thể kiểm tra chặt chẽ.

@@ -64,7 +64,7 @@ Phương trình đạo hàm riêng cho trường $$u(x,t)$$: chất lỏng (Navi
 
 ### Từ Stokes đến Maxwell: giải tích trên dạng vi phân trong một trang
 
-Trước khi đến lý thuyết gauge ở §5, vật lý môi trường liên tục đã dùng **mối liên hệ giữa đạo hàm cục bộ và tích phân toàn cục**. **Định lý Stokes** cổ điển (dạng giải tích vectơ): với trường vectơ trơn $$\mathbf F$$ và mặt định hướng $$S$$ có biên $$\partial S$$,
+Trước khi đến lý thuyết gauge ở §5, vật lý môi trường liên tục đã dùng **mối liên hệ giữa đạo hàm cục bộ và tích phân toàn cục**. **Định lý Stokes** cổ điển (dạng giải tích vector): với trường vector trơn $$\mathbf F$$ và mặt định hướng $$S$$ có biên $$\partial S$$,
 
 $$
 \oint_{\partial S} \mathbf F\cdot d\mathbf r
@@ -122,7 +122,7 @@ $$
 
 ## 3. Cơ học lượng tử như một lý thuyết toán tử
 
-Trạng thái là vectơ đơn vị (hoặc toán tử mật độ) trên không gian Hilbert $$\mathcal{H}$$. Đại lượng quan sát là toán tử tự liên hợp. Động lực học là nhóm unita $$e^{-itH/\hbar}$$ sinh bởi Hamiltonian $$H$$ (định lý Stone nối nhóm unita liên tục mạnh với toán tử sinh tự liên hợp). **Định lý phổ** giải thích vì sao "kết quả đo là trị riêng" với các toán tử đủ tốt — đồng thời xử lý cả phổ liên tục (như hạt chuyển động tự do không có hàm riêng bình phương khả tích!).
+Trạng thái là vector đơn vị (hoặc toán tử mật độ) trên không gian Hilbert $$\mathcal{H}$$. Đại lượng quan sát là toán tử tự liên hợp. Động lực học là nhóm unita $$e^{-itH/\hbar}$$ sinh bởi Hamiltonian $$H$$ (định lý Stone nối nhóm unita liên tục mạnh với toán tử sinh tự liên hợp). **Định lý phổ** giải thích vì sao "kết quả đo là trị riêng" với các toán tử đủ tốt — đồng thời xử lý cả phổ liên tục (như hạt chuyển động tự do không có hàm riêng bình phương khả tích!).
 
 Cơ học lượng tử chặt chẽ phải xử lý miền xác định của toán tử không bị chặn (chẳng hạn toán tử động lượng $$-i\hbar\frac{d}{dx}$$ trên đoạn $$[0,1]$$ có thể cho ra vật lý hoàn toàn khác nhau tùy điều kiện biên bạn đặt ở hai đầu!), tính tự liên hợp cốt yếu, lý thuyết tán xạ, và sự ổn định của vật chất (vì sao nguyên tử không sụp đổ thành hố năng lượng $$-\infty$$). Phần giải tích rất sâu, nhưng đem lại hiểu biết vật lý thật. Tích phân đường là công cụ heuristic rất mạnh của vật lý; làm chặt bằng lý thuyết độ đo thì tinh tế (thời gian ảo: độ đo Wiener; thời gian thực kiểu Feynman: khó hơn nhiều).
 
@@ -214,7 +214,7 @@ Phương trình nhiệt $$\partial_t u=\Delta u$$ trên $$\mathbb{R}^n$$ là ví
 
 ### Cơ học lượng tử chặt chẽ đem lại gì?
 
-Sách giáo khoa chéo hóa ma trận hữu hạn và bỏ qua miền xác định. Công việc chặt chẽ hỏi: Hamiltonian có tự liên hợp cốt yếu trên miền tự nhiên không? Các trạng thái tán xạ có tồn tại không? Phổ có ổn định dưới nhiễu không? Định lý ổn định của vật chất nói rằng năng lượng tỉ lệ với thể tích: một điều hiển nhiên về vật lý trở thành một kết quả giải tích khó. Khi được làm chặt, tích phân đường trở thành công cụ của lý thuyết trường lượng tử kiến thiết và cơ học thống kê, chứ không chỉ là ký hiệu hình thức.
+Sách giáo khoa chéo hóa ma trận hữu hạn và bỏ qua miền xác định. Công việc chặt chẽ hỏi: Hamiltonian có tự liên hợp cốt yếu trên miền tự nhiên không? Các trạng thái tán xạ có tồn tại không? Phổ có ổn định dưới nhiễu không? Định lý ổn định của vật chất nói rằng năng lượng tỷ lệ với thể tích: một điều hiển nhiên về vật lý trở thành một kết quả giải tích khó. Khi được làm chặt, tích phân đường trở thành công cụ của lý thuyết trường lượng tử kiến thiết và cơ học thống kê, chứ không chỉ là ký hiệu hình thức.
 
 | Chủ đề vật lý | Bài liên quan trong Chương 6 |
 |---------------|-----------------|

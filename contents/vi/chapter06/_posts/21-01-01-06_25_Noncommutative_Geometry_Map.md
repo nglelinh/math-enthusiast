@@ -30,7 +30,7 @@ C*-đại số mới chỉ cho ta *tô pô*. Muốn đo khoảng cách, độ co
 |-------------------------------|--------------------------------|
 | Không gian tô pô $$X$$ | C*-đại số không giao hoán $$A$$ |
 | Độ đo và tích phân | Đại số von Neumann và vết / tích phân Dixmier |
-| Phân thớ vectơ trên $$X$$ | Môđun xạ ảnh hữu hạn sinh trên $$A$$ (K-lý thuyết) |
+| Phân thớ vector trên $$X$$ | Môđun xạ ảnh hữu hạn sinh trên $$A$$ (K-lý thuyết) |
 | Metric đo khoảng cách $$d(x,y)$$ | Toán tử Dirac $$D$$ trong **bộ ba phổ** $$(A, \mathcal{H}, D)$$ |
 
 Ngoài toán thuần túy (như giải thích hiệu ứng Hall lượng tử số nguyên bằng K-lý thuyết không giao hoán của Jean Bellissard), NCG còn mở ra các chương trình nghiên cứu về trường Higgs (hình học gần giao hoán) và đại số Hopf trong tái chuẩn hóa (Connes–Kreimer).
@@ -90,7 +90,7 @@ Xét một không gian rời rạc chỉ gồm đúng **2 điểm** $$X = \{p_1,
    $$
    [D, a(f)] = \begin{pmatrix} 0 & m \\ m & 0 \end{pmatrix}\begin{pmatrix} f_1 & 0 \\ 0 & f_2 \end{pmatrix} - \begin{pmatrix} f_1 & 0 \\ 0 & f_2 \end{pmatrix}\begin{pmatrix} 0 & m \\ m & 0 \end{pmatrix} = \begin{pmatrix} 0 & m(f_2 - f_1) \\ m(f_1 - f_2) & 0 \end{pmatrix}.
    $$
-3. **Tính chuẩn toán tử $$\|[D, a(f)]\|$$:** Với mọi vectơ đơn vị $$(u, v)^T$$, ta có $$\|[D, a(f)](u,v)^T\|^2 = m^2\vert f_1 - f_2\vert ^2(\vert v\vert ^2 + \vert u\vert ^2) = m^2\vert f_1 - f_2\vert ^2$$, nên chuẩn toán tử bằng đúng
+3. **Tính chuẩn toán tử $$\|[D, a(f)]\|$$:** Với mọi vector đơn vị $$(u, v)^T$$, ta có $$\|[D, a(f)](u,v)^T\|^2 = m^2\vert f_1 - f_2\vert ^2(\vert v\vert ^2 + \vert u\vert ^2) = m^2\vert f_1 - f_2\vert ^2$$, nên chuẩn toán tử bằng đúng
    $$
    \|[D, a(f)]\| = m\,|f_1 - f_2|.
    $$

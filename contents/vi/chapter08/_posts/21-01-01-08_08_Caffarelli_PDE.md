@@ -95,7 +95,7 @@ Trước Caffarelli (thập niên 1970), người ta biết bài toán chướng
    - Đạo hàm bậc nhất $$u'$$ liên tục: $$u'(a^-) = u'(a^+) = -2a \approx -0.536$$ (nên $$u \in C^1$$).
    - **Đạo hàm bậc hai $$u''$$ bị nhảy bước đột ngột:** ngay bên trái $$a$$, $$u''(a^-) = \varphi''(a) = \mathbf{-2}$$; ngay bên phải $$a$$, sợi dây thẳng nên $$u''(a^+) = \mathbf{0}$$!
 
-Chính bước nhảy $$-2 \to 0$$ ấy giải thích vì sao độ trơn cao nhất có thể của nghiệm bài toán chướng ngại là **$$C^{1,1}$$** (đạo hàm bậc nhất Lipschitz, đạo hàm bậc hai bị chặn nhưng không liên tục)! Ở nhiều chiều ($$n \ge 2$$), sợi dây trở thành tấm màng cực tiểu hóa năng lượng Dirichlet $$\int \lvert\nabla v\rvert^2 dx$$ dưới ràng buộc $$v \ge \varphi$$, và mô thức của Caffarelli trở thành sách giáo khoa cho cả ngành: đặt tâm tại một điểm $$x_0$$ trên biên tự do, **phóng to liên tục** (đổi tỉ lệ), phân loại các nghiệm giới hạn thuần nhất cực kỳ đơn giản (chẳng hạn nửa không gian hoặc paraboloid), rồi dùng định lý cải thiện độ phẳng (*improvement of flatness*) để kéo tính trơn trở lại thang ban đầu.
+Chính bước nhảy $$-2 \to 0$$ ấy giải thích vì sao độ trơn cao nhất có thể của nghiệm bài toán chướng ngại là **$$C^{1,1}$$** (đạo hàm bậc nhất Lipschitz, đạo hàm bậc hai bị chặn nhưng không liên tục)! Ở nhiều chiều ($$n \ge 2$$), sợi dây trở thành tấm màng cực tiểu hóa năng lượng Dirichlet $$\int \lvert\nabla v\rvert^2 dx$$ dưới ràng buộc $$v \ge \varphi$$, và mô thức của Caffarelli trở thành sách giáo khoa cho cả ngành: đặt tâm tại một điểm $$x_0$$ trên biên tự do, **phóng to liên tục** (đổi tỷ lệ), phân loại các nghiệm giới hạn thuần nhất cực kỳ đơn giản (chẳng hạn nửa không gian hoặc paraboloid), rồi dùng định lý cải thiện độ phẳng (*improvement of flatness*) để kéo tính trơn trở lại thang ban đầu.
 
 ### Video ngắn: Bài toán chướng ngại và biên tự do
 
@@ -155,7 +155,7 @@ Giải Abel 2023 vinh danh một chương trình nghiên cứu trọn đời: d�
 
 ### Phóng đại như một phương pháp (một đoạn dùng lại được)
 
-Xuyên suốt lý thuyết biên tự do, động tác chuẩn là: tại một điểm $$x_0$$ trên biên tự do, ta đặt "kính hiển vi" đổi tỉ lệ
+Xuyên suốt lý thuyết biên tự do, động tác chuẩn là: tại một điểm $$x_0$$ trên biên tự do, ta đặt "kính hiển vi" đổi tỷ lệ
 
 $$
 u_r(x) = \frac{u(x_0 + r x)}{\text{normalization}(r)}

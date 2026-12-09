@@ -84,7 +84,7 @@ $$
 
 Hãy chú ý hệ quả gây sốc: giả sử bạn đặt một thế chuẩn **hằng số** trong không gian ($$A_1 = T_1,\, A_2 = T_2$$). Trong điện từ học $$U(1)$$, đạo hàm của hằng số bằng 0 và số thực giao hoán nên cường độ trường $$F_{12} = 0$$. Nhưng trong Yang–Mills $$SU(2)$$, dù $$\partial_\mu A_\nu = 0$$, độ cong $$F_{12} = [T_1, T_2] \neq 0$$! Các thành phần của trường tự tương tác trực tiếp với chính nhau — hệt như số hạng $$(u\cdot\nabla)u$$ trong Navier–Stokes!
 
-**Tác dụng Yang–Mills** cổ điển trong bốn chiều tỉ lệ với
+**Tác dụng Yang–Mills** cổ điển trong bốn chiều tỷ lệ với
 
 $$
 S[A] = \int \operatorname{tr}(F\wedge \star F).

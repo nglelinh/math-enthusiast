@@ -8,7 +8,7 @@ categories:
 - chapter04
 ---
 
-Hơn 2.200 năm trước, từ thành Syracuse, Archimedes gửi cho người bạn Eratosthenes ở Alexandria một bài thơ tiếng Hy Lạp dài 44 câu với lời thách đố hóm hỉnh: hãy tính xem đàn bò linh thiêng của thần Mặt Trời đang gặm cỏ trên đảo Sicily có tất cả bao nhiêu con. Đọc nửa đầu bài thơ, ai cũng nghĩ đây chỉ là một bài toán giải hệ tỉ lệ bậc phổ thông. Nhưng hai câu cuối bất ngờ thả vào hai điều kiện hình học tưởng chừng vô hại — biến bài thơ cổ thành một con quái vật **phương trình Pell**. Đàn bò nhỏ nhất thỏa mọi điều kiện có tới **206.545 chữ số**: một con số khổng lồ đến mức phải in kín hàng chục trang giấy và lớn hơn số nguyên tử trong vũ trụ quan sát được hàng trăm nghìn bậc lũy thừa!
+Hơn 2.200 năm trước, từ thành Syracuse, Archimedes gửi cho người bạn Eratosthenes ở Alexandria một bài thơ tiếng Hy Lạp dài 44 câu với lời thách đố hóm hỉnh: hãy tính xem đàn bò linh thiêng của thần Mặt Trời đang gặm cỏ trên đảo Sicily có tất cả bao nhiêu con. Đọc nửa đầu bài thơ, ai cũng nghĩ đây chỉ là một bài toán giải hệ tỷ lệ bậc phổ thông. Nhưng hai câu cuối bất ngờ thả vào hai điều kiện hình học tưởng chừng vô hại — biến bài thơ cổ thành một con quái vật **phương trình Pell**. Đàn bò nhỏ nhất thỏa mọi điều kiện có tới **206.545 chữ số**: một con số khổng lồ đến mức phải in kín hàng chục trang giấy và lớn hơn số nguyên tử trong vũ trụ quan sát được hàng trăm nghìn bậc lũy thừa!
 
 Bài học này giải mã cú sốc đó, đồng thời mở nắp chiếc hộp động cơ đứng sau nó: phương trình $$x^2-dy^2=1$$, luật nhóm đại số biến một nghiệm thành vô hạn nghiệm, và thuật toán phân số liên tục tinh tế để săn tìm nghiệm đầu tiên.
 
@@ -49,7 +49,7 @@ Khi ấy, tìm nghiệm nguyên của phương trình Pell chính là đi tìm c
 
 ## 1. Bài thơ không phải câu đố dân gian
 
-Gọi $$W,B,Y,D$$ là số **bò đực** màu trắng, đen, vàng, đốm, và $$w,b,y,d$$ là số **bò cái** cùng màu. Bảy điều kiện tỉ lệ của Archimedes đều là tuyến tính:
+Gọi $$W,B,Y,D$$ là số **bò đực** màu trắng, đen, vàng, đốm, và $$w,b,y,d$$ là số **bò cái** cùng màu. Bảy điều kiện tỷ lệ của Archimedes đều là tuyến tính:
 
 $$
 \begin{aligned}
@@ -63,7 +63,7 @@ y &= \tfrac{13}{42}(W+w).
 \end{aligned}
 $$
 
-Tám ẩn nguyên dương với bảy quan hệ độc lập cho ta một **họ nghiệm phụ thuộc một tham số** (mọi ẩn đều tỉ lệ với một số nguyên dương $$k$$). Riêng nghiệm dương nhỏ nhất (ứng với $$k=1$$) đã có tổng đàn là
+Tám ẩn nguyên dương với bảy quan hệ độc lập cho ta một **họ nghiệm phụ thuộc một tham số** (mọi ẩn đều tỷ lệ với một số nguyên dương $$k$$). Riêng nghiệm dương nhỏ nhất (ứng với $$k=1$$) đã có tổng đàn là
 
 $$
 W+B+Y+D+w+b+y+d = 50{,}389{,}082
@@ -198,7 +198,7 @@ Ta bắt được ngay nghiệm cơ bản $$(x_1, y_1) = (8, 3)$$! Và bình ph�
 
 Để hiểu trọn vẹn bộ máy đứng sau bài toán đàn bò mà không bị rối, hãy đọc chậm chuỗi 4 bước sau:
 
-1. **Rút gọn bài toán hình học về phương trình Diophantine:** Hệ 7 tỉ lệ tuyến tính chốt đàn bò theo 1 tham số $$k$$; hai điều kiện "số chính phương" và "số tam giác" ép $$k$$ phải thỏa $$u^2 - 4{,}729{,}494\, v^2 = 1$$.
+1. **Rút gọn bài toán hình học về phương trình Diophantine:** Hệ 7 tỷ lệ tuyến tính chốt đàn bò theo 1 tham số $$k$$; hai điều kiện "số chính phương" và "số tam giác" ép $$k$$ phải thỏa $$u^2 - 4{,}729{,}494\, v^2 = 1$$.
 2. **Dịch sang ngôn ngữ xấp xỉ số vô tỉ:** Vì $$\lvert x/y - \sqrt{d}\rvert \approx \frac{1}{2\sqrt{d}\,y^2}$$, mọi nghiệm Pell bắt buộc phải nằm trong danh sách các phân số xấp xỉ tốt nhất (tiệm cận phân số liên tục) của $$\sqrt{d}$$.
 3. **Tính tuần hoàn đảm bảo luôn có nghiệm cơ bản (Lagrange):** Khai triển phân số liên tục của $$\sqrt{d}$$ luôn lặp tuần hoàn; điểm kết thúc chu kỳ đầu tiên chắc chắn cho một cặp $$(p, q)$$ có $$p^2 - dq^2 = \pm 1$$ (nếu là $$-1$$ thì bình phương lên để được $$+1$$).
 4. **Cấu trúc nhóm sinh ra vô hạn nghiệm và giải thích sự bùng nổ chữ số:** Trong vành $$\mathbb{Z}[\sqrt{d}]$$, mọi nghiệm dương chỉ là lũy thừa $$(x_1 + y_1\sqrt{d})^n$$ của đơn vị cơ bản. Chu kỳ phân số liên tục càng dài thì nghiệm cơ bản $$x_1$$ tăng theo **hàm mũ** — khiến $$d=61$$ vọt lên 10 chữ số, còn $$d=4{,}729{,}494$$ bùng nổ tới 206.545 chữ số!

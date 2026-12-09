@@ -143,7 +143,7 @@ Mật mã cần những bài toán khó **trung bình** trên một phân phối
 
 ### Xấp xỉ và bài toán có điều kiện hứa (promise problem)
 
-Khi việc tối ưu chính xác là NP-khó, ta hỏi về nghiệm xấp xỉ trong hệ số $$\rho$$. Định lý PCP và hệ thống các kết quả về độ khó của việc xấp xỉ giải thích vì sao một số tỉ lệ xấp xỉ là không thể đạt được nếu $$\mathbf{P}\neq\mathbf{NP}$$. Bài toán có điều kiện hứa (đáp án có hoặc không, cách nhau bởi một khoảng trống) xuất hiện trong kiểm thử tính chất và trong độ phức tạp lượng tử. Những phân biệt này quan trọng khi ai đó tuyên bố AI “giải” một bài toán tổ hợp khó: thường đó là nghiệm xấp xỉ, hoặc giới hạn trong một họ thể hiện hẹp, hoặc là thuật toán thời gian mũ chạy trên $$n$$ nhỏ.
+Khi việc tối ưu chính xác là NP-khó, ta hỏi về nghiệm xấp xỉ trong hệ số $$\rho$$. Định lý PCP và hệ thống các kết quả về độ khó của việc xấp xỉ giải thích vì sao một số tỷ lệ xấp xỉ là không thể đạt được nếu $$\mathbf{P}\neq\mathbf{NP}$$. Bài toán có điều kiện hứa (đáp án có hoặc không, cách nhau bởi một khoảng trống) xuất hiện trong kiểm thử tính chất và trong độ phức tạp lượng tử. Những phân biệt này quan trọng khi ai đó tuyên bố AI “giải” một bài toán tổ hợp khó: thường đó là nghiệm xấp xỉ, hoặc giới hạn trong một họ thể hiện hẹp, hoặc là thuật toán thời gian mũ chạy trên $$n$$ nhỏ.
 
 ---
 

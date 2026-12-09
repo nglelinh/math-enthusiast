@@ -25,7 +25,7 @@ Sau bài tùy chọn này, bạn có thể:
 
 Ba cập nhật trong bài đại diện cho ba câu hỏi toán–tin sắc bén nhất của giai đoạn 2022–2026:
 
-1. **Tối ưu hóa dưới ràng buộc ngân sách tính toán (Compute-Optimal Scaling):** Huấn luyện một mô hình ngôn ngữ có $$N$$ tham số trên $$D$$ token tốn xấp xỉ $$C \approx 6ND$$ phép tính dấu phẩy động (FLOPs). Thay vì tối ưu không ràng buộc, Hoffmann và cộng sự (2022) giải bài toán tối ưu có ràng buộc: *với ngân sách $$C$$ cố định, chọn cặp $$(N, D)$$ nào để hàm mất mát đạt cực tiểu?* Kết quả thực nghiệm cho thấy $$N$$ và $$D$$ cần tăng theo tỉ lệ cân bằng (khoảng **20 token cho mỗi tham số** — do đó mô hình Chinchilla 70 tỉ tham số huấn luyện trên 1.4 nghìn tỉ token đánh bại hoàn toàn mô hình Gopher 280 tỉ tham số nhưng thiếu dữ liệu!).
+1. **Tối ưu hóa dưới ràng buộc ngân sách tính toán (Compute-Optimal Scaling):** Huấn luyện một mô hình ngôn ngữ có $$N$$ tham số trên $$D$$ token tốn xấp xỉ $$C \approx 6ND$$ phép tính dấu phẩy động (FLOPs). Thay vì tối ưu không ràng buộc, Hoffmann và cộng sự (2022) giải bài toán tối ưu có ràng buộc: *với ngân sách $$C$$ cố định, chọn cặp $$(N, D)$$ nào để hàm mất mát đạt cực tiểu?* Kết quả thực nghiệm cho thấy $$N$$ và $$D$$ cần tăng theo tỷ lệ cân bằng (khoảng **20 token cho mỗi tham số** — do đó mô hình Chinchilla 70 tỉ tham số huấn luyện trên 1.4 nghìn tỉ token đánh bại hoàn toàn mô hình Gopher 280 tỉ tham số nhưng thiếu dữ liệu!).
 2. **Học tăng cường trong môi trường chứng minh hình thức (Formal Mathematical Reasoning):** Điểm yếu cố hữu của LLM khi làm toán bằng tiếng tự nhiên là khó kiểm soát bước suy luận sai. Khi chuyển sang ngôn ngữ trợ lý chứng minh như **Lean 4**, mỗi bước chứng minh (tactic) là một nước đi trong trò chơi logic, và **kernel** (hạt nhân kiểm chứng nhỏ gọn) trả về tín hiệu Đúng/Sai tuyệt đối chính xác. Học tăng cường (như AlphaProof) tận dụng chính tín hiệu không-ảo-giác này để tìm kiếm chứng minh ở tầm huy chương bạc IMO 2024.
 3. **Học máy nhân quả trên dữ liệu chuỗi thời gian (Sequential Causal Inference):** Trong y khoa (như hồ sơ ICU theo từng giờ), liều thuốc $$A_t$$ tại giờ $$t$$ phụ thuộc vào chỉ số bệnh nhân $$X_t$$ và các liều trước đó — tạo nên mạng lưới biến nhiễu phụ thuộc thời gian (*time-varying confounding*). **Causal Transformer** kết hợp cơ chế tự chú ý với hàm mất mát đối kháng để học biểu diễn ẩn trung hòa biến nhiễu, giúp ước lượng câu hỏi phản thực *"nếu đổi phác đồ điều trị từ giờ thứ 3 thì diễn biến bệnh nhân sẽ ra sao?"*.
 
@@ -43,7 +43,7 @@ Hãy tự tay thực hiện hai phép tính ngắn để thấy các thuật ng�
 
 **Phần A — Chia một ngân sách GPU cố định $$C = 6 \times 10^{23}$$ FLOPs.** Với công thức gần đúng $$C \approx 6ND$$, ngân sách cố định tương đương ràng buộc tích $$N \cdot D = 10^{23}$$. Hãy so sánh hai chiến lược phân bổ trên cùng một hóa đơn tiền điện GPU:
 - **Chiến lược A (kiểu Gopher — bơm to mô hình):** Chọn $$N_A = 280 \times 10^9$$ tham số (280 tỉ). Khi đó lượng dữ liệu tối đa còn lại chỉ là $$D_A = \dfrac{10^{23}}{2{,}8 \times 10^{11}} \approx \mathbf{357 \times 10^9}$$ token — tức chỉ khoảng $$1{,}28$$ token cho mỗi tham số (mô hình "đói dữ liệu" nghiêm trọng!).
-- **Chiến lược B (kiểu Chinchilla — giữ tỉ lệ vàng $$D \approx 20N$$):** Thế $$D = 20N$$ vào $$N \cdot D = 10^{23}$$:
+- **Chiến lược B (kiểu Chinchilla — giữ tỷ lệ vàng $$D \approx 20N$$):** Thế $$D = 20N$$ vào $$N \cdot D = 10^{23}$$:
 
 $$
 20 N_B^2 = 10^{23} \implies N_B = \sqrt{5 \times 10^{21}} \approx \mathbf{70{,}7 \times 10^9\text{ tham số}} \quad (\approx 70\text{B}),

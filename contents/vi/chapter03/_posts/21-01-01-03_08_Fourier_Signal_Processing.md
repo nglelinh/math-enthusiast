@@ -151,7 +151,7 @@ x_n = \frac{1}{4}\bigl(2e^{i\pi n/2} + 2e^{-i\pi n/2}\bigr) = \cos\Bigl(\frac{\p
 $$
 Không hề mất một giọt thông tin nào — DFT chỉ đơn giản là một phép nhân ma trận đổi cơ sở!
 
-Nếu tính trực tiếp theo định nghĩa (nhân ma trận $$N\times N$$ với vectơ), ta tốn $$O(N^2)$$ phép tính. Năm 1965, Cooley và Tukey công bố thuật toán **Biến đổi Fourier nhanh (FFT)** (vốn đã có mầm mống từ Gauss năm 1805), khai thác tính đối xứng của căn bậc $$N$$ của đơn vị để chia đôi bài toán đệ quy và hạ độ phức tạp xuống còn $$O(N\log N)$$.
+Nếu tính trực tiếp theo định nghĩa (nhân ma trận $$N\times N$$ với vector), ta tốn $$O(N^2)$$ phép tính. Năm 1965, Cooley và Tukey công bố thuật toán **Biến đổi Fourier nhanh (FFT)** (vốn đã có mầm mống từ Gauss năm 1805), khai thác tính đối xứng của căn bậc $$N$$ của đơn vị để chia đôi bài toán đệ quy và hạ độ phức tạp xuống còn $$O(N\log N)$$.
 
 **Con số cho thấy bước nhảy vọt kinh khủng của FFT.** Xét một đoạn âm thanh chuẩn CD dài khoảng 24 giây: $$N = 2^{20} \approx 1{.}048{.}576$$ mẫu.
 - Tính DFT trực tiếp: $$N^2 \approx 1{,}1 \times 10^{12}$$ phép tính (hơn **1 nghìn tỷ** phép tính — không thể chạy thời gian thực trên điện thoại).

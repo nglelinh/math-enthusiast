@@ -11,7 +11,7 @@ lesson_type: required
 
 Khi bạn gõ một câu hỏi vào một mô hình ngôn ngữ lớn và nhận lại câu trả lời trôi chảy sau một giây, bên trong hàng nghìn con chip GPU đang nóng lên kia thực chất đang diễn ra chuyện gì? Máy tính không "hiểu tiếng Việt" hay "suy nghĩ bằng hình ảnh" theo cách con người tưởng tượng. Thứ duy nhất nó thực hiện hàng nghìn tỷ lần mỗi giây là **nhân các bảng số khổng lồ với nhau**, cộng thêm một số dịch, bẻ cong nhẹ bằng một hàm phi tuyến đơn giản, rồi lặp đi lặp lại.
 
-Từ hệ thống gợi ý phim trên Netflix, nhận diện khuôn mặt trên điện thoại cho đến các mô hình Transformer hàng trăm tỷ tham số, tất cả đều nói chung một thứ ngôn ngữ cổ điển đã có từ thế kỷ XIX: **vectơ, ma trận và ánh xạ tuyến tính**.
+Từ hệ thống gợi ý phim trên Netflix, nhận diện khuôn mặt trên điện thoại cho đến các mô hình Transformer hàng trăm tỷ tham số, tất cả đều nói chung một thứ ngôn ngữ cổ điển đã có từ thế kỷ XIX: **vector, ma trận và ánh xạ tuyến tính**.
 
 Bài học này không dừng ở câu khẩu hiệu "AI dùng nhiều toán". Chúng ta sẽ đi thẳng vào từng bánh răng để thấy rõ *chính xác phép toán đại số tuyến tính nào* đứng sau việc biểu diễn dữ liệu, nén thông tin, huấn luyện và suy luận của trí tuệ nhân tạo hiện đại.
 
@@ -23,7 +23,7 @@ Bài học này không dừng ở câu khẩu hiệu "AI dùng nhiều toán". C
 
 Sau bài học, bạn có thể:
 
-- Xem mỗi mẫu dữ liệu là một vectơ và cả tập dữ liệu là một ma trận; đo độ giống nhau bằng tích vô hướng và chuẩn.
+- Xem mỗi mẫu dữ liệu là một vector và cả tập dữ liệu là một ma trận; đo độ giống nhau bằng tích vô hướng và chuẩn.
 - Giải thích lớp $$x\mapsto Wx+b$$, và vì sao xếp chồng các ánh xạ tuyến tính mà không có phi tuyến thì chỉ thu được một ánh xạ affine.
 - Nêu được SVD/PCA cho ta biết điều gì (các hướng chính, nén dữ liệu, cấu trúc hạng thấp).
 - Nối việc huấn luyện với giải tích nhiều biến: hàm mất mát, gradient, quy tắc dây chuyền (lan truyền ngược).
@@ -42,7 +42,7 @@ Sau bài học, bạn có thể:
 
 Ngành này xoay quanh bốn trụ cột lớn gắn chặt với thực tế:
 
-1. **Không gian vectơ & Hệ tọa độ:** biến mọi đối tượng phức tạp (ảnh, âm thanh, câu văn, hồ sơ người dùng) thành một điểm trong không gian $$\mathbb{R}^d$$ để có thể cộng, nhân tỉ lệ và đo khoảng cách.
+1. **Không gian vector & Hệ tọa độ:** biến mọi đối tượng phức tạp (ảnh, âm thanh, câu văn, hồ sơ người dùng) thành một điểm trong không gian $$\mathbb{R}^d$$ để có thể cộng, nhân tỷ lệ và đo khoảng cách.
 2. **Ma trận như một phép biến đổi hình học:** thay vì xem ma trận $$W$$ là một bảng số tĩnh, hãy xem nó là một cỗ máy *xoay, kéo giãn, chiếu hoặc gập* cả không gian dữ liệu sang một không gian mới nơi dữ liệu dễ phân tách hơn.
 3. **Tích vô hướng & Trực giao:** cung cấp khái niệm *góc* và *độ giống nhau* trong không gian hàng nghìn chiều — nền tảng của tìm kiếm ngữ nghĩa (vector search), cơ chế attention và phép chiếu bình phương tối thiểu.
 4. **Phân tích ma trận (Giá trị riêng, SVD):** tìm ra những "trục xương sống" quan trọng nhất của một phép biến đổi hoặc một bảng dữ liệu khổng lồ, cho phép nén dữ liệu, khử nhiễu và chẩn đoán sự ổn định của hệ thống.
@@ -53,9 +53,9 @@ Nói ngắn gọn: **máy tính chỉ giỏi cộng và nhân song song trên m�
 
 ## 1. Nhìn dữ liệu như hình học
 
-Một ảnh xám nhỏ kích thước $$28\times 28$$ điểm ảnh thực chất là một vectơ trong $$\mathbb{R}^{784}$$. Biểu diễn nhúng (embedding) của một câu văn trong mô hình ngôn ngữ là một vectơ trong $$\mathbb{R}^{1536}$$ hay $$\mathbb{R}^{4096}$$. Cả một lô gồm $$n$$ mẫu, mỗi mẫu có $$d$$ đặc trưng, xếp thành một ma trận $$X\in\mathbb{R}^{n\times d}$$. Khi mọi thứ trở thành điểm trong không gian, khoảng cách, góc, hình chiếu và siêu phẳng lập tức trở thành ngôn ngữ tự nhiên để phân loại và tìm kiếm.
+Một ảnh xám nhỏ kích thước $$28\times 28$$ điểm ảnh thực chất là một vector trong $$\mathbb{R}^{784}$$. Biểu diễn nhúng (embedding) của một câu văn trong mô hình ngôn ngữ là một vector trong $$\mathbb{R}^{1536}$$ hay $$\mathbb{R}^{4096}$$. Cả một lô gồm $$n$$ mẫu, mỗi mẫu có $$d$$ đặc trưng, xếp thành một ma trận $$X\in\mathbb{R}^{n\times d}$$. Khi mọi thứ trở thành điểm trong không gian, khoảng cách, góc, hình chiếu và siêu phẳng lập tức trở thành ngôn ngữ tự nhiên để phân loại và tìm kiếm.
 
-Tích vô hướng $$\langle u,v\rangle=u^\top v$$ và độ tương đồng cosine $$\cos\theta = \frac{u^\top v}{\|u\|\,\|v\|}$$ đo mức độ "cùng hướng" của hai vectơ.
+Tích vô hướng $$\langle u,v\rangle=u^\top v$$ và độ tương đồng cosine $$\cos\theta = \frac{u^\top v}{\|u\|\,\|v\|}$$ đo mức độ "cùng hướng" của hai vector.
 
 **Ví dụ số trực quan.** Giả sử ta biểu diễn gu xem phim bằng 3 trục `[hành động, tình cảm, khoa học viễn tưởng]`:
 - Người dùng A: $$u = (5, 1, 4)$$
@@ -66,7 +66,7 @@ Tích vô hướng $$\langle u,v\rangle=u^\top v$$ và độ tương đồng cos
 
 <div class="textbook-statement" markdown="1">
 **Ý chính.**  
-*Học máy biến dữ liệu thô thành vectơ, rồi học một chuỗi biến đổi hình học sao cho bài toán phân loại hay dự đoán trở nên dễ giải chỉ bằng một lát cắt phẳng.*
+*Học máy biến dữ liệu thô thành vector, rồi học một chuỗi biến đổi hình học sao cho bài toán phân loại hay dự đoán trở nên dễ giải chỉ bằng một lát cắt phẳng.*
 </div>
 
 ---
@@ -79,7 +79,7 @@ $$
 x \mapsto \sigma(Wx + b),
 $$
 
-trong đó $$W$$ là ma trận trọng số, $$b$$ là vectơ hệ số dịch (bias), còn $$\sigma$$ là hàm phi tuyến áp lên từng tọa độ (phổ biến nhất là $$\mathrm{ReLU}(z)=\max(0,z)$$ hoặc GELU).
+trong đó $$W$$ là ma trận trọng số, $$b$$ là vector hệ số dịch (bias), còn $$\sigma$$ là hàm phi tuyến áp lên từng tọa độ (phổ biến nhất là $$\mathrm{ReLU}(z)=\max(0,z)$$ hoặc GELU).
 
 **Vì sao bắt buộc phải có $$\sigma$$?** Nếu bỏ $$\sigma$$ đi, bạn có xếp chồng 100 lớp lên nhau thì toàn bộ mạng vẫn sụp đổ thành **một lớp duy nhất**:
 
@@ -93,7 +93,7 @@ Về mặt phần cứng, quá trình suy luận chỉ là chuỗi phép nhân m
 
 ### Giải thích: Vì sao nhân ma trận + ReLU lại tạo ra khả năng phân loại phức tạp?
 
-1. **Nhúng dữ liệu vào không gian vectơ:** ảnh, âm thanh hay câu chữ được chuyển thành các điểm $$x \in \mathbb{R}^d$$; lúc đầu hai lớp dữ liệu (ví dụ ảnh mèo và ảnh chó) xoắn chặt vào nhau nên không có mặt phẳng nào cắt tách chúng ra được.
+1. **Nhúng dữ liệu vào không gian vector:** ảnh, âm thanh hay câu chữ được chuyển thành các điểm $$x \in \mathbb{R}^d$$; lúc đầu hai lớp dữ liệu (ví dụ ảnh mèo và ảnh chó) xoắn chặt vào nhau nên không có mặt phẳng nào cắt tách chúng ra được.
 2. **Biến đổi affine + gấp không gian từng lớp:** mỗi lớp $$h^{(\ell+1)} = \mathrm{ReLU}(W^{(\ell)}h^{(\ell)}+b^{(\ell)})$$ xoay, kéo giãn rồi gấp nhẹ không gian dữ liệu. Qua $$L$$ lớp, số mảnh gấp tuyến tính tăng theo cấp số mũ theo độ sâu $$L$$.
 3. **Tách phẳng ở lớp cuối cùng:** mục tiêu của toàn bộ các lớp ẩn chỉ là *gỡ rối* đám mây dữ liệu sao cho đến lớp cuối cùng, mèo nằm hẳn một bên và chó nằm hẳn bên kia của một siêu phẳng $$w^\top h + b = 0$$.
 4. **Cập nhật ma trận bằng đạo hàm:** sai số dự đoán được truyền ngược về từng phần tử của ma trận $$W^{(\ell)}$$ nhờ quy tắc dây chuyền để tinh chỉnh góc xoay và nếp gấp tốt hơn sau mỗi lô dữ liệu.
@@ -110,7 +110,7 @@ $$
 h^{(\ell+1)}=\sigma\bigl(W^{(\ell)}h^{(\ell)}+b^{(\ell)}\bigr).
 $$
 
-Với bài toán phân loại, lớp cuối cùng thường là tuyến tính rồi qua softmax: điểm số (logit) cho các lớp là $$Wh+b$$, và softmax biến các điểm số này thành một vectơ xác suất dương có tổng bằng 1. Phần tạo ra ranh giới phân tách vẫn là đại số tuyến tính; xác suất chỉ là cách đọc kết quả dễ hiểu cho con người.
+Với bài toán phân loại, lớp cuối cùng thường là tuyến tính rồi qua softmax: điểm số (logit) cho các lớp là $$Wh+b$$, và softmax biến các điểm số này thành một vector xác suất dương có tổng bằng 1. Phần tạo ra ranh giới phân tách vẫn là đại số tuyến tính; xác suất chỉ là cách đọc kết quả dễ hiểu cho con người.
 
 <div class="textbook-theorem" markdown="1">
 **Định lý xấp xỉ phổ quát.** Một mạng nông (chỉ một tầng ẩn) nhưng đủ rộng có thể xấp xỉ mọi hàm liên tục trên một tập đóng bị chặn.
@@ -134,7 +134,7 @@ Nếu chỉ giữ lại $$k$$ giá trị kỳ dị lớn nhất và bỏ phần 
 
 **Ví dụ số về sức mạnh nén của SVD.** Một bức ảnh xám độ phân giải $$1000 \times 1000$$ cần lưu $$1{.}000{.}000$$ con số. Nếu ta dùng SVD và chỉ giữ lại $$k=50$$ thành phần kỳ dị lớn nhất, ta chỉ cần lưu $$50$$ cột của $$U$$, $$50$$ cột của $$V$$ và $$50$$ giá trị $$\sigma_i$$ — tổng cộng $$50 \times (1000 + 1000 + 1) = 100{.}050$$ con số, **giảm dung lượng tới 90%** mà mắt thường gần như không thấy khác biệt!
 
-**PCA (phân tích thành phần chính)** chính là ứng dụng của SVD vào bảng dữ liệu đã trừ trung bình: tìm các hướng trực giao mà dữ liệu biến thiên mạnh nhất. Trong hệ gợi ý phim (như bài toán Netflix Prize), ma trận đánh giá người dùng – phim khổng lồ được xấp xỉ bằng tích hạng thấp $$UV^\top$$ (mỗi người dùng và mỗi phim chỉ cần một vectơ 20–50 "sở thích ẩn"). Ngay cả kỹ thuật tinh chỉnh LLM hiện đại như **LoRA** cũng dựa trực tiếp vào ý tưởng cập nhật trọng số bằng ma trận hạng thấp $$\Delta W = AB$$ để tiết kiệm bộ nhớ GPU!
+**PCA (phân tích thành phần chính)** chính là ứng dụng của SVD vào bảng dữ liệu đã trừ trung bình: tìm các hướng trực giao mà dữ liệu biến thiên mạnh nhất. Trong hệ gợi ý phim (như bài toán Netflix Prize), ma trận đánh giá người dùng – phim khổng lồ được xấp xỉ bằng tích hạng thấp $$UV^\top$$ (mỗi người dùng và mỗi phim chỉ cần một vector 20–50 "sở thích ẩn"). Ngay cả kỹ thuật tinh chỉnh LLM hiện đại như **LoRA** cũng dựa trực tiếp vào ý tưởng cập nhật trọng số bằng ma trận hạng thấp $$\Delta W = AB$$ để tiết kiệm bộ nhớ GPU!
 
 <div class="textbook-statement" markdown="1">
 **Ý chính.**  
@@ -153,7 +153,7 @@ Video dài khoảng 3 phút 30 giây, bản đầu chưa có lời (thuyết min
 
 ## 5. Gradient: giải tích trên không gian tham số
 
-Huấn luyện một mô hình AI là bài toán tìm bộ tham số $$\theta$$ (toàn bộ các ma trận trọng số $$W$$ và vectơ $$b$$) sao cho hàm mất mát $$L(\theta)$$ nhỏ nhất trên dữ liệu. Mỗi bước cập nhật có dạng:
+Huấn luyện một mô hình AI là bài toán tìm bộ tham số $$\theta$$ (toàn bộ các ma trận trọng số $$W$$ và vector $$b$$) sao cho hàm mất mát $$L(\theta)$$ nhỏ nhất trên dữ liệu. Mỗi bước cập nhật có dạng:
 
 $$
 \theta \leftarrow \theta - \eta \nabla_\theta L(\theta).
@@ -227,22 +227,22 @@ Nhìn kết quả ta thấy ngay cơ chế: token 1 chia đều sự chú ý 50%
 
 ## 7. Góc nhìn phổ: ổn định, mode, kernel
 
-Giá trị riêng và vectơ riêng xuất hiện ngay lập tức mỗi khi một phép biến đổi được lặp lại nhiều lần hoặc khi ta phân tích độ cong:
+Giá trị riêng và vector riêng xuất hiện ngay lập tức mỗi khi một phép biến đổi được lặp lại nhiều lần hoặc khi ta phân tích độ cong:
 
 - **Mạng residual và mạng hồi quy (RNN):** lặp lại phép nhân ma trận $$t$$ lần cho ra lũy thừa $$A^t$$. Nếu giá trị riêng lớn nhất (bán kính phổ) lớn hơn 1, tín hiệu nổ tung theo hàm mũ; nếu nhỏ hơn 1, tín hiệu tắt lịm về 0.
-- **Ma trận Laplace của đồ thị:** các vectơ riêng ứng với giá trị riêng nhỏ nhất cho thấy cách chia mạng lưới thành các cộng đồng tự nhiên (phân cụm phổ).
+- **Ma trận Laplace của đồ thị:** các vector riêng ứng với giá trị riêng nhỏ nhất cho thấy cách chia mạng lưới thành các cộng đồng tự nhiên (phân cụm phổ).
 - **Phương pháp kernel (SVM, Gaussian Process):** ma trận Gram $$K_{ij}=k(x_i,x_j)$$ nửa xác định dương cho phép tính tích vô hướng trong không gian đặc trưng vô hạn chiều mà không cần viết tọa độ ra tường minh.
-- **Ma trận hiệp phương sai:** các vectơ riêng chỉ các trục chính của đám mây dữ liệu, còn giá trị riêng cho biết độ rộng của đám mây dọc theo từng trục.
+- **Ma trận hiệp phương sai:** các vector riêng chỉ các trục chính của đám mây dữ liệu, còn giá trị riêng cho biết độ rộng của đám mây dọc theo từng trục.
 
 Bạn không cần thuộc hết lý thuyết phổ mới viết được mã PyTorch. Nhưng khi quá trình huấn luyện bỗng dưng ra `NaN`, khi biểu diễn bị sụp đổ về một điểm (representation collapse), hay khi mạng đồ thị làm mờ hết khác biệt giữa các nút (oversmoothing), trực giác về phổ chính là ống nghe của bác sĩ để chẩn đoán đúng bệnh.
 
-### Video ngắn: Vectơ riêng và chéo hoá: $$A = PDP^{-1}$$
+### Video ngắn: Vector riêng và chéo hoá: $$A = PDP^{-1}$$
 
 <div class="reel-video" style="text-align:center;margin:1.5rem 0;">
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/eigen-diagonalize_vi.mp4"></video>
 </div>
 
-Video dài khoảng 4 phút 4 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: ma trận $$A$$ có hai hàng $$(2,1)$$ và $$(1,2)$$ biến đường tròn đơn vị thành elip, chỉ hai hướng không bị xoay; $$Av=\lambda v \Rightarrow (A-\lambda I)v=0 \Rightarrow \det(A-\lambda I)=0$$ (với $$\lambda=3$$, $$A-3I$$ ép mặt phẳng thành một đường); $$(2-\lambda)^2-1=(1-\lambda)(3-\lambda)$$ cho $$\lambda=3,1$$ và $$v_1=(1,1)$$, $$v_2=(-1,1)$$; ghép thành $$AP=PD$$ rồi $$A=PDP^{-1}$$; đọc hình học từ phải sang trái: xoay $$-45^\circ$$, giãn $$\times 3$$, xoay lại; $$A^2=PD(P^{-1}P)DP^{-1}=PD^2P^{-1}$$ và $$A^n=PD^nP^{-1}$$; phương pháp luỹ thừa kéo mọi vectơ về hướng $$v_1$$; Fibonacci: $$\lambda^2-\lambda-1=0$$ cho công thức Binet $$F_n=(\varphi^n-\psi^n)/\sqrt5$$; mạng hồi quy: bán kính phổ $$\rho>1$$ thì bùng nổ, $$\rho<1$$ thì tắt dần. Câu đố cuối: giá trị riêng của ma trận có hai hàng $$(4,1)$$ và $$(2,3)$$?
+Video dài khoảng 4 phút 4 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: ma trận $$A$$ có hai hàng $$(2,1)$$ và $$(1,2)$$ biến đường tròn đơn vị thành elip, chỉ hai hướng không bị xoay; $$Av=\lambda v \Rightarrow (A-\lambda I)v=0 \Rightarrow \det(A-\lambda I)=0$$ (với $$\lambda=3$$, $$A-3I$$ ép mặt phẳng thành một đường); $$(2-\lambda)^2-1=(1-\lambda)(3-\lambda)$$ cho $$\lambda=3,1$$ và $$v_1=(1,1)$$, $$v_2=(-1,1)$$; ghép thành $$AP=PD$$ rồi $$A=PDP^{-1}$$; đọc hình học từ phải sang trái: xoay $$-45^\circ$$, giãn $$\times 3$$, xoay lại; $$A^2=PD(P^{-1}P)DP^{-1}=PD^2P^{-1}$$ và $$A^n=PD^nP^{-1}$$; phương pháp luỹ thừa kéo mọi vector về hướng $$v_1$$; Fibonacci: $$\lambda^2-\lambda-1=0$$ cho công thức Binet $$F_n=(\varphi^n-\psi^n)/\sqrt5$$; mạng hồi quy: bán kính phổ $$\rho>1$$ thì bùng nổ, $$\rho<1$$ thì tắt dần. Câu đố cuối: giá trị riêng của ma trận có hai hàng $$(4,1)$$ và $$(2,3)$$?
 
 ---
 
@@ -262,13 +262,13 @@ Video dài khoảng 4 phút 4 giây, bản đầu chưa có lời (thuyết minh
 
 ## 9. Bức tranh tối giản từ đầu đến cuối
 
-1. Mã hóa đầu vào (ảnh, văn bản, âm thanh) thành vectơ.  
+1. Mã hóa đầu vào (ảnh, văn bản, âm thanh) thành vector.  
 2. Áp chuỗi ánh xạ affine học được xen kẽ hàm phi tuyến (hoặc các biến thể có cấu trúc: tích chập, attention, truyền thông tin trên đồ thị).  
 3. Đọc kết quả dự đoán bằng một lớp tuyến tính cuối cùng.  
 4. Tính hàm mất mát; lan truyền ngược để lấy gradient; cập nhật tham số.  
 5. Tùy chọn: nén, tinh chỉnh hoặc phân tích biểu diễn bằng SVD/PCA và xấp xỉ hạng thấp.
 
-Mọi "sản phẩm AI" dùng mạng nơ-ron để phân loại, xếp hạng, tạo biểu diễn nhúng hay sinh nội dung đều chạy một biến thể của vòng lặp năm bước này. Toán học thuần túy về không gian vectơ, đối ngẫu và định lý phổ ra đời trước chip silicon hơn một thế kỷ; ngành công nghiệp ngày nay đang khai thác chính những ý tưởng đó ở quy mô khổng lồ.
+Mọi "sản phẩm AI" dùng mạng nơ-ron để phân loại, xếp hạng, tạo biểu diễn nhúng hay sinh nội dung đều chạy một biến thể của vòng lặp năm bước này. Toán học thuần túy về không gian vector, đối ngẫu và định lý phổ ra đời trước chip silicon hơn một thế kỷ; ngành công nghiệp ngày nay đang khai thác chính những ý tưởng đó ở quy mô khổng lồ.
 
 ---
 

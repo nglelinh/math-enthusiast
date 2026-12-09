@@ -61,11 +61,11 @@ Cũng chính khoảng cách giữa *trơn* và *tô pô* này làm cho câu hỏ
      Q_{S^2\times S^2} = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}.
      $$
 2. **Ma trận kỳ lạ $$E_8$$:** Trong đại số Lie có một ma trận đối xứng nguyên $$8 \times 8$$ nổi tiếng là ma trận Cartan $$E_8$$: mọi phần tử trên đường chéo chính đều bằng $$2$$, các phần tử ngoài đường chéo là $$0$$ hoặc $$-1$$ (nên mọi số chéo là chẵn), xác định dương ($$v^T E_8 v > 0$$ với mọi $$v \neq 0$$) và có $$\det(E_8) = 1$$.
-3. **Kiểm tra bằng tay tính chẵn lẻ:** Với bất kỳ vectơ nguyên $$v = (v_1, \dots, v_8)^T \in \mathbb{Z}^8$$ nào, khai triển dạng toàn phương:
+3. **Kiểm tra bằng tay tính chẵn lẻ:** Với bất kỳ vector nguyên $$v = (v_1, \dots, v_8)^T \in \mathbb{Z}^8$$ nào, khai triển dạng toàn phương:
    $$
    v^T E_8 v = \sum_{i=1}^8 2 v_i^2 + 2\sum_{i < j} (E_8)_{ij}\,v_i v_j \in 2\mathbb{Z} \quad (\text{luôn là số CHẴN!}).
    $$
-   Vì vậy **không bao giờ tồn tại vectơ nguyên $$v$$ nào sao cho $$v^T E_8 v = 1$$**. Ngược lại, với ma trận đơn vị $$I_8$$, chỉ cần chọn $$e_1 = (1,0,\dots,0)^T$$ ta có ngay $$e_1^T I_8 e_1 = 1$$! Suy ra $$E_8$$ **không thể đổi cơ sở nguyên** thành $$I_8$$.
+   Vì vậy **không bao giờ tồn tại vector nguyên $$v$$ nào sao cho $$v^T E_8 v = 1$$**. Ngược lại, với ma trận đơn vị $$I_8$$, chỉ cần chọn $$e_1 = (1,0,\dots,0)^T$$ ta có ngay $$e_1^T I_8 e_1 = 1$$! Suy ra $$E_8$$ **không thể đổi cơ sở nguyên** thành $$I_8$$.
 4. **Va chạm giữa hai định lý Fields:**
    - **Freedman (1982):** Tồn tại một **đa tạp tô pô 4 chiều** đóng, đơn liên $$M_{E_8}$$ có dạng giao đúng bằng $$E_8$$.
    - **Donaldson (1983):** Nếu một đa tạp 4 chiều đóng, đơn liên mang **cấu trúc trơn** và có dạng giao xác định dương, thì dạng giao của nó *bắt buộc* phải chéo hóa được về ma trận đơn vị $$I_n$$ trên $$\mathbb{Z}$$!

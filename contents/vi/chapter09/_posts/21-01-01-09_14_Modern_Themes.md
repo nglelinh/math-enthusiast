@@ -77,13 +77,13 @@ Câu hỏi mở: các giả thuyết gốc đúng đến mức nào? Có những
 
 Cả hai đều là "thời gian đa thức" (thuộc P), nhưng trong thực tế kỹ thuật đó là ranh giới giữa *chạy tức thì* và *không thể chạy nổi* — đó là lý do ngành độ phức tạp chi tiết ra đời.
 
-**Phép tính 2 — Quyền riêng tư vi phân (Differential Privacy) qua cơ chế tung xu (Randomized Response).** Bạn muốn khảo sát tỉ lệ sinh viên từng gian lận thi cử mà không ai bị lộ đáp án thật. Mỗi người làm theo quy tắc: tung đồng xu công bằng lần 1 — nếu Ngửa ($$50\%$$) thì trả lời thật; nếu Sấp ($$50\%$$) thì tung đồng xu lần 2 để trả lời Có/Không ngẫu nhiên ($$50\%/50\%$$). Hãy tính tỉ số xác suất đầu ra giữa hai trường hợp thật:
+**Phép tính 2 — Quyền riêng tư vi phân (Differential Privacy) qua cơ chế tung xu (Randomized Response).** Bạn muốn khảo sát tỷ lệ sinh viên từng gian lận thi cử mà không ai bị lộ đáp án thật. Mỗi người làm theo quy tắc: tung đồng xu công bằng lần 1 — nếu Ngửa ($$50\%$$) thì trả lời thật; nếu Sấp ($$50\%$$) thì tung đồng xu lần 2 để trả lời Có/Không ngẫu nhiên ($$50\%/50\%$$). Hãy tính tỉ số xác suất đầu ra giữa hai trường hợp thật:
 
 $$
 \Pr[\text{báo Có} \mid \text{thật = Có}] = 0{,}5 + 0{,}5 \times 0{,}5 = \mathbf{0{,}75}, \qquad \Pr[\text{báo Có} \mid \text{thật = Không}] = 0{,}5 \times 0{,}5 = \mathbf{0{,}25}.
 $$
 
-Tỉ số giữa hai xác suất là $$\dfrac{0{,}75}{0{,}25} = 3 = e^{\ln 3}$$, nên cơ chế này đạt chuẩn **$$\varepsilon$$-Differential Privacy** với $$\varepsilon = \ln 3 \approx \mathbf{1{,}099}$$: kể cả khi kẻ tấn công nhìn thấy câu trả lời "Có", độ tin cậy của họ vẫn bị chặn chặt bởi yếu tố $$e^\varepsilon = 3$$. Trong khi đó, nhà thống kê vẫn khôi phục được tỉ lệ thật $$p$$ của đám đông từ tỉ lệ báo Có quan sát $$\hat{q}$$ nhờ phương trình $$\hat{q} = 0{,}5 p + 0{,}25 \implies \hat{p} = 2\hat{q} - 0{,}5$$ (ví dụ nếu $$40\%$$ người báo Có thì tỉ lệ thật xấp xỉ $$2(0{,}40) - 0{,}5 = \mathbf{30\%}$$)!
+Tỉ số giữa hai xác suất là $$\dfrac{0{,}75}{0{,}25} = 3 = e^{\ln 3}$$, nên cơ chế này đạt chuẩn **$$\varepsilon$$-Differential Privacy** với $$\varepsilon = \ln 3 \approx \mathbf{1{,}099}$$: kể cả khi kẻ tấn công nhìn thấy câu trả lời "Có", độ tin cậy của họ vẫn bị chặn chặt bởi yếu tố $$e^\varepsilon = 3$$. Trong khi đó, nhà thống kê vẫn khôi phục được tỷ lệ thật $$p$$ của đám đông từ tỷ lệ báo Có quan sát $$\hat{q}$$ nhờ phương trình $$\hat{q} = 0{,}5 p + 0{,}25 \implies \hat{p} = 2\hat{q} - 0{,}5$$ (ví dụ nếu $$40\%$$ người báo Có thì tỷ lệ thật xấp xỉ $$2(0{,}40) - 0{,}5 = \mathbf{30\%}$$)!
 
 **Phép tính 3 — Lợi thế lượng tử của Grover là căn bậc hai, không phải xóa sổ NP.** Tìm một chìa khóa trong kho $$N = 10^{12}$$ khóa không cấu trúc: tìm cổ điển cần trung bình $$N/2 = 5 \times 10^{11}$$ truy vấn; thuật toán lượng tử Grover cần khoảng $$\dfrac{\pi}{4}\sqrt{N} \approx \mathbf{7{,}85 \times 10^5}$$ truy vấn — nhanh hơn gần một triệu lần, nhưng nếu $$N = 2^{256}$$ (khóa AES-256), $$\sqrt{N} = 2^{128}$$ vẫn là con số bất khả thi về vật lý!
 

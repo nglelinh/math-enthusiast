@@ -42,8 +42,8 @@ Khi nhắc đến "đối xứng", ta thường nghĩ đến một bông tuyết
 Cuối thế kỷ XIX, nhà toán học Na Uy Sophus Lie đã kết hợp hai ngành tưởng chừng tách biệt — **đại số** (cấu trúc nhóm) và **giải tích/hình học** (đa tạp trơn để lấy đạo hàm) — để tạo ra **nhóm Lie (Lie group)**:
 
 1. **Nhóm Lie:** một họ các phép biến đổi đối xứng thay đổi trơn tru theo tham số liên tục (như tập mọi phép quay 3D $$SO(3)$$, hay tập các ma trận unita $$SU(n)$$).
-2. **Đại số Lie:** thay vì phải xử lý cả nhóm Lie cong phức tạp, ta chỉ cần phóng to sát quanh phép biến đổi đơn vị (xoay một góc vô cùng bé $$\varepsilon$$). Tập các "vận tốc xoay tức thời" đó lập thành một không gian vectơ phẳng gọi là **đại số Lie**, nơi mọi thứ trở lại tuyến tính gọn gàng — kèm theo phép giao hoán tử $$[X,Y] = XY - YX$$ ghi nhớ việc thứ tự xoay có quan trọng hay không!
-3. **Lý thuyết biểu diễn (Representation Theory):** nghiên cứu mọi cách có thể để hiện thực hóa một nhóm trừu tượng thành các **ma trận** tác động lên không gian vectơ $$V$$. Nhờ đó ta phân rã được không gian phức tạp thành những "khối nguyên tử" bất khả quy — và trong cơ học lượng tử, mỗi khối bất khả quy đó chính là một **họ hạt cơ bản**!
+2. **Đại số Lie:** thay vì phải xử lý cả nhóm Lie cong phức tạp, ta chỉ cần phóng to sát quanh phép biến đổi đơn vị (xoay một góc vô cùng bé $$\varepsilon$$). Tập các "vận tốc xoay tức thời" đó lập thành một không gian vector phẳng gọi là **đại số Lie**, nơi mọi thứ trở lại tuyến tính gọn gàng — kèm theo phép giao hoán tử $$[X,Y] = XY - YX$$ ghi nhớ việc thứ tự xoay có quan trọng hay không!
+3. **Lý thuyết biểu diễn (Representation Theory):** nghiên cứu mọi cách có thể để hiện thực hóa một nhóm trừu tượng thành các **ma trận** tác động lên không gian vector $$V$$. Nhờ đó ta phân rã được không gian phức tạp thành những "khối nguyên tử" bất khả quy — và trong cơ học lượng tử, mỗi khối bất khả quy đó chính là một **họ hạt cơ bản**!
 
 ---
 
@@ -88,7 +88,7 @@ $$
 \rho: G \to GL(V)
 $$
 
-gán cho mỗi phép đối xứng $$g\in G$$ một ma trận khả nghịch tác động lên không gian vectơ $$V$$.
+gán cho mỗi phép đối xứng $$g\in G$$ một ma trận khả nghịch tác động lên không gian vector $$V$$.
 
 - **Biểu diễn bất khả quy (irreducible representation):** những khối không gian con không thể tách nhỏ hơn nữa dưới tác động của $$G$$ — trong vật lý hạt, đây chính là các **họ hạt cơ bản (multiplet)**.
 - **Tích tensor:** mô tả cách ghép nhiều hạt lại với nhau (chẳng hạn ghép 3 quark trong biểu diễn 3 chiều của $$SU(3)$$ cho ra phân rã $$\mathbf{3} \otimes \mathbf{3} \otimes \mathbf{3} = \mathbf{10} \oplus \mathbf{8} \oplus \mathbf{8} \oplus \mathbf{1}$$ — con số **10** đó chính là tam giác 10 hạt mà Gell-Mann dùng để tiên đoán hạt $$\Omega^-$$!).

@@ -63,7 +63,7 @@ Hãy dừng lại nhìn vế phải: **số chiều $$n$$ hoàn toàn biến m�
 
 Để cảm nhận tận tay vì sao số chiều cao lại khóa chặt sự ngẫu nhiên, hãy làm ba phép tính nhanh trên giấy:
 
-1. **Tỷ lệ vỏ của quả cam 1000 chiều:** Thể tích quả cầu bán kính $$r$$ trong $$\mathbb{R}^n$$ tỉ lệ thuận với $$r^n$$. Nếu bạn gọt bỏ lớp vỏ dày đúng $$1\%$$ ngoài cùng của quả cam bán kính $$1$$ (tức giữ lại phần ruột bán kính $$0.99$$) trong không gian $$n = 1000$$ chiều, phần ruột chỉ chiếm:
+1. **Tỷ lệ vỏ của quả cam 1000 chiều:** Thể tích quả cầu bán kính $$r$$ trong $$\mathbb{R}^n$$ tỷ lệ thuận với $$r^n$$. Nếu bạn gọt bỏ lớp vỏ dày đúng $$1\%$$ ngoài cùng của quả cam bán kính $$1$$ (tức giữ lại phần ruột bán kính $$0.99$$) trong không gian $$n = 1000$$ chiều, phần ruột chỉ chiếm:
    $$
    \frac{\mathrm{Vol}(B_{0.99})}{\mathrm{Vol}(B_1)} = 0.99^{1000} \approx e^{-10} \approx 0.0000454.
    $$
@@ -87,13 +87,13 @@ Bất đẳng thức Gauss ở trên chỉ áp dụng cho biến liên tục chu
 
 Đóng góp của Talagrand không phải là một bất đẳng thức rời rạc để học thuộc, mà là một **cỗ máy phổ quát**: chỉ cần kiểm tra điều kiện hình học (tính lồi, Lipschitz), bạn lập tức nhận về chặn đuôi xác suất sắc bén.
 
-### Video ngắn: Hàm Lipschitz của vectơ Gauss tập trung
+### Video ngắn: Hàm Lipschitz của vector Gauss tập trung
 
 <div class="reel-video" style="text-align:center;margin:1.5rem 0;">
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/lipschitz-concentration-gauss_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 10 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: độ dài $$\|X\|$$ của vectơ Gauss có độ lệch chuẩn dưới $$1$$ ở mọi số chiều; định lý tập trung Gauss $$\mathbb{P}(\lvert f(X)-\mathrm{Med}\rvert>t)\le 2e^{-t^2/(2L^2)}$$ cho hàm $$L$$-Lipschitz, vế phải không chứa $$n$$; hằng số $$L$$ quyết định độ nhòe. Câu đố: $$L=2$$, $$t=4$$.
+Video dài khoảng 3 phút 10 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: độ dài $$\|X\|$$ của vector Gauss có độ lệch chuẩn dưới $$1$$ ở mọi số chiều; định lý tập trung Gauss $$\mathbb{P}(\lvert f(X)-\mathrm{Med}\rvert>t)\le 2e^{-t^2/(2L^2)}$$ cho hàm $$L$$-Lipschitz, vế phải không chứa $$n$$; hằng số $$L$$ quyết định độ nhòe. Câu đố: $$L=2$$, $$t=4$$.
 
 ---
 

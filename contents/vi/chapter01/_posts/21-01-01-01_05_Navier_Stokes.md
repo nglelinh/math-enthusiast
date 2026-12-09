@@ -15,7 +15,7 @@ Về bản chất, đó chỉ là định luật II Newton $$F = ma$$ viết l�
 
 Câu hỏi ở đây **không** phải là "ta có chạy mô phỏng máy tính được không?". Bài học này sẽ tách rạch ròi giữa **thực hành kỹ thuật**, **nghiệm yếu Leray** và **bài toán chính quy Thiên niên kỷ**, đồng thời kết nối với những đột phá gần đây về nguồn gốc động học của phương trình chất lưu.
 
-**Mạch bài học:** Kiến thức cần nhớ → hệ phương trình & kiểm chứng tay dòng Poiseuille → bài toán Clay → những gì đã biết (2D, Leray) → phép tính đổi tỉ lệ siêu tới hạn 2D vs 3D & khung giải thích chậm → tiêu chí chính quy & Deng → kỹ thuật vs bài toán Clay.
+**Mạch bài học:** Kiến thức cần nhớ → hệ phương trình & kiểm chứng tay dòng Poiseuille → bài toán Clay → những gì đã biết (2D, Leray) → phép tính đổi tỷ lệ siêu tới hạn 2D vs 3D & khung giải thích chậm → tiêu chí chính quy & Deng → kỹ thuật vs bài toán Clay.
 
 ---
 
@@ -47,7 +47,7 @@ PDE là ngôn ngữ mô tả mối liên hệ giữa tốc độ đổi theo th�
 ### 2. Giải tích hàm & Nghiệm yếu (Weak Solutions)
 Với PDE phi tuyến, sóng xung kích hay xoáy cực sắc có thể khiến đạo hàm thông thường không tồn tại tại một số điểm. Thay vì bó tay, các nhà toán học nhân phương trình với một hàm thử trơn $$\varphi$$ rồi tích phân từng phần để "đẩy đạo hàm" từ $$u$$ sang $$\varphi$$. Khái niệm **nghiệm yếu** (trong các không gian hàm Sobolev $$L^2, H^1$$) giúp chứng minh *sự tồn tại* dễ hơn nhiều — nhưng mở ra bài toán khó mới: liệu nghiệm yếu đó có thực sự khả vi trơn mượt không?
 
-### 3. Phép đổi tỉ lệ (Scaling) & Tính siêu tới hạn
+### 3. Phép đổi tỷ lệ (Scaling) & Tính siêu tới hạn
 Một PDE thường có một phép co giãn không–thời gian giữ nguyên dạng phương trình. So sánh xem đại lượng bảo toàn (như tổng động năng) thay đổi thế nào dưới phép co giãn đó sẽ tiết lộ ngay bài toán là *dưới tới hạn* (dễ kiểm soát ở thang đo nhỏ), *tới hạn* (như Navier–Stokes 2D), hay **siêu tới hạn** (như Navier–Stokes 3D — nơi năng lượng hữu hạn mất quyền kiểm soát khi xoáy thu nhỏ về một điểm!).
 
 **Ứng dụng thực tiễn:** Dự báo thời tiết và khí hậu, thiết kế khí động lực học máy bay–ô tô, mô phỏng dòng máu tim mạch, tản nhiệt chip bán dẫn và đồ họa hiệu ứng khói–nước trong điện ảnh.
@@ -150,9 +150,9 @@ Tóm lại: "đã biết có nghiệm yếu toàn cục; chưa biết bài toán
 
 ## 4. Vì sao tính chính quy trong 3 chiều khó
 
-### Ví dụ làm từng bước 2: Phép đổi tỉ lệ chỉ ra ranh giới sinh tử giữa 2D và 3D!
+### Ví dụ làm từng bước 2: Phép đổi tỷ lệ chỉ ra ranh giới sinh tử giữa 2D và 3D!
 
-Hệ Navier–Stokes không có ngoại lực sở hữu một đối xứng co giãn tuyệt đẹp: nếu $$u(x,t)$$ là một nghiệm trên $$\mathbb{R}^d$$, thì với mọi hệ số $$\lambda > 0$$, hàm đổi tỉ lệ
+Hệ Navier–Stokes không có ngoại lực sở hữu một đối xứng co giãn tuyệt đẹp: nếu $$u(x,t)$$ là một nghiệm trên $$\mathbb{R}^d$$, thì với mọi hệ số $$\lambda > 0$$, hàm đổi tỷ lệ
 
 $$
 u_\lambda(x, t) = \lambda\, u(\lambda x, \lambda^2 t)
@@ -165,7 +165,7 @@ E(u_\lambda) = \frac{1}{2} \int_{\mathbb{R}^d} \lambda^2 \vert u(\lambda x, \lam
 $$
 
 Hãy nhìn chằm chằm vào số mũ **$$2 - d$$**:
-- **Trong 2 chiều ($$d = 2$$):** $$\lambda^{2-2} = \lambda^0 = 1$$! Động năng **bất biến tỉ lệ** — dù một xoáy có co nhỏ lại gấp 1.000 lần (đặt $$\lambda = 1000$$), nó vẫn phải tốn *nguyên vẹn* một lượng năng lượng như cũ để duy trì cường độ. Kho năng lượng hữu hạn ban đầu đủ sức khóa chặt mọi điểm kỳ dị!
+- **Trong 2 chiều ($$d = 2$$):** $$\lambda^{2-2} = \lambda^0 = 1$$! Động năng **bất biến tỷ lệ** — dù một xoáy có co nhỏ lại gấp 1.000 lần (đặt $$\lambda = 1000$$), nó vẫn phải tốn *nguyên vẹn* một lượng năng lượng như cũ để duy trì cường độ. Kho năng lượng hữu hạn ban đầu đủ sức khóa chặt mọi điểm kỳ dị!
 - **Trong 3 chiều ($$d = 3$$):** $$\lambda^{2-3} = \lambda^{-1}$$! Nếu bạn nén một xoáy vào vùng nhỏ hơn 1.000 lần ($$\lambda = 1000$$, vận tốc cực đại tăng gấp 1.000 lần!), động năng mà nó tiêu tốn lại **giảm đi 1.000 lần** ($$E(u_\lambda) = 10^{-3} E(u)$$)!!
 
 Đó chính xác là ý nghĩa của từ **siêu tới hạn (supercritical)**: trong 3 chiều, một giọt nước có tổng năng lượng bé xíu vẫn có đủ "ngân sách năng lượng" để nuôi một xoáy nhỏ li ti có vận tốc vọt lên vô hạn!
@@ -179,7 +179,7 @@ Trong 3 chiều, độ nhớt $$\nu \Delta u$$ cố gắng làm phẳng vận t�
 Nhờ tổng năng lượng $$E(t)$$ bị chặn (và tích phân $$\int \vert \nabla u \vert^2$$ hữu hạn), Jean Leray (1934) chứng minh được luôn tồn tại một **nghiệm yếu** kéo dài mãi mãi tới $$t = \infty$$. Nhưng điều kiện tích phân bình phương hữu hạn vẫn cho phép hàm $$u$$ bị "nhọn vọt lên vô hạn" tại một vài điểm cô lập!
 
 #### Bước 3: Bức tường siêu tới hạn cắt đứt lập luận nâng cấp độ trơn
-Để chứng minh nghiệm yếu Leray thực sự trơn (không có điểm nổ), ta cần khống chế vận tốc cực đại $$\|u\|_{L^\infty}$$ hoặc độ xoáy cực đại $$\|\omega\|_{L^\infty}$$. Nhưng phép tính đổi tỉ lệ $$E(u_\lambda) = \lambda^{-1} E(u)$$ ở trên cho thấy: mọi ước lượng chỉ dựa vào định luật bảo toàn năng lượng đều mất tác dụng ở thang đo vi mô!
+Để chứng minh nghiệm yếu Leray thực sự trơn (không có điểm nổ), ta cần khống chế vận tốc cực đại $$\|u\|_{L^\infty}$$ hoặc độ xoáy cực đại $$\|\omega\|_{L^\infty}$$. Nhưng phép tính đổi tỷ lệ $$E(u_\lambda) = \lambda^{-1} E(u)$$ ở trên cho thấy: mọi ước lượng chỉ dựa vào định luật bảo toàn năng lượng đều mất tác dụng ở thang đo vi mô!
 
 #### Bước 4: Ranh giới giữa mô phỏng số và định lý liên tục
 Mô phỏng chảy rối trên siêu máy tính hoạt động trên lưới hữu hạn (nên không thể phóng to mãi về kích thước $$0$$). Vì vậy, dù mô phỏng có chạy êm hay bị "tràn số", nó đều không trả lời được câu hỏi giải tích của Viện Clay.

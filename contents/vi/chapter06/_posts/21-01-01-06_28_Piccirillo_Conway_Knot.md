@@ -202,7 +202,7 @@ Cùng với **Allison Miller**, Piccirillo đã chỉ ra rằng hai nút cùng v
 
 ### 6.1. $$s$$ là gì (bản đồ khái niệm)
 
-- **Đồng điều Khovanov** là một phạm trù hóa của đa thức Jones (Khovanov, 2000): thay vì chỉ gán một đa thức cho nút, ta gán cả một hệ không gian vectơ có bậc mà đặc trưng Euler trả lại đa thức Jones.  
+- **Đồng điều Khovanov** là một phạm trù hóa của đa thức Jones (Khovanov, 2000): thay vì chỉ gán một đa thức cho nút, ta gán cả một hệ không gian vector có bậc mà đặc trưng Euler trả lại đa thức Jones.  
 - **Biến dạng Lee** của vi phân cho một dãy phổ đi từ đồng điều Khovanov đến **đồng điều Lee**.  
 - Với mọi nút, đồng điều Lee trên $$\mathbb{Q}$$ có chiều bằng hai, tập trung ở bậc đồng điều $$0$$.  
 - **Jacob Rasmussen** rút ra một số nguyên chẵn $$s(K)$$ từ bậc lượng tử của hai phần tử sinh còn sống sót đó.

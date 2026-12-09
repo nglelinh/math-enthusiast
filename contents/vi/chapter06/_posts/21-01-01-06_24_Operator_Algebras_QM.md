@@ -45,7 +45,7 @@ Sau bài học, bạn có thể:
 
 ## 1. Từ ma trận đến đại lượng quan sát trừu tượng
 
-Trên $$\mathbb{C}^n$$, các đại lượng quan sát được là các ma trận Hermite ($$A = A^*$$). Tập các ma trận Hermite là một không gian vectơ thực, đóng với phép lấy đa thức của từng ma trận, nhưng chú ý rằng tích $$AB$$ của hai ma trận Hermite nói chung không còn Hermite nếu $$AB \neq BA$$ — nên muốn có phép nhân đầy đủ, ta làm việc trong toàn bộ đại số phức $$M_n(\mathbb{C})$$ chứa chúng. Ở dạng trừu tượng, khái niệm **\*-đại số có đơn vị** gói gọn đúng các phép toán đó: cộng, nhân, phần tử đơn vị, và phép đối hợp $$a\mapsto a^*$$ (những phần tử tự liên hợp $$a = a^*$$ chính là các đại lượng quan sát).
+Trên $$\mathbb{C}^n$$, các đại lượng quan sát được là các ma trận Hermite ($$A = A^*$$). Tập các ma trận Hermite là một không gian vector thực, đóng với phép lấy đa thức của từng ma trận, nhưng chú ý rằng tích $$AB$$ của hai ma trận Hermite nói chung không còn Hermite nếu $$AB \neq BA$$ — nên muốn có phép nhân đầy đủ, ta làm việc trong toàn bộ đại số phức $$M_n(\mathbb{C})$$ chứa chúng. Ở dạng trừu tượng, khái niệm **\*-đại số có đơn vị** gói gọn đúng các phép toán đó: cộng, nhân, phần tử đơn vị, và phép đối hợp $$a\mapsto a^*$$ (những phần tử tự liên hợp $$a = a^*$$ chính là các đại lượng quan sát).
 
 <div class="textbook-statement" markdown="1">
 **Ý chính về mặt vật lý.** Những gì phòng thí nghiệm đo được và kết hợp được với nhau mới là thực thể cơ bản; không gian Hilbert chỉ là một **biểu diễn** của đại số đó, chứ không phải là đối tượng duy nhất định trước cho mọi pha vật lý.
@@ -94,7 +94,7 @@ Các khối xây dựng cơ bản nhất của đại số von Neumann là các 
 
 Nếu ta không có sẵn không gian Hilbert, làm sao định nghĩa "trạng thái lượng tử"? Ta chỉ cần một **trạng thái** trên C*-đại số $$\mathcal{A}$$: một phiếm hàm tuyến tính $$\omega: \mathcal{A} \to \mathbb{C}$$ dương ($$\omega(a^*a) \ge 0$$) và chuẩn hóa ($$\omega(1) = 1$$) — bạn có thể hiểu $$\omega(a)$$ đơn giản là **giá trị kỳ vọng** đo được của đại lượng $$a$$!
 
-**Phép dựng GNS (Gelfand–Naimark–Segal)** cho một kết quả tuyệt đẹp: từ bất kỳ trạng thái $$\omega$$ nào trên $$\mathcal{A}$$, ta có thể dựng ngược ra một bộ ba $$(\mathcal{H}_\omega, \pi_\omega, \Omega)$$ gồm một không gian Hilbert, một biểu diễn của $$\mathcal{A}$$, và một vectơ đơn vị cyclic $$\Omega$$ sao cho
+**Phép dựng GNS (Gelfand–Naimark–Segal)** cho một kết quả tuyệt đẹp: từ bất kỳ trạng thái $$\omega$$ nào trên $$\mathcal{A}$$, ta có thể dựng ngược ra một bộ ba $$(\mathcal{H}_\omega, \pi_\omega, \Omega)$$ gồm một không gian Hilbert, một biểu diễn của $$\mathcal{A}$$, và một vector đơn vị cyclic $$\Omega$$ sao cho
 
 $$
 \omega(a) = \langle \pi_\omega(a)\Omega, \Omega \rangle.
@@ -106,7 +106,7 @@ Phép dựng GNS nghe rất trừu tượng, nhưng trên đại số ma trận 
 
 1. **Chọn một trạng thái thuần $$\omega_1$$:** Với ma trận $$A = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$$, đặt $$\omega_1(A) = a$$ (lấy phần tử góc trên trái). Dễ kiểm tra $$\omega_1(I) = 1$$ và $$\omega_1(A^*A) = \vert a\vert ^2 + \vert c\vert ^2 \ge 0$$.
 2. **Định nghĩa nửa tích vô hướng và tìm phần tử "có độ dài 0":** Đặt $$\langle A, B\rangle_{\omega_1} = \omega_1(A^*B) = \overline{a_1}a_2 + \overline{c_1}c_2$$ — thực chất chính là tích vô hướng của **cột thứ nhất** của $$A$$ và $$B$$! Các ma trận có "độ dài 0" (tập hạt nhân $$\mathcal{N}_{\omega_1}$$) là những ma trận có $$\vert a\vert ^2 + \vert c\vert ^2 = 0$$, tức mọi ma trận dạng $$\begin{pmatrix} 0 & b \\ 0 & d \end{pmatrix}$$ (cột 1 bằng 0).
-3. **Lấy không gian thương $$\mathcal{H}_{\omega_1} = \mathcal{A}/\mathcal{N}_{\omega_1}$$:** Hai ma trận đồng dư nhau khi và chỉ khi có chung cột 1, nên $$\mathcal{H}_{\omega_1} \cong \mathbb{C}^2$$ với vectơ cyclic $$\Omega = [I] = \begin{pmatrix} 1 \\ 0 \end{pmatrix}$$! Phép nhân trái $$\pi_{\omega_1}(A)[B] = [AB]$$ chính là nhân ma trận $$A$$ vào cột 1, và ta kiểm tra ngay:
+3. **Lấy không gian thương $$\mathcal{H}_{\omega_1} = \mathcal{A}/\mathcal{N}_{\omega_1}$$:** Hai ma trận đồng dư nhau khi và chỉ khi có chung cột 1, nên $$\mathcal{H}_{\omega_1} \cong \mathbb{C}^2$$ với vector cyclic $$\Omega = [I] = \begin{pmatrix} 1 \\ 0 \end{pmatrix}$$! Phép nhân trái $$\pi_{\omega_1}(A)[B] = [AB]$$ chính là nhân ma trận $$A$$ vào cột 1, và ta kiểm tra ngay:
    $$
    \langle \Omega, \pi_{\omega_1}(A)\Omega \rangle = \begin{pmatrix} 1 & 0 \end{pmatrix}\begin{pmatrix} a & b \\ c & d \end{pmatrix}\begin{pmatrix} 1 \\ 0 \end{pmatrix} = a = \omega_1(A)!
    $$

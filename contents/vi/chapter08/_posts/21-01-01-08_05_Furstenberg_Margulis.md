@@ -102,7 +102,7 @@ Nếu ngồi mò bằng tay, càng muốn tiến sát $$0$$ (ví dụ nhỏ hơn
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/birkhoff-rotation-equidistribution_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 12 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: với phép quay $$x\mapsto x+\alpha$$ và $$\alpha$$ vô tỉ, tỉ lệ thời gian điểm rơi vào cung $$A$$ tiến về độ dài $$\lvert A\rvert$$ (Birkhoff, Weyl) với sai số không quá $$1/N$$; với $$\alpha=2/5$$ kết quả phụ thuộc điểm xuất phát; ý tưởng này dẫn tới chứng minh ergodic của định lý Szemerédi (Furstenberg). Câu đố: $$\alpha=1/4$$, $$x_0=0{,}1$$, $$A=[0;0{,}3)$$.
+Video dài khoảng 3 phút 12 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: với phép quay $$x\mapsto x+\alpha$$ và $$\alpha$$ vô tỉ, tỷ lệ thời gian điểm rơi vào cung $$A$$ tiến về độ dài $$\lvert A\rvert$$ (Birkhoff, Weyl) với sai số không quá $$1/N$$; với $$\alpha=2/5$$ kết quả phụ thuộc điểm xuất phát; ý tưởng này dẫn tới chứng minh ergodic của định lý Szemerédi (Furstenberg). Câu đố: $$\alpha=1/4$$, $$x_0=0{,}1$$, $$A=[0;0{,}3)$$.
 
 ---
 

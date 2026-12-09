@@ -25,7 +25,7 @@ Nên đọc sau bài [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/
 
 Khác với giải tích hay đại số tuyến tính là một *ngành* cụ thể, **Nguyên lý Đối ngẫu** (Duality Principle) là một **kiến trúc tư duy xuyên ngành** trải khắp toán học và vật lý lý thuyết. Để một người tốt nghiệp đại học không bị choáng trước hàng chục cái tên (Pontryagin, Poincaré, Gelfand, Langlands, S/T, AdS/CFT), hãy gom chúng về **ba cấp độ tăng dần**:
 
-1. **Đối ngẫu tuyến tính và giải tích (Cấp độ công cụ):** Không gian đối ngẫu $$V^*$$ (vectơ ↔ phép đo tuyến tính), quy hoạch tuyến tính gốc–đối ngẫu (phân bổ nguồn lực ↔ đặt giá bóng), và biến đổi Fourier / Pontryagin (thời gian/vị trí ↔ tần số).
+1. **Đối ngẫu tuyến tính và giải tích (Cấp độ công cụ):** Không gian đối ngẫu $$V^*$$ (vector ↔ phép đo tuyến tính), quy hoạch tuyến tính gốc–đối ngẫu (phân bổ nguồn lực ↔ đặt giá bóng), và biến đổi Fourier / Pontryagin (thời gian/vị trí ↔ tần số).
 2. **Đối ngẫu cấu trúc trong toán thuần túy (Cấp độ hình học – đại số):** Đối ngẫu Poincaré ghép các bậc đồng điều–đối đồng điều bù nhau trên đa tạp; đối ngẫu Gelfand và $$\mathrm{Spec}$$ biến *không gian hình học* thành *đại số các hàm* trên nó và ngược lại; lý thuyết Galois đảo ngược thứ tự giữa trường mở rộng và nhóm đối xứng.
 3. **Đối ngẫu giữa hai lý thuyết (Cấp độ biên giới Toán – Vật lý):** Đối xứng gương (hình học symplectic ↔ hình học phức), Chương trình Langlands (tự đẳng cấu ↔ Galois), đối ngẫu S và T trong lý thuyết trường/dây (mạnh ↔ yếu, lớn ↔ nhỏ), và AdS/CFT (hấp dẫn trong khối ↔ lý thuyết trường trên biên).
 
@@ -71,7 +71,7 @@ Lý thuyết phạm trù gói nhiều phép đối ngẫu dưới dạng **tươ
 
 ### Không gian đối ngẫu
 
-Với không gian vectơ $$V$$ trên trường $$K$$, **không gian đối ngẫu** là
+Với không gian vector $$V$$ trên trường $$K$$, **không gian đối ngẫu** là
 
 $$
 V^* = \mathrm{Hom}(V,K) = \{\text{ánh xạ tuyến tính }\varphi:V\to K\}.
@@ -79,7 +79,7 @@ $$
 
 Mỗi ánh xạ tuyến tính $$f:V\to W$$ sinh ra $$f^*:W^*\to V^*$$ bằng phép kéo lùi (pullback) $$(f^*\psi)(v) = \psi(f(v))$$: **mũi tên đảo chiều**. Không gian hữu hạn chiều thỏa $$V\cong V^{**}$$ một cách chính tắc (qua phép lấy giá trị). Với không gian vô hạn chiều, ta cần thêm tôpô (đối ngẫu liên tục, không gian Banach phản xạ, không gian Hilbert qua định lý Riesz).
 
-**Vì sao quan trọng.** Phép đo là đối ngẫu của trạng thái. Trong cơ học lượng tử, bra và ket là hai ngôn ngữ đối ngẫu: đại lượng quan sát đóng vai đối ngẫu với vectơ trạng thái. Đối ngẫu trong tối ưu (bài toán gốc ↔ bài toán đối ngẫu của quy hoạch tuyến tính) là họ hàng gần: mỗi biến ở phía này ứng với một ràng buộc ở phía kia, và hai giá trị tối ưu bằng nhau dưới các giả thiết chuẩn.
+**Vì sao quan trọng.** Phép đo là đối ngẫu của trạng thái. Trong cơ học lượng tử, bra và ket là hai ngôn ngữ đối ngẫu: đại lượng quan sát đóng vai đối ngẫu với vector trạng thái. Đối ngẫu trong tối ưu (bài toán gốc ↔ bài toán đối ngẫu của quy hoạch tuyến tính) là họ hàng gần: mỗi biến ở phía này ứng với một ràng buộc ở phía kia, và hai giá trị tối ưu bằng nhau dưới các giả thiết chuẩn.
 
 ### Biến đổi Fourier và đối ngẫu Pontryagin
 
@@ -187,7 +187,7 @@ Chất cách điện tôpô, anyon và việc khớp dị thường (anomaly mat
    - Lấy đối ngẫu thêm một lần nữa (tâm 8 mặt bát diện đều), ta quay về đúng khối lập phương ($$D^2 = \mathrm{id}$$).
 
 2. **Đối ngẫu Kramers–Wannier: tìm chính xác nhiệt độ chuyển pha Ising 2D mà không cần giải mô hình!**
-   Trên lưới vuông 2D, mô hình từ tính Ising có tham số tương tác không thứ nguyên $$K = \frac{J}{k_B T}$$ ($$K$$ nhỏ ứng với nhiệt độ cao, $$K$$ lớn ứng với nhiệt độ thấp). Năm 1941, Kramers và Wannier chứng minh hàm phân hoạch ở nhiệt độ thấp $$K$$ tỉ lệ với chính hàm phân hoạch ở nhiệt độ cao $$K^*$$, liên hệ qua phép đối hợp:
+   Trên lưới vuông 2D, mô hình từ tính Ising có tham số tương tác không thứ nguyên $$K = \frac{J}{k_B T}$$ ($$K$$ nhỏ ứng với nhiệt độ cao, $$K$$ lớn ứng với nhiệt độ thấp). Năm 1941, Kramers và Wannier chứng minh hàm phân hoạch ở nhiệt độ thấp $$K$$ tỷ lệ với chính hàm phân hoạch ở nhiệt độ cao $$K^*$$, liên hệ qua phép đối hợp:
 
    $$
    \sinh(2K)\,\sinh(2K^*) = 1.

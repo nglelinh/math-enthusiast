@@ -40,7 +40,7 @@ Các bài bắt buộc của chương, đặc biệt là [lý thuyết số → 
 
 ## Phát triển khái niệm
 
-Một **cơ chế đóng gói khóa (KEM)** tạo ra một khóa bí mật chung $$K$$ kèm một bản đóng gói công khai gửi qua mạng. Trước đây $$K$$ được bảo vệ bởi bài toán phân tích thừa số hoặc logarit rời rạc; nay nó được bảo vệ bởi bài toán tìm vectơ bí mật ẩn trong nhiễu trên lưới nhiều chiều.
+Một **cơ chế đóng gói khóa (KEM)** tạo ra một khóa bí mật chung $$K$$ kèm một bản đóng gói công khai gửi qua mạng. Trước đây $$K$$ được bảo vệ bởi bài toán phân tích thừa số hoặc logarit rời rạc; nay nó được bảo vệ bởi bài toán tìm vector bí mật ẩn trong nhiễu trên lưới nhiều chiều.
 
 Về phía học trên đồ thị, biểu diễn của một đỉnh $$v$$ cần kết hợp cả **cấu trúc cục bộ** (hàng xóm nối trực tiếp với $$v$$) lẫn **tương tác toàn cục** (hai nguyên tử ở hai đầu một phân tử lớn vẫn tương tác hóa học với nhau).
 
@@ -68,7 +68,7 @@ Ngày 13 tháng 8 năm 2024, Viện Tiêu chuẩn và Công nghệ Quốc gia M�
 
 ### Ví dụ làm từng bước: Vì sao thêm một chút nhiễu $$\mathbf{e}$$ lại biến hệ phương trình tuyến tính thành khóa hậu lượng tử (LWE)?
 
-Xét modulo $$q = 17$$, vectơ bí mật $$\mathbf{s} = (3,\ 5)^\top$$ và ma trận công khai:
+Xét modulo $$q = 17$$, vector bí mật $$\mathbf{s} = (3,\ 5)^\top$$ và ma trận công khai:
 
 $$
 A = \begin{pmatrix} 2 & 1 \\ 4 & 3 \\ 1 & 6 \end{pmatrix}.
@@ -87,7 +87,7 @@ Câu chuyện RSA và Diffie–Hellman của Chương 3 không hề sai; chỉ l
 
 Mạng nơ-ron đồ thị (GNN) truyền thống truyền tin theo từng bước cạnh, nên thông tin từ hai nút xa nhau dễ bị "nén bẹp" qua các nút cổ chai (over-squashing). Trong khi đó, áp dụng thẳng Transformer chuẩn lên đồ thị $$N$$ nút sẽ tốn bộ nhớ $$O(N^2)$$ — không chạy nổi với mạng hàng triệu nút.
 
-Rampášek và cộng sự (2022) đề xuất khung kiến trúc **GraphGPS** dung hòa cả hai thế giới bằng ba thành phần mô-đun: (1) **mã hóa vị trí/cấu trúc** (như vectơ riêng của ma trận Laplace đồ thị hay xác suất bước ngẫu nhiên), (2) một lớp **truyền thông tin cục bộ (MPNN)** dọc theo các cạnh, và (3) một lớp **attention toàn cục tuyến tính** (Performer, BigBird) kéo độ phức tạp xuống còn $$O(N+E)$$. Phân tử thuốc, đồ thị trích dẫn và đồ thị tri thức vẫn là đồ thị theo đúng nghĩa Euler từ thế kỷ XVIII; điều đổi mới là "GNN hay Transformer" đã trở thành các khối lắp ghép bổ trợ nhau, còn các khái niệm cổ điển như phổ Laplace hay luồng cực đại trở thành đặc trưng đầu vào đắt giá cho mô hình lớn.
+Rampášek và cộng sự (2022) đề xuất khung kiến trúc **GraphGPS** dung hòa cả hai thế giới bằng ba thành phần mô-đun: (1) **mã hóa vị trí/cấu trúc** (như vector riêng của ma trận Laplace đồ thị hay xác suất bước ngẫu nhiên), (2) một lớp **truyền thông tin cục bộ (MPNN)** dọc theo các cạnh, và (3) một lớp **attention toàn cục tuyến tính** (Performer, BigBird) kéo độ phức tạp xuống còn $$O(N+E)$$. Phân tử thuốc, đồ thị trích dẫn và đồ thị tri thức vẫn là đồ thị theo đúng nghĩa Euler từ thế kỷ XVIII; điều đổi mới là "GNN hay Transformer" đã trở thành các khối lắp ghép bổ trợ nhau, còn các khái niệm cổ điển như phổ Laplace hay luồng cực đại trở thành đặc trưng đầu vào đắt giá cho mô hình lớn.
 
 ### 3. Toán tử nơ-ron cho hướng phương trình vi phân
 

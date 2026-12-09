@@ -14,7 +14,7 @@ Rồi vào một ngày tháng 3 năm 2016, **Maryna Viazovska** đăng lên arXi
 
 Điều kỳ diệu nhất của câu chuyện nằm ở cú chuyển ngôn ngữ: thay vì xếp thử vô số quả cầu trong không gian 8 chiều, Viazovska đã dùng **dạng modular** — một công cụ tưởng chỉ sống trong lý thuyết số — để thiết kế một **"hàm kỳ diệu"** trong giải tích Fourier, tự động loại bỏ mọi đối thủ xếp cầu khác chỉ bằng một bất đẳng thức!
 
-**Mạch bài học:** Kiến thức cần nhớ (tính tay mật độ 2D và đếm đủ 240 vectơ của $$E_8$$, công thức tổng Poisson, dạng modular) → Các chiều đã biết & từ đạn đại bác đến mã 5G → Giải thích 4 bước: chặn Cohn–Elkies và cách Viazovska thiết kế "hàm kỳ diệu" → Lưới Leech 24D & tính tối ưu phổ quát.
+**Mạch bài học:** Kiến thức cần nhớ (tính tay mật độ 2D và đếm đủ 240 vector của $$E_8$$, công thức tổng Poisson, dạng modular) → Các chiều đã biết & từ đạn đại bác đến mã 5G → Giải thích 4 bước: chặn Cohn–Elkies và cách Viazovska thiết kế "hàm kỳ diệu" → Lưới Leech 24D & tính tối ưu phổ quát.
 
 ---
 
@@ -42,10 +42,10 @@ Xếp các quả cầu đồng nhất bán kính $$r$$ không chồng lên nhau 
   - *Lưới lục giác (tổ ong)*: các tâm là đỉnh tam giác đều cạnh $$1 \implies r = 1/2$$, ô cơ sở là hình thoi diện tích $$\frac{\sqrt{3}}{2}$$. Mật độ: $$\delta_{\text{lục giác}} = \frac{\pi / 4}{\sqrt{3}/2} = \frac{\pi}{2\sqrt{3}} \approx \mathbf{90{,}69\%}$$ (tối ưu trong 2 chiều!).
 - **Trong 8 chiều — Tự tay đếm 240 hàng xóm và tính mật độ của lưới $$E_8$$:**
   Lưới $$E_8 \subset \mathbb{R}^8$$ được định nghĩa cực kỳ gọn: gồm mọi điểm $$(x_1, \dots, x_8) \in \mathbb{R}^8$$ có tọa độ **hoặc đều nguyên, hoặc đều bán nguyên** (dạng $$k + \frac{1}{2}$$), sao cho **tổng 8 tọa độ là số chẵn**!
-  - Bình phương độ dài ngắn nhất khác 0 là $$\|x\|^2 = 2$$ (tức độ dài $$\sqrt{2}$$). Hãy tự đếm xem có bao nhiêu vectơ như thế:
-    1. *Tọa độ nguyên:* chọn 2 vị trí mang $$\pm 1$$, 6 vị trí còn lại bằng $$0$$ (tổng luôn chẵn) → $$\binom{8}{2} \times 2^2 = 28 \times 4 = \mathbf{112}$$ vectơ.
-    2. *Tọa độ bán nguyên:* cả 8 tọa độ là $$\pm \frac{1}{2}$$ (bình phương tổng đúng bằng $$8 \times \frac{1}{4} = 2$$!), và tổng là số chẵn khi số dấu trừ là chẵn → $$2^8 / 2 = \mathbf{128}$$ vectơ.
-    - **Tổng cộng:** $$112 + 128 = \mathbf{240}$$ vectơ ngắn nhất! Nghĩa là mỗi quả cầu trong $$E_8$$ chạm khít đồng thời **240** quả cầu hàng xóm!
+  - Bình phương độ dài ngắn nhất khác 0 là $$\|x\|^2 = 2$$ (tức độ dài $$\sqrt{2}$$). Hãy tự đếm xem có bao nhiêu vector như thế:
+    1. *Tọa độ nguyên:* chọn 2 vị trí mang $$\pm 1$$, 6 vị trí còn lại bằng $$0$$ (tổng luôn chẵn) → $$\binom{8}{2} \times 2^2 = 28 \times 4 = \mathbf{112}$$ vector.
+    2. *Tọa độ bán nguyên:* cả 8 tọa độ là $$\pm \frac{1}{2}$$ (bình phương tổng đúng bằng $$8 \times \frac{1}{4} = 2$$!), và tổng là số chẵn khi số dấu trừ là chẵn → $$2^8 / 2 = \mathbf{128}$$ vector.
+    - **Tổng cộng:** $$112 + 128 = \mathbf{240}$$ vector ngắn nhất! Nghĩa là mỗi quả cầu trong $$E_8$$ chạm khít đồng thời **240** quả cầu hàng xóm!
   - Khoảng cách ngắn nhất là $$\sqrt{2} \implies$$ bán kính mỗi cầu $$r = \frac{\sqrt{2}}{2}$$. Vì $$E_8$$ có thể tích ô cơ sở đúng bằng $$1$$ và thể tích quả cầu 8D bán kính $$r$$ là $$\frac{\pi^4}{4!} r^8$$, ta tính ngay mật độ:
 
 $$
@@ -103,8 +103,8 @@ Trong mặt phẳng, lưới ô vuông phủ khoảng 78,5 phần trăm còn cá
 
 *Hình. Hai lưới đặc biệt mà Viazovska và các cộng sự đã chứng minh là tối ưu.*
 
-- **Lưới $$E_8 \subset \mathbb{R}^8$$:** lưới unimodular chẵn duy nhất trong 8 chiều, tự đối ngẫu ($$E_8^* = E_8$$), có 240 vectơ ngắn nhất độ dài $$\sqrt{2}$$ và nhóm đối xứng gần 700 triệu phần tử.
-- **Lưới Leech $$\Lambda_{24} \subset \mathbb{R}^{24}$$:** lưới unimodular chẵn duy nhất trong 24 chiều *không có vectơ độ dài $$\sqrt{2}$$*; các vectơ ngắn nhất có độ dài $$2$$ và có tới **196.560** vectơ như thế!
+- **Lưới $$E_8 \subset \mathbb{R}^8$$:** lưới unimodular chẵn duy nhất trong 8 chiều, tự đối ngẫu ($$E_8^* = E_8$$), có 240 vector ngắn nhất độ dài $$\sqrt{2}$$ và nhóm đối xứng gần 700 triệu phần tử.
+- **Lưới Leech $$\Lambda_{24} \subset \mathbb{R}^{24}$$:** lưới unimodular chẵn duy nhất trong 24 chiều *không có vector độ dài $$\sqrt{2}$$*; các vector ngắn nhất có độ dài $$2$$ và có tới **196.560** vector như thế!
 
 **Lưu ý.** Tối ưu trong lớp các lưới **không** tự động là tối ưu toàn cục (một cấu hình không tuần hoàn có thể xếp khít hơn mọi lưới). Định lý Viazovska / CKMRV loại trừ *mọi* cấu hình, kể cả không tuần hoàn!
 

@@ -19,7 +19,7 @@ Câu trả lời là **không** — và định lý giải tích Fourier khẳng
 Nếu bạn đã quen với biến đổi Fourier, phương trình sóng và hình ảnh tập Cantor từ toán đại học, ba trụ cột sau ghép thành toàn cảnh ngành toán học đằng sau FUP:
 
 ### 1. Hình học fractal và Tính xốp (Porosity)
-Một tập fractal (như tập Cantor bỏ phần ba giữa) có tổng độ dài bằng $$0$$ nhưng không hề "nằm gọn trong một khoảng nhỏ" — nó trải rộng khắp đoạn $$[0,1]$$, nên bất đẳng thức phương sai cổ điển không xử lý được! Thay vì đo độ dài hay phương sai, hình học fractal dùng khái niệm **tính xốp**: phóng to bất kỳ phần nào của tập ở mọi thang đo, ta luôn tìm thấy một lỗ trống chiếm một tỉ lệ cố định.
+Một tập fractal (như tập Cantor bỏ phần ba giữa) có tổng độ dài bằng $$0$$ nhưng không hề "nằm gọn trong một khoảng nhỏ" — nó trải rộng khắp đoạn $$[0,1]$$, nên bất đẳng thức phương sai cổ điển không xử lý được! Thay vì đo độ dài hay phương sai, hình học fractal dùng khái niệm **tính xốp**: phóng to bất kỳ phần nào của tập ở mọi thang đo, ta luôn tìm thấy một lỗ trống chiếm một tỷ lệ cố định.
 
 ### 2. Giải tích bán cổ điển (Semiclassical Analysis)
 Để nối quỹ đạo cổ điển (vị trí $$x$$ và động lượng $$\xi$$ cùng lúc) với sóng lượng tử bước sóng ngắn $$h \ll 1$$, các nhà toán học dùng biến đổi Fourier bán cổ điển:
@@ -52,11 +52,11 @@ Sau bài học, bạn có thể:
 
 ## 1. Từ khoảng đến lỗ ở mọi thang đo
 
-Bất đẳng thức Pauli–Weyl cổ điển cấm một hàm tập trung đồng thời trên hai khoảng nhỏ, một trong không gian và một trong tần số. Nhưng một tập fractal có thể có **độ đo (độ dài) bằng không** mà vẫn trải rộng khắp đoạn $$[0,1]$$ — khiến phương sai của nó không hề nhỏ! Lấy ví dụ **tập Cantor bỏ một phần ba ở giữa**: sau bước $$n$$, ta chỉ còn $$2^n$$ đoạn nhỏ độ dài $$3^{-n}$$, tổng độ dài là $$(2/3)^n \to 0$$, nhưng bên trong *bất kỳ* khoảng con nào ta phóng to lên, luôn có ít nhất một phần ba bị khoét rỗng. Tính chất "luôn có một khoảng trống tỉ lệ cố định ở mọi thang đo từ $$h$$ đến $$1$$" được gọi là **tính xốp (porosity)**.
+Bất đẳng thức Pauli–Weyl cổ điển cấm một hàm tập trung đồng thời trên hai khoảng nhỏ, một trong không gian và một trong tần số. Nhưng một tập fractal có thể có **độ đo (độ dài) bằng không** mà vẫn trải rộng khắp đoạn $$[0,1]$$ — khiến phương sai của nó không hề nhỏ! Lấy ví dụ **tập Cantor bỏ một phần ba ở giữa**: sau bước $$n$$, ta chỉ còn $$2^n$$ đoạn nhỏ độ dài $$3^{-n}$$, tổng độ dài là $$(2/3)^n \to 0$$, nhưng bên trong *bất kỳ* khoảng con nào ta phóng to lên, luôn có ít nhất một phần ba bị khoét rỗng. Tính chất "luôn có một khoảng trống tỷ lệ cố định ở mọi thang đo từ $$h$$ đến $$1$$" được gọi là **tính xốp (porosity)**.
 
 ![Xây Cantor bỏ phần ba giữa, sáu thế hệ]({{ site.baseurl }}/img/chapter_img/fup_cantor_porosity.png)
 
-*Hình. Ở mọi thang đo, tập thiếu một tỉ lệ cố định của mỗi khoảng còn lại. Đó là tính xốp, chứ không chỉ là "nhỏ".*
+*Hình. Ở mọi thang đo, tập thiếu một tỷ lệ cố định của mỗi khoảng còn lại. Đó là tính xốp, chứ không chỉ là "nhỏ".*
 
 <div class="textbook-statement" markdown="1">
 **Ý chính của FUP (một chiều).** Nếu bạn cố dựng một hàm có khối lượng tập trung gần một tập kiểu Cantor, thì biến đổi Fourier của nó **không thể** cũng tập trung gần một tập kiểu Cantor. Cộng các sóng có tần số nằm trên một bụi fractal sẽ không thể tạo ra một đường bao khớp sạch vào các khoảng còn lại của fractal: các lỗ hổng tất yếu bị sóng "tràn vào" lấp đầy.
@@ -66,7 +66,7 @@ Bất đẳng thức Pauli–Weyl cổ điển cấm một hàm tập trung đ�
 
 Để thấy FUP hoạt động bằng số cụ thể mà không cần tích phân phức tạp, hãy xét tập Cantor rời rạc thế hệ 2 trong $$N = 3^2 = 9$$ điểm $$\{0, 1, \dots, 8\}$$: bỏ phần ba giữa $$\{3,4,5\}$$ và bỏ điểm giữa của hai đoạn còn lại ($$1$$ và $$7$$), ta còn đúng 4 điểm $$X = \{0, 2, 6, 8\}$$ (tức tổng Minkowski $$\{0, 6\} + \{0, 2\}$$).
 
-1. **Đặt một hàm sóng chuẩn hóa sống trọn vẹn trên $$X$$:** Chọn vectơ đơn vị $$v \in \mathbb{C}^9$$ đặt biên độ $$\frac{1}{2}$$ tại 4 điểm của $$X$$ và $$0$$ ở các lỗ trống:
+1. **Đặt một hàm sóng chuẩn hóa sống trọn vẹn trên $$X$$:** Chọn vector đơn vị $$v \in \mathbb{C}^9$$ đặt biên độ $$\frac{1}{2}$$ tại 4 điểm của $$X$$ và $$0$$ ở các lỗ trống:
    $$
    v = \frac{1}{2}(1,\ 0,\ 1,\ 0,\ 0,\ 0,\ 1,\ 0,\ 1)^T, \qquad \|v\|_2^2 = 4\cdot\frac{1}{4} = 1.
    $$
@@ -141,7 +141,7 @@ Cách Alex Cohen vượt qua là **loại trừ chính xác họ phản ví dụ
 
 ## 5. Tính xốp theo đường thẳng và định lý Cohen
 
-**Tính xốp theo đường thẳng (line porosity — ý chính).** Thay vì chỉ đòi hỏi mỗi hình tròn chứa một lỗ trống, hãy vẽ **một đường thẳng bất kỳ** theo mọi phương cắt qua tập fractal. Tập được gọi là *xốp theo đường thẳng* nếu trên mọi đường thẳng thử ấy, ở mọi thang đo, ta đều liên tục bắt gặp những đoạn trống có tỉ lệ kích thước cố định. Điều kiện này lập tức cấm tập chứa trọn bất kỳ đường thẳng hay đoạn thẳng dài nào! Một thảm Sierpiński nếu bị đục bỏ thêm một số ô để phá vỡ mọi đường thẳng xuyên suốt thì có thể thỏa mãn tính xốp theo đường thẳng; còn thảm thông thường thì không nhất thiết.
+**Tính xốp theo đường thẳng (line porosity — ý chính).** Thay vì chỉ đòi hỏi mỗi hình tròn chứa một lỗ trống, hãy vẽ **một đường thẳng bất kỳ** theo mọi phương cắt qua tập fractal. Tập được gọi là *xốp theo đường thẳng* nếu trên mọi đường thẳng thử ấy, ở mọi thang đo, ta đều liên tục bắt gặp những đoạn trống có tỷ lệ kích thước cố định. Điều kiện này lập tức cấm tập chứa trọn bất kỳ đường thẳng hay đoạn thẳng dài nào! Một thảm Sierpiński nếu bị đục bỏ thêm một số ô để phá vỡ mọi đường thẳng xuyên suốt thì có thể thỏa mãn tính xốp theo đường thẳng; còn thảm thông thường thì không nhất thiết.
 
 ![Trái: đường nằm trong tập. Phải: mọi đường thử đều bị khuyết]({{ site.baseurl }}/img/chapter_img/fup_line_porosity.png)
 

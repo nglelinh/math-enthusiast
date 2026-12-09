@@ -47,7 +47,7 @@ Hãy tưởng tượng bạn đứng ở Bắc Cực của Trái Đất, cầm m
 ### 2. Lý thuyết Gauge: liên thông $$A$$ và độ cong $$F$$ cho pha lượng tử
 
 **Lý thuyết Gauge (Gauge Theory)** áp dụng chính ý tưởng đó cho **pha lượng tử** của hạt cơ bản: thay vì mũi tên tiếp tuyến trên mặt cầu, ta gắn một "mặt đồng hồ pha" $$U(1)$$ (đường tròn đơn vị trong $$\mathbb{C}$$) tại mỗi điểm của không gian:
-- **Liên thông (connection) $$A$$:** quy tắc cho biết mặt đồng hồ pha phải xoay thêm bao nhiêu khi hạt dịch chuyển một đoạn vô cùng nhỏ (trong điện từ học, chính là *thế vectơ từ* $$\mathbf{A}$$).
+- **Liên thông (connection) $$A$$:** quy tắc cho biết mặt đồng hồ pha phải xoay thêm bao nhiêu khi hạt dịch chuyển một đoạn vô cùng nhỏ (trong điện từ học, chính là *thế vector từ* $$\mathbf{A}$$).
 - **Độ cong (curvature) $$F = dA$$:** đo tốc độ xoay pha quanh một vòng vuông nhỏ xíu tại chỗ (trong điện từ học, chính là *từ trường* $$\mathbf{B} = \nabla \times \mathbf{A}$$).
 
 ### 3. Vai trò của Tô pô "lỗ thủng" (Đối đồng điều de Rham)

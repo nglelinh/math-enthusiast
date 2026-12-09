@@ -95,7 +95,7 @@ Nền tảng toán học gồm hình học số, đại số số (lattice modul
 Mật mã hậu lượng tử dựa trên LWE (*Learning With Errors*, nền tảng của chuẩn NIST ML-KEM) nghe có vẻ rất cao siêu, nhưng cơ chế lõi của nó chỉ dùng phép cộng, nhân số nguyên modulo $$q$$ và một chút nhiễu nhỏ. Hãy tự tay chạy trọn một phiên mã hóa – giải mã với mô-đun tí hon $$q = 17$$ (chú ý $$\lfloor q/2 \rfloor = 8$$).
 
 1. **Tạo khóa (Bob):**
-   - Bob chọn ngẫu nhiên **khóa bí mật** là một vectơ 2 chiều: $$s = \begin{pmatrix}3\\5\end{pmatrix} \in \mathbb{Z}_{17}^2$$.
+   - Bob chọn ngẫu nhiên **khóa bí mật** là một vector 2 chiều: $$s = \begin{pmatrix}3\\5\end{pmatrix} \in \mathbb{Z}_{17}^2$$.
    - Bob tạo **khóa công khai** gồm 3 cặp $$(a_i, b_i)$$ bằng công thức $$b_i = a_i^\top s + e_i \pmod{17}$$, trong đó nhiễu $$e_i \in \{-1, 0, 1\}$$ rất nhỏ:
      - $$a_1 = (2, 1),\ e_1 = +1 \;\Longrightarrow\; b_1 = 2(3) + 1(5) + 1 = 12 \pmod{17}$$.
      - $$a_2 = (4, 3),\ e_2 = -1 \;\Longrightarrow\; b_2 = 4(3) + 3(5) - 1 = 26 \equiv 9 \pmod{17}$$.

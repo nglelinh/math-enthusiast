@@ -68,7 +68,7 @@ $$
    \det(H - \lambda I) = (1 - \lambda)^2 - (-i)(i) = (1 - \lambda)^2 - 1 = \lambda(\lambda - 2) = 0 \implies \lambda_1 = 0,\quad \lambda_2 = 2.
    $$
    Cả hai giá trị riêng đều là **số thực**!
-3. **Tìm các trạng thái cơ bản (vectơ riêng đơn vị):**
+3. **Tìm các trạng thái cơ bản (vector riêng đơn vị):**
    - Với $$\lambda_1 = 0$$: $$v_1 = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ -i \end{pmatrix}$$;
    - Với $$\lambda_2 = 2$$: $$v_2 = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ i \end{pmatrix}$$.
    Kiểm tra tính trực giao: $$\langle v_1, v_2 \rangle = \frac{1}{2}\bigl(1\cdot 1 + (i)(i)\bigr) = \frac{1 - 1}{2} = 0$$!
@@ -82,14 +82,14 @@ $$
 
 | Thuật ngữ vật lý | Khái niệm toán (điểm xuất phát) | Điều cần thận trọng |
 |-----------|-------------------|-----------|
-| Trạng thái / biên độ | Vectơ trong không gian Hilbert / tia | Pha tổng thể $$e^{i\alpha}$$ không mang ý nghĩa vật lý |
+| Trạng thái / biên độ | Vector trong không gian Hilbert / tia | Pha tổng thể $$e^{i\alpha}$$ không mang ý nghĩa vật lý |
 | Đại lượng quan sát được | Toán tử tự liên hợp | Phải chú ý miền xác định nếu toán tử không bị chặn |
 | Thế gauge $$A$$ | Liên thông (connection) | Các thế thuộc cùng một quỹ đạo gauge mô tả cùng một trạng thái vật lý |
 | Cường độ trường $$F$$ | Độ cong | Trường hợp giao hoán ($$F=dA$$) khác với trường hợp không giao hoán có thêm số hạng $$A\wedge A$$ |
 | Số instanton | Số Chern | Đây là tô pô cổ điển |
 | Tích phân đường $$\mathcal{D}\phi$$ | Độ đo / giới hạn của các xấp xỉ hữu hạn chiều | Ở 4 chiều thường chỉ là lập luận trực quan, chưa chặt chẽ |
 | Khe khối lượng (mass gap) | Khe phổ của toán tử Hamilton | Với Yang–Mills liên tục, đây là bài toán Clay còn mở |
-| Hàm beta | Trường vectơ của nhóm tái chuẩn hóa trên không gian các hằng số tương tác | Kết quả nhiễu loạn khác với kết quả phi nhiễu loạn |
+| Hàm beta | Trường vector của nhóm tái chuẩn hóa trên không gian các hằng số tương tác | Kết quả nhiễu loạn khác với kết quả phi nhiễu loạn |
 | Dị thường (anomaly) | Đối xứng cổ điển bị phá vỡ khi lượng tử hóa; mật độ chỉ số | Chỉ tính được trong một khuôn khổ cụ thể |
 | Không gian moduli ASD | Không gian các liên thông chia cho nhóm gauge | Cần đến các kết quả giải tích của Uhlenbeck |
 
@@ -99,7 +99,7 @@ $$
 
 ### Nhiệm vụ A: Chọn chủ đề (15 phút)
 
-Chọn **một nhóm** chủ đề, ví dụ "hình học gauge", "phổ trong cơ học lượng tử", "tỉ lệ và nhóm tái chuẩn hóa", "instanton và định lý chỉ số". Viết ba câu: một câu về phía vật lý, một câu về phía toán, và một câu nói rõ điều bạn **không** khẳng định.
+Chọn **một nhóm** chủ đề, ví dụ "hình học gauge", "phổ trong cơ học lượng tử", "tỷ lệ và nhóm tái chuẩn hóa", "instanton và định lý chỉ số". Viết ba câu: một câu về phía vật lý, một câu về phía toán, và một câu nói rõ điều bạn **không** khẳng định.
 
 ### Nhiệm vụ B: Lập từ điển (45–60 phút)
 

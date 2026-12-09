@@ -48,7 +48,7 @@ $$
 J = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}, \qquad \omega(u, v) = u^T J v = u_1 v_2 - u_2 v_1 = \det(u, v).
 $$
 
-$$\omega(u, v)$$ chính là **diện tích có hướng** của hình bình hành sinh bởi hai vectơ $$u, v$$!
+$$\omega(u, v)$$ chính là **diện tích có hướng** của hình bình hành sinh bởi hai vector $$u, v$$!
 Một **đa tạp symplectic** $$(M, \omega)$$ tổng quát là đa tạp trang bị 2-dạng $$\omega$$ thỏa hai tiên đề: **đóng** ($$d\omega = 0$$) và **không suy biến** (ma trận đối xứng lệch $$J$$ đại diện cho $$\omega$$ tại mỗi điểm có $$\det(J) \neq 0$$).
 
 **Chứng minh 2 dòng vì sao đa tạp symplectic luôn có số chiều chẵn:** Giả sử $$\dim M = m$$. Vì $$J^T = -J$$, lấy định thức hai vế ta có:

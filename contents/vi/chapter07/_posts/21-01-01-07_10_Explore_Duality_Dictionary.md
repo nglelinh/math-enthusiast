@@ -42,7 +42,7 @@ Nếu bạn đã từng học đại số tuyến tính hoặc xử lý tín hi�
 
 ### 1. Đối ngẫu đại số và hình học ($$V \leftrightarrow V^*$$ và Đối ngẫu Poincaré)
 
-Trong **đại số tuyến tính**, đối ngẫu nối không gian vectơ $$V$$ (các đối tượng hình học) với không gian các phép đo tuyến tính $$V^* = \mathrm{Hom}(V, \mathbb{R})$$ (vectơ cột ↔ vectơ hàng). Phép lấy chuyển vị $$A \mapsto A^T$$ chính là "cây cầu dịch" đảo ngược chiều mũi tên của ánh xạ tuyến tính! Trong **tô pô đại số**, **Đối ngẫu Poincaré** ghép đôi các lỗ bậc $$k$$ và bậc $$n-k$$ của một đa tạp đóng định hướng $$n$$ chiều ($$H^k(M) \cong H_{n-k}(M)$$).
+Trong **đại số tuyến tính**, đối ngẫu nối không gian vector $$V$$ (các đối tượng hình học) với không gian các phép đo tuyến tính $$V^* = \mathrm{Hom}(V, \mathbb{R})$$ (vector cột ↔ vector hàng). Phép lấy chuyển vị $$A \mapsto A^T$$ chính là "cây cầu dịch" đảo ngược chiều mũi tên của ánh xạ tuyến tính! Trong **tô pô đại số**, **Đối ngẫu Poincaré** ghép đôi các lỗ bậc $$k$$ và bậc $$n-k$$ của một đa tạp đóng định hướng $$n$$ chiều ($$H^k(M) \cong H_{n-k}(M)$$).
 
 ### 2. Đối ngẫu giải tích (Fourier / Pontryagin)
 
@@ -79,11 +79,11 @@ Hãy xem một **ví dụ minh họa nhỏ** với cặp quen thuộc nhất —
 
 **Ví dụ 1 — Ánh xạ đối ngẫu $$f^*$$ chính là ma trận chuyển vị $$A^T$$:**
 Xét ánh xạ tuyến tính $$f: \mathbb{R}^2 \to \mathbb{R}^2$$ cho bởi $$f(x, y) = (x + 2y,\; 3x)$$, có ma trận $$A = \begin{pmatrix} 1 & 2 \\ 3 & 0 \end{pmatrix}$$.
-Một phép đo tuyến tính $$\alpha \in (\mathbb{R}^2)^*$$ có dạng $$\alpha(u, v) = c_1 u + c_2 v$$ (vectơ tọa độ $$(c_1, c_2)$$). Ánh xạ đối ngẫu $$f^*: (\mathbb{R}^2)^* \to (\mathbb{R}^2)^*$$ được định nghĩa bằng công thức kéo lùi $$(f^*\alpha)(x, y) := \alpha\bigl(f(x, y)\bigr)$$. Thay số trực tiếp:
+Một phép đo tuyến tính $$\alpha \in (\mathbb{R}^2)^*$$ có dạng $$\alpha(u, v) = c_1 u + c_2 v$$ (vector tọa độ $$(c_1, c_2)$$). Ánh xạ đối ngẫu $$f^*: (\mathbb{R}^2)^* \to (\mathbb{R}^2)^*$$ được định nghĩa bằng công thức kéo lùi $$(f^*\alpha)(x, y) := \alpha\bigl(f(x, y)\bigr)$$. Thay số trực tiếp:
 $$
 (f^*\alpha)(x, y) = c_1(x + 2y) + c_2(3x) = (c_1 + 3c_2)\, x + (2c_1)\, y.
 $$
-Vậy vectơ tọa độ mới của $$f^*\alpha$$ là $$(c_1 + 3c_2,\; 2c_1) = \begin{pmatrix} 1 & 3 \\ 2 & 0 \end{pmatrix}\begin{pmatrix} c_1 \\ c_2 \end{pmatrix}$$ — ma trận của $$f^*$$ chính xác là **$$A^T$$**!
+Vậy vector tọa độ mới của $$f^*\alpha$$ là $$(c_1 + 3c_2,\; 2c_1) = \begin{pmatrix} 1 & 3 \\ 2 & 0 \end{pmatrix}\begin{pmatrix} c_1 \\ c_2 \end{pmatrix}$$ — ma trận của $$f^*$$ chính xác là **$$A^T$$**!
 
 **Ví dụ 2 — Tích chập vòng ↔ Tích từng điểm trên DFT cỡ $$n = 4$$:**
 Xét hai dãy độ dài 4 trên $$\mathbb{Z}/4\mathbb{Z}$$: $$x = (1, 1, 0, 0)$$ và $$y = (1, 0, 1, 0)$$.
@@ -102,7 +102,7 @@ Các cặp lớn đã gặp trong khóa học để bạn lựa chọn:
 
 | Cặp | Cái được hoán đổi | Lưu ý về trạng thái |
 |-----|--------------|----------------------|
-| Không gian đối ngẫu $$V$$ / $$V^*$$ | vectơ ↔ phép đo tuyến tính | Định lý (đại số tuyến tính) |
+| Không gian đối ngẫu $$V$$ / $$V^*$$ | vector ↔ phép đo tuyến tính | Định lý (đại số tuyến tính) |
 | Fourier / Pontryagin | vị trí ↔ tần số / đặc trưng (character) | Định lý (nhóm abel compact địa phương) |
 | Đối ngẫu Poincaré | bậc $$k$$ ↔ bậc $$n-k$$ | Định lý (với đa tạp thỏa điều kiện thích hợp) |
 | Điện–từ | $$E\leftrightarrow B$$ | Đúng với phương trình Maxwell cổ điển; đối ngẫu S cho Yang–Mills: chương trình nghiên cứu |

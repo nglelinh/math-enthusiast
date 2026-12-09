@@ -55,7 +55,7 @@ Z(\beta)=\sum_s e^{-\beta E(s)},\qquad
 \langle O\rangle=\frac{1}{Z}\sum_s O(s)\,e^{-\beta E(s)}.
 $$
 
-**Hàm phân hoạch** $$Z(\beta)$$ không chỉ là hằng số chuẩn hóa cho tổng xác suất bằng 1 — nó là "hàm sinh vạn năng" của cả hệ! Chỉ cần lấy đạo hàm của $$\log Z(\beta)$$ theo $$\beta$$, ta rút ngay ra mọi đại lượng vĩ mô: chẳng hạn $$-\frac{\partial}{\partial \beta}\log Z = \langle E\rangle$$ (năng lượng trung bình) và $$\frac{\partial^2}{\partial \beta^2}\log Z = \operatorname{Var}(E)$$ (phương sai năng lượng, tỉ lệ trực tiếp với nhiệt dung!). Năng lượng tự do $$F=-\beta^{-1}\log Z$$ gói gọn toàn bộ nhiệt động học cân bằng, còn xác suất $$p(s)\propto e^{-\beta E(s)}$$ gọi là trọng số **Boltzmann–Gibbs**.
+**Hàm phân hoạch** $$Z(\beta)$$ không chỉ là hằng số chuẩn hóa cho tổng xác suất bằng 1 — nó là "hàm sinh vạn năng" của cả hệ! Chỉ cần lấy đạo hàm của $$\log Z(\beta)$$ theo $$\beta$$, ta rút ngay ra mọi đại lượng vĩ mô: chẳng hạn $$-\frac{\partial}{\partial \beta}\log Z = \langle E\rangle$$ (năng lượng trung bình) và $$\frac{\partial^2}{\partial \beta^2}\log Z = \operatorname{Var}(E)$$ (phương sai năng lượng, tỷ lệ trực tiếp với nhiệt dung!). Năng lượng tự do $$F=-\beta^{-1}\log Z$$ gói gọn toàn bộ nhiệt động học cân bằng, còn xác suất $$p(s)\propto e^{-\beta E(s)}$$ gọi là trọng số **Boltzmann–Gibbs**.
 
 ### Giải thích: tự tay giải trọn vẹn mô hình Ising 2 spin
 
@@ -102,7 +102,7 @@ Với bất kỳ hệ **hữu hạn** nào (dù $$N = 10^{23}$$), hàm phân ho�
 |---------|---------|
 | Độ lệch lớn | Xác suất của sự kiện hiếm giảm theo hàm mũ, với "chi phí" (hàm tốc độ) tính được, liên hệ trực tiếp với entropy và năng lượng tự do |
 | Tương quan suy giảm / tính trộn | Liên quan đến tính duy nhất của độ đo Gibbs và tốc độ hội tụ của thuật toán lấy mẫu MCMC |
-| Giới hạn tỉ lệ | Trường liên tục xuất hiện từ mô hình mạng lưới (liên hệ với nhóm tái chuẩn hóa, SLE trong 2 chiều — mang về các Huy chương Fields cho Werner, Smirnov, Duminil-Copin) |
+| Giới hạn tỷ lệ | Trường liên tục xuất hiện từ mô hình mạng lưới (liên hệ với nhóm tái chuẩn hóa, SLE trong 2 chiều — mang về các Huy chương Fields cho Werner, Smirnov, Duminil-Copin) |
 | Hiện tượng tập trung | Cấu hình điển hình nằm sát giá trị kỳ vọng (theo tinh thần các kết quả của Michel Talagrand cho thủy tinh spin) |
 
 Cơ học thống kê là **nguồn sinh ra hàng loạt định lý xác suất hiện đại**, chứ không chỉ là nơi áp dụng bài toán đếm tổ hợp ở trình độ đại học.
@@ -113,7 +113,7 @@ Cơ học thống kê là **nguồn sinh ra hàng loạt định lý xác suất
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/percolation-threshold_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 6 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: mở mỗi ô với xác suất $$p$$ và tô màu các cụm; xác suất vượt qua với $$L=16, 32, 64$$ dốc dần quanh $$p_c\approx 0{,}593$$; tỉ lệ cụm lớn nhất tăng vọt sau ngưỡng; đối ngẫu cạnh trên lưới vuông và định lý Kesten $$p_c=1/2$$; bất biến thang đo tại ngưỡng, Smirnov và công thức Cardy. Câu đố: $$p=0{,}3$$, xác suất cả 4 ô kề đều đóng.
+Video dài khoảng 3 phút 6 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: mở mỗi ô với xác suất $$p$$ và tô màu các cụm; xác suất vượt qua với $$L=16, 32, 64$$ dốc dần quanh $$p_c\approx 0{,}593$$; tỷ lệ cụm lớn nhất tăng vọt sau ngưỡng; đối ngẫu cạnh trên lưới vuông và định lý Kesten $$p_c=1/2$$; bất biến thang đo tại ngưỡng, Smirnov và công thức Cardy. Câu đố: $$p=0{,}3$$, xác suất cả 4 ô kề đều đóng.
 
 ---
 

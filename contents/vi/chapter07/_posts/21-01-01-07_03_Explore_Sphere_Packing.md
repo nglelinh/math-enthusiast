@@ -26,14 +26,14 @@ Thế nhưng câu chuyện kỳ diệu nhất lại xảy ra ở những không 
 
 Sau bài thực hành, bạn có thể:
 
-- Định nghĩa mật độ xếp cầu như giới hạn của tỉ lệ thể tích bị phủ; tính đúng mật độ của cách xếp theo lưới vuông và lưới lục giác trong mặt phẳng.
+- Định nghĩa mật độ xếp cầu như giới hạn của tỷ lệ thể tích bị phủ; tính đúng mật độ của cách xếp theo lưới vuông và lưới lục giác trong mặt phẳng.
 - Giải thích số tiếp xúc; nêu các giá trị cổ điển trong 2D, 3D và những bước nhảy ở số chiều cao hơn.
 - Phân biệt cách xếp **theo lưới** với cách xếp tổng quát; giải thích vì sao đôi khi cách xếp không theo lưới có thể tốt hơn.
 - Tóm tắt bảng tình trạng: lục giác (chiều 2), Kepler/Hales (chiều 3), $$E_8$$ (chiều 8), lưới Leech (chiều 24), các chiều còn lại còn mở.
 - Thiết kế ít nhất 2 thí nghiệm, kèm nhật ký có nhãn giả thuyết/quan sát.
 - Nêu ngắn gọn ý tưởng của Cohn–Elkies: chặn trên mật độ bằng một hàm xuyên tâm và biến đổi Fourier của nó.
 
-**Kiến thức cần có.** Diện tích và thể tích hình cầu; vectơ trong 2D/3D; khái niệm lưới như một nhóm con rời rạc sinh ra toàn không gian.
+**Kiến thức cần có.** Diện tích và thể tích hình cầu; vector trong 2D/3D; khái niệm lưới như một nhóm con rời rạc sinh ra toàn không gian.
 
 ---
 
@@ -43,7 +43,7 @@ Thoạt nghe, xếp cam hay xếp đạn đại bác giống chuyện thủ côn
 
 ### 1. Hình học rời rạc và Lý thuyết lưới (Discrete Geometry & Lattice Theory)
 
-Một **lưới (lattice)** $$\Lambda \subset \mathbb{R}^n$$ là tập hợp tất cả các tổ hợp nguyên $$k_1 v_1 + \dots + k_n v_n$$ ($$k_i \in \mathbb{Z}$$) của $$n$$ vectơ cơ sở độc lập tuyến tính — hãy hình dung mạng tinh thể muối ăn trong 3D nhưng mở rộng ra $$n$$ chiều. Ngành này nghiên cứu cách tối ưu hóa mật độ, khoảng cách cực tiểu, số tiếp xúc (*kissing number*) và tính đối xứng của cấu hình điểm rời rạc.
+Một **lưới (lattice)** $$\Lambda \subset \mathbb{R}^n$$ là tập hợp tất cả các tổ hợp nguyên $$k_1 v_1 + \dots + k_n v_n$$ ($$k_i \in \mathbb{Z}$$) của $$n$$ vector cơ sở độc lập tuyến tính — hãy hình dung mạng tinh thể muối ăn trong 3D nhưng mở rộng ra $$n$$ chiều. Ngành này nghiên cứu cách tối ưu hóa mật độ, khoảng cách cực tiểu, số tiếp xúc (*kissing number*) và tính đối xứng của cấu hình điểm rời rạc.
 
 Ứng dụng thực tế bất ngờ nhất nằm ngay trong **viễn thông và mật mã học**: mỗi bản tin số gửi qua kênh nhiễu (5G, Wi-Fi, hay tín hiệu từ tàu Voyager) là một điểm mã trong $$\mathbb{R}^n$$; nhiễu Gaussian biến điểm đó thành một quả cầu sai số quanh nó. Xếp càng nhiều quả cầu không giao nhau vào không gian thì ta càng truyền được nhiều bit thông tin mà bên nhận vẫn giải mã chính xác!
 
@@ -77,7 +77,7 @@ $$
 \delta(\Lambda)=\frac{\operatorname{Vol}(B(0,r))}{\operatorname{Vol}(\mathbb{R}^n/\Lambda)}.
 $$
 
-Ở đây $$\operatorname{Vol}(\mathbb{R}^n/\Lambda) = \lvert\det M\rvert$$ là thể tích của một **ô cơ sở** (hình hộp sinh bởi ma trận $$M$$ có các cột là vectơ cơ sở của lưới), và mỗi ô cơ sở chứa đúng tương đương 1 quả cầu.
+Ở đây $$\operatorname{Vol}(\mathbb{R}^n/\Lambda) = \lvert\det M\rvert$$ là thể tích của một **ô cơ sở** (hình hộp sinh bởi ma trận $$M$$ có các cột là vector cơ sở của lưới), và mỗi ô cơ sở chứa đúng tương đương 1 quả cầu.
 
 **Câu hỏi.** $$\delta_n=\sup$$ của mật độ trên mọi cách xếp trong chiều $$n$$ bằng bao nhiêu? Cấu hình nào đạt được giá trị đó?
 
@@ -89,7 +89,7 @@ Hiệu ứng biên rất quan trọng: nếu chỉ đếm "có bao nhiêu quả 
 
 Hãy tự tay kiểm tra công thức $$\delta(\Lambda) = \frac{\operatorname{Vol}(B(0,r))}{\lvert\det M\rvert}$$ cho các đồng xu bán kính $$r = 1$$ (nên khoảng cách tâm tối thiểu phải là $$2r = 2$$):
 
-1. **Lưới vuông $$\Lambda_{\square}$$:** Chọn hai vectơ cơ sở $$v_1 = (2, 0)^T$$ và $$v_2 = (0, 2)^T$$. Ma trận cơ sở là
+1. **Lưới vuông $$\Lambda_{\square}$$:** Chọn hai vector cơ sở $$v_1 = (2, 0)^T$$ và $$v_2 = (0, 2)^T$$. Ma trận cơ sở là
    $$
    M_{\square} = \begin{pmatrix} 2 & 0 \\ 0 & 2 \end{pmatrix} \implies \lvert\det M_{\square}\rvert = 4.
    $$
@@ -99,7 +99,7 @@ Hãy tự tay kiểm tra công thức $$\delta(\Lambda) = \frac{\operatorname{Vo
    $$
    Khoảng trống lãng phí chiếm tới $$21.46\%$$ diện tích!
 
-2. **Lưới lục giác $$\Lambda_{\mathrm{hex}}$$:** Trượt hàng thứ hai sang phải đúng $$1$$ đơn vị và kéo xuống sát hàng thứ nhất. Ta có hai vectơ cơ sở $$v_1 = (2, 0)^T$$ và $$v_2 = (1, \sqrt{3})^T$$. Kiểm tra bằng tay độ dài các vectơ ngắn nhất:
+2. **Lưới lục giác $$\Lambda_{\mathrm{hex}}$$:** Trượt hàng thứ hai sang phải đúng $$1$$ đơn vị và kéo xuống sát hàng thứ nhất. Ta có hai vector cơ sở $$v_1 = (2, 0)^T$$ và $$v_2 = (1, \sqrt{3})^T$$. Kiểm tra bằng tay độ dài các vector ngắn nhất:
    - $$\lVert v_1 \rVert = \sqrt{2^2 + 0^2} = 2$$;
    - $$\lVert v_2 \rVert = \sqrt{1^2 + (\sqrt{3})^2} = \sqrt{4} = 2$$;
    - $$\lVert v_1 - v_2 \rVert = \lVert (1, -\sqrt{3}) \rVert = \sqrt{1 + 3} = 2$$.
@@ -145,7 +145,7 @@ $$
 | 24 | Lưới Leech — **Cohn–Kumar–Miller–Radchenko–Viazovska** |
 | các chiều khác | Phần lớn còn mở; có các cận tiệm cận |
 
-Lưới $$E_8$$ và lưới Leech có tính đối xứng đặc biệt: số vectơ có độ dài nhỏ nhất rất lớn (số tiếp xúc ở chiều 8 là **240**, còn ở chiều 24 vọt lên **196.560**) và nhóm tự đẳng cấu rất phong phú. Viazovska đã dựng được một hàm xuyên tâm "kỳ diệu" mà dấu của nó và của biến đổi Fourier khớp chính xác với cận quy hoạch tuyến tính Cohn–Elkies ở chiều 8, qua đó chứng minh $$E_8$$ là tối ưu trong **mọi** cách xếp (không chỉ trong các cách xếp theo lưới).
+Lưới $$E_8$$ và lưới Leech có tính đối xứng đặc biệt: số vector có độ dài nhỏ nhất rất lớn (số tiếp xúc ở chiều 8 là **240**, còn ở chiều 24 vọt lên **196.560**) và nhóm tự đẳng cấu rất phong phú. Viazovska đã dựng được một hàm xuyên tâm "kỳ diệu" mà dấu của nó và của biến đổi Fourier khớp chính xác với cận quy hoạch tuyến tính Cohn–Elkies ở chiều 8, qua đó chứng minh $$E_8$$ là tối ưu trong **mọi** cách xếp (không chỉ trong các cách xếp theo lưới).
 
 ### 1.5 Ý tưởng Cohn–Elkies trong một đoạn
 
@@ -217,9 +217,9 @@ Xếp các đồng xu bằng nhau trong một khay hình chữ nhật (hoặc v�
 
 ### C — Tính mật độ lưới bằng máy (30–60 phút)
 
-Viết mã: từ các vectơ sinh của một lưới 2D và khoảng cách nhỏ nhất, tính mật độ; kiểm tra với lưới vuông và lục giác. Tùy chọn: thay đổi góc và tỉ lệ giữa hai vectơ sinh, vẽ bản đồ mật độ.
+Viết mã: từ các vector sinh của một lưới 2D và khoảng cách nhỏ nhất, tính mật độ; kiểm tra với lưới vuông và lục giác. Tùy chọn: thay đổi góc và tỷ lệ giữa hai vector sinh, vẽ bản đồ mật độ.
 
-**Tiêu chí:** mã nguồn + kết quả lưới lục giác tốt hơn lưới vuông; bản đồ đường mức là tùy chọn.
+**Tiêu chí:** mã nguồn + kết quả lưới lục giác tốt hơn lưới vuông; bản đồ đường đồng mức là tùy chọn.
 
 ### D — Viết bản tóm tắt tình hình (20–30 phút)
 
@@ -268,7 +268,7 @@ Video dùng để **định hướng và làm quen với cách làm nghiên cứ
 
 **Những điểm chính từ bộ tư liệu**
 
-- **Mật độ** là giới hạn của tỉ lệ thể tích; trong hộp hữu hạn, hiệu ứng biên rất quan trọng.
+- **Mật độ** là giới hạn của tỷ lệ thể tích; trong hộp hữu hạn, hiệu ứng biên rất quan trọng.
 - Xếp lục giác là tối ưu trong 2D; giả thuyết Kepler trong 3D (Hales); **Viazovska** cho chiều 8 và 24.
 - Cận Fourier/quy hoạch tuyến tính (Cohn–Elkies) loại trừ những cách xếp dày hơn mà không cần liệt kê hết.
 - Trong bài thực hành: đo cẩn thận; tách định lý / giả thuyết / quan sát bằng số.

@@ -8,7 +8,7 @@ categories:
 - chapter09
 ---
 
-Hãy thử đối mặt với một nghịch lý từng khiến cả giới y khoa và thống kê đau đầu (**Nghịch lý Simpson**): một bệnh viện tổng hợp dữ liệu điều trị sỏi thận và thấy Phương pháp A có tỉ lệ khỏi bệnh cao hơn Phương pháp B ở **cả** nhóm bệnh nhân sỏi nhỏ lẫn nhóm bệnh nhân sỏi lớn. Thế nhưng khi gộp chung toàn bộ hồ sơ lại, Phương pháp B lại bất ngờ có tỉ lệ khỏi cao hơn Phương pháp A! Nếu chỉ nhìn vào bảng số liệu thống kê thuần túy, bạn nên chọn phương pháp nào? Câu trả lời hóa ra *không nằm trong bảng dữ liệu* — nó phụ thuộc vào **câu chuyện nhân quả** đằng sau dữ liệu (bác sĩ có xu hướng chỉ định phương pháp mạnh hơn cho ca bệnh nặng hơn).
+Hãy thử đối mặt với một nghịch lý từng khiến cả giới y khoa và thống kê đau đầu (**Nghịch lý Simpson**): một bệnh viện tổng hợp dữ liệu điều trị sỏi thận và thấy Phương pháp A có tỷ lệ khỏi bệnh cao hơn Phương pháp B ở **cả** nhóm bệnh nhân sỏi nhỏ lẫn nhóm bệnh nhân sỏi lớn. Thế nhưng khi gộp chung toàn bộ hồ sơ lại, Phương pháp B lại bất ngờ có tỷ lệ khỏi cao hơn Phương pháp A! Nếu chỉ nhìn vào bảng số liệu thống kê thuần túy, bạn nên chọn phương pháp nào? Câu trả lời hóa ra *không nằm trong bảng dữ liệu* — nó phụ thuộc vào **câu chuyện nhân quả** đằng sau dữ liệu (bác sĩ có xu hướng chỉ định phương pháp mạnh hơn cho ca bệnh nặng hơn).
 
 Suốt một thế kỷ, thống kê cổ điển gần như cấm kỵ chữ "nguyên nhân" và chỉ lặp lại câu thần chú *"tương quan không phải nhân quả"*. **Judea Pearl** (Giải A.M. Turing **2011**) đã phá vỡ sự im lặng ấy bằng cách trao cho quan hệ nhân quả một **ngôn ngữ toán học đầy đủ** gồm đồ thị nhân quả (DAG), toán tử can thiệp $$do(x)$$ và phép tính **do-calculus**:
 
@@ -29,7 +29,7 @@ Sau bài, bạn có thể phân biệt ba nấc **association / intervention / c
 
 ## Kiến thức cần nhớ: Toán học nhân quả và Mô hình đồ thị xác suất là gì, nghiên cứu những gì?
 
-Người tốt nghiệp đại học ngành khoa học dữ liệu hay học máy thường rất thành thạo việc ước lượng xác suất có điều kiện $$p(y \mid x)$$ — ví dụ *"biết khách hàng vừa mua bỉm, xác suất họ mua bia là bao nhiêu?"*. Nhưng ngay khi bạn bước sang câu hỏi ra quyết định — *"nếu ta chủ động giảm giá thuốc $$X$$ thì tỉ lệ khỏi bệnh $$Y$$ thay đổi thế nào?"* — xác suất quan sát $$p(y \mid x)$$ không còn đủ nữa, bởi vì **nhìn thấy $$X=x$$** (quan sát thụ động) khác hoàn toàn với **ép $$X=x$$** (can thiệp chủ động)!
+Người tốt nghiệp đại học ngành khoa học dữ liệu hay học máy thường rất thành thạo việc ước lượng xác suất có điều kiện $$p(y \mid x)$$ — ví dụ *"biết khách hàng vừa mua bỉm, xác suất họ mua bia là bao nhiêu?"*. Nhưng ngay khi bạn bước sang câu hỏi ra quyết định — *"nếu ta chủ động giảm giá thuốc $$X$$ thì tỷ lệ khỏi bệnh $$Y$$ thay đổi thế nào?"* — xác suất quan sát $$p(y \mid x)$$ không còn đủ nữa, bởi vì **nhìn thấy $$X=x$$** (quan sát thụ động) khác hoàn toàn với **ép $$X=x$$** (can thiệp chủ động)!
 
 Đó là sân khấu của **Toán học nhân quả (Causal Inference)** và **Mô hình đồ thị xác suất (Probabilistic Graphical Models)**, đứng trên ba trụ cột:
 1. **Đồ thị có hướng không chu trình (DAG) như bản đồ cơ chế:** Thay vì coi mọi biến bình đẳng trong một bảng dữ liệu phẳng, ta vẽ mũi tên $$A \to B$$ để biểu thị $$A$$ là nguyên nhân trực tiếp của $$B$$. Đồ thị đó cho phép phân tích phân phối đồng thời thành tích các xác suất địa phương và đọc ngay quan hệ độc lập có điều kiện bằng tiêu chuẩn **d-separation**.
@@ -104,7 +104,7 @@ Hãy tự tay kiểm tra chính bộ số liệu điều trị sỏi thận kinh
 
 Vì sao phép gộp thô lại đảo chiều? Nhìn vào mẫu số: bác sĩ chỉ định Phương pháp A cho tới $$263/350 = 75{,}1\%$$ ca **sỏi lớn** (vốn khó chữa), trong khi Phương pháp B nhận tới $$270/350 = 77{,}1\%$$ ca **sỏi nhỏ** (vốn dễ chữa)!
 
-Bây giờ, ta áp dụng **công thức điều chỉnh back-door** của Pearl để tính xác suất khỏi bệnh nếu *chủ động áp dụng* một phương pháp cho toàn bộ dân số. Tỉ lệ dân số thật theo kích thước sỏi là:
+Bây giờ, ta áp dụng **công thức điều chỉnh back-door** của Pearl để tính xác suất khỏi bệnh nếu *chủ động áp dụng* một phương pháp cho toàn bộ dân số. Tỷ lệ dân số thật theo kích thước sỏi là:
 
 $$
 p(Z=0) = \frac{87 + 270}{700} = \frac{357}{700} = 51{,}0\%, \qquad p(Z=1) = \frac{263 + 80}{700} = \frac{343}{700} = 49{,}0\%.
@@ -131,7 +131,7 @@ Cú đảo chiều biến mất ngay lập tức: **Phương pháp A thực sự
 3. **Bước 3 — Giữ nguyên các cơ chế còn lại:** Cơ chế sinh học $$p(Y=1 \mid X, Z)$$ (mũi tên $$X \to Y$$ và $$Z \to Y$$) không đổi sau ca phẫu thuật đồ thị. Do đó bạn chỉ cần lấy trung bình có trọng số các xác suất tầng theo $$p(Z)$$ — chính là công thức back-door.
 4. **Bước 4 — Cảnh giác khi đổi câu chuyện nhân quả:** Giả sử $$Z$$ *không phải* là kích thước sỏi đo trước điều trị, mà là **huyết áp đo sau khi uống thuốc** (một biến trung gian $$X \to Z \to Y$$). Khi đó *không có* đường back-door từ $$Z$$ vào $$X$$ — nếu bạn vẫn đem $$Z$$ đi điều chỉnh, bạn sẽ **chặn mất chính tác động của thuốc**! Cùng một bảng số liệu 700 dòng, hai đồ thị khác nhau cho ra hai quyết định y khoa trái ngược nhau.
 
-**Kiểm tra nhanh.** Nếu trong ví dụ 700 bệnh nhân trên, tỉ lệ sỏi nhỏ trong toàn thành phố tăng lên $$p(Z=0)=80\%$$ và sỏi lớn giảm còn $$p(Z=1)=20\%$$, hãy nhẩm lại $$p(Y=1 \mid do(X=A))$$: $$0{,}8 \times 93{,}1\% + 0{,}2 \times 73{,}0\% = 74{,}48\% + 14{,}60\% = 89{,}08\%$$. Bạn thấy đấy: tác động can thiệp phụ thuộc trực tiếp vào phân phối quần thể $$p(Z)$$, trong khi hiệu quả từng tầng $$p(Y\mid X,Z)$$ vẫn giữ nguyên.
+**Kiểm tra nhanh.** Nếu trong ví dụ 700 bệnh nhân trên, tỷ lệ sỏi nhỏ trong toàn thành phố tăng lên $$p(Z=0)=80\%$$ và sỏi lớn giảm còn $$p(Z=1)=20\%$$, hãy nhẩm lại $$p(Y=1 \mid do(X=A))$$: $$0{,}8 \times 93{,}1\% + 0{,}2 \times 73{,}0\% = 74{,}48\% + 14{,}60\% = 89{,}08\%$$. Bạn thấy đấy: tác động can thiệp phụ thuộc trực tiếp vào phân phối quần thể $$p(Z)$$, trong khi hiệu quả từng tầng $$p(Y\mid X,Z)$$ vẫn giữ nguyên.
 
 ### do-calculus
 

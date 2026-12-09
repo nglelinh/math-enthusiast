@@ -192,7 +192,7 @@ Thay vì chỉ hỏi "vật này có mấy chiều?", ta hỏi:
 
 > Cần bao nhiêu quả cầu nhỏ bán kính $$r$$ để phủ kín tập khi $$r\to 0$$?
 
-Bảng tỉ lệ (theo kiểu Minkowski, đếm hộp):
+Bảng tỷ lệ (theo kiểu Minkowski, đếm hộp):
 
 | Vật | Thang đo $$r$$ | Số mảnh cần (cỡ) |
 |-----|-------------|------------------|
@@ -213,7 +213,7 @@ Nếu tập cần khoảng $$1/r^{d}$$ quả cầu bán kính $$r$$ thì $$d$$ l
 
 **Đường cong Koch** là fractal kinh điển trong lớp học. Bắt đầu từ một đoạn thẳng đơn vị. Ở mỗi bước, chia mỗi đoạn thành ba phần bằng nhau, bỏ phần giữa và thay bằng hai cạnh còn lại của một tam giác đều. Sau bước 1 có **4** đoạn dài $$1/3$$; sau bước 2 có **16** đoạn dài $$1/9$$; sau bước 3 có **64** đoạn dài $$1/27$$; …
 
-Với một tập tự đồng dạng gồm $$N$$ bản sao thu nhỏ theo tỉ lệ $$r$$, số chiều đồng dạng là nghiệm của
+Với một tập tự đồng dạng gồm $$N$$ bản sao thu nhỏ theo tỷ lệ $$r$$, số chiều đồng dạng là nghiệm của
 
 $$
 N = \Bigl(\frac{1}{r}\Bigr)^{d} \qquad\text{tức}\qquad d = \frac{\log N}{\log(1/r)}.

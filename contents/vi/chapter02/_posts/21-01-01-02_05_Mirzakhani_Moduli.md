@@ -36,15 +36,15 @@ Sau bài học, bạn có thể:
 ## Kiến thức cần nhớ: Hình học hyperbolic, Không gian mô-đun và Lý thuyết ergodic là gì?
 
 ### 1. Hình học hyperbolic (Hyperbolic Geometry) nghiên cứu gì?
-Trong hình học phẳng Euclid, tổng ba góc tam giác bằng $$180^\circ$$ (độ cong $$0$$). Trên mặt cầu, tam giác phồng ra nên tổng ba góc $$> 180^\circ$$ (độ cong $$+1$$). **Hình học hyperbolic** là thế giới thứ ba: mọi điểm đều uốn cong như yên ngựa (độ cong âm hằng $$-1$$), tổng ba góc tam giác luôn $$< 180^\circ$$, và diện tích tam giác tỉ lệ thuận với phần thiếu góc: $$\text{Diện tích} = \pi - (\alpha + \beta + \gamma)$$! Mô hình quen thuộc nhất là **nửa mặt phẳng trên** $$\mathbb{H} = \{x + iy : y > 0\}$$ với thước đo độ dài $$ds = \frac{\sqrt{dx^2 + dy^2}}{y}$$, nơi các đường thẳng nhất (**đường trắc địa**) là các tia thẳng đứng và các nửa đường tròn vuông góc với trục thực.
+Trong hình học phẳng Euclid, tổng ba góc tam giác bằng $$180^\circ$$ (độ cong $$0$$). Trên mặt cầu, tam giác phồng ra nên tổng ba góc $$> 180^\circ$$ (độ cong $$+1$$). **Hình học hyperbolic** là thế giới thứ ba: mọi điểm đều uốn cong như yên ngựa (độ cong âm hằng $$-1$$), tổng ba góc tam giác luôn $$< 180^\circ$$, và diện tích tam giác tỷ lệ thuận với phần thiếu góc: $$\text{Diện tích} = \pi - (\alpha + \beta + \gamma)$$! Mô hình quen thuộc nhất là **nửa mặt phẳng trên** $$\mathbb{H} = \{x + iy : y > 0\}$$ với thước đo độ dài $$ds = \frac{\sqrt{dx^2 + dy^2}}{y}$$, nơi các đường thẳng nhất (**đường trắc địa**) là các tia thẳng đứng và các nửa đường tròn vuông góc với trục thực.
 
 Điều kỳ diệu của **Định lý đơn trị hóa** là: mọi bề mặt đóng có từ **2 lỗ trở lên** (giống $$g \ge 2$$) đều mang tự nhiên một metric hyperbolic!
 
 ### 2. Không gian mô-đun (Moduli Space) là gì? (Hai ví dụ cầm tay)
 Một **không gian mô-đun** là không gian mà **mỗi điểm của nó là một hình dạng hình học hoàn chỉnh**!
 
-- **Ví dụ 1 — Không gian mọi hình chữ nhật diện tích 1:** Mọi hình chữ nhật diện tích $$1$$ chỉ khác nhau ở tỉ lệ dài/rộng $$r \ge 1$$. Vậy "không gian mô-đun" của chúng chính là tia số $$[1, \infty)$$.
-- **Ví dụ 2 — Không gian mô-đun các mặt xuyến ($$g = 1$$):** Lấy một hình bình hành trên mặt phẳng phức $$\mathbb{C}$$ sinh bởi hai vectơ $$1$$ và $$\tau$$ (với $$\operatorname{Im}\tau > 0$$), rồi dán các cạnh đối diện lại — ta được một **mặt xuyến**! Khi nào hai tham số $$\tau$$ và $$\tau'$$ cho ra *cùng một hình dạng mặt xuyến*? Chính xác khi chúng sinh ra cùng một lưới (sai khác phép quay–co giãn), tức $$\tau' = \frac{a\tau + b}{c\tau + d}$$ với ma trận $$\begin{pmatrix} a & b \\ c & d \end{pmatrix} \in \mathrm{SL}_2(\mathbb{Z})$$! Chẳng hạn $$\tau = i$$ (hình vuông) và $$\tau' = i + 1$$ (hình bình hành nghiêng $$45^\circ$$) đều sinh ra đúng lưới vuông $$\mathbb{Z}[i]$$ nên là **cùng một điểm** trong không gian mô-đun $$\mathcal{M}_1 = \mathbb{H}/\mathrm{SL}_2(\mathbb{Z})$$!
+- **Ví dụ 1 — Không gian mọi hình chữ nhật diện tích 1:** Mọi hình chữ nhật diện tích $$1$$ chỉ khác nhau ở tỷ lệ dài/rộng $$r \ge 1$$. Vậy "không gian mô-đun" của chúng chính là tia số $$[1, \infty)$$.
+- **Ví dụ 2 — Không gian mô-đun các mặt xuyến ($$g = 1$$):** Lấy một hình bình hành trên mặt phẳng phức $$\mathbb{C}$$ sinh bởi hai vector $$1$$ và $$\tau$$ (với $$\operatorname{Im}\tau > 0$$), rồi dán các cạnh đối diện lại — ta được một **mặt xuyến**! Khi nào hai tham số $$\tau$$ và $$\tau'$$ cho ra *cùng một hình dạng mặt xuyến*? Chính xác khi chúng sinh ra cùng một lưới (sai khác phép quay–co giãn), tức $$\tau' = \frac{a\tau + b}{c\tau + d}$$ với ma trận $$\begin{pmatrix} a & b \\ c & d \end{pmatrix} \in \mathrm{SL}_2(\mathbb{Z})$$! Chẳng hạn $$\tau = i$$ (hình vuông) và $$\tau' = i + 1$$ (hình bình hành nghiêng $$45^\circ$$) đều sinh ra đúng lưới vuông $$\mathbb{Z}[i]$$ nên là **cùng một điểm** trong không gian mô-đun $$\mathcal{M}_1 = \mathbb{H}/\mathrm{SL}_2(\mathbb{Z})$$!
 
 ### 3. Lý thuyết ergodic và lý do chuyển ngôn ngữ
 Lý thuyết ergodic nghiên cứu tính hỗn loạn đều khắp của hệ động lực (trung bình theo thời gian bằng trung bình theo không gian). Thay vì đứng trên *một* mặt hyperbolic $$X$$ cố định để đếm thủ công từng đường trắc địa ngoằn ngoèo, Mirzakhani bước ra ngoài, đặt $$X$$ làm một điểm trong **không gian mô-đun $$\mathcal{M}_g$$**, rồi dùng **tích phân thể tích** và **dòng động lực** trên $$\mathcal{M}_g$$ để giải bài toán đếm!
@@ -78,7 +78,7 @@ Tổng cộng: $$(3g - 3) + (3g - 3) = \mathbf{6g - 6}$$ tham số thực (**t�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/mirzakhani-moduli-geodesics_vi.mp4"></video>
 </div>
 
-Video dài khoảng 2 phút 5 giây (có thuyết minh tiếng Việt giọng Algenib): không gian mô-đun qua ví dụ mặt xuyến, phép cắt thành chiếc quần cho 6g − 6 tọa độ Fenchel–Nielsen, tốc độ tăng đa thức bậc 6g − 6 của đường trắc địa đóng đơn và tỉ lệ 1/48 trên mặt hai lỗ.
+Video dài khoảng 2 phút 5 giây (có thuyết minh tiếng Việt giọng Algenib): không gian mô-đun qua ví dụ mặt xuyến, phép cắt thành chiếc quần cho 6g − 6 tọa độ Fenchel–Nielsen, tốc độ tăng đa thức bậc 6g − 6 của đường trắc địa đóng đơn và tỷ lệ 1/48 trên mặt hai lỗ.
 
 ## 2. Đếm các đường trắc địa đóng đơn
 
@@ -88,7 +88,7 @@ $$
 N_X(L) \;\sim\; c_X\, L^{6g-6} \qquad (L \to \infty).
 $$
 
-Số mũ $$6g-6$$ khớp tuyệt đối với số chiều thực của không gian mô-đun (bậc $$6$$ với mặt 2 lỗ, bậc $$12$$ với mặt 3 lỗ!). Hơn thế nữa, Mirzakhani tính được cả **tỉ lệ chính xác** giữa các kiểu tô pô: chẳng hạn trên mặt 2 lỗ, tỉ lệ giữa đường trắc địa đơn *cắt mặt thành hai mảnh rời* so với đường *không tách mặt* là một con số hữu tỷ đẹp tuyệt đối — đúng bằng **$$1/48$$** (suy trực tiếp từ tỉ số thể tích không gian mô-đun)!
+Số mũ $$6g-6$$ khớp tuyệt đối với số chiều thực của không gian mô-đun (bậc $$6$$ với mặt 2 lỗ, bậc $$12$$ với mặt 3 lỗ!). Hơn thế nữa, Mirzakhani tính được cả **tỷ lệ chính xác** giữa các kiểu tô pô: chẳng hạn trên mặt 2 lỗ, tỷ lệ giữa đường trắc địa đơn *cắt mặt thành hai mảnh rời* so với đường *không tách mặt* là một con số hữu tỷ đẹp tuyệt đối — đúng bằng **$$1/48$$** (suy trực tiếp từ tỉ số thể tích không gian mô-đun)!
 
 ---
 

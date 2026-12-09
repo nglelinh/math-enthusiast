@@ -62,7 +62,7 @@ $$
 Tập tất cả các đặc trưng, với phép nhân từng điểm $$(\chi_1\chi_2)(g) = \chi_1(g)\chi_2(g)$$, tạo thành một nhóm $$\widehat G$$, gọi là **nhóm đối ngẫu Pontryagin**. Với tô pô compact-mở, $$\widehat G$$ lại là một nhóm abel compact địa phương.
 
 <div class="textbook-statement" markdown="1">
-**Ý chính.** Đặc trưng là "phép đo tuyến tính lấy giá trị trên đường tròn". Nó tổng quát hóa $$V^*=\mathrm{Hom}(V,K)$$, trong đó phép cộng vectơ được thay bằng phép toán nhóm và trường vô hướng được thay bằng $$S^1$$.
+**Ý chính.** Đặc trưng là "phép đo tuyến tính lấy giá trị trên đường tròn". Nó tổng quát hóa $$V^*=\mathrm{Hom}(V,K)$$, trong đó phép cộng vector được thay bằng phép toán nhóm và trường vô hướng được thay bằng $$S^1$$.
 </div>
 
 ---
@@ -114,7 +114,7 @@ Hãy tự tay kiểm tra toàn bộ cơ chế đối ngẫu Pontryagin trên nh�
 3. **Đi sang miền đối ngẫu $$\widehat{G}$$ (DFT 4 điểm):** Tính $$\widehat{h}(k) = \sum_{m=0}^3 h(m)\,\overline{\chi_k(m)} = \sum_{m=0}^3 h(m)\,(-i)^{km}$$:
    - Với $$f = (1, 2, 0, 0)$$: $$\widehat{f}(0) = 1 + 2 = 3$$; $$\widehat{f}(1) = 1 - 2i$$; $$\widehat{f}(2) = 1 - 2 = -1$$; $$\widehat{f}(3) = 1 + 2i$$.
    - Với $$g = (1, 0, 1, 0)$$: $$\widehat{g}(0) = 1 + 1 = 2$$; $$\widehat{g}(1) = 1 + (-i)^2 = 0$$; $$\widehat{g}(2) = 1 + (-1)^2 = 2$$; $$\widehat{g}(3) = 1 + i^2 = 0$$.
-   - Nhân từng điểm hai vectơ phổ: $$\widehat{f}\cdot\widehat{g} = (3\cdot 2,\ (1-2i)\cdot 0,\ (-1)\cdot 2,\ (1+2i)\cdot 0) = (6, 0, -2, 0)$$.
+   - Nhân từng điểm hai vector phổ: $$\widehat{f}\cdot\widehat{g} = (3\cdot 2,\ (1-2i)\cdot 0,\ (-1)\cdot 2,\ (1+2i)\cdot 0) = (6, 0, -2, 0)$$.
 4. **Biến đổi ngược về $$G$$:** Áp dụng công thức ngược $$(f*g)(n) = \frac{1}{4}\sum_{k=0}^3 (\widehat{f}\widehat{g})(k)\,i^{kn}$$:
    - $$n=0:\ \tfrac{1}{4}(6 - 2) = 1$$; $$n=1:\ \tfrac{1}{4}(6 + 2) = 2$$; $$n=2:\ \tfrac{1}{4}(6 - 2) = 1$$; $$n=3:\ \tfrac{1}{4}(6 + 2) = 2$$.
    Trùng khít từng con số $$(1, 2, 1, 2)$$! Lý do toán học ẩn sau phép màu này chỉ gói gọn trong một dòng: $$\overline{\chi_k(m + r)} = \overline{\chi_k(m)}\,\overline{\chi_k(r)}$$ tách rời hai tổng lồng nhau thành tích hai tổng độc lập!
@@ -127,7 +127,7 @@ Hãy tự tay kiểm tra toàn bộ cơ chế đối ngẫu Pontryagin trên nh�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/dft-roots-of-unity_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 37 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: tám căn bậc tám của $$1$$, $$\omega=e^{2\pi i/8}$$, $$\omega^8=1$$ (nhóm $$\mathbb{Z}/8$$ viết bằng phép quay); đặc trưng $$\chi_j(k)=\omega^{jk}$$ với $$\omega^{j(a+b)}=\omega^{ja}\omega^{jb}$$; tổng các vectơ nối đuôi khép kín: $$\sum_k\omega^{jk}=\frac{1-\omega^{jN}}{1-\omega^j}=0$$ khi $$N$$ không chia hết $$j$$, bằng $$N$$ khi chia hết; $$F(j)=\sum_k f(k)\omega^{-jk}$$ như phép quấn tín hiệu quanh đường tròn; công thức ngược $$f(k)=\frac1N\sum_j F(j)\omega^{jk}$$ bằng cách đổi thứ tự tổng; định lý tích chập: đặt $$k=m+n$$, tách $$\omega^{-j(m+n)}=\omega^{-jm}\omega^{-jn}$$, được $$\widehat{f*g}=F\cdot G$$; $$12\times 13$$ là tích chập các chữ số $$[1,5,6]$$; FFT: $$N\log N$$ thay vì $$N^2$$. Câu đố cuối: với $$N=6$$, tính $$\sum_k\omega^{2k}$$ và $$\sum_k\omega^{6k}$$.
+Video dài khoảng 3 phút 37 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: tám căn bậc tám của $$1$$, $$\omega=e^{2\pi i/8}$$, $$\omega^8=1$$ (nhóm $$\mathbb{Z}/8$$ viết bằng phép quay); đặc trưng $$\chi_j(k)=\omega^{jk}$$ với $$\omega^{j(a+b)}=\omega^{ja}\omega^{jb}$$; tổng các vector nối đuôi khép kín: $$\sum_k\omega^{jk}=\frac{1-\omega^{jN}}{1-\omega^j}=0$$ khi $$N$$ không chia hết $$j$$, bằng $$N$$ khi chia hết; $$F(j)=\sum_k f(k)\omega^{-jk}$$ như phép quấn tín hiệu quanh đường tròn; công thức ngược $$f(k)=\frac1N\sum_j F(j)\omega^{jk}$$ bằng cách đổi thứ tự tổng; định lý tích chập: đặt $$k=m+n$$, tách $$\omega^{-j(m+n)}=\omega^{-jm}\omega^{-jn}$$, được $$\widehat{f*g}=F\cdot G$$; $$12\times 13$$ là tích chập các chữ số $$[1,5,6]$$; FFT: $$N\log N$$ thay vì $$N^2$$. Câu đố cuối: với $$N=6$$, tính $$\sum_k\omega^{2k}$$ và $$\sum_k\omega^{6k}$$.
 
 ---
 
@@ -161,7 +161,7 @@ Các đặc trưng là các căn bậc $$n$$ của đơn vị $$\chi_k(m) = e^{2
 | Khẳng định | Chỉnh lại |
 |------------|-----------|
 | "Fourier chỉ dùng cho tín hiệu tuần hoàn." | Tuần hoàn ứng với đường tròn; trên $$\mathbb{R}$$ và trên nhóm hữu hạn đều có phép biến đổi riêng. |
-| "Nhóm đối ngẫu chính là không gian đối ngẫu." | Hai khái niệm có họ hàng; nhưng đặc trưng lấy giá trị trong $$S^1$$, không phải trong trường vô hướng của một không gian vectơ. |
+| "Nhóm đối ngẫu chính là không gian đối ngẫu." | Hai khái niệm có họ hàng; nhưng đặc trưng lấy giá trị trong $$S^1$$, không phải trong trường vô hướng của một không gian vector. |
 | "Đối ngẫu Pontryagin liên quan trực tiếp đến giả thuyết Riemann." | Hoàn toàn khác nhau. |
 | "FFT tạo ra một phép đối ngẫu mới." | FFT chỉ là một thuật toán nhanh để tính phép biến đổi đối ngẫu hữu hạn. |
 

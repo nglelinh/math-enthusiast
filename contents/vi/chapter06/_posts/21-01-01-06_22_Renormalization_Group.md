@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Nhóm renormalization: Tỉ lệ như một ý tưởng toán"
+title: "Nhóm renormalization: Tỷ lệ như một ý tưởng toán"
 chapter: '06'
 order: 22
 lang: vi
@@ -10,7 +10,7 @@ categories:
 
 Hãy thử một thí nghiệm tưởng tượng quen thuộc: đặt một cốc nước sôi và một thanh nam châm sắt cạnh nhau, rồi đun cả hai tới đúng điểm tới hạn chuyển pha của chúng (điểm tới hạn lỏng–khí của nước ở $$374^\circ\text{C}$$, và nhiệt độ Curie của sắt ở $$770^\circ\text{C}$$). Ở cấp độ vi mô, nước và sắt chẳng có gì giống nhau — một bên là các phân tử $$\text{H}_2\text{O}$$ va chạm hỗn loạn, bên kia là mạng tinh thể nguyên tử sắt với các spin lượng tử. Thế nhưng khi đo cách các đại lượng vật lý biến đổi gần điểm tới hạn, ta lại thu được **chính xác cùng những con số mũ tới hạn giống hệt nhau**! Tại sao tự nhiên lại "quên sạch" toàn bộ chi tiết vi mô để chỉ giữ lại vài con số phổ quát như vậy?
 
-Câu trả lời nằm ở một trong những ý tưởng sâu sắc nhất của vật lý toán thế kỷ XX: **nhóm tái chuẩn hóa (renormalization group — RG)**. Thay vì cố mô tả thế giới ở một độ phóng đại duy nhất, RG biến **tỉ lệ (scale)** thành một phép biến đổi động lực: khi ta lùi ra xa dần và "làm mờ" các chi tiết nhỏ, mô tả hiệu dụng của hệ chảy đi trong không gian các lý thuyết như thế nào? Ra đời từ cuộc vật lộn với các tích phân vô hạn trong lý thuyết trường lượng tử và trưởng thành qua lý thuyết hiện tượng tới hạn của Kenneth Wilson (giải Nobel 1982), RG ngày nay là ngôn ngữ chung của lý thuyết trường lượng tử, cơ học thống kê, xác suất và hình học. Bài liên quan: [tích phân đường]({{ site.baseurl }}/contents/vi/chapter06/06_20_Path_Integrals_Math_Status/), [bài toán khe khối lượng Yang–Mills]({{ site.baseurl }}/contents/vi/chapter01/01_10_Yang_Mills_Mass_Gap/), [vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).
+Câu trả lời nằm ở một trong những ý tưởng sâu sắc nhất của vật lý toán thế kỷ XX: **nhóm tái chuẩn hóa (renormalization group — RG)**. Thay vì cố mô tả thế giới ở một độ phóng đại duy nhất, RG biến **tỷ lệ (scale)** thành một phép biến đổi động lực: khi ta lùi ra xa dần và "làm mờ" các chi tiết nhỏ, mô tả hiệu dụng của hệ chảy đi trong không gian các lý thuyết như thế nào? Ra đời từ cuộc vật lộn với các tích phân vô hạn trong lý thuyết trường lượng tử và trưởng thành qua lý thuyết hiện tượng tới hạn của Kenneth Wilson (giải Nobel 1982), RG ngày nay là ngôn ngữ chung của lý thuyết trường lượng tử, cơ học thống kê, xác suất và hình học. Bài liên quan: [tích phân đường]({{ site.baseurl }}/contents/vi/chapter06/06_20_Path_Integrals_Math_Status/), [bài toán khe khối lượng Yang–Mills]({{ site.baseurl }}/contents/vi/chapter01/01_10_Yang_Mills_Mass_Gap/), [vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).
 
 ---
 
@@ -127,7 +127,7 @@ Hãy so sánh hai lực cơ bản nổi tiếng nhất để thấy sức mạnh
 
 ## 5. Cầu nối với cơ học thống kê và xác suất
 
-Mô hình Ising, lý thuyết thấm (percolation), và mô hình trường vô hướng $$\phi^4$$ là những phòng thí nghiệm nơi các ý tưởng RG đã được chứng minh thành định lý chặt chẽ ở nhiều số chiều (bằng phương pháp nhóm tái chuẩn hóa kiến thiết của Glimm–Jaffe, Gawędzki–Kupiainen, Brydges, Bauerschmidt...). Tại điểm tới hạn (đặc biệt trong 2 chiều), tính bất biến thang đo được nâng cấp thành đối xứng bảo giác toàn cục, mở ra **lý thuyết trường bảo giác (CFT)**. Ở nhánh xác suất hiện đại, giới hạn tỉ lệ của các giao diện ngẫu nhiên trên mạng lưới 2 chiều hội tụ về **quá trình tiến hóa Schramm–Loewner (SLE)** — một thắng lợi toán học trực tiếp mang tinh thần tái chuẩn hóa.
+Mô hình Ising, lý thuyết thấm (percolation), và mô hình trường vô hướng $$\phi^4$$ là những phòng thí nghiệm nơi các ý tưởng RG đã được chứng minh thành định lý chặt chẽ ở nhiều số chiều (bằng phương pháp nhóm tái chuẩn hóa kiến thiết của Glimm–Jaffe, Gawędzki–Kupiainen, Brydges, Bauerschmidt...). Tại điểm tới hạn (đặc biệt trong 2 chiều), tính bất biến thang đo được nâng cấp thành đối xứng bảo giác toàn cục, mở ra **lý thuyết trường bảo giác (CFT)**. Ở nhánh xác suất hiện đại, giới hạn tỷ lệ của các giao diện ngẫu nhiên trên mạng lưới 2 chiều hội tụ về **quá trình tiến hóa Schramm–Loewner (SLE)** — một thắng lợi toán học trực tiếp mang tinh thần tái chuẩn hóa.
 
 ---
 
@@ -154,5 +154,5 @@ RG là **một nguyên lý tổ chức và một khung tính toán**. Đôi khi 
 ## Tài liệu tham khảo
 
 1. Wilson & Kogut, về RG và khai triển $$\epsilon$$.  
-2. Cardy, *Scaling and Renormalization in Statistical Physics* (Tỉ lệ và tái chuẩn hóa trong vật lý thống kê).  
+2. Cardy, *Scaling and Renormalization in Statistical Physics* (Tỷ lệ và tái chuẩn hóa trong vật lý thống kê).  
 3. Trong khóa học: [Tích phân đường]({{ site.baseurl }}/contents/vi/chapter06/06_20_Path_Integrals_Math_Status/), [Bài toán khe khối lượng Yang–Mills]({{ site.baseurl }}/contents/vi/chapter01/01_10_Yang_Mills_Mass_Gap/), [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).  

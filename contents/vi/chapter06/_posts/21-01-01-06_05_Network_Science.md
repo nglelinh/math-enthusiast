@@ -119,10 +119,10 @@ L = \begin{pmatrix}
 \end{pmatrix}.
 $$
 
-Hãy tự nhân ma trận $$L$$ với bốn vectơ nguyên sau để kiểm tra toàn bộ phổ trị riêng $$\{0, 1, 3, 4\}$$:
+Hãy tự nhân ma trận $$L$$ với bốn vector nguyên sau để kiểm tra toàn bộ phổ trị riêng $$\{0, 1, 3, 4\}$$:
 
 1. **Trị riêng nhỏ nhất $$\lambda_1 = 0$$:** với $$v_1 = (1, 1, 1, 1)^\top$$, tổng mỗi hàng của $$L$$ đều bằng $$0$$ nên $$Lv_1 = 0$$. Vì chỉ có một hướng cho trị riêng $$0$$, đồ thị liên thông.
-2. **Trị riêng nhỏ thứ hai (độ liên thông đại số) $$\lambda_2 = 1$$:** thử vectơ Fiedler $$v_2 = (1, 1, 0, -2)^\top$$:
+2. **Trị riêng nhỏ thứ hai (độ liên thông đại số) $$\lambda_2 = 1$$:** thử vector Fiedler $$v_2 = (1, 1, 0, -2)^\top$$:
    $$
    Lv_2 = \begin{pmatrix}2(1)-1(1)-1(0)+0\\-1(1)+2(1)-1(0)+0\\-1(1)-1(1)+3(0)-1(-2)\\0+0-1(0)+1(-2)\end{pmatrix}
    = \begin{pmatrix}1\\1\\0\\-2\end{pmatrix} = 1 \cdot v_2.
@@ -210,7 +210,7 @@ Phần này dùng cho buổi seminar; hãy đối chiếu với nguồn gốc v�
 
 ### Định nghĩa cần nhớ
 
-- **Phân bố bậc.** $$P(k)=$$ tỉ lệ các đỉnh có bậc $$k$$.
+- **Phân bố bậc.** $$P(k)=$$ tỷ lệ các đỉnh có bậc $$k$$.
 - **Ma trận kề.** $$A_{ij}=1$$ nếu có cạnh $$ij$$ (còn có các biến thể có trọng số).
 
 ### Cần phân biệt rõ

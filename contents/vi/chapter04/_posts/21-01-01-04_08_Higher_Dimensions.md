@@ -27,18 +27,18 @@ Sau bài học, bạn có thể:
 - Liên hệ không gian nhiều chiều với ít nhất một hiện tượng trong khoa học dữ liệu (khoảng cách bị tập trung, lời nguyền số chiều).
 - Tránh suy nghĩ "chiều thứ tư là thời gian nên toán học dừng ở 3 chiều", vốn nhầm lẫn mô hình vật lý với $$\mathbb{R}^n$$.
 
-**Kiến thức cần có.** Vectơ trong $$\mathbb{R}^2$$, $$\mathbb{R}^3$$; định lý Pythagoras; xác suất cơ bản sẽ giúp ích ở phần tập trung độ đo.
+**Kiến thức cần có.** Vector trong $$\mathbb{R}^2$$, $$\mathbb{R}^3$$; định lý Pythagoras; xác suất cơ bản sẽ giúp ích ở phần tập trung độ đo.
 
 ---
 
 ## Kiến thức cần nhớ: Hình học nhiều chiều là gì và giữ vai trò gì trong toán học hiện đại?
 
-Người đã tốt nghiệp đại học thực ra làm việc trong không gian nhiều chiều hằng ngày mà đôi khi không để ý: một bức ảnh đen trắng $$100 \times 100$$ pixel là một điểm trong $$\mathbb{R}^{10\,000}$$; một vectơ nhúng (embedding) của mô hình ngôn ngữ lớn sống trong $$\mathbb{R}^{4096}$$; một hồ sơ khách hàng với 50 chỉ số là một điểm trong $$\mathbb{R}^{50}$$.
+Người đã tốt nghiệp đại học thực ra làm việc trong không gian nhiều chiều hằng ngày mà đôi khi không để ý: một bức ảnh đen trắng $$100 \times 100$$ pixel là một điểm trong $$\mathbb{R}^{10\,000}$$; một vector nhúng (embedding) của mô hình ngôn ngữ lớn sống trong $$\mathbb{R}^{4096}$$; một hồ sơ khách hàng với 50 chỉ số là một điểm trong $$\mathbb{R}^{50}$$.
 
 **Hình học nhiều chiều** (và nhánh mở rộng là *giải tích hàm hình học* cùng *xác suất nhiều chiều*) nghiên cứu chuyện gì xảy ra với hình khối, khoảng cách và xác suất khi số chiều $$n$$ tăng lớn. Đây là nền tảng lý thuyết cho học sâu, nén dữ liệu (bổ đề Johnson–Lindenstrauss), lý thuyết mã truyền thông (xếp cầu 8 và 24 chiều) và cơ học thống kê. Thay vì cố "vẽ trong đầu" trục tọa độ thứ 10, các nhà toán học dùng ba cách tư duy cực kỳ hiệu quả:
 1. **Đại số hóa hình học:** Mọi khái niệm góc, độ dài, chiếu vuông góc đều viết gọn bằng tích vô hướng và định lý Pythagoras — chạy mượt ở $$n=1000$$ hệt như ở $$n=3$$.
-2. **Hàm mũ theo số chiều $$n$$:** Khi nhân $$n$$ lần một tỉ lệ nhỏ hơn $$1$$ (như $$0{,}99^n$$), sự chênh lệch li ti ở mỗi trục bị khuếch đại thành khác biệt tuyệt đối ở tổng thể.
-3. **Tập trung độ đo (Concentration of measure):** Ở số chiều cao, "luật số lớn" hòa làm một với hình học — các biến ngẫu nhiên hình học (như góc giữa hai vectơ ngẫu nhiên hay vĩ độ trên mặt cầu) gần như mất tính ngẫu nhiên và tụ chặt quanh một giá trị cố định.
+2. **Hàm mũ theo số chiều $$n$$:** Khi nhân $$n$$ lần một tỷ lệ nhỏ hơn $$1$$ (như $$0{,}99^n$$), sự chênh lệch li ti ở mỗi trục bị khuếch đại thành khác biệt tuyệt đối ở tổng thể.
+3. **Tập trung độ đo (Concentration of measure):** Ở số chiều cao, "luật số lớn" hòa làm một với hình học — các biến ngẫu nhiên hình học (như góc giữa hai vector ngẫu nhiên hay vĩ độ trên mặt cầu) gần như mất tính ngẫu nhiên và tụ chặt quanh một giá trị cố định.
 
 ---
 
@@ -104,7 +104,7 @@ $$
 
 So sánh thể tích quả cầu đơn vị $$V_n$$ với thể tích hình lập phương ngoại tiếp $$[-1,1]^n$$ (bằng $$2^n$$):
 
-| Số chiều $$n$$ | Thể tích cầu $$V_n$$ | Thể tích hộp $$2^n$$ | Tỉ lệ $$V_n / 2^n$$ |
+| Số chiều $$n$$ | Thể tích cầu $$V_n$$ | Thể tích hộp $$2^n$$ | Tỷ lệ $$V_n / 2^n$$ |
 |---:|---:|---:|---:|
 | 2 | $$3{,}142$$ | $$4$$ | $$78{,}5\%$$ |
 | 3 | $$4{,}189$$ | $$8$$ | $$52{,}4\%$$ |
@@ -134,8 +134,8 @@ Không cách nào trong số này "cho thấy chiều thứ tư đúng như nó 
 
 Trên mặt cầu $$S^{n-1}$$ với độ đo đều, các hàm Lipschitz gần như là hằng số khi $$n$$ lớn. Đặc biệt, với một hướng cố định bất kỳ, phần lớn diện tích mặt cầu nằm gần "đường xích đạo" vuông góc với hướng đó.
 
-**Ví dụ làm từng bước — vì sao hai vectơ ngẫu nhiên trong $$\mathbb{R}^n$$ gần như vuông góc?**
-Chọn ngẫu nhiên hai vectơ đơn vị từ các góc siêu lập phương: $$u = \frac{1}{\sqrt{n}}(u_1, \dots, u_n)$$ và $$v = \frac{1}{\sqrt{n}}(v_1, \dots, v_n)$$, với mỗi tọa độ $$u_i, v_i \in \{-1, +1\}$$ độc lập như tung đồng xu. Cosin góc $$\theta$$ giữa chúng là:
+**Ví dụ làm từng bước — vì sao hai vector ngẫu nhiên trong $$\mathbb{R}^n$$ gần như vuông góc?**
+Chọn ngẫu nhiên hai vector đơn vị từ các góc siêu lập phương: $$u = \frac{1}{\sqrt{n}}(u_1, \dots, u_n)$$ và $$v = \frac{1}{\sqrt{n}}(v_1, \dots, v_n)$$, với mỗi tọa độ $$u_i, v_i \in \{-1, +1\}$$ độc lập như tung đồng xu. Cosin góc $$\theta$$ giữa chúng là:
 
 $$
 \cos\theta = u \cdot v = \frac{1}{n}\sum_{i=1}^n u_i v_i.
@@ -156,10 +156,10 @@ $$
 
 ### Giải thích: vì sao hình học nhiều chiều đảo ngược trực giác 3 chiều
 
-Nếu bạn cảm thấy "não hơi lag" khi quả cầu 20 chiều gần như không có thể tích còn hai vectơ ngẫu nhiên lại vuông góc với nhau, hãy đi chậm qua 4 bước:
+Nếu bạn cảm thấy "não hơi lag" khi quả cầu 20 chiều gần như không có thể tích còn hai vector ngẫu nhiên lại vuông góc với nhau, hãy đi chậm qua 4 bước:
 
 1. **Sự thống trị của số mũ $$n$$:** Bất kỳ tỉ số nào nhỏ hơn $$1$$ (như phần ruột quả cam $$0{,}99$$ hay tỉ số thể tích cầu/hộp) khi nâng lên lũy thừa $$n$$ đều sụp về $$0$$ cực nhanh; mọi thể tích bị đẩy dạt ra sát biên và ra các góc nhọn.
-2. **Sự bùng nổ số hướng gần trực giao:** Trong 3 chiều bạn chỉ chọn được tối đa $$3$$ trục vuông góc; nhưng trong $$n$$ chiều, số vectơ *gần vuông góc* ($$\lvert u\cdot v\rvert < 0{,}1$$) tăng theo **hàm mũ** $$e^{cn}$$ — cho phép các mô hình AI nén hàng trăm nghìn khái niệm độc lập vào không gian vài nghìn chiều (hiện tượng superposition)!
+2. **Sự bùng nổ số hướng gần trực giao:** Trong 3 chiều bạn chỉ chọn được tối đa $$3$$ trục vuông góc; nhưng trong $$n$$ chiều, số vector *gần vuông góc* ($$\lvert u\cdot v\rvert < 0{,}1$$) tăng theo **hàm mũ** $$e^{cn}$$ — cho phép các mô hình AI nén hàng trăm nghìn khái niệm độc lập vào không gian vài nghìn chiều (hiện tượng superposition)!
 3. **Luật số lớn khoác áo hình học (Tập trung độ đo):** Khoảng cách bình phương $$\|x-y\|^2 = \sum_{i=1}^n (x_i-y_i)^2$$ là tổng của $$n$$ biến độc lập; khi $$n$$ lớn, mọi cặp điểm ngẫu nhiên đều cách nhau gần bằng cùng một con số trung bình.
 4. **Học máy sống sót nhờ cấu trúc ít chiều ẩn:** Vì không gian $$\mathbb{R}^n$$ quá thưa (lời nguyền số chiều), các thuật toán hiện đại (PCA, phép chiếu ngẫu nhiên Johnson–Lindenstrauss, mạng học sâu) không tìm kiếm trên toàn $$\mathbb{R}^n$$ mà khai thác việc dữ liệu thật nằm trên một đa tạp có số chiều nội tại nhỏ hơn nhiều.
 
@@ -204,7 +204,7 @@ Học máy làm việc trong hàng nghìn chiều (các đặc trưng, các embe
 ### Những ý chính về không gian nhiều chiều (từ phần tìm hiểu video)
 
 - [3B1B higher dimensions](https://www.youtube.com/watch?v=zwAD6dRSVyI): ưu tiên tọa độ và ánh xạ tuyến tính hơn là cố "nhìn thấy 4 chiều".
-- Tỉ lệ thể tích siêu cầu theo số chiều là cú sốc kinh điển; hãy tự lập một bảng.
+- Tỷ lệ thể tích siêu cầu theo số chiều là cú sốc kinh điển; hãy tự lập một bảng.
 - Sự tập trung độ đo giải thích vì sao xác suất ở số chiều cao thường gần như tất định.
 
 ## Nguồn video (gói math-video-researcher)

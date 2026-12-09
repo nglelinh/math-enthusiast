@@ -14,7 +14,7 @@ Bước ngoặt đến từ một nhân vật có hành trình không giống ai
 
 Bài khảo sát này làm hai việc: dựng **bản đồ 5 cây cầu** giữa tổ hợp hiện đại với hình học–giải tích, và đi sâu vào cú chuyển ngôn ngữ ngoạn mục của **June Huh** từ bài toán đếm sang lý thuyết Hodge và đa thức Lorentz.
 
-**Mạch bài học:** Kiến thức cần nhớ (tính tay đa thức sắc số $$K_3, K_4$$, ví dụ matroid từ 3 vectơ trong $$\mathbb{R}^2$$) → Giải thích 4 bước về đột phá của June Huh (Hodge tổ hợp & đa thức Lorentz) → 5 cây cầu lớn của tổ hợp–hình học hiện đại → Bản đồ nối các bài Fields trong Chương 2.
+**Mạch bài học:** Kiến thức cần nhớ (tính tay đa thức sắc số $$K_3, K_4$$, ví dụ matroid từ 3 vector trong $$\mathbb{R}^2$$) → Giải thích 4 bước về đột phá của June Huh (Hodge tổ hợp & đa thức Lorentz) → 5 cây cầu lớn của tổ hợp–hình học hiện đại → Bản đồ nối các bài Fields trong Chương 2.
 
 ---
 
@@ -22,7 +22,7 @@ Bài khảo sát này làm hai việc: dựng **bản đồ 5 cây cầu** giữ
 
 Sau bài học, bạn có thể:
 
-- Tự tính tay **đa thức sắc số** của đồ thị nhỏ ($$K_3, K_4$$), kiểm tra **tính lõm loga** của các hệ số và nhận diện một **matroid** qua ví dụ 3 vectơ trong $$\mathbb{R}^2$$.
+- Tự tính tay **đa thức sắc số** của đồ thị nhỏ ($$K_3, K_4$$), kiểm tra **tính lõm loga** của các hệ số và nhận diện một **matroid** qua ví dụ 3 vector trong $$\mathbb{R}^2$$.
 - Hiểu mạch 4 bước của **June Huh** (Fields 2022) cùng Adiprasito–Katz–Brändén: đưa **lý thuyết Hodge** và **đa thức Lorentz** vào tổ hợp ngay cả khi không có đa tạp hình học nào đứng sau.
 - Kể ra **năm cầu nối** giữa tổ hợp và hình học/giải tích: tổ hợp cộng tính; hình học liên thuộc; đồ thị mở rộng & phổ; phương pháp đa thức; bổ đề chính quy.
 - Đặt [Green–Tao]({{ site.baseurl }}/contents/vi/chapter02/02_04_Green_Tao/), [Maynard]({{ site.baseurl }}/contents/vi/chapter02/02_09_Maynard_Primes/), [Viazovska]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/) và [Wang]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/) lên cùng một bản đồ phương pháp.
@@ -54,10 +54,10 @@ $$
   Dãy hệ số là $$(1, 6, 11, 6)$$. Kiểm tra tại mọi vị trí: $$6^2 = 36 \ge 1 \times 11 = 11$$ và $$11^2 = 121 \ge 6 \times 6 = 36$$!
 - **Giả thuyết Read (1968) & Hoggar (1974):** Với *mọi* đồ thị $$G$$ bất kỳ, dãy hệ số của $$P_G(q)$$ luôn lõm loga!
 
-### 3. Matroid là gì? (Ví dụ 3 vectơ trong $$\mathbb{R}^2$$)
-Trong đại số tuyến tính, hãy lấy 3 vectơ trên mặt phẳng $$\mathbb{R}^2$$: $$v_1 = (1, 0)$$, $$v_2 = (0, 1)$$, $$v_3 = (1, 1)$$. Tập con nào **độc lập tuyến tính**? Chính là $$\emptyset$$, các tập 1 vectơ, và mọi cặp 2 vectơ $$\{v_1, v_2\}, \{v_1, v_3\}, \{v_2, v_3\}$$; còn cả 3 vectơ $$\{v_1, v_2, v_3\}$$ thì **phụ thuộc**.
+### 3. Matroid là gì? (Ví dụ 3 vector trong $$\mathbb{R}^2$$)
+Trong đại số tuyến tính, hãy lấy 3 vector trên mặt phẳng $$\mathbb{R}^2$$: $$v_1 = (1, 0)$$, $$v_2 = (0, 1)$$, $$v_3 = (1, 1)$$. Tập con nào **độc lập tuyến tính**? Chính là $$\emptyset$$, các tập 1 vector, và mọi cặp 2 vector $$\{v_1, v_2\}, \{v_1, v_3\}, \{v_2, v_3\}$$; còn cả 3 vector $$\{v_1, v_2, v_3\}$$ thì **phụ thuộc**.
 
-Bây giờ nhìn lại 3 cạnh $$\{e_1, e_2, e_3\}$$ của tam giác $$K_3$$: tập cạnh nào **không chứa chu trình** (tạo thành rừng)? Cũng chính xác là $$\emptyset$$, từng cạnh lẻ, và mọi cặp 2 cạnh; còn cả 3 cạnh thì tạo thành chu trình! **Matroid** là khái niệm trừu tượng gom chung cả hai thế giới đó bằng đúng 2 tiên đề về "tính độc lập" — nhưng phần lớn matroid lại **không thể biểu diễn bằng vectơ hay đồ thị** (gọi là *matroid không biểu diễn được*).
+Bây giờ nhìn lại 3 cạnh $$\{e_1, e_2, e_3\}$$ của tam giác $$K_3$$: tập cạnh nào **không chứa chu trình** (tạo thành rừng)? Cũng chính xác là $$\emptyset$$, từng cạnh lẻ, và mọi cặp 2 cạnh; còn cả 3 cạnh thì tạo thành chu trình! **Matroid** là khái niệm trừu tượng gom chung cả hai thế giới đó bằng đúng 2 tiên đề về "tính độc lập" — nhưng phần lớn matroid lại **không thể biểu diễn bằng vector hay đồ thị** (gọi là *matroid không biểu diễn được*).
 
 ---
 

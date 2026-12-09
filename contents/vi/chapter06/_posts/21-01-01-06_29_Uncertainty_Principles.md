@@ -110,7 +110,7 @@ $$
 
 Ở đây $$\sigma_x^2=\langle X^2\rangle-\langle X\rangle^2$$, với $$X$$ là phép nhân với $$x$$; $$\sigma_p$$ được định nghĩa tương tự cho $$P=-i\hbar\frac{d}{dx}$$. Sách phổ thông đôi khi viết $$h/4\pi$$; đó là cùng một phát biểu vì $$\hbar=h/2\pi$$.
 
-Hằng số này không phải một hệ số sai số đo trong phòng thí nghiệm. Một khi chấp nhận (i) trạng thái là vectơ đơn vị trong $$L^2$$, (ii) quy tắc Born, và (iii) hệ thức de Broglie đồng nhất động lượng với tần số, thì bất đẳng thức là một định lý toán học tất yếu.
+Hằng số này không phải một hệ số sai số đo trong phòng thí nghiệm. Một khi chấp nhận (i) trạng thái là vector đơn vị trong $$L^2$$, (ii) quy tắc Born, và (iii) hệ thức de Broglie đồng nhất động lượng với tần số, thì bất đẳng thức là một định lý toán học tất yếu.
 
 ---
 

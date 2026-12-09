@@ -34,9 +34,9 @@ Sau bài thực hành, bạn có thể:
 - Giải thích phép chiếu siêu lập phương bốn chiều (tesseract) xuống 2D/3D là một ánh xạ cụ thể, không có gì huyền bí.
 - Tìm hiểu thể tích $$V_n$$ của quả cầu đơn vị và giải thích vì sao $$V_n\to 0$$ khi $$n\to\infty$$.
 - Nêu một phép so sánh hữu ích và một phép so sánh gây hiểu sai về "chiều thứ tư".
-- Giải thích ngắn gọn mối liên hệ giữa hiện tượng tập trung thể tích trong không gian nhiều chiều với bài toán xếp cầu và vectơ ngẫu nhiên.
+- Giải thích ngắn gọn mối liên hệ giữa hiện tượng tập trung thể tích trong không gian nhiều chiều với bài toán xếp cầu và vector ngẫu nhiên.
 
-**Kiến thức cần có.** Vectơ, tích vô hướng, $$\binom{n}{k}$$, sẵn sàng vẽ hình.
+**Kiến thức cần có.** Vector, tích vô hướng, $$\binom{n}{k}$$, sẵn sàng vẽ hình.
 
 ---
 
@@ -50,7 +50,7 @@ Mỗi tham số độc lập của một hệ thống (nhiệt độ, áp suất
 
 ### 2. Xác suất hình học và Hiện tượng tập trung độ đo (Concentration of Measure)
 
-Khi chọn ngẫu nhiên hai vectơ độc lập trên mặt cầu đơn vị $$S^{n-1}$$ với $$n = 1000$$, tích vô hướng của chúng tập trung sát 0 — tức là **hai vectơ ngẫu nhiên gần như luôn vuông góc với nhau!** Và nếu bạn gọt đi chỉ $$1\%$$ lớp vỏ ngoài của một quả cam $$1000$$ chiều (giữ lại phần ruột bán kính $$0.99$$), tỷ lệ thể tích phần ruột chỉ còn $$(0.99)^{1000} \approx 0.000043$$ — hơn **$$99.995\%$$ thể tích quả cam nằm gọn trong lớp vỏ dày $$1\%$$ ngoài cùng**!
+Khi chọn ngẫu nhiên hai vector độc lập trên mặt cầu đơn vị $$S^{n-1}$$ với $$n = 1000$$, tích vô hướng của chúng tập trung sát 0 — tức là **hai vector ngẫu nhiên gần như luôn vuông góc với nhau!** Và nếu bạn gọt đi chỉ $$1\%$$ lớp vỏ ngoài của một quả cam $$1000$$ chiều (giữ lại phần ruột bán kính $$0.99$$), tỷ lệ thể tích phần ruột chỉ còn $$(0.99)^{1000} \approx 0.000043$$ — hơn **$$99.995\%$$ thể tích quả cam nằm gọn trong lớp vỏ dày $$1\%$$ ngoài cùng**!
 
 ### 3. Sự khác biệt giữa $$\mathbb{R}^4$$ Euclid và Không–thời gian Minkowski
 
@@ -135,7 +135,7 @@ $$
 
 Các giá trị tính tay: $$V_1=2$$, $$V_2=\pi \approx 3.142$$, $$V_3=\frac{4}{3}\pi \approx 4.189$$, $$V_4=\frac{\pi^2}{2} \approx 4.935$$, đạt cực đại tại $$V_5 = \frac{8\pi^2}{15} \approx 5.264$$, rồi giảm dần về 0 khi $$n\to\infty$$ (chẳng hạn $$V_{10} \approx 2.550$$, $$V_{20} \approx 0.0258$$). Trong khi đó khối lập phương $$[-1,1]^n$$ có thể tích $$2^n\to\infty$$ (với $$n=20$$ đã hơn một triệu!). Như vậy quả cầu đơn vị chỉ chiếm một phần ngày càng nhỏ của khối lập phương ngoại tiếp: trong không gian nhiều chiều, thể tích tập trung ở các góc nhọn của khối lập phương và gần "đường xích đạo" của quả cầu.
 
-### 1.6 Hiện tượng tập trung và vectơ ngẫu nhiên
+### 1.6 Hiện tượng tập trung và vector ngẫu nhiên
 
 Với một điểm ngẫu nhiên phân bố đều trên $$S^{n-1}$$, mỗi tọa độ thường có độ lớn cỡ $$1/\sqrt{n}$$. Phần lớn độ đo của quả cầu nhiều chiều nằm trong lớp vỏ mỏng gần biên. Những sự kiện này là nền tảng của xác suất nhiều chiều hiện đại, và giải thích vì sao trực giác từ $$n=2,3$$ không còn đúng với bài toán xếp cầu, với các đa diện nhiều chiều và với hình học của dữ liệu.
 
@@ -295,7 +295,7 @@ Danh mục đầy đủ: `research/video-research/explore-fourth-dimension/refer
 
 Viết mã thực hiện phép quay 4D bằng ma trận trực giao dạng khối chéo và tạo hình động cho phép chiếu. Hoặc tìm hiểu cấu hình các quả cầu tiếp xúc trong không gian bốn chiều và so sánh với số tiếp xúc (kissing number) đã biết là 24. Hãy chuyển sang [bài thực hành xếp cầu]({{ site.baseurl }}/contents/vi/chapter07/07_03_Explore_Sphere_Packing/) khi kết quả $$V_n/2^n\to 0$$ khiến bạn tự hỏi "xếp cầu trong không gian nhiều chiều có nghĩa là gì".
 
-**Gợi ý viết bản tổng hợp một trang.** (i) bảng số liệu siêu lập phương đã kiểm tra; (ii) phép chiếu hoặc lát cắt cho bạn thấy gì về các chỗ cắt giả; (iii) cực đại và sự suy giảm của $$V_n$$; (iv) phép so sánh tốt và phép so sánh gây hiểu sai; (v) một câu nối với bài toán xếp cầu hoặc vectơ ngẫu nhiên.
+**Gợi ý viết bản tổng hợp một trang.** (i) bảng số liệu siêu lập phương đã kiểm tra; (ii) phép chiếu hoặc lát cắt cho bạn thấy gì về các chỗ cắt giả; (iii) cực đại và sự suy giảm của $$V_n$$; (iv) phép so sánh tốt và phép so sánh gây hiểu sai; (v) một câu nối với bài toán xếp cầu hoặc vector ngẫu nhiên.
 
 ### Phụ đề và khung hình (trích xuất hàng loạt)
 

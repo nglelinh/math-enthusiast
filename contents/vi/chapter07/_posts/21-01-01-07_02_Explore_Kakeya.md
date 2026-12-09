@@ -131,7 +131,7 @@ $$
 | $$n=3$$ | Đã chứng minh: **Wang–Zahl (2025)** |
 | $$n\ge 4$$ | Còn mở ở dạng đầy đủ; đã có một số cận dưới |
 
-Kết quả Wang–Zahl là bài chính về giải tích điều hòa ở Chương 2: các ước lượng **ống độ dày δ** ở nhiều tỉ lệ, các tính chất tụ cụm, tính "gần phẳng" và "dạng hạt", cùng kỹ thuật decoupling, buộc mọi cấu hình hướng cực đoan phải có số chiều cao. Bài thực hành không chứng minh định lý này; mục đích là để bạn **cảm nhận** được sự chênh lệch giữa độ đo và số chiều, và ghi đúng tình trạng hiện nay.
+Kết quả Wang–Zahl là bài chính về giải tích điều hòa ở Chương 2: các ước lượng **ống độ dày δ** ở nhiều tỷ lệ, các tính chất tụ cụm, tính "gần phẳng" và "dạng hạt", cùng kỹ thuật decoupling, buộc mọi cấu hình hướng cực đoan phải có số chiều cao. Bài thực hành không chứng minh định lý này; mục đích là để bạn **cảm nhận** được sự chênh lệch giữa độ đo và số chiều, và ghi đúng tình trạng hiện nay.
 
 ---
 

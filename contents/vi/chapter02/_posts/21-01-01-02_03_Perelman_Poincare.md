@@ -48,7 +48,7 @@ Tô pô là hình học của những vật thể làm bằng cao su mềm: bạ
 - Trên mặt xuyến $$T^2$$ (vỏ bánh vòng), ta có hai vòng dây cơ bản không co được: vòng $$\alpha$$ quấn quanh ống bánh và vòng $$\beta$$ chạy dọc chu vi vòng bánh. Mọi vòng dây khác đều là tổ hợp nguyên $$m\alpha + n\beta$$ → $$\pi_1(T^2) = \mathbb{Z}^2 \neq \{e\}$$ (**không đơn liên**). Đặc trưng Euler $$\chi(T^2) = 0$$.
 
 ### 2. Hình học vi phân (Differential Geometry) và Độ cong Ricci là gì?
-Nếu tô pô vứt bỏ thước đo khoảng cách, thì hình học vi phân trang bị lại cho đa tạp $$M$$ một **metric Riemann** $$g$$ — hiểu nôm na là một ma trận đối xứng xác định dương $$g_{ij}(x)$$ tại mỗi điểm giúp đo độ dài cung $$ds^2 = \sum g_{ij}\,dx^i dx^j$$ và góc giữa hai vectơ. Đây chính là ngôn ngữ toán học của **thuyết tương đối rộng Einstein** (nơi độ cong không–thời gian tạo ra lực hấp dẫn).
+Nếu tô pô vứt bỏ thước đo khoảng cách, thì hình học vi phân trang bị lại cho đa tạp $$M$$ một **metric Riemann** $$g$$ — hiểu nôm na là một ma trận đối xứng xác định dương $$g_{ij}(x)$$ tại mỗi điểm giúp đo độ dài cung $$ds^2 = \sum g_{ij}\,dx^i dx^j$$ và góc giữa hai vector. Đây chính là ngôn ngữ toán học của **thuyết tương đối rộng Einstein** (nơi độ cong không–thời gian tạo ra lực hấp dẫn).
 
 Từ metric $$g$$, ta đo được **độ cong Ricci** $$\operatorname{Ric}$$. Một cách hiểu trực quan nhất từ giải tích: trong không gian phẳng $$\mathbb{R}^3$$, thể tích quả cầu bán kính nhỏ $$r$$ là $$\frac{4}{3}\pi r^3$$. Trong không gian cong 3 chiều, thể tích quả cầu nhỏ bán kính $$r$$ là:
 
@@ -72,7 +72,7 @@ Năm 1904, Henri Poincaré hỏi (theo ngôn ngữ hiện đại):
 
 > Nếu $$M$$ là một đa tạp 3 chiều đóng có nhóm cơ bản tầm thường, thì $$M$$ có đồng phôi với $$S^3$$ không?
 
-"Đóng" nghĩa là compact (hữu hạn, không trải dài ra vô tận) và không có biên. "Đơn liên" nghĩa là mọi vòng kín đều co liên tục được về một điểm: $$\pi_1(M)=\{e\}$$. Mặt cầu 3 chiều $$S^3 = \{(x_1, x_2, x_3, x_4) \in \mathbb{R}^4 : x_1^2 + x_2^2 + x_3^2 + x_4^2 = 1\}$$ là tập các vectơ đơn vị trong $$\mathbb{R}^4$$, ví dụ mẫu của một đa tạp 3 chiều đóng và đơn liên.
+"Đóng" nghĩa là compact (hữu hạn, không trải dài ra vô tận) và không có biên. "Đơn liên" nghĩa là mọi vòng kín đều co liên tục được về một điểm: $$\pi_1(M)=\{e\}$$. Mặt cầu 3 chiều $$S^3 = \{(x_1, x_2, x_3, x_4) \in \mathbb{R}^4 : x_1^2 + x_2^2 + x_3^2 + x_4^2 = 1\}$$ là tập các vector đơn vị trong $$\mathbb{R}^4$$, ví dụ mẫu của một đa tạp 3 chiều đóng và đơn liên.
 
 ![3-đa tạp đơn liên và 3-cầu]({{ site.baseurl }}/img/chapter_img/poincare_sphere_simply_connected.svg)
 
@@ -167,14 +167,14 @@ Hamilton chứng minh dòng Ricci luôn tồn tại trong thời gian ngắn, v�
 
 *Hình. Minh họa thắt cổ chai: độ cong tăng vọt trên một cổ hẹp; phẫu thuật cắt bỏ rồi bịt lại.*
 
-#### Bước 1: Dùng kính hiển vi đổi tỉ lệ để nhìn sát điểm kỳ dị (Nghiệm cổ xưa)
+#### Bước 1: Dùng kính hiển vi đổi tỷ lệ để nhìn sát điểm kỳ dị (Nghiệm cổ xưa)
 Khi độ cong tại điểm $$x_k$$ nổ tung lên mức $$Q_k \to \infty$$ gần thời điểm kỳ dị $$T$$, ta phóng to không gian lên $$\sqrt{Q_k}$$ lần và kéo giãn thời gian lên $$Q_k$$ lần:
 
 $$
 \tilde{g}_k(s) = Q_k\, g\!\left(t_k + \frac{s}{Q_k}\right).
 $$
 
-Vì độ cong tỉ lệ nghịch với bình phương độ dài, sau khi đổi tỉ lệ thì độ cong tại tâm kính hiển vi luôn bằng đúng $$1$$, còn thời điểm bắt đầu $$t=0$$ bị đẩy lùi về $$s = -Q_k t_k \to -\infty$$. Giới hạn thu được là một **nghiệm cổ xưa** (*ancient solution*) tồn tại từ $$-\infty$$ đến $$0$$.
+Vì độ cong tỷ lệ nghịch với bình phương độ dài, sau khi đổi tỷ lệ thì độ cong tại tâm kính hiển vi luôn bằng đúng $$1$$, còn thời điểm bắt đầu $$t=0$$ bị đẩy lùi về $$s = -Q_k t_k \to -\infty$$. Giới hạn thu được là một **nghiệm cổ xưa** (*ancient solution*) tồn tại từ $$-\infty$$ đến $$0$$.
 
 #### Bước 2: Phiếm hàm Entropy $$\mathcal{W}$$ và Định lý không suy biến $$\kappa$$
 Trước Perelman, nỗi sợ lớn nhất là khi phóng to ở Bước 1, không gian bị **xẹp lép** thành chiều thấp hơn (thể tích quả cầu bán kính $$1$$ tiến về $$0$$ — gọi là *suy biến cục bộ*), khiến giới hạn phóng to không còn là đa tạp 3 chiều nữa!

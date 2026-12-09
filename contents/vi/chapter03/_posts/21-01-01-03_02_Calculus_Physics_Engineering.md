@@ -14,7 +14,7 @@ Theo nghĩa đó, giải tích không nằm trên trang giấy thi đại học;
 
 Bài học này không dạy lại bảng công thức đạo hàm phổ thông. Thay vào đó, chúng ta sẽ đi theo mạch tư duy sâu hơn: **vì sao giải tích trở thành ngôn ngữ mẹ đẻ của vật lý cổ điển và kỹ thuật hiện đại**, và bằng cách nào những phương trình viết trên không gian liên tục lại biến thành các phần mềm mô phỏng công nghiệp đang chạy mỗi ngày.
 
-**Lộ trình:** bản đồ ngành giải tích → tốc độ và tích lũy → định lý cơ bản → định luật Newton và ODE → thêm biến không gian (PDE) → định luật bảo toàn → giải tích vectơ (gradient, divergence, curl) → tư duy biến phân → phương pháp phần tử hữu hạn (FEM) → các ngành kỹ thuật và những nhầm lẫn thường gặp.
+**Lộ trình:** bản đồ ngành giải tích → tốc độ và tích lũy → định lý cơ bản → định luật Newton và ODE → thêm biến không gian (PDE) → định luật bảo toàn → giải tích vector (gradient, divergence, curl) → tư duy biến phân → phương pháp phần tử hữu hạn (FEM) → các ngành kỹ thuật và những nhầm lẫn thường gặp.
 
 ---
 
@@ -35,14 +35,14 @@ Sau bài học, bạn có thể:
 
 ---
 
-## Kiến thức cần nhớ: Giải tích và giải tích vectơ là gì, nghiên cứu những gì?
+## Kiến thức cần nhớ: Giải tích và giải tích vector là gì, nghiên cứu những gì?
 
 Khi rời khỏi phổ thông, nhiều người nhớ giải tích như một loạt bài tập tìm cực trị hàm bậc ba hay tính diện tích hình phẳng. Nhưng ở tầm đại học và trong khoa học tự nhiên, **giải tích (calculus / mathematical analysis)** là ngành toán học nghiên cứu **sự thay đổi liên tục** và **cách cộng dồn vô hạn những mảnh vô cùng nhỏ**.
 
 Cấu trúc của ngành này mở rộng theo ba tầng tự nhiên:
 
 1. **Giải tích một biến:** nghiên cứu một đại lượng thay đổi theo một biến duy nhất (như vị trí theo thời gian). Hai trụ cột là *đạo hàm* (phóng đại cục bộ đến mức đường cong trông như đường thẳng) và *tích phân* (cắt nhỏ rồi cộng dồn).
-2. **Giải tích nhiều biến & Giải tích vectơ:** thế giới thật có ba chiều không gian cộng thêm thời gian. Nhiệt độ, áp suất, điện trường hay vận tốc gió không phải một con số mà là các **trường** biến thiên khắp không gian. Giải tích vectơ phát minh ra các toán tử gradient, divergence, curl và các định lý tích phân (Gauss, Stokes) để liên kết những gì xảy ra *bên trong* một khối thể tích với dòng chảy đi qua *bề mặt biên* của nó.
+2. **Giải tích nhiều biến & Giải tích vector:** thế giới thật có ba chiều không gian cộng thêm thời gian. Nhiệt độ, áp suất, điện trường hay vận tốc gió không phải một con số mà là các **trường** biến thiên khắp không gian. Giải tích vector phát minh ra các toán tử gradient, divergence, curl và các định lý tích phân (Gauss, Stokes) để liên kết những gì xảy ra *bên trong* một khối thể tích với dòng chảy đi qua *bề mặt biên* của nó.
 3. **Phương trình vi phân & Phép tính biến phân:** thay vì tìm một con số $$x$$, ta đi tìm cả một *hàm số* $$u(x,t)$$ — chẳng hạn hình dạng võng xuống của cả một cây cầu hay phân bố nhiệt độ trên cả một cánh tua-bin — sao cho nó thỏa mãn quy luật cân bằng vật lý hoặc làm cực tiểu năng lượng.
 
 Nói ngắn gọn: **tự nhiên hiếm khi viết ra đáp án cuối cùng; tự nhiên chỉ viết ra quy luật thay đổi cục bộ.** Giải tích là chiếc cầu nối từ quy luật cục bộ ấy đến hành vi toàn cục mà kỹ sư có thể đo đạc và thiết kế.
@@ -93,7 +93,7 @@ $$
 m\frac{d^2 x}{dt^2} + c\frac{dx}{dt} + kx = 0.
 $$
 
-Chỉ cần nhìn vào tỉ lệ giữa hệ số cản $$c$$ và độ cứng lò xo $$k$$ (thông qua nghiệm phương trình đặc trưng), kỹ sư biết ngay xe sẽ nảy lên xuống nhiều lần gây say xe (thiếu cản), trở về êm ái nhanh nhất (cản tới hạn), hay cứng nhắc (quá cản) — **trước khi chế tạo bất kỳ chiếc lò xo nào**.
+Chỉ cần nhìn vào tỷ lệ giữa hệ số cản $$c$$ và độ cứng lò xo $$k$$ (thông qua nghiệm phương trình đặc trưng), kỹ sư biết ngay xe sẽ nảy lên xuống nhiều lần gây say xe (thiếu cản), trở về êm ái nhanh nhất (cản tới hạn), hay cứng nhắc (quá cản) — **trước khi chế tạo bất kỳ chiếc lò xo nào**.
 
 **Tóm tắt trong một câu.**  
 *Các định luật vật lý thường cho biết tốc độ thay đổi của trạng thái phụ thuộc vào chính trạng thái đó; giải phương trình vi phân cho phép dự đoán tương lai từ điều kiện ban đầu.*
@@ -141,7 +141,7 @@ Làm sao các nhà vật lý biết viết ra đúng phương trình nhiệt hay
 1. **Chọn một đại lượng bảo toàn** (khối lượng, năng lượng, động lượng, điện tích).  
 2. **Viết định luật cân bằng dạng tích phân:** tốc độ tăng của đại lượng bên trong một hộp tưởng tượng $$\Omega$$ phải bằng lượng chảy vào qua vỏ hộp (thông lượng qua biên $$\partial\Omega$$) cộng với nguồn sinh ra bên trong.  
 3. **Chuyển từ tích phân sang PDE nhờ định lý phân kỳ** (định lý Green, Stokes, Gauss cùng một họ; xem [Vật lý toán / Stokes→Maxwell]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/)). Định lý này biến tích phân trên mặt biên thành tích phân trên thể tích; cho hộp thu nhỏ lại về một điểm, ta thu được một phương trình vi phân đúng tại *mọi điểm*.  
-4. **Đóng hệ phương trình bằng một định luật cấu thành** mang tính thực nghiệm của vật liệu (định luật Fourier: dòng nhiệt chảy từ nóng sang lạnh $$\mathbf{q} = -k\nabla u$$; định luật Hooke: ứng suất tỉ lệ với biến dạng; định luật Ohm; …).
+4. **Đóng hệ phương trình bằng một định luật cấu thành** mang tính thực nghiệm của vật liệu (định luật Fourier: dòng nhiệt chảy từ nóng sang lạnh $$\mathbf{q} = -k\nabla u$$; định luật Hooke: ứng suất tỷ lệ với biến dạng; định luật Ohm; …).
 
 Với truyền nhiệt: ghép cân bằng năng lượng ($$\partial_t u + \nabla\cdot \mathbf{q} = 0$$) với định luật Fourier ($$\mathbf{q} = -k\nabla u$$), ta thu ngay phương trình nhiệt $$\partial_t u = \kappa \Delta u$$. Toán học ở đây không phải để trang trí: định lý phân kỳ chính là cầu nối biến phép "cân đối sổ sách vào – ra" thành một PDE.
 
@@ -149,22 +149,22 @@ Với truyền nhiệt: ghép cân bằng năng lượng ($$\partial_t u + \nabl
 
 ---
 
-## 5. Gradient, divergence và curl (công cụ của giải tích vectơ)
+## 5. Gradient, divergence và curl (công cụ của giải tích vector)
 
-Các mô hình môi trường liên tục được viết bằng ngôn ngữ **trường**. **Trường vô hướng** gán một số cho mỗi điểm (nhiệt độ, độ cao). **Trường vectơ** gán một vectơ cho mỗi điểm (gió, vận tốc dòng chảy). Có ba toán tử xây dựng từ ký hiệu nabla $$\nabla$$ xuất hiện ở khắp nơi trong vật lý và kỹ thuật.
+Các mô hình môi trường liên tục được viết bằng ngôn ngữ **trường**. **Trường vô hướng** gán một số cho mỗi điểm (nhiệt độ, độ cao). **Trường vector** gán một vector cho mỗi điểm (gió, vận tốc dòng chảy). Có ba toán tử xây dựng từ ký hiệu nabla $$\nabla$$ xuất hiện ở khắp nơi trong vật lý và kỹ thuật.
 
-### Trường vô hướng và trường vectơ
+### Trường vô hướng và trường vector
 
 | Đối tượng | Ý nghĩa | Ví dụ |
 |-----------|---------|--------|
 | Vô hướng | Chỉ có độ lớn | Nhiệt độ $$30^\circ\mathrm{C}$$ |
-| Vectơ | Có độ lớn và hướng | Gió 10 đơn vị về hướng đông |
+| Vector | Có độ lớn và hướng | Gió 10 đơn vị về hướng đông |
 | Trường vô hướng | Một số tại mỗi điểm | Bản đồ nhiệt độ $$T(x,y)$$ |
-| Trường vectơ | Một vectơ tại mỗi điểm | Bản đồ gió $$\mathbf{v}(x,y)$$ |
+| Trường vector | Một vector tại mỗi điểm | Bản đồ gió $$\mathbf{v}(x,y)$$ |
 
 ![Trường vector]({{ site.baseurl }}/img/chapter_img/veccalc_vector_field_example_bs.jpg)
 
-*Hình. Trường vectơ $$\mathbf{v}(x,y)=(2x,y)$$ (nguồn: Brain Station Advanced).*
+*Hình. Trường vector $$\mathbf{v}(x,y)=(2x,y)$$ (nguồn: Brain Station Advanced).*
 
 ### Gradient: hướng dốc lên nhanh nhất
 
@@ -172,7 +172,7 @@ $$
 \nabla f = \Bigl(\frac{\partial f}{\partial x},\frac{\partial f}{\partial y},\ldots\Bigr).
 $$
 
-**Trực giác.** Hãy tưởng tượng bạn đang đứng trên một sườn núi có bản đồ độ cao $$f(x,y)$$. Vectơ $$\nabla f$$ chỉ theo hướng bạn phải bước để **leo lên dốc nhanh nhất**, và độ dài của nó cho biết con dốc đứng đến mức nào. Quả bóng thả tay sẽ tự lăn theo hướng ngược lại $$-\nabla f$$ (xuống dốc nhanh nhất — đây cũng chính là ý tưởng của thuật toán gradient descent trong AI).  
+**Trực giác.** Hãy tưởng tượng bạn đang đứng trên một sườn núi có bản đồ độ cao $$f(x,y)$$. Vector $$\nabla f$$ chỉ theo hướng bạn phải bước để **leo lên dốc nhanh nhất**, và độ dài của nó cho biết con dốc đứng đến mức nào. Quả bóng thả tay sẽ tự lăn theo hướng ngược lại $$-\nabla f$$ (xuống dốc nhanh nhất — đây cũng chính là ý tưởng của thuật toán gradient descent trong AI).  
 **Ví dụ.** Với mặt paraboloid $$f(x,y)=x^2+y^2$$, tại điểm $$(1,2)$$ ta có $$\nabla f=(2,4)$$. Nghĩa là đi theo hướng $$(2,4)$$ sẽ làm độ cao tăng nhanh nhất, với độ dốc bằng $$\sqrt{2^2+4^2}=\sqrt{20}\approx 4{,}47$$.
 
 ![Gradient lên dốc]({{ site.baseurl }}/img/chapter_img/veccalc_gradient_uphill_bs.jpg)
@@ -211,7 +211,7 @@ Trong điện từ học, điện tích dương đóng vai trò **nguồn** củ
 
 ### Curl: độ xoáy cục bộ (thử bằng bánh xe cánh quạt)
 
-Curl là **tích có hướng** $$\nabla\times\mathbf{v}$$, kết quả là một vectơ. Đặt một bánh xe cánh quạt tí hon cố định tâm vào dòng chảy: nếu dòng chảy hai bên không đều làm bánh xe quay tít thì curl khác 0 (và hướng của vectơ curl là trục quay theo quy tắc bàn tay phải); nếu dòng chỉ đẩy bánh xe trôi đi mà không làm nó xoay quanh trục thì curl bằng 0.
+Curl là **tích có hướng** $$\nabla\times\mathbf{v}$$, kết quả là một vector. Đặt một bánh xe cánh quạt tí hon cố định tâm vào dòng chảy: nếu dòng chảy hai bên không đều làm bánh xe quay tít thì curl khác 0 (và hướng của vector curl là trục quay theo quy tắc bàn tay phải); nếu dòng chỉ đẩy bánh xe trôi đi mà không làm nó xoay quanh trục thì curl bằng 0.
 
 ![Curl]({{ site.baseurl }}/img/chapter_img/veccalc_curl_paddle_bs.jpg)
 
@@ -221,9 +221,9 @@ Curl là **tích có hướng** $$\nabla\times\mathbf{v}$$, kết quả là mộ
 
 | Toán tử | Kết quả | Ý nghĩa vật lý |
 |---------|--------|------------------|
-| $$\nabla f$$ | vectơ | Hướng tăng nhanh nhất của trường vô hướng (lực sinh từ thế năng; định luật Fourier dùng $$-\nabla T$$) |
+| $$\nabla f$$ | vector | Hướng tăng nhanh nhất của trường vô hướng (lực sinh từ thế năng; định luật Fourier dùng $$-\nabla T$$) |
 | $$\nabla\cdot\mathbf{v}$$ | vô hướng | Cường độ nguồn hoặc điểm hút (phương trình liên tục, định luật Gauss) |
-| $$\nabla\times\mathbf{v}$$ | vectơ | Độ xoáy cục bộ (xoáy trong chất lỏng; cấu trúc của phương trình Maxwell) |
+| $$\nabla\times\mathbf{v}$$ | vector | Độ xoáy cục bộ (xoáy trong chất lỏng; cấu trúc của phương trình Maxwell) |
 
 ---
 
@@ -324,14 +324,14 @@ Chuỗi tổng quát: **cân bằng vật lý → phương trình vi phân → p
 
 ---
 
-### Tóm tắt giải tích vectơ (từ phần tìm hiểu video)
+### Tóm tắt giải tích vector (từ phần tìm hiểu video)
 
 Video trực quan chính: [Brain Station — Gradient, Divergence and Curl](https://www.youtube.com/watch?v=m_Psx7CdvDk) (khoảng 15 phút).
 
-- **Gradient:** $$\nabla f$$ là vectơ gồm các đạo hàm riêng; nó chỉ hướng **lên dốc** (tăng nhanh nhất). Muốn xuống dốc thì dùng $$-\nabla f$$.
+- **Gradient:** $$\nabla f$$ là vector gồm các đạo hàm riêng; nó chỉ hướng **lên dốc** (tăng nhanh nhất). Muốn xuống dốc thì dùng $$-\nabla f$$.
 - **Divergence:** $$\nabla\cdot\mathbf{v}$$ là một *số vô hướng*. Dương nghĩa là có nguồn, âm nghĩa là có điểm hút, bằng không nghĩa là thể tích được bảo toàn (chất lỏng vẫn có thể chuyển động).
 - **Curl:** $$\nabla\times\mathbf{v}$$ đo độ xoáy cục bộ (thử bằng một bánh xe cánh quạt nhỏ).
-- Xem thêm [Essence of calculus — 3Blue1Brown](https://www.youtube.com/watch?v=WUvTyaaNkzM) để nắm định lý cơ bản trước khi học các toán tử vectơ.
+- Xem thêm [Essence of calculus — 3Blue1Brown](https://www.youtube.com/watch?v=WUvTyaaNkzM) để nắm định lý cơ bản trước khi học các toán tử vector.
 
 ## Nhầm lẫn thường gặp
 
@@ -350,7 +350,7 @@ Video trực quan chính: [Brain Station — Gradient, Divergence and Curl](http
 ## Video phổ thông
 
 - **Nguồn:** [Best Explanation of Gradient, Divergence and Curl — Brain Station Advanced](https://www.youtube.com/watch?v=m_Psx7CdvDk) (khoảng 15 phút; 2026-08-03).  
-  Trình tự: trường vô hướng và trường vectơ → gradient chỉ hướng lên dốc → divergence với nguồn và điểm hút → curl với bánh xe cánh quạt.
+  Trình tự: trường vô hướng và trường vector → gradient chỉ hướng lên dốc → divergence với nguồn và điểm hút → curl với bánh xe cánh quạt.
 
 ---
 
@@ -418,6 +418,6 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 
 ## Video tham khảo
 
-- **Xem trước**: [Best Explanation of Gradient, Divergence and Curl](https://www.youtube.com/watch?v=m_Psx7CdvDk) (Brain Station Advanced, tiếng Anh). Giải thích trực quan ba toán tử gradient, divergence và curl bằng hình ảnh trường vectơ. Nên xem trước khi đọc §5.
+- **Xem trước**: [Best Explanation of Gradient, Divergence and Curl](https://www.youtube.com/watch?v=m_Psx7CdvDk) (Brain Station Advanced, tiếng Anh). Giải thích trực quan ba toán tử gradient, divergence và curl bằng hình ảnh trường vector. Nên xem trước khi đọc §5.
 - [The essence of calculus](https://www.youtube.com/watch?v=WUvTyaaNkzM) (3Blue1Brown, tiếng Anh). Tập mở đầu của loạt bài về bản chất của giải tích: đạo hàm, tích phân và định lý cơ bản. Hợp với §1 và §2.
 - [Divergence and curl: The language of Maxwell's equations, fluid flow, and more](https://www.youtube.com/watch?v=rB83DpBJQsE) (3Blue1Brown, tiếng Anh). Giải thích divergence và curl qua dòng chất lỏng và phương trình Maxwell. Xem sau khi đã nắm §4 và §5.

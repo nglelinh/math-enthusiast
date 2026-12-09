@@ -9,7 +9,7 @@ categories:
 lesson_type: bridge_flagship
 ---
 
-Trong điện từ học cổ điển, các nhà vật lý sớm nhận ra một "sự dư thừa kỳ lạ": cùng một điện trường và từ trường vật lý đo được, nhưng thế vectơ $$A$$ lại không duy nhất — bạn có thể cộng thêm gradient của một hàm tùy ý ($$A \mapsto A + d\lambda$$) mà cường độ trường $$F = dA$$ vẫn y nguyên. Thoạt nhìn, người ta tưởng đó chỉ là chuyện tiện lợi về ký hiệu toán học. Nhưng năm 1954, Dương Chấn Ninh (Chen-Ning Yang) và Robert Mills đặt một câu hỏi táo bạo: điều gì xảy ra nếu ta mở rộng sự tự do đổi hệ quy chiếu nội tại ấy từ nhóm đường tròn giao hoán $$U(1)$$ sang các nhóm quay không giao hoán như $$SU(2)$$ hay $$SU(3)$$? Hai mươi năm sau, cộng đồng toán học và vật lý sửng sốt nhận ra hai bên đang nói về cùng một đối tượng: **trường gauge chính là một liên thông (connection) trên phân thớ chính, còn cường độ trường chính là độ cong (curvature) của liên thông đó.**
+Trong điện từ học cổ điển, các nhà vật lý sớm nhận ra một "sự dư thừa kỳ lạ": cùng một điện trường và từ trường vật lý đo được, nhưng thế vector $$A$$ lại không duy nhất — bạn có thể cộng thêm gradient của một hàm tùy ý ($$A \mapsto A + d\lambda$$) mà cường độ trường $$F = dA$$ vẫn y nguyên. Thoạt nhìn, người ta tưởng đó chỉ là chuyện tiện lợi về ký hiệu toán học. Nhưng năm 1954, Dương Chấn Ninh (Chen-Ning Yang) và Robert Mills đặt một câu hỏi táo bạo: điều gì xảy ra nếu ta mở rộng sự tự do đổi hệ quy chiếu nội tại ấy từ nhóm đường tròn giao hoán $$U(1)$$ sang các nhóm quay không giao hoán như $$SU(2)$$ hay $$SU(3)$$? Hai mươi năm sau, cộng đồng toán học và vật lý sửng sốt nhận ra hai bên đang nói về cùng một đối tượng: **trường gauge chính là một liên thông (connection) trên phân thớ chính, còn cường độ trường chính là độ cong (curvature) của liên thông đó.**
 
 Đây là **bài cầu nối chính** của nhánh Vật lý–Toán: một cơ chế hình học duy nhất làm khung xương cho Mô hình chuẩn của vật lý hạt, cho giải tích hình học cổ điển (Uhlenbeck, Donaldson), và cho bài toán Thiên niên kỷ còn mở [khe khối lượng Yang–Mills]({{ site.baseurl }}/contents/vi/chapter01/01_10_Yang_Mills_Mass_Gap/). Nên đọc sau bài [nhóm Lie]({{ site.baseurl }}/contents/vi/chapter03/03_11_Lie_Groups_Particle_Physics/) và đọc song song với bài [vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).
 
@@ -55,7 +55,7 @@ $$
 F = dA.
 $$
 
-Phép biến đổi gauge $$A'=A+d\lambda$$ giữ nguyên $$F$$ vì đạo hàm ngoài thỏa mãn $$d\circ d=0$$ (chính là đồng nhất thức quen thuộc $$\nabla \times (\nabla \lambda) = 0$$ trong giải tích vectơ 3 chiều). Phương trình Maxwell thuần nhất $$dF=0$$ tự động thỏa mãn khi $$F=dA$$ (trên miền có tô pô tầm thường). Để ghép với vật chất mang điện (một hàm sóng phức $$\psi(x)$$), ta cần đạo hàm hiệp biến
+Phép biến đổi gauge $$A'=A+d\lambda$$ giữ nguyên $$F$$ vì đạo hàm ngoài thỏa mãn $$d\circ d=0$$ (chính là đồng nhất thức quen thuộc $$\nabla \times (\nabla \lambda) = 0$$ trong giải tích vector 3 chiều). Phương trình Maxwell thuần nhất $$dF=0$$ tự động thỏa mãn khi $$F=dA$$ (trên miền có tô pô tầm thường). Để ghép với vật chất mang điện (một hàm sóng phức $$\psi(x)$$), ta cần đạo hàm hiệp biến
 
 $$
 D = d - iqA
@@ -79,7 +79,7 @@ Khi $$G=U(1)$$, các thành phần của $$A$$ là số thực/phức giao hoán
 
 ### Giải thích: vì sao thế gauge hằng số vẫn sinh ra trường khác không?
 
-Trong điện từ học giao hoán $$U(1)$$, nếu thế vectơ $$\mathbf{A}$$ là hằng số khắp không gian thì mọi đạo hàm đều bằng $$0$$, suy ra cường độ trường $$\mathbf{B} = \nabla \times \mathbf{A} = 0$$. Nhưng trong lý thuyết **Yang–Mills $$SU(2)$$**, điều kỳ diệu xảy ra ngay cả khi thế gauge không hề thay đổi theo tọa độ! Hãy tự tay kiểm tra bằng ma trận $$2 \times 2$$:
+Trong điện từ học giao hoán $$U(1)$$, nếu thế vector $$\mathbf{A}$$ là hằng số khắp không gian thì mọi đạo hàm đều bằng $$0$$, suy ra cường độ trường $$\mathbf{B} = \nabla \times \mathbf{A} = 0$$. Nhưng trong lý thuyết **Yang–Mills $$SU(2)$$**, điều kỳ diệu xảy ra ngay cả khi thế gauge không hề thay đổi theo tọa độ! Hãy tự tay kiểm tra bằng ma trận $$2 \times 2$$:
 
 1. **Chọn hai thành phần liên thông hằng số** nằm trong đại số Lie $$\mathfrak{su}(2)$$ (các ma trận $$2\times 2$$ phản Hermite có vết bằng 0):
    $$
@@ -125,7 +125,7 @@ Video dài khoảng 3 phút 11 giây, bản đầu chưa có lời (thuyết min
 | Thế gauge $$A$$ | Liên thông trên phân thớ chính $$G$$ |
 | Cường độ trường $$F$$ | Độ cong của liên thông |
 | Phép biến đổi gauge | Đổi cách tầm thường hóa cục bộ / tự đẳng cấu thẳng đứng |
-| Trường vật chất | Lát cắt của phân thớ vectơ liên kết (ứng với một biểu diễn của $$G$$) |
+| Trường vật chất | Lát cắt của phân thớ vector liên kết (ứng với một biểu diễn của $$G$$) |
 | Vận chuyển song song | Mũ sắp thứ tự theo đường đi của $$A$$ |
 | Vòng Wilson | Holonomy quanh một đường cong kín |
 

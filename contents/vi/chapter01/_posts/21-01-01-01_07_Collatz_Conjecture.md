@@ -260,7 +260,7 @@ Làm thế nào Terence Tao tiến gần đến Collatz hơn bất kỳ ai trong
 Tao chuyển hẳn sang ánh xạ Syracuse trên các số lẻ. Chìa khóa kỹ thuật là nếu bạn biết phân phối của một số ngẫu nhiên theo modulo $$3^n$$, bạn có thể theo dõi biến đổi của phân phối đó sau nhiều bước lặp Syracuse liên tiếp.
 
 #### Bước 2: Dùng mật độ logarit thay vì mật độ tự nhiên
-Với mật độ tự nhiên (đếm đều mọi số), việc "nhân 3 chia $$2^a$$" làm biến dạng xác suất rất khó kiểm soát. Khi chuyển sang **mật độ logarit** (gán trọng số tỉ lệ với $$1/N$$), phép nhân với hằng số $$3/2^a$$ giữ nguyên tính bất biến tỉ lệ theo thang $$\log N$$ — biến bài toán lặp phức tạp thành một quá trình truyền phân phối đẹp mắt!
+Với mật độ tự nhiên (đếm đều mọi số), việc "nhân 3 chia $$2^a$$" làm biến dạng xác suất rất khó kiểm soát. Khi chuyển sang **mật độ logarit** (gán trọng số tỷ lệ với $$1/N$$), phép nhân với hằng số $$3/2^a$$ giữ nguyên tính bất biến tỷ lệ theo thang $$\log N$$ — biến bài toán lặp phức tạp thành một quá trình truyền phân phối đẹp mắt!
 
 #### Bước 3: Biến đổi Fourier trên $$\mathbb{Z}/3^n\mathbb{Z}$$ và "tính bất thường 3-adic"
 Bằng phân tích Fourier rời rạc (hàm đặc trưng) trên vành $$\mathbb{Z}/3^n\mathbb{Z}$$ kết hợp quá trình đổi mới (renewal process), Tao chứng minh phân phối của quỹ đạo ổn định dần và chịu lực kéo đi xuống một cách đồng đều: gần như mọi quỹ đạo đều tụt xuống dưới một hàm tăng chậm tùy ý $$f(N)$$ (như $$\log\log\log N$$).

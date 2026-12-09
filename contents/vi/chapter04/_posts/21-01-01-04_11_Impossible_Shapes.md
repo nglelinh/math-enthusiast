@@ -35,7 +35,7 @@ Sau bài học, bạn có thể:
 
 Trong nhiều ngành toán học bậc cao — từ hình học vi phân, tôpô đại số đến vật lý lý thuyết (lý thuyết trường chuẩn — gauge theory) và thị giác máy tính (dựng hình 3D từ ảnh 2D) — có một câu hỏi lặp đi lặp lại không ngừng: **nếu ta ghép nhiều mảnh lời giải cục bộ hoàn toàn hợp lệ lại với nhau, liệu chúng có khớp thành một lời giải toàn cục không?**
 
-Người tốt nghiệp đại học từng gặp hiện tượng này trong giải tích vectơ: một trường vectơ có thể có $$\mathrm{curl}\, \mathbf{F} = 0$$ ở mọi điểm cục bộ (nên cục bộ luôn viết được thành gradient $$\mathbf{F} = \nabla \phi$$), nhưng nếu đi quanh một lỗ thủng trong miền, tích phân đường $$\oint \mathbf{F}\cdot d\mathbf{r}$$ vẫn khác $$0$$ nên **không tồn tại hàm thế toàn cục $$\phi$$**!
+Người tốt nghiệp đại học từng gặp hiện tượng này trong giải tích vector: một trường vector có thể có $$\mathrm{curl}\, \mathbf{F} = 0$$ ở mọi điểm cục bộ (nên cục bộ luôn viết được thành gradient $$\mathbf{F} = \nabla \phi$$), nhưng nếu đi quanh một lỗ thủng trong miền, tích phân đường $$\oint \mathbf{F}\cdot d\mathbf{r}$$ vẫn khác $$0$$ nên **không tồn tại hàm thế toàn cục $$\phi$$**!
 
 Hình bất khả chính là **phiên bản trực quan bằng mắt thường** của hiện tượng đó. Khi nhìn một bản vẽ 2D, não người làm bài toán giải ngược từ phép chiếu $$\pi:\mathbb{R}^3 \to \mathbb{R}^2$$: tại mỗi góc nối, ta dựng được một mảnh 3D hoàn toàn hợp lệ. Nhưng khi đi hết một vòng khép kín, độ sâu hoặc độ cao không khớp lại với điểm xuất phát. Trong tôpô đại số, đại lượng đo "sự lệch pha không thể sửa khi đi hết một vòng" đó gọi là **lớp đối đồng điều** (cohomology class) — và Roger Penrose từng viết hẳn một bài báo toán học năm 1992 chứng minh hình bất khả là hiện thân cụ thể của nhóm đối đồng điều thứ nhất $$H^1$$!
 
@@ -66,7 +66,7 @@ $$
 
 Hãy kiểm tra trực tiếp bằng đại số tuyến tính năm nhất:
 1. **Cục bộ luôn giải được:** Bỏ đi bất kỳ 1 hàng nào (tức cắt hở tam giác thành đoạn gấp khúc), 2 phương trình còn lại có vô số nghiệm — ví dụ bỏ hàng 3, ta chọn ngay $$(h_A, h_B, h_C) = (0, 1, 2)$$.
-2. **Toàn cục vô nghiệm:** Cộng cả 3 hàng của ma trận $$D$$ lại, ta được hàng không $$(0, 0, 0)$$ (do đó $$\operatorname{rank}(D) = 2$$ và mọi vectơ $$\mathbf{y} = D\mathbf{h}$$ trong không gian ảnh $$\operatorname{Im}(D)$$ đều bắt buộc thỏa $$y_1 + y_2 + y_3 = 0$$). Thế nhưng vế phải $$\mathbf{b} = (1, 1, 1)^T$$ lại có tổng $$1 + 1 + 1 = \mathbf{3} \neq 0$$!
+2. **Toàn cục vô nghiệm:** Cộng cả 3 hàng của ma trận $$D$$ lại, ta được hàng không $$(0, 0, 0)$$ (do đó $$\operatorname{rank}(D) = 2$$ và mọi vector $$\mathbf{y} = D\mathbf{h}$$ trong không gian ảnh $$\operatorname{Im}(D)$$ đều bắt buộc thỏa $$y_1 + y_2 + y_3 = 0$$). Thế nhưng vế phải $$\mathbf{b} = (1, 1, 1)^T$$ lại có tổng $$1 + 1 + 1 = \mathbf{3} \neq 0$$!
 3. **Liên hệ thẳng tới đối đồng điều $$H^1$$:** Không gian thương $$\mathbb{R}^3 / \operatorname{Im}(D) \cong \mathbb{R}$$ chính là **nhóm đối đồng điều thứ nhất $$H^1$$** của đồ thị tam giác, và con số $$3 \neq 0$$ là **lớp đối đồng điều** đo mức độ "bất khả" toàn cục của bản vẽ!
 
 Những "tam giác Penrose" thật trong các công viên điêu khắc hoạt động nhờ **phối cảnh cưỡng bức**: từ một góc nhìn duy nhất, hai đầu hở của khối chữ L khổng lồ trùng khít trên võng mạc nên trông như một vòng kín; bước sang một bên vài bước, các thanh dầm lập tức tách rời nhau.

@@ -12,7 +12,7 @@ Hãy tưởng tượng bạn mua một quả cam 100 chiều bán kính 10 cm, c
 
 Não bộ con người tiến hóa để săn bắt và định hướng trong thế giới 2 và 3 chiều, nên trực giác hình học hằng ngày của ta thường hoàn toàn phản bội ta khi bước vào $$\mathbb{R}^{1000}$$ — thế giới thật của ảnh số, embedding ngôn ngữ và trọng số mạng nơ-ron. **Hình học nhiều chiều**, kết hợp với xác suất và hiện tượng tập trung độ đo, chính là nền tảng âm thầm đứng sau phân tích dữ liệu, cảm biến nén, phép chiếu ngẫu nhiên và lý thuyết học thống kê. Nó không chỉ tạo ra những "lời nguyền" đáng sợ, mà còn ban tặng những món quà bất ngờ: ở chiều cao, nhiều đại lượng ngẫu nhiên lại trở nên cực kỳ ổn định và dễ dự đoán.
 
-Bài này dẫn bạn qua các hiện tượng cốt lõi của thế giới cao chiều: thể tích dồn ra lớp vỏ và xích đạo, các vectơ ngẫu nhiên gần như trực giao, tập trung độ đo cho hàm Lipschitz, bổ đề Johnson–Lindenstrauss, và những hệ quả trực tiếp cho học máy — luôn phân định rạch ròi đâu là định lý, đâu là lập luận gần đúng và đâu là lời thổi phồng.
+Bài này dẫn bạn qua các hiện tượng cốt lõi của thế giới cao chiều: thể tích dồn ra lớp vỏ và xích đạo, các vector ngẫu nhiên gần như trực giao, tập trung độ đo cho hàm Lipschitz, bổ đề Johnson–Lindenstrauss, và những hệ quả trực tiếp cho học máy — luôn phân định rạch ròi đâu là định lý, đâu là lập luận gần đúng và đâu là lời thổi phồng.
 
 ---
 
@@ -32,7 +32,7 @@ Nếu hình học cổ điển của Euclid nghiên cứu tam giác, đường t
 Sau bài học, bạn có thể:
 
 - Giải thích vì sao hầu hết thể tích của quả cầu nhiều chiều nằm gần lớp vỏ và gần xích đạo.
-- Ước lượng chuẩn và tích vô hướng điển hình của các vectơ có tọa độ độc lập cùng phân phối (i.i.d.).
+- Ước lượng chuẩn và tích vô hướng điển hình của các vector có tọa độ độc lập cùng phân phối (i.i.d.).
 - Nêu ý chính của hiện tượng **tập trung**: một hàm Lipschitz của nhiều biến độc lập gần như là hằng số với xác suất cao.
 - Phát biểu bổ đề **Johnson–Lindenstrauss** ở mức không hình thức: có thể nhúng vào $$O(\varepsilon^{-2}\log N)$$ chiều mà giữ khoảng cách trong phạm vi $$1\pm\varepsilon$$.
 - Nối các ý trên với bài toán láng giềng gần nhất, "lời nguyền của số chiều", đặc trưng ngẫu nhiên, mà không khẳng định giảm chiều lúc nào cũng tốt.
@@ -53,14 +53,14 @@ $$
 đại lượng này đạt cực đại (tại $$n=5$$) rồi giảm nhanh hơn hàm mũ về $$0$$ khi $$n$$ tăng. Điều đó gợi ý rằng ở nhiều chiều, "quả cầu đơn vị" nằm lọt thỏm bên trong hình lập phương $$[-1,1]^n$$ (vốn có thể tích $$2^n$$) như một hạt bụi tí hon. Nói theo hình học: với $$r<1$$ gần 1, lớp vỏ $$B_2^n\setminus r B_2^n$$ chứa gần như toàn bộ thể tích khi $$n$$ lớn. Tương tự, hầu hết thể tích nằm trong một dải hẹp dày cỡ $$O(1/\sqrt{n})$$ quanh "xích đạo" vuông góc với bất kỳ hướng cố định nào.
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả.** Phương pháp Monte Carlo, tính tích phân, khái niệm "tập điển hình" đều phải tính đến điều này: **điểm điển hình nằm gần mặt**, không nằm gần gốc. Chuẩn của một vectơ Gauss chuẩn tập trung quanh $$\sqrt{n}$$.
+**Hệ quả.** Phương pháp Monte Carlo, tính tích phân, khái niệm "tập điển hình" đều phải tính đến điều này: **điểm điển hình nằm gần mặt**, không nằm gần gốc. Chuẩn của một vector Gauss chuẩn tập trung quanh $$\sqrt{n}$$.
 </div>
 
 Hãy đối chiếu điều này với phân phối Gauss chuẩn $$\mathcal{N}(0, I_n)$$: mật độ xác suất đạt cực đại ngay tại gốc tọa độ $$0$$, nhưng **thể tích** quanh gốc lại quá nhỏ bé so với diện tích khổng lồ của mặt cầu bán kính $$\sqrt{n}$$. Tích của "mật độ" và "diện tích mặt cầu" đạt đỉnh ở lớp vỏ mảnh quanh bán kính $$\sqrt{n}$$ — giống như một bong bóng xà phòng rỗng ruột!
 
 ---
 
-## 2. Vectơ ngẫu nhiên: chuẩn và góc
+## 2. Vector ngẫu nhiên: chuẩn và góc
 
 Với các tọa độ i.i.d. có kỳ vọng 0, phương sai $$\sigma^2$$:
 
@@ -68,7 +68,7 @@ $$
 \mathbb{E}\|X\|_2^2=n\sigma^2,
 $$
 
-và nếu phân phối không có đuôi quá nặng, $$\|X\|_2$$ tập trung quanh $$\sigma\sqrt{n}$$. Với hai vectơ đẳng hướng độc lập, tích vô hướng $$X^\top Y = \sum_{i=1}^n X_i Y_i$$ là tổng của $$n$$ số hạng có kỳ vọng 0 nên chỉ dao động cỡ $$\sigma^2\sqrt{n}$$ (giống bước đi ngẫu nhiên), trong khi tích hai chuẩn lại cỡ $$\sigma^2 n$$. Vì vậy cosin của góc giữa chúng thường cỡ $$n^{-1/2}$$: hai vectơ **gần như trực giao**.
+và nếu phân phối không có đuôi quá nặng, $$\|X\|_2$$ tập trung quanh $$\sigma\sqrt{n}$$. Với hai vector đẳng hướng độc lập, tích vô hướng $$X^\top Y = \sum_{i=1}^n X_i Y_i$$ là tổng của $$n$$ số hạng có kỳ vọng 0 nên chỉ dao động cỡ $$\sigma^2\sqrt{n}$$ (giống bước đi ngẫu nhiên), trong khi tích hai chuẩn lại cỡ $$\sigma^2 n$$. Vì vậy cosin của góc giữa chúng thường cỡ $$n^{-1/2}$$: hai vector **gần như trực giao**.
 
 Con số cụ thể: trong $$\mathbb{R}^{1000}$$, $$1/\sqrt{1000} \approx 0.0316$$, tương ứng góc lệch khỏi $$90^\circ$$ chỉ khoảng $$1.8^\circ$$! Điều này giải thích vì sao một mạng nơ-ron hay mô hình ngôn ngữ trong không gian 1000 chiều có thể chứa *hàng triệu* khái niệm gần như trực giao nhau mà ít bị chồng chéo (hiện tượng *superposition*), dù số trục tọa độ trực giao tuyệt đối chỉ là 1000.
 
@@ -78,7 +78,7 @@ Con số cụ thể: trong $$\mathbb{R}^{1000}$$, $$1/\sqrt{1000} \approx 0.0316
 
 ## 3. Tập trung độ đo
 
-Nếu $$f:\mathbb{R}^n\to\mathbb{R}$$ là hàm Lipschitz với hằng số $$L$$ (theo khoảng cách Euclid) và $$X$$ là vectơ Gauss chuẩn, thì $$f(X)$$ tập trung quanh trung vị, với đuôi dưới Gauss (sub-Gaussian):
+Nếu $$f:\mathbb{R}^n\to\mathbb{R}$$ là hàm Lipschitz với hằng số $$L$$ (theo khoảng cách Euclid) và $$X$$ là vector Gauss chuẩn, thì $$f(X)$$ tập trung quanh trung vị, với đuôi dưới Gauss (sub-Gaussian):
 
 $$
 \mathbb{P}\bigl(\lvert f(X)-\mathrm{Med}\rvert > t\bigr) \le 2e^{-t^2/(2L^2)}
@@ -94,7 +94,7 @@ $$
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/high-dim-concentration_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 28 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: thể tích dồn ra lớp vỏ: phần vỏ dày $$5\%$$ chiếm $$1-0{,}95^n$$ (đủ $$99\%$$ khi $$n\ge 90$$); độ dài $$\|x\|/\sqrt n\to1$$; góc giữa hai vectơ ngẫu nhiên dồn về $$90^\circ$$ vì $$\operatorname{Var}\cos\theta\approx 1/n$$; khoảng cách giữa các điểm gần như bằng nhau; chiếu ngẫu nhiên giữ khoảng cách (Johnson–Lindenstrauss). Câu đố cuối: $$n=100$$, vỏ dày $$2\%$$.
+Video dài khoảng 3 phút 28 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: thể tích dồn ra lớp vỏ: phần vỏ dày $$5\%$$ chiếm $$1-0{,}95^n$$ (đủ $$99\%$$ khi $$n\ge 90$$); độ dài $$\|x\|/\sqrt n\to1$$; góc giữa hai vector ngẫu nhiên dồn về $$90^\circ$$ vì $$\operatorname{Var}\cos\theta\approx 1/n$$; khoảng cách giữa các điểm gần như bằng nhau; chiếu ngẫu nhiên giữ khoảng cách (Johnson–Lindenstrauss). Câu đố cuối: $$n=100$$, vỏ dày $$2\%$$.
 
 ---
 
@@ -129,7 +129,7 @@ giữ mọi khoảng cách giữa các cặp điểm trong phạm vi $$1\pm\vare
    - $$n = 9$$: $$r_9 = \sqrt{9} - 1 = 2$$ (vừa chạm mặt tường của hình lập phương $$[-2, 2]^9$$!).
    - $$n = 16$$: $$r_{16} = \sqrt{16} - 1 = 3 > 2$$ — **quả cầu bị kẹp ở chính giữa các quả cầu góc bỗng phình to chọc thủng ra hẳn bên ngoài khối lập phương $$[-2, 2]^{16}$$!**
 
-4. **Kiểm tra nhanh một phép chiếu Johnson–Lindenstrauss bằng tay:** Xét hai vectơ trực giao $$x = (1, 0, 0, 0)^\top$$ và $$y = (0, 1, 0, 0)^\top$$ trong $$\mathbb{R}^4$$ (bình phương khoảng cách $$\|x - y\|_2^2 = 2$$). Chiếu chúng xuống $$\mathbb{R}^2$$ bằng ma trận ngẫu nhiên chuẩn hóa
+4. **Kiểm tra nhanh một phép chiếu Johnson–Lindenstrauss bằng tay:** Xét hai vector trực giao $$x = (1, 0, 0, 0)^\top$$ và $$y = (0, 1, 0, 0)^\top$$ trong $$\mathbb{R}^4$$ (bình phương khoảng cách $$\|x - y\|_2^2 = 2$$). Chiếu chúng xuống $$\mathbb{R}^2$$ bằng ma trận ngẫu nhiên chuẩn hóa
 
    $$
    R = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 & -1 & 1 & 1 \\ 1 & 1 & -1 & 1 \end{pmatrix}.
@@ -159,7 +159,7 @@ Một số việc lại **dễ hơn** khi số chiều tăng (tập trung, chi�
 
 ## 6. Số chiều nội tại và số chiều của không gian chứa
 
-Dữ liệu trong $$\mathbb{R}^n$$ thường nằm gần một cấu trúc ít chiều: không gian con, đa tạp, vectơ thưa. **Số chiều nội tại** quyết định số mẫu cần thiết khi thuật toán khai thác được cấu trúc đó (khôi phục tín hiệu thưa, học đa tạp, PCA). Cảm biến nén: một vectơ $$s$$-thưa trong $$\mathbb{R}^n$$ có thể khôi phục từ $$m=O(s\log(n/s))$$ phép đo tuyến tính khi thỏa tính chất đẳng cự hạn chế (RIP). Đây là sự kết hợp giữa hình học nhiều chiều và tối ưu lồi hoặc thuật toán tham lam.
+Dữ liệu trong $$\mathbb{R}^n$$ thường nằm gần một cấu trúc ít chiều: không gian con, đa tạp, vector thưa. **Số chiều nội tại** quyết định số mẫu cần thiết khi thuật toán khai thác được cấu trúc đó (khôi phục tín hiệu thưa, học đa tạp, PCA). Cảm biến nén: một vector $$s$$-thưa trong $$\mathbb{R}^n$$ có thể khôi phục từ $$m=O(s\log(n/s))$$ phép đo tuyến tính khi thỏa tính chất đẳng cự hạn chế (RIP). Đây là sự kết hợp giữa hình học nhiều chiều và tối ưu lồi hoặc thuật toán tham lam.
 
 **Cảnh báo.** "Giả thuyết đa tạp" đôi khi đủ hữu ích, đôi khi chỉ là hình vẽ minh họa. Việc ước lượng số chiều nội tại từ dữ liệu thực tế rất dễ sai.
 
@@ -169,7 +169,7 @@ Dữ liệu trong $$\mathbb{R}^n$$ thường nằm gần một cấu trúc ít c
 
 1. **Láng giềng gần nhất:** hiện tượng tập trung khoảng cách có thể làm phương pháp láng giềng gần nhất cổ điển kém đi nếu các đặc trưng ít thông tin.  
 2. **Hàm nhân / đặc trưng ngẫu nhiên:** xấp xỉ tích vô hướng trong không gian đặc trưng nhiều chiều nhờ hiện tượng tập trung.  
-3. **Mạng nơ-ron:** chế độ quá tham số hóa nằm trong không gian tham số rất nhiều chiều; độ lệch ngầm (implicit bias) và hình học của các tập mức là đề tài nghiên cứu (xem Lý thuyết học máy, Toán học của AI).  
+3. **Mạng nơ-ron:** chế độ quá tham số hóa nằm trong không gian tham số rất nhiều chiều; độ lệch ngầm (implicit bias) và hình học của các tập đồng mức là đề tài nghiên cứu (xem Lý thuyết học máy, Toán học của AI).  
 4. **Tối ưu:** các vật lồi nhiều chiều có thể có hình học chiếu dễ chịu (hàm mục tiêu Lipschitz tập trung).  
 5. **Quyền riêng tư / băm:** băm nhạy địa phương (LSH) dựa trên xác suất va chạm theo hình học.
 
@@ -183,7 +183,7 @@ Dữ liệu trong $$\mathbb{R}^n$$ thường nằm gần một cấu trúc ít c
 4. Hình học thuật toán: tìm láng giềng gần nhất, cận dưới cho bài toán phân cụm.  
 5. Giải tích hàm hình học (định lý Dvoretzky: mọi vật lồi nhiều chiều có lát cắt gần với hình cầu Euclid). Đây là toán thuần túy sâu nhưng có tiếng vang trong ứng dụng.
 
-### Tính tỉ lệ lớp vỏ
+### Tính tỷ lệ lớp vỏ
 
 $$
 \frac{\mathrm{Vol}(r B_2^n)}{\mathrm{Vol}(B_2^n)}=r^n.
@@ -197,7 +197,7 @@ JL cho $$k\sim C\varepsilon^{-2}\log N$$. Với $$N=10^6$$, $$\varepsilon=0.1$$:
 
 ### Bài thực hành thảo luận
 
-Lấy mẫu 200 vectơ Gauss ở các chiều $$d\in\{2,20,200\}$$. Vẽ biểu đồ tần suất của $$\|X\|_2/\sqrt{d}$$ và của $$\vert \cos\vert $$ giữa các cặp vectơ độc lập. Thảo luận: khẳng định "mọi điểm trong dữ liệu nhiều chiều đều cách đều nhau" đúng dưới mô hình nào, và sai khi dữ liệu không đẳng hướng hoặc có cấu trúc?
+Lấy mẫu 200 vector Gauss ở các chiều $$d\in\{2,20,200\}$$. Vẽ biểu đồ tần suất của $$\|X\|_2/\sqrt{d}$$ và của $$\vert \cos\vert $$ giữa các cặp vector độc lập. Thảo luận: khẳng định "mọi điểm trong dữ liệu nhiều chiều đều cách đều nhau" đúng dưới mô hình nào, và sai khi dữ liệu không đẳng hướng hoặc có cấu trúc?
 
 ---
 
@@ -292,7 +292,7 @@ Danh mục URL đầy đủ: `research/video-research/high-dimensional-geometry/
 
 - [Lý thuyết học máy]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/); [Vận chuyển tối ưu]({{ site.baseurl }}/contents/vi/chapter06/06_09_Optimal_Transport/).
 - Bài chính của nhánh: [Toán AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/).
-- Thực hành: lấy mẫu vectơ Gauss ở chiều 2, 20, 200; vẽ biểu đồ tần suất của chuẩn và của &#124;cosin&#124;.
+- Thực hành: lấy mẫu vector Gauss ở chiều 2, 20, 200; vẽ biểu đồ tần suất của chuẩn và của &#124;cosin&#124;.
 - Lộ trình đọc: chương đầu sách Vershynin → bổ đề JL → một ví dụ về ma trận ngẫu nhiên.
 
 ## Video tham khảo

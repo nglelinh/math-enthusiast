@@ -235,7 +235,7 @@ Danh sách URL đầy đủ (mọi đường dẫn tìm được khi nghiên c�
 
 ## Hướng đọc tiếp
 
-Liên quan về logic: [Nghịch lý]({{ site.baseurl }}/contents/vi/chapter04/04_07_Paradoxes/). Độ gồ ghề theo tỉ lệ: [Fractal]({{ site.baseurl }}/contents/vi/chapter04/04_03_Fractals/). Mâu thuẫn thị giác: [Hình bất khả]({{ site.baseurl }}/contents/vi/chapter04/04_11_Impossible_Shapes/). Số chiều như một tham số: [Không gian nhiều chiều]({{ site.baseurl }}/contents/vi/chapter04/04_08_Higher_Dimensions/).
+Liên quan về logic: [Nghịch lý]({{ site.baseurl }}/contents/vi/chapter04/04_07_Paradoxes/). Độ gồ ghề theo tỷ lệ: [Fractal]({{ site.baseurl }}/contents/vi/chapter04/04_03_Fractals/). Mâu thuẫn thị giác: [Hình bất khả]({{ site.baseurl }}/contents/vi/chapter04/04_11_Impossible_Shapes/). Số chiều như một tham số: [Không gian nhiều chiều]({{ site.baseurl }}/contents/vi/chapter04/04_08_Higher_Dimensions/).
 
 
 ## "Lạ" so với trực giác Euclid, không có nghĩa là "sai"

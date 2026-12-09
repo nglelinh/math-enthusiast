@@ -88,7 +88,7 @@ Không gian của tất cả các liên thông—ngay cả sau khi đã gom nh�
 Tại sao hiện tượng bong bóng năng lượng của Yang–Mills lại đặc biệt bùng nổ ở đúng **chiều $$n = 4$$** (và với ánh xạ điều hòa ở đúng **chiều $$n = 2$$**)? Bạn có thể tự tay kiểm tra bằng hai phép tính giải tích năm nhất dưới đây!
 
 #### Bước 1: Kiểm tra phép co giãn thang đo cho năng lượng Yang–Mills
-Giả sử ta có một liên thông $$A(x)$$ trên $$\mathbb{R}^n$$ và ta "bóp nhỏ" nó lại theo tỉ lệ $$\lambda > 0$$ bằng cách đặt $$A_\lambda(x) = \lambda^{-1} A(x/\lambda)$$ (hệ số $$\lambda^{-1}$$ xuất hiện vì $$A$$ là 1-dạng $$A_i\,dx^i$$). Khi đó độ cong $$F_{A_\lambda}(x) = \lambda^{-2} F_A(x/\lambda)$$. Đổi biến $$y = x/\lambda$$ (nên $$dx = \lambda^n\,dy$$), ta tính ngay năng lượng:
+Giả sử ta có một liên thông $$A(x)$$ trên $$\mathbb{R}^n$$ và ta "bóp nhỏ" nó lại theo tỷ lệ $$\lambda > 0$$ bằng cách đặt $$A_\lambda(x) = \lambda^{-1} A(x/\lambda)$$ (hệ số $$\lambda^{-1}$$ xuất hiện vì $$A$$ là 1-dạng $$A_i\,dx^i$$). Khi đó độ cong $$F_{A_\lambda}(x) = \lambda^{-2} F_A(x/\lambda)$$. Đổi biến $$y = x/\lambda$$ (nên $$dx = \lambda^n\,dy$$), ta tính ngay năng lượng:
 
 $$
 \mathrm{YM}(A_\lambda) = \int_{\mathbb{R}^n} \lvert F_{A_\lambda}(x)\rvert^2\,dx = \int_{\mathbb{R}^n} \lambda^{-4} \lvert F_A(y)\rvert^2 \cdot \lambda^n\,dy = \lambda^{n-4}\,\mathrm{YM}(A).

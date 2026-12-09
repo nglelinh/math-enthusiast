@@ -63,7 +63,7 @@ $$
 \frac{dN}{dt}=rN\Bigl(1-\frac{N}{K}\Bigr).
 $$
 
-mô tả tăng trưởng bị giới hạn bởi sức chứa $$K$$: khi $$N \ll K$$, quần thể tăng gần như theo hàm mũ với tốc độ $$r$$; khi $$N$$ tiến gần $$K$$, nguồn lực cạn dần khiến tốc độ tăng chậm lại và dừng ở $$K$$. Mô hình **SIR** chia quần thể thành ba nhóm: nhạy cảm (susceptible), nhiễm (infected), hồi phục (recovered), với lây nhiễm theo định luật tác dụng khối lượng (tỷ lệ gặp gỡ giữa người nhạy cảm và người nhiễm tỉ lệ với tích $$SI$$):
+mô tả tăng trưởng bị giới hạn bởi sức chứa $$K$$: khi $$N \ll K$$, quần thể tăng gần như theo hàm mũ với tốc độ $$r$$; khi $$N$$ tiến gần $$K$$, nguồn lực cạn dần khiến tốc độ tăng chậm lại và dừng ở $$K$$. Mô hình **SIR** chia quần thể thành ba nhóm: nhạy cảm (susceptible), nhiễm (infected), hồi phục (recovered), với lây nhiễm theo định luật tác dụng khối lượng (tỷ lệ gặp gỡ giữa người nhạy cảm và người nhiễm tỷ lệ với tích $$SI$$):
 
 $$
 \dot S=-\beta SI,\quad

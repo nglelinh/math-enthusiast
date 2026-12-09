@@ -47,7 +47,7 @@ Nói ngắn gọn: **đại số tuyến tính giúp máy tính tính nhanh; xá
 
 ## 1. Bước mô hình hóa: xem dữ liệu là ngẫu nhiên
 
-Trong lập trình thông thường, một bảng số chỉ là một bảng số cố định. Trong khoa học dữ liệu, ta thực hiện một bước nhảy tư duy: xem các quan sát $$X_1,\ldots,X_n$$ là những **biến ngẫu nhiên** rút ra từ một quá trình sinh dữ liệu ẩn. Nếu ngày hôm qua lặp lại một lần nữa, tập khách hàng ghé thăm trang web sẽ hơi khác đi, và mọi con số đo được (doanh thu, tỉ lệ nhấp chuột) cũng sẽ dao động theo.
+Trong lập trình thông thường, một bảng số chỉ là một bảng số cố định. Trong khoa học dữ liệu, ta thực hiện một bước nhảy tư duy: xem các quan sát $$X_1,\ldots,X_n$$ là những **biến ngẫu nhiên** rút ra từ một quá trình sinh dữ liệu ẩn. Nếu ngày hôm qua lặp lại một lần nữa, tập khách hàng ghé thăm trang web sẽ hơi khác đi, và mọi con số đo được (doanh thu, tỷ lệ nhấp chuột) cũng sẽ dao động theo.
 
 Một **phân phối xác suất** là bản mô tả toàn bộ hành vi của quá trình đó: ví dụ phân phối Bernoulli($$p$$) cho một cú nhấp chuột (có hoặc không), hay phân phối chuẩn (Gauss) cho sai số đo đạc:
 
@@ -127,7 +127,7 @@ $$
 *Dù phân phối gốc của từng quan sát méo mó, rời rạc hay phẳng lì như con xúc xắc, tổng (và trung bình) của nhiều tác động nhỏ, độc lập luôn hội tụ về hình chuông chuẩn (Gauss).*
 </div>
 
-**Ví dụ ứng dụng thực tế (thử nghiệm A/B).** Một trang web đo tỉ lệ mua hàng của giao diện mới trên $$n=1{.}000$$ lượt khách và thấy $$\hat{p} = 10\%$$ ($$0{,}10$$). Độ lệch chuẩn của mỗi lượt Bernoulli là $$\sqrt{0{,}1 \times 0{,}9} = 0{,}3$$, nên sai số chuẩn của trung bình mẫu là $$0{,}3 / \sqrt{1000} \approx 0{,}0095 \approx 1\%$$. Nhờ CLT, ta biết ngay khoảng tin cậy 95% (xấp xỉ $$\pm 2$$ lần sai số chuẩn) nằm quanh $$[8\%, 12\%]$$. Vì thế nếu giao diện cũ đạt $$9{,}5\%$$, mức tăng lên $$10\%$$ hoàn toàn có thể chỉ là nhiễu ngẫu nhiên — chưa đủ bằng chứng để kết luận giao diện mới tốt hơn!
+**Ví dụ ứng dụng thực tế (thử nghiệm A/B).** Một trang web đo tỷ lệ mua hàng của giao diện mới trên $$n=1{.}000$$ lượt khách và thấy $$\hat{p} = 10\%$$ ($$0{,}10$$). Độ lệch chuẩn của mỗi lượt Bernoulli là $$\sqrt{0{,}1 \times 0{,}9} = 0{,}3$$, nên sai số chuẩn của trung bình mẫu là $$0{,}3 / \sqrt{1000} \approx 0{,}0095 \approx 1\%$$. Nhờ CLT, ta biết ngay khoảng tin cậy 95% (xấp xỉ $$\pm 2$$ lần sai số chuẩn) nằm quanh $$[8\%, 12\%]$$. Vì thế nếu giao diện cũ đạt $$9{,}5\%$$, mức tăng lên $$10\%$$ hoàn toàn có thể chỉ là nhiễu ngẫu nhiên — chưa đủ bằng chứng để kết luận giao diện mới tốt hơn!
 
 **Lưu ý.** Khi phân phối có đuôi nặng (như phân phối tài sản hay biến động cực đoan trên thị trường tài chính), khi các quan sát phụ thuộc nhau, hoặc khi $$n$$ quá nhỏ, xấp xỉ chuẩn có thể sai lệch mạnh. Khoa học dữ liệu hiện đại thường kết hợp thêm **bootstrap** (tái lấy mẫu bằng máy tính) và các bất đẳng thức tập trung.
 
@@ -206,13 +206,13 @@ Dữ liệu ngoài đời hiếm khi sạch sẽ như những lần tung đồng
 - **Lý thuyết quyết định:** một quyết định tối ưu phải cân nhắc *chi phí sai lầm* (bỏ sót một ca ung thư đắt giá gấp nhiều lần một lần xét nghiệm lại), không chỉ chọn nhãn có xác suất cao nhất.  
 - **Hiệu chỉnh (calibration):** nếu mô hình dự báo thời tiết nói "70% có mưa", thì trong số những ngày nó nói 70%, trời phải thực sự mưa khoảng 70% số ngày đó.
 
-**Công thức Bayes và cái bẫy tỉ lệ nền:**
+**Công thức Bayes và cái bẫy tỷ lệ nền:**
 
 $$
 P(H\mid E)=\frac{P(E\mid H)P(H)}{P(E)}
 $$
 
-**Ví dụ số kinh điển (tại sao xét nghiệm chính xác 99% vẫn dễ báo nhầm?).** Giả sử một căn bệnh hiếm gặp có tỉ lệ mắc trong dân số là $$1\%$$ ($$P(H)=0{,}01$$). Một bộ xét nghiệm rất tốt: nếu bị bệnh thì phát hiện đúng $$99\%$$ ($$P(E\mid H)=0{,}99$$), nếu khỏe mạnh thì chỉ báo dương tính giả $$5\%$$ ($$P(E\mid \neg H)=0{,}05$$). Xét trong $$10{.}000$$ người đi kiểm tra:
+**Ví dụ số kinh điển (tại sao xét nghiệm chính xác 99% vẫn dễ báo nhầm?).** Giả sử một căn bệnh hiếm gặp có tỷ lệ mắc trong dân số là $$1\%$$ ($$P(H)=0{,}01$$). Một bộ xét nghiệm rất tốt: nếu bị bệnh thì phát hiện đúng $$99\%$$ ($$P(E\mid H)=0{,}99$$), nếu khỏe mạnh thì chỉ báo dương tính giả $$5\%$$ ($$P(E\mid \neg H)=0{,}05$$). Xét trong $$10{.}000$$ người đi kiểm tra:
 - Có $$100$$ người thật sự mắc bệnh → khoảng $$99$$ người ra dương tính thật.
 - Có $$9{.}900$$ người khỏe mạnh → $$5\% \times 9{.}900 = 495$$ người bị báo dương tính giả!
 - Vậy nếu bạn nhận kết quả dương tính, xác suất bạn thật sự mắc bệnh chỉ là:
@@ -220,7 +220,7 @@ $$
 P(H\mid E) = \frac{99}{99 + 495} = \frac{99}{594} \approx 16{,}7\%!
 $$
 
-Con số gây sốc này không phải nghịch lý mà là lời nhắc nhở quan trọng của tư duy Bayes: **luôn nhân bằng chứng mới với tỉ lệ nền (base rate)** trước khi kết luận. Bộ lọc thư rác, phát hiện gian lận ngân hàng và chẩn đoán y khoa đều dựa trên chính phép tính này.
+Con số gây sốc này không phải nghịch lý mà là lời nhắc nhở quan trọng của tư duy Bayes: **luôn nhân bằng chứng mới với tỷ lệ nền (base rate)** trước khi kết luận. Bộ lọc thư rác, phát hiện gian lận ngân hàng và chẩn đoán y khoa đều dựa trên chính phép tính này.
 
 ---
 
@@ -242,7 +242,7 @@ $$
 P\bigl(\lvert \bar{X}_n - \mu \rvert \ge \varepsilon\bigr) \le 2\exp(-2n\varepsilon^2).
 $$
 
-**Ví dụ số cụ thể.** Bạn muốn thăm dò một tỉ lệ $$p \in [0,1]$$ sao cho sai số không vượt quá $$\varepsilon = 0{,}03$$ (3%) với độ tin cậy ít nhất $$95\%$$ (xác suất sai $$\le 0{,}05$$). Thay vào vế phải: $$2e^{-2n(0{,}03)^2} \le 0{,}05 \implies n \ge \frac{\ln(40)}{2 \times 0{,}0009} \approx 2{.}050$$ mẫu — **điều tuyệt vời là con số 2.050 này hoàn toàn không phụ thuộc vào việc tổng dân số là 100 nghìn hay 100 triệu người!**
+**Ví dụ số cụ thể.** Bạn muốn thăm dò một tỷ lệ $$p \in [0,1]$$ sao cho sai số không vượt quá $$\varepsilon = 0{,}03$$ (3%) với độ tin cậy ít nhất $$95\%$$ (xác suất sai $$\le 0{,}05$$). Thay vào vế phải: $$2e^{-2n(0{,}03)^2} \le 0{,}05 \implies n \ge \frac{\ln(40)}{2 \times 0{,}0009} \approx 2{.}050$$ mẫu — **điều tuyệt vời là con số 2.050 này hoàn toàn không phụ thuộc vào việc tổng dân số là 100 nghìn hay 100 triệu người!**
 
 Một nhà khoa học dữ liệu chín chắn không dừng ở mẹo vặt "$$n=30$$ là đủ". Họ nêu rõ giả thiết, dùng bất đẳng thức tập trung, bootstrap hoặc sai số chuẩn vững, và luôn nhớ rằng "thêm dữ liệu" không tự xóa được sai lệch chọn mẫu hay dịch chuyển phân phối.
 
@@ -252,7 +252,7 @@ Một nhà khoa học dữ liệu chín chắn không dừng ở mẹo vặt "$$
 
 Xem [3B1B Bayes](https://www.youtube.com/watch?v=HZGCoVF3YvM) và [Veritasium — The Bayesian trap](https://www.youtube.com/watch?v=R13BD8qKeTg) trước phần suy diễn.
 
-- **Thói quen Bayes:** luôn ghi ra tỉ lệ nền (base rate); tỉ số odds hậu nghiệm = tỉ số odds tiên nghiệm × tỉ số hợp lý.
+- **Thói quen Bayes:** luôn ghi ra tỷ lệ nền (base rate); tỉ số odds hậu nghiệm = tỉ số odds tiên nghiệm × tỉ số hợp lý.
 - **LLN và CLT:** LLN nói trung bình mẫu ổn định dần; CLT nói *dao động* của nó (sau khi chuẩn hóa) có dạng phân phối chuẩn.
 - **Rủi ro trong học máy** là một kỳ vọng; sai số trên tập huấn luyện chỉ là một giá trị mẫu của kỳ vọng đó.
 
@@ -330,6 +330,6 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 
 ## Video tham khảo
 
-- **Xem trước**: [Bayes theorem, the geometry of changing beliefs](https://www.youtube.com/watch?v=HZGCoVF3YvM) (3Blue1Brown, tiếng Anh). Giải thích công thức Bayes bằng hình học, với ví dụ về tỉ lệ nền. Nên xem trước khi đọc §5 và §7.
-- [The Bayesian Trap](https://www.youtube.com/watch?v=R13BD8qKeTg) (Veritasium, tiếng Anh). Ví dụ xét nghiệm bệnh cho thấy trực giác dễ sai khi bỏ qua tỉ lệ nền, và cách suy nghĩ theo Bayes. Hợp với §7.
+- **Xem trước**: [Bayes theorem, the geometry of changing beliefs](https://www.youtube.com/watch?v=HZGCoVF3YvM) (3Blue1Brown, tiếng Anh). Giải thích công thức Bayes bằng hình học, với ví dụ về tỷ lệ nền. Nên xem trước khi đọc §5 và §7.
+- [The Bayesian Trap](https://www.youtube.com/watch?v=R13BD8qKeTg) (Veritasium, tiếng Anh). Ví dụ xét nghiệm bệnh cho thấy trực giác dễ sai khi bỏ qua tỷ lệ nền, và cách suy nghĩ theo Bayes. Hợp với §7.
 - [Binomial distributions &#124; Probabilities of probabilities, part 1](https://www.youtube.com/watch?v=8idr1WZ1A7Q) (3Blue1Brown, tiếng Anh). Dùng phân phối nhị thức để so sánh các đánh giá có số lượt khác nhau. Góc nhìn bổ sung cho §1 và §5.

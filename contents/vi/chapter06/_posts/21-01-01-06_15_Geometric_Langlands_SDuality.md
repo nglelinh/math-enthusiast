@@ -70,7 +70,7 @@ Cố định một đường cong xạ ảnh trơn $$C$$ và một nhóm khử �
 
 > Phạm trù các bó (thích hợp) trên stack moduli $$\mathrm{Bun}_G(C)$$ đối ngẫu với một phạm trù dựng từ các $$G^\vee$$-hệ địa phương (hoặc dữ liệu phổ liên quan) trên $$C$$.
 
-Dạng cổ điển nhấn mạnh **bó riêng Hecke** (Hecke eigensheaf): bó là vectơ riêng của các toán tử Hecke, với "giá trị riêng" là một hệ địa phương của $$G^\vee$$. Hãy liên hệ với điều bạn đã biết ở đại số tuyến tính và giải tích: với một nhóm abel $$G = \mathbb{C}^\times$$, Langlands hình học thực chất rút về **biến đổi Fourier–Mukai** trên đa tạp Jacobian của đường cong $$C$$ (biến hàm/bó trên một xuyến thành hàm/bó trên xuyến đối ngẫu!). Cái khó vĩ đại của Langlands hình học nằm ở chỗ khi $$G$$ không giao hoán (như $$\mathrm{GL}_n$$ với $$n\ge 2$$), không gian $$\mathrm{Bun}_G(C)$$ không còn là nhóm nữa mà là một không gian moduli phức tạp hơn nhiều. Cách phát biểu hiện đại dùng hình học đại số dẫn xuất và các tương đương phạm trù tinh tế hơn; phát biểu chính xác thay đổi theo từng tài liệu.
+Dạng cổ điển nhấn mạnh **bó riêng Hecke** (Hecke eigensheaf): bó là vector riêng của các toán tử Hecke, với "giá trị riêng" là một hệ địa phương của $$G^\vee$$. Hãy liên hệ với điều bạn đã biết ở đại số tuyến tính và giải tích: với một nhóm abel $$G = \mathbb{C}^\times$$, Langlands hình học thực chất rút về **biến đổi Fourier–Mukai** trên đa tạp Jacobian của đường cong $$C$$ (biến hàm/bó trên một xuyến thành hàm/bó trên xuyến đối ngẫu!). Cái khó vĩ đại của Langlands hình học nằm ở chỗ khi $$G$$ không giao hoán (như $$\mathrm{GL}_n$$ với $$n\ge 2$$), không gian $$\mathrm{Bun}_G(C)$$ không còn là nhóm nữa mà là một không gian moduli phức tạp hơn nhiều. Cách phát biểu hiện đại dùng hình học đại số dẫn xuất và các tương đương phạm trù tinh tế hơn; phát biểu chính xác thay đổi theo từng tài liệu.
 
 **Gợi ý học.** Hãy nhớ **hình dạng** của phát biểu: hình học tự đẳng cấu của $$G$$ đối ngẫu với hình học phổ của $$G^\vee$$. Không cần định nghĩa đầy đủ stack.
 
@@ -134,7 +134,7 @@ Thuật ngữ "đối ngẫu S biến tương tác mạnh thành yếu và hoán
 
    Từ một bài toán phi nhiễu loạn bất khả thi, ta bước sang một lý thuyết tương tác siêu yếu tính gọn trong vài số hạng đầu tiên!
 
-2. **Kiểm tra sự hoán đổi điện tích $$n_e$$ ↔ từ tích $$n_m$$:** Trong phổ BPS của lý thuyết, khối lượng của một hạt mang cặp điện tích–từ tích $$(n_e, n_m) \in \mathbb{Z}^2$$ tỉ lệ với $$\lvert n_e + n_m \tau \rvert$$. Khi thay $$\tau \mapsto -1/\tau$$, ta nhân gọn biểu thức bằng tay:
+2. **Kiểm tra sự hoán đổi điện tích $$n_e$$ ↔ từ tích $$n_m$$:** Trong phổ BPS của lý thuyết, khối lượng của một hạt mang cặp điện tích–từ tích $$(n_e, n_m) \in \mathbb{Z}^2$$ tỷ lệ với $$\lvert n_e + n_m \tau \rvert$$. Khi thay $$\tau \mapsto -1/\tau$$, ta nhân gọn biểu thức bằng tay:
 
    $$
    \Bigl\lvert n_e + n_m\Bigl(-\frac{1}{\tau}\Bigr)\Bigr\rvert

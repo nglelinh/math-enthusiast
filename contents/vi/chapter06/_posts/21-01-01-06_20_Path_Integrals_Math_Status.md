@@ -48,7 +48,7 @@ Sau bài học, bạn có thể:
 
 ## 1. Từ nhận xét của Dirac đến Feynman
 
-Paul Dirac (thập niên 1930) nhận thấy biên độ chuyển trạng thái trong khoảng thời gian vô cùng ngắn $$\varepsilon$$ tỉ lệ với $$\exp\!\big(\tfrac{i}{\hbar}\varepsilon L(q, \dot{q})\big)$$, trong đó $$L$$ là hàm Lagrange cổ điển. Richard Feynman (1948) biến nhận xét ngắn ngủi đó thành một cách trình bày hoàn chỉnh của cơ học lượng tử: chia khoảng thời gian $$[t_i, t_f]$$ thành $$N$$ đoạn nhỏ $$\varepsilon = (t_f - t_i)/N$$, chèn phép lấy tích phân theo mọi vị trí trung gian $$q_1, q_2, \dots, q_{N-1}$$ (nối thành một đường gấp khúc), rồi cho $$N \to \infty$$. Khi cả hai phía đều được định nghĩa tốt, cách nhìn này dẫn lại đúng phương trình Schrödinger.
+Paul Dirac (thập niên 1930) nhận thấy biên độ chuyển trạng thái trong khoảng thời gian vô cùng ngắn $$\varepsilon$$ tỷ lệ với $$\exp\!\big(\tfrac{i}{\hbar}\varepsilon L(q, \dot{q})\big)$$, trong đó $$L$$ là hàm Lagrange cổ điển. Richard Feynman (1948) biến nhận xét ngắn ngủi đó thành một cách trình bày hoàn chỉnh của cơ học lượng tử: chia khoảng thời gian $$[t_i, t_f]$$ thành $$N$$ đoạn nhỏ $$\varepsilon = (t_f - t_i)/N$$, chèn phép lấy tích phân theo mọi vị trí trung gian $$q_1, q_2, \dots, q_{N-1}$$ (nối thành một đường gấp khúc), rồi cho $$N \to \infty$$. Khi cả hai phía đều được định nghĩa tốt, cách nhìn này dẫn lại đúng phương trình Schrödinger.
 
 ### Giải thích: cắt lát thời gian và lấy tổng mọi đường đi bằng tay
 
@@ -81,7 +81,7 @@ $$
 I(\hbar)=\int_{\mathbb{R}^n} e^{iS(x)/\hbar}\,a(x)\,dx.
 $$
 
-Hãy tưởng tượng $$n=1$$ và $$S(x) = x^2$$. Khi $$\hbar$$ rất nhỏ, ở xa gốc $$x=0$$ thì $$S(x)/\hbar$$ tăng cực nhanh, nên $$\cos(x^2/\hbar)$$ và $$\sin(x^2/\hbar)$$ dao động dương–âm liên tục trong khoảng cực hẹp và **triệt tiêu lẫn nhau**. Chỉ ở ngay quanh điểm tới hạn $$S'(x_0) = 0$$ (tức $$x_0 = 0$$), pha mới biến đổi chậm lại đủ để các đóng góp cộng dồn lên nhau, cho giá trị xấp xỉ tỉ lệ với $$\sqrt{\hbar}\,e^{iS(x_0)/\hbar}$$.
+Hãy tưởng tượng $$n=1$$ và $$S(x) = x^2$$. Khi $$\hbar$$ rất nhỏ, ở xa gốc $$x=0$$ thì $$S(x)/\hbar$$ tăng cực nhanh, nên $$\cos(x^2/\hbar)$$ và $$\sin(x^2/\hbar)$$ dao động dương–âm liên tục trong khoảng cực hẹp và **triệt tiêu lẫn nhau**. Chỉ ở ngay quanh điểm tới hạn $$S'(x_0) = 0$$ (tức $$x_0 = 0$$), pha mới biến đổi chậm lại đủ để các đóng góp cộng dồn lên nhau, cho giá trị xấp xỉ tỷ lệ với $$\sqrt{\hbar}\,e^{iS(x_0)/\hbar}$$.
 
 Trong tích phân đường, điều tương tự xảy ra khi thay biến $$x$$ bằng cả một đường đi $$q(\cdot)$$: điểm tới hạn $$\delta S[q] = 0$$ chính là phương trình Euler–Lagrange của cơ học cổ điển! Khi $$\hbar \to 0$$, mọi đường đi ngoằn ngoèo đều tự triệt tiêu vì lệch pha, chỉ để lại một dải hẹp quanh quỹ đạo cổ điển.
 
@@ -121,7 +121,7 @@ Với **thời gian thực**, khó khăn còn nặng hơn một bậc: hàm dư�
 
 ## 5. Instanton, hiệu ứng đường hầm, tô pô
 
-Trong không–thời gian Euclid, ngoài đường đi cực tiểu tầm thường (đứng yên ở đáy thế năng), tác dụng $$S_E$$ còn có thể có các điểm yên ngựa không tầm thường — kể cả **instanton** — đóng góp những hiệu ứng nhỏ cỡ $$e^{-S_E/\hbar}$$. Ví dụ trực quan nhất là hạt lượng tử trong giếng thế đôi hình chữ W: cổ điển thì hạt ở đáy trái không thể tự vượt qua đỉnh đồi sang đáy phải; nhưng trong thời gian ảo, đỉnh đồi bị lật ngược thành thung lũng nên tồn tại một đường đi cổ điển (instanton) nối đáy trái sang đáy phải với tác dụng hữu hạn $$S_0$$, cho ra xác suất xuyên hầm tỉ lệ với $$e^{-S_0/\hbar}$$.
+Trong không–thời gian Euclid, ngoài đường đi cực tiểu tầm thường (đứng yên ở đáy thế năng), tác dụng $$S_E$$ còn có thể có các điểm yên ngựa không tầm thường — kể cả **instanton** — đóng góp những hiệu ứng nhỏ cỡ $$e^{-S_E/\hbar}$$. Ví dụ trực quan nhất là hạt lượng tử trong giếng thế đôi hình chữ W: cổ điển thì hạt ở đáy trái không thể tự vượt qua đỉnh đồi sang đáy phải; nhưng trong thời gian ảo, đỉnh đồi bị lật ngược thành thung lũng nên tồn tại một đường đi cổ điển (instanton) nối đáy trái sang đáy phải với tác dụng hữu hạn $$S_0$$, cho ra xác suất xuyên hầm tỷ lệ với $$e^{-S_0/\hbar}$$.
 
 Các hiệu ứng dạng $$e^{-c/\hbar}$$ có mọi đạo hàm theo $$\hbar$$ tại $$0$$ đều bằng $$0$$, nên **không bao giờ thấy được ở bất kỳ bậc hữu hạn nào của lý thuyết nhiễu loạn** ([instanton và dị thường]({{ site.baseurl }}/contents/vi/chapter06/06_21_Instantons_Anomalies/), [lý thuyết gauge như hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/)). Ở đây, tích phân đường là **ngôn ngữ để ghi chép** khai triển quanh các điểm yên ngựa; còn chính các điểm yên ngựa thì được cung cấp bởi giải tích hình học của các nghiệm cổ điển.
 

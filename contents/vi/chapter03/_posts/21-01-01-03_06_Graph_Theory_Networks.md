@@ -26,7 +26,7 @@ Sau bài học, bạn có thể:
 - Mô hình hóa một hệ thống thực tế bằng đồ thị $$G=(V,E)$$ (có hướng hoặc vô hướng, có trọng số hoặc không) và nói rõ đỉnh, cạnh là gì.
 - Giải thích tính liên thông, đường đi ngắn nhất, và vì sao các thuật toán BFS, Dijkstra quan trọng trong định tuyến và logistics.
 - Phát biểu ý tưởng của định lý luồng cực đại – lát cắt cực tiểu và nêu một ứng dụng.
-- Mô tả **PageRank** như một bước ngẫu nhiên, hay một bài toán vectơ riêng, trên đồ thị web.
+- Mô tả **PageRank** như một bước ngẫu nhiên, hay một bài toán vector riêng, trên đồ thị web.
 - Giải thích bằng trực giác đồ thị giãn nở mang lại gì (liên thông tốt với ít cạnh).
 - Tránh hai nhầm lẫn: "đồ thị chỉ dùng cho mạng xã hội" và "PageRank chỉ đếm số liên kết trỏ đến".
 
@@ -38,12 +38,12 @@ Sau bài học, bạn có thể:
 
 ## Kiến thức cần nhớ: Lý thuyết đồ thị là gì và nghiên cứu những gì?
 
-Khác với hình học cổ điển vốn quan tâm đến độ dài, góc nhọn và tọa độ trong không gian liên tục, **lý thuyết đồ thị (graph theory)** nghiên cứu **tính kết nối thuần túy** giữa các đối tượng rời rạc. Một sơ đồ tàu điện ngầm đẹp không cần vẽ đúng tỉ lệ địa lý; điều hành khách cần biết chỉ là *ga nào nối với ga nào* và *đổi tuyến ở đâu*.
+Khác với hình học cổ điển vốn quan tâm đến độ dài, góc nhọn và tọa độ trong không gian liên tục, **lý thuyết đồ thị (graph theory)** nghiên cứu **tính kết nối thuần túy** giữa các đối tượng rời rạc. Một sơ đồ tàu điện ngầm đẹp không cần vẽ đúng tỷ lệ địa lý; điều hành khách cần biết chỉ là *ga nào nối với ga nào* và *đổi tuyến ở đâu*.
 
 Ở bậc đại học và trong công nghệ, lý thuyết đồ thị phát triển theo bốn hướng lớn bổ trợ nhau:
 
 1. **Đồ thị thuật toán & Tối ưu tổ hợp:** tìm đường đi ngắn nhất (Dijkstra, A\*), cây khung rẻ nhất (MST), luồng vận chuyển cực đại (Max-Flow), ghép cặp tối ưu.
-2. **Lý thuyết đồ thị phổ (Spectral Graph Theory):** viết đồ thị thành ma trận (ma trận kề $$A$$, ma trận Laplace $$L$$) rồi dùng giá trị riêng và vectơ riêng để xếp hạng nút (PageRank), chia cụm cộng đồng và thiết kế mạng bền vững (expander).
+2. **Lý thuyết đồ thị phổ (Spectral Graph Theory):** viết đồ thị thành ma trận (ma trận kề $$A$$, ma trận Laplace $$L$$) rồi dùng giá trị riêng và vector riêng để xếp hạng nút (PageRank), chia cụm cộng đồng và thiết kế mạng bền vững (expander).
 3. **Đồ thị ngẫu nhiên & Khoa học mạng:** dùng xác suất để giải thích vì sao mạng xã hội hay Internet có quy luật "sáu bước phân cách" (thế giới nhỏ) và xuất hiện những nút siêu kết nối (hub).
 4. **Học sâu trên đồ thị (GNN):** truyền thông điệp giữa các nút lân cận để dự đoán tính chất của phân tử thuốc, phát hiện gian lận tài chính hay gợi ý bạn bè.
 
@@ -125,13 +125,13 @@ Trước khi Google ra đời năm 1998, các công cụ tìm kiếm xếp hạn
 
 Họ mô hình hóa một "người lướt web ngẫu nhiên": với xác suất $$\alpha$$ (thường chọn $$\alpha = 0{,}85$$), người đó bấm ngẫu nhiên vào một liên kết trên trang hiện tại; với xác suất $$1-\alpha = 0{,}15$$, người đó chán và nhảy thẳng (teleport) sang một trang bất kỳ trên web (nhờ bước nhảy 15% này, người lướt web không bao giờ bị mắc kẹt ở trang cụt không có link ra ngoài).
 
-Tỉ lệ thời gian dài hạn người đó có mặt tại mỗi trang chính là phân phối dừng $$\pi$$ của chuỗi Markov — tức là nghiệm của phương trình vectơ riêng:
+Tỷ lệ thời gian dài hạn người đó có mặt tại mỗi trang chính là phân phối dừng $$\pi$$ của chuỗi Markov — tức là nghiệm của phương trình vector riêng:
 
 $$
 \pi=\alpha P^\top\pi+(1-\alpha)v,
 $$
 
-trong đó $$P$$ là ma trận chuyển xác suất và $$v$$ là vectơ teleport.
+trong đó $$P$$ là ma trận chuyển xác suất và $$v$$ là vector teleport.
 
 ### Ví dụ làm từng bước: Tự tay tính PageRank cho mạng web 3 trang
 
@@ -158,19 +158,19 @@ P^\top \pi^{(1)} = \begin{pmatrix} 0{,}475 \\ 0{,}167 \\ 0{,}358 \end{pmatrix}
 \pi^{(2)} = 0{,}85\begin{pmatrix} 0{,}475 \\ 0{,}167 \\ 0{,}358 \end{pmatrix} + \begin{pmatrix} 0{,}050 \\ 0{,}050 \\ 0{,}050 \end{pmatrix}
 \approx \begin{pmatrix} 0{,}454 \\ 0{,}192 \\ 0{,}354 \end{pmatrix}.
 $$
-Lặp tiếp vài chục vòng, vectơ hội tụ về điểm cố định $$\pi^* \approx (0{,}388,\ 0{,}215,\ 0{,}397)^\top$$. Chú ý điều thú vị: dù trang $$A$$ chỉ có **1** liên kết trỏ tới (ít hơn trang $$C$$ có 2 liên kết), $$A$$ vẫn có thứ hạng gần sát $$C$$ ($$0{,}388$$ so với $$0{,}397$$) và vượt xa $$B$$ ($$0{,}215$$) — bởi liên kết duy nhất trỏ tới $$A$$ lại đến từ chính trang quyền lực nhất $$C$$!
+Lặp tiếp vài chục vòng, vector hội tụ về điểm cố định $$\pi^* \approx (0{,}388,\ 0{,}215,\ 0{,}397)^\top$$. Chú ý điều thú vị: dù trang $$A$$ chỉ có **1** liên kết trỏ tới (ít hơn trang $$C$$ có 2 liên kết), $$A$$ vẫn có thứ hạng gần sát $$C$$ ($$0{,}388$$ so với $$0{,}397$$) và vượt xa $$B$$ ($$0{,}215$$) — bởi liên kết duy nhất trỏ tới $$A$$ lại đến từ chính trang quyền lực nhất $$C$$!
 
 ### Giải thích: Vì sao đại số tuyến tính trên ma trận kề lại giải được bài toán mạng tỷ nút?
 
 1. **Đóng gói toàn bộ cấu trúc liên kết vào một ma trận thưa:** đồ thị web 10 tỷ trang có ma trận $$P$$ cỡ $$10^{10}\times 10^{10}$$, nhưng mỗi trang trung bình chỉ có vài chục liên kết → ma trận gần như toàn số 0.
-2. **Biến câu hỏi "trang nào quan trọng?" thành bài toán trạng thái cân bằng:** thay vì định nghĩa vòng tròn ("quan trọng là được trang quan trọng trỏ tới"), ta viết thành phương trình vectơ riêng $$\pi = \alpha P^\top\pi + (1-\alpha)v$$.
+2. **Biến câu hỏi "trang nào quan trọng?" thành bài toán trạng thái cân bằng:** thay vì định nghĩa vòng tròn ("quan trọng là được trang quan trọng trỏ tới"), ta viết thành phương trình vector riêng $$\pi = \alpha P^\top\pi + (1-\alpha)v$$.
 3. **Dùng bước nhảy teleport để bảo đảm hội tụ duy nhất:** nhờ thừa số $$(1-\alpha)v > 0$$, định lý Perron–Frobenius khẳng định tồn tại **duy nhất** phân phối dừng $$\pi^*$$ bất kể xuất phát từ đâu.
-4. **Giải bằng phép lặp lũy thừa siêu rẻ:** ta không bao giờ đảo ma trận; chỉ cần lặp phép nhân ma trận thưa với vectơ (chi phí tỉ lệ với số cạnh $$\lvert E\rvert$$) vài chục lần là đạt độ chính xác công nghiệp.
+4. **Giải bằng phép lặp lũy thừa siêu rẻ:** ta không bao giờ đảo ma trận; chỉ cần lặp phép nhân ma trận thưa với vector (chi phí tỷ lệ với số cạnh $$\lvert E\rvert$$) vài chục lần là đạt độ chính xác công nghiệp.
 
-**Kiểm tra nhanh.** PageRank không đếm số liên kết thô; nó tìm **phân phối dừng của bước ngẫu nhiên** — một vectơ riêng toàn cục phản ánh chất lượng liên kết lan truyền khắp mạng.
+**Kiểm tra nhanh.** PageRank không đếm số liên kết thô; nó tìm **phân phối dừng của bước ngẫu nhiên** — một vector riêng toàn cục phản ánh chất lượng liên kết lan truyền khắp mạng.
 
 <div class="textbook-statement" markdown="1">
-**Ý chính.** *Mức độ quan trọng toàn cục nảy sinh tự nhiên từ cấu trúc liên kết cục bộ, thông qua vectơ riêng trội của một ma trận thưa khổng lồ, chứ không cần con người chấm điểm bằng tay.*
+**Ý chính.** *Mức độ quan trọng toàn cục nảy sinh tự nhiên từ cấu trúc liên kết cục bộ, thông qua vector riêng trội của một ma trận thưa khổng lồ, chứ không cần con người chấm điểm bằng tay.*
 </div>
 
 Các biến thể như **PageRank cá nhân hóa** (teleport ưu tiên về tập nút bạn thích) ngày nay vẫn được dùng rộng rãi trong gợi ý bạn bè và sản phẩm.
@@ -193,7 +193,7 @@ $$
 x^\top Lx=\sum_{ij\in E}(x_i-x_j)^2.
 $$
 
-Công thức này đo **độ gồ ghề** của tín hiệu $$x$$ trên đồ thị: nếu hai đỉnh nối nhau có giá trị gần nhau thì $$x^\top Lx$$ nhỏ. Giá trị riêng nhỏ thứ hai $$\lambda_2$$ (gọi là **độ liên thông đại số** hay giá trị Fiedler) bằng 0 khi và chỉ khi đồ thị bị đứt thành ít nhất 2 mảnh rời nhau; còn dấu âm/dương của vectơ riêng ứng với $$\lambda_2$$ tự động gợi ý đường cắt tối ưu chia mạng lưới thành hai cộng đồng ít liên kết nhất! Đây là nền tảng của **phân cụm phổ (spectral clustering)** và biến đổi Fourier trên đồ thị.
+Công thức này đo **độ gồ ghề** của tín hiệu $$x$$ trên đồ thị: nếu hai đỉnh nối nhau có giá trị gần nhau thì $$x^\top Lx$$ nhỏ. Giá trị riêng nhỏ thứ hai $$\lambda_2$$ (gọi là **độ liên thông đại số** hay giá trị Fiedler) bằng 0 khi và chỉ khi đồ thị bị đứt thành ít nhất 2 mảnh rời nhau; còn dấu âm/dương của vector riêng ứng với $$\lambda_2$$ tự động gợi ý đường cắt tối ưu chia mạng lưới thành hai cộng đồng ít liên kết nhất! Đây là nền tảng của **phân cụm phổ (spectral clustering)** và biến đổi Fourier trên đồ thị.
 
 ---
 
@@ -243,7 +243,7 @@ Lý thuyết đồ thị vừa trao cho ta những thuật toán chạy trên h�
 ### Tóm tắt toán học về mạng (từ phần tìm hiểu video)
 
 - **Luồng cực đại – lát cắt cực tiểu:** dung lượng của mạng vừa là câu hỏi về luồng, vừa là câu hỏi về lát cắt.
-- **PageRank:** vectơ riêng trội, hay phân phối dừng của bước ngẫu nhiên có hệ số tắt dần; đại số tuyến tính trên đồ thị web.
+- **PageRank:** vector riêng trội, hay phân phối dừng của bước ngẫu nhiên có hệ số tắt dần; đại số tuyến tính trên đồ thị web.
 - **Đồ thị giãn nở:** thưa nhưng kết nối rất tốt; khoảng cách phổ là thước đo định lượng cốt lõi.
 - Nên bắt đầu với các khóa toán rời rạc và thuật toán trên MIT OCW, rồi đến phần phổ trong bài này.
 
@@ -252,7 +252,7 @@ Lý thuyết đồ thị vừa trao cho ta những thuật toán chạy trên h�
 | Khẳng định | Sửa lại |
 |------------|-----|
 | "Đồ thị chỉ dùng cho mạng xã hội." | Đồ thị mô tả mọi quan hệ theo cặp: logistics, chip, phân tử, mã nguồn. |
-| "PageRank là đếm số liên kết trỏ đến." | PageRank là trạng thái cân bằng của bước ngẫu nhiên, một vectơ riêng toàn cục. |
+| "PageRank là đếm số liên kết trỏ đến." | PageRank là trạng thái cân bằng của bước ngẫu nhiên, một vector riêng toàn cục. |
 | "Đường ngắn nhất là đường qua ít nút nhất." | Chỉ đúng khi không có trọng số; trọng số biểu diễn thời gian hay chi phí. |
 | "Luồng cực đại chỉ dùng cho đường ống." | Ghép cặp, phân vùng ảnh, độ tin cậy mạng đều quy về luồng và lát cắt. |
 | "Bài toán trên đồ thị đều dễ." | Nhiều bài là NP-khó; cấu trúc đồ thị đóng vai trò quan trọng. |
@@ -324,5 +324,5 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 ## Video tham khảo
 
 - **Xem trước**: [The Seven Bridges of Königsberg - Numberphile](https://www.youtube.com/watch?v=W18FDEA1jRQ) (Numberphile, tiếng Anh). Bài toán bảy cây cầu Königsberg, khởi đầu lịch sử của lý thuyết đồ thị. Nên xem trước khi đọc §1.
-- [Eigenvectors and eigenvalues &#124; Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) (3Blue1Brown, tiếng Anh). Giải thích trực quan vectơ riêng và giá trị riêng, cần cho §5 và §6.
+- [Eigenvectors and eigenvalues &#124; Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) (3Blue1Brown, tiếng Anh). Giải thích trực quan vector riêng và giá trị riêng, cần cho §5 và §6.
 - [PageRank: A Trillion Dollar Algorithm](https://www.youtube.com/watch?v=JGQe4kiPnrU) (Reducible, tiếng Anh). Trình bày PageRank qua bước ngẫu nhiên và chuỗi Markov. Xem sau khi đọc §5.

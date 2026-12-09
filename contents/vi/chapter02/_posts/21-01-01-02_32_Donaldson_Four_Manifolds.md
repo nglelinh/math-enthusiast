@@ -34,7 +34,7 @@ Sau bài học, bạn có thể:
 - Mô tả vai trò của không gian moduli **instanton** ($$F_A^+ = 0$$) cùng nền tảng giải tích của **Uhlenbeck** (sủi bọt tạo biên).
 - Tách bạch **Seiberg–Witten (1994)** khỏi Huy chương Fields 1986 và tránh tuyên bố rằng Donaldson đã phân loại mọi đa tạp 4 chiều.
 
-**Kiến thức nền.** Đa tạp trơn, đồng điều và tích cup ở mức giáo trình tôpô đại số nhập môn; khái niệm phân thớ vectơ và liên thông. Không cần học trước lý thuyết gauge: có thể hiểu liên thông là một cách lấy đạo hàm các nhát cắt, và độ cong đo mức độ các đạo hàm riêng hỗn hợp không giao hoán.
+**Kiến thức nền.** Đa tạp trơn, đồng điều và tích cup ở mức giáo trình tôpô đại số nhập môn; khái niệm phân thớ vector và liên thông. Không cần học trước lý thuyết gauge: có thể hiểu liên thông là một cách lấy đạo hàm các nhát cắt, và độ cong đo mức độ các đạo hàm riêng hỗn hợp không giao hoán.
 
 **Liên kết với các bài khác.** Bài này cho thấy phương trình đạo hàm riêng có nguồn gốc vật lý trở thành công cụ tôpô, và sự khác nhau giữa phạm trù tôpô với phạm trù trơn. Đọc cùng [Uhlenbeck]({{ site.baseurl }}/contents/vi/chapter08/08_04_Uhlenbeck_Gauge/), [Perelman]({{ site.baseurl }}/contents/vi/chapter02/02_03_Perelman_Poincare/) (cách tiếp cận giải tích – hình học cho đa tạp ba chiều về sau), và [vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).
 
