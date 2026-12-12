@@ -2,7 +2,7 @@
 layout: post
 title: contents
 chapter: home
-order: 1
+order: 2
 ---
 
 Math Enthusiast is organized around **questions, discoveries, and mathematical ideas** rather than a conventional sequence of technical chapters. Use this outline as a map of the collection.

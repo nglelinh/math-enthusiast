@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 366">
+<defs>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#1d4ed8"/></marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#059669"/></marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#7c3aed"/></marker>
+  <linearGradient id="spine-bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#eff6ff"/>
+    <stop offset="100%" stop-color="#dbeafe"/>
+  </linearGradient>
+</defs>
+<rect x="1.5" y="1.5" width="877" height="363" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="26" y="25" fill="#0f172a" font-size="13.2" font-weight="700" font-family="system-ui, -apple-system, sans-serif">Đài Quan sát Toàn cảnh Toán học Hiện đại &amp; Các Cây cầu Liên ngành</text>
+<rect x="522" y="13.5" width="11" height="11" rx="2.5" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.4"/>
+<text x="537" y="23" fill="#334155" font-size="10.4" font-weight="600" font-family="system-ui, -apple-system, sans-serif">Chặng trong khóa</text>
+<rect x="637" y="13.5" width="11" height="11" rx="2.5" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+<text x="652" y="23" fill="#334155" font-size="10.4" font-weight="600" font-family="system-ui, -apple-system, sans-serif">Khóa học liên thông</text>
+<rect x="762" y="13.5" width="11" height="11" rx="2.5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4" stroke-dasharray="2.5,2"/>
+<text x="777" y="23" fill="#334155" font-size="10.4" font-weight="600" font-family="system-ui, -apple-system, sans-serif">Ngành Toán khác</text>
+<rect x="26" y="42" width="195" height="66" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4,2.5"/>
+<text x="123.5" y="62" fill="#5b21b6" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Số học ↔ Giải tích Phức</text>
+<text x="123.5" y="80" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Không điểm hàm ζ(s)</text>
+<text x="123.5" y="94" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">đếm số nguyên tố</text>
+<line x1="123.5" y1="113.0" x2="123.5" y2="135.0" stroke="#7c3aed" stroke-width="1.6" marker-start="url(#arr-purple)" marker-end="url(#arr-purple)"/>
+<rect x="26" y="140" width="195" height="82" rx="9" fill="url(#spine-bg)" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="123.5" y="159" fill="#1d4ed8" font-size="10.0" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Trục I · Ch. 01 &amp; 05</text>
+<text x="123.5" y="178" fill="#0f172a" font-size="11.8" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Bài toán Lớn &amp; Chứng minh</text>
+<text x="123.5" y="195" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Riemann, P vs NP,</text>
+<text x="123.5" y="209" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Fermat, Cantor, Gödel</text>
+<line x1="223.0" y1="181.0" x2="233.0" y2="181.0" stroke="#1d4ed8" stroke-width="2.0" marker-end="url(#arr-blue)"/>
+<line x1="123.5" y1="227.0" x2="123.5" y2="249.0" stroke="#059669" stroke-width="1.6" marker-start="url(#arr-green)" marker-end="url(#arr-green)"/>
+<rect x="26" y="254" width="195" height="66" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="123.5" y="274" fill="#065f46" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Giải tích &amp; Phương trình VP</text>
+<text x="123.5" y="292" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Bài toán Navier–Stokes</text>
+<text x="123.5" y="306" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">&amp; hệ động lực</text>
+<rect x="237" y="42" width="195" height="66" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4,2.5"/>
+<text x="334.5" y="62" fill="#5b21b6" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Chương trình Langlands</text>
+<text x="334.5" y="80" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Cầu nối Số học – Hình</text>
+<text x="334.5" y="94" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">học đại số – Biểu diễn</text>
+<line x1="334.5" y1="113.0" x2="334.5" y2="135.0" stroke="#7c3aed" stroke-width="1.6" marker-start="url(#arr-purple)" marker-end="url(#arr-purple)"/>
+<rect x="237" y="140" width="195" height="82" rx="9" fill="url(#spine-bg)" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="334.5" y="159" fill="#1d4ed8" font-size="10.0" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Trục II · Ch. 02, 08, 09</text>
+<text x="334.5" y="178" fill="#0f172a" font-size="11.8" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Fields · Abel · Turing</text>
+<text x="334.5" y="195" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Những đỉnh cao định</text>
+<text x="334.5" y="209" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">hình thế kỷ 20–21</text>
+<line x1="434.0" y1="181.0" x2="444.0" y2="181.0" stroke="#1d4ed8" stroke-width="2.0" marker-end="url(#arr-blue)"/>
+<line x1="334.5" y1="227.0" x2="334.5" y2="249.0" stroke="#059669" stroke-width="1.6" marker-start="url(#arr-green)" marker-end="url(#arr-green)"/>
+<rect x="237" y="254" width="195" height="66" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="334.5" y="274" fill="#065f46" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Tô-pô &amp; Hình học Vi phân</text>
+<text x="334.5" y="292" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Giả thuyết Poincaré</text>
+<text x="334.5" y="306" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">giải bằng dòng Ricci</text>
+<rect x="448" y="42" width="195" height="66" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4,2.5"/>
+<text x="545.5" y="62" fill="#5b21b6" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Logic ↔ Lý thuyết Tính toán</text>
+<text x="545.5" y="80" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Bất toàn Gödel,</text>
+<text x="545.5" y="94" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Turing &amp; độ phức tạp</text>
+<line x1="545.5" y1="113.0" x2="545.5" y2="135.0" stroke="#7c3aed" stroke-width="1.6" marker-start="url(#arr-purple)" marker-end="url(#arr-purple)"/>
+<rect x="448" y="140" width="195" height="82" rx="9" fill="url(#spine-bg)" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="545.5" y="159" fill="#1d4ed8" font-size="10.0" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Trục III · Ch. 03 &amp; 04</text>
+<text x="545.5" y="178" fill="#0f172a" font-size="11.8" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Vẻ đẹp &amp; Sức mạnh</text>
+<text x="545.5" y="195" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">6 trụ cột Tao, đối</text>
+<text x="545.5" y="209" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">xứng, vô hạn &amp; hỗn loạn</text>
+<line x1="645.0" y1="181.0" x2="655.0" y2="181.0" stroke="#1d4ed8" stroke-width="2.0" marker-end="url(#arr-blue)"/>
+<line x1="545.5" y1="227.0" x2="545.5" y2="249.0" stroke="#059669" stroke-width="1.6" marker-start="url(#arr-green)" marker-end="url(#arr-green)"/>
+<rect x="448" y="254" width="195" height="66" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="545.5" y="274" fill="#065f46" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Toán Rời rạc &amp; Đại số TT</text>
+<text x="545.5" y="292" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Đồ thị, mật mã, mạng</text>
+<text x="545.5" y="306" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">&amp; không gian chiều cao</text>
+<rect x="659" y="42" width="195" height="66" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4,2.5"/>
+<text x="756.5" y="62" fill="#5b21b6" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Vật lý Toán &amp; Lượng tử</text>
+<text x="756.5" y="80" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Đối xứng gauge, thông</text>
+<text x="756.5" y="94" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">tin lượng tử &amp; PDE</text>
+<line x1="756.5" y1="113.0" x2="756.5" y2="135.0" stroke="#7c3aed" stroke-width="1.6" marker-start="url(#arr-purple)" marker-end="url(#arr-purple)"/>
+<rect x="659" y="140" width="195" height="82" rx="9" fill="url(#spine-bg)" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="756.5" y="159" fill="#1d4ed8" font-size="10.0" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Trục IV · Ch. 06 &amp; 07</text>
+<text x="756.5" y="178" fill="#0f172a" font-size="11.8" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Toán học Tương lai</text>
+<text x="756.5" y="195" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">AI, lượng tử, vận</text>
+<text x="756.5" y="209" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">chuyển tối ưu &amp; khám phá</text>
+<line x1="756.5" y1="227.0" x2="756.5" y2="249.0" stroke="#059669" stroke-width="1.6" marker-start="url(#arr-green)" marker-end="url(#arr-green)"/>
+<rect x="659" y="254" width="195" height="66" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="756.5" y="274" fill="#065f46" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Xác suất, Bayes &amp; Tối ưu</text>
+<text x="756.5" y="292" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Ngẫu nhiên, nhân quả,</text>
+<text x="756.5" y="306" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">vận chuyển tối ưu &amp; AI</text>
+<line x1="26" y1="333" x2="854" y2="333" stroke="#e2e8f0" stroke-width="1"/>
+<text x="440.0" y="351" fill="#475569" font-size="10.6" font-weight="500" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Không đòi hỏi nền nặng từ đầu  •  Trục xuyên suốt: Bài toán lớn → Đột phá khái niệm → Giao lộ liên ngành bất ngờ</text>
+</svg>
