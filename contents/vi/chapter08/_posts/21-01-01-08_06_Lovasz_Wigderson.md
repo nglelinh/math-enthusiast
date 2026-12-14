@@ -47,7 +47,7 @@ Hóa ra "độ khó tính toán" không phải là điều xui xẻo—nó chín
 
 ## 1. Một giải thưởng về văn hóa cũng như về khoa học
 
-Trong nhiều thập niên, đồ thị, thuật toán và độ phức tạp từng bị xem là địa hạt riêng của khoa Khoa học máy tính, tách khỏi "toán thuần túy chính". Giải Abel 2021 chính thức khép lại ranh giới nhân tạo ấy: toán rời rạc và TCS chứa **những định lý cấu trúc sâu sắc** và tương tác bình đẳng với hình học, đại số, giải tích và xác suất ở trình độ cao nhất.
+Trong nhiều thập niên, đồ thị, thuật toán và độ phức tạp từng bị xem là địa hạt riêng của khoa Khoa học máy tính, tách khỏi "toán thuần túy chính thống". Giải Abel 2021 chính thức khép lại ranh giới nhân tạo ấy: toán rời rạc và TCS chứa **những định lý cấu trúc sâu sắc** và tương tác bình đẳng với hình học, đại số, giải tích và xác suất ở trình độ cao nhất.
 
 Hãy đọc kỹ vế thứ hai của lời tuyên dương: *"shaping them into central fields."* Đây là sự vinh danh dành cho những người **kiến tạo lĩnh vực**—qua hàng thập niên định lý nền tảng, những cuốn sách kinh điển, việc đào tạo thế hệ mới và dựng nên các cây cầu liên ngành. Cũng vì thế, đọc citation của Abel 2021 là một bài học về sự tỉnh táo: giải thưởng tôn vinh việc **định hình cả một ngành**, hoàn toàn khác với tin đồn rằng "bài toán P vs NP đã có lời giải".
 

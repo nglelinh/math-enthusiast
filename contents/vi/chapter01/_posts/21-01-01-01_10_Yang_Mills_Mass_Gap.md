@@ -37,7 +37,7 @@ Sau bài học, bạn có thể:
 
 ## Kiến thức cần nhớ: Lý thuyết trường chuẩn, Hình học vi phân và Lý thuyết trường lượng tử là gì?
 
-Cụm từ *Yang–Mills* nghe rất "vật lý cao siêu", nhưng chính toán học của nó lại nối thẳng với **đại số tuyến tính (ma trận và trị riêng)** cùng **giải tích** bạn đã học ở đại học qua ba phần chính:
+Cụm từ *Yang–Mills* nghe rất "vật lý cao siêu", nhưng phần toán học chính của nó lại nối thẳng với **đại số tuyến tính (ma trận và trị riêng)** cùng **giải tích** bạn đã học ở đại học qua ba phần chính:
 
 ### 1. Nhóm Lie & Đối xứng chuẩn địa phương (Gauge Symmetry)
 Hãy tưởng tượng bạn đang đo độ cao các ngọn núi; dù bạn chọn mực nước biển hay mặt đất làm mốc $$0$$ thì chênh lệch độ cao vẫn không đổi. Trong vật lý lượng tử, các hạt mang những "tọa độ nội tại" có thể xoay bằng các ma trận thuộc một **nhóm đối xứng liên tục** (gọi là **nhóm Lie**, như nhóm xoay vòng tròn $$U(1)$$ cho điện từ, hay nhóm ma trận unita $$SU(2), SU(3)$$ cho lực yếu và lực hạt nhân mạnh). **Đối xứng chuẩn địa phương** cho phép bạn chọn *hệ quy chiếu nội tại khác nhau tại mỗi điểm $$x$$ trong không–thời gian*! Để so sánh trạng thái hạt ở hai điểm lân cận khi hệ quy chiếu đang xoay đổi, hình học vi phân buộc phải đưa vào một trường hiệu chỉnh gọi là **liên thông (connection)** $$A$$ — và kỳ diệu thay, trường hiệu chỉnh hình học đó *chính là trường lực vật lý* (photon hay gluon)!

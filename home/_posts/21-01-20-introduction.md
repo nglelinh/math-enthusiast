@@ -46,7 +46,7 @@ Bạn có thể đọc tuần tự hoặc nhảy thẳng vào bất kỳ vùng �
 | Mục đích sử dụng | Cách đọc đề xuất | Trọng tâm thu hoạch |
 |---|---|---|
 | **Người tự học muốn tìm định hướng Toán cao cấp** | Khám phá tự do theo sự tò mò từ **Chuyên đề 1, 3, 4, 5** rồi rẽ sang các khóa chuyên ngành tương ứng | Nhìn thấy tổng quan trước khi học chi tiết kỹ thuật; hiểu vì sao mỗi khái niệm trừu tượng lại được phát minh |
-| **Sinh viên tham gia lớp Seminar đại học** | Đọc kỹ **1 bài chuyên sâu chủ lực (*flagship*) mỗi tuần** kết hợp bản đồ Fields – Abel – Turing | Rèn kỹ năng tóm lược cấu trúc bài toán mở, kể lại chính một chứng minh lớn và thực hiện dự án khám phá toán học nhỏ |
+| **Sinh viên tham gia lớp Seminar đại học** | Đọc kỹ **1 bài chuyên sâu chủ lực (*flagship*) mỗi tuần** kết hợp bản đồ Fields – Abel – Turing | Rèn kỹ năng tóm lược cấu trúc bài toán mở, kể lại ý chính của một chứng minh lớn và thực hiện dự án khám phá toán học nhỏ |
 | **Người làm Nghiên cứu, CNTT & Khoa học Dữ liệu** | Tập trung **Chuyên đề 6, 8, 9** cùng các bài *Ứng dụng hiện đại* cuối mỗi chuyên đề | Nắm bắt nền tảng toán học của giải Turing, mật mã hậu lượng tử, vận chuyển tối ưu, học sâu hình học và độ phức tạp |
 
 ## Vị trí Kết nối Toàn cục với các Ngành Toán học và Hệ sinh thái Khóa học

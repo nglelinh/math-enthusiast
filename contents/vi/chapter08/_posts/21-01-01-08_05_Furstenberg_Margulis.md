@@ -53,7 +53,7 @@ Lý thuyết số cổ điển vốn quen với việc đếm và ước lượn
 
 Thông điệp chung của hai ông vừa mang chiều sâu kỹ thuật, vừa tạo ra một cuộc dịch chuyển văn hóa trong toán học:
 
-> Xác suất và động lực học là **toán thuần túy chính**, không chỉ là phụ lục ứng dụng.
+> Xác suất và động lực học là **toán thuần túy chính thống**, không chỉ là phụ lục ứng dụng.
 
 Ngày nay, ngôn ngữ ergodic và động lực thuần nhất đã thấm sâu vào lý thuyết số giải tích, lý thuyết nhóm hình học và tổ hợp cộng tính. Giải Abel 2020 ghi nhận hai người mở đường cho cuộc hội tụ lịch sử ấy.
 
