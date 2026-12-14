@@ -16,7 +16,7 @@ Suốt hơn bốn thập niên, **Luis A. Caffarelli** (Đại học Texas tại
 > “for his seminal contributions to regularity theory for nonlinear partial differential equations including free-boundary problems and the Monge–Ampère equation.”  
 > — [Citation của ủy ban Abel](https://abelprize.no/abel-prize-laureates/2023)
 
-Từ những bài toán biên tự do như băng tan và màng đàn hồi, phương trình hoàn toàn phi tuyến Monge–Ampère ở phần chính của vận chuyển tối ưu, cho đến định lý chính quy từng phần nổi tiếng **Caffarelli–Kohn–Nirenberg (CKN)** cho phương trình dòng chảy Navier–Stokes, sự nghiệp của Caffarelli đã dạy cho cả cộng đồng giải tích cách "đặt kính hiển vi" vào những nơi phương trình phi tuyến có nguy cơ gãy vỡ. Tài liệu chính thức: [abelprize.no](https://abelprize.no/).
+Từ những bài toán biên tự do như băng tan và màng đàn hồi, phương trình hoàn toàn phi tuyến Monge–Ampère ở trung tâm của vận chuyển tối ưu, cho đến định lý chính quy từng phần nổi tiếng **Caffarelli–Kohn–Nirenberg (CKN)** cho phương trình dòng chảy Navier–Stokes, sự nghiệp của Caffarelli đã dạy cho cả cộng đồng giải tích cách "đặt kính hiển vi" vào những nơi phương trình phi tuyến có nguy cơ gãy vỡ. Tài liệu chính thức: [abelprize.no](https://abelprize.no/).
 
 **Mạch bài học:** Kiến thức cần nhớ (PDE phi tuyến, lý thuyết chính quy, bài toán biên tự do) → Biên tự do và bài toán chướng ngại → Giải thích: tự tay giải bài toán chướng ngại 1D và thấy bước nhảy đạo hàm bậc hai → Phương trình Monge–Ampère → Định lý CKN cho Navier–Stokes.
 

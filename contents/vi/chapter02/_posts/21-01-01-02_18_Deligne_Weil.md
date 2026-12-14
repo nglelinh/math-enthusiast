@@ -37,7 +37,7 @@ Sau bài học, bạn có thể:
 
 ## Kiến thức cần nhớ: Hình học đại số, Đối đồng điều étale và Phép Frobenius là gì?
 
-Trước khi đi vào hàm zeta của Weil và chứng minh của Deligne, hãy dựng một bản đồ trực giác cho ba khái niệm phần chính đứng sau bài học.
+Trước khi đi vào hàm zeta của Weil và chứng minh của Deligne, hãy dựng một bản đồ trực giác cho ba khái niệm chính đứng sau bài học.
 
 ### 1. Hình học đại số trên trường hữu hạn nghiên cứu những câu hỏi nào?
 Trong giải tích, ta quen nghiên cứu các hình cong trên số thực $$\mathbb{R}$$ hay số phức $$\mathbb{C}$$ (như đường tròn $$x^2 + y^2 = 1$$) bằng đạo hàm và giới hạn. **Hình học đại số** nghiên cứu tập nghiệm của các hệ phương trình đa thức — gọi là **đa tạp đại số** — nhưng trên *mọi* hệ số, đặc biệt là **trường hữu hạn** $$\mathbb{F}_q$$ (với $$q = p^r$$, chẳng hạn $$\mathbb{F}_5 = \{0, 1, 2, 3, 4\}$$ với phép toán modulo 5).
