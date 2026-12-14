@@ -36,7 +36,7 @@ Sau bài học, bạn có thể:
 - Tự tính tay độ đo bằng $$0$$ nhưng chiều fractal $$\frac{\ln 2}{\ln 3} \approx 0{,}631$$ của tập Cantor để hiểu vì sao **thể tích bằng 0** không ép **chiều Hausdorff** nhỏ hơn 3.
 - Phát biểu bài toán chiếc kim của Kakeya, cách dựng tập Besicovitch độ đo 0, và **giả thuyết tập Kakeya** trong $$\mathbb{R}^n$$ (đã giải cho $$n = 2, 3$$, còn mở cho $$n \ge 4$$).
 - Tự ước lượng thể tích của họ $$\delta^{-2}$$ **ống $$\delta$$** trong $$\mathbb{R}^3$$ và hiểu mạch 4 bước phân tích đa thang (dính, hạt, phẳng, tự cải thiện) của **Wang–Zahl (2025)**.
-- Giải thích chuyển từ hình học ống $$\delta$$ sang **bó sóng**, bài toán hạn chế Fourier và phương trình sóng.
+- Giải thích bước chuyển từ hình học ống $$\delta$$ sang **bó sóng**, bài toán hạn chế Fourier và phương trình sóng.
 - Tóm tắt các đóng góp của Wang **ngoài** Kakeya (làm trơn địa phương cùng Guth–Zhang; Falconer cùng Guth–Iosevich–Ou; Furstenberg cùng Ren).
 
 **Kiến thức cần có.** Không gian Euclid 2D/3D, thể tích hình trụ, logarit cơ bản và khái niệm biến đổi Fourier.

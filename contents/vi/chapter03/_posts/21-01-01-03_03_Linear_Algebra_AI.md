@@ -45,7 +45,7 @@ Ngành này xoay quanh bốn phần chính lớn gắn chặt với thực tế:
 1. **Không gian vector & Hệ tọa độ:** biến mọi đối tượng phức tạp (ảnh, âm thanh, câu văn, hồ sơ người dùng) thành một điểm trong không gian $$\mathbb{R}^d$$ để có thể cộng, nhân tỷ lệ và đo khoảng cách.
 2. **Ma trận như một phép biến đổi hình học:** thay vì xem ma trận $$W$$ là một bảng số tĩnh, hãy xem nó là một cỗ máy *xoay, kéo giãn, chiếu hoặc gập* cả không gian dữ liệu sang một không gian mới nơi dữ liệu dễ phân tách hơn.
 3. **Tích vô hướng & Trực giao:** cung cấp khái niệm *góc* và *độ giống nhau* trong không gian hàng nghìn chiều — nền tảng của tìm kiếm ngữ nghĩa (vector search), cơ chế attention và phép chiếu bình phương tối thiểu.
-4. **Phân tích ma trận (Giá trị riêng, SVD):** tìm ra những "trục phần chính" quan trọng nhất của một phép biến đổi hoặc một bảng dữ liệu khổng lồ, cho phép nén dữ liệu, khử nhiễu và chẩn đoán sự ổn định của hệ thống.
+4. **Phân tích ma trận (Giá trị riêng, SVD):** tìm ra những "trục chính" quan trọng nhất của một phép biến đổi hoặc một bảng dữ liệu khổng lồ, cho phép nén dữ liệu, khử nhiễu và chẩn đoán sự ổn định của hệ thống.
 
 Nói ngắn gọn: **máy tính chỉ giỏi cộng và nhân song song trên mảng số.** Đại số tuyến tính là cây cầu biến thế giới hỗn độn của ảnh, chữ và hành vi thành những phép biến đổi hình học mà GPU có thể chạy với tốc độ ánh sáng.
 
@@ -138,7 +138,7 @@ Nếu chỉ giữ lại $$k$$ giá trị kỳ dị lớn nhất và bỏ phần 
 
 <div class="textbook-statement" markdown="1">
 **Ý chính.**  
-*Dữ liệu nhiều chiều ngoài đời thật hiếm khi lấp đầy cả không gian; nó thường nằm sát một cấu trúc ít chiều, và SVD/PCA tìm ra đúng các trục phần chính đó.*
+*Dữ liệu nhiều chiều ngoài đời thật hiếm khi lấp đầy cả không gian; nó thường nằm sát một cấu trúc ít chiều, và SVD/PCA tìm ra đúng các trục chính đó.*
 </div>
 
 ### Video ngắn: Bình phương tối thiểu và phương trình chuẩn

@@ -225,7 +225,7 @@ Dùng cuộc trò chuyện để **định hướng và lấy câu chuyện**, k
 
 ## Hướng đi tiếp
 
-Đọc tiếp [Vô hạn]({{ site.baseurl }}/contents/vi/chapter04/04_02_Infinity/) nếu muốn tìm hiểu kỹ phần chính giải tích; đọc [Hỗn loạn]({{ site.baseurl }}/contents/vi/chapter04/04_05_Chaos/) nếu muốn tìm hiểu động lực học. Để thấy cùng những thói quen tư duy này dẫn đến các công trình đoạt giải, hãy đọc [Green–Tao]({{ site.baseurl }}/contents/vi/chapter02/02_04_Green_Tao/) và [Viazovska]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/). Với phần về AI trong cùng cuộc trò chuyện, xem [Toán học của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/). Mục đích của một bài tổng hợp không phải là học xong cả sáu phần chính, mà là biết mình đang mở cánh cửa nào.
+Đọc tiếp [Vô hạn]({{ site.baseurl }}/contents/vi/chapter04/04_02_Infinity/) nếu muốn tìm hiểu kỹ nhánh giải tích; đọc [Hỗn loạn]({{ site.baseurl }}/contents/vi/chapter04/04_05_Chaos/) nếu muốn tìm hiểu động lực học. Để thấy cùng những thói quen tư duy này dẫn đến các công trình đoạt giải, hãy đọc [Green–Tao]({{ site.baseurl }}/contents/vi/chapter02/02_04_Green_Tao/) và [Viazovska]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/). Với phần về AI trong cùng cuộc trò chuyện, xem [Toán học của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/). Mục đích của một bài tổng hợp không phải là học xong cả sáu phần chính, mà là biết mình đang mở cánh cửa nào.
 
 ## Video tham khảo
 

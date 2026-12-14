@@ -268,7 +268,7 @@ Chứng minh của Ngô Bảo Châu không chỉ đóng lại một bài toán c
 
 ## 7. Vị trí trong bản đồ Chương 2 và nhìn lại điều nghịch lý
 
-Chủ đề xuyên suốt của Chương 2 là toán học hiện đại tầm giải Fields nhìn như những **mối liên hệ giữa giữa các lĩnh vực tưởng chừng tách biệt**:
+Chủ đề xuyên suốt của Chương 2 là toán học hiện đại tầm giải Fields nhìn như những **mối liên hệ giữa các lĩnh vực tưởng chừng tách biệt**:
 
 | Liên kết | Công trình tiêu biểu |
 |---------|----------------------|

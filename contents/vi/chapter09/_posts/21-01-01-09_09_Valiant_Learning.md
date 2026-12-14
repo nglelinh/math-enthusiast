@@ -8,7 +8,7 @@ categories:
 - chapter09
 ---
 
-Khi một đứa trẻ nhìn thấy vài chục bức ảnh về con mèo rồi tự nhận ra một con mèo hoàn toàn mới ngoài công viên, ta gọi đó là "học". Nhưng trong suốt nửa đầu thế kỷ XX, trí tuệ nhân tạo thiếu một định nghĩa toán học rõ ràng cho câu hỏi: **thế nào là một khái niệm "học được" một cách hiệu quả bằng máy tính?** Năm 1984, **Leslie G. Valiant** đã đặt thành phần cơ bản móng bằng mô hình **PAC** (*Probably Approximately Correct* — đúng xấp xỉ với xác suất cao), biến việc "học từ dữ liệu" thành một bài toán độ phức tạp tính toán chặt chẽ.
+Khi một đứa trẻ nhìn thấy vài chục bức ảnh về con mèo rồi tự nhận ra một con mèo hoàn toàn mới ngoài công viên, ta gọi đó là "học". Nhưng trong suốt nửa đầu thế kỷ XX, trí tuệ nhân tạo thiếu một định nghĩa toán học rõ ràng cho câu hỏi: **thế nào là một khái niệm "học được" một cách hiệu quả bằng máy tính?** Năm 1984, **Leslie G. Valiant** đã mở đường bằng mô hình **PAC** (*Probably Approximately Correct* — đúng xấp xỉ với xác suất cao), biến việc "học từ dữ liệu" thành một bài toán độ phức tạp tính toán chặt chẽ.
 
 Năm **2010**, Valiant nhận **Giải A.M. Turing** cho những đóng góp đa dạng hiếm thấy:
 

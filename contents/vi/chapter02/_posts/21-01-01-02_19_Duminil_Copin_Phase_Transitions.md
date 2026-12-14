@@ -64,7 +64,7 @@ với $$k(\omega)$$ là số thành phần liên thông (cụm). Khi $$q = 1$$ t
 
 ## 1. Ví dụ làm từng bước: lưới thấm 2D nhỏ và hiệu ứng "bậc thang" khi phóng lớn lưới
 
-Hãy tự tay tính trên một **mạng liên kết 2D nhỏ nhất có thể** — hình chữ nhật gồm 2 đường song song (trên và dưới), mỗi đường có 2 cạnh nối tiếp, cộng thêm 1 cạnh liên kết ở giữa (tổng cộng 5 cạnh, hay đơn giản hơn trước hết hãy xét khối 4 cạnh nối song song–nối tiếp: 2 nhánh song song, mỗi nhánh gồm 2 cạnh nối tiếp).
+Hãy tự tay tính trên một **mạng cầu nối 2D nhỏ nhất có thể** — hình chữ nhật gồm 2 đường song song (trên và dưới), mỗi đường có 2 cạnh nối tiếp, cộng thêm 1 cạnh cầu nối ở giữa (tổng cộng 5 cạnh, hay đơn giản hơn trước hết hãy xét khối 4 cạnh nối song song–nối tiếp: 2 nhánh song song, mỗi nhánh gồm 2 cạnh nối tiếp).
 
 **Bước A — Tính chính xác đa thức nối xuyên cho khối 4 cạnh:**
 Để nước chảy từ bờ trái sang bờ phải trên một nhánh 2 cạnh nối tiếp, cả 2 cạnh phải mở, xác suất là $$p^2$$. Để chảy qua ít nhất một trong 2 nhánh song song, xác suất là:

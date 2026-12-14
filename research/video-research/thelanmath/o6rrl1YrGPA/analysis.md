@@ -1,4 +1,4 @@
-# Một Vết Nứt Trong Cơ sở Toán Học Hiện Đại (Toán Học Ngưng Tụ)
+# Một Vết Nứt Trong Nền Tảng Toán Học Hiện Đại (Toán Học Ngưng Tụ)
 
 **URL:** https://www.youtube.com/watch?v=o6rrl1YrGPA  
 **Tag:** `ramsey_condensed`  
@@ -7,7 +7,7 @@
 
 ## Knowledge units
 
-### Một Vết Nứt Trong Cơ sở Toán Học Hiện Đại (Toán Học Ngưng Tụ)
+### Một Vết Nứt Trong Nền Tảng Toán Học Hiện Đại (Toán Học Ngưng Tụ)
 
 Hệ quả dãy khớp gãy, hàm tử dẫn xuất gãy, cả một mãng gãy, hàm tử dẫn xuất gãy, cả một mãng công cụ của đại số đồng đều không dùng công cụ của đại số đồng đều không dùng được cho không gian topô. Peter Scolo và Dustin Closen đề xuất một Peter Scolo và Dustin Closen đề xuất một cách sửa thay không gian topo bằng nghệ cách sửa thay không gian topo bằng nghệ tập ngưng tụ, một bó trên sai các tập tập ngưng tụ, một bó trên sai các tập prohi tức giới hạ nghịch của những tập prohi tức giới hạ nghịch của những tập hữu hạn. Phạm trù nhóm Abel ngưng tụ là một phạm trù Abel thật sự, đủ vật xạ ảnh một phạm trù Abel thật sự, đủ vật xạ ảnh để làm đại số đồng điều đàn hoàng.
 

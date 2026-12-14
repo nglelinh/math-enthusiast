@@ -220,7 +220,7 @@ Nhân hai ciphertext GM (mod $$n$$) cho ciphertext của XOR hai bit—ví dụ 
 | DH / RSA | Cửa sập số học trên kênh công cộng |
 | Goldwasser–Micali | Định nghĩa an ninh + zero-knowledge |
 
-Đọc theo thứ tự: từ “cái gì tính được” tới “cái gì tính được *hiệu quả*,” tới “cái gì *chứng minh được là khó đủ* để tin cậy.” Đó là phần chính toán học tính toán trong khóa *Math Enthusiast*.
+Đọc theo thứ tự: từ “cái gì tính được” tới “cái gì tính được *hiệu quả*,” tới “cái gì *chứng minh được là khó đủ* để tin cậy.” Đó là nền toán học của tính toán trong khóa *Math Enthusiast*.
 
 ## Video tham khảo
 

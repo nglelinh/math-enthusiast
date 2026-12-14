@@ -18,7 +18,7 @@ Chồng chập, vướng víu và phép đo hoàn toàn không phải phép thu�
 
 ## Kiến thức cần nhớ: Thông tin lượng tử là gì và nghiên cứu những gì?
 
-Nếu lý thuyết thông tin cổ điển của Shannon nghiên cứu cách nén, truyền và bảo vệ các chuỗi bit $$0/1$$ qua kênh nhiễu, thì **Khoa học Thông tin Lượng tử** (Quantum Information Science) đặt lại đúng những câu hỏi đó khi vật mang tin tuân theo định luật lượng tử. Bạn không cần học trước cơ học lượng tử vật lý để nắm trục phần chính toán học của ngành này — phần chính của nó đứng trên **bốn phần chính**:
+Nếu lý thuyết thông tin cổ điển của Shannon nghiên cứu cách nén, truyền và bảo vệ các chuỗi bit $$0/1$$ qua kênh nhiễu, thì **Khoa học Thông tin Lượng tử** (Quantum Information Science) đặt lại đúng những câu hỏi đó khi vật mang tin tuân theo định luật lượng tử. Bạn không cần học trước cơ học lượng tử vật lý để nắm trục chính toán học của ngành này — phần chính của nó đứng trên **bốn phần chính**:
 
 1. **Hình học trạng thái & tiến hóa (Đại số tuyến tính trên $$\mathbb{C}$$):** Một qubit là vector đơn vị trong $$\mathbb{C}^2$$; $$n$$ qubit sống trong không gian khổng lồ $$\mathbb{C}^{2^n}$$. Các phép biến đổi (cổng lượng tử) là ma trận unitary bảo toàn độ dài, giống như phép xoay trong không gian phức.
 2. **Thuật toán lượng tử (Giao thoa biên độ & Độ phức tạp):** Điểm mạnh của máy tính lượng tử không phải là "thử mọi đáp án cùng lúc", mà là thiết kế phép xoay sao cho các nhánh sai **giao thoa triệt tiêu** (như hai con sóng ngược pha gặp nhau thành phẳng lặng), còn nhánh đúng **giao thoa cộng hưởng** để khi đo ta trúng đáp án với xác suất cao.

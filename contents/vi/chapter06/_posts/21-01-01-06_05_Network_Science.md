@@ -127,7 +127,7 @@ Hãy tự nhân ma trận $$L$$ với bốn vector nguyên sau để kiểm tra 
    Lv_2 = \begin{pmatrix}2(1)-1(1)-1(0)+0\\-1(1)+2(1)-1(0)+0\\-1(1)-1(1)+3(0)-1(-2)\\0+0-1(0)+1(-2)\end{pmatrix}
    = \begin{pmatrix}1\\1\\0\\-2\end{pmatrix} = 1 \cdot v_2.
    $$
-   **Hãy nhìn dấu của các tọa độ trong $$v_2 = (+1, +1, 0, -2)^\top$$:** hai đỉnh thuộc tam giác $$\{1, 2\}$$ mang dấu **dương**, đỉnh đuôi $$4$$ mang dấu **âm**, còn đúng đỉnh liên kết $$3$$ đứng ngay tại $$0$$! Phân cụm phổ cắt đồ thị ngay tại nút thắt cổ chai $$\{3,4\}$$ mà không cần "nhìn" hình vẽ.
+   **Hãy nhìn dấu của các tọa độ trong $$v_2 = (+1, +1, 0, -2)^\top$$:** hai đỉnh thuộc tam giác $$\{1, 2\}$$ mang dấu **dương**, đỉnh đuôi $$4$$ mang dấu **âm**, còn đúng đỉnh cầu nối $$3$$ đứng ngay tại $$0$$! Phân cụm phổ cắt đồ thị ngay tại nút thắt cổ chai $$\{3,4\}$$ mà không cần "nhìn" hình vẽ.
 3. **Hai trị riêng còn lại:** tương tự, bạn có thể nhân tay kiểm tra $$v_3 = (1, -1, 0, 0)^\top$$ cho $$Lv_3 = 3v_3$$ ($$\lambda_3 = 3$$), và $$v_4 = (1, 1, -3, 1)^\top$$ cho $$Lv_4 = 4v_4$$ ($$\lambda_4 = 4$$). Kiểm tra nhanh vết ma trận: $$\operatorname{tr}(L) = 2+2+3+1 = 8 = 0+1+3+4$$, khớp hoàn hảo!
 
 Trong bài toán khuếch tán $$\dot x = -Lx$$, mọi sai lệch dọc theo $$v_2$$ tắt dần theo $$e^{-\lambda_2 t} = e^{-t}$$ — nghĩa là $$\lambda_2$$ càng nhỏ thì thông tin đi qua nút thắt cổ chai càng chậm.

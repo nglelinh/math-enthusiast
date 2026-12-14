@@ -111,7 +111,7 @@ Có thể nhớ theo Euler: *đếm số đỉnh bậc lẻ; nếu nhiều hơn 
 Để cảm nhận sức mạnh của việc đại số hóa đồ thị, hãy tự tay tính ba ví dụ cụ thể dưới đây:
 
 ### Ví dụ cầm tay 1: Ma trận kề $$4 \times 4$$ của Königsberg
-Đánh nhãn 4 vùng đất: $$A$$ (đảo Kneiphof ở giữa), $$B$$ (bờ Bắc), $$C$$ (bờ Nam), $$D$$ (đảo phía Đông). Ta ghi số bước chuyển từng cặp vùng đất vào ma trận kề đối xứng $$M$$:
+Đánh nhãn 4 vùng đất: $$A$$ (đảo Kneiphof ở giữa), $$B$$ (bờ Bắc), $$C$$ (bờ Nam), $$D$$ (đảo phía Đông). Ta ghi số cây cầu nối từng cặp vùng đất vào ma trận kề đối xứng $$M$$:
 
 $$
 M \;=\;
@@ -131,7 +131,7 @@ $$
 
 Cộng tổng cả 4 hàng: $$5 + 3 + 3 + 3 = 14 = 2 \times 7$$ (khớp chuẩn **Bổ đề bắt tay** $$\sum \deg(v) = 2\lvert E\rvert$$!). Vì có tới **4 đỉnh bậc lẻ**, không tồn tại đường Euler.
 
-### Ví dụ cầm tay 2: Nếu thành phố xây thêm ĐÚNG 1 mối liên hệ giữa Bờ Bắc $$B$$ và Bờ Nam $$C$$ thì sao?
+### Ví dụ cầm tay 2: Nếu thành phố xây thêm ĐÚNG 1 cây cầu nối Bờ Bắc $$B$$ và Bờ Nam $$C$$ thì sao?
 Ta chỉ việc cộng $$+1$$ vào ô $$(B, C)$$ và $$(C, B)$$ trong ma trận $$M$$. Lập tức:
 - $$\deg(A) = 5$$ (lẻ),
 - $$\deg(B) = 3 + 1 = 4$$ (chẵn!),

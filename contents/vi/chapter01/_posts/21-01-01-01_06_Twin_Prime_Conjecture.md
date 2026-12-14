@@ -50,7 +50,7 @@ Bạn từng học *Sàng Eratosthenes* thời tiểu học: viết các số t�
 ### 3. Phân bố trong cấp số cộng & Lý thuyết số cộng tính
 Muốn sàng hoạt động chính xác, ta cần biết số nguyên tố phân bố đều đến đâu trong các lớp chia dư $$a \pmod q$$ (ví dụ các số chia 4 dư 1 so với chia 4 dư 3). Công cụ mạnh nhất không cần giả thiết chưa chứng minh là **Định lý Bombieri–Vinogradov** (mức phân bố trung bình $$\theta = 1/2$$), còn mơ ước mạnh hơn là **Giả thuyết Elliott–Halberstam** ($$\theta = 1$$).
 
-**Ứng dụng thực tiễn:** Lý thuyết sàng là phần chính trực tiếp của các thuật toán phân tích thừa số nguyên tố nhanh nhất hiện nay (như *Sàng trường số* — Number Field Sieve), quyết định độ dài khóa an toàn của mật mã RSA trên toàn cầu.
+**Ứng dụng thực tiễn:** Lý thuyết sàng là nền trực tiếp của các thuật toán phân tích thừa số nguyên tố nhanh nhất hiện nay (như *Sàng trường số* — Number Field Sieve), quyết định độ dài khóa an toàn của mật mã RSA trên toàn cầu.
 
 ---
 

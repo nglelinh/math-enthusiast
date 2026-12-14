@@ -89,7 +89,7 @@ Tháng 8 năm 2024, **NIST** ban hành tiêu chuẩn **FIPS 203** chuẩn hóa *
 Các cuộc thi SAT hiện nay vẫn dùng các bộ đề nằm sát ngưỡng chuyển pha làm thước đo phân loại sức mạnh thuật toán. Ở mảng học sâu trên đồ thị, **GraphGPS** (**Rampášek, Galkin, Dwivedi, Luu, Wolf và Beaini, 2022**) kết hợp truyền tin cục bộ (MPNN) với cơ chế chú ý (*attention*) toàn cục tuyến tính $$O(N+E)$$, giải quyết hiện tượng nghẽn thông tin tầm xa.
 - *Ghi công đúng:* Đây không phải chứng minh chuyển pha liên tục kiểu Duminil-Copin hay Smirnov, mà là một **thói quen tư duy vật lý thống kê**: luôn cân bằng giữa lân cận cục bộ với chế độ toàn cục và khảo sát ngưỡng tới hạn trước khi tin vào một thuật toán hay GNN.
 
-Tóm tắt chuyển từ Chương 2 sang công nghệ 2022–2026:
+Tóm tắt bước chuyển từ Chương 2 sang công nghệ 2022–2026:
 
 $$
 \text{Định lý Fields (OT / Lưới / Chuyển pha)}

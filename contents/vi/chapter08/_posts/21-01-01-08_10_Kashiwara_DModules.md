@@ -89,7 +89,7 @@ Tổng số chiều: $$2 \times 2 = 3 + 1$$, khôi phục chính xác định lu
 
 ## 1. Giải tích đại số
 
-Giải tích cổ điển viết ra một phương trình đạo hàm riêng rồi dùng tích phân, chuỗi hay bất đẳng thức để ước lượng nghiệm. Trường phái **Mikio Sato** tại Nhật Bản—với Masaki Kashiwara là người kiến tạo phần chính—chọn một cách nhìn hoàn toàn khác: xử lý các hệ PDE tuyến tính bằng **đại số**.
+Giải tích cổ điển viết ra một phương trình đạo hàm riêng rồi dùng tích phân, chuỗi hay bất đẳng thức để ước lượng nghiệm. Trường phái **Mikio Sato** tại Nhật Bản—với Masaki Kashiwara là người kiến tạo chính—chọn một cách nhìn hoàn toàn khác: xử lý các hệ PDE tuyến tính bằng **đại số**.
 
 Một toán tử vi phân tuyến tính một biến có dạng:
 

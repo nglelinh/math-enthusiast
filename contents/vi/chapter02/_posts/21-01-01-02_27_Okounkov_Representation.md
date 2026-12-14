@@ -10,7 +10,7 @@ categories:
 
 Hãy thử một trò chơi tưởng chừng thuần túy giải trí: bạn lấy một bộ bài gồm $$n = 1{,}000{,}000$$ lá đánh số từ $$1$$ đến $$n$$, xáo trộn hoàn toàn ngẫu nhiên rồi tìm độ dài của **dãy con tăng dài nhất**. Ai có thể ngờ rằng dao động thống kê của con số ấy lại tuân theo **chính xác** cùng một định luật xác suất (luật Tracy–Widom) với trị riêng lớn nhất của một ma trận ngẫu nhiên khổng lồ? Và càng khó tin hơn nữa: cùng những bảng ô vuông (biểu đồ Young) điều khiển bộ bài xáo trộn ấy lại đang âm thầm điều khiển cả việc **đếm đường cong trong hình học đại số** lẫn việc **đếm instanton trong lý thuyết trường lượng tử bốn chiều**!
 
-Người đã nhìn thấu và dựng nên những mối liên hệ giữa liền ba lục địa tưởng chừng cách biệt ấy là **Andrei Okounkov**. Tại ICM Madrid năm 2006 — cùng đợt với **Terence Tao**, **Wendelin Werner** và **Grigori Perelman** — ông nhận **Huy chương Fields** với lời trao giải chỉ một câu đầy cô đọng:
+Người đã nhìn thấu và dựng nên những mối liên hệ nối liền ba lục địa tưởng chừng cách biệt ấy là **Andrei Okounkov**. Tại ICM Madrid năm 2006 — cùng đợt với **Terence Tao**, **Wendelin Werner** và **Grigori Perelman** — ông nhận **Huy chương Fields** với lời trao giải chỉ một câu đầy cô đọng:
 
 > For his contributions bridging probability, representation theory and algebraic geometry.
 
@@ -53,7 +53,7 @@ $$
 
 Khi $$n \to \infty$$, **Vershik–Kerov** và **Logan–Shepp** (cuối thập niên 1970) chứng minh rằng nếu co nhỏ biểu đồ Young ngẫu nhiên đi $$\sqrt{n}$$ lần, đường viền của nó tập trung chặt quanh một **hình dạng giới hạn** trơn tất định!
 
-### 3. Không gian Fock — chuyển từ biểu đồ Young sang hình học đếm
+### 3. Không gian Fock — bước chuyển từ biểu đồ Young sang hình học đếm
 Nếu coi mỗi biểu đồ Young $$\lambda$$ (ở mọi kích thước $$n \ge 0$$) là một vector cơ sở trực chuẩn $$\vert\lambda\rangle$$ của một không gian Hilbert vô hạn chiều, ta thu được **không gian Fock** (không gian trạng thái của các hạt fermion 1 chiều). Phép thêm/bớt một ô vuông trên biểu đồ trở thành các toán tử sinh/hủy quen thuộc của vật lý lượng tử — và kỳ diệu thay, các hàm sinh của **hình học đếm (Gromov–Witten)** lại có thể viết gọn thành giá trị kỳ vọng $$\langle 0 \vert \cdots \vert 0 \rangle$$ của đúng các toán tử ấy!
 
 ---

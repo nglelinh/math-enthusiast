@@ -45,7 +45,7 @@ Cấu trúc của ngành này mở rộng theo ba tầng tự nhiên:
 2. **Giải tích nhiều biến & Giải tích vector:** thế giới thật có ba chiều không gian cộng thêm thời gian. Nhiệt độ, áp suất, điện trường hay vận tốc gió không phải một con số mà là các **trường** biến thiên khắp không gian. Giải tích vector phát minh ra các toán tử gradient, divergence, curl và các định lý tích phân (Gauss, Stokes) để liên kết những gì xảy ra *bên trong* một khối thể tích với dòng chảy đi qua *bề mặt biên* của nó.
 3. **Phương trình vi phân & Phép tính biến phân:** thay vì tìm một con số $$x$$, ta đi tìm cả một *hàm số* $$u(x,t)$$ — chẳng hạn hình dạng võng xuống của cả một cây cầu hay phân bố nhiệt độ trên cả một cánh tua-bin — sao cho nó thỏa mãn quy luật cân bằng vật lý hoặc làm cực tiểu năng lượng.
 
-Nói ngắn gọn: **tự nhiên hiếm khi viết ra đáp án cuối cùng; tự nhiên chỉ viết ra quy luật thay đổi cục bộ.** Giải tích là chiếc chuyển từ quy luật cục bộ ấy đến hành vi toàn cục mà kỹ sư có thể đo đạc và thiết kế.
+Nói ngắn gọn: **tự nhiên hiếm khi viết ra đáp án cuối cùng; tự nhiên chỉ viết ra quy luật thay đổi cục bộ.** Giải tích là bước chuyển từ quy luật cục bộ ấy đến hành vi toàn cục mà kỹ sư có thể đo đạc và thiết kế.
 
 ---
 

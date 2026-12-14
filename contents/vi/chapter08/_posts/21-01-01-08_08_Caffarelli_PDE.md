@@ -69,7 +69,7 @@ Ba ví dụ kinh điển từ đời thực đến tài chính:
 
 ### Caffarelli làm thay đổi lĩnh vực
 
-Trước Caffarelli (thập niên 1970), người ta biết bài toán chướng ngại có nghiệm yếu, nhưng gần như mù mờ về hình dạng của biên tự do ở chiều $$n \ge 3$$—liệu nó có thể là một tập fractal lởm chởm không? Năm 1977, Caffarelli tạo ra bước ngoặt lịch sử bằng kỹ thuật **phóng đại (blow-up)**, kết hợp các ước lượng hình học và **công thức đơn điệu**. Ông chứng minh rằng tại mọi điểm "chính quy", biên tự do của bài toán chướng ngại thực chất là một siêu mặt **trơn mượt** (thậm chí giải tích thực), còn tại các điểm kỳ dị hiếm hoi, tập kỳ dị bị giam gọn trong một siêu mặt trơn có chiều thấp hơn. Câu hỏi của ngành lập tức cải thiện: từ *"nghiệm có tồn tại không?"* sang *"biên tự do trơn đến mức nào và phân loại kỳ dị ra sao?"*.
+Trước Caffarelli (thập niên 1970), người ta biết bài toán chướng ngại có nghiệm yếu, nhưng gần như mù mờ về hình dạng của biên tự do ở chiều $$n \ge 3$$—liệu nó có thể là một tập fractal lởm chởm không? Năm 1977, Caffarelli tạo ra bước ngoặt lịch sử bằng kỹ thuật **phóng đại (blow-up)**, kết hợp các ước lượng hình học và **công thức đơn điệu**. Ông chứng minh rằng tại mọi điểm "chính quy", biên tự do của bài toán chướng ngại thực chất là một siêu mặt **trơn mượt** (thậm chí giải tích thực), còn tại các điểm kỳ dị hiếm hoi, tập kỳ dị bị giam gọn trong một siêu mặt trơn có chiều thấp hơn. Câu hỏi của ngành lập tức thay đổi: từ *"nghiệm có tồn tại không?"* sang *"biên tự do trơn đến mức nào và phân loại kỳ dị ra sao?"*.
 
 ---
 

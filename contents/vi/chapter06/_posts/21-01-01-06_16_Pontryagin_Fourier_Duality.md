@@ -17,7 +17,7 @@ Trước khi bước vào những phép đối ngẫu siêu trừu tượng như
 
 ## Kiến thức cần nhớ: Giải tích điều hòa trừu tượng và Đối ngẫu Pontryagin là gì?
 
-Trước khi đi vào định lý, hãy cùng đặt ba thành phần cơ bản mà một sinh viên vừa tốt nghiệp đại học (đã quen đại số tuyến tính, số phức và giải tích cơ bản) có thể nắm trọn ngay lập tức:
+Trước khi đi vào định lý, hãy nắm ba kiến thức cơ bản mà một sinh viên vừa tốt nghiệp đại học (đã quen đại số tuyến tính, số phức và giải tích cơ bản) có thể nắm trọn ngay lập tức:
 
 ### 1. Nhóm abel compact địa phương (LCA) và độ đo Haar
 Ở giải tích cổ điển, ta chỉ lấy tích phân trên trục số thực $$\mathbb{R}$$ với độ dài $$dx$$ bất biến khi tịnh tiến (dịch đoạn $$[a,b]$$ sang $$[a+c, b+c]$$ thì độ dài không đổi). Nhưng tín hiệu ngoài đời còn sống trên nhiều miền khác: chuỗi mẫu rời rạc sống trên $$\mathbb{Z}$$, sóng tuần hoàn sống trên đường tròn $$S^1$$, còn mảng dữ liệu dài $$N$$ trên máy tính sống trên mặt đồng hồ $$\mathbb{Z}/N\mathbb{Z}$$. Điểm chung của cả bốn miền này là: chúng đều là **nhóm abel compact địa phương** (có phép cộng giao hoán, có khái niệm lân cận nhỏ đóng kín). Định lý Haar khẳng định trên mọi nhóm như vậy đều tồn tại duy nhất (sai khác một hằng số nhân) một **độ đo bất biến tịnh tiến** — trên $$\mathbb{R}$$ đó là tích phân Lebesgue $$dx$$, còn trên $$\mathbb{Z}$$ và $$\mathbb{Z}/N\mathbb{Z}$$ đó chỉ đơn giản là phép lấy tổng $$\sum$$!

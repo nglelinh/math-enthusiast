@@ -10,7 +10,7 @@ categories:
 
 Hãy thử tưởng tượng hai nhà khoa học dữ liệu ở hai châu lục khác nhau: Alice giữ một tệp tin khổng lồ gồm $$1$$ tỉ bit $$x$$, Bob giữ một tệp $$1$$ tỉ bit $$y$$. Họ chỉ muốn trả lời đúng một câu hỏi: *hai tệp của chúng ta có giống hệt nhau từng bit một hay không?* Nếu yêu cầu câu trả lời chắc chắn 100% không bao giờ sai, họ gần như buộc phải gửi toàn bộ $$1$$ tỉ bit qua đường truyền. Nhưng nếu cho phép tung vài đồng xu ngẫu nhiên và chấp nhận sai sót nhỏ hơn một phần tỉ, Alice chỉ cần gửi một mã băm ngắn vài chục bit là đủ!
 
-Chính câu hỏi tưởng chừng giản dị đó đã khai sinh ra cả một đế chế nghiên cứu trong khoa học máy tính lý thuyết do **Andrew Chi-Chih Yao** xây dựng cơ sở. Năm **2000**, ông nhận **Giải A.M. Turing** với lời trích dẫn:
+Chính câu hỏi tưởng chừng giản dị đó đã khai sinh ra cả một đế chế nghiên cứu trong khoa học máy tính lý thuyết do **Andrew Chi-Chih Yao** khởi xướng. Năm **2000**, ông nhận **Giải A.M. Turing** với lời trích dẫn:
 
 > “in recognition of his fundamental contributions to the theory of computation, including the complexity-based theory of pseudorandom number generation, cryptography, and communication complexity.”  
 > — [ACM Turing Award](https://amturing.acm.org/)

@@ -133,7 +133,7 @@ Hạt, tán xạ và trường được dựng lại từ chính cấu trúc c�
 |------------|------|-----|
 | "Mọi lý thuyết lượng tử chỉ là ma trận." | Thiếu | Hệ vô hạn cần đến đại số và biểu diễn. |
 | "von Neumann đã giải xong lý thuyết trường lượng tử." | Nói quá | Lý thuyết cấu trúc rất sâu, nhưng việc dựng các lý thuyết cụ thể vẫn còn mở. |
-| "Có C*-đại số là xong hình học không giao hoán." | Sai | C*-đại số chỉ là một phần chính; bộ ba phổ còn đi xa hơn. |
+| "Có C*-đại số là xong hình học không giao hoán." | Sai | C*-đại số chỉ là một phần; bộ ba phổ còn đi xa hơn. |
 
 ---
 
