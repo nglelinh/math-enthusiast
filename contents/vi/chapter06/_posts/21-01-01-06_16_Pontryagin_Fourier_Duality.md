@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Đối ngẫu Pontryagin & Fourier (Cầu nối)"
+title: "Đối ngẫu Pontryagin & Fourier (Liên kết)"
 chapter: '06'
 order: 16
 lang: vi
@@ -11,13 +11,13 @@ lesson_type: bridge
 
 Khi bạn nhấn một hợp âm trên phím đàn piano, tai người nghe thấy một sóng âm phức tạp rung động theo thời gian, nhưng bản nhạc trên giá lại ghi ra ba nốt nhạc rời rạc ở ba tần số cố định. Trong toán học và kỹ thuật, ta học tới ba phiên bản khác nhau của ý tưởng tách sóng đó: *chuỗi Fourier* cho hàm tuần hoàn, *biến đổi Fourier tích phân* cho hàm trên đường thẳng thực, và *biến đổi Fourier rời rạc (DFT/FFT)* cho mảng số trên máy tính. Thoạt trông chúng giống như ba công thức riêng rẽ với ba cách viết khác nhau — cho tới khi ta nhận ra cả ba thực chất chỉ là ba gương mặt của **một định lý duy nhất**: **đối ngẫu Pontryagin**.
 
-Trước khi bước vào những phép đối ngẫu siêu trừu tượng như nguyên lý toàn ảnh (AdS/CFT) hay nhóm đối ngẫu trong chương trình Langlands, biến đổi Fourier chính là phép đối ngẫu thân thuộc và có chứng minh trọn vẹn nhất mà người học toán–kỹ thuật nào cũng chạm tới. Định lý Pontryagin khẳng định rằng mọi nhóm abel compact địa phương $$G$$ đều có thể khôi phục nguyên vẹn từ nhóm các "sóng thuần túy" (đặc trưng — *character*) sống trên nó. Bài cầu nối này gắn trực giác không gian đối ngẫu từ [Đối ngẫu như một nguyên lý]({{ site.baseurl }}/contents/vi/chapter06/06_12_Duality_Principle/) với thế giới tần số trong xử lý tín hiệu, phương trình đạo hàm riêng và lý thuyết số — đủ sâu để thấy sự thống nhất tuyệt đẹp mà không cần một giáo trình giải tích điều hòa dày cộm.
+Trước khi bước vào những phép đối ngẫu siêu trừu tượng như nguyên lý toàn ảnh (AdS/CFT) hay nhóm đối ngẫu trong chương trình Langlands, biến đổi Fourier chính là phép đối ngẫu thân thuộc và có chứng minh trọn vẹn nhất mà người học toán–kỹ thuật nào cũng chạm tới. Định lý Pontryagin khẳng định rằng mọi nhóm abel compact địa phương $$G$$ đều có thể khôi phục nguyên vẹn từ nhóm các "sóng thuần túy" (đặc trưng — *character*) sống trên nó. Bài liên kết này gắn trực giác không gian đối ngẫu từ [Đối ngẫu như một nguyên lý]({{ site.baseurl }}/contents/vi/chapter06/06_12_Duality_Principle/) với thế giới tần số trong xử lý tín hiệu, phương trình đạo hàm riêng và lý thuyết số — đủ sâu để thấy sự thống nhất tuyệt đẹp mà không cần một giáo trình giải tích điều hòa dày cộm.
 
 ---
 
 ## Kiến thức cần nhớ: Giải tích điều hòa trừu tượng và Đối ngẫu Pontryagin là gì?
 
-Trước khi đi vào định lý, hãy cùng đặt ba viên gạch nền mà một sinh viên vừa tốt nghiệp đại học (đã quen đại số tuyến tính, số phức và giải tích cơ bản) có thể nắm trọn ngay lập tức:
+Trước khi đi vào định lý, hãy cùng đặt ba thành phần cơ bản mà một sinh viên vừa tốt nghiệp đại học (đã quen đại số tuyến tính, số phức và giải tích cơ bản) có thể nắm trọn ngay lập tức:
 
 ### 1. Nhóm abel compact địa phương (LCA) và độ đo Haar
 Ở giải tích cổ điển, ta chỉ lấy tích phân trên trục số thực $$\mathbb{R}$$ với độ dài $$dx$$ bất biến khi tịnh tiến (dịch đoạn $$[a,b]$$ sang $$[a+c, b+c]$$ thì độ dài không đổi). Nhưng tín hiệu ngoài đời còn sống trên nhiều miền khác: chuỗi mẫu rời rạc sống trên $$\mathbb{Z}$$, sóng tuần hoàn sống trên đường tròn $$S^1$$, còn mảng dữ liệu dài $$N$$ trên máy tính sống trên mặt đồng hồ $$\mathbb{Z}/N\mathbb{Z}$$. Điểm chung của cả bốn miền này là: chúng đều là **nhóm abel compact địa phương** (có phép cộng giao hoán, có khái niệm lân cận nhỏ đóng kín). Định lý Haar khẳng định trên mọi nhóm như vậy đều tồn tại duy nhất (sai khác một hằng số nhân) một **độ đo bất biến tịnh tiến** — trên $$\mathbb{R}$$ đó là tích phân Lebesgue $$dx$$, còn trên $$\mathbb{Z}$$ và $$\mathbb{Z}/N\mathbb{Z}$$ đó chỉ đơn giản là phép lấy tổng $$\sum$$!
@@ -147,7 +147,7 @@ Các đặc trưng là các căn bậc $$n$$ của đơn vị $$\chi_k(m) = e^{2
 
 ---
 
-## 5. Vì sao bài cầu nối này quan trọng cho nhánh đối ngẫu
+## 5. Vì sao bài liên kết này quan trọng cho nhánh đối ngẫu
 
 1. **Ví dụ mẫu cho "đối ngẫu của đối ngẫu là chính nó".**  
 2. **Đòn bẩy tính toán:** định lý tích chập có cùng tinh thần với các phép đối ngẫu mạnh/yếu (biến bài toán khó thành bài toán dễ).  

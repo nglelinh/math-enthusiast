@@ -32,7 +32,7 @@ After this lecture you should be able to define a free-boundary problem and give
 
 ## Key ideas: What Are Nonlinear PDEs, Regularity Theory, and Free-Boundary Problems, and What Do They Study?
 
-Most undergraduates meet **linear PDEs** like the heat equation, wave equation, or Laplace’s equation $$\Delta u = u_{xx} + u_{yy} = 0$$. In the linear world, solutions are polite: sums of solutions remain solutions, and smooth data usually produce smooth answers. Nature, however, is rarely linear, and three pillars open the door to Caffarelli’s world:
+Most undergraduates meet **linear PDEs** like the heat equation, wave equation, or Laplace’s equation $$\Delta u = u_{xx} + u_{yy} = 0$$. In the linear world, solutions are polite: sums of solutions remain solutions, and smooth data usually produce smooth answers. Nature, however, is rarely linear, and three main parts open the door to Caffarelli’s world:
 
 ### 1. Nonlinear and Fully Nonlinear PDEs
 A PDE is nonlinear when the unknown $$u$$ or its derivatives multiply each other or enter nonlinearly (like $$u \cdot \nabla u$$ in Navier–Stokes, or the determinant of the second-derivative matrix $$\det D^2 u = f$$ in Monge–Ampère). You can no longer superpose solutions, and even perfectly smooth initial data can spontaneously form **singularities**—kinks, shock waves, or blowing-up curvature.
@@ -127,7 +127,7 @@ $$
 \det D^2 u = f(x,u,\nabla u)
 $$
 
-(in suitable form) is central in affine geometry, prescribed Gauss curvature problems, and **optimal transport** (where by Brenier’s theorem, the optimal map moving a sandpile $$\mu$$ into a hole $$\nu$$ is $$T(x) = \nabla u(x)$$ for a convex potential $$u$$ solving $$\det D^2 u(x) = \mu(x)/\nu(\nabla u(x))$$). Caffarelli’s regularity theory for Monge–Ampère and related equations is a pillar of modern geometric analysis and transport.
+(in suitable form) is central in affine geometry, prescribed Gauss curvature problems, and **optimal transport** (where by Brenier’s theorem, the optimal map moving a sandpile $$\mu$$ into a hole $$\nu$$ is $$T(x) = \nabla u(x)$$ for a convex potential $$u$$ solving $$\det D^2 u(x) = \mu(x)/\nu(\nabla u(x))$$). Caffarelli’s regularity theory for Monge–Ampère and related equations is a main part of modern geometric analysis and transport.
 
 The Abel citation names Monge–Ampère explicitly: not as a side project, but as a flagship of the nonlinear regularity program.
 

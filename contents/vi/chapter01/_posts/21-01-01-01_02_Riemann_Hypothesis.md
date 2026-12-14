@@ -31,7 +31,7 @@ Sau bài học, bạn có thể:
 
 **Kiến thức cần có.** Biểu diễn số phức như điểm trên mặt phẳng; chuỗi và tích vô hạn như các biểu thức hình thức; biết rằng số nguyên tố thưa dần nhưng không bao giờ hết. Không cần học giải tích phức chuyên sâu; phần thác triển giải tích được trình bày bằng trực giác và ví dụ quen thuộc.
 
-**Kết nối trong khóa học.** Bài này đặt nền móng cho cách tư duy về "kích thước" và "tính đều đặn" trong toàn bộ phần đầu khóa học. Bạn nên đọc song song với bài về số nguyên tố sinh đôi, giả thuyết BSD và bài thực hành về dự đoán số nguyên tố.
+**Kết nối trong khóa học.** Bài này làm cơ sở cho cách tư duy về "kích thước" và "tính đều đặn" trong toàn bộ phần đầu khóa học. Bạn nên đọc song song với bài về số nguyên tố sinh đôi, giả thuyết BSD và bài thực hành về dự đoán số nguyên tố.
 
 ---
 
@@ -39,7 +39,7 @@ Sau bài học, bạn có thể:
 
 Trước khi bước vào hàm $$\zeta(s)$$, một câu hỏi rất tự nhiên với người có nền tảng đại học (giải tích thực, đại số tuyến tính, xác suất) là: *tại sao muốn hiểu số nguyên tố — những số nguyên dương hoàn toàn rời rạc — ta lại phải lôi số phức và giải tích vào?* Câu trả lời nằm ở sự gặp gỡ của hai ngành toán học lớn:
 
-- **Giải tích phức (Complex Analysis):** Ở đại học, bạn đã học giải tích thực với hàm $$f: \mathbb{R} \to \mathbb{R}$$. Giải tích phức mở rộng sang hàm $$f: \mathbb{C} \to \mathbb{C}$$ nhận đầu vào và trả đầu ra là số phức $$s = \sigma + it$$. Điều kỳ diệu là tính khả vi trên mặt phẳng phức (gọi là **hàm chỉnh hình** — *holomorphic*) chặt chẽ hơn khả vi trên trục thực gấp nhiều lần: chỉ cần khả vi một lần là hàm tự động khả vi vô hạn lần và có khai triển chuỗi lũy thừa! Nhờ tính "cứng" (rigidity) phi thường này, nếu bạn biết giá trị của một hàm chỉnh hình chỉ trên một vùng nhỏ, hầu như **chỉ có duy nhất một cách** kéo dài nó ra phần còn lại của mặt phẳng phức — đó chính là **thác triển giải tích** (*analytic continuation*). Ngoài toán thuần túy, giải tích phức là xương sống của biến đổi Laplace/Fourier trong xử lý tín hiệu, khí động lực học 2D và cơ học lượng tử.
+- **Giải tích phức (Complex Analysis):** Ở đại học, bạn đã học giải tích thực với hàm $$f: \mathbb{R} \to \mathbb{R}$$. Giải tích phức mở rộng sang hàm $$f: \mathbb{C} \to \mathbb{C}$$ nhận đầu vào và trả đầu ra là số phức $$s = \sigma + it$$. Điều kỳ diệu là tính khả vi trên mặt phẳng phức (gọi là **hàm chỉnh hình** — *holomorphic*) chặt chẽ hơn khả vi trên trục thực gấp nhiều lần: chỉ cần khả vi một lần là hàm tự động khả vi vô hạn lần và có khai triển chuỗi lũy thừa! Nhờ tính "cứng" (rigidity) phi thường này, nếu bạn biết giá trị của một hàm chỉnh hình chỉ trên một vùng nhỏ, hầu như **chỉ có duy nhất một cách** kéo dài nó ra phần còn lại của mặt phẳng phức — đó chính là **thác triển giải tích** (*analytic continuation*). Ngoài toán thuần túy, giải tích phức là phần chính của biến đổi Laplace/Fourier trong xử lý tín hiệu, khí động lực học 2D và cơ học lượng tử.
 - **Lý thuyết số giải tích (Analytic Number Theory):** Đây là nghệ thuật dùng các công cụ *liên tục* (chuỗi vô hạn, tích phân, hàm biến phức, phương pháp ước lượng tiệm cận) để trả lời những câu hỏi *rời rạc* về số nguyên. Những câu hỏi lớn của ngành gồm: có bao nhiêu số nguyên tố không vượt quá $$x$$? Khoảng cách giữa hai số nguyên tố liên tiếp có thể lớn hay nhỏ cỡ nào? Mọi số chẵn lớn hơn 2 có viết được thành tổng hai số nguyên tố không (giả thuyết Goldbach)?
 - **Tại sao hai ngành này lại "kết duyên"?** Vì các công cụ cộng–trừ–nhân–chia thông thường rất khó xử lý tính "gồ ghề" của tập số nguyên tố. Khi gói toàn bộ thông tin về số nguyên tố vào một hàm biến phức trơn tru như $$\zeta(s)$$, các nhà toán học biến bài toán đếm rời rạc thành bài toán phân tích phổ sóng và tìm không điểm — tương tự như cách kỹ sư điện dùng biến đổi Fourier để nhìn một tín hiệu nhiễu dưới dạng các tần số rõ ràng.
 
@@ -145,7 +145,7 @@ Có một cách chứng minh khác, đúng theo cách Euler làm, nhìn như m�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/euler-product-sieve_vi.mp4"></video>
 </div>
 
-Video dài khoảng 4 phút 26 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: tổng $$\sum 1/n^2$$ nối đuôi dần tới $$\pi^2/6\approx 1{,}6449$$, còn tổng riêng phần của $$s=1$$ tăng mãi nên chỉ xét $$s>1$$; nhân $$\zeta(s)$$ với $$2^{-s}$$ rồi trừ để mọi số chẵn biến mất ($$(1-2^{-s})\zeta(s)$$, với $$s=2$$ còn $$1{,}2337$$); lặp với $$3,5,7$$ (còn $$1{,}0966$$, $$1{,}0528$$, $$1{,}0313$$, tức $$8/35$$ số nguyên còn sống); mỗi số bị xoá ở ước nguyên tố nhỏ nhất của nó và phần thừa nhỏ hơn $$1/P$$; chia hai vế được $$\zeta(s)=\prod_p(1-p^{-s})^{-1}$$, nhìn như các cột cấp số nhân ($$84=2^2\cdot 3\cdot 7$$ chỉ được chọn đúng một cách); $$s=1$$: $$\sum_{n\le N}1/n\le\prod_{p\le N}p/(p-1)$$ nên có vô hạn số nguyên tố và tích bám đường $$e^{\gamma}\ln P$$; xác suất hai số nguyên dương nguyên tố cùng nhau $$=\prod_p(1-1/p^2)=1/\zeta(2)=6/\pi^2\approx 0{,}6079$$; Euler làm với $$s$$ thực, Riemann (1859) mở rộng sang $$s$$ phức. Câu đố cuối: $$\prod_p(1+1/p^2)$$ bằng bao nhiêu?
+Video dài khoảng 4 phút 26 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: tổng $$\sum 1/n^2$$ nối đuôi dần tới $$\pi^2/6\approx 1{,}6449$$, còn tổng riêng phần của $$s=1$$ tăng mãi nên chỉ xét $$s>1$$; nhân $$\zeta(s)$$ với $$2^{-s}$$ rồi trừ để mọi số chẵn biến mất ($$(1-2^{-s})\zeta(s)$$, với $$s=2$$ còn $$1{,}2337$$); lặp với $$3,5,7$$ (còn $$1{,}0966$$, $$1{,}0528$$, $$1{,}0313$$, tức $$8/35$$ số nguyên còn sống); mỗi số bị xoá ở ước nguyên tố nhỏ nhất của nó và phần thừa nhỏ hơn $$1/P$$; chia hai vế được $$\zeta(s)=\prod_p(1-p^{-s})^{-1}$$, nhìn như các cột cấp số nhân ($$84=2^2\cdot 3\cdot 7$$ chỉ được chọn một cách); $$s=1$$: $$\sum_{n\le N}1/n\le\prod_{p\le N}p/(p-1)$$ nên có vô hạn số nguyên tố và tích bám đường $$e^{\gamma}\ln P$$; xác suất hai số nguyên dương nguyên tố cùng nhau $$=\prod_p(1-1/p^2)=1/\zeta(2)=6/\pi^2\approx 0{,}6079$$; Euler làm với $$s$$ thực, Riemann (1859) mở rộng sang $$s$$ phức. Câu đố cuối: $$\prod_p(1+1/p^2)$$ bằng bao nhiêu?
 
 ### Giải thích: vì sao số nguyên tố liên quan đến không điểm
 
@@ -194,7 +194,7 @@ Khi $$\operatorname{Re}(s) > 1$$, ta dễ kiểm tra $$\eta(s) = (1 - 2^{1-s})\z
 
 Bằng công cụ sâu hơn, Riemann chỉ ra rằng $$\zeta(s)$$ mở rộng được thành một hàm **phân hình** trên toàn bộ mặt phẳng phức: chỉnh hình ở mọi nơi trừ **một cực đơn tại $$s=1$$**.
 
-Ngoài ra, Riemann còn khám phá ra **phương trình hàm** nối $$\zeta(s)$$ với $$\zeta(1-s)$$ (khi nhân thêm thừa số Gamma thích hợp, ta được hàm xi $$\xi(s)=\tfrac12 s(s-1)\pi^{-s/2}\Gamma(s/2)\zeta(s)$$ thỏa $$\xi(s)=\xi(1-s)$$). Lưu ý: chính $$\vert \zeta(\sigma+it)\vert $$ **không** đối xứng qua $$\operatorname{Re}(s)=1/2$$ (bên trái thường lớn hơn bên phải); hàm $$\vert \xi\vert $$ mới đối xứng gương, vì $$\xi(1-\sigma+it)=\xi(\sigma-it)=\overline{\xi(\sigma+it)}$$. Do đó **vị trí các không điểm** đối xứng qua đường này. Không cần thuộc lòng công thức cồng kềnh. Điều cốt lõi cần ghi nhớ là:
+Ngoài ra, Riemann còn khám phá ra **phương trình hàm** nối $$\zeta(s)$$ với $$\zeta(1-s)$$ (khi nhân thêm thừa số Gamma thích hợp, ta được hàm xi $$\xi(s)=\tfrac12 s(s-1)\pi^{-s/2}\Gamma(s/2)\zeta(s)$$ thỏa $$\xi(s)=\xi(1-s)$$). Lưu ý: chính $$\vert \zeta(\sigma+it)\vert $$ **không** đối xứng qua $$\operatorname{Re}(s)=1/2$$ (bên trái thường lớn hơn bên phải); hàm $$\vert \xi\vert $$ mới đối xứng gương, vì $$\xi(1-\sigma+it)=\xi(\sigma-it)=\overline{\xi(\sigma+it)}$$. Do đó **vị trí các không điểm** đối xứng qua đường này. Không cần thuộc lòng công thức cồng kềnh. Điều chính cần ghi nhớ là:
 
 1. Hàm zeta được định nghĩa hợp lệ ở cả bên trái đường $$\operatorname{Re}(s)=1$$, vượt xa miền hội tụ của chuỗi ban đầu.  
 2. Tính đối xứng $$s \leftrightarrow 1-s$$ của phương trình hàm biến đường thẳng đứng $$\operatorname{Re}(s)=1/2$$ thành **trục đối xứng tự nhiên** của toàn bộ hàm số.  
@@ -284,7 +284,7 @@ $$
 x^{\rho} = x^{\beta + i\gamma} = x^{\beta}\, e^{i\gamma \log x} = x^{\beta}\bigl(\cos(\gamma \log x) + i\sin(\gamma \log x)\bigr).
 $$
 
-Hãy dừng lại vài giây để chiêm ngưỡng dòng công thức này — đây chính là trái tim của bài học!
+Hãy dừng lại vài giây để chiêm ngưỡng dòng công thức này — đây chính là phần chính của bài học!
 - Phần ảo $$\gamma$$ đóng vai trò như **tần số** của một con sóng (theo thang $$\log x$$).
 - Phần thực $$\beta$$ quyết định **biên độ** $$x^{\beta}$$ của con sóng đó!
 
@@ -357,7 +357,7 @@ Năm 2004, Gourdon (cùng Demichel) kiểm tra $$10^{13}$$ không điểm đầu
 
 ### Các trường hợp tương tự trên trường hàm và trong hình học
 
-Với hàm zeta của đường cong (và đa tạp) trên trường hữu hạn, phiên bản tương tự của RH đã được **Weil** (cho đường cong) và **Deligne** (cho trường hợp tổng quát hơn) chứng minh. Đây là những trụ cột của hình học số học hiện đại, cho thấy các phát biểu "kiểu RH" có thể đúng trong những bối cảnh gần gũi, trong khi hàm zeta gốc trên $$\mathbb{Q}$$ vẫn còn mở.
+Với hàm zeta của đường cong (và đa tạp) trên trường hữu hạn, phiên bản tương tự của RH đã được **Weil** (cho đường cong) và **Deligne** (cho trường hợp tổng quát hơn) chứng minh. Đây là những phần chính của hình học số học hiện đại, cho thấy các phát biểu "kiểu RH" có thể đúng trong những bối cảnh gần gũi, trong khi hàm zeta gốc trên $$\mathbb{Q}$$ vẫn còn mở.
 
 ![Dòng thời gian]({{ site.baseurl }}/img/chapter_img/riemann_timeline.svg)
 

@@ -14,7 +14,7 @@ $$
 \langle q_f,t_f|q_i,t_i\rangle \;\sim\; \int \mathcal{D}q\; \exp\!\Big(\frac{i}{\hbar}S[q]\Big).
 $$
 
-Ý tưởng **tích phân đường (path integral)** này có sức gợi cảm phi thường: khi $$\hbar$$ nhỏ, các đường đi xa quỹ đạo cổ điển có pha quay cuồng và tự triệt tiêu lẫn nhau, chỉ còn các đường sát quỹ đạo cổ điển cộng hưởng cùng pha; còn hiện tượng giao thoa giữa các đường mang toàn bộ nội dung lượng tử. Thế nhưng dưới con mắt giải tích toán học, ký hiệu $$\mathcal{D}q$$ lại ẩn chứa một sự thật gai góc: nói chung **không tồn tại độ đo Lebesgue trên không gian vô hạn chiều các đường đi** với những tính chất mà nhà vật lý ngầm giả định. Bài này tách rạch ròi ba lớp — **ý tưởng**, **phần đã làm chặt chẽ được**, và **phần vẫn còn là lập luận trực quan** — để bạn đọc vững tay khi đi qua nhánh Cầu nối. Kiến thức nền: [không gian Hilbert và cơ học lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/); bài liên quan: [phân bố]({{ site.baseurl }}/contents/vi/chapter03/03_12_Distributions_Dirac/).
+Ý tưởng **tích phân đường (path integral)** này có sức gợi cảm phi thường: khi $$\hbar$$ nhỏ, các đường đi xa quỹ đạo cổ điển có pha quay cuồng và tự triệt tiêu lẫn nhau, chỉ còn các đường sát quỹ đạo cổ điển cộng hưởng cùng pha; còn hiện tượng giao thoa giữa các đường mang toàn bộ nội dung lượng tử. Thế nhưng dưới con mắt giải tích toán học, ký hiệu $$\mathcal{D}q$$ lại ẩn chứa một sự thật gai góc: nói chung **không tồn tại độ đo Lebesgue trên không gian vô hạn chiều các đường đi** với những tính chất mà nhà vật lý ngầm giả định. Bài này tách rạch ròi ba lớp — **ý tưởng**, **phần đã làm chặt chẽ được**, và **phần vẫn còn là lập luận trực quan** — để bạn đọc vững tay khi đi qua nhánh Liên kết. Kiến thức nền: [không gian Hilbert và cơ học lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/); bài liên quan: [phân bố]({{ site.baseurl }}/contents/vi/chapter03/03_12_Distributions_Dirac/).
 
 ---
 
@@ -113,7 +113,7 @@ Với **thời gian thực**, khó khăn còn nặng hơn một bậc: hàm dư�
 | Lý thuyết trường lượng tử nhiễu loạn | Chuỗi hình thức các giản đồ Feynman | Rất mạnh; nhưng không phải định nghĩa phi nhiễu loạn |
 | Dựng Yang–Mills 4 chiều | Độ đo liên tục và khe khối lượng | [Bài toán Clay còn mở]({{ site.baseurl }}/contents/vi/chapter01/01_10_Yang_Mills_Mass_Gap/) |
 
-Để thấy độ chặt chẽ hoạt động ra sao trong thực tế, hãy nhìn vào hai trụ cột đầu bảng:
+Để thấy độ chặt chẽ hoạt động ra sao trong thực tế, hãy nhìn vào hai phần chính đầu bảng:
 - **Công thức tích Trotter** viết $$e^{-it(T+V)/\hbar} = \lim_{N\to\infty}\bigl(e^{-i\frac{t}{N}T/\hbar}e^{-i\frac{t}{N}V/\hbar}\bigr)^N$$ — mỗi bước nhỏ tách riêng phần động năng $$T$$ và thế năng $$V$$, biện minh chặt chẽ cho việc cắt lát thời gian của cơ học lượng tử với thế năng đủ tốt.
 - **Công thức Feynman–Kac** biểu diễn nghiệm của phương trình nhiệt có thế năng $$\partial_\tau u = \frac{1}{2}\Delta u - V(x)u$$ trực tiếp như kỳ vọng $$\mathbb{E}_x\bigl[e^{-\int_0^\tau V(B_s)\,ds} u_0(B_\tau)\bigr]$$ lấy theo chuyển động Brown $$B_s$$ — hoàn toàn chuẩn mực theo lý thuyết xác suất hiện đại!
 

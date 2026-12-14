@@ -36,11 +36,11 @@ Sau bài này, bạn cần:
 
 ## Kiến thức cần nhớ: Tổ hợp cộng tính và Phương pháp xác suất là gì, nghiên cứu những gì?
 
-Người vừa tốt nghiệp đại học thường học xác suất như một công cụ thống kê để phân tích dữ liệu nhiễu, và học tổ hợp như nghệ thuật đếm chỉnh hợp, hoán vị. Nhưng trong toán học hiện đại, sự kết hợp giữa chúng đã khai sinh ra ba trụ cột sống động đứng sau bài học này:
+Người vừa tốt nghiệp đại học thường học xác suất như một công cụ thống kê để phân tích dữ liệu nhiễu, và học tổ hợp như nghệ thuật đếm chỉnh hợp, hoán vị. Nhưng trong toán học hiện đại, sự kết hợp giữa chúng đã khai sinh ra ba phần chính sống động đứng sau bài học này:
 
 ### 1. Phương pháp xác suất (The Probabilistic Method)
 
-Do Paul Erdős khởi xướng năm 1947, đây là nghệ thuật *dùng xác suất để chứng minh những định lý hoàn toàn tất định*. Thay vì vất vả vẽ ra một cấu hình thỏa mãn tính chất $$P$$, ta tạo ra một không gian cấu hình ngẫu nhiên và tính kỳ vọng số "lỗi" (số chỗ vi phạm tính chất $$P$$). Nếu kỳ vọng số lỗi $$\mathbb{E}[\text{lỗi}] < 1$$, thì chắc chắn phải tồn tại ít nhất một cấu hình có **0 lỗi** — dù ta chưa cần biết mặt mũi nó ra sao! Cách tư duy này ngày nay là xương sống của khoa học máy tính lý thuyết, lý thuyết đồ thị ngẫu nhiên và thiết kế thuật toán.
+Do Paul Erdős khởi xướng năm 1947, đây là nghệ thuật *dùng xác suất để chứng minh những định lý hoàn toàn tất định*. Thay vì vất vả vẽ ra một cấu hình thỏa mãn tính chất $$P$$, ta tạo ra một không gian cấu hình ngẫu nhiên và tính kỳ vọng số "lỗi" (số chỗ vi phạm tính chất $$P$$). Nếu kỳ vọng số lỗi $$\mathbb{E}[\text{lỗi}] < 1$$, thì chắc chắn phải tồn tại ít nhất một cấu hình có **0 lỗi** — dù ta chưa cần biết mặt mũi nó ra sao! Cách tư duy này ngày nay là phần chính của khoa học máy tính lý thuyết, lý thuyết đồ thị ngẫu nhiên và thiết kế thuật toán.
 
 ### 2. Tổ hợp cộng tính (Additive Combinatorics)
 

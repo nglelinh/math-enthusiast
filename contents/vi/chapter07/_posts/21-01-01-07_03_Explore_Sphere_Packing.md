@@ -39,7 +39,7 @@ Sau bài thực hành, bạn có thể:
 
 ## Kiến thức cần nhớ: Hình học rời rạc, Lý thuyết lưới và Giải tích Fourier nghiên cứu những gì?
 
-Thoạt nghe, xếp cam hay xếp đạn đại bác giống chuyện thủ công hơn là toán học cao cấp. Nhưng khi nâng lên $$\mathbb{R}^n$$, bài toán xếp cầu lại là giao lộ của ba nhánh toán học và kỹ thuật cực kỳ mạnh mẽ:
+Thoạt nghe, xếp cam hay xếp đạn đại bác giống chuyện thủ công hơn là toán học cao cấp. Nhưng khi nâng lên $$\mathbb{R}^n$$, bài toán xếp cầu lại là giao lộ của ba nhánh toán học và kỹ thuật rất hữu ích:
 
 ### 1. Hình học rời rạc và Lý thuyết lưới (Discrete Geometry & Lattice Theory)
 
@@ -149,7 +149,7 @@ Lưới $$E_8$$ và lưới Leech có tính đối xứng đặc biệt: số ve
 
 ### 1.5 Ý tưởng Cohn–Elkies trong một đoạn
 
-Nói gọn lại: bài toán hình học "xếp quả cầu sao cho dày nhất" đã được dịch thành **bài toán thiết kế một hàm giải tích $$f$$** thỏa điều kiện dấu của $$f$$ và $$\hat f$$. Để cận này khớp khít với một lưới cho trước, $$f$$ cần triệt tiêu đúng tại các khoảng cách của lưới đó. Dạng modula cung cấp đúng những hàm kỳ diệu như vậy ở chiều 8 và chiều 24. Bạn không cần tự dựng $$f$$; điều cốt lõi cần nắm là **tư duy chuyển đổi ngôn ngữ** từ hình học rời rạc sang giải tích điều hòa.
+Nói gọn lại: bài toán hình học "xếp quả cầu sao cho dày nhất" đã được dịch thành **bài toán thiết kế một hàm giải tích $$f$$** thỏa điều kiện dấu của $$f$$ và $$\hat f$$. Để cận này khớp khít với một lưới cho trước, $$f$$ cần triệt tiêu đúng tại các khoảng cách của lưới đó. Dạng modula cung cấp đúng những hàm kỳ diệu như vậy ở chiều 8 và chiều 24. Bạn không cần tự dựng $$f$$; điều chính cần nắm là **tư duy chuyển đổi ngôn ngữ** từ hình học rời rạc sang giải tích điều hòa.
 
 ### 1.6 Những điều lạ trong không gian nhiều chiều
 
@@ -275,8 +275,8 @@ Video dùng để **định hướng và làm quen với cách làm nghiên cứ
 
 **Thứ tự xem gợi ý**
 
-1. **Cốt lõi** — Viazovska — bài giảng Einstein về xếp cầu: [https://www.youtube.com/watch?v=fH6KNlUJux0](https://www.youtube.com/watch?v=fH6KNlUJux0).  
-2. **Cốt lõi** — Viazovska — nhập môn bài toán xếp cầu (ICMU): [https://www.youtube.com/watch?v=VR3Ezxo5wo8](https://www.youtube.com/watch?v=VR3Ezxo5wo8).  
+1. **Ý chính** — Viazovska — bài giảng Einstein về xếp cầu: [https://www.youtube.com/watch?v=fH6KNlUJux0](https://www.youtube.com/watch?v=fH6KNlUJux0).  
+2. **Ý chính** — Viazovska — nhập môn bài toán xếp cầu (ICMU): [https://www.youtube.com/watch?v=VR3Ezxo5wo8](https://www.youtube.com/watch?v=VR3Ezxo5wo8).  
 3. **Nghiên cứu** — Viazovska — Simons Lecture ngày 1 (MIT): [https://www.youtube.com/watch?v=mf_XOB7594c](https://www.youtube.com/watch?v=mf_XOB7594c).  
 4. **Trực giác** — Numberphile — về quả cầu trong không gian nhiều chiều: [https://www.youtube.com/watch?v=mceaM2_zQd8](https://www.youtube.com/watch?v=mceaM2_zQd8).  
 

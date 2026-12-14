@@ -38,7 +38,7 @@ After this studio you should be able to:
 
 ## Key ideas: What Is Modern Mathematical Physics and What Does It Study?
 
-Many university graduates assume "mathematical physics" just means using calculus to solve physics homework. In reality, modern **Mathematical Physics** is a dramatic two-way conversation resting on three pillars:
+Many university graduates assume "mathematical physics" just means using calculus to solve physics homework. In reality, modern **Mathematical Physics** is a dramatic two-way conversation resting on three main parts:
 
 ### 1. Mathematics Gives Physics Rigorous Foundations (Functional Analysis & Spectral Theory)
 

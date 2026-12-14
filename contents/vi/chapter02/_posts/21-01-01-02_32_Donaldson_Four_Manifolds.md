@@ -125,7 +125,7 @@ Không gian 5 chiều $$\mathcal{M}$$ không compact vì một instanton có th�
 Cắt bỏ một lân cận nhỏ quanh từng điểm kỳ dị nón (lộ ra $$m$$ bản sao biên là $$\pm\mathbb{CP}^2$$), không gian 5 chiều $$\overline{\mathcal{M}}$$ trở thành một **cobordism 5 chiều** nối liền đa tạp $$X$$ với tổng rời của $$m$$ bản sao $$\pm\mathbb{CP}^2$$!
 Vì chỉ số (signature) là bất biến qua cobordism và $$Q_X$$ xác định dương (chỉ số bằng hạng $$b_2$$), ta lập tức có $$m \ge b_2$$ — nghĩa là tồn tại ít nhất $$b_2$$ lớp độc lập có tự giao $$\alpha_i \cdot \alpha_i = 1$$! Một bài toán đại số tuyến tính ngắn gọn lập tức ép dạng giao $$Q_X$$ phải **chéo hóa hoàn toàn về ma trận đơn vị $$I_{b_2}$$**!
 
-Tóm tắt cầu nối chấn động của Donaldson:
+Tóm tắt liên kết chấn động của Donaldson:
 
 $$
 \text{Đa tạp trơn 4D } X

@@ -10,7 +10,7 @@ categories:
 
 Trong toán học, có những giải thưởng lớn trao cho người chinh phục một đỉnh núi cụ thể — một giả thuyết trăm năm cuối cùng đã chịu khuất phục. Nhưng cũng có những giải thưởng trao cho người phát minh ra **một loại bản đồ và ngôn ngữ hoàn toàn mới**, khiến cả một vùng núi hiểm trở bỗng trở nên có thể đi lại được. Câu chuyện của **Peter Scholze** và **Huy chương Fields 2018** thuộc về kiểu thứ hai.
 
-Từ lâu, các nhà hình học số học sống giữa hai thế giới gần giống nhau như anh em sinh đôi nhưng ngăn cách nhau bởi một bức tường kỳ lạ: thế giới **đặc số 0** (nơi các số nguyên thông thường và số $$p$$-adic sinh sống) và thế giới **đặc số $$p$$** (nơi ta làm toán theo modulo số nguyên tố $$p$$, nên mọi phép tính đều có một đối xứng thần kỳ gọi là *phép Frobenius*). Nhiều định lý lớn đã được chứng minh xong ở đặc số $$p$$ nhưng lại bế tắc hoàn toàn ở đặc số $$0$$. Khi mới 24 tuổi, trong bài báo mốc năm 2012, Scholze đã sáng tạo ra **không gian perfectoid** và một cỗ máy phiên dịch gọi là **phép nghiêng** (*tilting*), biến những hiện tượng từng bị coi là cơn ác mộng (như *phân nhánh vô hạn*) thành chính chiếc cầu nối thông suốt giữa hai thế giới.
+Từ lâu, các nhà hình học số học sống giữa hai thế giới gần giống nhau như anh em sinh đôi nhưng ngăn cách nhau bởi một bức tường kỳ lạ: thế giới **đặc số 0** (nơi các số nguyên thông thường và số $$p$$-adic sinh sống) và thế giới **đặc số $$p$$** (nơi ta làm toán theo modulo số nguyên tố $$p$$, nên mọi phép tính đều có một đối xứng thần kỳ gọi là *phép Frobenius*). Nhiều định lý lớn đã được chứng minh xong ở đặc số $$p$$ nhưng lại bế tắc hoàn toàn ở đặc số $$0$$. Khi mới 24 tuổi, trong bài báo mốc năm 2012, Scholze đã sáng tạo ra **không gian perfectoid** và một cỗ máy phiên dịch gọi là **phép nghiêng** (*tilting*), biến những hiện tượng từng bị coi là cơn ác mộng (như *phân nhánh vô hạn*) thành chính chiếc liên kết thông suốt giữa hai thế giới.
 
 **Mạch bài học:** Kiến thức cần nhớ (tính tay số $$5$$-adic, phép màu Frobenius ở đặc số $$p$$, vì sao phép nhớ tạo ra bức tường) → Đặc số hỗn hợp → Giải thích 4 bước: trích căn bậc $$p$$, không gian perfectoid, phép nghiêng $$X \mapsto X^\flat$$ và đơn đạo trọng số → Tác động nền tảng & toán học cô đặc.
 
@@ -58,7 +58,7 @@ Làm đầy $$\mathbb{Q}$$ theo chuẩn $$p$$-adic cho ta **trường số $$p$$
 ### 2. Thế giới đặc số $$p$$ và phép màu Frobenius (Tính tay với $$p = 3$$)
 Bây giờ hãy nhìn "người anh em song sinh" của $$\mathbb{Q}_p$$: đó là trường chuỗi Laurent $$\mathbb{F}_p((t))$$ gồm các chuỗi $$\sum_{k \ge k_0} a_k t^k$$ với hệ số $$a_k \in \mathbb{F}_p = \{0, \dots, p-1\}$$, chỉ khác là ta thay số nguyên tố $$p$$ bằng biến hình thức $$t$$ và đặt $$p = 0$$ (**đặc số $$p$$**)!
 
-Thế giới đặc số $$p$$ có một siêu năng lực mà đặc số $$0$$ không có: **phép nâng lũy thừa $$p$$ (phép Frobenius)** $$\varphi(x) = x^p$$ bảo toàn phép cộng! Thử ngay với $$p = 3$$:
+Thế giới đặc số $$p$$ có một điểm mạnh mà đặc số $$0$$ không có: **phép nâng lũy thừa $$p$$ (phép Frobenius)** $$\varphi(x) = x^p$$ bảo toàn phép cộng! Thử ngay với $$p = 3$$:
 
 $$
 (x + y)^3 = x^3 + 3x^2y + 3xy^2 + y^3 \;\equiv\; x^3 + y^3 \pmod 3.
@@ -175,7 +175,7 @@ Video dài khoảng 55 giây (có thuyết minh tiếng Việt giọng Algenib):
 |-----------------|--------|
 | Giải một giả thuyết cổ điển | Perelman (Poincaré / hình học hóa) |
 | Tìm chính xác cấu hình tối ưu | Viazovska ($$E_8$$) |
-| Chứng minh một bổ đề so sánh then chốt | Ngô (Bổ đề Cơ bản) |
+| Chứng minh một bổ đề so sánh quan trọng | Ngô (Bổ đề Cơ bản) |
 | **Viết lại nền tảng / hệ tọa độ** | **Scholze (perfectoid)** |
 
 **Nghịch lý đáng nhớ:** Trong lý thuyết số cổ điển, mở rộng trường phân nhánh càng mạnh càng bị coi là "ác mộng" khó kiểm soát. Vậy mà Scholze lại **cố ý đi thẳng vào vùng phân nhánh vô hạn cực mạnh** (gắn thêm vô hạn căn bậc $$p$$) để đổi lấy một phép đối xứng hoàn hảo khiến bức tường giữa đặc số 0 và đặc số $$p$$ sụp đổ!

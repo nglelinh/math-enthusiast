@@ -34,7 +34,7 @@ Sau bài học, bạn có thể: phát biểu chính xác Định lý Fermat v�
 
 ## Kiến thức cần nhớ: Lý thuyết số, đường cong elliptic và dạng modular là gì và nghiên cứu những gì?
 
-Nếu bạn tốt nghiệp đại học ngành kỹ thuật hay khoa học tự nhiên, hẳn bạn quen với giải tích thực và đại số tuyến tính, nhưng nghe đến "đường cong elliptic" hay "dạng modular" có thể thấy như hai thuật ngữ đến từ hành tinh khác. Thật ra, trực giác phía sau chúng đứng trên ba trụ cột vô cùng đẹp và dễ nắm bắt:
+Nếu bạn tốt nghiệp đại học ngành kỹ thuật hay khoa học tự nhiên, hẳn bạn quen với giải tích thực và đại số tuyến tính, nhưng nghe đến "đường cong elliptic" hay "dạng modular" có thể thấy như hai thuật ngữ đến từ hành tinh khác. Thật ra, trực giác phía sau chúng đứng trên ba phần chính vô cùng đẹp và dễ nắm bắt:
 
 ### 1. Lý thuyết số và phương trình Diophantine
 Lý thuyết số nghiên cứu các quy luật ẩn giấu của số nguyên và số nguyên tố. Một nhánh cổ điển là **phương trình Diophantine**: tìm nghiệm nguyên (hoặc hữu tỷ) của các phương trình đa thức, như $$a^2 + b^2 = c^2$$ (bộ ba Pytago, có vô số nghiệm như $$3^2 + 4^2 = 5^2$$) hay $$a^n + b^n = c^n$$. Cái khó của phương trình nghiệm nguyên là ta không thể dùng đạo hàm hay phương pháp xấp xỉ số thực: chỉ cần nghiệm lệch khỏi số nguyên $$0.00001$$ là hoàn toàn vô nghĩa!
@@ -45,7 +45,7 @@ Lý thuyết số nghiên cứu các quy luật ẩn giấu của số nguyên v
 ### 3. Dạng modular và "Mã ADN giải tích" $$c_p$$
 **Dạng modular (Modular Form)** lại thuộc về một thế giới hoàn toàn khác: **giải tích phức**. Đó là những hàm số $$f(z)$$ sống trên nửa mặt phẳng trên của mặt phẳng phức ($$\operatorname{Im}(z) > 0$$) nhưng mang tính đối xứng khổng lồ: giá trị của hàm biến đổi theo một quy luật cực kỳ chặt dưới hàng vô hạn phép biến đổi phân tuyến tính $$z \mapsto \frac{az+b}{cz+d}$$ với $$ad - bc = 1$$. Vì có tính tuần hoàn $$f(z+1) = f(z)$$, dạng modular có thể khai triển thành chuỗi Fourier $$f(z) = \sum_{n=1}^{\infty} c_n q^n$$ (với $$q = e^{2\pi i z}$$). Dãy hệ số $$(c_2, c_3, c_5, c_7, \dots)$$ là **mã ADN giải tích** của dạng modular.
 
-**Cú sốc của thế kỷ XX (Định lý Modular):** Hai thế giới hoàn toàn xa lạ—một bên là phương trình bậc ba đếm điểm trên số nguyên, một bên là hàm phức siêu đối xứng—lại có **cùng một bảng mã ADN**! Mọi đường cong elliptic trên $$\mathbb{Q}$$ đều có một dạng modular "song sinh" sao cho $$a_p = c_p$$ với hầu hết mọi số nguyên tố $$p$$. Chính chiếc cầu nối tưởng như phép màu này đã hạ gục Định lý Cuối cùng của Fermat.
+**Cú sốc của thế kỷ XX (Định lý Modular):** Hai thế giới hoàn toàn xa lạ—một bên là phương trình bậc ba đếm điểm trên số nguyên, một bên là hàm phức siêu đối xứng—lại có **cùng một bảng mã ADN**! Mọi đường cong elliptic trên $$\mathbb{Q}$$ đều có một dạng modular "song sinh" sao cho $$a_p = c_p$$ với hầu hết mọi số nguyên tố $$p$$. Chính chiếc liên kết tưởng như phép màu này đã hạ gục Định lý Cuối cùng của Fermat.
 
 ---
 
@@ -212,7 +212,7 @@ Có ba lý do thuyết phục cho nhận định ấy:
 
 **Bộ công cụ mới trở thành chuẩn mực.** Vành biến dạng, định lý nâng modular $$R = \mathbb{T}$$ và kỹ thuật ghép Taylor–Wiles nhanh chóng vượt ra ngoài Định lý Fermat để giải quyết hàng loạt giả thuyết lớn khác (như Giả thuyết Sato–Tate về phân bố thống kê của dãy $$a_p$$, hay Giả thuyết Serre về tính modular).
 
-**Niềm tin mới vào cầu nối hình học–số học.** Trước thập niên 1990, nhiều người vẫn nghi ngờ liệu những cầu nối trừu tượng kiểu Langlands có đủ sức giải quyết các phương trình nghiệm nguyên cụ thể hay không. Chiến thắng của Wiles chứng minh rằng những phương trình tưởng như "bất khả xâm phạm" lại có thể mở khóa bằng hình học và đối xứng.
+**Niềm tin mới vào liên kết hình học–số học.** Trước thập niên 1990, nhiều người vẫn nghi ngờ liệu những liên kết trừu tượng kiểu Langlands có đủ sức giải quyết các phương trình nghiệm nguyên cụ thể hay không. Chiến thắng của Wiles chứng minh rằng những phương trình tưởng như "bất khả xâm phạm" lại có thể mở khóa bằng hình học và đối xứng.
 
 **Tổ chức lại chương trình đào tạo.** Lý thuyết số ở bậc cao học trên toàn thế giới được tái cấu trúc xoay quanh biểu diễn Galois, tính modular và dạng tự đẳng cấu. Giải Abel 2016 vinh danh cả một định lý lừng danh lẫn **sự tái sinh của hình học số học**.
 
@@ -224,7 +224,7 @@ Wiles công bố chứng minh lần đầu tại Viện Isaac Newton (Cambridge)
 
 Sách báo phổ thông đôi khi lãng mạn hóa hình ảnh Wiles như một "nhà ẩn sĩ đơn độc". Thực tế đẹp hơn và trung thực hơn nhiều: dù Wiles thực sự làm việc trong bí mật để tránh phân tâm, ông đứng trên đôi vai của cả một thế hệ khổng lồ—từ Taniyama, Shimura, Weil, Langlands, Mazur cho đến Frey, Serre, Ribet, Tunnell và Taylor. Tài liệu của Giải Abel luôn nhấn mạnh chuỗi tiếp sức tập thể ấy.
 
-Cần lưu ý thêm: máy tính **không** đóng vai trò cốt lõi trong chứng minh. Việc kiểm tra bằng máy tính cho hàng triệu số mũ có giá trị lịch sử, nhưng chứng minh của Wiles là một công trình lý thuyết thuần túy do trí tuệ con người kiến tạo.
+Cần lưu ý thêm: máy tính **không** đóng vai trò quan trọng trong chứng minh. Việc kiểm tra bằng máy tính cho hàng triệu số mũ có giá trị lịch sử, nhưng chứng minh của Wiles là một công trình lý thuyết thuần túy do trí tuệ con người kiến tạo.
 
 ### "Nửa ổn định" nghĩa là gì, nói ngắn gọn
 
@@ -238,7 +238,7 @@ Khi bạn xét một đường cong elliptic trên $$\mathbb{Q}$$ theo modulo m�
 
 | Khẳng định | Sửa lại |
 |------------|-------|
-| "Wiles chỉ kiểm tra bằng máy tính." | Cốt lõi là định lý modular do con người chứng minh. |
+| "Wiles chỉ kiểm tra bằng máy tính." | Ý chính là định lý modular do con người chứng minh. |
 | "Fermat đã có chứng minh tổng quát." | Trước Wiles không có chứng minh nào được chấp nhận. |
 | "Wiles chứng minh tính modular cho mọi đường cong elliptic trên $$\mathbb{Q}$$." | Ông chứng minh trường hợp **nửa ổn định**, đủ cho Định lý Fermat; trường hợp đầy đủ được chứng minh sau (BCDT). |
 | "Tính modular nghĩa là chương trình Langlands đã xong." | Đó là một trường hợp lớn trong một chương trình rộng hơn nhiều. |
@@ -257,8 +257,8 @@ Video dùng để **định hướng và làm quen với không khí nghiên c�
 
 **Thứ tự xem gợi ý**
 
-1. **Cốt lõi** — Bài giảng Abel của Wiles — FLT abelian/non-abelian: [https://www.youtube.com/watch?v=4t1mgEBx1nQ](https://www.youtube.com/watch?v=4t1mgEBx1nQ).  
-2. **Cốt lõi** — Darmon — Wiles' marvelous proof: [https://www.youtube.com/watch?v=oqMaziDIBYY](https://www.youtube.com/watch?v=oqMaziDIBYY).  
+1. **Ý chính** — Bài giảng Abel của Wiles — FLT abelian/non-abelian: [https://www.youtube.com/watch?v=4t1mgEBx1nQ](https://www.youtube.com/watch?v=4t1mgEBx1nQ).  
+2. **Ý chính** — Darmon — Wiles' marvelous proof: [https://www.youtube.com/watch?v=oqMaziDIBYY](https://www.youtube.com/watch?v=oqMaziDIBYY).  
 3. **Lịch sử** — Phỏng vấn Wiles của Giải Abel: [https://www.youtube.com/watch?v=cWKAzX5U85Q](https://www.youtube.com/watch?v=cWKAzX5U85Q).  
 4. **Định hướng** — Phỏng vấn trực tiếp Wiles (Oslo): [https://www.youtube.com/watch?v=baUlp5EWhCk](https://www.youtube.com/watch?v=baUlp5EWhCk).  
 5. **Định hướng** — Alex Bellos nói về Wiles và Định lý Fermat: [https://www.youtube.com/watch?v=2Pu4vZZu3JA](https://www.youtube.com/watch?v=2Pu4vZZu3JA).  

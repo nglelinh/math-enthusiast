@@ -18,9 +18,9 @@ Bài này bóc tách câu chuyện truyền cảm hứng ấy thành đúng cấ
 
 ---
 
-## Kiến thức cần nhớ: Lý thuyết nút, Tính slice và Tô pô 4 chiều đứng trên ba trụ cột nào?
+## Kiến thức cần nhớ: Lý thuyết nút, Tính slice và Tô pô 4 chiều đứng trên ba phần chính nào?
 
-Nếu bạn tốt nghiệp đại học và từng buộc dây giày, bạn có thể nắm ngay ba trụ cột toán học đằng sau định lý của Lisa Piccirillo:
+Nếu bạn tốt nghiệp đại học và từng buộc dây giày, bạn có thể nắm ngay ba phần chính toán học đằng sau định lý của Lisa Piccirillo:
 
 ### 1. Lý thuyết nút 3 chiều và Bất biến nút
 Một **nút** là một vòng dây kín nhúng trong không gian 3 chiều (hay mặt cầu $$S^3$$). Câu hỏi kinh điển của ngành là: *cho hai sơ đồ nút rối rắm, làm sao biết chúng có gỡ thành nhau được không?* Các nhà toán học phát minh ra **bất biến nút** — những đa thức (như đa thức Alexander–Conway, đa thức Jones) hay cấu trúc đồng điều (như đồng điều Khovanov) không đổi khi ta uốn nắn sợi dây. Ngoài toán thuần túy, lý thuyết nút còn ứng dụng trong sinh học phân tử (nghiên cứu cách enzyme topoisomerase gỡ rối chuỗi DNA xoắn kép) và hóa học polyme.
@@ -29,7 +29,7 @@ Một **nút** là một vòng dây kín nhúng trong không gian 3 chiều (hay
 Hãy hình dung một quả bóng 3D cắt ngang mặt phẳng 2D tạo ra vết cắt là một đường tròn. Nâng lên thêm một chiều: đặt nút $$K$$ trên biên $$S^3$$ của **quả cầu 4 chiều đặc** $$B^4$$ và hỏi liệu $$K$$ có phải là biên của một **đĩa 2 chiều** $$\Delta \subset B^4$$ không tự cắt hay không? Nếu đĩa đó *khả vi trơn*, ta gọi $$K$$ là **slice trơn**; nếu chỉ đòi hỏi đĩa *liên tục phẳng địa phương*, ta gọi $$K$$ là **slice tô pô**. Vì chiều 4 là chiều duy nhất mà thế giới trơn và thế giới tô pô tách biệt sâu sắc, tồn tại những nút slice tô pô nhưng không slice trơn — và nút Conway chính là bài kiểm tra tinh tế nhất cho khe nứt đó.
 
 ### 3. 0-vết (Knot Trace) và Chiến lược nút sinh đôi
-Thay vì nghiên cứu trực tiếp nút $$K$$ trong 3 chiều, các nhà tô pô gắn thêm một "quai cầm" 4 chiều (2-handle) dọc theo $$K$$ lên biên quả cầu $$B^4$$ để tạo ra đa tạp 4 chiều $$X(K)$$ gọi là **0-vết**. Hai nút khác nhau $$K$$ và $$K'$$ vẫn có thể đúc ra cùng một đa tạp 4 chiều $$X(K) \cong X(K')$$ — khi đó chúng **bắt buộc phải cùng slice hoặc cùng không slice**, mở ra cánh cửa chuyển sang nút dễ đo hơn!
+Thay vì nghiên cứu trực tiếp nút $$K$$ trong 3 chiều, các nhà tô pô gắn thêm một "quai cầm" 4 chiều (2-handle) dọc theo $$K$$ lên biên quả cầu $$B^4$$ để tạo ra đa tạp 4 chiều $$X(K)$$ gọi là **0-vết**. Hai nút khác nhau $$K$$ và $$K'$$ vẫn có thể đúc ra cùng một đa tạp 4 chiều $$X(K) \cong X(K')$$ — khi đó chúng **bắt buộc phải cùng slice hoặc cùng không slice**, mở đường chuyển sang nút dễ đo hơn!
 
 ---
 

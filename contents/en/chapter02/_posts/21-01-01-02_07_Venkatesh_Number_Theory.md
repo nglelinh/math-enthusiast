@@ -199,7 +199,7 @@ Why does a question about prime numbers or $$L$$-functions suddenly yield to mat
 Suppose you want to estimate an $$L$$-function value $$L(\tfrac{1}{2}, \pi)$$ or count integer points on a sphere. Instead of staring at a raw infinite sum $$\sum a_n n^{-1/2}$$, represent that value as an **integral** (a *period*) of an automorphic form $$\varphi$$ over a geometric cycle or orbit inside $$G/\Gamma$$. Now the arithmetic quantity is literally an average of a wave along a geometric path.
 
 #### Step 2: Decompose the wave into spectral frequencies (representation theory)
-Just as Fourier analysis breaks a sound wave into pure frequencies, the Hilbert space $$L^2(G/\Gamma)$$ splits into irreducible representations of $$G$$. Crucially, the constant function (the uniform average) is separated from all non-constant oscillating waves by a **spectral gap**: non-trivial waves cannot linger near zero frequency.
+Just as Fourier analysis breaks a sound wave into pure frequencies, the Hilbert space $$L^2(G/\Gamma)$$ splits into irreducible representations of $$G$$. Importantly, the constant function (the uniform average) is separated from all non-constant oscillating waves by a **spectral gap**: non-trivial waves cannot linger near zero frequency.
 
 #### Step 3: Let the group flow mix and cancel oscillations (homogeneous dynamics)
 Because of the spectral gap, acting on the wave by matrix flows $$g_t$$ causes correlations between distant points to decay **exponentially fast** (quantitative mixing). Even if you only sample along a sparse subset of times, the fast decay of correlations forces the oscillating error terms to cancel out—producing a strict saving over the naive convexity bound!

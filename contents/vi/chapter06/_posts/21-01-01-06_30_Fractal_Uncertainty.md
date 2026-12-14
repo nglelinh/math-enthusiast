@@ -14,9 +14,9 @@ Câu trả lời là **không** — và định lý giải tích Fourier khẳng
 
 ---
 
-## Kiến thức cần nhớ: Giải tích bán cổ điển, Hỗn loạn lượng tử và Bất định fractal đứng trên ba trụ cột nào?
+## Kiến thức cần nhớ: Giải tích bán cổ điển, Hỗn loạn lượng tử và Bất định fractal đứng trên ba phần chính nào?
 
-Nếu bạn đã quen với biến đổi Fourier, phương trình sóng và hình ảnh tập Cantor từ toán đại học, ba trụ cột sau ghép thành toàn cảnh ngành toán học đằng sau FUP:
+Nếu bạn đã quen với biến đổi Fourier, phương trình sóng và hình ảnh tập Cantor từ toán đại học, ba phần chính sau ghép thành toàn cảnh ngành toán học đằng sau FUP:
 
 ### 1. Hình học fractal và Tính xốp (Porosity)
 Một tập fractal (như tập Cantor bỏ phần ba giữa) có tổng độ dài bằng $$0$$ nhưng không hề "nằm gọn trong một khoảng nhỏ" — nó trải rộng khắp đoạn $$[0,1]$$, nên bất đẳng thức phương sai cổ điển không xử lý được! Thay vì đo độ dài hay phương sai, hình học fractal dùng khái niệm **tính xốp**: phóng to bất kỳ phần nào của tập ở mọi thang đo, ta luôn tìm thấy một lỗ trống chiếm một tỷ lệ cố định.
@@ -159,7 +159,7 @@ Khi đã có FUP nhiều chiều, các lập luận không định xứ vốn ch
 
 Mục tiêu mạnh hơn nữa là **tính ergodic duy nhất lượng tử** (quantum unique ergodicity, **QUE**): các hàm riêng năng lượng cao của hệ hỗn loạn không chỉ buộc phải *chạm tới* mọi miền mở (không định xứ), mà còn phải **phân bố đều tuyệt đối** — nhìn gần thì sóng gợn hỗn loạn, nhìn xa thì mật độ năng lượng đều tăm tắp như một mảng màu phẳng, giống tranh ấn tượng của Monet. Rudnick và Sarnak (1994) phỏng đoán QUE cho mọi đa tạp compact có độ cong âm. Trường hợp số học (các hàm riêng Hecke trên mặt số học) đã được Elon Lindenstrauss chứng minh năm 2006 (mang về Huy chương Fields 2010; Kannan Soundararajan hoàn tất trường hợp mặt modular không compact năm 2010). Nhưng trường hợp hình học tổng quát vẫn là **một giả thuyết lớn còn mở**. FUP là một nguyên liệu quý giá người ta hy vọng sẽ tiến gần hơn tới lời giải, chứ chưa phải lời giải trọn vẹn.
 
-**Bài liên quan trong khóa học.** Cách nghĩ hình học (hình ống, tính xốp, cấm tập trung quá nhiều trên đường thẳng) có họ hàng gần với bài toán Kakeya và bài toán hạn chế (restriction) trong [giải tích điều hòa của Wang]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/). FUP không phải bài toán Kakeya, và ngược lại. Chúng chung một trực giác cốt lõi: **sự tập trung của biến đổi Fourier thực chất là một bài toán hình học**.
+**Bài liên quan trong khóa học.** Cách nghĩ hình học (hình ống, tính xốp, cấm tập trung quá nhiều trên đường thẳng) có họ hàng gần với bài toán Kakeya và bài toán hạn chế (restriction) trong [giải tích điều hòa của Wang]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/). FUP không phải bài toán Kakeya, và ngược lại. Chúng chung một trực giác chính: **sự tập trung của biến đổi Fourier thực chất là một bài toán hình học**.
 
 ---
 

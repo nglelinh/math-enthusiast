@@ -27,7 +27,7 @@ Sau bài này, bạn có thể: mô tả vai trò thể chế của giải Abel 
 
 ## Kiến thức cần nhớ: Hệ sinh thái toán học nghiên cứu và "toán học hạ tầng" là gì?
 
-Ở bậc phổ thông và những năm đầu đại học, ta thường hình dung toán học như một cuộc thi giải từng bài toán độc lập: cho đề bài, tìm lời giải, xong rồi chuyển sang bài tiếp theo. Thế nhưng ở tầng nghiên cứu hiện đại, toán học vận hành giống một **hệ sinh thái kiến trúc** gồm ba trụ cột bổ sung chặt chẽ cho nhau:
+Ở bậc phổ thông và những năm đầu đại học, ta thường hình dung toán học như một cuộc thi giải từng bài toán độc lập: cho đề bài, tìm lời giải, xong rồi chuyển sang bài tiếp theo. Thế nhưng ở tầng nghiên cứu hiện đại, toán học vận hành giống một **hệ sinh thái kiến trúc** gồm ba phần chính bổ sung chặt chẽ cho nhau:
 
 ### 1. Chinh phục đỉnh núi (Giải bài toán mở nổi tiếng)
 Đây là những câu hỏi đã tồn tại hàng thập kỷ hoặc hàng thế kỷ với câu trả lời rõ ràng (ví dụ Định lý Cuối cùng của Fermat hay Giả thuyết Poincaré). Công chúng rất dễ cảm nhận sức hấp dẫn của dạng đóng góp này, nhưng trên thực tế, để leo tới đỉnh núi, nhà toán học gần như luôn cần những con đường và thiết bị leo núi do nhiều thế hệ trước xây dựng sẵn.
@@ -35,8 +35,8 @@ Sau bài này, bạn có thể: mô tả vai trò thể chế của giải Abel 
 ### 2. Xây dựng hạ tầng (Ngôn ngữ, Ước lượng và Bộ công cụ chuẩn)
 Đó là khi một nhà toán học tạo ra một ngôn ngữ mới (như *bó* của Serre, *$$D$$-module* của Kashiwara) hoặc một bộ ước lượng giải tích chuẩn mực (như *tính compact* của Uhlenbeck, *bất đẳng thức tập trung* của Talagrand). Nó không nhất thiết gắn với một bài toán đố nổi tiếng, nhưng nó biến những phép tính bất khả thi trước đây thành thao tác thường quy cho hàng nghìn nhà nghiên cứu sau đó.
 
-### 3. Xây cầu nối (Từ điển dịch giữa các lĩnh vực)
-Nhiều đột phá rực rỡ nhất xảy ra khi ai đó phát hiện hai nhánh toán tưởng như xa lạ thực chất đang nói về cùng một đối tượng: *định lý chỉ số* Atiyah–Singer dịch phương trình vi phân sang tôpô; *tính modular* của Wiles dịch số học sang giải tích phức; *động lực thuần nhất* của Furstenberg–Margulis dịch bài toán số nguyên sang quỹ đạo nhóm Lie. Giải Abel đặc biệt nhạy bén với giá trị của cả ba trụ cột này, nhất là trụ cột 2 và 3.
+### 3. Xây liên kết (Từ điển dịch giữa các lĩnh vực)
+Nhiều đột phá rực rỡ nhất xảy ra khi ai đó phát hiện hai nhánh toán tưởng như xa lạ thực chất đang nói về cùng một đối tượng: *định lý chỉ số* Atiyah–Singer dịch phương trình vi phân sang tôpô; *tính modular* của Wiles dịch số học sang giải tích phức; *động lực thuần nhất* của Furstenberg–Margulis dịch bài toán số nguyên sang quỹ đạo nhóm Lie. Giải Abel đặc biệt nhạy bén với giá trị của cả ba phần chính này, nhất là phần chính 2 và 3.
 
 ---
 
@@ -46,22 +46,22 @@ Trong suốt phần lớn thế kỷ XX, toán học không có một giải th�
 
 Nhưng toán học không chỉ tiến lên bằng những tia chớp. Nó còn được định hình bởi những *hệ thời tiết* dài hạn: một thập niên miệt mài xây dựng các đánh giá giải tích trở thành chuẩn mực, những "cuốn từ điển" nối liền hai phạm trù cách xa nhau, hay những định lý nền tảng giúp cả thế hệ sau chứng minh được các kết quả chói sáng. Những công trình ấy thường chỉ thật sự chín muồi sau tuổi 40, hoặc kết tinh qua hàng chục bài báo nối tiếp nhau thay vì một công bố duy nhất. Giải Abel ra đời vào năm 2003 để tôn vinh kiểu **đóng góp sâu và bền** ấy, không đặt trần tuổi tác; và nhịp trao hằng năm giúp toán học thuần túy luôn có một ngày hội lớn trước công chúng thế giới.
 
-Cái tên **Niels Henrik Abel** cũng mang một ý nghĩa sâu sắc. Trong cuộc đời ngắn ngủi chỉ 26 năm (1802–1829), nhà toán học Na Uy này đã chứng minh rằng phương trình đa thức bậc năm tổng quát không thể giải bằng căn thức (đặt viên gạch nền cho lý thuyết nhóm và lý thuyết Galois), đồng thời biến đổi hoàn toàn lý thuyết hàm elliptic. Hậu duệ trực tiếp của những ý tưởng ấy ngày nay nằm ở trái tim của hình học đại số, giải tích phức và lý thuyết số. Đặt tên Abel cho một giải thưởng trọn đời là một lời tuyên ngôn về tính liên tục: giá trị của toán học được đo bằng chiều sâu qua nhiều thế kỷ, chứ không phải mốt nhất thời.
+Cái tên **Niels Henrik Abel** cũng mang một ý nghĩa sâu sắc. Trong cuộc đời ngắn ngủi chỉ 26 năm (1802–1829), nhà toán học Na Uy này đã chứng minh rằng phương trình đa thức bậc năm tổng quát không thể giải bằng căn thức (đặt thành phần cơ bản cho lý thuyết nhóm và lý thuyết Galois), đồng thời biến đổi hoàn toàn lý thuyết hàm elliptic. Hậu duệ trực tiếp của những ý tưởng ấy ngày nay nằm ở phần chính của hình học đại số, giải tích phức và lý thuyết số. Đặt tên Abel cho một giải thưởng trọn đời là một lời tuyên ngôn về tính liên tục: giá trị của toán học được đo bằng chiều sâu qua nhiều thế kỷ, chứ không phải mốt nhất thời.
 
 ---
 
 ## 2. Các lời trích dẫn thường nhấn mạnh điều gì
 
-Mở bất kỳ lời trích dẫn (*citation*) nào trên [abelprize.no](https://abelprize.no/), bạn sẽ lập tức nhận ra một sắc thái rất riêng: hội đồng hiếm khi chỉ gọi tên một phương trình duy nhất, mà luôn nhấn mạnh **cả sự nghiệp**, **phương pháp trở thành công cụ**, và **cầu nối giữa các lĩnh vực**. Hãy thử đọc lướt mười lời trích dẫn tiêu biểu trong chương này:
+Mở bất kỳ lời trích dẫn (*citation*) nào trên [abelprize.no](https://abelprize.no/), bạn sẽ lập tức nhận ra một sắc thái rất riêng: hội đồng hiếm khi chỉ gọi tên một phương trình duy nhất, mà luôn nhấn mạnh **cả sự nghiệp**, **phương pháp trở thành công cụ**, và **liên kết giữa các lĩnh vực**. Hãy thử đọc lướt mười lời trích dẫn tiêu biểu trong chương này:
 
-- **Serre (2003):** vai trò then chốt trong việc *định hình* dạng hiện đại của tôpô, hình học đại số và lý thuyết số (giải Abel đầu tiên).  
+- **Serre (2003):** vai trò quan trọng trong việc *định hình* dạng hiện đại của tôpô, hình học đại số và lý thuyết số (giải Abel đầu tiên).  
 - **Atiyah & Singer (2004):** khám phá và chứng minh định lý chỉ số, *nối* tôpô, hình học và giải tích, đồng thời *xây những cây cầu* nổi bật sang vật lý lý thuyết.  
 - **Wiles (2016):** chứng minh Định lý Cuối cùng của Fermat *thông qua* tính modular của các đường cong elliptic nửa ổn định, *mở ra một kỷ nguyên mới* trong lý thuyết số.  
 - **Uhlenbeck (2019):** những thành tựu *tiên phong* về PDE hình học, lý thuyết gauge, các hệ khả tích; *tác động nền tảng* lên giải tích, hình học và vật lý toán.  
 - **Furstenberg & Margulis (2020):** *tiên phong* dùng xác suất và động lực học trong lý thuyết nhóm, lý thuyết số và tổ hợp.  
 - **Lovász & Wigderson (2021):** đóng góp *nền tảng* cho khoa học máy tính lý thuyết và toán rời rạc, và *vai trò dẫn dắt* để đưa chúng thành những lĩnh vực trung tâm của toán học hiện đại.  
 - **Sullivan (2022):** đóng góp *đột phá* cho tôpô theo nghĩa rộng, gồm đại số, hình học và động lực.  
-- **Caffarelli (2023):** đóng góp *then chốt* cho lý thuyết chính quy của PDE phi tuyến, kể cả bài toán biên tự do và phương trình Monge–Ampère.  
+- **Caffarelli (2023):** đóng góp *quan trọng* cho lý thuyết chính quy của PDE phi tuyến, kể cả bài toán biên tự do và phương trình Monge–Ampère.  
 - **Talagrand (2024):** đóng góp *đột phá* cho xác suất và giải tích hàm, với *ứng dụng xuất sắc* trong vật lý toán và thống kê.  
 - **Kashiwara (2025):** đóng góp *nền tảng* cho giải tích đại số và lý thuyết biểu diễn, đặc biệt là $$D$$-module và đồ thị tinh thể (crystal base).
 
@@ -69,7 +69,7 @@ Hãy để ý các động từ và tính từ lặp đi lặp lại: *mở ra*,
 
 ### Giải thích: "Toán học hạ tầng" mạnh đến mức nào?
 
-Nhiều sinh viên mới làm quen với Giải Abel hay hỏi: *tại sao tạo ra một "ngôn ngữ" hay một "góc nhìn" lại đáng giải thưởng ngang với việc giải một bài toán 350 tuổi?* Hãy tự tay kiểm chứng sức mạnh của một ý tưởng hạ tầng quen thuộc nhất bậc đại học — **chéo hóa ma trận (đại số tuyến tính trừu tượng)** — qua bài toán tính lũy thừa bậc 10 của ma trận đối xứng:
+Nhiều sinh viên mới làm quen với Giải Abel hay hỏi: *tại sao tạo ra một "ngôn ngữ" hay một "cách nhìn" lại đáng giải thưởng ngang với việc giải một bài toán 350 tuổi?* Hãy tự tay kiểm chứng sức mạnh của một ý tưởng hạ tầng quen thuộc nhất bậc đại học — **chéo hóa ma trận (đại số tuyến tính trừu tượng)** — qua bài toán tính lũy thừa bậc 10 của ma trận đối xứng:
 
 $$
 A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}.
@@ -121,7 +121,7 @@ Một phép thử tư duy rất hiệu quả là đặt câu hỏi ngược: *n�
 
 1. **Đọc kỹ câu citation** nguyên bản (tốt nhất là đối chiếu trực tiếp trên `abelprize.no`).  
 2. **Nhận diện đối tượng toán học** nằm trong câu đó (đường cong elliptic, liên thông gauge, biên tự do, $$D$$-module…).  
-3. **Diễn đạt lại một ý cốt lõi** bằng ngôn ngữ đời thường trong một đoạn ngắn—đủ rõ để một người bạn cùng lớp đại học có thể gật đầu hiểu được trực giác.  
+3. **Diễn đạt lại một ý chính** bằng ngôn ngữ đời thường trong một đoạn ngắn—đủ rõ để một người bạn cùng lớp đại học có thể gật đầu hiểu được trực giác.  
 4. **Nối sợi dây sang phần còn lại của khóa học:** Huy chương Fields ở Chương 02, bài toán Thiên niên kỷ ở Chương 01, ứng dụng ở Chương 03, vẻ đẹp toán học ở Chương 04, nghệ thuật chứng minh ở Chương 05, và toán học hiện đại ở Chương 06.
 
 Và hãy tránh hai cái bẫy quen thuộc: một là **kể chuyện anh hùng mà quên mất toán học**, hai là **khẳng định quá đà** (chứng minh tính modular cho đường cong elliptic không có nghĩa là Chương trình Langlands đã xong; định lý CKN của Caffarelli không phải lời giải bài toán Thiên niên kỷ Navier–Stokes; và Giải Abel 2021 của Lovász–Wigderson không giải quyết P vs NP).
@@ -184,7 +184,7 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 ## Hướng đi tiếp
 
 - So bảng trong bài này với [Fields]({{ site.baseurl }}/contents/vi/chapter02/02_00_Tong_quan/): nêu ba khác biệt một cách chính xác.  
-- Phát biểu lại ý tưởng cốt lõi của giải Abel trong một đoạn cho người không học toán.  
+- Phát biểu lại ý chính của giải Abel trong một đoạn cho người không học toán.  
 - Ghi một câu hỏi còn mở bên cạnh bất kỳ citation nào trong chương.  
 - Tiếp theo: [Wiles và Định lý Fermat]({{ site.baseurl }}/contents/vi/chapter08/08_03_Wiles_Fermat/).
 

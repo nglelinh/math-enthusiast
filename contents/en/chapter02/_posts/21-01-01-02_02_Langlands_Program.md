@@ -35,7 +35,7 @@ After this lecture you should be able to:
 ## Key ideas: Algebraic Geometry, $$p$$-adic Numbers, and Analysis on Groups
 
 ### 1. What Is Algebraic Geometry and What Does It Study?
-In high school and first-year calculus, you describe shapes by polynomial equations: $$x^2 + y^2 = 1$$ is a circle, $$y = x^2$$ is a parabola, $$x^2 + y^2 - z^2 = 1$$ is a one-sheeted hyperboloid. **Algebraic geometry** generalizes this idea to arbitrary systems of multivariate polynomials in any dimension—and crucially, over **any number system**, not only $$\mathbb{R}$$ or $$\mathbb{C}$$, but also **finite fields** $$\mathbb{F}_p = \{0, 1, \dots, p-1\}$$ (arithmetic modulo a prime $$p$$).
+In high school and first-year calculus, you describe shapes by polynomial equations: $$x^2 + y^2 = 1$$ is a circle, $$y = x^2$$ is a parabola, $$x^2 + y^2 - z^2 = 1$$ is a one-sheeted hyperboloid. **Algebraic geometry** generalizes this idea to arbitrary systems of multivariate polynomials in any dimension—and importantly, over **any number system**, not only $$\mathbb{R}$$ or $$\mathbb{C}$$, but also **finite fields** $$\mathbb{F}_p = \{0, 1, \dots, p-1\}$$ (arithmetic modulo a prime $$p$$).
 
 The field revolves around four major questions:
 - **Classification of shapes (algebraic varieties):** How many components or "holes" (genus $$g$$) does a solution set have? Can every complex shape be simplified into a few building blocks?
@@ -148,7 +148,7 @@ That local identity is the **Fundamental Lemma**—an equality at individual pri
 ## 3. A Thirty-Year Relay Race
 
 - **1980s:** Robert Langlands and Diana Shelstad formulated transfer factors and the full Fundamental Lemma; Robert Kottwitz linked orbital integrals to point counts on algebraic varieties.
-- **1990s:** Thomas Hales proved $$\mathrm{Sp}_4$$ by heroic direct calculation; crucially, **Jean-Loup Waldspurger** proved a transfer theorem showing that if the Lie-algebra Fundamental Lemma holds over **characteristic-$$p$$ function fields** $$\mathbb{F}_q((t))$$ (where algebraic geometry thrives), it automatically implies the characteristic-$$0$$ ($$\mathbb{Q}_p$$) and group versions!
+- **1990s:** Thomas Hales proved $$\mathrm{Sp}_4$$ by heroic direct calculation; importantly, **Jean-Loup Waldspurger** proved a transfer theorem showing that if the Lie-algebra Fundamental Lemma holds over **characteristic-$$p$$ function fields** $$\mathbb{F}_q((t))$$ (where algebraic geometry thrives), it automatically implies the characteristic-$$0$$ ($$\mathbb{Q}_p$$) and group versions!
 - **Laumon–Ngô (2004):** Gérard Laumon and Ngô Bảo Châu proved the Fundamental Lemma for **unitary groups** $$U(n)$$ by introducing the **Hitchin fibration**, proving that geometry could conquer arbitrary rank $$n$$.
 - **Ngô Bảo Châu (2008 / *Publ. Math. IHÉS* 2010):** In *Le lemme fondamental pour les algèbres de Lie*, Ngô proved a general **Support Theorem** for the Hitchin fibration, settling the Fundamental Lemma for all reductive Lie algebras.
 

@@ -18,7 +18,7 @@ This lecture develops the core effects—thin shells and equators, near-orthogon
 
 ## Key ideas: What Is High-Dimensional Geometry and What Does It Study?
 
-Whereas Euclidean geometry studies triangles, circles, and polyhedra in 2–3 dimensions, **High-Dimensional Geometry** (and Geometric Functional Analysis) studies how volumes, distances, angles, and convex bodies behave in $$\mathbb{R}^n$$ as $$n \to \infty$$. Tightly linked to **High-Dimensional Probability**, it rests on **four pillars**:
+Whereas Euclidean geometry studies triangles, circles, and polyhedra in 2–3 dimensions, **High-Dimensional Geometry** (and Geometric Functional Analysis) studies how volumes, distances, angles, and convex bodies behave in $$\mathbb{R}^n$$ as $$n \to \infty$$. Tightly linked to **High-Dimensional Probability**, it rests on **four main parts**:
 
 1. **Counterintuitive Volume Geometry:** Mass flees the center of a high-dimensional ball into a thin outer shell and narrow equatorial band, while a hypercube sprouts $$2^n$$ sharp corners reaching $$\sqrt{n}$$ times farther than its inscribed sphere.
 2. **Concentration of Measure:** A geometric upgrade of the Law of Large Numbers—any smooth (Lipschitz) function of many independent random variables is pinned tightly near its median with high probability.
@@ -72,7 +72,7 @@ This is a theorem-shaped phenomenon under explicit measure assumptions (with qua
 
 ## 3. Concentration of measure
 
-A cornerstone: if $$f:\mathbb{R}^n\to\mathbb{R}$$ is Lipschitz with constant $$L$$ with respect to the Euclidean metric, and $$X$$ is a standard Gaussian vector, then $$f(X)$$ concentrates around its median (or mean) with sub-Gaussian tails:
+A basis: if $$f:\mathbb{R}^n\to\mathbb{R}$$ is Lipschitz with constant $$L$$ with respect to the Euclidean metric, and $$X$$ is a standard Gaussian vector, then $$f(X)$$ concentrates around its median (or mean) with sub-Gaussian tails:
 
 $$
 \mathbb{P}\bigl(\lvert f(X)-\mathrm{Med}\rvert > t\bigr) \le 2e^{-t^2/(2L^2)}

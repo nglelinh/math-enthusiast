@@ -17,7 +17,7 @@ Before stepping into sweeping dualities like AdS/CFT holography or Langlands dua
 
 ## Key ideas: What Are Abstract Harmonic Analysis and Pontryagin Duality?
 
-If you have an undergraduate background in linear algebra, complex numbers, and basic calculus, you already have everything needed to grasp the three pillars behind Pontryagin duality:
+If you have an undergraduate background in linear algebra, complex numbers, and basic calculus, you already have everything needed to grasp the three main parts behind Pontryagin duality:
 
 ### 1. Locally Compact Abelian (LCA) Groups and Haar Measure
 In first-year calculus, we integrate on the real line $$\mathbb{R}$$ using length $$dx$$, which is translation-invariant (shifting an interval $$[a,b]$$ to $$[a+c, b+c]$$ never changes its length). Real-world signals, however, live on many different domains: sampled sequences live on the integers $$\mathbb{Z}$$, periodic waves live on the circle $$S^1$$, and finite computer buffers of length $$N$$ live on the clock group $$\mathbb{Z}/N\mathbb{Z}$$. What unites all four is that they are **locally compact abelian groups** (commutative addition plus well-behaved small neighborhoods). Haar's theorem guarantees that every such group carries an essentially unique translation-invariant measure—Lebesgue integration $$dx$$ on $$\mathbb{R}$$, and simple summation $$\sum$$ on $$\mathbb{Z}$$ or $$\mathbb{Z}/N\mathbb{Z}$$!

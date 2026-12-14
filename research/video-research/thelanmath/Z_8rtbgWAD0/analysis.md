@@ -17,7 +17,7 @@ Chỉ trong một hai lần kế tiếp, trong một hai lần kế tiếp, Baye
 
 ### Status / open questions
 
-Làm sao chứng minh điều đó một cách chặt chẽ? Định lý then chốt, hai lá có cùng mã Định lý then chốt, hai lá có cùng mã vạch là hai lá chưa từng bị tách khỏi vạch là hai lá chưa từng bị tách khỏi nhau, chúng vẫn dính thành một khối trật nhau, chúng vẫn dính thành một khối trật tự.
+Làm sao chứng minh điều đó một cách chặt chẽ? Định lý quan trọng, hai lá có cùng mã Định lý quan trọng, hai lá có cùng mã vạch là hai lá chưa từng bị tách khỏi vạch là hai lá chưa từng bị tách khỏi nhau, chúng vẫn dính thành một khối trật nhau, chúng vẫn dính thành một khối trật tự.
 
 ## LO6
 Popular video — verify against papers/textbooks before using as theorem.

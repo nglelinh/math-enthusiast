@@ -39,7 +39,7 @@ After this studio you should be able to:
 
 ## Key ideas: What Are Geometric Measure Theory and Harmonic Analysis?
 
-If you graduated in engineering, physics, or mathematics, you know how to measure length, area, and volume with Riemann or Lebesgue integrals. Yet when you meet razor-thin fractals like the Cantor set or a Besicovitch set, ordinary area simply outputs $$0$$ and shrugs. Three pillars of modern analysis step in where ordinary area stops:
+If you graduated in engineering, physics, or mathematics, you know how to measure length, area, and volume with Riemann or Lebesgue integrals. Yet when you meet razor-thin fractals like the Cantor set or a Besicovitch set, ordinary area simply outputs $$0$$ and shrugs. Three main parts of modern analysis step in where ordinary area stops:
 
 ### 1. Geometric Measure Theory (GMT) and Fractal Dimension
 

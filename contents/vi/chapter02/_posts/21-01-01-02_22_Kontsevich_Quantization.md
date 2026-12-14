@@ -49,7 +49,7 @@ Trong cơ học cổ điển, các đại lượng vật lý là hàm trơn $$f(
 Tập hợp tất cả các mặt Riemann (đường cong đại số phức) giống $$g$$ có $$n$$ điểm đánh dấu tạo thành **không gian moduli** $$\mathcal{M}_{g,n}$$, và khi bổ sung các mặt suy biến có điểm nút ta được không gian compact $$\overline{\mathcal{M}}_{g,n}$$ (compact hóa Deligne–Mumford, chiều phức $$3g - 3 + n$$). Lý thuyết giao hỏi: *nếu lấy tích phân các lớp đặc trưng tự nhiên (lớp $$\psi_i$$) trên $$\overline{\mathcal{M}}_{g,n}$$, những con số hữu tỷ thu được tuân theo quy luật gì?*
 
 ### 3. Bất biến nút kiểu hữu hạn (Vassiliev)
-Một **nút** là vòng dây khép kín trong $$\mathbb{R}^3$$. **Vassiliev** phân loại các bất biến nút bằng cách lấy sai phân mỗi khi cho hai sợi dây xuyên qua nhau (đổi chỗ bắt chéo): bất biến nào triệt tiêu sau $$m+1$$ lần đổi chỗ gọi là **bất biến kiểu hữu hạn bậc $$\le m$$**. Câu hỏi cốt lõi: *có tồn tại một bất biến "mẹ" duy nhất sinh ra tất cả các bất biến kiểu hữu hạn không?*
+Một **nút** là vòng dây khép kín trong $$\mathbb{R}^3$$. **Vassiliev** phân loại các bất biến nút bằng cách lấy sai phân mỗi khi cho hai sợi dây xuyên qua nhau (đổi chỗ bắt chéo): bất biến nào triệt tiêu sau $$m+1$$ lần đổi chỗ gọi là **bất biến kiểu hữu hạn bậc $$\le m$$**. Câu hỏi chính: *có tồn tại một bất biến "mẹ" duy nhất sinh ra tất cả các bất biến kiểu hữu hạn không?*
 
 ---
 
@@ -88,7 +88,7 @@ Nghĩa là chỉ từ hai phương trình dây và giãn (ràng buộc Virasoro)
 
 ---
 
-## 2. Hai trụ cột đầu tiên của Fields 1998: Giả thuyết Witten và Tích phân Kontsevich
+## 2. Hai phần chính đầu tiên của Fields 1998: Giả thuyết Witten và Tích phân Kontsevich
 
 **1. Chứng minh giả thuyết Witten (1992).** Trong bài báo *Intersection theory on the moduli space of curves and the matrix Airy function* (*Comm. Math. Phys.* 147), Kontsevich dùng định lý **vi phân Strebel** để cắt mỗi mặt Riemann có điểm đánh dấu thành một **đồ thị ruy-băng** (*ribbon graph* — đồ thị có thứ tự cạnh quanh mỗi đỉnh). Phép chia ô bằng đồ thị ruy-băng biến tích phân hình học của các lớp $$\psi$$ trên $$\overline{\mathcal{M}}_{g,n}$$ thành một **tổng trên tất cả các đồ thị ruy-băng bậc 3** — mà theo quy tắc khai triển Feynman, tổng này chính là khai triển tiệm cận của **tích phân ma trận Airy** trên không gian ma trận Hermite $$N\times N$$! Vì tích phân ma trận Airy đã được biết là hàm tau của hệ KdV, giả thuyết Witten được chứng minh trọn vẹn!
 
@@ -104,7 +104,7 @@ Video dài khoảng 44 giây (có thuyết minh tiếng Việt): giả thuyết 
 
 ## 3. Giải thích: Định lý hình thức (Formality) và lượng tử hóa mọi đa tạp Poisson
 
-Tại sao bài toán lượng tử hóa biến dạng cho đa tạp **Poisson tổng quát** lại đứng vững suốt 20 năm sau khi De Wilde–Lecomte (1983) và Fedosov (1994) đã giải xong cho đa tạp symplectic? Dưới đây là 4 bước đột phá của Kontsevich (bản thảo 1997, arXiv:q-alg/9709040; *Lett. Math. Phys.* 2003):
+Tại sao bài toán lượng tử hóa biến dạng cho đa tạp **Poisson tổng quát** lại đứng vững suốt 20 năm sau khi De Wilde–Lecomte (1983) và Fedosov (1994) đã giải xong cho đa tạp symplectic? Dưới đây là 4 bước tiến lớn của Kontsevich (bản thảo 1997, arXiv:q-alg/9709040; *Lett. Math. Phys.* 2003):
 
 #### Bước 1: Vì sao cách ghép địa phương của đa tạp symplectic thất bại?
 Trên đa tạp symplectic, định lý Darboux đảm bảo quanh mọi điểm đều có tọa độ đưa $$\pi$$ về dạng hằng, nên ta có thể đặt tích Moyal lên từng mảnh nhỏ rồi dán lại bằng liên thông Fedosov. Nhưng trên đa tạp Poisson tổng quát (ví dụ $$\{x, y\} = x^2 + y^2$$), hạng của $$\pi$$ tụt về $$0$$ tại gốc tọa độ — **không hề tồn tại tọa độ Darboux**! Muốn có tích sao, ta phải tìm một công thức **tự nhiên theo mọi $$\pi$$ biến thiên**.

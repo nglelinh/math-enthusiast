@@ -33,10 +33,10 @@ Sau bài này, bạn có thể:
 
 ## Kiến thức cần nhớ: Lý thuyết đồ thị, Ma trận kề và Tôpô sơ khai là gì?
 
-Trước năm 1736, nhắc tới hình học là người ta nghĩ ngay đến độ dài, góc đo, diện tích và tọa độ của Euclid hay Descartes. Bài báo của Euler mở ra ba trụ cột tư duy mà mọi sinh viên đại học về khoa học, kỹ thuật hay kinh tế đều sẽ gặp lại:
+Trước năm 1736, nhắc tới hình học là người ta nghĩ ngay đến độ dài, góc đo, diện tích và tọa độ của Euclid hay Descartes. Bài báo của Euler mở ra ba phần chính tư duy mà mọi sinh viên đại học về khoa học, kỹ thuật hay kinh tế đều sẽ gặp lại:
 
 ### 1. Lý thuyết đồ thị (Graph Theory) là gì và nghiên cứu những gì?
-Đó là ngành toán nghiên cứu thuần túy về **mối quan hệ kết nối**. Một đồ thị $$G = (V, E)$$ chỉ gồm tập các đối tượng (**đỉnh** $$V$$) và tập các kết nối giữa chúng (**cạnh** $$E$$). Sơ đồ tàu điện ngầm, mạng xã hội, mạch in điện tử hay mạng lưới cung ứng đều là đồ thị: việc bạn kéo dài một tuyến đường hay xoay bản đồ đi $$90^\circ$$ không làm thay đổi bản chất kết nối. Ngành này nghiên cứu các bài toán cốt lõi như đường đi ngắn nhất (Dijkstra), luồng cực đại trên mạng, tô màu đồ thị (lập lịch), và tồn tại đường Euler / chu trình Hamilton.
+Đó là ngành toán nghiên cứu thuần túy về **mối quan hệ kết nối**. Một đồ thị $$G = (V, E)$$ chỉ gồm tập các đối tượng (**đỉnh** $$V$$) và tập các kết nối giữa chúng (**cạnh** $$E$$). Sơ đồ tàu điện ngầm, mạng xã hội, mạch in điện tử hay mạng lưới cung ứng đều là đồ thị: việc bạn kéo dài một tuyến đường hay xoay bản đồ đi $$90^\circ$$ không làm thay đổi bản chất kết nối. Ngành này nghiên cứu các bài toán chính như đường đi ngắn nhất (Dijkstra), luồng cực đại trên mạng, tô màu đồ thị (lập lịch), và tồn tại đường Euler / chu trình Hamilton.
 
 ### 2. Bất biến tổ hợp và đại số hóa đồ thị (Ma trận kề)
 Muốn chứng minh một nhiệm vụ là *bất khả thi* (như đi qua bảy cây cầu không lặp), ta không thể thử từng đường đi vì số lượng đường tăng theo giai thừa. Thay vào đó, ta tìm một **bất biến** — một đại lượng bắt buộc phải đúng cho mọi lời giải thành công (ở đây là tính chẵn lẻ của bậc đỉnh). Hơn nữa, trong đại số tuyến tính và khoa học máy tính, mọi đồ thị đều viết gọn thành một **ma trận kề** $$A$$ (ô $$A_{ij}$$ ghi số cạnh nối đỉnh $$i$$ với đỉnh $$j$$), biến các bài toán mạng thành phép nhân ma trận và giá trị riêng (như thuật toán PageRank của Google!).
@@ -52,7 +52,7 @@ Trước khi nhìn vào bản đồ Königsberg, hãy nghĩ đến một câu đ
 
 Tại sao điểm xuất phát lại quan trọng đến thế? Vì mỗi khi ngòi bút đi *ngang qua* một giao điểm trung gian, nó phải tốn **một nét đi vào** và **một nét đi ra** — tức là các nét tại mọi giao điểm trung gian luôn bị tiêu thụ thành từng cặp (số chẵn). Chỉ có hai điểm duy nhất được phép có số nét lẻ: điểm đặt bút ban đầu và điểm nhấc bút cuối cùng. Ở hình chiếc phong bì, hai góc đáy có đúng $$3$$ nét (số lẻ), các điểm còn lại đều chẵn — nên bạn *bắt buộc* phải bắt đầu ở một góc đáy và kết thúc ở góc đáy kia.
 
-Bố cục Königsberg cũng chính là bài toán vẽ một nét ở quy mô thành phố: bốn vùng đất (hai bờ sông và hai hòn đảo) nối với nhau bằng bảy cây cầu. Bài báo năm 1736 của Euler thường được xem là văn bản đặt nền móng cho lý thuyết đồ thị, và cũng cho khía cạnh tổ hợp của tôpô: những tính chất vẫn giữ nguyên khi ta bỏ qua hình dạng.
+Bố cục Königsberg cũng chính là bài toán vẽ một nét ở quy mô thành phố: bốn vùng đất (hai bờ sông và hai hòn đảo) nối với nhau bằng bảy cây cầu. Bài báo năm 1736 của Euler thường được xem là văn bản làm cơ sở cho lý thuyết đồ thị, và cũng cho khía cạnh tổ hợp của tôpô: những tính chất vẫn giữ nguyên khi ta bỏ qua hình dạng.
 
 ---
 
@@ -111,7 +111,7 @@ Có thể nhớ theo Euler: *đếm số đỉnh bậc lẻ; nếu nhiều hơn 
 Để cảm nhận sức mạnh của việc đại số hóa đồ thị, hãy tự tay tính ba ví dụ cụ thể dưới đây:
 
 ### Ví dụ cầm tay 1: Ma trận kề $$4 \times 4$$ của Königsberg
-Đánh nhãn 4 vùng đất: $$A$$ (đảo Kneiphof ở giữa), $$B$$ (bờ Bắc), $$C$$ (bờ Nam), $$D$$ (đảo phía Đông). Ta ghi số cây cầu nối từng cặp vùng đất vào ma trận kề đối xứng $$M$$:
+Đánh nhãn 4 vùng đất: $$A$$ (đảo Kneiphof ở giữa), $$B$$ (bờ Bắc), $$C$$ (bờ Nam), $$D$$ (đảo phía Đông). Ta ghi số bước chuyển từng cặp vùng đất vào ma trận kề đối xứng $$M$$:
 
 $$
 M \;=\;
@@ -131,7 +131,7 @@ $$
 
 Cộng tổng cả 4 hàng: $$5 + 3 + 3 + 3 = 14 = 2 \times 7$$ (khớp chuẩn **Bổ đề bắt tay** $$\sum \deg(v) = 2\lvert E\rvert$$!). Vì có tới **4 đỉnh bậc lẻ**, không tồn tại đường Euler.
 
-### Ví dụ cầm tay 2: Nếu thành phố xây thêm ĐÚNG 1 cây cầu nối Bờ Bắc $$B$$ và Bờ Nam $$C$$ thì sao?
+### Ví dụ cầm tay 2: Nếu thành phố xây thêm ĐÚNG 1 mối liên hệ giữa Bờ Bắc $$B$$ và Bờ Nam $$C$$ thì sao?
 Ta chỉ việc cộng $$+1$$ vào ô $$(B, C)$$ và $$(C, B)$$ trong ma trận $$M$$. Lập tức:
 - $$\deg(A) = 5$$ (lẻ),
 - $$\deg(B) = 3 + 1 = 4$$ (chẵn!),
@@ -188,7 +188,7 @@ Số đỉnh bậc lẻ luôn là số chẵn. Bốn đỉnh bậc lẻ không m
 - có đường Euler khi và chỉ khi có đúng không hoặc hai đỉnh bậc lẻ.
 </div>
 
-**Ý tưởng cho điều kiện đủ.** Bắt đầu từ một đỉnh bậc lẻ nếu có, đi theo các cạnh chưa dùng cho đến khi không đi tiếp được; chứng minh rằng ta dừng đúng ở chỗ cần dừng; nếu còn cạnh chưa đi, ghép thêm các chu trình vào (thuật toán Hierholzer). Điều cần nhớ: điều kiện về bậc mới là cốt lõi.
+**Ý tưởng cho điều kiện đủ.** Bắt đầu từ một đỉnh bậc lẻ nếu có, đi theo các cạnh chưa dùng cho đến khi không đi tiếp được; chứng minh rằng ta dừng đúng ở chỗ cần dừng; nếu còn cạnh chưa đi, ghép thêm các chu trình vào (thuật toán Hierholzer). Điều cần nhớ: điều kiện về bậc mới là phần chính.
 
 ---
 
@@ -225,7 +225,7 @@ Tóm tắt dùng khi thảo luận (đối chiếu với nguồn viết; **khôn
 
 **Đã được chứng minh** (Euler, 1736, điều kiện cần; tính đủ của tiêu chuẩn Euler được hoàn thành về sau, bởi Hierholzer). Đây là định lý khai sinh lý thuyết đồ thị.
 
-### Phát biểu cốt lõi
+### Phát biểu chính
 
 Một đồ thị liên thông có chu trình Euler khi và chỉ khi mọi đỉnh có bậc chẵn; có đường Euler khi và chỉ khi có đúng 0 hoặc 2 đỉnh bậc lẻ. Đa đồ thị Königsberg có bốn đỉnh bậc lẻ, nên không thể.
 
@@ -251,7 +251,7 @@ Dùng video để **định hướng và làm quen với cách nghiên cứu**, 
 1. **Định hướng** — Numberphile — Seven Bridges of Königsberg (Cliff Stoll): [https://www.youtube.com/watch?v=W18FDEA1jRQ](https://www.youtube.com/watch?v=W18FDEA1jRQ).  
 2. **Định hướng** — TED-Ed — How the Königsberg bridge problem changed mathematics: [https://www.youtube.com/watch?v=nZwSo4vfw6c](https://www.youtube.com/watch?v=nZwSo4vfw6c).  
 3. **Nền tảng** — Sarada Herke — Graph Theory: Seven Bridges of Konigsberg: [https://www.youtube.com/watch?v=eIb1cz06UwI](https://www.youtube.com/watch?v=eIb1cz06UwI).  
-4. **Cốt lõi** — Dr. Trefor Bazett — Euler Paths & 7 Bridges: [https://www.youtube.com/watch?v=dSK5jTEe-AM](https://www.youtube.com/watch?v=dSK5jTEe-AM).  
+4. **Ý chính** — Dr. Trefor Bazett — Euler Paths & 7 Bridges: [https://www.youtube.com/watch?v=dSK5jTEe-AM](https://www.youtube.com/watch?v=dSK5jTEe-AM).  
 
 **Nhắc tình trạng:** **Đã được chứng minh** (Euler, 1736, điều kiện cần; tính đủ được hoàn thành về sau, bởi Hierholzer). Đây là định lý khai sinh lý thuyết đồ thị.
 
@@ -309,7 +309,7 @@ Danh mục URL đầy đủ: `research/video-research/euler-konigsberg/reference
 
 Euler không "vẽ bản đồ đẹp hơn", ông **đổi ngôn ngữ** sang đỉnh, cạnh và bậc. Điều kiện cho chu trình Euler (đồ thị liên thông, mọi bậc chẵn) là một mẫu mực của chứng minh tổ hợp: một bất biến địa phương (bậc) kiểm soát khả năng toàn cục (có chu trình).
 
-## Cầu nối hiện đại
+## Liên kết hiện đại
 
 Cùng thói quen "mô hình hóa bằng đồ thị" nằm sau [mạng]({{ site.baseurl }}/contents/vi/chapter03/03_06_Graph_Theory_Networks/), định lý bốn màu, và bài toán tô màu bản đồ. Khác biệt: Königsberg hỏi về sự tồn tại của một đường đi, còn bốn màu là ràng buộc về màu của các miền.
 

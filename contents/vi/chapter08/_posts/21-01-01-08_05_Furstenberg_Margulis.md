@@ -34,7 +34,7 @@ Việc trao chung giải thưởng cho hai sự nghiệp mang phong cách rất 
 
 ## Kiến thức cần nhớ: Lý thuyết Ergodic, hệ động lực và nhóm Lie là gì và nghiên cứu những gì?
 
-Nếu bạn tốt nghiệp đại học và từng học xác suất hay phương trình vi phân, ba trụ cột dưới đây sẽ giúp bạn mở khóa toàn bộ thế giới của Furstenberg và Margulis mà không cần giáo trình cao học:
+Nếu bạn tốt nghiệp đại học và từng học xác suất hay phương trình vi phân, ba phần chính dưới đây sẽ giúp bạn mở khóa toàn bộ thế giới của Furstenberg và Margulis mà không cần giáo trình cao học:
 
 ### 1. Hệ động lực (Dynamical System) và Quỹ đạo
 Là bất kỳ quy tắc nào mô tả trạng thái của một hệ thay đổi theo thời gian. Ở dạng rời rạc, ta có một không gian $$X$$ và một ánh xạ $$T: X \to X$$; bắt đầu từ một điểm $$x$$, ta đi theo quỹ đạo $$x, Tx, T^2x, T^3x, \dots$$. Ví dụ đơn giản nhất là **phép quay trên đường tròn**: mỗi bước nhảy ta quay góc vô tỉ $$\alpha$$ (chẳng hạn $$\alpha = \sqrt{2}$$ vòng). Quỹ đạo của một điểm sẽ không bao giờ lặp lại đúng chỗ cũ, mà dần dần phủ kín và trải đều khắp đường tròn.
@@ -53,7 +53,7 @@ Lý thuyết số cổ điển vốn quen với việc đếm và ước lượn
 
 Thông điệp chung của hai ông vừa mang chiều sâu kỹ thuật, vừa tạo ra một cuộc dịch chuyển văn hóa trong toán học:
 
-> Xác suất và động lực học là **toán thuần túy cốt lõi**, không chỉ là phụ lục ứng dụng.
+> Xác suất và động lực học là **toán thuần túy chính**, không chỉ là phụ lục ứng dụng.
 
 Ngày nay, ngôn ngữ ergodic và động lực thuần nhất đã thấm sâu vào lý thuyết số giải tích, lý thuyết nhóm hình học và tổ hợp cộng tính. Giải Abel 2020 ghi nhận hai người mở đường cho cuộc hội tụ lịch sử ấy.
 
@@ -73,7 +73,7 @@ $$
 \lim_{N\to\infty}\frac{1}{N}\sum_{k=0}^{N-1} f(T^k x) = \int_X f\, d\mu.
 $$
 
-### Giải thích: Tự tay tính thử hai viên gạch nền — quỹ đạo vô tỉ và Giả thuyết Oppenheim
+### Giải thích: Tự tay tính thử hai thành phần cơ bản — quỹ đạo vô tỉ và Giả thuyết Oppenheim
 
 Để cảm nhận tận tay cách chuyển động "gõ cửa" lý thuyết số, bạn hãy thử hai phép tính ngắn bằng máy tính bỏ túi hoặc nhẩm tay dưới đây:
 
@@ -120,11 +120,11 @@ $$
 
 Nếu định lý tái hồi Poincaré cổ điển (thế kỷ XIX) chỉ bảo đảm một điểm sẽ quay lại vùng $$A$$ một lần (ứng với $$k=2$$), thì Furstenberg chứng minh nó sẽ quay lại **liên tiếp $$k$$ lần theo những nhịp thời gian đều đặn**!
 
-Ý tưởng sâu xa phía sau rất đẹp: **sự tái hồi của quỹ đạo mã hóa các mẫu hình tổ hợp.** Để chứng minh định lý tái hồi, Furstenberg xây dựng một định lý cấu trúc phân tách mọi hệ động lực thành phần "có trật tự" (compact / gần tuần hoàn) và phần "trộn mạnh" (weakly mixing)—và chính tư tưởng phân tách cấu trúc–ngẫu nhiên này về sau trở thành linh hồn của chứng minh Định lý Green–Tao về cấp số cộng trong các số nguyên tố!
+Ý tưởng sâu xa phía sau rất đẹp: **sự tái hồi của quỹ đạo mã hóa các mẫu hình tổ hợp.** Để chứng minh định lý tái hồi, Furstenberg xây dựng một định lý cấu trúc phân tách mọi hệ động lực thành phần "có trật tự" (compact / gần tuần hoàn) và phần "trộn mạnh" (weakly mixing)—và chính tư tưởng phân tách cấu trúc–ngẫu nhiên này về sau trở thành phần chính của chứng minh Định lý Green–Tao về cấp số cộng trong các số nguyên tố!
 
 ### Ứng dụng số học và biên
 
-Ngoài tái hồi nhiều lần, Furstenberg còn đặt nền móng cho **lý thuyết biên (Furstenberg boundary)** của các bước đi ngẫu nhiên trên nhóm Lie và nhóm rời rạc—biến việc nghiên cứu xác suất của bước đi ngẫu nhiên thành công cụ khám phá cấu trúc hình học ở vô cùng của nhóm. Phong cách của ông mang dấu ấn không thể lẫn: dịch một câu hỏi rời rạc khô cứng thành bài toán động lực có độ đo, rồi thu hoạch tính tái hồi và cấu trúc.
+Ngoài tái hồi nhiều lần, Furstenberg còn làm cơ sở cho **lý thuyết biên (Furstenberg boundary)** của các bước đi ngẫu nhiên trên nhóm Lie và nhóm rời rạc—biến việc nghiên cứu xác suất của bước đi ngẫu nhiên thành công cụ khám phá cấu trúc hình học ở vô cùng của nhóm. Phong cách của ông mang dấu ấn không thể lẫn: dịch một câu hỏi rời rạc khô cứng thành bài toán động lực có độ đo, rồi thu hoạch tính tái hồi và cấu trúc.
 
 ---
 
@@ -154,7 +154,7 @@ Margulis đã xoay chuyển cục diện chỉ bằng vài trang lập luận tu
 
 ### Expander và giao diện giữa toán thuần túy và khoa học máy tính
 
-Năm 1973, Margulis còn tạo ra một bước ngoặt khác: ông dùng tính chất (T) của Kazhdan trong lý thuyết nhóm để xây dựng họ **đồ thị expander tường minh đầu tiên** trong lịch sử. Đồ thị expander là những mạng lưới rất thưa (mỗi đỉnh chỉ nối với vài đỉnh lân cận) nhưng kết nối cực kỳ chắc chắn và trộn thông tin nhanh chóng. Ngày nay expander là viên gạch nền của lý thuyết mã sửa lỗi, mật mã học, mạng truyền thông và khoa học máy tính lý thuyết—nối trực tiếp Giải Abel 2020 sang Giải Abel 2021 của Lovász và Wigderson.
+Năm 1973, Margulis còn tạo ra một bước ngoặt khác: ông dùng tính chất (T) của Kazhdan trong lý thuyết nhóm để xây dựng họ **đồ thị expander tường minh đầu tiên** trong lịch sử. Đồ thị expander là những mạng lưới rất thưa (mỗi đỉnh chỉ nối với vài đỉnh lân cận) nhưng kết nối cực kỳ chắc chắn và trộn thông tin nhanh chóng. Ngày nay expander là thành phần cơ bản của lý thuyết mã sửa lỗi, mật mã học, mạng truyền thông và khoa học máy tính lý thuyết—nối trực tiếp Giải Abel 2020 sang Giải Abel 2021 của Lovász và Wigderson.
 
 ---
 
@@ -199,7 +199,7 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 
 **Thứ tự xem gợi ý**
 
-1. **Cốt lõi**: các bài giảng Abel 2020 của Furstenberg và Margulis: [https://www.youtube.com/watch?v=2i5UJwKN7os](https://www.youtube.com/watch?v=2i5UJwKN7os).  
+1. **Ý chính**: các bài giảng Abel 2020 của Furstenberg và Margulis: [https://www.youtube.com/watch?v=2i5UJwKN7os](https://www.youtube.com/watch?v=2i5UJwKN7os).  
 2. **Lịch sử**: phỏng vấn Furstenberg của giải Abel: [https://www.youtube.com/watch?v=01IdfSRYawE](https://www.youtube.com/watch?v=01IdfSRYawE).  
 3. **Lịch sử**: phỏng vấn Margulis của giải Abel: [https://www.youtube.com/watch?v=FInTu9-MHHU](https://www.youtube.com/watch?v=FInTu9-MHHU).  
 4. **Định hướng**: phần trình bày phổ thông về công trình 2020 (đoạn của Bellos): [https://www.youtube.com/watch?v=Fqdl_jyw8OE](https://www.youtube.com/watch?v=Fqdl_jyw8OE).  

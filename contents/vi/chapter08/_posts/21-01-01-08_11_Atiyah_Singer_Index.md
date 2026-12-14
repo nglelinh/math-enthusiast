@@ -18,7 +18,7 @@ Năm **2004** (mùa trao giải thứ hai trong lịch sử Giải Abel), **Sir 
 
 Định lý chỉ số Atiyah–Singer không chỉ gói gọn bốn định lý kinh điển của hình học dưới một mái nhà chung, mà về sau còn trở thành cây cầu rực rỡ nối toán học thuần túy với lý thuyết trường lượng tử, chất cách điện tôpô và lý thuyết dây. Tài liệu chính thức: [abelprize.no](https://abelprize.no/).
 
-**Mạch bài học:** Ta sẽ dựng bản đồ trực giác qua ba trụ cột (tôpô vi phân & lớp đặc trưng, toán tử elliptic, chỉ số giải tích vs. chỉ số tôpô) → tự tay kiểm tra tính bất biến chỉ số trên ma trận $$2\times 3$$, toán tử Toeplitz trên đường tròn và định lý Gauss–Bonnet trên mặt cầu trong khung giải thích → đi từ quả cầu có lông đến bốn định lý cổ điển và cầu nối vật lý.
+**Mạch bài học:** Ta sẽ dựng bản đồ trực giác qua ba phần chính (tôpô vi phân & lớp đặc trưng, toán tử elliptic, chỉ số giải tích vs. chỉ số tôpô) → tự tay kiểm tra tính bất biến chỉ số trên ma trận $$2\times 3$$, toán tử Toeplitz trên đường tròn và định lý Gauss–Bonnet trên mặt cầu trong khung giải thích → đi từ quả cầu có lông đến bốn định lý cổ điển và liên kết vật lý.
 
 ---
 
@@ -32,7 +32,7 @@ Sau bài này, bạn có thể phát biểu **định lý chỉ số Atiyah–Si
 
 ## Kiến thức cần nhớ: Tôpô vi phân, toán tử elliptic và lý thuyết chỉ số là gì và nghiên cứu những gì?
 
-Định lý chỉ số Atiyah–Singer đứng ngay tại ngã ba của ba nhánh lớn trong toán học đại học và sau đại học. Hãy nắm rõ từng trụ cột trước khi đi vào công thức:
+Định lý chỉ số Atiyah–Singer đứng ngay tại ngã ba của ba nhánh lớn trong toán học đại học và sau đại học. Hãy nắm rõ từng phần chính trước khi đi vào công thức:
 
 ### 1. Tôpô vi phân (Differential Topology) và Lớp đặc trưng (Characteristic Classes) — nghiên cứu gì?
 Nếu hình học đo khoảng cách và góc, thì tôpô chỉ quan tâm những đặc tính bền vững khi ta kéo giãn mà không cắt xé—ví dụ số lỗ của một bề mặt, được đo bằng **đặc trưng Euler** $$\chi$$ (mặt cầu $$\chi = 2$$, bánh donut $$\chi = 0$$). Khi không gian có nhiều chiều hơn và mang theo các bó vector xoắn trên đó (giống dải Möbius xoắn một vòng so với hình trụ không xoắn), các nhà tôpô tổng quát hóa $$\chi$$ thành các **lớp đặc trưng** (lớp Chern, lớp Pontryagin, lớp Todd, $$\hat{A}$$-genus)—những công cụ đo "độ xoắn toàn cục" của không gian bằng các đại lượng bất biến.
@@ -122,7 +122,7 @@ $$
 \dim \ker A - \dim \mathrm{coker}\, A = m - n.
 $$
 
-Như ta vừa kiểm tra ở Phép tính 1 trong Giải thích, khi tham số ma trận thay đổi khiến hạng tụt giảm, $$\dim \ker A$$ và $$\dim \mathrm{coker}\, A$$ cùng nhảy lên một lượng như nhau để giữ nguyên hiệu $$m - n$$. Bước đột phá của toán học thế kỷ XX là đưa được nguyên lý đó sang **không gian vô hạn chiều** (như Phép tính 2 trên $$S^1$$ và các toán tử elliptic trên đa tạp $$M$$): ở vô hạn chiều ta không còn "$$\infty - \infty$$", mà các lớp đặc trưng của bó vector và đa tạp đứng ra đóng vai trò của $$m - n$$!
+Như ta vừa kiểm tra ở Phép tính 1 trong Giải thích, khi tham số ma trận thay đổi khiến hạng tụt giảm, $$\dim \ker A$$ và $$\dim \mathrm{coker}\, A$$ cùng nhảy lên một lượng như nhau để giữ nguyên hiệu $$m - n$$. Bước tiến lớn của toán học thế kỷ XX là đưa được nguyên lý đó sang **không gian vô hạn chiều** (như Phép tính 2 trên $$S^1$$ và các toán tử elliptic trên đa tạp $$M$$): ở vô hạn chiều ta không còn "$$\infty - \infty$$", mà các lớp đặc trưng của bó vector và đa tạp đứng ra đóng vai trò của $$m - n$$!
 
 ---
 
@@ -150,7 +150,7 @@ Câu chuyện tiếp tục ở chiều cao hơn. Trên mặt cầu $$S^n$$, tồ
 
 ### Từ Euler đến lớp đặc trưng rồi đến Atiyah–Singer
 
-Đặc trưng Euler của bề mặt thực ra là một trường hợp riêng của một khái niệm rộng hơn. Poincaré mở rộng phép đếm (đỉnh, cạnh, mặt và các đối tượng chiều cao hơn) cho đa tạp trơn theo cách ổn định qua các biến dạng. Hình học thế kỷ XX gói các phép đo độ xoắn và độ cong của bó thành **lớp đặc trưng** (characteristic classes). Atiyah và Singer rồi nối các gói tôpô đó với **giải tích**: với nhiều toán tử elliptic, bạn không cần giải PDE một cách tường minh vẫn biết được một số nguyên then chốt, đó là **chỉ số**, hiệu giữa số chiều của không gian nghiệm và số chiều của không gian cản trở (coker). Số đó chỉ phụ thuộc hình dạng tôpô của đa tạp nền và symbol của toán tử.
+Đặc trưng Euler của bề mặt thực ra là một trường hợp riêng của một khái niệm rộng hơn. Poincaré mở rộng phép đếm (đỉnh, cạnh, mặt và các đối tượng chiều cao hơn) cho đa tạp trơn theo cách ổn định qua các biến dạng. Hình học thế kỷ XX gói các phép đo độ xoắn và độ cong của bó thành **lớp đặc trưng** (characteristic classes). Atiyah và Singer rồi nối các gói tôpô đó với **giải tích**: với nhiều toán tử elliptic, bạn không cần giải PDE một cách tường minh vẫn biết được một số nguyên quan trọng, đó là **chỉ số**, hiệu giữa số chiều của không gian nghiệm và số chiều của không gian cản trở (coker). Số đó chỉ phụ thuộc hình dạng tôpô của đa tạp nền và symbol của toán tử.
 
 Nói theo khẩu hiệu: giải tích hỏi “nghiệm là gì?”; tôpô hỏi “không gian có hình dạng ra sao?”; còn **Atiyah–Singer** nói rằng hình dạng quyết định một phần bền vững của cấu trúc nghiệm, tức chỉ số, trước khi bạn viết ra bất kỳ nghiệm tường minh nào. Tần số dao động của một chiếc trống rất khó tính, nhưng một số đếm về các mode đã bị tôpô của màng trống cố định từ trước. Một ma trận $$3\times 4$$ $$A$$ cho ta biết, qua hạng, có bao nhiêu tham số tự do trong nghiệm của $$Ax=0$$ mà không cần liệt kê chúng; định lý chỉ số làm công việc ghi sổ tương tự cho toán tử vi phân, với lớp đặc trưng thay cho hạng ma trận.
 
@@ -170,7 +170,7 @@ Video dài khoảng 3 phút 13 giây, bản đầu chưa có lời (thuyết min
 
 ## 3. Các trường hợp cổ điển (để cảm nhận định lý)
 
-Bạn không cần toàn bộ máy K-lý thuyết để cảm nhận vì sao kết quả này làm thay đổi cả bức tranh. Bốn trụ cột lừng danh của hình học thế kỷ XIX–XX hóa ra chỉ là **bốn cách thay toán tử $$D$$ khác nhau** vào đúng một công thức duy nhất của Atiyah–Singer:
+Bạn không cần toàn bộ máy K-lý thuyết để cảm nhận vì sao kết quả này làm thay đổi cả bức tranh. Bốn phần chính lừng danh của hình học thế kỷ XIX–XX hóa ra chỉ là **bốn cách thay toán tử $$D$$ khác nhau** vào đúng một công thức duy nhất của Atiyah–Singer:
 
 ### Đặc trưng Euler và dạng Gauss–Bonnet
 
@@ -226,7 +226,7 @@ Bài tổng quan khôi phục Euler, Riemann–Roch, signature và Dirac như nh
 
 ### Phỏng vấn Abel (Atiyah và Singer)
 
-Buổi phỏng vấn nói về quá trình khám phá, sự hợp tác và đối thoại với vật lý, chứ không phải chứng minh trên bảng. Những điểm đáng đưa vào seminar: citation nhấn mạnh **cầu nối**; vật lý là cuộc đối thoại đến sau, chứ không phải “vật lý chứng minh định lý”; lý thuyết dây và QFT là những đối tác về sau (anomaly, toán tử Dirac).
+Buổi phỏng vấn nói về quá trình khám phá, sự hợp tác và đối thoại với vật lý, chứ không phải chứng minh trên bảng. Những điểm đáng đưa vào seminar: citation nhấn mạnh **liên kết**; vật lý là cuộc đối thoại đến sau, chứ không phải “vật lý chứng minh định lý”; lý thuyết dây và QFT là những đối tác về sau (anomaly, toán tử Dirac).
 
 ### Cách dùng
 
@@ -249,7 +249,7 @@ Sự nghiệp rộng hơn của Atiyah (K-lý thuyết, lý thuyết gauge, tôp
 
 ---
 
-## 6. Cầu nối với vật lý (không phóng đại)
+## 6. Liên kết với vật lý (không phóng đại)
 
 Các nhà vật lý quan tâm đến zero mode chiral, anomaly và tính bất đối xứng của phổ. Chỉ số của toán tử Dirac đếm (có dấu) một số zero mode của fermion; công thức tôpô rồi ràng buộc những gì QFT có thể làm. Vì vậy phần nói về vật lý trong citation của Abel không chỉ là trang trí.
 
@@ -261,7 +261,7 @@ Một số lĩnh vực cụ thể mà cùng khẩu hiệu này xuất hiện:
 
 Sự chuyển đổi tư duy hiện đại ở đây rất sâu: câu hỏi hay thường không phải “giải PDE”, mà là “tôpô buộc phải có bao nhiêu nghiệm độc lập?”. Giống như có tấm bản đồ cho biết có một hòn đảo, thay vì phải đào hết đáy đại dương.
 
-**Lưu ý:** một số bài phổ biến nói rằng “lý thuyết dây chứng minh định lý chỉ số” hoặc ngược lại. Về lịch sử: định lý toán học và các chứng minh đầu tiên là toán thuần túy; sau đó vật lý mang đến trực giác, các cách dẫn xuất khác trong những trường hợp đặc biệt, và những trao đổi văn hóa lớn (kể cả ảnh hưởng từ Edward Witten và nhiều người khác). Hãy coi vật lý là **cầu nối và nguồn cảm hứng**, không thay thế vị thế toán học của định lý.
+**Lưu ý:** một số bài phổ biến nói rằng “lý thuyết dây chứng minh định lý chỉ số” hoặc ngược lại. Về lịch sử: định lý toán học và các chứng minh đầu tiên là toán thuần túy; sau đó vật lý mang đến trực giác, các cách dẫn xuất khác trong những trường hợp đặc biệt, và những trao đổi văn hóa lớn (kể cả ảnh hưởng từ Edward Witten và nhiều người khác). Hãy coi vật lý là **liên kết và nguồn cảm hứng**, không thay thế vị thế toán học của định lý.
 
 ---
 
@@ -305,13 +305,13 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 - Chỉ số giải tích $$=$$ chỉ số tôpô cho toán tử elliptic trên đa tạp compact.  
 - Mạch hình học: Hairy Ball → Euler / Poincaré–Hopf → lớp đặc trưng → Atiyah–Singer.  
 - Trường hợp đặc biệt: Euler/Gauss–Bonnet, Riemann–Roch, signature/Dirac.  
-- Abel 2004: định lý **và** cầu nối hình học, giải tích, vật lý.
+- Abel 2004: định lý **và** liên kết hình học, giải tích, vật lý.
 
 **Thứ tự xem gợi ý**
 
 1. **Định hướng và văn hóa**: Abel Prize Interview 2004 (Atiyah và Singer): [https://www.youtube.com/watch?v=UOv9wJyPGUQ](https://www.youtube.com/watch?v=UOv9wJyPGUQ).  
-2. **Tổng quan cốt lõi**: Dan Freed, *The Atiyah–Singer Index Theorem*: [https://www.youtube.com/watch?v=AJHKp9kYm90](https://www.youtube.com/watch?v=AJHKp9kYm90).  
-3. **Tổng quan cốt lõi**: Raghunathan, Overview (ICTS): [https://www.youtube.com/watch?v=0M6iYaA67Mo](https://www.youtube.com/watch?v=0M6iYaA67Mo).  
+2. **Tổng quan chính**: Dan Freed, *The Atiyah–Singer Index Theorem*: [https://www.youtube.com/watch?v=AJHKp9kYm90](https://www.youtube.com/watch?v=AJHKp9kYm90).  
+3. **Tổng quan chính**: Raghunathan, Overview (ICTS): [https://www.youtube.com/watch?v=0M6iYaA67Mo](https://www.youtube.com/watch?v=0M6iYaA67Mo).  
 4. **Nền tảng**: Khalkhali, What is the AS Index Theorem: [https://www.youtube.com/watch?v=EhwrtOosgGA](https://www.youtube.com/watch?v=EhwrtOosgGA).  
 5. **Bối cảnh**: Khalkhali, Index Theory Lecture 1: [https://www.youtube.com/watch?v=cKviyBQ0e_4](https://www.youtube.com/watch?v=cKviyBQ0e_4).  
 

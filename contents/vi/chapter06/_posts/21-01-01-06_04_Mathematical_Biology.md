@@ -10,9 +10,9 @@ categories:
 
 Vào năm 1952, khi tên tuổi đã gắn liền với máy tính và mật mã Enigma, Alan Turing bất ngờ công bố một bài báo chẳng liên quan gì đến máy tính: ông hỏi tại sao con báo có đốm, ngựa vằn có vằn, và một quả cầu tế bào đồng nhất ban đầu lại tự phân chia thành hình hài phức tạp của sinh vật sống. Ông viết xuống hai phương trình phản ứng–khuếch tán đơn giản — và thấy hoa văn tự hiện ra từ sự mất ổn định toán học.
 
-Từ lâu, sinh học vẫn nổi tiếng là thế giới ồn ào, nhiều tầng thang đo và đầy ngoại lệ, trái ngược hẳn với vẻ sạch sẽ của vật lý. Thế nhưng hễ muốn trả lời một câu hỏi định lượng nghiêm túc — dịch bệnh sẽ đạt đỉnh vào tuần nào, một gen có thể bật/tắt ngẫu nhiên ra sao, hay loài ăn thịt và con mồi có cùng tồn tại nổi không — ta đều phải tìm đến toán học: tốc độ biến thiên, trạng thái cân bằng, hình học không gian, quá trình ngẫu nhiên và suy luận từ dữ liệu nhiễu. **Sinh học toán học** không phải là một định lý duy nhất; nó là nghệ thuật chọn đúng ngôn ngữ toán cho đúng thang đo của sự sống.
+Từ lâu, sinh học vẫn nổi tiếng là thế giới ồn ào, nhiều tầng thang đo và đầy ngoại lệ, trái ngược hẳn với vẻ sạch sẽ của vật lý. Thế nhưng hễ muốn trả lời một câu hỏi định lượng nghiêm túc — dịch bệnh sẽ đạt đỉnh vào tuần nào, một gen có thể bật/tắt ngẫu nhiên ra sao, hay loài ăn thịt và con mồi có cùng tồn tại nổi không — ta đều phải tìm đến toán học: tốc độ biến thiên, trạng thái cân bằng, hình học không gian, quá trình ngẫu nhiên và suy luận từ dữ liệu nhiễu. **Sinh học toán học** không phải là một định lý duy nhất; nó là nghệ thuật chọn ngôn ngữ toán cho đúng thang đo của sự sống.
 
-Điều khó nhất trong ngành này là sự **trung thực về thang đo**: một hệ phương trình vi phân đẹp có thể mô tả tốt một bể vi khuẩn khuấy đều nhưng hoàn toàn sai cho một khối mô rắn; một mạng lưới tương tác ở quy mô toàn bộ hệ gen trông rất ấn tượng về mặt đồ thị nhưng vẫn không đủ tham số để dự đoán điều gì sẽ xảy ra khi tế bào nhận thuốc. Bài này điểm qua những lớp mô hình cốt lõi của sinh học toán học và giúp bạn giữ đầu óc tỉnh táo trước làn sóng “AI đã giải xong sinh học”.
+Điều khó nhất trong ngành này là sự **trung thực về thang đo**: một hệ phương trình vi phân đẹp có thể mô tả tốt một bể vi khuẩn khuấy đều nhưng hoàn toàn sai cho một khối mô rắn; một mạng lưới tương tác ở quy mô toàn bộ hệ gen trông rất ấn tượng về mặt đồ thị nhưng vẫn không đủ tham số để dự đoán điều gì sẽ xảy ra khi tế bào nhận thuốc. Bài này điểm qua những lớp mô hình phần chính của sinh học toán học và giúp bạn giữ đầu óc tỉnh táo trước làn sóng “AI đã giải xong sinh học”.
 
 ---
 
@@ -229,7 +229,7 @@ Phần này dùng cho buổi seminar; hãy đối chiếu với nguồn gốc v�
 
 **Một lĩnh vực ứng dụng rộng.** Các mô hình quần thể bằng ODE và PDE là cổ điển; động học hóa học ngẫu nhiên, sự hình thành mẫu trong không gian và suy luận dựa trên dữ liệu vẫn đang được nghiên cứu sôi nổi.
 
-### Phát biểu cốt lõi
+### Phát biểu chính
 
 Các mô hình ngăn kiểu SIR: $$\dot S=-\beta SI$$, $$\dot I=\beta SI-\gamma I$$, $$\dot R=\gamma I$$. Ngưỡng $$R_0=\beta/\gamma$$ quyết định việc dịch có xâm nhập được hay không. Sự hình thành mẫu qua mất ổn định Turing là một cơ chế PDE cổ điển.
 

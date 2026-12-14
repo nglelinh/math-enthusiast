@@ -10,20 +10,20 @@ categories:
 
 Mỗi lần bạn mở trình duyệt và thấy biểu tượng ổ khóa nhỏ bên cạnh địa chỉ ngân hàng, toàn bộ phiên giao dịch đó đang đứng trên một niềm tin toán học: rằng nhân hai số nguyên tố khổng lồ thì mất một phần triệu giây, nhưng làm ngược lại — phân tích tích đó ra hai thừa số nguyên tố — sẽ khiến mọi siêu máy tính cổ điển mất hàng triệu năm. Suốt gần nửa thế kỷ, hệ mật khóa công khai (RSA, Diffie–Hellman, ECC) đã bảo vệ hầu như toàn bộ internet bằng chính sự bất đối xứng tuyệt đẹp ấy.
 
-Thế nhưng vào năm 1994, Peter Shor chỉ ra một vết nứt sâu trong nền móng đó: nếu một ngày con người xây dựng được máy tính lượng tử chịu lỗi đủ lớn, thuật toán Shor sẽ phá vỡ bài toán phân tích thừa số và logarit rời rạc trong thời gian đa thức. Điều đáng lo không chỉ là ngày mai có máy lượng tử hay chưa, mà là kẻ tấn công có thể **thu thập dữ liệu mã hóa ngay hôm nay và đợi mười lăm năm sau mới giải mã**. Bởi vậy, “mật mã cho tương lai” không phải một trào lưu tiếp thị; đó là cuộc di cư hạ tầng lớn nhất trong lịch sử an ninh mạng, được dẫn dắt bởi định lý, phép quy dẫn (reduction) và phân tích mật mã nghiêm ngặt.
+Thế nhưng vào năm 1994, Peter Shor chỉ ra một vết nứt sâu trong cơ sở đó: nếu một ngày con người xây dựng được máy tính lượng tử chịu lỗi đủ lớn, thuật toán Shor sẽ phá vỡ bài toán phân tích thừa số và logarit rời rạc trong thời gian đa thức. Điều đáng lo không chỉ là ngày mai có máy lượng tử hay chưa, mà là kẻ tấn công có thể **thu thập dữ liệu mã hóa ngay hôm nay và đợi mười lăm năm sau mới giải mã**. Bởi vậy, “mật mã cho tương lai” không phải một trào lưu tiếp thị; đó là cuộc di cư hạ tầng lớn nhất trong lịch sử an ninh mạng, được dẫn dắt bởi định lý, phép quy dẫn (reduction) và phân tích mật mã nghiêm ngặt.
 
-**Mật mã học** là toán học của **giao tiếp trong môi trường có đối thủ**: làm sao để bí mật được giữ kín, danh tính được xác thực, và thậm chí nhiều bên không tin nhau vẫn tính toán chung được kết quả đúng. Bài này tách bạch rõ các lớp của bức tranh hiện đại: nguyên thủy **đối xứng**, mật mã **khóa công khai**, các họ **hậu lượng tử (PQC)**, **QKD**, và những giao thức tưởng như phép thuật như **ZK, FHE, MPC** — luôn kèm câu hỏi cốt lõi: ta chứng minh được điều gì, và *dựa trên* giả thiết nào?
+**Mật mã học** là toán học của **giao tiếp trong môi trường có đối thủ**: làm sao để bí mật được giữ kín, danh tính được xác thực, và thậm chí nhiều bên không tin nhau vẫn tính toán chung được kết quả đúng. Bài này tách bạch rõ các lớp của bức tranh hiện đại: nguyên thủy **đối xứng**, mật mã **khóa công khai**, các họ **hậu lượng tử (PQC)**, **QKD**, và những giao thức tưởng như phép thuật như **ZK, FHE, MPC** — luôn kèm câu hỏi chính: ta chứng minh được điều gì, và *dựa trên* giả thiết nào?
 
 ---
 
 ## Kiến thức cần nhớ: Mật mã hậu lượng tử là gì và nghiên cứu những gì?
 
-Nếu bạn đã quen với đại số tuyến tính và số học cơ bản, bạn có thể nắm ngay bức tranh của **Mật mã Học Hiện Đại & Hậu Lượng Tử** (Modern & Post-Quantum Cryptography) qua **bốn câu hỏi cốt lõi**:
+Nếu bạn đã quen với đại số tuyến tính và số học cơ bản, bạn có thể nắm ngay bức tranh của **Mật mã Học Hiện Đại & Hậu Lượng Tử** (Modern & Post-Quantum Cryptography) qua **bốn câu hỏi chính**:
 
 1. **Tìm bài toán "khó ngay cả với máy lượng tử" (Lattice, Mã sửa lỗi, Hàm băm):** Thuật toán Shor chỉ giỏi tìm *chu kỳ ẩn* trên nhóm abel (như số học modulo trong RSA hay đường cong elliptic). Mật mã hậu lượng tử (PQC) chuyển sang những bài toán hình học và tổ hợp không có cấu trúc tuần hoàn kiểu đó — nổi bật nhất là **mạng tinh thể chiều cao (lattice)**, nơi việc tìm một vector ngắn trong lưới 500–1000 chiều hoặc giải hệ phương trình tuyến tính bị trộn thêm một chút nhiễu nhỏ (LWE) được tin là khó với cả máy cổ điển lẫn máy lượng tử.
 2. **Chứng minh bằng phép quy dẫn (Provable Security):** Trong mật mã, ta hiếm khi chứng minh tuyệt đối rằng "không ai phá được". Thay vào đó, ta chứng minh: *nếu* có kẻ phá được hệ mật của tôi, tôi có thể dùng chính kẻ đó làm hộp đen để giải một bài toán toán học nổi tiếng là khó.
 3. **Giao thức bảo mật nâng cao (ZK, FHE, MPC):** Vượt xa chuyện "khóa hộp gửi thư", mật mã biên giới hỏi những câu tưởng như nghịch lý: làm sao chứng minh tôi biết mật khẩu mà không hé lộ một bit nào của nó (Zero-Knowledge)? Làm sao nhờ máy chủ đám mây tính toán trên dữ liệu *đang bị mã hóa* mà máy chủ không đọc được nội dung (FHE)?
-4. **Cầu nối từ toán học đến phần cứng (Side-Channel & Crypto-Agility):** Một định lý hoàn hảo vẫn có thể sụp đổ ngoài đời thực nếu chip xử lý mất thêm vài nano giây khi xử lý bit `1` so với bit `0`. Vì vậy mật mã hiện đại vừa là đại số và độ phức tạp, vừa là kỹ thuật chống rò rỉ kênh phụ.
+4. **Chuyển từ toán học đến phần cứng (Side-Channel & Crypto-Agility):** Một định lý hoàn hảo vẫn có thể sụp đổ ngoài đời thực nếu chip xử lý mất thêm vài nano giây khi xử lý bit `1` so với bit `0`. Vì vậy mật mã hiện đại vừa là đại số và độ phức tạp, vừa là kỹ thuật chống rò rỉ kênh phụ.
 
 ---
 
@@ -50,7 +50,7 @@ An ninh được chứng minh thường có dạng quy dẫn: *nếu* phá đư�
 
 ---
 
-## 2. Mật mã đối xứng: vẫn là xương sống
+## 2. Mật mã đối xứng: vẫn là phần chính
 
 Mã khối, mã dòng, hàm băm và MAC bảo vệ lượng dữ liệu lớn sau khi hai bên đã có khóa. Người ta không biết AES hay họ hàm băm SHA bị sụp đổ kiểu Shor như bài toán phân tích thừa số. Grover tăng tốc bậc hai cho việc tìm kiếm vét cạn, nên trong một số mô hình đe dọa người ta khuyến nghị khóa dài hơn (ví dụ AES-256 thay cho AES-128 — tăng gấp đôi độ dài khóa là đủ triệt tiêu lợi thế căn bậc hai của Grover).
 
@@ -209,7 +209,7 @@ Phần này dùng cho buổi seminar; hãy đối chiếu với nguồn gốc v�
 
 **Chuẩn đang tiến triển.** NIST đã công bố các chuẩn PQC đầu tiên (FIPS 203–205) vào năm 2024; việc chuyển đổi đang diễn ra. QKD là một chồng công nghệ khác với các thuật toán PQC cổ điển.
 
-### Phát biểu cốt lõi
+### Phát biểu chính
 
 Thuật toán Shor phá RSA và ECC trên một máy lượng tử chịu lỗi lớn (định lý trong mô hình mạch). PQC đặt an ninh trên các bài toán thuộc loại lattice, mã, hàm băm, isogeny mà ta tin là khó với đối thủ lượng tử; độ khó này chỉ là *giả thuyết*, chưa được chứng minh.
 
@@ -232,7 +232,7 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 **Thứ tự gợi ý**
 
 1. **Định hướng**: SandboxAQ, NIST's PQC Standardization Explained: [https://www.youtube.com/watch?v=crPe69NeTdk](https://www.youtube.com/watch?v=crPe69NeTdk).  
-2. **Cốt lõi**: IBM Research, NIST post-quantum standards webcast: [https://www.youtube.com/watch?v=YJ00O4gBs0I](https://www.youtube.com/watch?v=YJ00O4gBs0I).  
+2. **Ý chính**: IBM Research, NIST post-quantum standards webcast: [https://www.youtube.com/watch?v=YJ00O4gBs0I](https://www.youtube.com/watch?v=YJ00O4gBs0I).  
 3. **Nền tảng**: Cryptography 101, PQC Standards explained: [https://www.youtube.com/watch?v=P9g1CMCu8DI](https://www.youtube.com/watch?v=P9g1CMCu8DI).  
 
 **Lưu ý về hiện trạng:** các chuẩn vẫn đang tiến triển. NIST đã công bố các chuẩn PQC đầu tiên (FIPS 203–205) vào năm 2024 và việc chuyển đổi đang diễn ra. QKD là một chồng công nghệ khác với các thuật toán PQC cổ điển.
@@ -256,7 +256,7 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 ### Video (lộ trình gợi ý)
 
 - SandboxAQ, NIST's PQC Standardization Explained (định hướng): https://www.youtube.com/watch?v=crPe69NeTdk
-- IBM Research, NIST post-quantum standards webcast (cốt lõi): https://www.youtube.com/watch?v=YJ00O4gBs0I
+- IBM Research, NIST post-quantum standards webcast (chính): https://www.youtube.com/watch?v=YJ00O4gBs0I
 - Cryptography 101, PQC Standards explained (nền tảng): https://www.youtube.com/watch?v=P9g1CMCu8DI
 
 ### Bài báo và web

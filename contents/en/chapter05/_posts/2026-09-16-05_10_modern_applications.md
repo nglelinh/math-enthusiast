@@ -25,7 +25,7 @@ After this optional note you should be able to describe three 2022–2026 comput
 
 ## Key ideas: Formal Proofs, Type Theory, and Category Theory
 
-News stories about Lean, the Liquid Tensor Experiment, and AlphaProof throw around intimidating terms. Here is the clean university-level intuition behind all three pillars:
+News stories about Lean, the Liquid Tensor Experiment, and AlphaProof throw around intimidating terms. Here is the clean university-level intuition behind all three main parts:
 
 ### 1. Formal Proofs and Type Theory (The Curry–Howard Correspondence)
 In ordinary programming, a function takes an `Int` and returns a `Bool`, and the compiler rejects type mismatches. Through the **Curry–Howard correspondence**, proof assistants like **Lean** and **Coq** unify mathematics with dependent type theory:

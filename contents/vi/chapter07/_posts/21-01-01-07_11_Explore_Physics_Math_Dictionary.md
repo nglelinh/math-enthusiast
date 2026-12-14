@@ -8,7 +8,7 @@ categories:
 - chapter07
 ---
 
-> **Lộ trình: Cầu nối Vật lý–Toán (bài thực hành)**  
+> **Lộ trình: Liên kết Vật lý–Toán (bài thực hành)**  
 > **1.** Bài trung tâm: [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/)  
 > **2.** Đọc ít nhất một bài nền tảng (gauge, không gian Hilbert, tích phân đường, nhóm tái chuẩn hóa, Donaldson–Seiberg–Witten, …)  
 > **3. Bạn đang ở đây:** lập một **từ điển vật lý ↔ toán**, mỗi dòng có ghi rõ mức độ chắc chắn  
@@ -26,13 +26,13 @@ Nhưng không phải dòng nào trong cây cầu vật lý–toán cũng đã l�
 
 Sau bài này, bạn có thể:
 
-- Chọn một ý tưởng vật lý trong nhánh Cầu nối Vật lý–Toán và chỉ ra khái niệm toán học tương ứng.
+- Chọn một ý tưởng vật lý trong nhánh Liên kết Vật lý–Toán và chỉ ra khái niệm toán học tương ứng.
 - Lập một từ điển có **ít nhất 8 dòng**, mỗi dòng ghi trạng thái: định lý, vật lý chuẩn, vấn đề mở, hay chỉ là phép so sánh.
 - Viết một câu mô tả **cơ chế**: vai trò vật lý nào ứng với đối tượng toán học nào, và vì sao.
 - Ghi lại một cách hiểu sai mà bạn đã sửa.
 - Giữ một nhật ký có ghi ngày, đủ dùng làm minh chứng cho hồ sơ học tập.
 
-**Kiến thức nền.** Đã đọc hai bài bất kỳ trong nhánh Cầu nối (nên chọn các bài cơ bản trước).
+**Kiến thức nền.** Đã đọc hai bài bất kỳ trong nhánh Liên kết (nên chọn các bài cơ bản trước).
 
 ---
 
@@ -40,7 +40,7 @@ Sau bài này, bạn có thể:
 
 Nhiều người vừa tốt nghiệp đại học vẫn hiểu nhầm "vật lý toán" chỉ đơn thuần là dùng giải tích hay phương trình vi phân để giải các bài tập vật lý. Trên thực tế, **Vật lý toán (Mathematical Physics)** hiện đại là một cuộc đối thoại hai chiều đầy kịch tính, xoay quanh ba trục chính:
 
-### 1. Toán học đặt nền móng chặt chẽ cho vật lý (Giải tích hàm & Lý thuyết phổ)
+### 1. Toán học xây dựng cơ sở chặt chẽ cho vật lý (Giải tích hàm & Lý thuyết phổ)
 
 Vật lý thường đi trước bằng trực giác thực nghiệm và các phép tính hình thức cực nhạy bén (như hàm delta Dirac hay cơ học lượng tử). Toán học bước vào để định nghĩa chặt chẽ chúng (lý thuyết phân bố Schwartz, lý thuyết phổ của **toán tử tự liên hợp** trên không gian Hilbert) và chỉ ra chính xác miền xác định nơi phép tính đó hội tụ hay sụp đổ.
 

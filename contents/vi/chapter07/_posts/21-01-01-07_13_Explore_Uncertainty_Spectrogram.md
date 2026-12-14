@@ -38,7 +38,7 @@ Sau bài này, bạn có thể:
 
 ## Kiến thức cần nhớ: Giải tích thời gian–tần số và Cơ học lượng tử toán học là gì, nghiên cứu những gì?
 
-Người học kỹ thuật điện tử gặp nguyên lý bất định trong thiết kế bộ lọc âm thanh, radar và nén ảnh; còn người học vật lý gặp nó ở hạt vi mô. Đứng sau cả hai lĩnh vực là ba trụ cột có chung một nền giải tích:
+Người học kỹ thuật điện tử gặp nguyên lý bất định trong thiết kế bộ lọc âm thanh, radar và nén ảnh; còn người học vật lý gặp nó ở hạt vi mô. Đứng sau cả hai lĩnh vực là ba phần chính có chung một nền giải tích:
 
 ### 1. Giải tích thời gian–tần số (Time–Frequency Analysis) và Phổ đồ
 
@@ -58,7 +58,7 @@ trong đó giao hoán tử là $$[A, B] = AB - BA$$. Khi $$A$$ và $$B$$ **khôn
 
 ### 3. Nguyên lý bất định rời rạc và Fractal (mở rộng hiện đại)
 
-Ngay cả trên tín hiệu rời rạc hữu hạn (DFT cỡ $$N$$), một vector có $$s$$ thành phần khác 0 và phổ của nó có $$\hat s$$ thành phần khác 0 luôn phải thỏa $$s \cdot \hat s \ge N$$ (và với $$N$$ nguyên tố, Terence Tao chứng minh chặt hơn: $$s + \hat s \ge N + 1$$). Ý tưởng này là trái tim của công nghệ **nén cảm biến (Compressed Sensing)** trong chụp cộng hưởng từ MRI.
+Ngay cả trên tín hiệu rời rạc hữu hạn (DFT cỡ $$N$$), một vector có $$s$$ thành phần khác 0 và phổ của nó có $$\hat s$$ thành phần khác 0 luôn phải thỏa $$s \cdot \hat s \ge N$$ (và với $$N$$ nguyên tố, Terence Tao chứng minh chặt hơn: $$s + \hat s \ge N + 1$$). Ý tưởng này là phần chính của công nghệ **nén cảm biến (Compressed Sensing)** trong chụp cộng hưởng từ MRI.
 
 ---
 
@@ -162,4 +162,4 @@ Với các tín hiệu ở Việc A, sau khi dời về tâm, ước lượng m�
 - [Fourier ứng dụng]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/)  
 - [Không gian Hilbert và cơ học lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/)  
 
-Bài thực hành này thuộc cùng đợt với các bài thực hành khác của nhánh Cầu nối Vật lý–Toán.
+Bài thực hành này thuộc cùng đợt với các bài thực hành khác của nhánh Liên kết Vật lý–Toán.

@@ -15,9 +15,9 @@
 | Book | Forthcoming *Six Math Essentials* |
 | Role | ORIENTATION / CORE (course hub) |
 | Level | Popular / undergraduate framing |
-| Score (orientation) | 90/100 — first-person stories, clear pillars, honest AI cautions; history is compressed |
+| Score (orientation) | 90/100 — first-person stories, clear main parts, honest AI cautions; history is compressed |
 
-## Six pillars
+## Six main parts
 
 1. **Numbers** — precision; extend $$\mathbb{N}\to\mathbb{Z}\to\mathbb{Q}\to\mathbb{R}$$ ($$\sqrt{2}$$ shock) $$\to\mathbb{C}$$
 2. **Algebra** — laws of operations; Kepler wine-barrel proto-calculus
@@ -54,5 +54,5 @@ Public URLs (with `baseurl`):
 
 Working notes used for this integration (not site pages):
 
-- Extract: six pillars + story list
+- Extract: six main parts + story list
 - Cleaned transcript of OOMx2BHHWtE (auto-captions; paraphrase, do not quote as if edited)

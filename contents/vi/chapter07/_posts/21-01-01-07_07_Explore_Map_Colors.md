@@ -38,7 +38,7 @@ Sau bài này, bạn cần:
 
 ## Kiến thức cần nhớ: Lý thuyết đồ thị và Tô pô bề mặt là gì, nghiên cứu những gì?
 
-Đằng sau trò chơi tô màu bản đồ là ba trụ cột toán học cực kỳ quen thuộc với sinh viên đại học ngành toán và khoa học máy tính:
+Đằng sau trò chơi tô màu bản đồ là ba phần chính toán học cực kỳ quen thuộc với sinh viên đại học ngành toán và khoa học máy tính:
 
 ### 1. Lý thuyết đồ thị (Graph Theory)
 
@@ -267,7 +267,7 @@ Danh mục đầy đủ: `research/video-research/explore-map-colors/references.
 
 **Hoàn thành lộ trình B** khi bạn đã đánh dấu đủ bảng tự đánh giá và lưu lại đồ thị đối ngẫu đã vẽ.
 
-Hướng nâng cao khi đã thành thạo đồ thị đối ngẫu: **giả thuyết Hadwiger**; **tô màu theo danh sách** (định lý của Thomassen rằng đồ thị phẳng tô được theo danh sách 5 màu là một kết quả rất đẹp); **định lý Grötzsch** (đồ thị phẳng không có tam giác tô được bằng 3 màu). Như vậy, câu hỏi "cần bao nhiêu màu" phụ thuộc vào các giả thiết thêm. Độ phức tạp tính toán cho thêm một góc nhìn: bài toán quyết định một đồ thị phẳng có tô được bằng 3 màu hay không là NP-đầy đủ. Điều này không mâu thuẫn với 4CT, vì 4CT chỉ khẳng định chặn trên bốn màu cho mọi đồ thị phẳng, không cho thuật toán hiệu quả để kiểm tra ba màu.
+Hướng nâng cao khi đã thành thạo đồ thị đối ngẫu: **giả thuyết Hadwiger**; **tô màu theo danh sách** (định lý của Thomassen rằng đồ thị phẳng tô được theo danh sách 5 màu là một kết quả rất đẹp); **định lý Grötzsch** (đồ thị phẳng không có tam giác tô được bằng 3 màu). Như vậy, câu hỏi "cần bao nhiêu màu" phụ thuộc vào các giả thiết thêm. Độ phức tạp tính toán cho thêm một cách nhìn: bài toán quyết định một đồ thị phẳng có tô được bằng 3 màu hay không là NP-đầy đủ. Điều này không mâu thuẫn với 4CT, vì 4CT chỉ khẳng định chặn trên bốn màu cho mọi đồ thị phẳng, không cho thuật toán hiệu quả để kiểm tra ba màu.
 
 **Gợi ý bài tổng hợp một trang.** So sánh (i) chứng minh năm màu như một phép quy nạp con người làm được; (ii) chứng minh bốn màu như tập cấu hình khử được hữu hạn cộng với kiểm tra bằng máy; (iii) Heawood và Ringel–Youngs, câu chuyện trên các mặt mà ở đó sắc số đôi khi dễ xác định hơn con số bốn trên mặt phẳng. Kết thúc bằng quan điểm cá nhân về "thế nào là chứng minh".
 

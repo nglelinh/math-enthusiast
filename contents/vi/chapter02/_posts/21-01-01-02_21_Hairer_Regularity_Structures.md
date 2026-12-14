@@ -29,7 +29,7 @@ Sau bài học, bạn có thể:
 
 - Tự tính ví dụ đỉnh hộp $$\delta_\varepsilon^2$$ và bảng đếm bậc chính quy để giải thích chính xác vì sao số hạng $$(\partial_x h)^2$$ trong KPZ và $$\Phi^3$$ trong $$\Phi^4_3$$ là bất hợp pháp theo nghĩa cổ điển.
 - Mô tả **cấu trúc chính quy** $$(\mathcal{A}, T, G)$$ như một khai triển Taylor mở rộng chứa thêm các đơn thức hình cây xây từ nhiễu trắng.
-- Phát biểu rõ chuỗi 3 bước cốt lõi của Hairer: **định lý tái dựng**, **tái chuẩn hóa mô hình**, và **điểm bất động Banach**.
+- Phát biểu rõ chuỗi 3 bước phần chính của Hairer: **định lý tái dựng**, **tái chuẩn hóa mô hình**, và **điểm bất động Banach**.
 - Ghi công đúng cho **đường thô của Terry Lyons** (tiền đề) và **phân phối paracontrol của Gubinelli–Imkeller–Perkowski** (bộ công cụ song song độc lập).
 - Xác định đúng phạm vi: lớp **SPDE parabolic dưới tới hạn**, không phải mọi SPDE và không phải bài toán Clay về Navier–Stokes 3D tất định.
 
@@ -99,7 +99,7 @@ Hairer định nghĩa một **cấu trúc chính quy** $$(\mathcal{A}, T, G)$$ b
 
 Trong không gian đại số $$T$$, **phép nhân hai ký hiệu chỉ đơn giản là ghép hai cây lại với nhau** — hoàn toàn hợp lệ về mặt đại số!
 
-#### Bước 2: Mô hình $$(\Pi, \Gamma)$$ và Định lý Tái dựng (Cầu nối đại số $$\to$$ giải tích)
+#### Bước 2: Mô hình $$(\Pi, \Gamma)$$ và Định lý Tái dựng (Liên kết đại số $$\to$$ giải tích)
 Một **mô hình** $$(\Pi, \Gamma)$$ gán cho mỗi ký hiệu cây $$\tau \in T$$ tại tâm $$x$$ một phân phối thật $$\Pi_x \tau$$ có độ lớn cỡ $$\lambda^{\vert\tau\vert}$$ ở thang $$\lambda$$. Một **phân phối được mô hình hóa** $$f(x) \in T$$ là bộ hệ số Taylor mở rộng biến thiên mượt theo phép chuyển tâm $$\Gamma_{xy}$$.
 **Định lý Tái dựng (Reconstruction Theorem):** Nếu $$f$$ có độ chính quy dương $$\gamma > 0$$, tồn tại **duy nhất** một phân phối thật $$\mathcal{R}f \in \mathcal{S}'$$ sao cho gần mọi điểm $$x$$, $$\mathcal{R}f$$ khớp với mô hình địa phương $$\Pi_x f(x)$$ tới sai số $$\lambda^\gamma$$.
 
@@ -131,7 +131,7 @@ Video dài khoảng 41 giây (có thuyết minh tiếng Việt): cấu trúc ch�
 
 ## 3. Phân phối paracontrol và Đường thô: những người anh em song hành
 
-Cần ghi công đầy đủ cho hai trụ cột song hành với cấu trúc chính quy:
+Cần ghi công đầy đủ cho hai phần chính song hành với cấu trúc chính quy:
 - **Đường thô (Rough Paths) của Terry Lyons:** Tiên phong chứng minh rằng ODE bị lái bởi tín hiệu gồ ghề vẫn giải được theo từng đường mẫu nếu cấp thêm các tích phân lặp của tín hiệu. Cấu trúc chính quy là sự mở rộng tư tưởng đó lên nhiều chiều của PDE.
 - **Phân phối paracontrol (Paracontrolled Distributions) của Massimiliano Gubinelli, Peter Imkeller và Nicolas Perkowski** (*Forum of Mathematics, Pi*, 2015; arXiv:1210.2684): Phát triển độc lập cùng thời điểm theo tinh thần **giải tích Fourier** và tích *paraproduct* của Bony, xử lý gọn gàng các phương trình như KPZ và $$\Phi^4_3$$. Đây là một bộ công cụ độc lập song song, không phải hệ quả của cấu trúc chính quy.
 
@@ -141,7 +141,7 @@ Cần ghi công đầy đủ cho hai trụ cột song hành với cấu trúc ch
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/hairer-paracontrol-subcritical_vi.mp4"></video>
 </div>
 
-Video dài khoảng 38 giây (có thuyết minh tiếng Việt): phân phối paracontrol, tính dưới tới hạn (subcriticality) và cầu nối giải tích SPDE.
+Video dài khoảng 38 giây (có thuyết minh tiếng Việt): phân phối paracontrol, tính dưới tới hạn (subcriticality) và liên kết giải tích SPDE.
 
 ## 4. Những điều huy chương không khẳng định và vì sao lý thuyết này quan trọng
 

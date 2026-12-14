@@ -14,9 +14,9 @@ This is a **map essay** on the Physics–Math Bridge: enough structure to read d
 
 ---
 
-## Key ideas: What Three Pillars Define Operator Algebras?
+## Key ideas: What Three Main parts Define Operator Algebras?
 
-As an undergraduate, you already know $$M_n(\mathbb{C})$$—square $$n \times n$$ matrices with addition, noncommutative multiplication, conjugate transpose $$A \mapsto A^*$$, and operator norm $$\|A\|$$. **Operator algebra theory** extends matrix analysis to infinite dimensions along three pillars:
+As an undergraduate, you already know $$M_n(\mathbb{C})$$—square $$n \times n$$ matrices with addition, noncommutative multiplication, conjugate transpose $$A \mapsto A^*$$, and operator norm $$\|A\|$$. **Operator algebra theory** extends matrix analysis to infinite dimensions along three main parts:
 
 ### 1. C*-Algebras = "Noncommutative Topology"
 A C*-algebra is a complete normed *-algebra satisfying the golden **C*-identity** $$\|a^*a\| = \|a\|^2$$. When commutative, it is always $$C_0(X)$$ (continuous functions on a topological space $$X$$). When noncommutative, it provides the abstract home for quantum observables before picking any particular Hilbert space.
@@ -107,7 +107,7 @@ Haag–Kastler nets assign to spacetime regions algebras of local observables, w
 |-------|---------|------------|
 | “All quantum theory is just matrices.” | Incomplete | Infinite systems need algebras / representations. |
 | “von Neumann algebras solved QFT.” | Overstated | Deep structure theory; constructions still open. |
-| “C* = noncommutative geometry finished.” | False | C* is one pillar; spectral triples etc. go further. |
+| “C* = noncommutative geometry finished.” | False | C* is one main part; spectral triples etc. go further. |
 
 ---
 

@@ -139,7 +139,7 @@ Lý thuyết Galois: các trường trung gian ↔ các nhóm con đóng của n
 
 [Chương trình Langlands]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/) nối biểu diễn tự đẳng cấu với dữ liệu Galois và số học, qua các $$L$$-hàm và **nhóm đối ngẫu Langlands** $$G^\vee$$. Langlands số học là một mạng lưới giả thuyết rộng lớn, trong đó có những "hòn đảo" đã thành định lý (tính modular; Bổ đề cơ bản do Ngô và nhiều người khác). **Langlands hình học** phát biểu một đối ngẫu tương tự trên đường cong, bằng ngôn ngữ bó và không gian moduli các phân thớ. Nó gần hình học hơn và (theo giả thuyết) gần vật lý hơn.
 
-**Cách nói đúng.** Đừng nói "Langlands đã được chứng minh xong". Hãy nói: nhóm đối ngẫu và tính hàm tử (functoriality) tổ chức cả một chương trình; một số bổ đề then chốt đã mở đường cho các phép so sánh; phần lớn mạng lưới vẫn còn mở.
+**Cách nói đúng.** Đừng nói "Langlands đã được chứng minh xong". Hãy nói: nhóm đối ngẫu và tính hàm tử (functoriality) tổ chức cả một chương trình; một số bổ đề quan trọng đã mở đường cho các phép so sánh; phần lớn mạng lưới vẫn còn mở.
 
 ### Đối xứng gương
 
@@ -238,7 +238,7 @@ T-duality               bán kính R ↔  α′/R ; winding ↔ momentum
 AdS/CFT                 hấp dẫn bulk ↔ QFT biên
 ```
 
-**Một cầu nối đáng nhớ.** Langlands hình học thường được xem là hình bóng toán học của **đối ngẫu S** trong lý thuyết gauge siêu đối xứng bốn chiều (Kapustin–Witten và các công trình liên quan). Hệ Hitchin của $$G$$ và của $$G^\vee$$ là gương của nhau theo ngôn ngữ SYZ. Chỉ một câu đó đã giải thích vì sao số học, hình học và vật lý năng lượng cao cùng xuất hiện trong một seminar.
+**Một liên kết đáng nhớ.** Langlands hình học thường được xem là hình bóng toán học của **đối ngẫu S** trong lý thuyết gauge siêu đối xứng bốn chiều (Kapustin–Witten và các công trình liên quan). Hệ Hitchin của $$G$$ và của $$G^\vee$$ là gương của nhau theo ngôn ngữ SYZ. Chỉ một câu đó đã giải thích vì sao số học, hình học và vật lý năng lượng cao cùng xuất hiện trong một seminar.
 
 ---
 
@@ -248,7 +248,7 @@ AdS/CFT                 hấp dẫn bulk ↔ QFT biên
 |-----|-----------------|
 | [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/) | Trường gauge, lý thuyết trường lượng tử, phương trình Maxwell viết bằng dạng vi phân |
 | [Langlands / Ngô]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/) | Nhóm đối ngẫu, tính hàm tử |
-| [Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/) | Chỉ số; Euler; lớp đặc trưng; cầu nối với vật lý |
+| [Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/) | Chỉ số; Euler; lớp đặc trưng; liên kết với vật lý |
 | [Uhlenbeck / gauge]({{ site.baseurl }}/contents/vi/chapter08/08_04_Uhlenbeck_Gauge/) | Kiểm soát giải tích không gian moduli gauge |
 | [Thông tin lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_03_Quantum_Information/) | Đối ngẫu trong không gian Hilbert; kênh đối ngẫu (sẽ học sau) |
 | [Vận chuyển tối ưu]({{ site.baseurl }}/contents/vi/chapter06/06_09_Optimal_Transport/) | Công thức đối ngẫu Kantorovich |
@@ -288,7 +288,7 @@ AdS/CFT                 hấp dẫn bulk ↔ QFT biên
 - **Bài đọc sâu:**  
   - [Mirror Symmetry]({{ site.baseurl }}/contents/vi/chapter06/06_13_Mirror_Symmetry/): mô hình A/B, SYZ, đối xứng gương thuần nhất  
   - [AdS/CFT & holography]({{ site.baseurl }}/contents/vi/chapter06/06_14_AdS_CFT/): từ điển khối ↔ biên  
-  - [Geometric Langlands & S-duality]({{ site.baseurl }}/contents/vi/chapter06/06_15_Geometric_Langlands_SDuality/): cầu nối Kapustin–Witten  
+  - [Geometric Langlands & S-duality]({{ site.baseurl }}/contents/vi/chapter06/06_15_Geometric_Langlands_SDuality/): liên kết Kapustin–Witten  
 - **Bài liên quan:** [Pontryagin & Fourier]({{ site.baseurl }}/contents/vi/chapter06/06_16_Pontryagin_Fourier_Duality/), [bài ngắn về Witten]({{ site.baseurl }}/contents/vi/chapter06/06_17_Witten_Physics_Math/)  
 - **Bài thực hành:** [Vẽ từ điển đối ngẫu]({{ site.baseurl }}/contents/vi/chapter07/07_10_Explore_Duality_Dictionary/)  
 - **Gói nghiên cứu:** `research/video-research/mirror-symmetry/`, `ads-cft/`, `geometric-langlands-sduality/`.  

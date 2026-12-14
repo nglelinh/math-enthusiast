@@ -39,7 +39,7 @@ Sau bài học, bạn có thể:
 
 ## Kiến thức cần nhớ: Phương trình đạo hàm riêng (PDE) và Cơ học chất lưu là gì?
 
-Ở bậc đại học, bạn đã gặp **phương trình vi phân thường (ODE)** như $$y'(t) = -ky(t)$$, nơi đại lượng cần tìm chỉ phụ thuộc vào *một* biến (thời gian $$t$$). Thế nhưng thế giới vật lý tồn tại trong cả không gian lẫn thời gian: nhiệt độ, sóng âm, hay vận tốc nước đều là các **trường** phụ thuộc đồng thời vào vị trí $$(x,y,z)$$ và thời gian $$t$$. Ba trụ cột sau đây giúp bạn hiểu toàn bộ bài toán Navier–Stokes:
+Ở bậc đại học, bạn đã gặp **phương trình vi phân thường (ODE)** như $$y'(t) = -ky(t)$$, nơi đại lượng cần tìm chỉ phụ thuộc vào *một* biến (thời gian $$t$$). Thế nhưng thế giới vật lý tồn tại trong cả không gian lẫn thời gian: nhiệt độ, sóng âm, hay vận tốc nước đều là các **trường** phụ thuộc đồng thời vào vị trí $$(x,y,z)$$ và thời gian $$t$$. Ba phần chính sau đây giúp bạn hiểu toàn bộ bài toán Navier–Stokes:
 
 ### 1. Phương trình đạo hàm riêng (PDE) và tính đặt chỉnh Hadamard
 PDE là ngôn ngữ mô tả mối liên hệ giữa tốc độ đổi theo thời gian ($$\partial_t$$) và độ dốc/độ cong theo không gian ($$\nabla, \Delta$$) của một trường. Các định luật nền tảng nhất của vật lý đều là PDE: truyền nhiệt, truyền sóng, hệ Maxwell, phương trình Schrödinger và Navier–Stokes. Khi viết ra một PDE, nhà toán học đặt ba câu hỏi của Hadamard về **tính đặt chỉnh (well-posedness)**: (1) Nghiệm có *tồn tại* không? (2) Có *duy nhất* không? (3) Có *trơn và ổn định* không?
@@ -204,11 +204,11 @@ So sánh với [Collatz]({{ site.baseurl }}/contents/vi/chapter01/01_07_Collatz_
 
 Có một câu hỏi thứ hai về chất lưu: không chỉ "phương trình liên tục có trơn không?" mà còn "phương trình liên tục có thực sự là giới hạn của hệ hàng tỷ phân tử va chạm nhau không?". Đây là tinh thần của **bài toán thứ sáu của Hilbert** (đi từ cơ học nguyên tử qua cơ học thống kê đến mô hình liên tục).
 
-Chương trình nghiên cứu được Giải Fields ghi nhận của **Yu Deng** (cùng các cộng sự, trong đó có Zaher Hani và Xiao Ma) xây dựng cầu nối toán học chặt chẽ từ mô hình quả cầu cứng (hệ hạt Newton) đến phương trình Boltzmann và, trong chế độ phù hợp, đến các phương trình chất lưu. Kết quả này hỗ trợ việc *suy ra* mô hình liên tục với các giả thiết đã nêu, nhưng **không** tự chứng minh tính chính quy của Navier–Stokes 3 chiều theo phát biểu của bài toán Thiên niên kỷ.
+Chương trình nghiên cứu được Giải Fields ghi nhận của **Yu Deng** (cùng các cộng sự, trong đó có Zaher Hani và Xiao Ma) xây dựng liên kết toán học chặt chẽ từ mô hình quả cầu cứng (hệ hạt Newton) đến phương trình Boltzmann và, trong chế độ phù hợp, đến các phương trình chất lưu. Kết quả này hỗ trợ việc *suy ra* mô hình liên tục với các giả thiết đã nêu, nhưng **không** tự chứng minh tính chính quy của Navier–Stokes 3 chiều theo phát biểu của bài toán Thiên niên kỷ.
 
 Đọc bài [Deng]({{ site.baseurl }}/contents/vi/chapter02/02_12_Deng_PDE/) để hiểu **vì sao phương trình chất lưu xuất hiện như một giới hạn**. Đọc *bài này* để hiểu **phương trình liên tục đó có luôn trơn hay không**. Việc suy ra phương trình và tính chính quy là hai vấn đề liên quan nhưng không phải cùng một định lý.
 
-Hướng nghiên cứu về tính chính quy của Luis Caffarelli (biên tự do, phương trình đạo hàm riêng phi tuyến), người nhận Giải Abel, là một cầu nối khác: tính chính quy từng phần của Navier–Stokes có cùng tinh thần với lý thuyết độ đo hình học, tức là phân tích để kiểm soát kích thước tập kỳ dị ngay cả khi chưa loại bỏ hoàn toàn được chúng.
+Hướng nghiên cứu về tính chính quy của Luis Caffarelli (biên tự do, phương trình đạo hàm riêng phi tuyến), người nhận Giải Abel, là một liên kết khác: tính chính quy từng phần của Navier–Stokes có cùng tinh thần với lý thuyết độ đo hình học, tức là phân tích để kiểm soát kích thước tập kỳ dị ngay cả khi chưa loại bỏ hoàn toàn được chúng.
 
 ---
 
@@ -301,7 +301,7 @@ Danh sách URL: `research/video-research/Navier_Stokes/references.md`.
 5. vcubingx: https://www.youtube.com/watch?v=Ra7aQlenTb8  
 6. Caffarelli: https://www.youtube.com/watch?v=ta6Q70y6YVU  
 7. Tao: https://www.youtube.com/watch?v=DgmuGqeRTto  
-7b. Tao trên Big Think (sáu trụ cột; bài toán hai vật và ba vật): https://www.youtube.com/watch?v=OOMx2BHHWtE  
+7b. Tao trên Big Think (sáu phần chính; bài toán hai vật và ba vật): https://www.youtube.com/watch?v=OOMx2BHHWtE  
 8. [Yu Deng]({{ site.baseurl }}/contents/vi/chapter02/02_12_Deng_PDE/). Bộ tư liệu: `research/video-research/Navier_Stokes/`.
 
 ---

@@ -13,7 +13,7 @@ Tháng 7 năm 2026 tại đại hội toán học thế giới huy chương a ba
 
 ### Key ideas
 
-Suốt 44 năm, không ai chứng minh được bảo đảm nào tốt không ai chứng minh được bảo đảm nào tốt hơn 3/2. Cây rẻ nhất chọn đúng con đường thẳng, dồn rẻ nhất chọn đúng con đường thẳng, dồn hai đỉnh lẻ về hai đầu khiến bước kép hai đỉnh lẻ về hai đầu khiến bước kép đặt phải trả gần nửa chuyến đi. Ý tưởng của Ovesgaran từ thời nghiên cứu Ý tưởng của Ovesgaran từ thời nghiên cứu sinh đến bài báo cùng Anakalin và Nain, sinh đến bài báo cùng Anakalin và Nain, đừng lấy cây rẻ nhất, hãy gieo xuất sắc, đừng lấy cây rẻ nhất, hãy gieo xuất sắc, lấy một cây khung ngẫu nhiên cùng thuật lấy một cây khung ngẫu nhiên cùng thuật toán chỉ đổi bước một, tỷ lệ trung bình toán chỉ đổi bước một, tỷ lệ trung bình tục xuống 1,22 có lần chạm đúng tối ư?
+Suốt 44 năm, không ai chứng minh được bảo đảm nào tốt không ai chứng minh được bảo đảm nào tốt hơn 3/2. Cây rẻ nhất chọn con đường thẳng, dồn rẻ nhất chọn con đường thẳng, dồn hai đỉnh lẻ về hai đầu khiến bước kép hai đỉnh lẻ về hai đầu khiến bước kép đặt phải trả gần nửa chuyến đi. Ý tưởng của Ovesgaran từ thời nghiên cứu Ý tưởng của Ovesgaran từ thời nghiên cứu sinh đến bài báo cùng Anakalin và Nain, sinh đến bài báo cùng Anakalin và Nain, đừng lấy cây rẻ nhất, hãy gieo xuất sắc, đừng lấy cây rẻ nhất, hãy gieo xuất sắc, lấy một cây khung ngẫu nhiên cùng thuật lấy một cây khung ngẫu nhiên cùng thuật toán chỉ đổi bước một, tỷ lệ trung bình toán chỉ đổi bước một, tỷ lệ trung bình tục xuống 1,22 có lần chạm đúng tối ư?
 
 ### Status / open questions
 

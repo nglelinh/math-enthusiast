@@ -19,7 +19,7 @@ Hãy thử một trò chơi đơn giản trên vòng tròn $$[0, 1)$$: mỗi bư
 
 Huy chương tôn vinh các định lý phân loại độ đo bất biến cho **tác động chéo hóa được có hạng cao** trên không gian thuần nhất, cùng hai ứng dụng vang dội: chứng minh tập các ngoại lệ của **giả thuyết Littlewood** có **chiều Hausdorff bằng không** (cùng Manfred Einsiedler và Anatole Katok), và chứng minh **tính ergodic lượng tử duy nhất số học (QUE)** cho dạng Hecke–Maass trên các mặt hyperbolic số học compact. Bài học này đặt công trình của Lindenstrauss vào dòng chảy Furstenberg–Margulis–Ratner–Katok–Einsiedler–Host–Kra, đồng thời giữ ranh giới trung thực: giả thuyết Littlewood đầy đủ và QUE cho mặt hyperbolic không số học vẫn còn mở.
 
-**Mạch bài học:** Kiến thức cần nhớ (lý thuyết ergodic, không gian thuần nhất các lưới, độ cứng độ đo) → Ví dụ làm từng bước: $$\times 2$$ vs $$\times 3$$ trên vòng tròn và bài toán Littlewood dưới lăng kính lưới $$3\times 3$$ → Lũy đơn (Ratner) vs. Chéo hạng cao (EKL) → Giải thích: 4 bước nối động lực học thuần nhất sang Littlewood và QUE số học → Ghi nhận công lao & phân biệt với Giải Abel 2020.
+**Mạch bài học:** Kiến thức cần nhớ (lý thuyết ergodic, không gian thuần nhất các lưới, độ cứng độ đo) → Ví dụ làm từng bước: $$\times 2$$ vs $$\times 3$$ trên vòng tròn và bài toán Littlewood theo cách nhìn lưới $$3\times 3$$ → Lũy đơn (Ratner) vs. Chéo hạng cao (EKL) → Giải thích: 4 bước nối động lực học thuần nhất sang Littlewood và QUE số học → Ghi nhận công lao & phân biệt với Giải Abel 2020.
 
 ---
 
@@ -121,7 +121,7 @@ Dòng trắc địa chỉ có hạng 1 nên tự nó không đủ độ cứng. 
 
 (Với mặt modular **không compact** $$\mathrm{SL}_2(\mathbb{Z})\backslash\mathbb{H}$$, phương pháp của Lindenstrauss cho giới hạn có dạng $$c \cdot d\mathrm{vol}$$ với $$c \in [0, 1]$$; đến năm 2010, **Kannan Soundararajan** chứng minh $$c = 1$$ — không có khối lượng thoát ra đỉnh nhọn — hoàn tất QUE số học trên mặt modular. Còn QUE cho dạng cusp Hecke **chỉnh hình** là định lý độc lập của **Holowinsky–Soundararajan** (2010) bằng lý thuyết số giải tích; và QUE cho mặt hyperbolic *không số học* vẫn còn mở.)
 
-Tóm tắt cầu nối của Lindenstrauss:
+Tóm tắt liên kết của Lindenstrauss:
 
 $$
 \text{Số học (Littlewood / Hecke–Maass)}
@@ -155,7 +155,7 @@ Video dài khoảng 44 giây (có thuyết minh tiếng Việt): tính cứng đ
 
 Elon Lindenstrauss (sinh 1970) bảo vệ tiến sĩ năm 1999 tại Đại học Hebrew dưới sự hướng dẫn của Benjamin Weiss, là nghiên cứu viên dài hạn Viện Clay (2003–2005), giảng dạy tại Princeton và Đại học Hebrew, và từ 2024 là giáo sư thường trực tại IAS. Ông là người Israel đầu tiên nhận Huy chương Fields.
 
-**Vì sao là Huy chương Fields:** Văn bản IMU 2010 tôn vinh một **phương pháp mới đầy uy lực**: kết hợp entropy dương, bất biến hạng cao (hoặc đối xứng Hecke/adelic) và động lực học thuần nhất để chinh phục những câu hỏi cốt lõi của lý thuyết số — nối tiếp trực tiếp tinh thần Giải Abel 2020 trong [Chương 8]({{ site.baseurl }}/contents/vi/chapter08/).
+**Vì sao là Huy chương Fields:** Văn bản IMU 2010 tôn vinh một **phương pháp mới đầy uy lực**: kết hợp entropy dương, bất biến hạng cao (hoặc đối xứng Hecke/adelic) và động lực học thuần nhất để chinh phục những câu hỏi phần chính của lý thuyết số — nối tiếp trực tiếp tinh thần Giải Abel 2020 trong [Chương 8]({{ site.baseurl }}/contents/vi/chapter08/).
 
 ---
 

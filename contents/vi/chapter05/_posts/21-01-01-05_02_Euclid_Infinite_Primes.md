@@ -43,7 +43,7 @@ Sau bài học, bạn có thể:
 Trước khi đi vào từng dòng lập luận, hãy đặt hai định lý này lên bản đồ toán học đại học để thấy rõ mỗi định lý đại diện cho nhánh nào và chúng chia sẻ cùng vũ khí tư duy ra sao:
 
 ### 1. Lý thuyết số (Number Theory) là gì và nghiên cứu những gì?
-Nếu hóa học tìm các nguyên tố cơ bản cấu tạo nên vật chất, thì **lý thuyết số** nghiên cứu cấu trúc của tập số nguyên $$\mathbb{Z}$$ thông qua các "nguyên tử" của phép nhân là **số nguyên tố**. Nhờ **Định lý Cơ bản của Số học**, mọi số nguyên lớn hơn $$1$$ đều phân tích duy nhất thành tích các số nguyên tố. Ngành này đặt ra những câu hỏi sâu sắc: có bao nhiêu số nguyên tố? Chúng phân bố thưa dần theo quy luật nào? Có vô hạn cặp nguyên tố sinh đôi $$(p, p+2)$$ không? Ngoài toán thuần túy, số nguyên tố lớn là xương sống của **mật mã khóa công khai RSA** bảo vệ thương mại điện tử và truyền thông bảo mật.
+Nếu hóa học tìm các nguyên tố cơ bản cấu tạo nên vật chất, thì **lý thuyết số** nghiên cứu cấu trúc của tập số nguyên $$\mathbb{Z}$$ thông qua các "nguyên tử" của phép nhân là **số nguyên tố**. Nhờ **Định lý Cơ bản của Số học**, mọi số nguyên lớn hơn $$1$$ đều phân tích duy nhất thành tích các số nguyên tố. Ngành này đặt ra những câu hỏi sâu sắc: có bao nhiêu số nguyên tố? Chúng phân bố thưa dần theo quy luật nào? Có vô hạn cặp nguyên tố sinh đôi $$(p, p+2)$$ không? Ngoài toán thuần túy, số nguyên tố lớn là phần chính của **mật mã khóa công khai RSA** bảo vệ thương mại điện tử và truyền thông bảo mật.
 
 ### 2. Lý thuyết tập hợp (Set Theory) là gì và nghiên cứu những gì?
 Cuối thế kỷ XIX, toán học không chỉ đếm các tập hữu hạn mà phải so sánh kích cỡ của những tập vô hạn (số tự nhiên $$\mathbb{N}$$, số hữu tỷ $$\mathbb{Q}$$, trục số thực $$\mathbb{R}$$, không gian hàm số). **Lý thuyết tập hợp** cung cấp thước đo chuẩn cho kích cỡ vô hạn — gọi là **lực lượng (cardinality)** — thông qua khái niệm **song ánh** (ghép cặp một-một không thừa, không thiếu). Nhờ thước đo này, Cantor phát hiện rằng "vô hạn" không phải một khái niệm đồng nhất mà là cả một thang bậc nhiều tầng.
@@ -251,7 +251,7 @@ Một đoạn trình bày tốt gồm:
 
 1. **Phát biểu định lý** bằng lời, kèm ký hiệu nếu có ích.  
 2. **Giả thiết phản chứng.**  
-3. **Phép dựng then chốt** (công thức của $$N$$; quy tắc chọn chữ số trên đường chéo).  
+3. **Phép dựng quan trọng** (công thức của $$N$$; quy tắc chọn chữ số trên đường chéo).  
 4. **Vì sao đối tượng làm chứng hoạt động** (dư 1; khác chữ số).  
 5. **Điều chứng minh không khẳng định** ($$N$$ có thể là hợp số; biểu diễn thập phân không duy nhất).  
 6. **Một câu về ý nghĩa.**
@@ -279,7 +279,7 @@ Tóm tắt dùng khi thảo luận (đối chiếu với nguồn viết; **khôn
 
 **Đã được chứng minh** (kết quả cổ điển; Euclid, *Cơ sở* IX.20). Vấn đề đã khép lại; việc dạy *ý tưởng* chứng minh thì vẫn còn nhiều điều để bàn.
 
-### Phát biểu cốt lõi
+### Phát biểu chính
 
 Có vô hạn số nguyên tố. Ý tưởng chứng minh: từ danh sách hữu hạn $$p_1,\ldots,p_k$$, lập $$N=P+1$$ với $$P=\prod p_i$$; mọi ước nguyên tố của $$N$$ đều là số mới.
 
@@ -298,12 +298,12 @@ Có vô hạn số nguyên tố. Ý tưởng chứng minh: từ danh sách hữu
 
 ## Nguồn video (gói math-video-researcher)
 
-Dùng video để **định hướng và văn hóa nghiên cứu**, không thay chứng minh/bài báo gốc khi tuyên bố mang tính then chốt. Chi tiết xếp hạng: `research/video-research/euclid-infinite-primes/`.
+Dùng video để **định hướng và văn hóa nghiên cứu**, không thay chứng minh/bài báo gốc khi tuyên bố mang tính quan trọng. Chi tiết xếp hạng: `research/video-research/euclid-infinite-primes/`.
 
 **Thứ tự gợi ý**
 
 1. **Định hướng** — Numberphile — Infinite Primes (James Grime / Euclid): [https://www.youtube.com/watch?v=ctC33JAV4FI](https://www.youtube.com/watch?v=ctC33JAV4FI).  
-2. **Cốt lõi** — blackpenredpen — Euclid's proof infinitely many primes: [https://www.youtube.com/watch?v=816JCX5tKD8](https://www.youtube.com/watch?v=816JCX5tKD8).  
+2. **Ý chính** — blackpenredpen — Euclid's proof infinitely many primes: [https://www.youtube.com/watch?v=816JCX5tKD8](https://www.youtube.com/watch?v=816JCX5tKD8).  
 3. **Nền tảng** — Wrath of Math — Proof: infinitely many primes: [https://www.youtube.com/watch?v=ZYkZws-23R8](https://www.youtube.com/watch?v=ZYkZws-23R8).  
 4. **Nền tảng** — Maths and Stats — Number Theory: Infinitude of Primes (Euclid): [https://www.youtube.com/watch?v=YPb0JC18AC4](https://www.youtube.com/watch?v=YPb0JC18AC4).  
 

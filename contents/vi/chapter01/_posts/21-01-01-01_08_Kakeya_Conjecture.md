@@ -45,7 +45,7 @@ Nghịch lý kỳ dị ấy đã khai sinh ra một câu hỏi còn sâu hơn g�
 
 ## Kiến thức cần nhớ: Lý thuyết độ đo hình học, Giải tích điều hòa và Hình học liên thuộc là gì?
 
-Tại sao một câu đố tưởng như giải trí về việc "xoay cây kim" lại nằm ở trung tâm của toán học hiện đại và gắn liền với Huy chương Fields 2026? Hãy nhìn vào ba trụ cột đứng phía sau bài toán:
+Tại sao một câu đố tưởng như giải trí về việc "xoay cây kim" lại nằm ở trung tâm của toán học hiện đại và gắn liền với Huy chương Fields 2026? Hãy nhìn vào ba phần chính đứng phía sau bài toán:
 
 ### 1. Lý thuyết độ đo hình học (Geometric Measure Theory)
 Trong giải tích đại học, bạn đo kích thước bằng độ dài, diện tích, thể tích (độ đo Lebesgue). Nhưng với những tập cực kỳ phức tạp như tập Cantor, đường bờ biển fractal, hay tập Besicovitch (diện tích 0 nhưng chứa đủ mọi hướng), độ đo Lebesgue bị "mù" — nó trả về 0 cho tất cả! Lý thuyết độ đo hình học chế tạo ra kính hiển vi đa thang đo (**chiều Hausdorff** và **độ đo Hausdorff**) để phân loại và đo đạc các vật thể gồ ghề, kỳ dị, hoặc mặt cực tiểu (màng xà phòng).
@@ -370,7 +370,7 @@ Nếu vô số ống theo các hướng khác nhau có thể tụ tập chồng 
 Trong 2D, hai đường thẳng không song song *luôn* cắt nhau tại đúng 1 điểm nên Davies (1971) dễ dàng khống chế sự chồng lấn. Trong 3D, hai đường thẳng chéo nhau có thể **lướt qua nhau mà không cắt**, khiến các lập luận hình học cổ điển chỉ đẩy được chặn dưới chiều Hausdorff từ $$2{,}5$$ (Wolff) lên quanh $$2{,}59$$ (Katz–Zahl) suốt nhiều thập kỷ.
 
 #### Bước 4: Quy nạp đa thang đo & Cấu trúc hạt của Wang–Zahl (2025)
-Wang và Zahl chứng minh rằng nếu một họ ống trong $$\mathbb{R}^3$$ nén thể tích quá nhỏ, chúng buộc phải gom thành các **"hạt" (grains)** và mang tính **"dính" (sticky)** ở nhiều thang đo lồng nhau — nhưng chính cấu trúc hạt chặt chẽ đó lại tạo ra mâu thuẫn khi quy nạp qua các thang đo! Kết quả ép chiều Hausdorff và chiều Minkowski phải đạt trọn vẹn **3**, củng cố nền móng của toàn bộ tòa tháp giải tích điều hòa.
+Wang và Zahl chứng minh rằng nếu một họ ống trong $$\mathbb{R}^3$$ nén thể tích quá nhỏ, chúng buộc phải gom thành các **"hạt" (grains)** và mang tính **"dính" (sticky)** ở nhiều thang đo lồng nhau — nhưng chính cấu trúc hạt chặt chẽ đó lại tạo ra mâu thuẫn khi quy nạp qua các thang đo! Kết quả ép chiều Hausdorff và chiều Minkowski phải đạt trọn vẹn **3**, củng cố cơ sở của toàn bộ tòa tháp giải tích điều hòa.
 
 Kakeya không phải một câu đố hình học đứng riêng. Cách các ống theo nhiều hướng sắp xếp với nhau chi phối:
 

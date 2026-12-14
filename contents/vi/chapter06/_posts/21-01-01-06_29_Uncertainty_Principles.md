@@ -12,13 +12,13 @@ Hãy lắng nghe hai âm thanh quen thuộc: một tiếng vỗ tay sắc gọn 
 
 Khi Werner Heisenberg công bố nguyên lý bất định nổi tiếng năm 1927, nhiều người tưởng nó chỉ xuất phát từ sự "vụng về" của chiếc kính hiển vi lượng tử làm xô lệch hạt electron khi chiếu sáng. Nhưng bản chất toán học của nó sâu hơn nhiều: cơ học lượng tử thừa hưởng trực tiếp giới hạn sóng từ **giải tích Fourier**, bởi hàm sóng theo vị trí và hàm sóng theo động lượng là một **cặp biến đổi Fourier** của nhau. Hằng số Planck $$\hbar$$ chỉ làm nhiệm vụ quy đổi đơn vị; bản thân bất đẳng thức là một định lý giải tích bất biến.
 
-Bài này thuộc nhánh Cầu nối Vật lý–Toán, đi qua bốn gương mặt của cùng một định luật: dạng **Fourier**, dạng **Heisenberg–Kennard**, cận dưới qua **giao hoán tử của Robertson**, và phiên bản **lý thuyết thông tin (entropy)**. Nên đọc sau bài [cơ học lượng tử trên không gian Hilbert]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/) và cùng lúc với bài [Fourier trong thế giới]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/). Phiên bản fractal (2025) nằm ở bài đi kèm.
+Bài này thuộc nhánh Liên kết Vật lý–Toán, đi qua bốn gương mặt của cùng một định luật: dạng **Fourier**, dạng **Heisenberg–Kennard**, cận dưới qua **giao hoán tử của Robertson**, và phiên bản **lý thuyết thông tin (entropy)**. Nên đọc sau bài [cơ học lượng tử trên không gian Hilbert]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/) và cùng lúc với bài [Fourier trong thế giới]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/). Phiên bản fractal (2025) nằm ở bài đi kèm.
 
 ---
 
-## Kiến thức cần nhớ: Giải tích điều hòa và Các nguyên lý bất định đứng trên ba trụ cột nào?
+## Kiến thức cần nhớ: Giải tích điều hòa và Các nguyên lý bất định đứng trên ba phần chính nào?
 
-Nếu bạn đã quen với biến đổi Fourier trong xử lý tín hiệu và bất đẳng thức Cauchy–Schwarz trong đại số tuyến tính, hãy nhìn qua ba trụ cột của họ định lý bất định:
+Nếu bạn đã quen với biến đổi Fourier trong xử lý tín hiệu và bất đẳng thức Cauchy–Schwarz trong đại số tuyến tính, hãy nhìn qua ba phần chính của họ định lý bất định:
 
 ### 1. Giải tích điều hòa: Cặp đối ngẫu thời gian – tần số
 Trong giải tích điều hòa, mọi hàm số $$f(x)$$ có hai gương mặt song song: miền vị trí/thời gian ($$|f(x)|^2$$) và miền tần số/động lượng ($$|\hat f(\xi)|^2$$). Khi đo độ trải bằng phương sai, ta có bất đẳng thức **Heisenberg–Pauli–Weyl** (và dạng lượng tử **Kennard** $$\sigma_x\sigma_p \ge \hbar/2$$), với hàm đạt cực tiểu duy nhất là đường cong hình chuông **Gauss** — một định luật độ phân giải chi phối từ radar, âm thanh đến nén tín hiệu thưa (cảm biến nén Donoho–Stark).
@@ -54,7 +54,7 @@ Một sóng sin kéo dài vô hạn có tần số tuyệt đối chính xác nh
 
 *Hình. Không thể sắc nét đồng thời ở cả hai miền. Trên: một xung ngắn và biến đổi Fourier trải rộng của nó. Dưới: một nốt gần thuần, kéo dài, và hai đỉnh tần số (hàm cosin).*
 
-Đây là thông điệp cốt lõi của video 3Blue1Brown, và là cách vào đề chuẩn xác nhất. Xung radar đo đồng thời khoảng cách và vận tốc Doppler, nốt nhạc, và phổ đồ dùng cửa sổ trong [bài Fourier ứng dụng]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/) đều có cùng một cấu trúc hình học. Cơ học lượng tử là trường hợp đặc biệt mà biến đối ngẫu tần số mang ý nghĩa vật lý là **động lượng**.
+Đây là thông điệp phần chính của video 3Blue1Brown, và là cách vào đề chuẩn xác nhất. Xung radar đo đồng thời khoảng cách và vận tốc Doppler, nốt nhạc, và phổ đồ dùng cửa sổ trong [bài Fourier ứng dụng]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/) đều có cùng một cấu trúc hình học. Cơ học lượng tử là trường hợp đặc biệt mà biến đối ngẫu tần số mang ý nghĩa vật lý là **động lượng**.
 
 ---
 

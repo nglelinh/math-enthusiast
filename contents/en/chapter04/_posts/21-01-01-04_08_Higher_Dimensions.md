@@ -33,7 +33,7 @@ After this lecture you should be able to:
 
 ## Key ideas: What Is High-Dimensional Geometry and Why Does It Matter?
 
-At $$n=1,2,3$$, your eyes are trustworthy guides. At $$n=10$$, linear algebra still works effortlessly while visual intuition breaks down. At $$n=1000$$, probability and geometry merge. Four pillars carry the subject:
+At $$n=1,2,3$$, your eyes are trustworthy guides. At $$n=10$$, linear algebra still works effortlessly while visual intuition breaks down. At $$n=1000$$, probability and geometry merge. Four main parts carry the subject:
 
 1. **Euclidean Linear Algebra in $$\mathbb{R}^n$$:** Coordinates $$(x_1,\ldots,x_n)$$, inner products $$\langle x,y\rangle$$, and norms $$\|x\|_2$$ work identically for $$n=3$$ and $$n=10{,}000$$. Algebra gives us exact control long after 3D visualization gives out.
 2. **Convex & Asymptotic Geometry:** Comparing simple shapes—balls, cubes, simplices—as $$n\to\infty$$ uncovers startling asymptotic laws. In high dimensions, cubes become "spiky" (almost all volume concentrates in the $$2^n$$ corners), while balls concentrate their mass in a razor-thin equatorial belt and outer crust.

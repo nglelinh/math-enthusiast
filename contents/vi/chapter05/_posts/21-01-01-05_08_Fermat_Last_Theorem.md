@@ -16,7 +16,7 @@ $$
 
 không có nghiệm nguyên dương $$a, b, c$$ nào — và ông viết thêm: *"Tôi đã tìm ra một chứng minh thực sự kỳ diệu cho mệnh đề này, nhưng lề sách quá hẹp để viết vào."*
 
-Dòng ghi chú bên lề ấy đã ám ảnh nhân loại suốt **358 năm**. Hàng nghìn lời giải sai đổ về các viện hàn lâm; những bộ óc vĩ đại như Euler, Sophie Germain, Kummer khai sinh cả những ngành đại số mới chỉ để chinh phục từng phần nhỏ của nó. Mãi đến thập niên 1990, sau bảy năm làm việc bí mật trên căn gác mái ở Princeton, **Andrew Wiles** (cùng phần sửa chữa bước ngoặt với **Richard Taylor**) mới khép lại câu chuyện. Điều làm giới toán học kinh ngạc nhất không phải độ dài của bản chứng minh, mà là **chiếc cầu nối xuyên lục địa** giữa hai thế giới tưởng chừng không liên quan gì đến nhau:
+Dòng ghi chú bên lề ấy đã ám ảnh nhân loại suốt **358 năm**. Hàng nghìn lời giải sai đổ về các viện hàn lâm; những bộ óc vĩ đại như Euler, Sophie Germain, Kummer khai sinh cả những ngành đại số mới chỉ để chinh phục từng phần nhỏ của nó. Mãi đến thập niên 1990, sau bảy năm làm việc bí mật trên căn gác mái ở Princeton, **Andrew Wiles** (cùng phần sửa chữa bước ngoặt với **Richard Taylor**) mới khép lại câu chuyện. Điều làm giới toán học kinh ngạc nhất không phải độ dài của bản chứng minh, mà là **chiếc liên kết xuyên lục địa** giữa hai thế giới tưởng chừng không liên quan gì đến nhau:
 
 **Phương trình Diophantine → đường cong elliptic Frey → tính modular → mâu thuẫn.**
 
@@ -41,7 +41,7 @@ Sau bài này, bạn có thể:
 
 ## Kiến thức cần nhớ: Lý thuyết số đại số, Đường cong elliptic và Chương trình Langlands là gì?
 
-Vì sao một phương trình lớp 6 lại phải huy động đến toán học đỉnh cao cuối thế kỷ XX? Hãy nhìn lên bản đồ ba trụ cột giúp người tốt nghiệp đại học nắm trọn "vũ trụ" phía sau chứng minh của Wiles:
+Vì sao một phương trình lớp 6 lại phải huy động đến toán học đỉnh cao cuối thế kỷ XX? Hãy nhìn lên bản đồ ba phần chính giúp người tốt nghiệp đại học nắm trọn "vũ trụ" phía sau chứng minh của Wiles:
 
 ### 1. Phương trình Diophantine và Lý thuyết số đại số
 Phương trình chỉ tìm nghiệm nguyên gọi là **phương trình Diophantine**. Vào thế kỷ XIX, các nhà toán học thử phân tích $$a^p + b^p$$ thành nhân tử bằng cách mở rộng tập số nguyên sang các vành số phức (như $$\mathbb{Z}[\zeta_p]$$, với $$\zeta_p = e^{2\pi i/p}$$). Thế nhưng họ gặp cú sốc lớn: trong nhiều vành mở rộng, **phân tích thừa số nguyên tố không còn duy nhất!** Ví dụ cầm tay trong vành $$\mathbb{Z}[\sqrt{-5}]$$:
@@ -191,7 +191,7 @@ Tóm tắt dùng khi thảo luận (đối chiếu với nguồn viết; **khôn
 
 **Đã được chứng minh** (Wiles, 1995, cùng Taylor; tính modular cho đường cong elliptic semistable cộng với định lý Ribet). Vấn đề đã khép lại; định lý modular đầy đủ được hoàn thành về sau bởi những người khác.
 
-### Phát biểu cốt lõi
+### Phát biểu chính
 
 Không có số nguyên dương $$a,b,c,n$$ nào với $$n>2$$ thỏa $$a^n+b^n=c^n$$. Ý tưởng hiện đại: đường cong Frey từ một nghiệm giả định sẽ là một đường cong elliptic semistable không modular, mâu thuẫn với tính modular của Wiles–Taylor cùng định lý Ribet.
 
@@ -215,7 +215,7 @@ Dùng video để **định hướng và làm quen với cách nghiên cứu**, 
 **Thứ tự gợi ý**
 
 1. **Định hướng** — Numberphile — Fermat's Last Theorem: [https://www.youtube.com/watch?v=qiNcEguuFSA](https://www.youtube.com/watch?v=qiNcEguuFSA).  
-2. **Cốt lõi** — Numberphile — Bridges to Fermat's Last Theorem (Ken Ribet): [https://www.youtube.com/watch?v=nUN4NDVIfVI](https://www.youtube.com/watch?v=nUN4NDVIfVI).  
+2. **Ý chính** — Numberphile — Bridges to Fermat's Last Theorem (Ken Ribet): [https://www.youtube.com/watch?v=nUN4NDVIfVI](https://www.youtube.com/watch?v=nUN4NDVIfVI).  
 3. **Phụ** — Numberphile Podcast — FLT with Ken Ribet: [https://www.youtube.com/watch?v=NPOw4iIxN6o](https://www.youtube.com/watch?v=NPOw4iIxN6o).  
 
 **Nhắc tình trạng:** **Đã được chứng minh** (Wiles, 1995, cùng Taylor; tính modular cho đường cong elliptic semistable cộng với định lý Ribet). Vấn đề đã khép lại; định lý modular đầy đủ được hoàn thành về sau bởi những người khác.

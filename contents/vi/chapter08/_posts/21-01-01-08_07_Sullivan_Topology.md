@@ -32,7 +32,7 @@ Sau bài này, bạn có thể đặt Sullivan vào ba mảng: tôpô đại s�
 
 ## Kiến thức cần nhớ: Tôpô đại số, tôpô hình học và động lực phức là gì và nghiên cứu những gì?
 
-Ba cụm từ trong lời trao giải của Sullivan nghe có vẻ rất chuyên sâu, nhưng trực giác cốt lõi của chúng đứng trên ba trụ cột rất gần gũi với người học toán đại học:
+Ba cụm từ trong lời trao giải của Sullivan nghe có vẻ rất chuyên sâu, nhưng trực giác phần chính của chúng đứng trên ba phần chính rất gần gũi với người học toán đại học:
 
 ### 1. Tôpô đại số (Algebraic Topology) và Đồng luân hữu tỉ
 Làm sao biết chắc chắn một quả cầu và một chiếc bánh donut (hình xuyến) không thể bóp méo liên tục thành nhau mà không cắt xé? Ta gắn cho mỗi không gian một **"chữ ký đại số"** (như nhóm cơ bản, nhóm đồng điều hay nhóm đồng luân) không thay đổi khi kéo giãn. **Đồng luân hữu tỉ** (nơi Sullivan phát minh ra *mô hình tối tiểu*) là cách "lọc nhiễu" thiên tài: bỏ qua các chi tiết xoắn hữu hạn phức tạp để biến toàn bộ hình dạng tôpô thành đại số đa thức gọn gàng trên $$\mathbb{Q}$$.
@@ -73,7 +73,7 @@ Việc tính chính xác các nhóm đồng luân của một không gian (ngay 
 
 ### Ánh xạ tựa bảo giác và cấu trúc hình học
 
-Một ánh xạ **bảo giác** (*conformal*) biến hình tròn cực nhỏ thành hình tròn cực nhỏ (giữ nguyên mọi góc), nên nó rất "cứng". Một ánh xạ **tựa bảo giác** (*quasiconformal*) nới lỏng một chút: nó biến hình tròn cực nhỏ thành hình elip có tỷ lệ trục dài/trục ngắn bị chặn. Sự nới lỏng có kiểm soát ấy tạo ra phép màu: đủ mềm dẻo để ta tha hồ uốn nắn và biến dạng, nhưng vẫn đủ cứng để giữ lại các thông tin hình học và giải tích cốt lõi.
+Một ánh xạ **bảo giác** (*conformal*) biến hình tròn cực nhỏ thành hình tròn cực nhỏ (giữ nguyên mọi góc), nên nó rất "cứng". Một ánh xạ **tựa bảo giác** (*quasiconformal*) nới lỏng một chút: nó biến hình tròn cực nhỏ thành hình elip có tỷ lệ trục dài/trục ngắn bị chặn. Sự nới lỏng có kiểm soát ấy tạo ra phép màu: đủ mềm dẻo để ta tha hồ uốn nắn và biến dạng, nhưng vẫn đủ cứng để giữ lại các thông tin hình học và giải tích chính.
 
 ### Động lực học: không có miền lang thang
 
@@ -208,7 +208,7 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 
 **Thứ tự xem gợi ý**
 
-1. **Cốt lõi**: bài giảng Abel của Sullivan, Gathering chestnuts… fluid motion: [https://www.youtube.com/watch?v=RRMBRiyNcjI](https://www.youtube.com/watch?v=RRMBRiyNcjI).  
+1. **Ý chính**: bài giảng Abel của Sullivan, Gathering chestnuts… fluid motion: [https://www.youtube.com/watch?v=RRMBRiyNcjI](https://www.youtube.com/watch?v=RRMBRiyNcjI).  
 2. **Định hướng**: danh sách phát của giải Abel về Sullivan 2022: [https://www.youtube.com/playlist?list=PLKeZo7pFBx1sOsQMh_Nwr193fWCeeLjsw](https://www.youtube.com/playlist?list=PLKeZo7pFBx1sOsQMh_Nwr193fWCeeLjsw).  
 
 **Cổng chính thức và tài liệu**

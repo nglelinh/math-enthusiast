@@ -12,7 +12,7 @@ Hãy nghĩ về một bảng Sudoku cỡ lớn $$100\times 100$$. Nếu ai đó 
 
 Có những bài toán khó vì ta kém may mắn chọn nhầm thuật toán. Nhưng có những bài toán dường như khó vì **mọi thuật toán có thể tồn tại** đều buộc phải trả giá theo hàm mũ. **Lý thuyết độ phức tạp tính toán** không nghiên cứu một thuật toán cụ thể, mà nghiên cứu *bản thân bài toán*: phân loại chúng theo tài nguyên tối thiểu cần thiết (thời gian, bộ nhớ, tính ngẫu nhiên, tương tác, cổng lượng tử) và nối chúng lại bằng các phép quy dẫn. Đó là toán học của **độ khó nội tại** — nền tảng của mật mã hiện đại, thiết kế thuật toán, và là chiếc thước đo tỉnh táo để soi những tuyên bố “thần kỳ” về AI hay máy tính lượng tử.
 
-Bài này phác họa bản đồ các lớp độ phức tạp và ý tưởng cốt lõi: **P**, **NP**, NP-đầy đủ, tính ngẫu nhiên, chứng minh tương tác, các rào cản chứng minh và độ phức tạp lượng tử. Mục tiêu là giúp bạn đọc vững vàng ở vùng biên, chứ không thay cho giáo trình chuyên sâu như Garey–Johnson.
+Bài này phác họa bản đồ các lớp độ phức tạp và ý chính: **P**, **NP**, NP-đầy đủ, tính ngẫu nhiên, chứng minh tương tác, các rào cản chứng minh và độ phức tạp lượng tử. Mục tiêu là giúp bạn đọc vững vàng ở vùng biên, chứ không thay cho giáo trình chuyên sâu như Garey–Johnson.
 
 ---
 
@@ -20,7 +20,7 @@ Bài này phác họa bản đồ các lớp độ phức tạp và ý tưởng 
 
 Nếu khoa học máy tính ứng dụng hỏi *"làm sao viết chương trình chạy nhanh hơn?"*, thì **Lý thuyết Độ phức tạp Tính toán** (Computational Complexity Theory) hỏi câu hỏi ngược lại — và khó hơn nhiều: *"làm sao chứng minh rằng KHÔNG CÓ chương trình nào trên đời chạy nhanh hơn một ngưỡng nhất định?"*
 
-Ngành này xoay quanh **bốn trụ cột tư duy**:
+Ngành này xoay quanh **bốn phần chính tư duy**:
 
 1. **Phân loại theo tài nguyên (Complexity Classes):** Gom các bài toán vào những "vùng đất" như **P** (giải nhanh), **NP** (kiểm chứng nhanh), **PSPACE** (tốn ít bộ nhớ), **BPP** (dùng tung xúc xắc ngẫu nhiên), **BQP** (dùng máy lượng tử).
 2. **Phép quy dẫn và tính đầy đủ (Reductions & Completeness):** Vì chứng minh trực tiếp một bài toán là "không thể giải nhanh" quá khó, các nhà khoa học xây dựng một mạng lưới quy đổi: chứng minh rằng nếu bạn giải nhanh được bài toán $$B$$, bạn lập tức giải nhanh được cả nghìn bài toán khác. Đỉnh cao của tư duy này là lớp **NP-đầy đủ** — những bài toán "khó ngang nhau" và khó nhất trong NP.
@@ -131,7 +131,7 @@ Nhiều quan hệ tách giữa các lớp vẫn còn mở. Relativization, natur
 
 ## 5. Tính ngẫu nhiên và khử ngẫu nhiên
 
-Các thuật toán ngẫu nhiên (kiểm tra đồng nhất thức đa thức, kiểm tra số nguyên tố Miller–Rabin trong lịch sử) nằm trong BPP. Về khử ngẫu nhiên: nếu giả thiết có những chặn dưới đủ mạnh cho mạch, thì tính ngẫu nhiên có lẽ không làm tăng nhiều sức mạnh của thời gian đa thức ($$\mathbf{P}=\mathbf{BPP}$$ trong một số thế giới được giả định). Bộ sinh giả ngẫu nhiên nối độ khó với tính ngẫu nhiên, và là cầu nối sang mật mã.
+Các thuật toán ngẫu nhiên (kiểm tra đồng nhất thức đa thức, kiểm tra số nguyên tố Miller–Rabin trong lịch sử) nằm trong BPP. Về khử ngẫu nhiên: nếu giả thiết có những chặn dưới đủ mạnh cho mạch, thì tính ngẫu nhiên có lẽ không làm tăng nhiều sức mạnh của thời gian đa thức ($$\mathbf{P}=\mathbf{BPP}$$ trong một số thế giới được giả định). Bộ sinh giả ngẫu nhiên nối độ khó với tính ngẫu nhiên, và là chuyển sang mật mã.
 
 ---
 
@@ -200,7 +200,7 @@ Phần này dùng cho buổi seminar; hãy đối chiếu với nguồn gốc v�
 
 **P vs NP vẫn còn mở** (tính đến năm 2026). Lý thuyết NP-đầy đủ đã chín muồi; các chặn dưới cho mạch và khử ngẫu nhiên là những biên giới lớn.
 
-### Phát biểu cốt lõi
+### Phát biểu chính
 
 Cook–Levin: SAT là NP-đầy đủ. Hàng nghìn bài toán tự nhiên là NP-đầy đủ thông qua phép quy dẫn thời gian đa thức. Câu hỏi P=NP? còn mở; đa số chuyên gia phỏng đoán P≠NP.
 
@@ -222,7 +222,7 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 
 **Thứ tự gợi ý**
 
-1. **Cốt lõi**: Michael Sipser, Beyond Computation: P vs NP (Harvard): [https://www.youtube.com/watch?v=msp2y_Y5MLE](https://www.youtube.com/watch?v=msp2y_Y5MLE).  
+1. **Ý chính**: Michael Sipser, Beyond Computation: P vs NP (Harvard): [https://www.youtube.com/watch?v=msp2y_Y5MLE](https://www.youtube.com/watch?v=msp2y_Y5MLE).  
 2. **Nền tảng**: MIT OCW, Sipser, bài giảng về NP-đầy đủ: [https://www.youtube.com/watch?v=iZPzBHGDsWI](https://www.youtube.com/watch?v=iZPzBHGDsWI).  
 3. **Định hướng**: Quanta, Biggest Puzzle in CS: P vs NP: [https://www.youtube.com/watch?v=pQsdygaYcE4](https://www.youtube.com/watch?v=pQsdygaYcE4).  
 
@@ -246,7 +246,7 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 
 ### Video (lộ trình gợi ý)
 
-- Michael Sipser, Beyond Computation: P vs NP (Harvard) (cốt lõi): https://www.youtube.com/watch?v=msp2y_Y5MLE
+- Michael Sipser, Beyond Computation: P vs NP (Harvard) (chính): https://www.youtube.com/watch?v=msp2y_Y5MLE
 - MIT OCW, Sipser, bài giảng về NP-đầy đủ (nền tảng): https://www.youtube.com/watch?v=iZPzBHGDsWI
 - Quanta, Biggest Puzzle in CS: P vs NP (định hướng): https://www.youtube.com/watch?v=pQsdygaYcE4
 

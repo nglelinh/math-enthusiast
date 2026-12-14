@@ -12,13 +12,13 @@ Hãy tưởng tượng bạn mua một quả cam 100 chiều bán kính 10 cm, c
 
 Não bộ con người tiến hóa để săn bắt và định hướng trong thế giới 2 và 3 chiều, nên trực giác hình học hằng ngày của ta thường hoàn toàn phản bội ta khi bước vào $$\mathbb{R}^{1000}$$ — thế giới thật của ảnh số, embedding ngôn ngữ và trọng số mạng nơ-ron. **Hình học nhiều chiều**, kết hợp với xác suất và hiện tượng tập trung độ đo, chính là nền tảng âm thầm đứng sau phân tích dữ liệu, cảm biến nén, phép chiếu ngẫu nhiên và lý thuyết học thống kê. Nó không chỉ tạo ra những "lời nguyền" đáng sợ, mà còn ban tặng những món quà bất ngờ: ở chiều cao, nhiều đại lượng ngẫu nhiên lại trở nên cực kỳ ổn định và dễ dự đoán.
 
-Bài này dẫn bạn qua các hiện tượng cốt lõi của thế giới cao chiều: thể tích dồn ra lớp vỏ và xích đạo, các vector ngẫu nhiên gần như trực giao, tập trung độ đo cho hàm Lipschitz, bổ đề Johnson–Lindenstrauss, và những hệ quả trực tiếp cho học máy — luôn phân định rạch ròi đâu là định lý, đâu là lập luận gần đúng và đâu là lời thổi phồng.
+Bài này dẫn bạn qua các hiện tượng phần chính của thế giới cao chiều: thể tích dồn ra lớp vỏ và xích đạo, các vector ngẫu nhiên gần như trực giao, tập trung độ đo cho hàm Lipschitz, bổ đề Johnson–Lindenstrauss, và những hệ quả trực tiếp cho học máy — luôn phân định rạch ròi đâu là định lý, đâu là lập luận gần đúng và đâu là lời thổi phồng.
 
 ---
 
 ## Kiến thức cần nhớ: Hình học cao chiều là gì và nghiên cứu những gì?
 
-Nếu hình học cổ điển của Euclid nghiên cứu tam giác, đường tròn và khối đa diện trong 2–3 chiều, thì **Hình học Cao chiều** (High-Dimensional Geometry / Geometric Functional Analysis) nghiên cứu hành vi của thể tích, khoảng cách, góc và hình lồi trong $$\mathbb{R}^n$$ khi $$n$$ rất lớn ($$n \to \infty$$). Ngành này gắn chặt với **Xác suất Cao chiều** và xoay quanh bốn trụ cột:
+Nếu hình học cổ điển của Euclid nghiên cứu tam giác, đường tròn và khối đa diện trong 2–3 chiều, thì **Hình học Cao chiều** (High-Dimensional Geometry / Geometric Functional Analysis) nghiên cứu hành vi của thể tích, khoảng cách, góc và hình lồi trong $$\mathbb{R}^n$$ khi $$n$$ rất lớn ($$n \to \infty$$). Ngành này gắn chặt với **Xác suất Cao chiều** và xoay quanh bốn phần chính:
 
 1. **Hình học thể tích phi trực giác:** Thể tích của quả cầu, hình lập phương và các vật lồi hành xử rất khác nhau khi $$n$$ lớn. Khối lượng không tập trung ở tâm mà bị đẩy ra lớp vỏ mỏng và dải xích đạo; còn hình lập phương thì có $$2^n$$ góc nhọn vươn ra xa gấp $$\sqrt{n}$$ lần bán kính mặt cầu nội tiếp.
 2. **Hiện tượng tập trung độ đo (Concentration of Measure):** Phiên bản hình học hóa của Luật Số Lớn. Nếu một hàm trơn (Lipschitz) phụ thuộc vào hàng nghìn biến ngẫu nhiên độc lập mà không biến nào đơn lẻ quyết định quá nhiều, giá trị của hàm đó sẽ bị "ghim chặt" quanh trung vị với xác suất gần như 1.
@@ -221,7 +221,7 @@ Tóm tắt dùng cho thảo luận (đã đối chiếu với nguồn viết; **
 
 **Xác suất cổ điển và hiện đại.** Hiện tượng tập trung độ đo và bổ đề JL là định lý; các khía cạnh hình học của phân tích dữ liệu vẫn đang được nghiên cứu.
 
-### Phát biểu cốt lõi
+### Phát biểu chính
 
 Tập trung: hàm Lipschitz trên mặt cầu nhiều chiều hoặc với phân phối Gauss nhiều chiều gần như là hằng số. Johnson–Lindenstrauss: $$n$$ điểm trong không gian Euclid nhúng được vào $$O(\varepsilon^{-2}\log n)$$ chiều mà giữ khoảng cách trong phạm vi $$1\pm\varepsilon$$.
 
@@ -239,11 +239,11 @@ Tập trung: hàm Lipschitz trên mặt cầu nhiều chiều hoặc với phân
 
 ## Nguồn video
 
-Dùng video để **định hướng và hiểu không khí nghiên cứu**, không thay cho chứng minh hay bài báo gốc khi cần khẳng định điều then chốt. Chi tiết xếp hạng: `research/video-research/high-dimensional-geometry/`.
+Dùng video để **định hướng và hiểu không khí nghiên cứu**, không thay cho chứng minh hay bài báo gốc khi cần khẳng định điều quan trọng. Chi tiết xếp hạng: `research/video-research/high-dimensional-geometry/`.
 
 **Thứ tự gợi ý**
 
-1. **Cốt lõi:** Roman Vershynin, Xác suất nhiều chiều, bài giảng 1: [https://www.youtube.com/watch?v=nKmYjFoiuYM](https://www.youtube.com/watch?v=nKmYjFoiuYM).  
+1. **Ý chính:** Roman Vershynin, Xác suất nhiều chiều, bài giảng 1: [https://www.youtube.com/watch?v=nKmYjFoiuYM](https://www.youtube.com/watch?v=nKmYjFoiuYM).  
 2. **Nền tảng:** Simons Institute, Hình học nhiều chiều và hiện tượng tập trung, phần I: [https://www.youtube.com/watch?v=UHvT1MxFuvo](https://www.youtube.com/watch?v=UHvT1MxFuvo).  
 3. **Tổng hợp:** trang khóa học của Vershynin (đủ các bài giảng): [https://www.math.uci.edu/~rvershyn/teaching/hdp/hdp.html](https://www.math.uci.edu/~rvershyn/teaching/hdp/hdp.html).  
 
@@ -272,7 +272,7 @@ Danh mục URL đầy đủ: `research/video-research/high-dimensional-geometry/
 
 ### Video (lộ trình gợi ý)
 
-- Roman Vershynin, Xác suất nhiều chiều, bài giảng 1 (cốt lõi): https://www.youtube.com/watch?v=nKmYjFoiuYM
+- Roman Vershynin, Xác suất nhiều chiều, bài giảng 1 (chính): https://www.youtube.com/watch?v=nKmYjFoiuYM
 - Simons Institute, Hình học nhiều chiều và hiện tượng tập trung, phần I (nền tảng): https://www.youtube.com/watch?v=UHvT1MxFuvo
 - Trang khóa học của Vershynin, đủ các bài giảng (tổng hợp): https://www.math.uci.edu/~rvershyn/teaching/hdp/hdp.html
 

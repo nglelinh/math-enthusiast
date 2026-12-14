@@ -42,7 +42,7 @@ Sau bài học, bạn có thể:
 
 ## Kiến thức cần nhớ: Hệ động lực rời rạc, Lý thuyết Ergodic và Số học $$p$$-adic là gì?
 
-Collatz phát biểu bằng số học tiểu học, nhưng muốn hiểu những kết quả nghiên cứu sâu nhất về nó, bạn cần nhìn thấy ba trụ cột toán học đứng phía sau:
+Collatz phát biểu bằng số học tiểu học, nhưng muốn hiểu những kết quả nghiên cứu sâu nhất về nó, bạn cần nhìn thấy ba phần chính toán học đứng phía sau:
 
 ### 1. Hệ động lực rời rạc (Discrete Dynamical Systems)
 Ở đại học, bạn từng gặp các dãy truy hồi tuyến tính (như dãy Fibonacci) hay xích Markov. **Hệ động lực rời rạc** tổng quát hóa ý tưởng đó: cho một tập trạng thái $$X$$ và một ánh xạ $$f: X \to X$$, ta lặp $$x_{k+1} = f(x_k)$$ và hỏi về **số phận dài hạn** của quỹ đạo: nó hội tụ về điểm bất động, rơi vào chu trình tuần hoàn, chạy ra vô cùng, hay hỗn loạn nhạy cảm với điều kiện đầu?
@@ -283,7 +283,7 @@ Các kết quả "từng phần" về Collatz mang tính *cấu trúc và mật 
 
 Ánh xạ trộn lẫn hai cấu trúc số học "không đội trời chung": **phép nhân với 3 cộng 1** (cấu trúc cơ số 3 kết hợp phép cộng) và **phép chia cho 2** (cấu trúc cơ số 2). Phép cộng $$+1$$ phá hủy hoàn toàn biểu diễn thừa số nguyên tố của số trước đó, làm mất đi các bất biến đại số đơn giản. Không có hàm năng lượng (hàm Lyapunov) hiển nhiên nào giảm đều sau *mọi* bước với *mọi* $$n$$. Các kỹ thuật giải tích cho hệ động lực trơn không dễ áp dụng cho hệ lai trên tập số nguyên này.
 
-Nói cách khác: mỗi bước đều đơn giản, nhưng **bức tranh tổng thể** của vô hạn quỹ đạo thì không. Đó là khoảng cách giữa "một quy tắc trẻ em cũng hiểu" và "một định lý".
+Nói cách khác: mỗi bước đều đơn giản, nhưng **tổng quan** của vô hạn quỹ đạo thì không. Đó là khoảng cách giữa "một quy tắc trẻ em cũng hiểu" và "một định lý".
 
 So với [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/): ở đó cái khó nằm ở lớp bài toán và giới hạn của thuật toán; còn ở Collatz, cái khó là một ánh xạ cụ thể chống lại mọi chứng minh dù có thể kiểm tra từng điểm. Hai kiểu khó khác nhau, nhưng đều dạy ta sự khiêm tốn.
 

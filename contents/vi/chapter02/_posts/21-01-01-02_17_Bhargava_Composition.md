@@ -172,7 +172,7 @@ Bhargava sinh năm 1974 tại Hamilton (Canada), làm việc tại Đại học 
 |------------|-----|
 | "Bhargava giải được BSD." | Ông chặn hạng *đại số* trung bình thông qua nhóm Selmer và chứng minh BSD cho một tỷ lệ dương đường cong; BSD tổng quát vẫn còn mở. |
 | "Hạng trung bình bằng $$1/2$$." | Đó là dự đoán heuristic. Định lý chứng minh hạng trung bình hữu hạn ($$\le 1{,}5$$ từ 2-Selmer, $$< 0{,}885$$ từ 5-Selmer). |
-| "Ông phát minh ra hình học các số." | Minkowski, Davenport–Heilbronn và trường phái tiền thuần nhất đã đặt nền móng trước. |
+| "Ông phát minh ra hình học các số." | Minkowski, Davenport–Heilbronn và trường phái tiền thuần nhất đã xây dựng cơ sở trước. |
 | "Hợp thành bậc cao áp dụng cho mọi đa thức ở mọi bậc." | Đó là một họ các phép tham số hóa bằng quỹ đạo trên những biểu diễn cụ thể (bậc $$\le 5$$). |
 | "Đếm vành nghĩa là liệt kê hết chúng." | Nghĩa là tìm công thức tiệm cận cho số lớp đẳng cấu có biệt thức bị chặn bởi $$X$$. |
 

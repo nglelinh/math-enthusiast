@@ -10,13 +10,13 @@ categories:
 
 Năm 1982, khi vẫn còn là nghiên cứu sinh năm hai ở Oxford, Simon Donaldson công bố một kết quả làm rung chuyển cả giới tô pô học: ông không dùng các công cụ cắt dán đa tạp truyền thống, mà mượn thẳng **phương trình Yang–Mills phản tự đối ngẫu** từ lý thuyết hạt cơ bản để chứng minh những định lý hoàn toàn mới về hình học của **đa tạp trơn 4 chiều**. Kết hợp với định lý phân loại tô pô của Michael Freedman vừa ra mắt cùng năm, kết quả của Donaldson lập tức kéo theo một cú sốc khó tin: ngay cả không gian Euclid quen thuộc $$\mathbb{R}^4$$ cũng tồn tại **vô số cấu trúc trơn "kỳ lạ" (exotic $$\mathbb{R}^4$$)** — cùng hình dáng tô pô liên tục, nhưng mãi mãi không thể biến đổi khả vi trơn thành $$\mathbb{R}^4$$ chuẩn! Mười hai năm sau, một cú xoay ngoạn mục thứ hai xuất hiện: lý thuyết **Seiberg–Witten**, lấy cảm hứng từ đối ngẫu siêu đối xứng trong vật lý trường lượng tử, đưa ra một hệ phương trình gọn nhẹ hơn hẳn nhưng mạnh mẽ tương đương, làm thay đổi hoàn toàn cách làm việc hằng ngày của tô pô 4 chiều.
 
-Đây là một trục đẹp nhất trong nhánh Cầu nối Vật lý–Toán: **hình học lấy cảm hứng từ vật lý quay ngược lại giải quyết những câu hỏi cốt lõi của toán học thuần túy**, chứ không chỉ toán học phục vụ vật lý. Nên đọc sau các bài [lý thuyết gauge như hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/) và [Uhlenbeck]({{ site.baseurl }}/contents/vi/chapter08/08_04_Uhlenbeck_Gauge/); đọc kèm bài [instanton]({{ site.baseurl }}/contents/vi/chapter06/06_21_Instantons_Anomalies/).
+Đây là một trục đẹp nhất trong nhánh Liên kết Vật lý–Toán: **hình học lấy cảm hứng từ vật lý quay ngược lại giải quyết những câu hỏi phần chính của toán học thuần túy**, chứ không chỉ toán học phục vụ vật lý. Nên đọc sau các bài [lý thuyết gauge như hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/) và [Uhlenbeck]({{ site.baseurl }}/contents/vi/chapter08/08_04_Uhlenbeck_Gauge/); đọc kèm bài [instanton]({{ site.baseurl }}/contents/vi/chapter06/06_21_Instantons_Anomalies/).
 
 ---
 
 ## Kiến thức cần nhớ: Tô pô vi phân 4 chiều và Lý thuyết Donaldson–Seiberg–Witten nghiên cứu những gì?
 
-Với nền tảng đại số tuyến tính (dạng toàn phương, ma trận đối xứng) và giải tích nhiều biến (hàm khả vi trơn $$C^\infty$$), bạn có thể hiểu trọn vẹn ba trụ cột làm nên cuộc cách mạng tô pô 4 chiều:
+Với nền tảng đại số tuyến tính (dạng toàn phương, ma trận đối xứng) và giải tích nhiều biến (hàm khả vi trơn $$C^\infty$$), bạn có thể hiểu trọn vẹn ba phần chính làm nên cuộc cách mạng tô pô 4 chiều:
 
 ### 1. Đồng phôi (tô pô liên tục) vs. Vi phôi (tô pô trơn)
 Ở chiều 1, 2 và 3, nếu hai không gian có thể kéo giãn liên tục thành nhau (đồng phôi — *homeomorphic*), thì ta luôn có thể làm mượt phép biến đổi đó thành khả vi trơn (vi phôi — *diffeomorphic*). Chẳng hạn trên $$\mathbb{R}^3$$ chỉ có duy nhất một cách làm giải tích vi phân. Nhưng **chiều 4** là chiều duy nhất mà hai thế giới này tách rời nhau sâu sắc: có những đa tạp tô pô 4 chiều **không mang nổi dù chỉ một cấu trúc trơn**, và có những đa tạp (như chính $$\mathbb{R}^4$$!) mang **vô hạn không đếm được** cấu trúc trơn đôi một không vi phôi!
@@ -33,11 +33,11 @@ Vì các công cụ tô pô đại số cổ điển chỉ nhìn thấy phần l
 
 Sau bài học, bạn có thể:
 
-- Nêu bước đi then chốt của Donaldson: **không gian moduli gauge → bất biến trơn của đa tạp 4 chiều**.
+- Nêu bước đi quan trọng của Donaldson: **không gian moduli gauge → bất biến trơn của đa tạp 4 chiều**.
 - Giải thích vì sao phần giải tích (tính compact, hiện tượng nổi bọt) là không thể thiếu, chứ không phải "gia vị vật lý" có cũng được không có cũng được.
 - So sánh, ở mức ý tưởng, bài toán phân loại theo đồng phôi và theo **vi phôi** trong 4 chiều.
 - Mô tả phương trình Seiberg–Witten như một công cụ gauge đối ngẫu ra đời sau, có lợi thế về mặt thực hành.
-- Đặt cách diễn giải TQFT của Witten vào vai trò cầu nối giữa tích phân đường và bất biến.
+- Đặt cách diễn giải TQFT của Witten vào vai trò liên kết giữa tích phân đường và bất biến.
 - Tránh các nhầm lẫn kiểu "thí nghiệm QCD chứng minh định lý Donaldson", hoặc nhầm theo chiều ngược lại.
 
 **Kiến thức nền.** Ý chính về độ cong gauge; chấp nhận "không gian moduli = không gian nghiệm chia cho đối xứng". Không cần giáo trình về đa tạp 4 chiều.
@@ -83,7 +83,7 @@ $$
 
 (trong đó $$F_A^+$$ là phần tự đối ngẫu của 2-dạng độ cong $$F_A$$ dưới toán tử sao Hodge $$\star$$ — một phép tách đặc thù chỉ tồn tại ở đúng chiều 4 vì $$\star^2 = +1$$ trên 2-dạng!). Tập các nghiệm, sau khi đồng nhất những nghiệm chỉ khác nhau bởi phép biến đổi gauge, tạo thành **không gian moduli $$\mathcal{M}$$**. Dưới các giả thiết tổng quát về metric trên $$X$$, $$\mathcal{M}$$ là một đa tạp hữu hạn chiều (có một số điểm kỳ dị ứng với liên thông khả quy cần kiểm soát), với số chiều được tính chính xác bằng định lý chỉ số Atiyah–Singer.
 
-Điểm mấu chốt để trích ra bất biến là **biên của $$\mathcal{M}$$**: trong không gian vô hạn chiều các liên thông, một dãy nghiệm ASD có thể không hội tụ trơn. **Định lý compact của Uhlenbeck** bảo đảm sự mất hội tụ đó diễn ra theo cách hoàn toàn kiểm soát được: năng lượng độ cong chỉ có thể tập trung tại hữu hạn điểm như những "bọt khí" (instanton) tách ra ([Uhlenbeck]({{ site.baseurl }}/contents/vi/chapter08/08_04_Uhlenbeck_Gauge/)). Trong trường hợp kinh điển đầu tiên (định lý chéo hóa Donaldson 1983), chính đa tạp 4 chiều $$X$$ hiện ra như một phần biên của không gian moduli 5 chiều $$\mathcal{M}$$, từ đó buộc dạng giao của $$X$$ (nếu xác định dương) phải chéo hóa được trên $$\mathbb{Z}$$!
+Điểm chính để trích ra bất biến là **biên của $$\mathcal{M}$$**: trong không gian vô hạn chiều các liên thông, một dãy nghiệm ASD có thể không hội tụ trơn. **Định lý compact của Uhlenbeck** bảo đảm sự mất hội tụ đó diễn ra theo cách hoàn toàn kiểm soát được: năng lượng độ cong chỉ có thể tập trung tại hữu hạn điểm như những "bọt khí" (instanton) tách ra ([Uhlenbeck]({{ site.baseurl }}/contents/vi/chapter08/08_04_Uhlenbeck_Gauge/)). Trong trường hợp kinh điển đầu tiên (định lý chéo hóa Donaldson 1983), chính đa tạp 4 chiều $$X$$ hiện ra như một phần biên của không gian moduli 5 chiều $$\mathcal{M}$$, từ đó buộc dạng giao của $$X$$ (nếu xác định dương) phải chéo hóa được trên $$\mathbb{Z}$$!
 
 Từ các không gian moduli này, Donaldson trích ra các **bất biến đa thức**, giúp phân biệt những cấu trúc trơn mà tô pô đại số cổ điển (đồng điều, đồng luân) hoàn toàn không phân biệt nổi.
 
@@ -100,7 +100,7 @@ Từ các không gian moduli này, Donaldson trích ra các **bất biến đa t
 | Lập luận tích phân đường / TQFT (ra đời sau) | Lý thuyết giao trên không gian moduli, chặt chẽ (phần giải tích khó) |
 | Đối ngẫu siêu đối xứng (thập niên 1990) | Phiên bản đơn giản hơn của Seiberg–Witten |
 
-Các định lý là toán học thuần túy. **Cảm hứng và việc chọn đúng phương trình** đến từ lý thuyết gauge. Năm 1988, Edward Witten đưa ra cách diễn giải TQFT (lý thuyết trường lượng tử tô pô), giải thích về mặt hình thức các đa thức Donaldson như các hàm tương quan của một tích phân đường siêu đối xứng đã xoắn. Cách diễn giải này gợi ý những phép đối ngẫu mạnh mẽ, nhưng tự nó không thay thế được phần giải tích chặt chẽ, cho đến khi Seiberg–Witten tìm ra một hệ phương trình đạo hàm riêng cổ điển dễ xử lý hơn hẳn.
+Các định lý là toán học thuần túy. **Cảm hứng và việc chọn phương trình** đến từ lý thuyết gauge. Năm 1988, Edward Witten đưa ra cách diễn giải TQFT (lý thuyết trường lượng tử tô pô), giải thích về mặt hình thức các đa thức Donaldson như các hàm tương quan của một tích phân đường siêu đối xứng đã xoắn. Cách diễn giải này gợi ý những phép đối ngẫu mạnh mẽ, nhưng tự nó không thay thế được phần giải tích chặt chẽ, cho đến khi Seiberg–Witten tìm ra một hệ phương trình đạo hàm riêng cổ điển dễ xử lý hơn hẳn.
 
 ---
 
@@ -114,7 +114,7 @@ $$
 
 Vì sao giới tô pô lại vỡ òa? Với phương trình Donaldson, nhóm gauge là $$SU(2)$$ không giao hoán và không gian moduli không compact nên phải xử lý hiện tượng nổi bọt cực kỳ công phu. Với phương trình Seiberg–Witten, nhóm gauge chỉ là $$U(1)$$ giao hoán, và một bất đẳng thức cực đại đơn giản (công thức Weitzenböck) lập tức suy ra **không gian moduli $$\mathcal{M}_{\mathrm{SW}}$$ tự động compact — không hề có hiện tượng nổi bọt!** Nhờ đó, nhiều định lý trước đây mất hàng trăm trang chứng minh bằng lý thuyết Donaldson (như giả thuyết Thom về giống cực tiểu của mặt cong trong $$\mathbb{CP}^2$$) bỗng được chứng minh lại chỉ trong vài trang giấy.
 
-Đây là một khuôn mẫu tiêu biểu của nhánh Cầu nối: **đối ngẫu trong lý thuyết trường lượng tử → phương trình đạo hàm riêng cổ điển → tô pô**.
+Đây là một khuôn mẫu tiêu biểu của nhánh Liên kết: **đối ngẫu trong lý thuyết trường lượng tử → phương trình đạo hàm riêng cổ điển → tô pô**.
 
 ### Video ngắn: Seiberg–Witten: mặt phẳng u
 

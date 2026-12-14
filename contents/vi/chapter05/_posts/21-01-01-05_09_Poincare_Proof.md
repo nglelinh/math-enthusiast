@@ -33,7 +33,7 @@ Sau bài này, bạn có thể:
 
 ## Kiến thức cần nhớ: Tôpô học, Đa tạp 3 chiều và Giải tích hình học (Dòng Ricci) là gì?
 
-Để người tốt nghiệp đại học không bị choáng ngợp bởi thuật ngữ "đa tạp", "đơn liên" hay "tenxơ Ricci", hãy nhìn qua ba trụ cột cốt lõi của bài toán:
+Để người tốt nghiệp đại học không bị choáng ngợp bởi thuật ngữ "đa tạp", "đơn liên" hay "tenxơ Ricci", hãy nhìn qua ba phần chính phần chính của bài toán:
 
 ### 1. Tôpô học (Topology) và Nhóm cơ bản ($$\pi_1$$)
 Nếu hình học cổ điển phân biệt quả bóng tròn với quả trứng gà, thì **tôpô học** ("hình học cao su") coi chúng là **như nhau (đồng phôi)** vì ta có thể nắn quả bóng thành quả trứng mà không cắt rách hay dán thêm. Thứ tôpô quan tâm là các bất biến qua biến dạng liên tục — chẳng hạn số lỗ hổng. Để một cư dân sống *bên trong* không gian tự đo được không gian có lỗ hay không mà không cần nhìn từ bên ngoài, tôpô đại số dùng **nhóm cơ bản** $$\pi_1(M)$$ (mã hóa các lớp vòng dây không co về nhau được). Nếu mọi vòng dây đều co về một điểm được, ta nói $$M$$ **đơn liên** ($$\pi_1(M) = 0$$).
@@ -194,7 +194,7 @@ Tóm tắt dùng khi thảo luận (đối chiếu với nguồn viết; **khôn
 
 **Đã được chứng minh** (Perelman, 2002–2003, dòng Ricci có phẫu thuật hoàn tất chương trình của Hamilton). Đến năm 2026, đây vẫn là Bài toán Thiên niên kỷ duy nhất của Viện Clay đã được giải.
 
-### Phát biểu cốt lõi
+### Phát biểu chính
 
 Mọi đa tạp 3 chiều đóng đơn liên đều đồng phôi với $$S^3$$. Mạnh hơn: hình học hóa Thurston (Perelman). Phương pháp: dòng Ricci $$\partial_t g=-2\operatorname{Ric}$$ cùng phẫu thuật tại các điểm kỳ dị, và các kiểm soát bằng entropy và tính đơn điệu.
 
@@ -218,8 +218,8 @@ Dùng video để **định hướng và làm quen với cách nghiên cứu**, 
 **Thứ tự gợi ý**
 
 1. **Định hướng** — Numberphile — Poincaré Conjecture (Isenberg): [https://www.youtube.com/watch?v=GItmC9lxeco](https://www.youtube.com/watch?v=GItmC9lxeco).  
-2. **Cốt lõi** — Numberphile — Ricci Flow (Isenberg / MSRI): [https://www.youtube.com/watch?v=hwOCqA9Xw6A](https://www.youtube.com/watch?v=hwOCqA9Xw6A).  
-3. **Cốt lõi** — Aleph 0 — Poincaré Conjecture and Ricci Flow: [https://www.youtube.com/watch?v=PwRl5W-whTs](https://www.youtube.com/watch?v=PwRl5W-whTs).  
+2. **Ý chính** — Numberphile — Ricci Flow (Isenberg / MSRI): [https://www.youtube.com/watch?v=hwOCqA9Xw6A](https://www.youtube.com/watch?v=hwOCqA9Xw6A).  
+3. **Ý chính** — Aleph 0 — Poincaré Conjecture and Ricci Flow: [https://www.youtube.com/watch?v=PwRl5W-whTs](https://www.youtube.com/watch?v=PwRl5W-whTs).  
 4. **Phụ** — Numberphile extras Isenberg: [https://www.youtube.com/watch?v=7eJleW0JcKg](https://www.youtube.com/watch?v=7eJleW0JcKg).  
 
 **Nhắc tình trạng:** **Đã được chứng minh** (Perelman, 2002–2003, dòng Ricci có phẫu thuật hoàn tất chương trình của Hamilton). Đến năm 2026, đây vẫn là Bài toán Thiên niên kỷ duy nhất của Viện Clay đã được giải.

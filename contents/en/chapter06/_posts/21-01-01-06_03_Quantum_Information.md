@@ -18,7 +18,7 @@ Superposition, entanglement, and measurement are not science-fiction metaphors. 
 
 ## Key ideas: What Is Quantum Information Science and What Does It Study?
 
-Where Shannon’s classical information theory asks how to compress, transmit, and protect strings of $$0/1$$ bits over noisy channels, **Quantum Information Science (QIS)** asks the exact same questions when the information carrier obeys quantum laws. You do not need a prior physics course in quantum mechanics to grasp its mathematical backbone—it stands on **four pillars**:
+Where Shannon’s classical information theory asks how to compress, transmit, and protect strings of $$0/1$$ bits over noisy channels, **Quantum Information Science (QIS)** asks the exact same questions when the information carrier obeys quantum laws. You do not need a prior physics course in quantum mechanics to grasp its mathematical backbone—it stands on **four main parts**:
 
 1. **State Geometry & Unitary Dynamics (Complex Linear Algebra):** One qubit lives in $$\mathbb{C}^2$$; $$n$$ qubits live in the exponentially huge space $$\mathbb{C}^{2^n}$$. Quantum gates are unitary matrices (length-preserving complex rotations).
 2. **Quantum Algorithms (Amplitude Interference & Complexity):** Quantum computers do *not* simply “try every answer at once.” Their power comes from choreographing rotations so wrong branches **interfere destructively** (cancelling out like opposite waves) while the right branch **interferes constructively** so measurement hits the answer with high probability.

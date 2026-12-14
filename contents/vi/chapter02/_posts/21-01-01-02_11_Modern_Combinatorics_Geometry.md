@@ -24,7 +24,7 @@ Sau bài học, bạn có thể:
 
 - Tự tính tay **đa thức sắc số** của đồ thị nhỏ ($$K_3, K_4$$), kiểm tra **tính lõm loga** của các hệ số và nhận diện một **matroid** qua ví dụ 3 vector trong $$\mathbb{R}^2$$.
 - Hiểu mạch 4 bước của **June Huh** (Fields 2022) cùng Adiprasito–Katz–Brändén: đưa **lý thuyết Hodge** và **đa thức Lorentz** vào tổ hợp ngay cả khi không có đa tạp hình học nào đứng sau.
-- Kể ra **năm cầu nối** giữa tổ hợp và hình học/giải tích: tổ hợp cộng tính; hình học liên thuộc; đồ thị mở rộng & phổ; phương pháp đa thức; bổ đề chính quy.
+- Kể ra **năm liên kết** giữa tổ hợp và hình học/giải tích: tổ hợp cộng tính; hình học liên thuộc; đồ thị mở rộng & phổ; phương pháp đa thức; bổ đề chính quy.
 - Đặt [Green–Tao]({{ site.baseurl }}/contents/vi/chapter02/02_04_Green_Tao/), [Maynard]({{ site.baseurl }}/contents/vi/chapter02/02_09_Maynard_Primes/), [Viazovska]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/) và [Wang]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/) lên cùng một bản đồ phương pháp.
 
 **Kiến thức cần có.** Đồ thị cơ bản, độc lập tuyến tính từ đại số tuyến tính đại học và đa thức một biến/nhiều biến. Không cần biết trước lý thuyết Hodge hay matroid.
@@ -117,7 +117,7 @@ $$
 (Thử với $$n$$ điểm và $$n$$ đường thẳng: cận sơ cấp Cauchy–Schwarz chỉ cho $$O(n^{3/2})$$, còn hình học thực của $$\mathbb{R}^2$$ ép xuống hẳn $$O(n^{4/3})$$!). Kỹ thuật **phân hoạch đa thức** (*polynomial partitioning*) của **Guth–Katz** (2015) dùng tập không điểm của đa thức để chia không gian thành các ô đều nhau, giải quyết bài toán khoảng cách nổi tiếng của Erdős và liên kết trực tiếp với bài toán Kakeya ở [Hong Wang]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/).
 
 ### Cầu 3: Đồ thị mở rộng (Expander) và Hình học phổ
-Một đồ thị mở rộng có hàng tỉ đỉnh, mỗi đỉnh chỉ nối với rất ít hàng xóm (ví dụ bậc 3!), nhưng **khe phổ** của ma trận kề lớn nên không có cổ chai — bước đi ngẫu nhiên trộn đều toàn mạng chỉ sau $$O(\log N)$$ bước. Các **phức mở rộng nhiều chiều** (*high-dimensional expanders*) đang cách mạng hóa cả mã sửa lỗi lượng tử lẫn khoa học máy tính lý thuyết.
+Một đồ thị mở rộng có hàng tỉ đỉnh, mỗi đỉnh chỉ nối với rất ít hàng xóm (ví dụ bậc 3!), nhưng **khe phổ** của ma trận kề lớn nên không có cổ chai — bước đi ngẫu nhiên trộn đều toàn mạng chỉ sau $$O(\log N)$$ bước. Các **phức mở rộng nhiều chiều** (*high-dimensional expanders*) đang thay đổi lớn cả mã sửa lỗi lượng tử lẫn khoa học máy tính lý thuyết.
 
 ### Cầu 4: Phương pháp đa thức (Alon, Dvir, Guth–Katz)
 **Zeev Dvir (2008)** chứng minh bài toán Kakeya trên trường hữu hạn $$\mathbb{F}_q^n$$ chỉ trong một trang giấy: nếu tập Kakeya quá nhỏ thì tồn tại đa thức bậc thấp $$P \neq 0$$ triệt tiêu trên cả tập; nhưng vì tập chứa đường thẳng theo *mọi* hướng nên đa thức phải triệt tiêu đồng nhất — mâu thuẫn!
@@ -134,7 +134,7 @@ Tách mọi đồ thị dày đặc khổng lồ thành các khối gần như n
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/huh-lorentzian-bridges_vi.mp4"></video>
 </div>
 
-Video dài khoảng 49 giây (có thuyết minh tiếng Việt): chữ ký Hessian (+, −, …, −) của đa thức Lorentz (Brändén–Huh, 2020) và 5 cây cầu nối tổ hợp rời rạc với hình học, phổ và giải tích.
+Video dài khoảng 49 giây (có thuyết minh tiếng Việt): chữ ký Hessian (+, −, …, −) của đa thức Lorentz (Brändén–Huh, 2020) và 5 mối liên hệ giữa tổ hợp rời rạc với hình học, phổ và giải tích.
 
 ## 3. Bản đồ nối các bài Fields trong Chương 2
 
@@ -154,7 +154,7 @@ Video dài khoảng 49 giây (có thuyết minh tiếng Việt): chữ ký Hessi
 
 | Khẳng định | Đúng/sai | Sửa lại |
 |------------|----------|---------|
-| "Tổ hợp chỉ là đếm, không chứng minh bằng giải tích." | Sai | Fourier, lý thuyết Hodge, đa thức Lorentz và ergodic là xương sống của tổ hợp hiện đại. |
+| "Tổ hợp chỉ là đếm, không chứng minh bằng giải tích." | Sai | Fourier, lý thuyết Hodge, đa thức Lorentz và ergodic là phần chính của tổ hợp hiện đại. |
 | "Green–Tao và Maynard là một." | Sai | Cùng nói về số nguyên tố, nhưng khác câu hỏi và khác công cụ. |
 | "Liên thuộc chỉ là bài toán Olympic về điểm và đường thẳng." | Sai | Đó là nền tảng cho bài toán Kakeya rời rạc, bài toán hạn chế, lý thuyết độ đo hình học. |
 | "Đồ thị mở rộng chỉ thuộc khoa học máy tính." | Sai | Có các cách xây dựng bằng số học (đồ thị Ramanujan) và ứng dụng sâu trong toán thuần túy. |
@@ -222,7 +222,7 @@ Danh sách URL đầy đủ (mọi đường dẫn tìm được khi nghiên c�
 ## Hướng đi tiếp
 
 - Chuyển sang chương **Khám phá** với các thử nghiệm hình học rời rạc: bài toán liên thuộc nhỏ, đồ thị ngẫu nhiên, mô phỏng đồ thị mở rộng.
-- Ghi lại 3 câu hỏi mà bài này gợi ra vào danh sách đọc của bạn; chọn đúng một câu để tìm hiểu sâu trong 2 tuần.
+- Ghi lại 3 câu hỏi mà bài này gợi ra vào danh sách đọc của bạn; chọn một câu để tìm hiểu sâu trong 2 tuần.
 - Nếu theo hướng số học: đọc thêm chương về Freiman–Ruzsa sau Green–Tao.
 - Nếu theo hướng giải tích: đọc lần lượt liên thuộc → Kakeya rời rạc → bài toán hạn chế, song song với bài Wang.
 

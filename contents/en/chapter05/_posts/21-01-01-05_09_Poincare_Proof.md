@@ -33,7 +33,7 @@ After this lecture you should be able to:
 
 ## Key ideas: Topology, 3-Manifolds, and Geometric Analysis (Ricci Flow)
 
-To keep terms like "manifold," "simply connected," and "Ricci tensor" grounded in university intuition, anchor the proof on three pillars:
+To keep terms like "manifold," "simply connected," and "Ricci tensor" grounded in university intuition, anchor the proof on three main parts:
 
 ### 1. Topology ("Rubber-Sheet Geometry") and the Fundamental Group ($$\pi_1$$)
 Classical geometry distinguishes a soccer ball from an egg; **topology** declares them **equivalent (homeomorphic)** because you can mold one into the other continuously without tearing or gluing. Topology tracks invariants like the number of holes. To let an inhabitant living *inside* a space detect holes without stepping outside, algebraic topology assigns the **fundamental group** $$\pi_1(M)$$ (measuring non-shrinkable loops). If every loop contracts to a point, $$M$$ is **simply connected** ($$\pi_1(M) = 0$$).

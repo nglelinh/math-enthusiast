@@ -19,7 +19,7 @@ Nearly three centuries later, strip away the physical skin of road maps, web hyp
 
 Unlike Euclidean geometry—which cares about lengths, angles, and continuous coordinates—**graph theory** studies **pure connectivity** among discrete objects. A great subway map ignores geographic scale; passengers only need to know *which station connects to which* and *where lines transfer*.
 
-Across university math and modern engineering, graph theory unfolds along **four complementary pillars**:
+Across university math and modern engineering, graph theory unfolds along **four complementary main parts**:
 
 1. **Algorithmic Graphs & Combinatorial Optimization:** Shortest paths (Dijkstra, A\*), minimum spanning trees (MST), maximum flow / minimum cut, and optimal matching.
 2. **Spectral Graph Theory:** Encoding a graph as an adjacency matrix $$A$$ or Laplacian $$L = D - A$$ so eigenvalues and eigenvectors power PageRank, spectral clustering, and robust expander networks.

@@ -35,7 +35,7 @@ Sau bài học, bạn có thể:
 
 Ở phổ thông, hình học Euclid diễn ra trên mặt giấy phẳng: tổng ba góc tam giác luôn bằng $$180^\circ$$ và hai đường thẳng song song không bao giờ cắt nhau. Nhưng mặt Trái Đất là hình cầu — nếu hai máy bay cùng xuất phát từ Xích Đạo bay thẳng về hướng Bắc (ban đầu song song nhau), chúng vẫn sẽ đâm sầm vào nhau tại Bắc Cực, và tổng ba góc một tam giác lớn trên địa cầu luôn **lớn hơn $$180^\circ$$**!
 
-Vào thế kỷ XIX, Carl Friedrich Gauss và học trò Bernhard Riemann đã xây dựng **hình học vi phân (differential geometry)** và **hình học Riemann** để nghiên cứu những không gian cong tổng quát ở mọi số chiều thông qua ba ý tưởng cốt lõi:
+Vào thế kỷ XIX, Carl Friedrich Gauss và học trò Bernhard Riemann đã xây dựng **hình học vi phân (differential geometry)** và **hình học Riemann** để nghiên cứu những không gian cong tổng quát ở mọi số chiều thông qua ba ý chính:
 
 1. **Đa tạp (Manifold):** một không gian mà nếu phóng to cực sát quanh bất kỳ điểm nào thì trông nó phẳng như $$\mathbb{R}^n$$ (giống mặt Trái Đất nhìn từ sân nhà bạn), nhưng ghép toàn cục lại thì có thể cong và khép kín.
 2. **Tensor Metric $$g_{\mu\nu}$$:** một "cây thước đo cục bộ" đặt tại mỗi điểm, cho phép tính độ dài cung đường, góc giữa hai hướng và diện tích mà không cần hệ tọa độ vuông góc toàn cục.
@@ -115,7 +115,7 @@ trong đó $$G_{\mu\nu}$$ là tensor Einstein xây dựng hoàn toàn từ metri
 
 Vì hệ số $$\frac{8\pi G}{c^4} \approx 2 \times 10^{-43}\text{ s}^2/(\text{kg}\cdot\text{m})$$ vô cùng nhỏ, không–thời gian thực chất **cực kỳ cứng**: phải cần khối lượng cỡ cả một ngôi sao mới bẻ cong nó đáng kể! Trong chân không ($$T_{\mu\nu}=0$$), phương trình rút về $$R_{\mu\nu}=0$$ — các nghiệm nổi tiếng như lỗ đen **Schwarzschild** (không quay) và **Kerr** (đang quay) đều nằm ở đây.
 
-**Dưới góc nhìn PDE.** Khai triển ra thành phần, phương trình Einstein là một hệ gồm 10 phương trình đạo hàm riêng phi tuyến bậc hai cho ẩn số là 10 thành phần của metric $$g_{\mu\nu}(x)$$. Tính đặt chỉnh của bài toán giá trị ban đầu (Cauchy), tính ổn định phi tuyến của lỗ đen Kerr và giả thuyết kiểm duyệt vũ trụ là những mũi nhọn rực rỡ của giải tích hình học hiện đại.
+**Dưới cách nhìn PDE.** Khai triển ra thành phần, phương trình Einstein là một hệ gồm 10 phương trình đạo hàm riêng phi tuyến bậc hai cho ẩn số là 10 thành phần của metric $$g_{\mu\nu}(x)$$. Tính đặt chỉnh của bài toán giá trị ban đầu (Cauchy), tính ổn định phi tuyến của lỗ đen Kerr và giả thuyết kiểm duyệt vũ trụ là những mũi nhọn rực rỡ của giải tích hình học hiện đại.
 
 ---
 

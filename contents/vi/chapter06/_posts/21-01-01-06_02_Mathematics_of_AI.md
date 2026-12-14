@@ -10,7 +10,7 @@ categories:
 
 Bạn gõ một câu hỏi bất kỳ vào khung trò chuyện, và chưa đầy một giây sau, một mô hình ngôn ngữ lớn trả về câu trả lời mạch lạc. Đằng sau khoảnh khắc tưởng chừng nhẹ tênh đó là một cỗ máy toán học khổng lồ đang vận hành: từng chữ được biến thành vector hàng nghìn chiều, đi qua hàng chục lớp ma trận với hàng tỷ tham số, và toàn bộ "trí nhớ" của mô hình được khắc vào các con số ấy thông qua một cuộc leo dốc ngược khổng lồ trên mặt mất mát không ai vẽ nổi.
 
-Điều trớ trêu thú vị của trí tuệ nhân tạo hiện đại là **kỹ thuật đang chạy nhanh hơn lý thuyết**. Giống như anh em nhà Wright đã cho máy bay cất cánh trước khi con người giải quyết trọn vẹn khí động lực học phi tuyến, học sâu (deep learning) đang hoạt động cực kỳ ấn tượng trong khi nhiều câu hỏi toán học cốt lõi — vì sao nó học được, vì sao nó không học vẹt dù thừa mứa tham số — vẫn đang bỏ ngỏ. Hệ thống AI ngày nay vừa là một sản phẩm kỹ thuật, vừa là một **đối tượng toán học** đầy bí ẩn.
+Điều trớ trêu thú vị của trí tuệ nhân tạo hiện đại là **kỹ thuật đang chạy nhanh hơn lý thuyết**. Giống như anh em nhà Wright đã cho máy bay cất cánh trước khi con người giải quyết trọn vẹn khí động lực học phi tuyến, học sâu (deep learning) đang hoạt động cực kỳ ấn tượng trong khi nhiều câu hỏi toán học chính — vì sao nó học được, vì sao nó không học vẹt dù thừa mứa tham số — vẫn đang bỏ ngỏ. Hệ thống AI ngày nay vừa là một sản phẩm kỹ thuật, vừa là một **đối tượng toán học** đầy bí ẩn.
 
 Bài này không giả vờ rằng lĩnh vực đã "đóng sổ". Thay vào đó, ta sẽ mở nắp ca-pô để nhìn thấy bản đồ toán học nằm dưới học sâu, đồng thời rèn kỹ năng **đọc ở vùng biên**: biết tách bạch đâu là định lý, đâu là quy luật thực nghiệm, đâu là kinh nghiệm gần đúng (*heuristic*) và đâu chỉ là lời quảng cáo.
 
@@ -18,7 +18,7 @@ Bài này không giả vờ rằng lĩnh vực đã "đóng sổ". Thay vào đ�
 
 ## Kiến thức cần nhớ: Toán học của AI là gì và nghiên cứu những gì?
 
-Nếu bạn từng học đại số tuyến tính, giải tích nhiều biến và xác suất thống kê ở đại học, bạn đã nắm trong tay đúng ba viên gạch nền của toán học AI. Ngành **Toán học của AI** (Mathematics of AI / Mathematical Foundations of Deep Learning) không phải một nhánh toán tách biệt, mà là nơi bốn câu hỏi lớn giao nhau:
+Nếu bạn từng học đại số tuyến tính, giải tích nhiều biến và xác suất thống kê ở đại học, bạn đã nắm trong tay đúng ba thành phần cơ bản của toán học AI. Ngành **Toán học của AI** (Mathematics of AI / Mathematical Foundations of Deep Learning) không phải một nhánh toán tách biệt, mà là nơi bốn câu hỏi lớn giao nhau:
 
 1. **Biểu diễn (Representation — Đại số tuyến tính & Lý thuyết xấp xỉ):** Làm thế nào biểu diễn ảnh, âm thanh, văn bản thành vector trong $$\mathbb{R}^d$$, và một mạng nơ-ron nhiều lớp có thể biểu diễn được những hàm số phức tạp đến mức nào?
 2. **Tối ưu hóa (Optimization — Giải tích & Hệ động lực):** Hàm mất mát của mạng sâu có hàng tỷ biến và vô số thung lũng lồi lõm (không lồi). Tại sao một thuật toán tưởng chừng đơn giản như trượt theo độ dốc ngẫu nhiên (SGD) lại không bị mắc kẹt ở những điểm cực tiểu vô dụng?
@@ -254,9 +254,9 @@ Phần này dùng cho buổi seminar; hãy đối chiếu với nguồn gốc v�
 
 ### Hiện trạng
 
-**Đây là một lĩnh vực nghiên cứu đang hoạt động.** Thực hành kỹ thuật cốt lõi đã chín muồi, nhưng hiểu biết toán học về học sâu (tổng quát hóa, cảnh quan tối ưu, học đặc trưng) vẫn **mới có từng phần** tính đến năm 2026.
+**Đây là một lĩnh vực nghiên cứu đang hoạt động.** Thực hành kỹ thuật chính đã chín muồi, nhưng hiểu biết toán học về học sâu (tổng quát hóa, cảnh quan tối ưu, học đặc trưng) vẫn **mới có từng phần** tính đến năm 2026.
 
-### Phát biểu cốt lõi
+### Phát biểu chính
 
 Xấp xỉ phổ quát cổ điển là định lý về *biểu diễn*, không phải định lý về huấn luyện. Huấn luyện là cực tiểu hóa rủi ro thực nghiệm bằng SGD trên hàm $$L(\theta)$$ không lồi. Việc tổng quát hóa của mạng quá tham số **chưa** được lý thuyết VC cổ điển giải quyết.
 
@@ -279,12 +279,12 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 **Thứ tự gợi ý**
 
 1. **Định hướng**: 3Blue1Brown, But what is a neural network?: [https://www.youtube.com/watch?v=aircAruvnKk](https://www.youtube.com/watch?v=aircAruvnKk).  
-2. **Cốt lõi**: 3Blue1Brown, Gradient descent, how neural networks learn: [https://www.youtube.com/watch?v=IHZwWFHWa-w](https://www.youtube.com/watch?v=IHZwWFHWa-w).  
-3. **Cốt lõi**: 3Blue1Brown, What is backpropagation really doing?: [https://www.youtube.com/watch?v=Ilg3gGewQ5U](https://www.youtube.com/watch?v=Ilg3gGewQ5U).  
+2. **Ý chính**: 3Blue1Brown, Gradient descent, how neural networks learn: [https://www.youtube.com/watch?v=IHZwWFHWa-w](https://www.youtube.com/watch?v=IHZwWFHWa-w).  
+3. **Ý chính**: 3Blue1Brown, What is backpropagation really doing?: [https://www.youtube.com/watch?v=Ilg3gGewQ5U](https://www.youtube.com/watch?v=Ilg3gGewQ5U).  
 4. **Nền tảng**: 3Blue1Brown, Backpropagation calculus: [https://www.youtube.com/watch?v=tIeHLnjs5U8](https://www.youtube.com/watch?v=tIeHLnjs5U8).  
 5. **Tổng hợp**: danh sách phát Neural Networks của 3Blue1Brown: [https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi).  
 
-**Lưu ý về hiện trạng:** đây là lĩnh vực nghiên cứu đang hoạt động. Thực hành kỹ thuật cốt lõi đã chín muồi; hiểu biết toán học về học sâu (tổng quát hóa, cảnh quan tối ưu, học đặc trưng) vẫn còn từng phần tính đến năm 2026.
+**Lưu ý về hiện trạng:** đây là lĩnh vực nghiên cứu đang hoạt động. Thực hành kỹ thuật chính đã chín muồi; hiểu biết toán học về học sâu (tổng quát hóa, cảnh quan tối ưu, học đặc trưng) vẫn còn từng phần tính đến năm 2026.
 
 ---
 
@@ -309,8 +309,8 @@ Chú thích tự động của video được tải về chỉ để điều hư
 ### Video (lộ trình gợi ý)
 
 - 3Blue1Brown, But what is a neural network? (định hướng): https://www.youtube.com/watch?v=aircAruvnKk
-- 3Blue1Brown, Gradient descent, how neural networks learn (cốt lõi): https://www.youtube.com/watch?v=IHZwWFHWa-w
-- 3Blue1Brown, What is backpropagation really doing? (cốt lõi): https://www.youtube.com/watch?v=Ilg3gGewQ5U
+- 3Blue1Brown, Gradient descent, how neural networks learn (chính): https://www.youtube.com/watch?v=IHZwWFHWa-w
+- 3Blue1Brown, What is backpropagation really doing? (chính): https://www.youtube.com/watch?v=Ilg3gGewQ5U
 - 3Blue1Brown, Backpropagation calculus (nền tảng): https://www.youtube.com/watch?v=tIeHLnjs5U8
 - Danh sách phát Neural Networks của 3Blue1Brown (tổng hợp): https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi
 

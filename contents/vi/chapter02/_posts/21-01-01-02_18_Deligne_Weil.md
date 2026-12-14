@@ -37,7 +37,7 @@ Sau bài học, bạn có thể:
 
 ## Kiến thức cần nhớ: Hình học đại số, Đối đồng điều étale và Phép Frobenius là gì?
 
-Trước khi đi vào hàm zeta của Weil và chứng minh của Deligne, hãy dựng một bản đồ trực giác cho ba khái niệm trụ cột đứng sau bài học.
+Trước khi đi vào hàm zeta của Weil và chứng minh của Deligne, hãy dựng một bản đồ trực giác cho ba khái niệm phần chính đứng sau bài học.
 
 ### 1. Hình học đại số trên trường hữu hạn nghiên cứu những câu hỏi nào?
 Trong giải tích, ta quen nghiên cứu các hình cong trên số thực $$\mathbb{R}$$ hay số phức $$\mathbb{C}$$ (như đường tròn $$x^2 + y^2 = 1$$) bằng đạo hàm và giới hạn. **Hình học đại số** nghiên cứu tập nghiệm của các hệ phương trình đa thức — gọi là **đa tạp đại số** — nhưng trên *mọi* hệ số, đặc biệt là **trường hữu hạn** $$\mathbb{F}_q$$ (với $$q = p^r$$, chẳng hạn $$\mathbb{F}_5 = \{0, 1, 2, 3, 4\}$$ với phép toán modulo 5).
@@ -154,7 +154,7 @@ với $$P_i(T) \in \mathbb{Z}[T]$$, $$P_0(T) = 1 - T$$ và $$P_{2n}(T) = 1 - q^n
 
 ### Giải thích: làm sao Deligne khóa chặt môđun của trị riêng Frobenius mà không cần giả thuyết chuẩn?
 
-Nếu đối đồng điều étale đã biến hàm zeta thành phân thức của các đa thức đặc trưng $$P_i(T) = \det\bigl(1 - T\,\mathrm{Frob} \mid H^i_{\mathrm{\acute{e}t}}(X_{\overline{k}}, \mathbb{Q}_\ell)\bigr)$$, tại sao việc chứng minh $$\vert \alpha_{i,j}\vert = q^{i/2}$$ lại khó đến mức cản bước cả trường phái Grothendieck suốt một thập kỷ? Dưới đây là 4 bước đột phá trong chứng minh *Weil I* (1974) của Deligne:
+Nếu đối đồng điều étale đã biến hàm zeta thành phân thức của các đa thức đặc trưng $$P_i(T) = \det\bigl(1 - T\,\mathrm{Frob} \mid H^i_{\mathrm{\acute{e}t}}(X_{\overline{k}}, \mathbb{Q}_\ell)\bigr)$$, tại sao việc chứng minh $$\vert \alpha_{i,j}\vert = q^{i/2}$$ lại khó đến mức cản bước cả trường phái Grothendieck suốt một thập kỷ? Dưới đây là 4 bước tiến lớn trong chứng minh *Weil I* (1974) của Deligne:
 
 #### Bước 1: Dùng đối ngẫu Poincaré để rút gọn đẳng thức thành một bất đẳng thức duy nhất
 Theo đối ngẫu Poincaré trong đối đồng điều étale, nếu $$\alpha$$ là một trị riêng của Frobenius trên $$H^i$$ thì $$q^n / \alpha$$ là một trị riêng trên $$H^{2n-i}$$ (như trong ví dụ $$\mathbb{P}^1$$: cặp $$1$$ và $$q$$; trong ví dụ đường cong elliptic: cặp $$\alpha$$ và $$5/\alpha = \bar{\alpha}$$). Do đó, nếu ta chứng minh được một chặn trên tổng quát $$\vert \alpha \vert \le q^{i/2}$$ cho **mọi** bậc $$i$$ và mọi đa tạp trơn, thì áp dụng chặn đó cho $$q^n/\alpha$$ trên $$H^{2n-i}$$ lập tức cho $$q^n/\vert\alpha\vert \le q^{(2n-i)/2} \iff \vert\alpha\vert \ge q^{i/2}$$, khóa chặt đẳng thức $$\vert\alpha\vert = q^{i/2}$$!
@@ -205,7 +205,7 @@ $$
 
 Đây chính là tương tự giả thuyết Riemann cho một đối tượng hình học (motive) **trọng số $$11$$**. Trước đó năm 1969 (theo gợi ý của Serre), Deligne đã gắn cho mỗi dạng cusp chỉnh hình trọng số $$k \ge 2$$ một biểu diễn Galois $$\ell$$-adic và quy chặn Ramanujan–Petersson về các giả thuyết Weil cho một đa tạp **chiều cao hơn** — cụ thể là **đa tạp Kuga–Sato** (xây bằng cách lấy tích thớ $$(k-2)$$ lần của đường cong elliptic phổ dụng trên đường cong modular, nên với $$\Delta$$ trọng số $$12$$ ta làm việc trên đa tạp chiều $$11$$!). Vì vậy, *Weil I* (1974) lập tức kéo theo $$\vert\tau(p)\vert \le 2p^{11/2}$$! (Trường hợp trọng số $$1$$ là câu chuyện riêng của **Deligne–Serre**; còn chặn cổ điển cho tổng Kloosterman một biến chỉ ở chiều $$1$$ nên đã suy ra từ định lý Weil cho đường cong từ trước năm 1974.)
 
-**Những gì chưa được chứng minh.** **Các giả thuyết chuẩn** của Grothendieck vẫn còn mở (trừ định lý Lefschetz mạnh trong đặc số dương mà Deligne suy ra ngược lại từ *Weil II*). **Giả thuyết Hodge** vẫn còn mở. Deligne xây dựng **cấu trúc Hodge hỗn hợp** (mang trực giác trọng số sang hình học phức) và định nghĩa **chu trình Hodge tuyệt đối** như những công cụ mạnh mẽ, không phải chứng minh giả thuyết Hodge.
+**Những gì chưa được chứng minh.** **Các giả thuyết chuẩn** của Grothendieck vẫn còn mở (trừ định lý Lefschetz mạnh trong đặc số dương mà Deligne suy ra ngược lại từ *Weil II*). **Giả thuyết Hodge** vẫn còn mở. Deligne xây dựng **cấu trúc Hodge hỗn hợp** (mang trực giác trọng số sang hình học phức) và định nghĩa **chu trình Hodge tuyệt đối** như những công cụ hữu ích, không phải chứng minh giả thuyết Hodge.
 
 ---
 

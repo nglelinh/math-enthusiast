@@ -39,7 +39,7 @@ Modern computer science stands on **two interlocking legs**:
 1. **The Theoretical Leg (Computational Mathematics):** constructing formal models of machines, defining complexity classes (P, NP, #P, BPP, IP), proving algorithms correct and fast, designing cryptographic protocols with mathematical security proofs, and establishing statistical and logical foundations for learning and causality.
 2. **The Systems Leg (Computing Engineering):** turning those abstractions into real silicon architectures (RISC, GPUs), global networking (TCP/IP), database engines, computer graphics, and planetary-scale deep learning infrastructure.
 
-In *Math Enthusiast*, Chapter 9 deliberately selects the **most mathematically rich** Turing Awards to spotlight the bridge between pure mathematics and computing. The clearest emblem of that unity is **Avi Wigderson**: he received the **2021 Abel Prize** (pure mathematics) and the **2023 Turing Award** (computer science) for the very same body of work on randomness, complexity, and expander graphs—proving that once a question goes deep enough, the border between the two disciplines dissolves.
+In *Math Enthusiast*, Chapter 9 deliberately selects the **most mathematically rich** Turing Awards to spotlight the link between pure mathematics and computing. The clearest emblem of that unity is **Avi Wigderson**: he received the **2021 Abel Prize** (pure mathematics) and the **2023 Turing Award** (computer science) for the very same body of work on randomness, complexity, and expander graphs—proving that once a question goes deep enough, the border between the two disciplines dissolves.
 
 ---
 

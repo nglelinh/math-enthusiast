@@ -10,7 +10,7 @@
 
 ## Purpose
 
-Train reconstruction of a **proof idea**: logical skeleton and key insight a classmate can follow—not a fully formal writeup and not a biography of the author.
+Train reconstruction of a **proof idea**: logical skeleton and main idea a classmate can follow—not a fully formal writeup and not a biography of the author.
 
 ## Task
 

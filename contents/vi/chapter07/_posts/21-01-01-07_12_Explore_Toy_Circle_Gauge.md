@@ -38,7 +38,7 @@ Sau bài này, bạn có thể:
 
 ## Kiến thức cần nhớ: Hình học vi phân và Lý thuyết Gauge là gì, nghiên cứu những gì?
 
-Khi nghe cụm từ "lý thuyết gauge" hay "holonomy", nhiều người tốt nghiệp đại học dễ thấy choáng ngợp vì thuật ngữ nghe trừu tượng. Nhưng trực giác cốt lõi đứng sau nó dựa trên ba viên gạch cực kỳ gần gũi:
+Khi nghe cụm từ "lý thuyết gauge" hay "holonomy", nhiều người tốt nghiệp đại học dễ thấy choáng ngợp vì thuật ngữ nghe trừu tượng. Nhưng trực giác chính đứng sau nó dựa trên ba viên gạch cực kỳ gần gũi:
 
 ### 1. Vận chuyển song song và Holonomy trong Hình học vi phân
 

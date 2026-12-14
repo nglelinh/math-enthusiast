@@ -41,7 +41,7 @@ After this lecture you should be able to:
 
 ## Key ideas: Algebraic Number Theory, Elliptic Curves, and the Langlands Program
 
-Why did a middle-school equation require late-twentieth-century machinery? Three foundational pillars explain the landscape behind Wiles’s proof:
+Why did a middle-school equation require late-twentieth-century machinery? Three foundational main parts explain the landscape behind Wiles’s proof:
 
 ### 1. Diophantine Equations and Algebraic Number Theory
 Equations seeking integer solutions are called **Diophantine equations**. In the nineteenth century, mathematicians tried factoring $$a^p + b^p$$ inside extended complex integer rings (like $$\mathbb{Z}[\zeta_p]$$, with $$\zeta_p = e^{2\pi i/p}$$). They ran headlong into a shock: in many such rings, **unique prime factorization fails!** Check this by hand in $$\mathbb{Z}[\sqrt{-5}]$$:
@@ -56,7 +56,7 @@ even though $$2, 3, 1+\sqrt{-5}, 1-\sqrt{-5}$$ are all irreducible! Ernst Kummer
 Not an ellipse! An **elliptic curve** over $$\mathbb{Q}$$ is the solution set of a smooth cubic $$y^2 = x^3 + Ax + B$$ (nonzero discriminant $$\Delta = -16(4A^3 + 27B^2) \neq 0$$) together with a point at infinity $$\mathcal{O}$$. Its points carry a geometric **addition law** making them an abelian group (the foundation of modern **ECC cryptography**). For FLT, what matters most is that for each prime $$p$$, counting points on the curve over the finite field $$\mathbb{F}_p$$ yields an arithmetic "fingerprint" $$a_p$$.
 
 ### 3. Modular Forms and the Langlands Program
-On an entirely different continent—**complex analysis**—live **modular forms**: hyper-symmetric complex functions on the upper half-plane with Fourier expansions $$f(q) = \sum c_n q^n$$. The **Modularity Theorem** (formerly the Taniyama–Shimura–Weil conjecture) asserts an almost mythical dictionary: *every elliptic curve $$E$$ over $$\mathbb{Q}$$ matches a modular form $$f$$ whose Fourier coefficients $$c_p(f)$$ equal the curve’s point-count fingerprints $$a_p(E)$$ at every prime $$p$$!* This is a flagship pillar of the **Langlands Program**.
+On an entirely different continent—**complex analysis**—live **modular forms**: hyper-symmetric complex functions on the upper half-plane with Fourier expansions $$f(q) = \sum c_n q^n$$. The **Modularity Theorem** (formerly the Taniyama–Shimura–Weil conjecture) asserts an almost mythical dictionary: *every elliptic curve $$E$$ over $$\mathbb{Q}$$ matches a modular form $$f$$ whose Fourier coefficients $$c_p(f)$$ equal the curve’s point-count fingerprints $$a_p(E)$$ at every prime $$p$$!* This is a flagship main part of the **Langlands Program**.
 
 ---
 

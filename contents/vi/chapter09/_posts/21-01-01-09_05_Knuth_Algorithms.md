@@ -222,7 +222,7 @@ Trang giải Turing của Knuth có trong danh sách dưới đây.
 
 ## Nghệ thuật như kỷ luật
 
-Chữ *Art* trong TAOCP dễ bị hiểu là “khéo tay.” Knuth dùng gần nghĩa trung cổ: **kỹ nghệ có nguyên tắc**, nơi cái đẹp nằm ở chứng minh gọn, phân tích chính xác, và tôn trọng người đọc. Với khóa *Math Enthusiast*, đó là cầu nối: thuật toán không ngoài toán; chúng là toán của quy trình hữu hạn dưới ràng buộc tài nguyên.
+Chữ *Art* trong TAOCP dễ bị hiểu là “khéo tay.” Knuth dùng gần nghĩa trung cổ: **kỹ nghệ có nguyên tắc**, nơi cái đẹp nằm ở chứng minh gọn, phân tích chính xác, và tôn trọng người đọc. Với khóa *Math Enthusiast*, đó là liên kết: thuật toán không ngoài toán; chúng là toán của quy trình hữu hạn dưới ràng buộc tài nguyên.
 
 Khi bạn tối ưu code, hãy hỏi ba câu theo tinh thần của Knuth: *Đúng chưa? Chi phí theo $$n$$ ra sao? Có cấu trúc dữ liệu nào đổi bậc không?* Khi bạn gặp bài NP-đầy đủ, hãy thêm câu Cook–Karp: *Có thuật toán poly-time worst-case nào không, hay ta cần xấp xỉ/heuristic/cấu trúc instance?* Bốn câu đủ để điều hướng phần lớn thảo luận thuật toán trong khóa.
 

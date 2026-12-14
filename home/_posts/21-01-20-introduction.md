@@ -24,7 +24,7 @@ $$\text{Bài toán Mở Hóc búa} \;\longrightarrow\; \text{Ngành Toán Mới 
 <figure class="textbook-figure" style="margin: 1.6rem 0; text-align: center;">
   <img src="{{ site.baseurl }}/img/home/intro_concept.svg" alt="Ba cây cầu vĩ đại của Toán học hiện đại: Số nguyên tố và hàm Zeta Riemann, Đường cong Elliptic chứng minh Fermat, và Dòng Ricci chứng minh giả thuyết Poincaré" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
   <figcaption style="margin-top: 0.6rem; font-size: 0.92rem; color: #475569; font-style: italic;">
-    Ba giao lộ làm thay đổi lịch sử Toán học hiện đại: (1) Bậc thang đếm số nguyên tố rời rạc $\pi(x)$ được điều khiển bởi phổ không điểm phức của hàm $\zeta(s)$; (2) Phương trình Diophantine của Fermat được giải quyết nhờ cầu nối giữa Đường cong Elliptic $y^2 = x^3 + ax + b$ và đối xứng Modular; (3) Giả thuyết tô-pô Poincaré được chứng minh khi dòng PDE hình học Ricci làm trơn các cổ thắt thành mặt cầu.
+    Ba giao lộ làm thay đổi lịch sử Toán học hiện đại: (1) Bậc thang đếm số nguyên tố rời rạc $\pi(x)$ được điều khiển bởi phổ không điểm phức của hàm $\zeta(s)$; (2) Phương trình Diophantine của Fermat được giải quyết nhờ liên kết giữa Đường cong Elliptic $y^2 = x^3 + ax + b$ và đối xứng Modular; (3) Giả thuyết tô-pô Poincaré được chứng minh khi dòng PDE hình học Ricci làm trơn các cổ thắt thành mặt cầu.
   </figcaption>
 </figure>
 
@@ -35,8 +35,8 @@ Bạn có thể đọc tuần tự hoặc nhảy thẳng vào bất kỳ vùng �
 - **[Chuyên đề 1 · Những Bài toán Lớn của Toán học]({{ site.baseurl }}/contents/vi/chapter01/)** (12 bài): Giả thuyết Riemann, $$\mathrm{P}$$ vs $$\mathrm{NP}$$, phương trình Navier–Stokes, giả thuyết Birch & Swinnerton-Dyer, số nguyên tố sinh đôi, bài toán Collatz và bài toán kim Kakeya — chúng hỏi điều gì và vì sao kháng cự mọi nỗ lực suốt hàng thế kỷ?
 - **[Chuyên đề 2 · Huy chương Fields]({{ site.baseurl }}/contents/vi/chapter02/)** (33 bài), **[Chuyên đề 8 · Giải thưởng Abel]({{ site.baseurl }}/contents/vi/chapter08/)** (13 bài) & **[Chuyên đề 9 · Giải thưởng Turing]({{ site.baseurl }}/contents/vi/chapter09/)** (15 bài): Bản đồ tư tưởng đằng sau ba giải thưởng danh giá nhất của toán học thuần túy, sự nghiệp toán học trọn đời và khoa học máy tính lý thuyết (độ phức tạp, mật mã, thuật toán, học sâu và suy luận nhân quả).
 - **[Chuyên đề 3 · Toán học Làm Thay đổi Thế giới]({{ site.baseurl }}/contents/vi/chapter03/)** (13 bài): Giải tích, đại số tuyến tính, xác suất, biến đổi Fourier, mật mã, tối ưu hóa và lý thuyết mạng đã kiến tạo nền văn minh công nghệ hiện đại như thế nào.
-- **[Chuyên đề 4 · Toán học Đẹp]({{ site.baseurl }}/contents/vi/chapter04/)** (15 bài): Khởi đầu từ [Bản đồ sáu trụ cột của Terence Tao]({{ site.baseurl }}/contents/vi/chapter04/04_01_Six_Math_Essentials/), đi qua các bậc thang vô hạn, hình học fractal, tính đối xứng, hỗn loạn tất định, không gian nhiều chiều và các nghịch lý tinh tế.
-- **[Chuyên đề 5 · Toán học qua các Chứng minh Nổi tiếng]({{ site.baseurl }}/contents/vi/chapter05/)** (10 bài): Euclid, đường chéo Cantor, bất toàn Gödel, công thức Euler, Định lý Lớn Fermat và Giả thuyết Poincaré — tập trung bóc tách **ý tưởng then chốt (*the proof idea*)** làm nên bước ngoặt thay vì sa lầy vào chi tiết kỹ thuật.
+- **[Chuyên đề 4 · Toán học Đẹp]({{ site.baseurl }}/contents/vi/chapter04/)** (15 bài): Khởi đầu từ [Bản đồ sáu phần chính của Terence Tao]({{ site.baseurl }}/contents/vi/chapter04/04_01_Six_Math_Essentials/), đi qua các bậc thang vô hạn, hình học fractal, tính đối xứng, hỗn loạn tất định, không gian nhiều chiều và các nghịch lý tinh tế.
+- **[Chuyên đề 5 · Toán học qua các Chứng minh Nổi tiếng]({{ site.baseurl }}/contents/vi/chapter05/)** (10 bài): Euclid, đường chéo Cantor, bất toàn Gödel, công thức Euler, Định lý Lớn Fermat và Giả thuyết Poincaré — tập trung bóc tách **ý tưởng quan trọng (*the proof idea*)** làm nên bước ngoặt thay vì sa lầy vào chi tiết kỹ thuật.
 - **[Chuyên đề 6 · Toán học của Tương lai]({{ site.baseurl }}/contents/vi/chapter06/)** (31 bài) & **[Chuyên đề 7 · Khám phá Mở]({{ site.baseurl }}/contents/vi/chapter07/)** (15 bài): Toán học của AI, thông tin lượng tử, vận chuyển tối ưu (*Optimal Transport*), vật lý toán, cùng những bài toán mở mời gọi bạn tự vẽ hình, thử nghiệm, đặt giả thuyết và kiểm chứng.
 
 ## Điều kiện đầu vào và cách khai thác hiệu quả
@@ -45,8 +45,8 @@ Bạn có thể đọc tuần tự hoặc nhảy thẳng vào bất kỳ vùng �
 
 | Mục đích sử dụng | Cách đọc đề xuất | Trọng tâm thu hoạch |
 |---|---|---|
-| **Người tự học muốn tìm định hướng Toán cao cấp** | Khám phá tự do theo sự tò mò từ **Chuyên đề 1, 3, 4, 5** rồi rẽ sang các khóa chuyên ngành tương ứng | Nhìn thấy bức tranh lớn trước khi học chi tiết kỹ thuật; hiểu vì sao mỗi khái niệm trừu tượng lại được phát minh |
-| **Sinh viên tham gia lớp Seminar đại học** | Đọc kỹ **1 bài chuyên sâu chủ lực (*flagship*) mỗi tuần** kết hợp bản đồ Fields – Abel – Turing | Rèn kỹ năng tóm lược cấu trúc bài toán mở, kể lại cốt lõi một chứng minh lớn và thực hiện dự án khám phá toán học nhỏ |
+| **Người tự học muốn tìm định hướng Toán cao cấp** | Khám phá tự do theo sự tò mò từ **Chuyên đề 1, 3, 4, 5** rồi rẽ sang các khóa chuyên ngành tương ứng | Nhìn thấy tổng quan trước khi học chi tiết kỹ thuật; hiểu vì sao mỗi khái niệm trừu tượng lại được phát minh |
+| **Sinh viên tham gia lớp Seminar đại học** | Đọc kỹ **1 bài chuyên sâu chủ lực (*flagship*) mỗi tuần** kết hợp bản đồ Fields – Abel – Turing | Rèn kỹ năng tóm lược cấu trúc bài toán mở, kể lại chính một chứng minh lớn và thực hiện dự án khám phá toán học nhỏ |
 | **Người làm Nghiên cứu, CNTT & Khoa học Dữ liệu** | Tập trung **Chuyên đề 6, 8, 9** cùng các bài *Ứng dụng hiện đại* cuối mỗi chuyên đề | Nắm bắt nền tảng toán học của giải Turing, mật mã hậu lượng tử, vận chuyển tối ưu, học sâu hình học và độ phức tạp |
 
 ## Vị trí Kết nối Toàn cục với các Ngành Toán học và Hệ sinh thái Khóa học

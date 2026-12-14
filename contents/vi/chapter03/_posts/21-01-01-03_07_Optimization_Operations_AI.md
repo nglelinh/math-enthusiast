@@ -73,7 +73,7 @@ $$
 
 Với hàm khả vi, điều này tương đương với việc mọi mặt phẳng tiếp tuyến đều nằm dưới đồ thị: $$f(y)\ge f(x)+\langle\nabla f(x),y-x\rangle$$.
 
-**Vì sao tính lồi lại là "siêu năng lực" trong tối ưu?** Hãy tưởng tượng bạn bị bịt mắt thả xuống một vùng núi và chỉ được phép sờ độ dốc dưới chân để bước xuống. Nếu đó là một **chiếc bát lồi**, cứ đi xuống dốc thì *chắc chắn* bạn sẽ tới đúng đáy thấp nhất của cả chiếc bát — **mọi cực tiểu địa phương đều là cực tiểu toàn cục**. Ngược lại, trên một dãy núi không lồi đầy hố nhỏ, bạn rất dễ mắc kẹt ở một thung lũng lưng chừng núi mà tưởng mình đã xuống tới chân núi! Quy hoạch tuyến tính, bình phương tối thiểu, hồi quy logistic và SVM đều là bài toán lồi — đó là lý do chúng chạy cực kỳ ổn định và đáng tin cậy.
+**Vì sao tính lồi lại là "điểm mạnh" trong tối ưu?** Hãy tưởng tượng bạn bị bịt mắt thả xuống một vùng núi và chỉ được phép sờ độ dốc dưới chân để bước xuống. Nếu đó là một **chiếc bát lồi**, cứ đi xuống dốc thì *chắc chắn* bạn sẽ tới đúng đáy thấp nhất của cả chiếc bát — **mọi cực tiểu địa phương đều là cực tiểu toàn cục**. Ngược lại, trên một dãy núi không lồi đầy hố nhỏ, bạn rất dễ mắc kẹt ở một thung lũng lưng chừng núi mà tưởng mình đã xuống tới chân núi! Quy hoạch tuyến tính, bình phương tối thiểu, hồi quy logistic và SVM đều là bài toán lồi — đó là lý do chúng chạy cực kỳ ổn định và đáng tin cậy.
 
 ---
 
@@ -184,7 +184,7 @@ Một trong những ý tưởng đẹp nhất của toán học ứng dụng là
 
 Với bài toán luồng mạng, định lý luồng cực đại – lát cắt cực tiểu chính là đối ngẫu mạnh dưới lớp áo tổ hợp.
 
-### Giải thích: Quy trình 4 bước chọn đúng vũ khí cho một bài toán tối ưu
+### Giải thích: Quy trình 4 bước chọn vũ khí cho một bài toán tối ưu
 
 1. **Dịch bài toán thực tế thành bộ ba $$(x, f, \mathcal{X})$$:** xác định biến quyết định liên tục hay rời rạc $$0/1$$, hàm mục tiêu cần tối tiểu/tối đại, và danh sách ràng buộc cứng.
 2. **Kiểm tra tính lồi của địa hình:** nếu cả $$f$$ và $$\mathcal{X}$$ đều lồi (LP, QP, bình phương tối thiểu, SVM), bạn có bảo đảm mọi cực tiểu địa phương đều là toàn cục và có chứng nhận đối ngẫu.

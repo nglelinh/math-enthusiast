@@ -22,7 +22,7 @@ Năm 2022, **Hugo Duminil-Copin** nhận **Huy chương Fields** nhờ *"giải 
 
 Sau bài học, bạn có thể:
 
-- Phát biểu lời trích dẫn ngắn của IMU năm 2022 và giải thích ba trụ cột của lời trích dẫn dài: tính liên tục và tính sắc ở chiều 3; trường trung bình và tính tầm thường ở chiều 4 (cùng Aizenman); phân loại liên tục/gián đoạn, tính phổ quát và tính bất biến quay cho mô hình FK chiều 2.
+- Phát biểu lời trích dẫn ngắn của IMU năm 2022 và giải thích ba phần chính của lời trích dẫn dài: tính liên tục và tính sắc ở chiều 3; trường trung bình và tính tầm thường ở chiều 4 (cùng Aizenman); phân loại liên tục/gián đoạn, tính phổ quát và tính bất biến quay cho mô hình FK chiều 2.
 - Tự tay tính xác suất nối xuyên trên một lưới thấm nhỏ và năng lượng Ising $$2\times 2$$ để thấy trực giác của điểm tới hạn $$p_c$$ và tham số trật tự $$M(\beta)$$.
 - Định nghĩa rõ **chuyển pha**, **điểm tới hạn**, chuyển pha **liên tục** so với **gián đoạn**, và **tính sắc**.
 - Giải thích vì sao chiều **ba** khó hơn chiều hai và vì sao chiều **bốn** là ngưỡng tới hạn trên ($$2 + 2 = 4$$) của trường vô hướng.
@@ -40,7 +40,7 @@ Sau bài học, bạn có thể:
 Vật lý thống kê xác suất đặt một câu hỏi trung tâm: *khi ta có vô hạn hạt tương tác cục bộ theo quy luật ngẫu nhiên đơn giản, làm sao lại xuất hiện những thay đổi đột ngột ở quy mô toàn cục?* Ba mô hình kinh điển dưới đây là ngôn ngữ chung của toàn ngành.
 
 ### 1. Mô hình thấm (Percolation)
-Lấy lưới vuông vô hạn $$\mathbb{Z}^d$$. Mỗi cạnh nối hai đỉnh kề nhau được mở ngẫu nhiên độc lập với xác suất $$p \in [0,1]$$ và đóng với xác suất $$1-p$$. Câu hỏi cốt lõi: *có tồn tại một cụm liên thông vô hạn đi ra tận vô cực hay không?* Theo định luật không-một Kolmogorov, tồn tại một **xác suất tới hạn** $$p_c \in (0,1)$$ sao cho khi $$p < p_c$$ mọi cụm đều hữu hạn (xác suất có cụm vô hạn bằng $$0$$), còn khi $$p > p_c$$ chắc chắn xuất hiện cụm vô hạn (xác suất bằng $$1$$).
+Lấy lưới vuông vô hạn $$\mathbb{Z}^d$$. Mỗi cạnh nối hai đỉnh kề nhau được mở ngẫu nhiên độc lập với xác suất $$p \in [0,1]$$ và đóng với xác suất $$1-p$$. Câu hỏi chính: *có tồn tại một cụm liên thông vô hạn đi ra tận vô cực hay không?* Theo định luật không-một Kolmogorov, tồn tại một **xác suất tới hạn** $$p_c \in (0,1)$$ sao cho khi $$p < p_c$$ mọi cụm đều hữu hạn (xác suất có cụm vô hạn bằng $$0$$), còn khi $$p > p_c$$ chắc chắn xuất hiện cụm vô hạn (xác suất bằng $$1$$).
 
 ### 2. Mô hình Ising
 Tại mỗi đỉnh $$x \in \mathbb{Z}^d$$ đặt một mũi tên spin $$\sigma_x \in \{+1, -1\}$$. Xác suất xuất hiện cấu hình $$\sigma$$ tỷ lệ với trọng số Boltzmann $$e^{-\beta H(\sigma)}$$, trong đó $$\beta = 1/(k_B T)$$ là nghịch đảo nhiệt độ và hàm năng lượng là:
@@ -64,7 +64,7 @@ với $$k(\omega)$$ là số thành phần liên thông (cụm). Khi $$q = 1$$ t
 
 ## 1. Ví dụ làm từng bước: lưới thấm 2D nhỏ và hiệu ứng "bậc thang" khi phóng lớn lưới
 
-Hãy tự tay tính trên một **mạng cầu nối 2D nhỏ nhất có thể** — hình chữ nhật gồm 2 đường song song (trên và dưới), mỗi đường có 2 cạnh nối tiếp, cộng thêm 1 cạnh cầu nối ở giữa (tổng cộng 5 cạnh, hay đơn giản hơn trước hết hãy xét khối 4 cạnh nối song song–nối tiếp: 2 nhánh song song, mỗi nhánh gồm 2 cạnh nối tiếp).
+Hãy tự tay tính trên một **mạng liên kết 2D nhỏ nhất có thể** — hình chữ nhật gồm 2 đường song song (trên và dưới), mỗi đường có 2 cạnh nối tiếp, cộng thêm 1 cạnh liên kết ở giữa (tổng cộng 5 cạnh, hay đơn giản hơn trước hết hãy xét khối 4 cạnh nối song song–nối tiếp: 2 nhánh song song, mỗi nhánh gồm 2 cạnh nối tiếp).
 
 **Bước A — Tính chính xác đa thức nối xuyên cho khối 4 cạnh:**
 Để nước chảy từ bờ trái sang bờ phải trên một nhánh 2 cạnh nối tiếp, cả 2 cạnh phải mở, xác suất là $$p^2$$. Để chảy qua ít nhất một trong 2 nhánh song song, xác suất là:
@@ -92,7 +92,7 @@ Khi nhiệt độ cao ($$\beta = 0.1$$), tỷ số giữa trạng thái đồng 
 
 ## 2. Từ bài toán cổ điển đến nút thắt ở chiều 3 và chiều 4
 
-**Rudolf Peierls (1936)** chứng minh chuyển pha tồn tại cho mô hình Ising ở mọi chiều $$d \ge 2$$. Năm 1944, **Lars Onsager** giải chính xác năng lượng tự do của mô hình Ising 2D, chứng minh chuyển pha ở đó là **liên tục**. Nhưng sang **chiều ba**, mọi công thức đại số dạng đóng đều sụp đổ. Đến thập niên 1980, hai câu hỏi cốt lõi cho mô hình Ising 3D vẫn mở:
+**Rudolf Peierls (1936)** chứng minh chuyển pha tồn tại cho mô hình Ising ở mọi chiều $$d \ge 2$$. Năm 1944, **Lars Onsager** giải chính xác năng lượng tự do của mô hình Ising 2D, chứng minh chuyển pha ở đó là **liên tục**. Nhưng sang **chiều ba**, mọi công thức đại số dạng đóng đều sụp đổ. Đến thập niên 1980, hai câu hỏi chính cho mô hình Ising 3D vẫn mở:
 1. Tại đúng $$\beta_c$$, độ từ hóa tự phát $$M(\beta_c)$$ có thực sự bằng $$0$$ (**tính liên tục**), hay nhảy cóc?
 2. Với mọi $$\beta < \beta_c$$, tương quan có tắt theo hàm mũ (**tính sắc**)?
 

@@ -35,7 +35,7 @@ Sau bài này, bạn có thể:
 
 ## Kiến thức cần nhớ: Logic toán, Chứng minh hình thức và Tính tính toán được là gì?
 
-Nhiều sinh viên tốt nghiệp đại học từng nghe về Định lý Gödel qua các bài viết phổ thông nhưng vẫn thấy mơ hồ vì thiếu ba trụ cột của **Logic toán (Mathematical Logic)**:
+Nhiều sinh viên tốt nghiệp đại học từng nghe về Định lý Gödel qua các bài viết phổ thông nhưng vẫn thấy mơ hồ vì thiếu ba phần chính của **Logic toán (Mathematical Logic)**:
 
 ### 1. Cú pháp (Syntax) so với Ngữ nghĩa (Semantics)
 Logic toán tách bạch rạch ròi hai thế giới tưởng như hòa làm một:
@@ -49,7 +49,7 @@ Một hệ hình thức như **Số học Peano (PA)** hay **Lý thuyết tập 
 - **Tiên đề hóa hiệu quả (Effectively axiomatized):** Có thuật toán hữu hạn nhận diện một dòng có phải tiên đề hay không.
 
 ### 3. Tính tính toán được (Computability) và ranh giới giữa Chân lý với Chứng minh
-Định lý bất toàn thứ nhất của Gödel khẳng định một giới hạn cấu trúc vĩnh viễn: *chân lý số học ($$\models$$) rộng lớn hơn mọi hệ chứng minh cơ học ($$\vdash$$)*. Nói theo ngôn ngữ khoa học máy tính (Alan Turing, 1936): tập các định lý chứng minh được bởi $$T$$ là đệ quy đếm được (có máy tính liệt kê dần được), còn tập mọi chân lý số học thì không. Gödel không phá hủy toán học — ông đặt nền móng cho toàn bộ lý thuyết tính toán hiện đại và kiểm chứng phần mềm.
+Định lý bất toàn thứ nhất của Gödel khẳng định một giới hạn cấu trúc vĩnh viễn: *chân lý số học ($$\models$$) rộng lớn hơn mọi hệ chứng minh cơ học ($$\vdash$$)*. Nói theo ngôn ngữ khoa học máy tính (Alan Turing, 1936): tập các định lý chứng minh được bởi $$T$$ là đệ quy đếm được (có máy tính liệt kê dần được), còn tập mọi chân lý số học thì không. Gödel không phá hủy toán học — ông làm cơ sở cho toàn bộ lý thuyết tính toán hiện đại và kiểm chứng phần mềm.
 
 ---
 
@@ -236,7 +236,7 @@ Tóm tắt dùng khi thảo luận (đối chiếu với nguồn viết; **khôn
 
 **Đã được chứng minh** (Gödel, 1931). Hai định lý bất toàn là định lý của logic toán; các bài phổ biến hay nói quá rằng "toán học bị hỏng".
 
-### Phát biểu cốt lõi
+### Phát biểu chính
 
 Mọi lý thuyết nhất quán, có tiên đề hiệu quả và đủ mạnh để làm số học đều bất toàn: có những câu đúng (trong $$\mathbb{N}$$) mà lý thuyết không chứng minh được. Định lý thứ hai: một lý thuyết như vậy không thể chứng minh tính nhất quán của chính nó (với các hình thức hóa chuẩn).
 
@@ -261,7 +261,7 @@ Dùng video để **định hướng và làm quen với cách nghiên cứu**, 
 
 1. **Định hướng** — Numberphile — Gödel's Incompleteness Theorem (Marcus du Sautoy): [https://www.youtube.com/watch?v=O4ndIDcDSGc](https://www.youtube.com/watch?v=O4ndIDcDSGc).  
 2. **Định hướng** — TED-Ed — Paradox at the heart of mathematics (du Sautoy): [https://www.youtube.com/watch?v=I4pQbo5MQOs](https://www.youtube.com/watch?v=I4pQbo5MQOs).  
-3. **Cốt lõi** — Veritasium — Math's Fundamental Flaw (Gödel và mạch bất khả quyết định): [https://www.youtube.com/watch?v=HeQX2HjkcNo](https://www.youtube.com/watch?v=HeQX2HjkcNo).  
+3. **Ý chính** — Veritasium — Math's Fundamental Flaw (Gödel và mạch bất khả quyết định): [https://www.youtube.com/watch?v=HeQX2HjkcNo](https://www.youtube.com/watch?v=HeQX2HjkcNo).  
 4. **Nền tảng** — Computerphile — Gödel's Incompleteness (Altenkirch / Lean): [https://www.youtube.com/watch?v=IuX8QMgy4qE](https://www.youtube.com/watch?v=IuX8QMgy4qE).  
 5. **Trang giới thiệu** — Trang Numberphile: [https://www.numberphile.com/videos/godels-incompleteness-theorem](https://www.numberphile.com/videos/godels-incompleteness-theorem).  
 

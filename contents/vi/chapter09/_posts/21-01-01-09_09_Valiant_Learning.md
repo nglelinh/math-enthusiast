@@ -8,7 +8,7 @@ categories:
 - chapter09
 ---
 
-Khi một đứa trẻ nhìn thấy vài chục bức ảnh về con mèo rồi tự nhận ra một con mèo hoàn toàn mới ngoài công viên, ta gọi đó là "học". Nhưng trong suốt nửa đầu thế kỷ XX, trí tuệ nhân tạo thiếu một định nghĩa toán học rõ ràng cho câu hỏi: **thế nào là một khái niệm "học được" một cách hiệu quả bằng máy tính?** Năm 1984, **Leslie G. Valiant** đã đặt viên gạch nền móng bằng mô hình **PAC** (*Probably Approximately Correct* — đúng xấp xỉ với xác suất cao), biến việc "học từ dữ liệu" thành một bài toán độ phức tạp tính toán chặt chẽ.
+Khi một đứa trẻ nhìn thấy vài chục bức ảnh về con mèo rồi tự nhận ra một con mèo hoàn toàn mới ngoài công viên, ta gọi đó là "học". Nhưng trong suốt nửa đầu thế kỷ XX, trí tuệ nhân tạo thiếu một định nghĩa toán học rõ ràng cho câu hỏi: **thế nào là một khái niệm "học được" một cách hiệu quả bằng máy tính?** Năm 1984, **Leslie G. Valiant** đã đặt thành phần cơ bản móng bằng mô hình **PAC** (*Probably Approximately Correct* — đúng xấp xỉ với xác suất cao), biến việc "học từ dữ liệu" thành một bài toán độ phức tạp tính toán chặt chẽ.
 
 Năm **2010**, Valiant nhận **Giải A.M. Turing** cho những đóng góp đa dạng hiếm thấy:
 
@@ -17,7 +17,7 @@ Năm **2010**, Valiant nhận **Giải A.M. Turing** cho những đóng góp đa
 
 (Tạm dịch: "vì những đóng góp mang tính thay đổi cho lý thuyết tính toán, gồm lý thuyết học PAC, độ phức tạp của bài toán đếm và của tính toán đại số, và lý thuyết tính toán song song và phân tán.")
 
-Không chỉ đặt khung cho học máy, chính Valiant cũng khai sinh lớp **#P** (độ khó của bài toán *đếm* số nghiệm) và chứng minh hàm **permanent** — người anh em song sinh của định thức chỉ khác đúng dấu cộng/trừ — lại khó ở cấp độ #P-đầy đủ! Bài này đi qua ba trụ cột ấy và nối sang [lý thuyết học máy]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/) cùng [toán học của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/).
+Không chỉ đặt khung cho học máy, chính Valiant cũng khai sinh lớp **#P** (độ khó của bài toán *đếm* số nghiệm) và chứng minh hàm **permanent** — người anh em song sinh của định thức chỉ khác đúng dấu cộng/trừ — lại khó ở cấp độ #P-đầy đủ! Bài này đi qua ba phần chính ấy và nối sang [lý thuyết học máy]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/) cùng [toán học của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/).
 
 ---
 
@@ -177,7 +177,7 @@ Các thuật toán song song và lối tư duy kiểu đồng bộ theo khối (
 - **Thiên kiến quy nạp** (inductive bias) của SGD và của kiến trúc mạng (CNN, transformer) không nằm trong khái niệm "$$\mathcal{H}$$ là một tập hợp" thuần túy.  
 - Dữ liệu **không độc lập cùng phân phối**, phân phối bị dịch chuyển, quan hệ nhân quả: cần đến Pearl, học trực tuyến, thống kê vững.
 
-PAC là **nền móng**, không phải lý thuyết giải thích mọi thứ. Giải Turing 2010 ghi nhận đúng việc đặt nền móng đó; sau này nhiều lý thuyết khác (boosting, lề, độ phức tạp Rademacher, PAC-Bayes, lý thuyết học sâu) được xây tiếp trên nền móng này.
+PAC là **cơ sở**, không phải lý thuyết giải thích mọi thứ. Giải Turing 2010 ghi nhận đúng việc xây dựng cơ sở đó; sau này nhiều lý thuyết khác (boosting, lề, độ phức tạp Rademacher, PAC-Bayes, lý thuyết học sâu) được xây tiếp trên cơ sở này.
 
 ### Boosting, một di sản
 
@@ -187,7 +187,7 @@ Thuật toán AdaBoost và lý thuyết học yếu gắn với câu hỏi "từ
 
 ## 6. Mô hình neuroidal và "học trong não" (phác thảo)
 
-Valiant còn viết về mô hình tính toán lấy cảm hứng sinh học (mạng neuroidal): các ràng buộc cục bộ, số lượng nơ-ron, thời gian học so với khả năng nhận thức. Đây không phải deep learning chạy trên GPU của thập niên 2020, mà là **câu hỏi về độ phức tạp của nhận thức**: cần bao nhiêu tài nguyên để học các quan hệ, gắn biến, suy luận đơn giản. Nên đọc phần này như một cầu nối giữa triết học và toán học, không phải hướng dẫn dùng PyTorch. Nó gặp bài [Toán học của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/) ở tầng "mô hình tính toán của trí thông minh", khác với tầng "giảm hàm mất mát trên ImageNet".
+Valiant còn viết về mô hình tính toán lấy cảm hứng sinh học (mạng neuroidal): các ràng buộc cục bộ, số lượng nơ-ron, thời gian học so với khả năng nhận thức. Đây không phải deep learning chạy trên GPU của thập niên 2020, mà là **câu hỏi về độ phức tạp của nhận thức**: cần bao nhiêu tài nguyên để học các quan hệ, gắn biến, suy luận đơn giản. Nên đọc phần này như một liên kết giữa triết học và toán học, không phải hướng dẫn dùng PyTorch. Nó gặp bài [Toán học của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/) ở tầng "mô hình tính toán của trí thông minh", khác với tầng "giảm hàm mất mát trên ImageNet".
 
 ---
 

@@ -142,7 +142,7 @@ Video dài khoảng 52 giây (có thuyết minh tiếng Việt): sự bùng nổ
 
 ## 4. Vị trí trong Chương 2 và điều nghịch lý
 
-So với [Ngô Bảo Châu]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/) (dùng hình học Hitchin cho phép so sánh nội soi) và [Mirzakhani]({{ site.baseurl }}/contents/vi/chapter02/02_05_Mirzakhani_Moduli/) (động lực trên không gian mô-đun của các mặt), Venkatesh nghiên cứu động lực và tô pô trên **thương số học của nhóm Lie** để phục vụ lý thuyết số giải tích. Ba cây cầu, ba kiểu hình học, một bài học chung: **chọn đúng không gian trước khi lao vào ước lượng**.
+So với [Ngô Bảo Châu]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/) (dùng hình học Hitchin cho phép so sánh nội soi) và [Mirzakhani]({{ site.baseurl }}/contents/vi/chapter02/02_05_Mirzakhani_Moduli/) (động lực trên không gian mô-đun của các mặt), Venkatesh nghiên cứu động lực và tô pô trên **thương số học của nhóm Lie** để phục vụ lý thuyết số giải tích. Ba cây cầu, ba kiểu hình học, một bài học chung: **chọn không gian trước khi lao vào ước lượng**.
 
 **Nghịch lý đáng nhớ:** Hàm $$L$$ sống trên mặt phẳng phức; điểm nguyên nằm rời rạc trong $$\mathbb{Z}^n$$; vậy mà lời giải lại diễn ra trên không gian cong liên tục $$\mathrm{SL}_n(\mathbb{R})/\mathrm{SL}_n(\mathbb{Z})$$. Nghịch lý biến mất khi ta nhận ra không gian thương số học chính là "không gian mô-đun của các lưới" chứa trọn vẹn đối xứng số học.
 
@@ -153,7 +153,7 @@ So với [Ngô Bảo Châu]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langl
 | Khẳng định | Đúng/sai | Sửa lại |
 |------------|----------|---------|
 | "Chỉ là về số nguyên tố." | **Sai** | Hàm $$L$$, dạng tự đẳng cấu, phân bố đều và tô pô đa tạp số học đều là trung tâm. |
-| "Hệ động lực thay thế giải tích." | **Sai** | Điểm mấu chốt là kết hợp, không phải thay thế. |
+| "Hệ động lực thay thế giải tích." | **Sai** | Điểm chính là kết hợp, không phải thay thế. |
 | "Ước lượng dưới lồi chỉ đẹp hơn một chút." | **Sai** | Nó là ngưỡng cửa quyết định nhiều định lý phân bố đều và biểu diễn số có chứng minh được hay không. |
 | "Động lực học thuần nhất là hệ động lực trên mặt." | **Sai** | Ở đây là quỹ đạo của nhóm Lie trên các không gian thương số học $$G/\Gamma$$. |
 | "Mọi định lý đều do một mình ông làm." | **Sai** | Nhiều kết quả mốc là công trình hợp tác (Michel–Venkatesh, Bergeron–Venkatesh, Einsiedler–Lindenstrauss–Michel–Venkatesh…). |

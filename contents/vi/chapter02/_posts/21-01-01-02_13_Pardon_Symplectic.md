@@ -10,9 +10,9 @@ categories:
 
 Nếu hình học Euclid cho ta thước đo *độ dài* và *góc*, thì **hình học symplectic** — ngôn ngữ hình học của cơ học cổ điển Hamilton — lại chỉ quan tâm đến *diện tích có hướng* trong không gian pha. Trong thế giới kỳ lạ ấy, mọi đa tạp symplectic cùng số chiều nhìn cục bộ đều giống hệt nhau (định lý Darboux), nên không hề có khái niệm "độ cong cục bộ" để phân biệt chúng. Muốn khám phá hình dạng toàn cục của một không gian symplectic, các nhà toán học thả vào đó những "đầu dò" gọi là **đường cong chỉnh hình** rồi đếm xem có bao nhiêu đường cong thỏa điều kiện cho trước.
 
-Nghe thì tưởng gọn gàng, nhưng suốt nhiều thập kỷ, cả một tòa lâu đài lý thuyết (bất biến Gromov–Witten, đồng điều Floer, **phạm trù Fukaya** của đối xứng gương) đứng trước một vết nứt nền móng nguy hiểm: tập hợp mọi đường cong chỉnh hình (không gian moduli) hiếm khi trơn tru và đúng số chiều như kỳ vọng! Nếu không có một cách "đếm" chặt chẽ khi không gian moduli bị méo mó hay có điểm kỳ dị, rất nhiều định lý quan trọng chỉ dừng lại ở mức phác thảo.
+Nghe thì tưởng gọn gàng, nhưng suốt nhiều thập kỷ, cả một tòa lâu đài lý thuyết (bất biến Gromov–Witten, đồng điều Floer, **phạm trù Fukaya** của đối xứng gương) đứng trước một vết nứt cơ sở nguy hiểm: tập hợp mọi đường cong chỉnh hình (không gian moduli) hiếm khi trơn tru và đúng số chiều như kỳ vọng! Nếu không có một cách "đếm" chặt chẽ khi không gian moduli bị méo mó hay có điểm kỳ dị, rất nhiều định lý quan trọng chỉ dừng lại ở mức phác thảo.
 
-**John Pardon** (Stony Brook / Simons Center) nhận **Huy chương Fields 2026** chính vì đã gia cố và xây lại tầng nền móng ấy: phát triển các cách tiếp cận mới cho **chu trình cơ bản ảo** (*virtual fundamental cycle*), xây dựng chặt chẽ **phạm trù Fukaya** cho những lớp đa tạp rộng lớn, và đồng thời đóng góp những kết quả nổi bật cho tôpô chiều thấp như tác động nhóm trên đa tạp 3 chiều (giả thuyết Hilbert–Smith) và lý thuyết nút.
+**John Pardon** (Stony Brook / Simons Center) nhận **Huy chương Fields 2026** chính vì đã gia cố và xây lại tầng cơ sở ấy: phát triển các cách tiếp cận mới cho **chu trình cơ bản ảo** (*virtual fundamental cycle*), xây dựng chặt chẽ **phạm trù Fukaya** cho những lớp đa tạp rộng lớn, và đồng thời đóng góp những kết quả nổi bật cho tôpô chiều thấp như tác động nhóm trên đa tạp 3 chiều (giả thuyết Hilbert–Smith) và lý thuyết nút.
 
 **Trích dẫn ngắn của IMU:**  
 For his achievements in symplectic geometry including new approaches to virtual fundamental cycles, Fukaya categories of certain manifolds and counting holomorphic curves, and for his contributions to other areas of geometry and topology, including group actions on 3-manifolds and knot theory.
@@ -78,7 +78,7 @@ Khi không gian moduli các đường cong chỉnh hình bị "trùng khít" ho�
 
 ## 1. Giải thích: Chu trình cơ bản ảo và Phạm trù Fukaya hoạt động như thế nào?
 
-Tại sao đóng góp "xây nền móng" của John Pardon lại được IMU trao Huy chương Fields 2026? Hãy theo dõi mạch 4 bước dưới đây:
+Tại sao đóng góp "xây cơ sở" của John Pardon lại được IMU trao Huy chương Fields 2026? Hãy theo dõi mạch 4 bước dưới đây:
 
 #### Bước 1: Không gian moduli $$\mathcal{M}$$ và rào cản phủ bội
 Muốn định nghĩa bất biến Gromov–Witten hay đồng điều Floer, ta gom tất cả đường cong chỉnh hình thỏa điều kiện biên thành **không gian moduli** $$\mathcal{M}$$. Lý tưởng là $$\mathcal{M}$$ phải là đa tạp trơn có số chiều đúng bằng chỉ số Fredholm để ta tích phân hay đếm điểm trên đó. Nhưng trên đa tạp symplectic tổng quát, các đường cong phủ bội mang nhiều phép tự đẳng cấu khiến ta **không thể nhiễu cấu trúc gần phức $$J$$** để làm $$\mathcal{M}$$ trở nên trơn — $$\mathcal{M}$$ bị biến thành một không gian kỳ dị (kiểu orbifold) với số chiều sai lệch!
@@ -90,7 +90,7 @@ Muốn định nghĩa bất biến Gromov–Witten hay đồng điều Floer, ta
 Một **đa tạp con Lagrange** $$L \subset (M, \omega)$$ có số chiều bằng một nửa $$\dim M$$ (tức $$n$$ trong không gian $$2n$$ chiều) và thỏa $$\omega\vert_L = 0$$ (ví dụ không gian vị trí $$(q_1, \dots, q_n)$$ trong không gian pha). **Phạm trù Fukaya** gom các đa tạp con Lagrange làm đối tượng, lấy giao điểm giữa chúng làm cấu xạ, và định nghĩa phép hợp thành bằng cách **đếm các đĩa chỉnh hình** căng giữa 3 (hay $$k$$) đa tạp con Lagrange (tạo thành cấu trúc phạm trù $$A_\infty$$). Giả thuyết **đối xứng gương đồng điều** của Kontsevich dự đoán phạm trù Fukaya này tương đương với phạm trù các bó nhất quán bên hình học đại số phức! Nhờ bộ máy chu trình ảo và kỹ thuật cắt dán *Liouville sectors* (cùng Sheel Ganatra và Vivek Shende), Pardon đã biến phạm trù Fukaya từ một ý tưởng đầy hứa hẹn thành công cụ tính toán được một cách chặt chẽ.
 
 #### Bước 4: Vượt ra ngoài Symplectic — Tôpô chiều thấp và Giả thuyết Hilbert–Smith
-Không chỉ làm nền móng cho hình học symplectic, Pardon còn giải quyết **giả thuyết Hilbert–Smith trong 3 chiều** (chứng minh nhóm số nguyên $$p$$-adic $$\mathbb{Z}_p$$ không thể tác động trung thành lên đa tạp 3 chiều) và đóng góp sâu sắc vào lý thuyết nút — cho thấy tầm vóc toàn diện về cả hình học lẫn tôpô.
+Không chỉ làm cơ sở cho hình học symplectic, Pardon còn giải quyết **giả thuyết Hilbert–Smith trong 3 chiều** (chứng minh nhóm số nguyên $$p$$-adic $$\mathbb{Z}_p$$ không thể tác động trung thành lên đa tạp 3 chiều) và đóng góp sâu sắc vào lý thuyết nút — cho thấy tầm vóc toàn diện về cả hình học lẫn tôpô.
 
 Tóm tắt mạch đóng góp:
 
@@ -171,7 +171,7 @@ Khi đó:
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/pardon-fukaya-logderived_vi.mp4"></video>
 </div>
 
-Video dài khoảng 36 giây (có thuyết minh tiếng Việt): đa tạp con Lagrangian, đĩa giả chỉnh hình đa giác, đa tạp có góc và cầu nối đối xứng gương đồng điều.
+Video dài khoảng 36 giây (có thuyết minh tiếng Việt): đa tạp con Lagrangian, đĩa giả chỉnh hình đa giác, đa tạp có góc và liên kết đối xứng gương đồng điều.
 
 ## Nhầm lẫn thường gặp
 

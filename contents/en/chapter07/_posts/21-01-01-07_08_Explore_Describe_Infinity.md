@@ -36,7 +36,7 @@ After this studio you should be able to:
 
 ## Key ideas: What Are Set Theory and the Foundations of Mathematics?
 
-Every branch of university mathematics—analysis, linear algebra, probability—rests on a single basement floor: **Set Theory** and **Mathematical Logic**. This field is built on three major pillars:
+Every branch of university mathematics—analysis, linear algebra, probability—rests on a single basement floor: **Set Theory** and **Mathematical Logic**. This field is built on three major main parts:
 
 ### 1. Measuring Infinity via Bijections: Cardinals vs. Ordinals
 

@@ -44,15 +44,15 @@ Sau bài học, bạn có thể:
 
 ## Kiến thức cần nhớ: Hình học đại số, Hình học số học và Hàm $$L$$ là gì?
 
-Với người tốt nghiệp đại học đã quen đại số tuyến tính và giải tích, cụm từ *hình học đại số* hay *hình học số học* nghe có vẻ trừu tượng, nhưng thực ra chúng đứng trên ba trụ cột rất dễ nắm:
+Với người tốt nghiệp đại học đã quen đại số tuyến tính và giải tích, cụm từ *hình học đại số* hay *hình học số học* nghe có vẻ trừu tượng, nhưng thực ra chúng đứng trên ba phần chính rất dễ nắm:
 
 ### 1. Hình học đại số (Algebraic Geometry) là gì?
-Ở đại học, đại số tuyến tính nghiên cứu nghiệm của hệ phương trình *bậc nhất* (đường thẳng, mặt phẳng, không gian con). **Hình học đại số** bước lên bậc cao hơn: nghiên cứu các hình hình học sinh bởi **phương trình đa thức** bậc hai, bậc ba, bậc cao hơn nữa (như đường tròn $$x^2+y^2=1$$, đường cong bậc ba $$y^2 = x^3 + Ax + B$$, hay các mặt cong nhiều chiều). Ý tưởng cốt lõi là hai chiều qua lại: biến bài toán đại số thành hình ảnh hình học có độ cong, giao điểm, đối xứng; rồi dùng đại số tính chính xác những đặc trưng đó. Ngoài toán thuần túy, ngành này là nền tảng của động học cánh tay robot, thị giác máy tính (tái dựng 3D), mã sửa lỗi vệ tinh và mật mã.
+Ở đại học, đại số tuyến tính nghiên cứu nghiệm của hệ phương trình *bậc nhất* (đường thẳng, mặt phẳng, không gian con). **Hình học đại số** bước lên bậc cao hơn: nghiên cứu các hình hình học sinh bởi **phương trình đa thức** bậc hai, bậc ba, bậc cao hơn nữa (như đường tròn $$x^2+y^2=1$$, đường cong bậc ba $$y^2 = x^3 + Ax + B$$, hay các mặt cong nhiều chiều). Ý chính là hai chiều qua lại: biến bài toán đại số thành hình ảnh hình học có độ cong, giao điểm, đối xứng; rồi dùng đại số tính chính xác những đặc trưng đó. Ngoài toán thuần túy, ngành này là nền tảng của động học cánh tay robot, thị giác máy tính (tái dựng 3D), mã sửa lỗi vệ tinh và mật mã.
 
 ### 2. Hình học số học (Arithmetic Geometry) & Phương trình Diophantine
 Trong hình học thông thường, ta tìm nghiệm thực $$(x,y) \in \mathbb{R}^2$$ (tạo thành đường cong liên tục). **Hình học số học** đặt một câu hỏi tinh tế và khó hơn gấp bội: *trên đường cong liên tục ấy, có những điểm nào mà tọa độ $$x, y$$ đều là số hữu tỷ (hoặc số nguyên)?* Với bậc 2 (đường tròn $$x^2+y^2=1$$), ta đã hiểu trọn vẹn từ thời cổ đại qua bộ ba Pythagoras. Bước sang bậc 3 — tức **đường cong elliptic** — ta chạm ngay vào biên giới tri thức nhân loại: câu hỏi đếm nghiệm hữu tỷ trên đường bậc 3 dẫn trực tiếp tới Định lý lớn Fermat và giả thuyết BSD!
 
-### 3. Hàm $$L$$ và Dạng modular (Cầu nối Giải tích – Số học)
+### 3. Hàm $$L$$ và Dạng modular (Liên kết Giải tích – Số học)
 Khi bài toán đếm nghiệm hữu tỷ trên $$\mathbb{Q}$$ quá khó, các nhà toán học gom số nghiệm **modulo từng số nguyên tố $$p$$** lại thành một hàm biến phức duy nhất gọi là **hàm $$L$$** (họ hàng gần của hàm zeta Riemann). Nhờ **Định lý Modular**, hàm $$L$$ này khớp với một **dạng modular** (sóng có đối xứng cao), cho phép mở rộng lên toàn mặt phẳng phức để ta "soi" giá trị và đạo hàm của nó tại tâm $$s = 1$$.
 
 ---
@@ -282,7 +282,7 @@ Bhargava (Giải Abel) và Mazur (Clay/CMSA 2026) đều nhấn mạnh cách ph�
 
 1. **Định hướng** — Bhargava (Giải Abel), *What is the BSD Conjecture?*: [YouTube](https://www.youtube.com/watch?v=_-feKGb6-gc).  
 2. **Nền tảng** — Borcherds, *BSD: Introduction*: [YouTube](https://www.youtube.com/watch?v=3vGiWK_ZyKs).  
-3. **Góc nhìn nghiên cứu** — Mazur, *About BSD* (CMSA/Clay 2026): [YouTube](https://www.youtube.com/watch?v=14-9iCoclFE).  
+3. **Cách nhìn nghiên cứu** — Mazur, *About BSD* (CMSA/Clay 2026): [YouTube](https://www.youtube.com/watch?v=14-9iCoclFE).  
 4. **Trang của Viện Clay** — [BSD Millennium](https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/).  
 5. **Thực hành với dữ liệu** — [LMFDB](https://www.lmfdb.org/).
 

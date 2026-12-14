@@ -39,7 +39,7 @@ Sau bài thực hành, bạn cần:
 
 ## Kiến thức cần nhớ: Lý thuyết độ đo hình học và Giải tích điều hòa là gì, nghiên cứu những gì?
 
-Nếu bạn vừa tốt nghiệp đại học ngành kỹ thuật hay khoa học tự nhiên, bạn đã quen đo độ dài, diện tích và thể tích bằng tích phân Riemann hoặc Lebesgue. Nhưng khi gặp những tập hợp mỏng tang như bụi Cantor hay tập Besicovitch, độ đo thông thường đều trả về con số $$0$$ bất lực. Đó là lúc ba trụ cột toán học đứng sau bài toán Kakeya bước lên sân khấu:
+Nếu bạn vừa tốt nghiệp đại học ngành kỹ thuật hay khoa học tự nhiên, bạn đã quen đo độ dài, diện tích và thể tích bằng tích phân Riemann hoặc Lebesgue. Nhưng khi gặp những tập hợp mỏng tang như bụi Cantor hay tập Besicovitch, độ đo thông thường đều trả về con số $$0$$ bất lực. Đó là lúc ba phần chính toán học đứng sau bài toán Kakeya bước lên sân khấu:
 
 ### 1. Lý thuyết độ đo hình học (Geometric Measure Theory — GMT) là gì?
 
@@ -54,7 +54,7 @@ $$
 $$
 Tập Kakeya còn cực đoan hơn: diện tích bằng 0, nhưng số chiều Hausdorff vẫn đạt trọn vẹn $$n$$!
 
-### 2. Giải tích điều hòa (Harmonic Analysis) và cầu nối "ống $$\delta$$"
+### 2. Giải tích điều hòa (Harmonic Analysis) và liên kết "ống $$\delta$$"
 
 Giải tích điều hòa phân tích sóng và hàm số nhiều biến thành chồng chập các sóng phẳng $$e^{2\pi i x \cdot \xi}$$ (biến đổi Fourier). Vì sao bài toán xoay cây kim lại là bài toán quan trọng của giải tích điều hòa? Theo nguyên lý bất định, một gói sóng có tần số tập trung trong một đĩa nhỏ trên mặt cầu tần số sẽ tập trung năng lượng trong không gian dọc theo một **ống mỏng dài 1, bán kính $$\delta$$** (gọi là **$$\delta$$-tube**), định hướng theo phương truyền sóng. Khi nhiều gói sóng từ mọi hướng giao thoa với nhau (như trong bài toán hạn chế Fourier hay phương trình sóng), câu hỏi *"năng lượng sóng có thể cộng hưởng bất thường tại một điểm không?"* dịch thẳng sang câu hỏi hình học: *nếu xếp hàng loạt ống $$\delta$$ theo mọi hướng phân biệt, chúng có thể chồng lấn lên nhau chặt đến mức nào?*
 

@@ -8,7 +8,7 @@ categories:
 - chapter09
 ---
 
-When a toddler sees a few dozen photos of cats and immediately recognizes a brand-new cat in the park, we call that "learning." Yet for decades, artificial intelligence lacked a crisp mathematical answer to a basic question: **what does it mean for a concept to be *efficiently learnable* by a computer?** In 1984, **Leslie G. Valiant** laid the cornerstone with the **PAC** (*Probably Approximately Correct*) model, turning "learning from finite examples" into a rigorous branch of computational complexity.
+When a toddler sees a few dozen photos of cats and immediately recognizes a brand-new cat in the park, we call that "learning." Yet for decades, artificial intelligence lacked a crisp mathematical answer to a basic question: **what does it mean for a concept to be *efficiently learnable* by a computer?** In 1984, **Leslie G. Valiant** laid the basis with the **PAC** (*Probably Approximately Correct*) model, turning "learning from finite examples" into a rigorous branch of computational complexity.
 
 Valiant received the **A.M. Turing Award in 2010** for transformative contributions across an astonishing range: **PAC learning**, **counting complexity** (the class **#P**), algebraic computation, and **holographic algorithms**. The award is a reminder that machine learning did not start as a pile of benchmarks; it began as a *mathematical question*: when is learning from examples both statistically and computationally tractable?
 
@@ -175,7 +175,7 @@ Valiant’s later popular writing on “ecorhythms” and biologically flavored 
 | “Finite VC dimension guarantees practical deep learning bounds.” | It yields distribution-free schema; applied to huge nets, bounds may be vacuous. |
 | “#P is another name for NP.” | #P counts solutions; NP is about existence/decision (and related search). |
 | “If a class is PAC-learnable, learning is easy in practice.” | Efficiency, noise models, model misspecification, and optimization still matter. |
-| “Valiant only did learning.” | Counting complexity and other TCS contributions are co-equal pillars of the Turing case. |
+| “Valiant only did learning.” | Counting complexity and other TCS contributions are co-equal main parts of the Turing case. |
 
 ---
 

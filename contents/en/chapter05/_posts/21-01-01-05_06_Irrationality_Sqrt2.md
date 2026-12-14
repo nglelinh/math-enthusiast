@@ -33,7 +33,7 @@ After this lecture you should be able to:
 
 ## Key ideas: Number Systems, $$p$$-adic Valuation, and Infinite Descent
 
-To see why such a brief proof sits beside Euclid and Gödel, place it on three pillars of **Number Theory** and **Algebra**:
+To see why such a brief proof sits beside Euclid and Gödel, place it on three main parts of **Number Theory** and **Algebra**:
 
 ### 1. The Tower of Number Systems ($$\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R} \subset \mathbb{C}$$)
 Whenever a natural operation hits a wall, mathematics expands the universe of numbers: counting $$\mathbb{N}$$ cannot always subtract (inventing $$\mathbb{Z}$$); integers cannot always divide (inventing $$\mathbb{Q}$$); rationals leave "gaps" like the diagonal $$\sqrt{2}$$ (inventing $$\mathbb{R}$$); and $$x^2 + 1 = 0$$ invents $$\mathbb{C}$$. Inside the irrationals, $$\sqrt{2}$$ is an **algebraic number** (root of $$x^2 - 2 = 0$$), unlike **transcendental numbers** such as $$\pi$$ and $$e$$ (roots of no integer polynomial at all).

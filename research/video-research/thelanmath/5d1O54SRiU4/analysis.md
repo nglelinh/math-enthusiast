@@ -17,7 +17,7 @@ Cùng Yosu Giang, cô chứng minh giả thuyết Kakia trong cô chứng minh g
 
 ### Status / open questions
 
-Cùng Yahơ Hani và Xiaoma, dân chứng minh chặt chẽ cây cầu Xiaoma, dân chứng minh chặt chẽ cây cầu nối từ những hạt Newton lên tới phương nối từ những hạt Newton lên tới phương trình buôn gian. Cái khó nằm ở chỗ giữ cho chứng minh đúng đủ lâu chứ không chỉ cho chứng minh đúng đủ lâu chứ không chỉ đúng trong một khoảnh khắc chớp ngán.
+Cùng Yahơ Hani và Xiaoma, dân chứng minh chặt chẽ cây cầu Xiaoma, dân chứng minh chặt chẽ bước chuyển từ những hạt Newton lên tới phương nối từ những hạt Newton lên tới phương trình buôn gian. Cái khó nằm ở chỗ giữ cho chứng minh đúng đủ lâu chứ không chỉ cho chứng minh đúng đủ lâu chứ không chỉ đúng trong một khoảnh khắc chớp ngán.
 
 ## LO6
 Popular video — verify against papers/textbooks before using as theorem.

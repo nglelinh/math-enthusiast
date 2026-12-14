@@ -42,7 +42,7 @@ After this studio you should be able to:
 
 ## Key ideas: What Are High-Dimensional Geometry and Geometric Probability?
 
-Why should a university graduate in engineering, data science, or applied math care about 4, 100, or 10,000 dimensions when we live in 3D? Three modern pillars explain why:
+Why should a university graduate in engineering, data science, or applied math care about 4, 100, or 10,000 dimensions when we live in 3D? Three modern main parts explain why:
 
 ### 1. High-Dimensional Geometry
 

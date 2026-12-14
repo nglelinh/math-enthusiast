@@ -25,7 +25,7 @@ Với một người tốt nghiệp đại học quen với tối ưu hóa cổ 
 - **Mô hình sinh trên không gian hình học và không gian hàm:** Ở sinh học cấu trúc, mô hình khuếch tán (diffusion) học cách khử nhiễu ngược dần từ đám mây ngẫu nhiên về tọa độ 3D của hàng nghìn nguyên tử — bản chất là một phương trình vi phân ngẫu nhiên đảo ngược thời gian. Ở mô phỏng vật lý, **toán tử nơ-ron** nâng cấp mạng nơ-ron từ hàm $$\mathbb{R}^d \to \mathbb{R}^k$$ lên ánh xạ giữa hai không gian hàm (ví dụ từ trường điều kiện ban đầu sang trường vận tốc ở thời điểm $$t$$), biến bài toán giải phương trình đạo hàm riêng thành bài toán học toán tử.
 - **Độ phức tạp tính toán trong mật mã hậu lượng tử:** Khi máy tính lượng tử tiềm năng đe dọa phá vỡ bài toán phân tích thừa số nguyên tố (RSA) nhờ thuật toán Shor, cộng đồng mật mã chuyển sang những bài toán hình học rời rạc trên **mạng lưới nhiều chiều** (lattice) — chẳng hạn tìm vector ngắn nhất hoặc giải hệ tuyến tính có nhiễu (Learning With Errors) — vốn hiện chưa có thuật toán lượng tử nào giải nhanh.
 
-Hiểu ba trụ cột này, bạn sẽ lập tức phân biệt được: đâu là công cụ kỹ thuật cực mạnh có thể hỏng ngoài miền huấn luyện, và đâu là phát biểu toán học mang tính bảo chứng.
+Hiểu ba phần chính này, bạn sẽ lập tức phân biệt được: đâu là công cụ kỹ thuật cực mạnh có thể hỏng ngoài miền huấn luyện, và đâu là phát biểu toán học mang tính bảo chứng.
 
 ---
 
@@ -104,7 +104,7 @@ Một trong các cải tiến nổi bật được báo cáo là độ chính x�
 
 Kovachki và cộng sự (2023) xây dựng khung lý thuyết **toán tử nơ-ron** (neural operator) trên không gian hàm và thử nghiệm với các bài toán dạng Navier–Stokes, như đã nhắc ở chương 1 và chương 3. Để thấy sự khác biệt với mạng nơ-ron thông thường: nếu bạn giải phương trình truyền nhiệt hoặc dòng chảy chất lỏng bằng phương pháp phần tử hữu hạn truyền thống, mỗi khi đổi điều kiện đầu hay đổi độ phân giải lưới tính, bạn phải giải lại từ đầu. Toán tử nơ-ron — chẳng hạn Fourier Neural Operator (FNO), biến đổi dữ liệu sang miền tần số để nhân với bộ lọc học được rồi biến đổi ngược lại — học trực tiếp quy tắc biến *hàm đầu vào* thành *hàm nghiệm*, nên có thể chạy nhanh hơn hàng trăm lần và áp dụng trên lưới có độ phân giải khác nhau.
 
-Trong chương này, điều đáng chú ý là góc nhìn kiến trúc: nó dùng cùng tư duy hình học nhiều chiều và lý thuyết toán tử như bài chính về AI, nhưng áp dụng cho mô phỏng các hệ liên tục thay vì cho chuỗi token rời rạc.
+Trong chương này, điều đáng chú ý là cách nhìn kiến trúc: nó dùng cùng tư duy hình học nhiều chiều và lý thuyết toán tử như bài chính về AI, nhưng áp dụng cho mô phỏng các hệ liên tục thay vì cho chuỗi token rời rạc.
 
 ### 4. Tiêu chuẩn mật mã hậu lượng tử: lý thuyết bắt đầu thành thực tế
 

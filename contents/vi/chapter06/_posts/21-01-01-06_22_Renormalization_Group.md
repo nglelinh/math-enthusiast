@@ -14,7 +14,7 @@ Câu trả lời nằm ở một trong những ý tưởng sâu sắc nhất c�
 
 ---
 
-## Kiến thức cần nhớ: Lý thuyết Nhóm tái chuẩn hóa (RG) đứng trên ba trụ cột nào?
+## Kiến thức cần nhớ: Lý thuyết Nhóm tái chuẩn hóa (RG) đứng trên ba phần chính nào?
 
 Nếu bạn đã học giải tích hệ động lực và xác suất ở đại học, bạn thực ra đã gặp tinh thần của RG từ trước:
 
@@ -56,7 +56,7 @@ RG đặt câu hỏi một cách chính xác: **nếu thay đổi độ phân gi
 
 Để tránh các tích phân phân kỳ ở khoảng cách bằng $$0$$ (xung lượng vô hạn), ta chính quy hóa lý thuyết bằng một **mức cắt $$\Lambda$$** (chẳng hạn đặt trường lên mạng lưới có bước $$a \sim 1/\Lambda$$, hoặc chỉ giữ các sóng có xung lượng nhỏ hơn $$\Lambda$$). Hằng số "trần" (bare) $$g_0(\Lambda)$$ xuất hiện trong Lagrangian ở thang cắt sẽ phụ thuộc vào $$\Lambda$$. Các đại lượng vật lý đo được ở thang thí nghiệm $$\mu \ll \Lambda$$ cần có giới hạn hữu hạn khi $$\Lambda \to \infty$$, sau khi ta điều chỉnh $$g_0(\Lambda)$$ thích hợp. Đó là ý tưởng cổ điển về **tính tái chuẩn hóa được** (bao gồm điện động lực học lượng tử QED và Yang–Mills 4 chiều, theo nghĩa nhiễu loạn).
 
-**Liên hệ với phân bố và giới hạn liên tục.** Dưới góc nhìn giải tích, bỏ mức cắt ($$\Lambda \to \infty$$) là lấy giới hạn trong một không gian hàm suy rộng; vấn đề "nhân hai phân bố tại cùng một điểm không xác định" xuất hiện trở lại chính dưới dạng các vòng phân kỳ tử ngoại cần phản số hạng (counterterm) để điều chỉnh.
+**Liên hệ với phân bố và giới hạn liên tục.** Dưới cách nhìn giải tích, bỏ mức cắt ($$\Lambda \to \infty$$) là lấy giới hạn trong một không gian hàm suy rộng; vấn đề "nhân hai phân bố tại cùng một điểm không xác định" xuất hiện trở lại chính dưới dạng các vòng phân kỳ tử ngoại cần phản số hạng (counterterm) để điều chỉnh.
 
 ---
 
@@ -125,7 +125,7 @@ Hãy so sánh hai lực cơ bản nổi tiếng nhất để thấy sức mạnh
 
 ---
 
-## 5. Cầu nối với cơ học thống kê và xác suất
+## 5. Liên kết với cơ học thống kê và xác suất
 
 Mô hình Ising, lý thuyết thấm (percolation), và mô hình trường vô hướng $$\phi^4$$ là những phòng thí nghiệm nơi các ý tưởng RG đã được chứng minh thành định lý chặt chẽ ở nhiều số chiều (bằng phương pháp nhóm tái chuẩn hóa kiến thiết của Glimm–Jaffe, Gawędzki–Kupiainen, Brydges, Bauerschmidt...). Tại điểm tới hạn (đặc biệt trong 2 chiều), tính bất biến thang đo được nâng cấp thành đối xứng bảo giác toàn cục, mở ra **lý thuyết trường bảo giác (CFT)**. Ở nhánh xác suất hiện đại, giới hạn tỷ lệ của các giao diện ngẫu nhiên trên mạng lưới 2 chiều hội tụ về **quá trình tiến hóa Schramm–Loewner (SLE)** — một thắng lợi toán học trực tiếp mang tinh thần tái chuẩn hóa.
 

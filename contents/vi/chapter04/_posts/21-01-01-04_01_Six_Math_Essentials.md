@@ -10,9 +10,9 @@ categories:
 
 Nếu bước vào một thư viện toán học hiện đại, bạn rất dễ có cảm giác choáng ngợp: số nguyên tố nằm ở kệ này, độ cong không gian ở kệ kia, xác suất xúc xắc ở lối bên cạnh, còn phương trình dòng chảy chất lỏng thì nằm sâu trong một căn phòng khóa kín. Nhìn từ bên ngoài, toán học giống một nhà kho khổng lồ chứa đầy kỹ thuật rời rạc chẳng mấy liên quan đến nhau.
 
-Trong [cuộc trò chuyện với Big Think](https://www.youtube.com/watch?v=OOMx2BHHWtE) giới thiệu cuốn sách sắp ra mắt *Six Math Essentials*, Terence Tao mở ra một góc nhìn khác hẳn. Thay vì chia toán học thành hàng trăm chuyên ngành nhỏ, ông gom phần lớn tư duy toán học quanh **sáu trụ cột quen thuộc**: số, đại số, hình học, xác suất, giải tích và động lực học. Điều thú vị là mỗi trụ cột đều khởi nguồn từ một câu hỏi rất đời thường — đếm bao nhiêu, xoay chuyển ra sao, đo đạc thế nào, đối phó với bất định ra sao — rồi qua hàng nghìn năm được mài giũa thành một ngôn ngữ sắc bén để suy nghĩ rõ ràng.
+Trong [cuộc trò chuyện với Big Think](https://www.youtube.com/watch?v=OOMx2BHHWtE) giới thiệu cuốn sách sắp ra mắt *Six Math Essentials*, Terence Tao mở ra một cách nhìn khác hẳn. Thay vì chia toán học thành hàng trăm chuyên ngành nhỏ, ông gom phần lớn tư duy toán học quanh **sáu phần chính quen thuộc**: số, đại số, hình học, xác suất, giải tích và động lực học. Điều thú vị là mỗi phần chính đều khởi nguồn từ một câu hỏi rất đời thường — đếm bao nhiêu, xoay chuyển ra sao, đo đạc thế nào, đối phó với bất định ra sao — rồi qua hàng nghìn năm được mài giũa thành một ngôn ngữ sắc bén để suy nghĩ rõ ràng.
 
-Bài này là **bản đồ của khóa học**. Nó không thay thế các bài toán Thiên niên kỷ của viện Clay, các chân dung Huy chương Fields hay các bài chứng minh chi tiết ở các chương khác, mà mang lại cho chúng một **ngữ pháp chung**. Khi nhận ra một bài toán hiện đại đang vận hành trên trụ cột cổ xưa nào, bạn sẽ đi qua cả khóa học mà không bị lạc đường.
+Bài này là **bản đồ của khóa học**. Nó không thay thế các bài toán Thiên niên kỷ của viện Clay, các chân dung Huy chương Fields hay các bài chứng minh chi tiết ở các chương khác, mà mang lại cho chúng một **ngữ pháp chung**. Khi nhận ra một bài toán hiện đại đang vận hành trên phần chính cổ xưa nào, bạn sẽ đi qua cả khóa học mà không bị lạc đường.
 
 **Xem.** [One of the world's greatest mathematicians explains 6 essential concepts of math](https://www.youtube.com/watch?v=OOMx2BHHWtE) (Terence Tao, Big Think). Các đoạn diễn giải dưới đây bám theo cuộc trò chuyện này; không có câu trích dẫn nào được bịa ra.
 
@@ -24,7 +24,7 @@ Bài này là **bản đồ của khóa học**. Nó không thay thế các bài
 
 Sau bài này, bạn có thể:
 
-- Kể tên sáu trụ cột của Tao và đưa ra một ví dụ dễ hiểu cho mỗi trụ, mà không biến danh sách này thành bản đồ đầy đủ của toán học.
+- Kể tên sáu phần chính của Tao và đưa ra một ví dụ dễ hiểu cho mỗi trụ, mà không biến danh sách này thành bản đồ đầy đủ của toán học.
 - Giải thích, mỗi bước một câu, cách hệ thống số được mở rộng ($$\mathbb{N}\to\mathbb{Z}\to\mathbb{Q}\to\mathbb{R}\to\mathbb{C}$$), và vì sao cú sốc về $$\sqrt{2}$$ là một phần của câu chuyện đó.
 - Phân biệt **cuối cùng sẽ xảy ra hầu chắc chắn** với **thời gian chờ có ý nghĩa thực tế**, qua thí nghiệm tưởng tượng về con khỉ gõ máy chữ.
 - Nối một câu chuyện "xuất phát từ tò mò" (tiên đề song song, xếp cầu, hoặc cảm biến nén) với một ứng dụng khoa học hay công nghệ về sau, mà không khẳng định rằng toán học lúc nào cũng được đền đáp đúng hẹn.
@@ -34,9 +34,9 @@ Sau bài này, bạn có thể:
 
 ---
 
-## Kiến thức cần nhớ: Sáu trụ cột toán học là gì và giữ vai trò gì trong toán học hiện đại?
+## Kiến thức cần nhớ: Sáu phần chính toán học là gì và giữ vai trò gì trong toán học hiện đại?
 
-Ở đại học, ta thường học Giải tích 1, Đại số tuyến tính, Xác suất thống kê như những môn thi độc lập. Cách nhìn của Terence Tao giúp người đã qua bậc đại học ghép các mảnh rời đó lại thành một bức tranh thống nhất: **mỗi trụ cột thực chất là một thói quen trừu tượng hóa khác nhau** trước cùng một thế giới thực, và cả sáu hợp lại thành khung xương của khoa học hiện đại:
+Ở đại học, ta thường học Giải tích 1, Đại số tuyến tính, Xác suất thống kê như những môn thi độc lập. Cách nhìn của Terence Tao giúp người đã qua bậc đại học ghép các mảnh rời đó lại thành một bức tranh thống nhất: **mỗi phần chính thực chất là một thói quen trừu tượng hóa khác nhau** trước cùng một thế giới thực, và cả sáu hợp lại thành khung xương của khoa học hiện đại:
 
 - **Số (Number Theory & Arithmetic):** Tách đại lượng khỏi vật thể cụ thể và mở rộng hệ thống số mỗi khi phương trình bế tắc ($$\mathbb{N}\to\mathbb{Z}\to\mathbb{Q}\to\mathbb{R}\to\mathbb{C}$$). Là nền tảng của mật mã học, lý thuyết mã và giải tích số.
 - **Đại số (Algebra):** Nghiên cứu *quy tắc của phép toán* thay vì từng con số riêng lẻ — từ giải phương trình đến cấu trúc nhóm, vành, trường và ma trận. Là ngôn ngữ lõi của mạng nơ-ron, đồ họa 3D và vật lý hạt.
@@ -45,7 +45,7 @@ Sau bài này, bạn có thể:
 - **Giải tích (Analysis):** Nghệ thuật kiểm soát sai số, phép xấp xỉ, giới hạn và vô hạn. Giữ vai trò "dây an toàn" cho vật lý liên tục, phương trình đạo hàm riêng và tối ưu hóa.
 - **Động lực học (Dynamics):** Nghiên cứu điều xảy ra khi một quy tắc đơn giản được lặp đi lặp lại trong thời gian dài — từ quỹ đạo hành tinh, dự báo thời tiết đến mô hình khuếch tán tạo ảnh AI.
 
-Điểm mạnh nhất của toán học hiện đại nằm ở **giao lộ giữa các trụ cột**: chụp cộng hưởng từ MRI (cảm biến nén) kết hợp giải tích + đại số tuyến tính + xác suất; mô phỏng khí hậu kết hợp giải tích + động lực học + hình học; còn mô hình ngôn ngữ lớn là sự hội tụ của đại số tuyến tính (nhân ma trận), giải tích (tối ưu gradient) và xác suất (phân phối từ).
+Điểm mạnh nhất của toán học hiện đại nằm ở **giao lộ giữa các phần chính**: chụp cộng hưởng từ MRI (cảm biến nén) kết hợp giải tích + đại số tuyến tính + xác suất; mô phỏng khí hậu kết hợp giải tích + động lực học + hình học; còn mô hình ngôn ngữ lớn là sự hội tụ của đại số tuyến tính (nhân ma trận), giải tích (tối ưu gradient) và xác suất (phân phối từ).
 
 ---
 
@@ -53,7 +53,7 @@ Sau bài này, bạn có thể:
 
 Nhận xét mở đầu của Tao khiêm tốn và hữu ích. Sáu chủ đề này đều cũ, có cái từ thời tiền sử, có cái mới vài trăm năm, và vẫn là những từ mà nhà toán học tìm đến khi phải giải thích một lĩnh vực mới cho người ngoài ngành. Bỏ hết lớp vỏ kỹ thuật đi, còn lại những ý gần như hiển nhiên: bao nhiêu, thao tác ra sao, đo không gian thế nào, sống với bất định thế nào, kiểm soát sai số và vô hạn ra sao, sự vật thay đổi theo thời gian thế nào. Sự tinh tế nằm ở **ngôn ngữ**, không phải ở một thành phần thứ bảy bí mật nào đó.
 
-Danh sách này là bộ khung, không phải bảng kiểm kê. Lý thuyết phạm trù, logic và tổ hợp không bị loại ra; chúng thường xuất hiện như những cách nói *xuyên qua* các trụ cột. Khóa học này cũng đã có những bộ khung khác: các bài toán mở nổi tiếng, chân dung người đoạt giải, các ứng dụng làm thay đổi thế giới, các chứng minh nổi tiếng. Hãy dùng sáu trụ cột khi bạn muốn hỏi: "Bài viết hiện đại này vẫn đang rèn luyện thói quen tư duy cổ xưa nào?"
+Danh sách này là bộ khung, không phải bảng kiểm kê. Lý thuyết phạm trù, logic và tổ hợp không bị loại ra; chúng thường xuất hiện như những cách nói *xuyên qua* các phần chính. Khóa học này cũng đã có những bộ khung khác: các bài toán mở nổi tiếng, chân dung người đoạt giải, các ứng dụng làm thay đổi thế giới, các chứng minh nổi tiếng. Hãy dùng sáu phần chính khi bạn muốn hỏi: "Bài viết hiện đại này vẫn đang rèn luyện thói quen tư duy cổ xưa nào?"
 
 ---
 
@@ -121,7 +121,7 @@ Theo Tao kể, môn học này bắt nguồn từ những lá thư thế kỷ XV
 
 Xác suất hiệu quả nhất với những sự kiện lặp lại đủ nhiều để ước lượng tần suất. Với những sự kiện **trăm năm mới có một lần**, nó kém hiệu quả hơn; toán học cho các thảm họa thực sự hiếm vẫn đang được xây dựng. Bù lại cho sự dè dặt đó là một điều kỳ diệu: **tính phổ quát** (universality). Dù bạn cộng tổng điểm của $$100$$ lần tung xúc xắc, tổng sai số đo đạc trong phòng thí nghiệm, hay chiều cao chịu ảnh hưởng của hàng trăm gen độc lập, hình dáng phân phối cuối cùng đều hội tụ về cùng một đường cong hình chuông của Gauss (Định lý Giới hạn Trung tâm). Những cơ chế vi mô khác nhau hoàn toàn lại tạo ra cùng một dáng vĩ mô.
 
-**Bài liên quan trong khóa học.** [Xác suất và khoa học dữ liệu]({{ site.baseurl }}/contents/vi/chapter03/03_04_Probability_Data_Science/). Trụ cột giải tích ngay sau đây sẽ cảnh báo đừng nhầm "xác suất bằng một" với "sắp xảy ra".
+**Bài liên quan trong khóa học.** [Xác suất và khoa học dữ liệu]({{ site.baseurl }}/contents/vi/chapter03/03_04_Probability_Data_Science/). Phần chính giải tích ngay sau đây sẽ cảnh báo đừng nhầm "xác suất bằng một" với "sắp xảy ra".
 
 ---
 
@@ -157,7 +157,7 @@ Newton giải được bài toán **hai vật** dưới lực hấp dẫn tỷ l
 
 ### Giải thích: vì sao ý tưởng "tò mò thuần túy" lại đi thành đường ống tới công nghệ
 
-Nhiều người thắc mắc: *tại sao toán học tạo ra chỉ vì tò mò (như số phức, không gian cong, xếp cầu 8 chiều) lại liên tục trở thành công cụ của vật lý và công nghệ nhiều thập kỷ sau?* Dưới đây là chuỗi 4 bước giải thích góc nhìn của Terence Tao:
+Nhiều người thắc mắc: *tại sao toán học tạo ra chỉ vì tò mò (như số phức, không gian cong, xếp cầu 8 chiều) lại liên tục trở thành công cụ của vật lý và công nghệ nhiều thập kỷ sau?* Dưới đây là chuỗi 4 bước giải thích cách nhìn của Terence Tao:
 
 1. **Từ bỏ giả định ngầm nhờ tò mò thuần túy:** Khi không bị ép phải ra sản phẩm ngay, nhà toán học dám bỏ những giả định cũ (bỏ tiên đề song song, bỏ điều kiện nghiệm thực, bỏ giới hạn 3 chiều) để kiểm tra xem cấu trúc nào vẫn nhất quán.
 2. **Tinh lọc ngôn ngữ cô đọng nhất:** Trong toán học, những lời giải thích ngắn gọn và thống nhất rất hiếm; khi tìm ra một cấu trúc đẹp (như hình học Riemann hay biến phân toàn phần trong cảm biến nén), nó thường là cách duy nhất để nối các ràng buộc lại với nhau.
@@ -168,7 +168,7 @@ Nhiều người thắc mắc: *tại sao toán học tạo ra chỉ vì tò mò
 
 ---
 
-## 8. Các trụ cột liên hệ với khoa học (và với khóa học này) như thế nào
+## 8. Các phần chính liên hệ với khoa học (và với khóa học này) như thế nào
 
 Tao xem STEM như một đường ống: khoa học cơ bản xuất phát từ tò mò, rồi khoa học ứng dụng, rồi kỹ thuật, rồi công nghiệp. Bỏ đi một mắt xích là đường ống bị gãy. "Hiệu quả khó hiểu" của toán học mà Eugene Wigner nói đến là một điều bí ẩn: những khái niệm được tạo ra chỉ vì tò mò, như số phức hay không gian cong, về sau lại khớp với kết quả thí nghiệm. Giả thuyết riêng của Tao, mà ông nói rõ chỉ là một giả thuyết chứ không phải định lý, là: những lời giải thích ngắn gọn rất hiếm, nên ngôn ngữ cô đọng của toán học và ngôn ngữ cô đọng của vật lý đôi khi trùng nhau, sau khi cả hai bên đã **từ bỏ** một giả định sai (thời gian tuyệt đối là ví dụ trong thuyết tương đối).
 
@@ -225,7 +225,7 @@ Dùng cuộc trò chuyện để **định hướng và lấy câu chuyện**, k
 
 ## Hướng đi tiếp
 
-Đọc tiếp [Vô hạn]({{ site.baseurl }}/contents/vi/chapter04/04_02_Infinity/) nếu muốn tìm hiểu kỹ trụ cột giải tích; đọc [Hỗn loạn]({{ site.baseurl }}/contents/vi/chapter04/04_05_Chaos/) nếu muốn tìm hiểu động lực học. Để thấy cùng những thói quen tư duy này dẫn đến các công trình đoạt giải, hãy đọc [Green–Tao]({{ site.baseurl }}/contents/vi/chapter02/02_04_Green_Tao/) và [Viazovska]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/). Với phần về AI trong cùng cuộc trò chuyện, xem [Toán học của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/). Mục đích của một bài tổng hợp không phải là học xong cả sáu trụ cột, mà là biết mình đang mở cánh cửa nào.
+Đọc tiếp [Vô hạn]({{ site.baseurl }}/contents/vi/chapter04/04_02_Infinity/) nếu muốn tìm hiểu kỹ phần chính giải tích; đọc [Hỗn loạn]({{ site.baseurl }}/contents/vi/chapter04/04_05_Chaos/) nếu muốn tìm hiểu động lực học. Để thấy cùng những thói quen tư duy này dẫn đến các công trình đoạt giải, hãy đọc [Green–Tao]({{ site.baseurl }}/contents/vi/chapter02/02_04_Green_Tao/) và [Viazovska]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/). Với phần về AI trong cùng cuộc trò chuyện, xem [Toán học của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/). Mục đích của một bài tổng hợp không phải là học xong cả sáu phần chính, mà là biết mình đang mở cánh cửa nào.
 
 ## Video tham khảo
 

@@ -9,7 +9,7 @@ categories:
 lesson_type: optional
 ---
 
-Whenever an AI weather model forecasts a storm thousands of times faster than a classical supercomputer, or a graph neural network predicts the properties of a candidate drug molecule, few people notice the pure Abel-Prize mathematics pulsing underneath. In 2022–2026 computer science papers, those ideas wear brand-new engineering names: *PAC–Bayes bounds*, *Neural Operators*, and *Graph Transformers*. Yet peel back the terminology and you immediately recognize three lifetime mathematical pillars from this chapter: **concentration of measure** (Talagrand), **nonlinear PDE regularity** (Caffarelli), and **discrete graph / expander structure** (Lovász–Wigderson).
+Whenever an AI weather model forecasts a storm thousands of times faster than a classical supercomputer, or a graph neural network predicts the properties of a candidate drug molecule, few people notice the pure Abel-Prize mathematics pulsing underneath. In 2022–2026 computer science papers, those ideas wear brand-new engineering names: *PAC–Bayes bounds*, *Neural Operators*, and *Graph Transformers*. Yet peel back the terminology and you immediately recognize three lifetime mathematical main parts from this chapter: **concentration of measure** (Talagrand), **nonlinear PDE regularity** (Caffarelli), and **discrete graph / expander structure** (Lovász–Wigderson).
 
 **Lesson arc:** Key ideas (three direct bridges from Abel mathematics to modern AI/CS) → Explanation: plugging real numbers into a PAC–Bayes generalization bound to see when it certifies accuracy and when it turns vacuous → Three 2022–2026 landings and an honest boundary between theory and engineering.
 

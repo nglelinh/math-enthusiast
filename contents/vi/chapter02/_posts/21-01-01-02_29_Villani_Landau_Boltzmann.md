@@ -138,7 +138,7 @@ Song song với lý thuyết động học, Villani là tác giả hai bộ sác
 - **Huy chương Fields 2010:** Tắt dần Landau phi tuyến (Mouhot–Villani) + Hội tụ về cân bằng cho phương trình Boltzmann (Desvillettes–Villani, hypocoercivity).
 - **Mảng đóng góp song hành:** Vận chuyển tối ưu và độ cong Ricci tổng hợp.
 
-Lý do Villani nhận Huy chương Fields 2010 rất thuyết phục: ông cùng các cộng sự đã biến hai trụ cột kinh điển nhất của vật lý thống kê (tắt dần Landau 1946 và định lý $$H$$ của Boltzmann) từ các phép tính tuyến tính hay định tính thành những **định lý phi tuyến định lượng có tốc độ rõ ràng**.
+Lý do Villani nhận Huy chương Fields 2010 rất thuyết phục: ông cùng các cộng sự đã biến hai phần chính kinh điển nhất của vật lý thống kê (tắt dần Landau 1946 và định lý $$H$$ của Boltzmann) từ các phép tính tuyến tính hay định tính thành những **định lý phi tuyến định lượng có tốc độ rõ ràng**.
 
 ---
 

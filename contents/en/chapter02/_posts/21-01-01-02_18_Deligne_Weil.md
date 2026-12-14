@@ -50,7 +50,7 @@ In classical topology over $$\mathbb{C}$$, algebraic topology attaches to a spac
 - The sphere $$S^2 \cong \mathbb{P}^1(\mathbb{C})$$ has $$b_0 = 1,\; b_1 = 0,\; b_2 = 1$$.
 - The torus $$T^2 \cong E(\mathbb{C})$$ (an elliptic curve) has $$b_0 = 1,\; b_1 = 2,\; b_2 = 1$$.
 
-Crucially, every continuous map $$f: X \to X$$ induces a linear operator $$f^*$$ on each $$H^i(X)$$, and the **Lefschetz trace formula** counts its fixed points as an alternating sum of traces:
+Importantly, every continuous map $$f: X \to X$$ induces a linear operator $$f^*$$ on each $$H^i(X)$$, and the **Lefschetz trace formula** counts its fixed points as an alternating sum of traces:
 
 $$
 \#\{x \in X : f(x) = x\} = \sum_{i=0}^{2n} (-1)^i \operatorname{Tr}\bigl(f^* \;\big\vert\; H^i(X)\bigr).
@@ -182,7 +182,7 @@ $$
 
 is the RH analogue for a weight-$$11$$ motive. In 1969 (following Serre’s insight), Deligne attached $$\ell$$-adic Galois representations to holomorphic cusp forms of weight $$k \ge 2$$ and reduced the Ramanujan–Petersson bound to the Weil conjectures for higher-dimensional **Kuga–Sato varieties** (built from $$(k-2)$$-fold fibered powers of the universal elliptic curve over a modular curve—dimension $$11$$ for $$\Delta$$!). Thus *Weil I* (1974) immediately implied $$\vert\tau(p)\vert \le 2p^{11/2}$$. Weight $$1$$ is a separate story completed by **Deligne–Serre**, while classical one-variable Kloosterman-sum bounds already followed from Weil’s theorem for curves before 1974.
 
-**What is not proved.** Grothendieck’s **standard conjectures** remain open as a package (though Deligne deduced hard Lefschetz in positive characteristic from *Weil II*). The **Hodge conjecture** remains open; Deligne’s **mixed Hodge structures** and **absolute Hodge cycles** are powerful tools, not a proof of Hodge.
+**What is not proved.** Grothendieck’s **standard conjectures** remain open as a package (though Deligne deduced hard Lefschetz in positive characteristic from *Weil II*). The **Hodge conjecture** remains open; Deligne’s **mixed Hodge structures** and **absolute Hodge cycles** are useful tools, not a proof of Hodge.
 
 | Contributor | Role |
 |-------------|------|

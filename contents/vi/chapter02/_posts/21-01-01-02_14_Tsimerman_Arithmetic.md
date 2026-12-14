@@ -17,7 +17,7 @@ For his contribution in the recasting of o-minimality as a fundamental method of
 
 *Tạm dịch:* Cho đóng góp trong việc đặt lại tính o-tối tiểu thành một phương pháp cơ bản của hình học số học và hình học đại số phức, và cho vai trò của ông trong việc chứng minh nhiều giả thuyết trung tâm, gồm giả thuyết Griffiths về tính đại số của ảnh các ánh xạ chu kỳ và giả thuyết André–Oort cho các đa tạp modular Siegel.
 
-**Mạch bài học:** Kiến thức cần nhớ (tính tay "thuần" vs "hoang" qua $$\sin x$$, kiểm tra điểm CM trên lưới vuông $$\mathbb{Z}[i]$$ và đếm điểm hữu tỷ trên $$y = 2^x$$) → Đa tạp Shimura & giao không điển hình → Giải thích 4 bước: Pila–Zannier, đột phá Tsimerman cho André–Oort và Giả thuyết Griffiths → So sánh các cầu nối số học–giải tích.
+**Mạch bài học:** Kiến thức cần nhớ (tính tay "thuần" vs "hoang" qua $$\sin x$$, kiểm tra điểm CM trên lưới vuông $$\mathbb{Z}[i]$$ và đếm điểm hữu tỷ trên $$y = 2^x$$) → Đa tạp Shimura & giao không điển hình → Giải thích 4 bước: Pila–Zannier, đột phá Tsimerman cho André–Oort và Giả thuyết Griffiths → So sánh các liên kết số học–giải tích.
 
 ---
 
@@ -33,7 +33,7 @@ Sau bài học, bạn có thể:
 
 **Kiến thức cần có.** Hàm giải tích cơ bản ($$\sin x, e^x$$), số phức, lưới phẳng và khái niệm đa tạp đại số. Không đòi hỏi đã học lý thuyết Hodge hay logic hình thức.
 
-**Liên hệ với khóa học.** So sánh bộ công cụ của Tsimerman (o-tối tiểu và giao không điển hình) với [chương trình Langlands]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/) như *một cầu nối khác giữa số học và giải tích*. Bài [Birkar]({{ site.baseurl }}/contents/vi/chapter02/02_10_Birkar_Algebraic_Geometry/) thuộc hình học đại số song hữu tỉ, là một nhánh khác với hướng số học và ánh xạ chu kỳ ở đây.
+**Liên hệ với khóa học.** So sánh bộ công cụ của Tsimerman (o-tối tiểu và giao không điển hình) với [chương trình Langlands]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/) như *một liên kết khác giữa số học và giải tích*. Bài [Birkar]({{ site.baseurl }}/contents/vi/chapter02/02_10_Birkar_Algebraic_Geometry/) thuộc hình học đại số song hữu tỉ, là một nhánh khác với hướng số học và ánh xạ chu kỳ ở đây.
 
 ---
 
@@ -83,7 +83,7 @@ Video dài khoảng 36 giây (có thuyết minh tiếng Việt): hình học ngo
 
 ## 2. Giải thích: O-minimality giải Giả thuyết André–Oort và Giả thuyết Griffiths như thế nào?
 
-Làm thế nào một định lý từ logic toán (Pila–Wilkie) lại chinh phục được cả hai giả thuyết trụ cột của hình học số học và lý thuyết Hodge? Hãy đi chậm qua mạch 4 bước dưới đây:
+Làm thế nào một định lý từ logic toán (Pila–Wilkie) lại chinh phục được cả hai giả thuyết phần chính của hình học số học và lý thuyết Hodge? Hãy đi chậm qua mạch 4 bước dưới đây:
 
 #### Bước 1: Cắt miền cơ bản để "thuần hóa" ánh xạ siêu việt
 Ánh xạ phủ đồng nhất $$\pi: \mathbb{H} \to \mathbb{H}/\mathrm{SL}_2(\mathbb{Z})$$ (như hàm modular $$j(\tau)$$) là hàm tuần hoàn $$j(\tau + 1) = j(\tau)$$ nên **hoang** trên toàn bộ $$\mathbb{H}$$. Nhưng nếu ta cắt lấy đúng một **miền cơ bản** $$\mathcal{F} = \{\tau \in \mathbb{H} : \vert\operatorname{Re}\tau\vert \le 1/2,\; \vert\tau\vert \ge 1\}$$, thì Peterzil–Starchenko (và Bakker–Brunebarbe–Tsimerman cho ánh xạ chu kỳ tổng quát) chứng minh rằng hạn chế $$\pi\vert_{\mathcal{F}}$$ là **định nghĩa được trong cấu trúc o-tối tiểu $$\mathbb{R}_{\mathrm{an,exp}}$$**! Mọi hàm siêu việt phức tạp bỗng trở nên "thuần"!
@@ -120,7 +120,7 @@ $$
 
 Video dài khoảng 37 giây (có thuyết minh tiếng Việt): điểm CM trên đa tạp Shimura A_g, cận dưới quỹ đạo Galois của Tsimerman (2018) và ánh xạ chu kỳ Bakker–Brunebarbe–Tsimerman.
 
-## 3. Các giả thuyết được nêu tên & So sánh các cầu nối
+## 3. Các giả thuyết được nêu tên & So sánh các liên kết
 
 | Giả thuyết / kết quả | Nội dung chính | Vai trò trong lời trích dẫn |
 |----------------------|-----------|-------------------------|
@@ -128,7 +128,7 @@ Video dài khoảng 37 giây (có thuyết minh tiếng Việt): điểm CM trê
 | André–Oort cho đa tạp modular Siegel | Bao đóng Zariski của tập điểm đặc biệt là đa tạp con đặc biệt (Tsimerman và cộng sự) | Được nêu đích danh |
 | Bối cảnh rộng hơn: Zilber–Pink | Giao không điển hình nói chung | Bối cảnh xung quanh; nhiều trường hợp vẫn còn mở |
 
-| Chương trình | Cầu nối | Công cụ tiêu biểu |
+| Chương trình | Liên kết | Công cụ tiêu biểu |
 |--------------|---------|-------------------|
 | Định lý modular / Langlands | Dạng tự đẳng cấu ↔ biểu diễn Galois / motive | Công thức vết, endoscopy, phân thớ Hitchin |
 | Green–Tao / Maynard | Cấu trúc trong tập số nguyên tố | Nguyên lý chuyển; phương pháp sàng đa chiều |
@@ -202,7 +202,7 @@ Danh mục URL đầy đủ (gồm mọi link dùng khi tìm video): `research/v
 ## Hướng đi tiếp
 
 - Tìm hiểu định lý đếm điểm **Pila–Wilkie** như bước đầu vào hình học Diophantine dùng tính o-tối tiểu, trước khi đọc André–Oort đầy đủ.
-- So sánh với định lý modular, một cầu nối số học–giải tích khác: cả hai đều cho thấy đối tượng có cấu trúc chặt hơn ta tưởng, nhưng bằng ngôn ngữ khác nhau.
+- So sánh với định lý modular, một liên kết số học–giải tích khác: cả hai đều cho thấy đối tượng có cấu trúc chặt hơn ta tưởng, nhưng bằng ngôn ngữ khác nhau.
 - Đọc một bài ngắn về điểm CM trên đường cong modular để có ví dụ trực quan về "điểm đặc biệt".
 - Nếu theo hướng lý thuyết Hodge: đọc một bài tổng quan cho học viên cao học về ánh xạ chu kỳ và biến thiên cấu trúc Hodge, song song với tính o-tối tiểu. Hai phần này bổ sung cho nhau chứ không thay thế nhau.
 

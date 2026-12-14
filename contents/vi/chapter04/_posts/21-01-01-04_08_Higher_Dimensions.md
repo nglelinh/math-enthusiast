@@ -181,7 +181,7 @@ Học máy làm việc trong hàng nghìn chiều (các đặc trưng, các embe
 
 ## 7. Vì sao quan trọng
 
-- **Đại số tuyến tính và giải tích.** Không gian hàm là vô hạn chiều; $$n$$ hữu hạn nhưng lớn là cầu nối.
+- **Đại số tuyến tính và giải tích.** Không gian hàm là vô hạn chiều; $$n$$ hữu hạn nhưng lớn là liên kết.
 - **Xác suất.** Các định lý giới hạn và sự tập trung độ đo.
 - **Tôpô và hình học.** Mặt cầu, các cấu trúc lạ (exotic), độ cong ở số chiều cao.
 - **Ứng dụng.** Khoa học dữ liệu, tối ưu hóa, mã hóa, vật lý thống kê.
@@ -270,7 +270,7 @@ Thực hành: [Khám phá chiều bốn]({{ site.baseurl }}/contents/vi/chapter0
 
 ## Thể tích, mặt cầu và sự tập trung độ đo
 
-Ở số chiều cao, phần lớn thể tích của quả cầu đơn vị nằm gần xích đạo (và cũng gần biên); nhiều hàm Lipschitz gần như là hằng số trên phần lớn không gian. Đây là cầu nối sang [hình học nhiều chiều]({{ site.baseurl }}/contents/vi/chapter06/06_08_High_Dimensional_Geometry/) và [Talagrand]({{ site.baseurl }}/contents/vi/chapter08/08_09_Talagrand_Probability/). Bài này chỉ cần ghi nhớ: **số chiều cao làm thay đổi hình học của độ đo**, chứ không chỉ là "thêm một trục tọa độ".
+Ở số chiều cao, phần lớn thể tích của quả cầu đơn vị nằm gần xích đạo (và cũng gần biên); nhiều hàm Lipschitz gần như là hằng số trên phần lớn không gian. Đây là chuyển sang [hình học nhiều chiều]({{ site.baseurl }}/contents/vi/chapter06/06_08_High_Dimensional_Geometry/) và [Talagrand]({{ site.baseurl }}/contents/vi/chapter08/08_09_Talagrand_Probability/). Bài này chỉ cần ghi nhớ: **số chiều cao làm thay đổi hình học của độ đo**, chứ không chỉ là "thêm một trục tọa độ".
 
 ## Hình dung thứ không vẽ được
 

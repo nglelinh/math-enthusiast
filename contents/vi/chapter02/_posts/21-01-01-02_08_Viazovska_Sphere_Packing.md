@@ -26,7 +26,7 @@ Sau bài học, bạn có thể:
 - Tự kiểm tra được 4 dòng chứng minh chặn trên **Cohn–Elkies** từ công thức tổng Poisson.
 - Hiểu mạch 4 bước Viazovska dùng **dạng modular** và biến đổi Laplace để xây dựng **hàm kỳ diệu** có không điểm kép đúng tại $$\sqrt{2}, \sqrt{4}, \sqrt{6}, \dots$$
 - Phân biệt định lý cho $$E_8$$ (Viazovska một mình) và định lý cho lưới Leech (công trình chung CKMRV).
-- Kể lại sơ lược cầu nối từ chồng đạn đại bác của Kepler đến mã sửa lỗi nhiều chiều mà không đánh đồng với nội dung lời trích dẫn giải Fields.
+- Kể lại sơ lược chuyển từ chồng đạn đại bác của Kepler đến mã sửa lỗi nhiều chiều mà không đánh đồng với nội dung lời trích dẫn giải Fields.
 
 **Kiến thức cần có.** Thể tích hình tròn/quả cầu, lưới trong $$\mathbb{R}^n$$, và khái niệm biến đổi Fourier. Mọi phép tính chính đều được viết tường minh ngay bên dưới.
 

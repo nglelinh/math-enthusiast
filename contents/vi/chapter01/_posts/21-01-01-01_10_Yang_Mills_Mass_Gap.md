@@ -12,7 +12,7 @@ Hãy thử nhìn xuống bàn tay của chính mình. Phần lớn trọng lư�
 
 Một nghịch lý sâu sắc hiện ra ngay lập tức: photon không có khối lượng nên lực điện từ vươn xa vô tận — ta thấy được ánh sáng từ những thiên hà cách hàng tỷ năm ánh sáng. Trong khi đó, gluon cổ điển cũng không có khối lượng, nhưng lực hạt nhân mạnh lại tắt ngấm ngay ở rìa hạt nhân nguyên tử (khoảng $$10^{-15}$$ mét), và các kích thích lượng tử nhẹ nhất của trường gluon lại mang một **khối lượng dương ngặt**, tách biệt khỏi chân không bởi một khoảng trống năng lượng gọi là **khe khối lượng (mass gap)**!
 
-Trong số các Bài toán Thiên niên kỷ của Viện Clay, nếu [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/) đến từ dòng chảy của chất lỏng, thì **Bài toán tồn tại Yang–Mills và khe khối lượng** đến thẳng từ trái tim của vật lý hạt cơ bản. Các nhà vật lý dùng lý thuyết Yang–Mills hằng ngày — đó là bộ khung của Mô hình Chuẩn (tương tác điện từ, tương tác yếu và sắc động lực học lượng tử QCD), và các siêu máy tính mô phỏng trên lưới đều thấy rõ hiện tượng giam hãm quark lẫn khe khối lượng. Nhưng Viện Clay đòi hỏi **toán học ở mức định lý**: xây dựng chặt chẽ lý thuyết Yang–Mills lượng tử trên không–thời gian liên tục 4 chiều (không dựa vào xấp xỉ nhiễu loạn), và chứng minh phổ năng lượng của nó có một khe dương phía trên chân không.
+Trong số các Bài toán Thiên niên kỷ của Viện Clay, nếu [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/) đến từ dòng chảy của chất lỏng, thì **Bài toán tồn tại Yang–Mills và khe khối lượng** đến thẳng từ phần chính của vật lý hạt cơ bản. Các nhà vật lý dùng lý thuyết Yang–Mills hằng ngày — đó là bộ khung của Mô hình Chuẩn (tương tác điện từ, tương tác yếu và sắc động lực học lượng tử QCD), và các siêu máy tính mô phỏng trên lưới đều thấy rõ hiện tượng giam hãm quark lẫn khe khối lượng. Nhưng Viện Clay đòi hỏi **toán học ở mức định lý**: xây dựng chặt chẽ lý thuyết Yang–Mills lượng tử trên không–thời gian liên tục 4 chiều (không dựa vào xấp xỉ nhiễu loạn), và chứng minh phổ năng lượng của nó có một khe dương phía trên chân không.
 
 **Mạch bài học:** Kiến thức cần nhớ (nhóm Lie, đối xứng chuẩn, phổ Hamiltonian) → Yang–Mills cổ điển & phép nhân ma trận $$SU(2)$$ cầm tay → lượng tử hóa & khe khối lượng → khung giải thích chậm 4 bước + ví dụ hàm $$e^{-1/g^2}$$ không nhiễu loạn → kết quả từng phần & tránh thổi phồng.
 
@@ -26,18 +26,18 @@ Sau bài học, bạn có thể:
 - Giải thích ngắn gọn **trường Yang–Mills cổ điển** là gì (liên thông, độ cong, tác dụng) và vì sao nhóm chuẩn **không giao hoán** làm lý thuyết khác với lý thuyết Maxwell.
 - Phân biệt **thành công của lý thuyết trường lượng tử nhiễu loạn**, **bằng chứng từ tính toán trên lưới** và **định lý tồn tại theo hướng kiến thiết**.
 - Nói được khe khối lượng có nghĩa gì đối với phổ, và vì sao nó liên quan đến lực tầm ngắn và các glueball có khối lượng trong lý thuyết chuẩn thuần.
-- Đặt bài toán vào bản đồ khóa học, cạnh bài [trường chuẩn dưới góc nhìn hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/) và [vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).
+- Đặt bài toán vào bản đồ khóa học, cạnh bài [trường chuẩn dưới cách nhìn hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/) và [vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).
 - Chỉ ra điểm sai trong ít nhất một khẳng định quá đà (ví dụ "Mô hình chuẩn đã hoàn toàn chặt chẽ về mặt toán học").
 
 **Kiến thức cần có.** Đại số tuyến tính (ma trận, trị riêng) và một chút về phương trình đạo hàm riêng hoặc phiếm hàm năng lượng. Không cần lý thuyết trường lượng tử ở mức cao học; mục tiêu là hiểu chính xác phát biểu của bài toán mở.
 
-**Kết nối trong khóa học.** Bài toán mở cùng tinh thần về môi trường liên tục là [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/). Để đi sâu hơn về nền tảng hình học, xem [Trường chuẩn dưới góc nhìn hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/) và bài về người nhận Giải Abel [Karen Uhlenbeck]({{ site.baseurl }}/contents/vi/chapter08/08_04_Uhlenbeck_Gauge/).
+**Kết nối trong khóa học.** Bài toán mở cùng tinh thần về môi trường liên tục là [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/). Để đi sâu hơn về nền tảng hình học, xem [Trường chuẩn dưới cách nhìn hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/) và bài về người nhận Giải Abel [Karen Uhlenbeck]({{ site.baseurl }}/contents/vi/chapter08/08_04_Uhlenbeck_Gauge/).
 
 ---
 
 ## Kiến thức cần nhớ: Lý thuyết trường chuẩn, Hình học vi phân và Lý thuyết trường lượng tử là gì?
 
-Cụm từ *Yang–Mills* nghe rất "vật lý cao siêu", nhưng cốt lõi toán học của nó lại nối thẳng với **đại số tuyến tính (ma trận và trị riêng)** cùng **giải tích** bạn đã học ở đại học qua ba trụ cột:
+Cụm từ *Yang–Mills* nghe rất "vật lý cao siêu", nhưng chính toán học của nó lại nối thẳng với **đại số tuyến tính (ma trận và trị riêng)** cùng **giải tích** bạn đã học ở đại học qua ba phần chính:
 
 ### 1. Nhóm Lie & Đối xứng chuẩn địa phương (Gauge Symmetry)
 Hãy tưởng tượng bạn đang đo độ cao các ngọn núi; dù bạn chọn mực nước biển hay mặt đất làm mốc $$0$$ thì chênh lệch độ cao vẫn không đổi. Trong vật lý lượng tử, các hạt mang những "tọa độ nội tại" có thể xoay bằng các ma trận thuộc một **nhóm đối xứng liên tục** (gọi là **nhóm Lie**, như nhóm xoay vòng tròn $$U(1)$$ cho điện từ, hay nhóm ma trận unita $$SU(2), SU(3)$$ cho lực yếu và lực hạt nhân mạnh). **Đối xứng chuẩn địa phương** cho phép bạn chọn *hệ quy chiếu nội tại khác nhau tại mỗi điểm $$x$$ trong không–thời gian*! Để so sánh trạng thái hạt ở hai điểm lân cận khi hệ quy chiếu đang xoay đổi, hình học vi phân buộc phải đưa vào một trường hiệu chỉnh gọi là **liên thông (connection)** $$A$$ — và kỳ diệu thay, trường hiệu chỉnh hình học đó *chính là trường lực vật lý* (photon hay gluon)!
@@ -48,7 +48,7 @@ Với điện từ học (nhóm $$U(1)$$), các phép xoay chỉ là số phức
 ### 3. Lý thuyết trường lượng tử (QFT) & Phổ trị riêng của Hamiltonian
 Trong đại số tuyến tính, một ma trận đối xứng (Hermitian) có tập các **trị riêng**. Trong cơ học lượng tử, năng lượng của hệ được biểu diễn bởi một toán tử vô hạn chiều gọi là **Hamiltonian** $$H$$, và các trị riêng của $$H$$ chính là những mức năng lượng (hay khối lượng theo $$E=mc^2$$) mà các hạt có thể mang! Chân không có mức năng lượng thấp nhất bằng $$0$$. **Khe khối lượng $$\Delta > 0$$** theo đúng ngôn ngữ đại số tuyến tính chỉ đơn giản là: **không tồn tại bất kỳ trị riêng nào của $$H$$ nằm trong khoảng mở $$(0, \Delta)$$!**
 
-**Ứng dụng thực tiễn:** Lý thuyết Yang–Mills là xương sống của **Mô hình Chuẩn** giải thích cấu trúc hạt nhân nguyên tử, phản ứng nhiệt hạch trong Mặt Trời, và mọi thí nghiệm tại máy gia tốc hạt lớn LHC (CERN); về mặt toán thuần túy, phương trình Yang–Mills cổ điển còn mở khóa tôpô các không gian 4 chiều (lý thuyết Donaldson).
+**Ứng dụng thực tiễn:** Lý thuyết Yang–Mills là phần chính của **Mô hình Chuẩn** giải thích cấu trúc hạt nhân nguyên tử, phản ứng nhiệt hạch trong Mặt Trời, và mọi thí nghiệm tại máy gia tốc hạt lớn LHC (CERN); về mặt toán thuần túy, phương trình Yang–Mills cổ điển còn mở khóa tôpô các không gian 4 chiều (lý thuyết Donaldson).
 
 ---
 
@@ -201,7 +201,7 @@ Nhiều công cụ sâu sắc đã phát triển xung quanh bài toán: lý thuy
 
 - **Chương 1:** các bài toán mở và cách nhìn nhận chúng.  
 - **Chương 3:** [nhóm Lie]({{ site.baseurl }}/contents/vi/chapter03/03_11_Lie_Groups_Particle_Physics/).  
-- **Chương 6:** [Trường chuẩn dưới góc nhìn hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/); [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).  
+- **Chương 6:** [Trường chuẩn dưới cách nhìn hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/); [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).  
 - **Chương 8:** Uhlenbeck và Atiyah–Singer.
 
 ---

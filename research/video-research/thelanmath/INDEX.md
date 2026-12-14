@@ -50,7 +50,7 @@
 | `YpMMMKv2ysA` | geometry_discrete | Chiếc Sofa Qua Hành Lang — bài toán 58 năm đã có lời giải |  | `contents/en/chapter04/_posts/21-01-01-04_10_Tilings.md` |
 | `4kxr8psEvnU` | ramsey_condensed | Tung Xu Suốt 80 Năm — cú nâng cấp đầu tiên cho phương pháp E | `contents/en/chapter02/_posts/21-01-01-02_11_Modern_Combinatorics_Geometry.md` |
 | `A7YRyWNS-GQ` | quantum_complexity | Một Bóng Ma, Hai Cái Bóng · Vì Sao Bằng Chứng Lượng Tử Mạnh  | `contents/en/chapter06/_posts/21-01-01-06_03_Quantum_Information.md` |
-| `o6rrl1YrGPA` | ramsey_condensed | Một Vết Nứt Trong Nền Móng Toán Học Hiện Đại (Toán Học Ngưng | `contents/en/chapter02/_posts/21-01-01-02_11_Modern_Combinatorics_Geometry.md` |
+| `o6rrl1YrGPA` | ramsey_condensed | Một Vết Nứt Trong Cơ sở Toán Học Hiện Đại (Toán Học Ngưng | `contents/en/chapter02/_posts/21-01-01-02_11_Modern_Combinatorics_Geometry.md` |
 | `lA9ygcZNNVw` | fourier | Bạn Có Thể NGHE Thấy Một Hình Vẽ? | Phép Màu Fourier — Vẽ Bằ | `contents/en/chapter03/_posts/21-01-01-03_08_Fourier_Signal_Processing.md` |
 | `EgdaYEjIThY` | ramsey_condensed | AI Bác Bỏ Một Giả Thuyết 80 Năm Của Erdős (Khoảng Cách Đơn V | `contents/en/chapter02/_posts/21-01-01-02_11_Modern_Combinatorics_Geometry.md` |
 | `BPpuiIST5RQ` | kakeya_harmonic | 17 Tuổi Đánh Sập Giả Thuyết 40 Năm — Từ Một Bài Tập Về Nhà | | `contents/en/chapter01/_posts/21-01-01-01_08_Kakeya_Conjecture.md` |

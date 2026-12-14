@@ -36,7 +36,7 @@ After this lecture you should be able to:
 
 ## Key ideas: What Fields Sit Behind Twin Primes?
 
-Why does a question a ten-year-old can understand require Fields-Medal-level machinery? Twin primes sit at the intersection of three major pillars of modern number theory.
+Why does a question a ten-year-old can understand require Fields-Medal-level machinery? Twin primes sit at the intersection of three major main parts of modern number theory.
 
 ### 1. Analytic Number Theory
 Instead of studying primes purely through algebra, **analytic number theory** uses calculus, complex analysis, and asymptotic estimates to measure how primes behave *on average*. Its flagship result, the Prime Number Theorem, says the density of primes near $$x$$ is about $$1/\log x$$.

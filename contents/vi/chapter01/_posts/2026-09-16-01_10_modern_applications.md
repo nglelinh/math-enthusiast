@@ -23,9 +23,9 @@ Các bài bắt buộc của chương, đặc biệt là [P vs NP]({{ site.baseu
 
 ---
 
-## Kiến thức cần nhớ: Ba trụ cột của Toán học tính toán & AI khoa học (2022–2026)
+## Kiến thức cần nhớ: Ba phần chính của Toán học tính toán & AI khoa học (2022–2026)
 
-Để đọc các bài báo AI và khoa học máy tính hiện đại mà không bị choáng bởi những tiêu đề giật gân, hãy đặt chúng lên ba trụ cột rõ ràng sau:
+Để đọc các bài báo AI và khoa học máy tính hiện đại mà không bị choáng bởi những tiêu đề giật gân, hãy đặt chúng lên ba phần chính rõ ràng sau:
 
 ### 1. Thuật toán tổ hợp & Lý luận tự động (Automated Reasoning)
 Thay vì tìm thuật toán đa thức cho mọi đầu vào (điều lý thuyết độ phức tạp cảnh báo là cực khó), nhánh này thiết kế các bộ giải thông minh (như bộ giải **SAT/SMT**) khai thác cấu trúc đặc thù của bài toán đời thực. Mọi kết quả tìm ra đều đi kèm **lời chứng kiểm tra được 100%** — được ứng dụng hằng ngày trong kiểm chứng vi mạch CPU, trình biên dịch, lập lịch và chứng minh các bổ đề tổ hợp lớn.

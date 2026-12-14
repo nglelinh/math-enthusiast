@@ -33,7 +33,7 @@ Sau bài học, bạn có thể:
 
 ## Kiến thức cần nhớ: Hệ thống số, Định giá $$p$$-adic và Phương pháp xuống thang là gì?
 
-Để người tốt nghiệp đại học thấy tầm vóc thực sự của bài toán tưởng như "sơ cấp" này, hãy đặt nó lên ba trụ cột của **Lý thuyết số** và **Đại số**:
+Để người tốt nghiệp đại học thấy tầm vóc thực sự của bài toán tưởng như "sơ cấp" này, hãy đặt nó lên ba phần chính của **Lý thuyết số** và **Đại số**:
 
 ### 1. Kiến trúc mở rộng các hệ thống số ($$\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R} \subset \mathbb{C}$$)
 Mỗi khi một phép toán tự nhiên chạm trần, toán học lại mở rộng vũ trụ số: số tự nhiên $$\mathbb{N}$$ không đủ để trừ sinh ra số nguyên $$\mathbb{Z}$$; số nguyên không đủ để chia sinh ra số hữu tỷ $$\mathbb{Q}$$; số hữu tỷ vẫn còn vô số "lỗ hổng" (như đường chéo $$\sqrt{2}$$) sinh ra số thực $$\mathbb{R}$$; và phương trình $$x^2 + 1 = 0$$ sinh ra số phức $$\mathbb{C}$$. Trong thế giới số vô tỷ, $$\sqrt{2}$$ là **số đại số** (nghiệm của đa thức $$x^2 - 2 = 0$$), khác với **số siêu việt** như $$\pi$$ hay $$e$$ (không là nghiệm của bất kỳ đa thức hệ số nguyên nào).
@@ -112,18 +112,18 @@ $$
 Một hình minh họa cho phương pháp xuống thang vô hạn: nếu a bình phương bằng hai lần b bình phương, thì đặt hai hình vuông cạnh b vào trong hình vuông cạnh a, phần chồng lên nhau và các phần còn trống sẽ cho ra những hình vuông có cạnh nguyên nhỏ hơn.
 
 
-## 4. Giải thích: tự tay kiểm tra ba góc nhìn — định giá $$v_2$$, xuống thang hình học và bài thử $$\sqrt{4}$$
+## 4. Giải thích: tự tay kiểm tra ba cách nhìn — định giá $$v_2$$, xuống thang hình học và bài thử $$\sqrt{4}$$
 
 Để không chỉ thuộc lòng ba dòng chẵn lẻ mà nhìn xuyên thấu cấu trúc sâu bên dưới, hãy cầm bút kiểm tra ba phép tính nhỏ sau:
 
-### Góc nhìn 1: Định giá $$2$$-adic $$v_2$$ (tính bằng tay ngay trên số cụ thể)
+### Cách nhìn 1: Định giá $$2$$-adic $$v_2$$ (tính bằng tay ngay trên số cụ thể)
 Thử bất kỳ hai số nguyên dương nào, chẳng hạn $$p = 12 = 2^2 \cdot 3$$ và $$q = 10 = 2^1 \cdot 5$$:
 - Vế trái: $$p^2 = 144 = 2^4 \cdot 9 \implies v_2(p^2) = 4$$ (**số chẵn**).
 - Vế phải: $$2q^2 = 200 = 2^3 \cdot 25 \implies v_2(2q^2) = 1 + 2(1) = 3$$ (**số lẻ**).
 
 Tổng quát, với **mọi** số nguyên dương $$p, q$$, ta luôn có $$v_2(p^2) = 2v_2(p)$$ là **số chẵn**, còn $$v_2(2q^2) = 1 + 2v_2(q)$$ là **số lẻ**. Một số nguyên không thể vừa có số mũ của $$2$$ là chẵn vừa là lẻ! Do đó $$p^2 = 2q^2$$ vô nghiệm tuyệt đối.
 
-### Góc nhìn 2: Kiểm tra đại số chứng minh hình học bằng hai hình vuông (Tennenbaum / Apostol)
+### Cách nhìn 2: Kiểm tra đại số chứng minh hình học bằng hai hình vuông (Tennenbaum / Apostol)
 Giả sử có cặp số nguyên dương nhỏ nhất $$(a, b)$$ thỏa $$a^2 = 2b^2$$ (diện tích một hình vuông cạnh $$a$$ bằng tổng diện tích hai hình vuông cạnh $$b$$). Vì $$1 < \sqrt{2} < 2$$ nên $$b < a < 2b$$.
 - Đặt hai hình vuông cạnh $$b$$ vào hai góc đối diện bên trong hình vuông cạnh $$a$$.
 - Hai hình vuông cạnh $$b$$ sẽ **chồng lấn** nhau thành một hình vuông ở giữa có cạnh $$a' = 2b - a > 0$$.
@@ -138,7 +138,7 @@ Giả sử có cặp số nguyên dương nhỏ nhất $$(a, b)$$ thỏa $$a^2 =
   - Rút gọn $$-4ab$$ hai vế: $$4b^2 + a^2 = 2a^2 + 2b^2 \iff 2b^2 = a^2$$ (đúng hoàn toàn!).
 - Nhưng $$a' = 2b - a < a$$ và $$b' = a - b < b$$ lại là một cặp nghiệm nguyên dương **nhỏ hơn thực sự** — mâu thuẫn với tính nhỏ nhất của $$(a, b)$$!
 
-### Góc nhìn 3: Bài kiểm tra ngược — vì sao chứng minh gãy ngay với $$\sqrt{4}$$?
+### Cách nhìn 3: Bài kiểm tra ngược — vì sao chứng minh gãy ngay với $$\sqrt{4}$$?
 Nếu ta cố áp dụng máy móc lập luận cổ điển cho $$p^2 = 4q^2$$:
 - Vế phải chia hết cho $$4 \implies 4 \mid p^2$$.
 - Nhưng bước chuyển "$$4 \mid p^2 \Rightarrow 4 \mid p$$" **SAI!** (Ví dụ $$p = 2, q = 1$$ có $$p^2 = 4$$ chia hết cho $$4$$, nhưng $$p = 2$$ không chia hết cho $$4$$.)
@@ -158,14 +158,14 @@ với $$k$$ là số nguyên dương và $$k<p$$. Lặp lại mãi, ta được 
 
 ---
 
-## 6. Ý tưởng cốt lõi *là* gì và *không phải* là gì
+## 6. Ý chính *là* gì và *không phải* là gì
 
-**Ý tưởng cốt lõi là gì:**
+**Ý chính là gì:**
 - Giả sử số đó hữu tỷ và viết ở dạng tối giản (hoặc chọn nghiệm nguyên dương nhỏ nhất).
 - Chuyển tính chia hết từ $$p^2$$ sang $$p$$ nhờ tính nguyên tố của $$2$$ (hoặc so sánh tính chẵn lẻ của định giá $$v_2$$).
 - Đi đến mâu thuẫn với tính tối giản / tối thiểu.
 
-**Ý tưởng cốt lõi *không phải* là gì:**
+**Ý chính *không phải* là gì:**
 - Không phải "phần thập phân của $$\sqrt{2}$$ không kết thúc nên nó vô tỷ". Nhiều số hữu tỷ có phần thập phân không kết thúc ($$1/3=0.333\ldots$$). Số vô tỷ tương đương với phần thập phân không kết thúc *và không tuần hoàn*, nhưng chứng minh tính không tuần hoàn không hề dễ hơn lập luận chẵn lẻ.  
 - Không phủ nhận việc xấp xỉ: $$\sqrt{2}$$ *là* giới hạn của các số hữu tỷ; tính vô tỷ chỉ nói nó không bằng một tỷ số, chứ không nói nó không xấp xỉ được.  
 - Bản thân chứng minh này không phân loại mọi số vô tỷ và cũng không chứng minh tính siêu việt ($$\sqrt{2}$$ là số đại số).
@@ -199,7 +199,7 @@ Trong [cuộc trò chuyện với Big Think](https://www.youtube.com/watch?v=OOM
 2. "Điều kiện tối giản chỉ để cho đẹp." Sai: nếu không có điều kiện tối thiểu hoặc lập luận xuống thang, việc "cả hai đều chẵn" chưa phải là mâu thuẫn.  
 3. "Chứng minh cho thấy $$\sqrt{2}$$ không xấp xỉ được bằng số hữu tỷ." Sai.  
 4. "Việc $$p^2$$ chẵn kéo theo $$p$$ chẵn là tính chất riêng của số 2." Sai: với mọi số nguyên tố đều có kết quả tương tự.  
-5. "Khi trình bày ý tưởng chứng minh thì bỏ qua bổ đề về bình phương số lẻ." Sai: bổ đề đó *chính là* mấu chốt; hãy nêu tên nó.
+5. "Khi trình bày ý tưởng chứng minh thì bỏ qua bổ đề về bình phương số lẻ." Sai: bổ đề đó *chính là* quan trọng; hãy nêu tên nó.
 
 ---
 
@@ -211,7 +211,7 @@ Tóm tắt để thảo luận (đã đối chiếu với tài liệu viết; **
 
 **Đã được chứng minh** (truyền thống Pythagore / Euclid). Có nhiều chứng minh độc lập (chẵn lẻ, xuống thang, phân tích thừa số duy nhất, chứng minh hình học của Apostol).
 
-### Phát biểu cốt lõi
+### Phát biểu chính
 
 $$\sqrt{2}$$ là số vô tỷ: nếu $$a/b$$ là phân số tối giản với $$a^2=2b^2$$ thì $$a$$ và $$b$$ đều chẵn, mâu thuẫn.
 
@@ -230,12 +230,12 @@ $$\sqrt{2}$$ là số vô tỷ: nếu $$a/b$$ là phân số tối giản với 
 
 ## Nguồn video (bộ tư liệu nghiên cứu video)
 
-Video dùng để **định hướng và làm quen với không khí nghiên cứu**, không thay thế chứng minh hay bài báo gốc với những khẳng định then chốt. Đánh giá chi tiết: `research/video-research/irrationality-sqrt2/`.
+Video dùng để **định hướng và làm quen với không khí nghiên cứu**, không thay thế chứng minh hay bài báo gốc với những khẳng định quan trọng. Đánh giá chi tiết: `research/video-research/irrationality-sqrt2/`.
 
 **Thứ tự gợi ý**
 
 1. **Định hướng** — D!NG — A Proof That The Square Root of Two Is Irrational: [https://www.youtube.com/watch?v=LmpLlcNjPj0](https://www.youtube.com/watch?v=LmpLlcNjPj0).  
-2. **Cốt lõi** — Wrath of Math — Most Beautiful Proof √2 irrational (chứng minh hình học của Apostol): [https://www.youtube.com/watch?v=NegYPgMAua4](https://www.youtube.com/watch?v=NegYPgMAua4).  
+2. **Ý chính** — Wrath of Math — Most Beautiful Proof √2 irrational (chứng minh hình học của Apostol): [https://www.youtube.com/watch?v=NegYPgMAua4](https://www.youtube.com/watch?v=NegYPgMAua4).  
 3. **Tổng quan** — Tipping Point Math — 5 Best Proofs √2 irrational: [https://www.youtube.com/watch?v=zEXcsZo4hOQ](https://www.youtube.com/watch?v=zEXcsZo4hOQ).  
 4. **Nền tảng** — Khan Academy — Proof √2 is irrational: [https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:irrational-numbers/x2f8bb11595b61c86:proofs-concerning-irrational-numbers/v/proof-that-square-root-of-2-is-irrational](https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:irrational-numbers/x2f8bb11595b61c86:proofs-concerning-irrational-numbers/v/proof-that-square-root-of-2-is-irrational).  
 
@@ -268,7 +268,7 @@ Danh sách URL đầy đủ: `research/video-research/irrationality-sqrt2/refere
 ### Video (thứ tự gợi ý)
 
 - D!NG — A Proof That The Square Root of Two Is Irrational (Định hướng): https://www.youtube.com/watch?v=LmpLlcNjPj0
-- Wrath of Math — Most Beautiful Proof √2 irrational (Apostol geometric) (Cốt lõi): https://www.youtube.com/watch?v=NegYPgMAua4
+- Wrath of Math — Most Beautiful Proof √2 irrational (Apostol geometric) (Chính): https://www.youtube.com/watch?v=NegYPgMAua4
 - Tipping Point Math — 5 Best Proofs √2 irrational (Tổng quan): https://www.youtube.com/watch?v=zEXcsZo4hOQ
 - Khan Academy — Proof √2 is irrational (Nền tảng): https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:irrational-numbers/x2f8bb11595b61c86:proofs-concerning-irrational-numbers/v/proof-that-square-root-of-2-is-irrational
 
@@ -294,7 +294,7 @@ Danh sách URL đầy đủ: `research/video-research/irrationality-sqrt2/refere
 
 ## Khuôn mẫu chứng minh phản chứng cổ điển
 
-Giả sử $$\sqrt{2}=p/q$$ tối giản; suy ra $$p$$ và $$q$$ đều chẵn, mâu thuẫn. Khuôn mẫu này dạy ta: (1) làm việc trong $$\mathbb{Z}$$, (2) dùng tính chẵn lẻ hoặc định giá, (3) điều kiện tối giản là giả thiết then chốt. Mở rộng: $$\sqrt{d}$$ với $$d$$ không có ước chính phương; về sau sẽ liên hệ với mở rộng trường.
+Giả sử $$\sqrt{2}=p/q$$ tối giản; suy ra $$p$$ và $$q$$ đều chẵn, mâu thuẫn. Khuôn mẫu này dạy ta: (1) làm việc trong $$\mathbb{Z}$$, (2) dùng tính chẵn lẻ hoặc định giá, (3) điều kiện tối giản là giả thiết quan trọng. Mở rộng: $$\sqrt{d}$$ với $$d$$ không có ước chính phương; về sau sẽ liên hệ với mở rộng trường.
 
 ## Vì sao một bài "dễ" vẫn nằm trong chương các chứng minh nổi tiếng
 

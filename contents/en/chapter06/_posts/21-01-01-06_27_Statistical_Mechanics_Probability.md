@@ -16,9 +16,9 @@ This bridge map deepens §4 of the [mathematical physics hub]({{ site.baseurl }}
 
 ---
 
-## Key ideas: What Three Pillars Anchor Mathematical Statistical Mechanics?
+## Key ideas: What Three Main parts Anchor Mathematical Statistical Mechanics?
 
-If you know undergraduate probability (expectations, law of large numbers, and the softmax function in machine learning), three clear pillars unlock this entire field:
+If you know undergraduate probability (expectations, law of large numbers, and the softmax function in machine learning), three clear main parts unlock this entire field:
 
 ### 1. Boltzmann–Gibbs Weights and the Energy–Entropy Tug-of-War
 The familiar softmax function in neural networks is literally the **Boltzmann–Gibbs distribution** $$p(s) = \frac{1}{Z}e^{-\beta E(s)}$$ with inverse temperature $$\beta = 1/(k_B T)$$. Every equilibrium phenomenon is a tug-of-war between **energy** (pulling the system toward low-energy ordered states) and **entropy** (the overwhelming number of disordered configurations): at high $$T$$ ($$\beta \to 0$$) entropy wins (gas/paramagnet); at low $$T$$ ($$\beta \to \infty$$) energy wins (crystal/ferromagnet).

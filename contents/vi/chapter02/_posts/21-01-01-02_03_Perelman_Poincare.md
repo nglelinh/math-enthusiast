@@ -88,7 +88,7 @@ Câu hỏi này trở thành một trong **bảy Bài toán Thiên niên kỷ c�
 
 ---
 
-## 2. Giả thuyết hình học hóa của Thurston: một bức tranh lớn hơn
+## 2. Giả thuyết hình học hóa của Thurston: một tổng quan hơn
 
 Một nguyên lý mạnh hơn nhiều là **giả thuyết hình học hóa của William Thurston** (thập niên 1980): mọi đa tạp 3 chiều đóng đều có thể cắt dọc theo các mặt cầu và mặt xuyến cốt yếu thành các mảnh, mỗi mảnh mang một trong **tám hình học thuần nhất** (cầu, Euclid, hyperbolic, và năm hình học khác như $$\mathrm{Nil}$$, $$\mathrm{Sol}$$, các hình học tích $$S^2 \times \mathbb{R}$$, $$H^2 \times \mathbb{R}$$, và phủ phổ dụng của $$\mathrm{SL}_2(\mathbb{R})$$).
 

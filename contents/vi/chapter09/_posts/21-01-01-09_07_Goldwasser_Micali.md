@@ -94,7 +94,7 @@ Chọn $$p = 3,\ q = 5 \implies N = 15$$. Các số bình phương (thặng dư 
 2. **Soundness:** nếu statement sai, mọi prover gian (dù mạnh) bị từ chối với xác suất cao (hoặc knowledge soundness: có thể trích witness).  
 3. **Zero-knowledge:** verifier không học gì *ngoài* tính đúng của statement—formal qua **simulator**: mọi thứ verifier thấy có thể mô phỏng mà không cần witness.
 
-### Giải thích: Ba trụ cột biến "chứng minh" thành giao thức Zero-Knowledge
+### Giải thích: Ba phần chính biến "chứng minh" thành giao thức Zero-Knowledge
 
 1. **Cam kết trước khi bị hỏi (Commitment):** ở mỗi vòng, người chứng minh (Peggy) xáo trộn ngẫu nhiên 3 màu bí mật của đồ thị rồi khóa màu từng đỉnh vào các hộp kín gửi cho Victor — nhờ vậy Peggy không thể đổi màu sau khi biết Victor hỏi cạnh nào.
 2. **Thách thức ngẫu nhiên để bẫy kẻ gian (Soundness):** Victor chọn ngẫu nhiên 1 cạnh $$(u,v)$$ trong $$\lvert E\rvert$$ cạnh và yêu cầu mở 2 hộp đầu mút. Nếu Peggy gian dối (đồ thị không tô được 3 màu), phải có ít nhất 1 cạnh cùng màu nên xác suất bị bắt mỗi vòng ít nhất $$1/\lvert E\rvert$$; lặp $$20\lvert E\rvert$$ vòng khiến xác suất lọt lưới giảm xuống $$e^{-20} < 10^{-8}$$!
@@ -220,7 +220,7 @@ Nhân hai ciphertext GM (mod $$n$$) cho ciphertext của XOR hai bit—ví dụ 
 | DH / RSA | Cửa sập số học trên kênh công cộng |
 | Goldwasser–Micali | Định nghĩa an ninh + zero-knowledge |
 
-Đọc theo thứ tự: từ “cái gì tính được” tới “cái gì tính được *hiệu quả*,” tới “cái gì *chứng minh được là khó đủ* để tin cậy.” Đó là xương sống toán học tính toán trong khóa *Math Enthusiast*.
+Đọc theo thứ tự: từ “cái gì tính được” tới “cái gì tính được *hiệu quả*,” tới “cái gì *chứng minh được là khó đủ* để tin cậy.” Đó là phần chính toán học tính toán trong khóa *Math Enthusiast*.
 
 ## Video tham khảo
 

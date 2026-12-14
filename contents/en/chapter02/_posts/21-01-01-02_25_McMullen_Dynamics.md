@@ -47,7 +47,7 @@ In parameter space $$c \in \mathbb{C}$$, the **Mandelbrot set** collects all $$c
 ### 2. Teichmüller space $$\mathcal{T}(S)$$
 For a closed orientable surface $$S$$ of genus $$g \ge 2$$, **Teichmüller space** $$\mathcal{T}(S)$$ parametrizes all marked hyperbolic (or Riemann surface) structures on $$S$$—a smooth cell of real dimension $$6g - 6$$. Quotienting out the markings by the mapping class group produces **moduli space** $$\mathcal{M}_g$$ (the stage of [Mirzakhani’s lecture]({{ site.baseurl }}/contents/en/chapter02/02_05_Mirzakhani_Moduli/)).
 
-### 3. Sullivan’s dictionary—the bridge between 2D iteration and 3D hyperbolic geometry
+### 3. Sullivan’s dictionary—the link between 2D iteration and 3D hyperbolic geometry
 A **Kleinian group** (a discrete subgroup of Möbius maps $$\mathrm{PSL}(2,\mathbb{C})$$) acts conformally on the Riemann sphere at infinity (splitting it into a domain of discontinuity and a fractal **limit set**, just like Fatou and Julia!) while simultaneously acting by isometries on **hyperbolic 3-space** $$\mathbb{H}^3$$ inside! **Dennis Sullivan** mapped out a deep dictionary between rational maps and Kleinian groups—and McMullen turned that dictionary into analytic proofs.
 
 ---

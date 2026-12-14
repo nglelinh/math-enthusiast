@@ -14,9 +14,9 @@ The geometric engine behind that $$720^\circ$$ symmetry is the trio of **Spin gr
 
 ---
 
-## Key ideas: What Three Pillars Build Spinors, Clifford Algebras, and Spin Geometry?
+## Key ideas: What Three Main parts Build Spinors, Clifford Algebras, and Spin Geometry?
 
-With undergraduate linear algebra ($$3 \times 3$$ rotation matrices, complex numbers, Pauli matrices) and second-order PDEs (wave equation, Laplacian), you can grasp all three pillars without any mysticism:
+With undergraduate linear algebra ($$3 \times 3$$ rotation matrices, complex numbers, Pauli matrices) and second-order PDEs (wave equation, Laplacian), you can grasp all three main parts without any mysticism:
 
 ### 1. Spin Groups and the Double Cover of Rotations
 The space of 3D rotations $$SO(3)$$ has a curious topological twist: a closed loop corresponding to a $$360^\circ$$ rotation cannot be continuously shrunk to the identity, whereas a $$720^\circ$$ loop *can*! Its fundamental group is $$\mathbb{Z}/2\mathbb{Z}$$, and its simply connected **double cover** is $$\mathrm{Spin}(3) \cong SU(2)$$, in which two opposite matrices $$+U$$ and $$-U$$ project to the exact same physical 3D rotation. Because quantum states are only defined up to phase, quantum mechanics naturally allows representations of the double cover $$SU(2)$$—those are **spinors** (spin-$$1/2$$ particles).

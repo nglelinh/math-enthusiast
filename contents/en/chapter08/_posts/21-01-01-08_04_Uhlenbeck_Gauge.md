@@ -32,7 +32,7 @@ After this lecture you should be able to explain gauge theory’s basic objects 
 
 ## Key ideas: What Are Geometric Analysis and Gauge Theory, and What Do They Study?
 
-Hearing **geometric analysis** and **gauge theory** together can make an undergraduate think immediately of dense particle-physics textbooks. At heart, however, they stand on three intuitive geometric pillars:
+Hearing **geometric analysis** and **gauge theory** together can make an undergraduate think immediately of dense particle-physics textbooks. At heart, however, they stand on three intuitive geometric main parts:
 
 ### 1. Bundles and Connections
 Picture the surface of the Earth (a manifold $$M$$). At every point on the globe, attach an "internal space"—say, a clock face or a local coordinate frame measuring a particle’s quantum phase. The collection of all these internal spaces over every point of $$M$$ is a **bundle**. The catch is that there is no built-in "12 o’clock" shared between Hanoi and New York. A **connection** $$A$$ is a rule for *parallel transport*: it tells you how to carry an internal vector smoothly along a path from one point to another without introducing arbitrary twist.
@@ -122,7 +122,7 @@ This is the same philosophical family as bubbling for harmonic maps, singularity
 
 ## 3. Analytic breakthroughs associated with Uhlenbeck
 
-Several pillars of the modern toolkit are tightly linked to Uhlenbeck’s work and to the school she helped form.
+Several main parts of the modern toolkit are tightly linked to Uhlenbeck’s work and to the school she helped form.
 
 ### Uhlenbeck compactness
 

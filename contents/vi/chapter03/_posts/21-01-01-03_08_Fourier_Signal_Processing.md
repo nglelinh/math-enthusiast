@@ -38,7 +38,7 @@ Sau bài học, bạn có thể:
 
 Nếu đại số tuyến tính dạy ta cách xoay hệ trục tọa độ trong không gian 3D để nhìn một hình khối dễ hơn, thì **giải tích Fourier (Fourier analysis / harmonic analysis)** làm đúng việc đó cho **không gian các hàm số và tín hiệu**.
 
-Thay vì mô tả một đoạn âm thanh bằng giá trị áp suất tại từng phần nghìn giây (miền thời gian), giải tích Fourier chiếu tín hiệu đó lên một "hệ trục tọa độ trực giao" đặc biệt gồm các sóng thuần túy $$e^{i\omega t}$$ ở từng tần số $$\omega$$ (miền tần số). Phép đổi góc nhìn này cực kỳ quyền lực vì ba lý do:
+Thay vì mô tả một đoạn âm thanh bằng giá trị áp suất tại từng phần nghìn giây (miền thời gian), giải tích Fourier chiếu tín hiệu đó lên một "hệ trục tọa độ trực giao" đặc biệt gồm các sóng thuần túy $$e^{i\omega t}$$ ở từng tần số $$\omega$$ (miền tần số). Phép đổi cách nhìn này cực kỳ quyền lực vì ba lý do:
 
 1. **Làm đơn giản hóa phép tính:** phép lấy đạo hàm (vi phân) và phép tích chập (lọc tín hiệu) vốn phức tạp trong miền thời gian bỗng biến thành **phép nhân đại số thông thường** trong miền tần số.
 2. **Nén chặt thông tin:** ảnh chụp tự nhiên và tiếng nói trông dày đặc ở miền điểm ảnh/thời gian, nhưng sang miền tần số thì năng lượng tập trung vào rất ít hệ số quan trọng.
@@ -96,7 +96,7 @@ $$
 f(x)=\int\hat f(\xi)e^{2\pi i x\xi}\,d\xi
 $$
 
-(với các giả thiết phù hợp; vị trí của hệ số $$2\pi$$ tùy quy ước). Dưới lăng kính này: lấy đạo hàm biến thành nhân với $$2\pi i \xi$$; tích chập biến thành phép nhân; dịch chuyển thời gian biến thành xoay pha.
+(với các giả thiết phù hợp; vị trí của hệ số $$2\pi$$ tùy quy ước). Theo cách nhìn này: lấy đạo hàm biến thành nhân với $$2\pi i \xi$$; tích chập biến thành phép nhân; dịch chuyển thời gian biến thành xoay pha.
 
 **Lọc tín hiệu.** Muốn loại bỏ tiếng ù điện 50 Hz trong một bản thu âm phỏng vấn, ta chỉ cần biến đổi Fourier đoạn thu âm, nhân các hệ số quanh tần số 50 Hz với $$0$$ (lọc chắn dải — notch filter), rồi biến đổi ngược lại! Radio, bộ chỉnh âm (equalizer) và tai nghe chống ồn đều vận hành theo đúng nguyên lý đó.
 
@@ -219,7 +219,7 @@ Máy chụp cộng hưởng từ (MRI) không hề "chụp ảnh trực tiếp" 
 
 Để bác sĩ nhìn thấy hình ảnh não hay khớp gối trên màn hình, máy tính thực hiện **biến đổi Fourier ngược 2D bằng FFT**! Các kỹ thuật MRI tăng tốc hiện đại dùng cảm biến nén (lấy mẫu thưa hơn trong không gian k rồi khôi phục bằng tối ưu hóa) giúp rút ngắn thời gian bệnh nhân phải nằm bất động trong lồng máy từ hàng chục phút xuống còn vài phút.
 
-**Cơ chế.** *Vật lý của spin mã hóa không gian thành tần số; giải tích Fourier là chìa khóa dịch ngược tần số thành hình ảnh giải phẫu.*
+**Cơ chế.** *Vật lý của spin mã hóa không gian thành tần số; giải tích Fourier là điều quan trọng dịch ngược tần số thành hình ảnh giải phẫu.*
 
 Các ứng dụng anh em: chụp cắt lớp CT (biến đổi Radon và chiếu ngược có lọc), radar, và tinh thể học tia X (ảnh nhiễu xạ là biên độ của biến đổi Fourier cấu trúc phân tử — chính là cách khám phá cấu trúc xoắn kép DNA!).
 
@@ -271,8 +271,8 @@ Video dùng để **định hướng và xây dựng trực giác**, không thay
 
 **Thứ tự xem gợi ý**
 
-1. **Cốt lõi** — 3Blue1Brown — But what is a Fourier series?: [https://www.youtube.com/watch?v=r6sGWTCMz2k](https://www.youtube.com/watch?v=r6sGWTCMz2k).
-2. **Cốt lõi** — 3Blue1Brown — But what is the Fourier Transform?: [https://www.youtube.com/watch?v=spUNpyF58BY](https://www.youtube.com/watch?v=spUNpyF58BY).
+1. **Ý chính** — 3Blue1Brown — But what is a Fourier series?: [https://www.youtube.com/watch?v=r6sGWTCMz2k](https://www.youtube.com/watch?v=r6sGWTCMz2k).
+2. **Ý chính** — 3Blue1Brown — But what is the Fourier Transform?: [https://www.youtube.com/watch?v=spUNpyF58BY](https://www.youtube.com/watch?v=spUNpyF58BY).
 3. **Tổng quan** — 3Blue1Brown — trang tổng hợp về Fourier: [https://www.3blue1brown.com/topics/fourier-transform](https://www.3blue1brown.com/topics/fourier-transform).
 4. **Nền tảng** — Stanford EE261 (khóa học xử lý tín hiệu): [https://see.stanford.edu/Course/EE261](https://see.stanford.edu/Course/EE261).
 5. **Nền tảng** — MIT OCW 6.003 Signals and Systems: [https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/](https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/).
@@ -325,7 +325,7 @@ Danh sách URL đầy đủ (mọi đường dẫn tìm được khi nghiên c�
 
 - [Phương trình vi phân → Ứng dụng]({{ site.baseurl }}/contents/vi/chapter03/03_09_Differential_Equations_Applications/).  
 - Nghiên cứu thuần túy: [Wang]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/), [Kakeya]({{ site.baseurl }}/contents/vi/chapter01/01_08_Kakeya_Conjecture/).  
-- Viết lại cơ chế cốt lõi trong một đoạn; ghi lại một câu hỏi còn mở.
+- Viết lại cơ chế chính trong một đoạn; ghi lại một câu hỏi còn mở.
 
 ## Video tham khảo
 

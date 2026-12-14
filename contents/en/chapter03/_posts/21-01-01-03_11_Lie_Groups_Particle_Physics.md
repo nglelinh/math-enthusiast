@@ -18,7 +18,7 @@ That triumph revealed a profound truth: at the deepest level of physics, **symme
 
 When we hear “symmetry,” we often picture a snowflake or a square: rotate by $$90^\circ$$ and it matches itself—a **finite (discrete) symmetry group**. Yet a circle or a sphere can rotate smoothly by *any* continuous angle $$\theta \in [0, 2\pi)$$!
 
-In the late nineteenth century, Norwegian mathematician Sophus Lie fused **algebra** (group multiplication) with **calculus/geometry** (smooth manifolds) to create **Lie theory**, built on **three pillars**:
+In the late nineteenth century, Norwegian mathematician Sophus Lie fused **algebra** (group multiplication) with **calculus/geometry** (smooth manifolds) to create **Lie theory**, built on **three main parts**:
 
 1. **Lie Groups:** Smooth, continuous families of symmetry transformations—such as 3D rotations $$SO(3)$$ or complex unitary matrices $$SU(n)$$.
 2. **Lie Algebras:** Zoom in infinitesimally close to the identity transformation (tiny angle $$\varepsilon$$). The “instantaneous rotation velocities” form a flat vector space—the **Lie algebra**—equipped with the commutator bracket $$[X, Y] = XY - YX$$ recording whether order of transformations matters.

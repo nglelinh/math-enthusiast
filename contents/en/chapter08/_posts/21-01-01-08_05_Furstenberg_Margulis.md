@@ -34,7 +34,7 @@ After this lecture you should be able to define ergodic theory as the study of a
 
 ## Key ideas: What Are Ergodic Theory, Dynamical Systems, and Lie Groups, and What Do They Study?
 
-If you graduated in science or engineering and took probability or differential equations, three pillars unlock the entire world of Furstenberg and Margulis without requiring a graduate textbook:
+If you graduated in science or engineering and took probability or differential equations, three main parts unlock the entire world of Furstenberg and Margulis without requiring a graduate textbook:
 
 ### 1. Dynamical Systems and Orbits
 A **dynamical system** is any rule describing how a state evolves over time. In discrete time, we have a space $$X$$ and a map $$T: X \to X$$; starting at a point $$x$$, we follow its **orbit** $$x, Tx, T^2x, T^3x, \dots$$. The simplest example is an **irrational rotation on a circle**: at each step, jump forward by an irrational fraction of a full turn (say $$\sqrt{2}$$). The orbit never repeats its starting point and gradually spreads evenly around the entire circle.

@@ -16,7 +16,7 @@ In **2004** (only the second year of the Abel Prize), **Sir Michael Francis Atiy
 > “for their discovery and proof of the index theorem, bringing together topology, geometry and analysis, and their outstanding role in building new bridges between mathematics and theoretical physics.”  
 > — [Abel Prize Committee citation](https://abelprize.no/abel-prize-laureates/2004)
 
-Not only did the Atiyah–Singer Index Theorem unify four classical pillars of geometry under one roof, it later became a glowing bridge connecting pure mathematics to quantum field theory, topological insulators, and string theory. Official materials: [abelprize.no](https://abelprize.no/).
+Not only did the Atiyah–Singer Index Theorem unify four classical main parts of geometry under one roof, it later became a glowing bridge connecting pure mathematics to quantum field theory, topological insulators, and string theory. Official materials: [abelprize.no](https://abelprize.no/).
 
 **Lesson arc:** Key ideas (differential topology & characteristic classes, elliptic operators, analytic vs. topological index) → Explanation: verifying index invariance on a $$2\times 3$$ matrix, a Toeplitz shift on $$S^1$$, and Gauss–Bonnet on a sphere $$S^2_R$$ by hand → From combing a hairy ball to four classical special cases and bridges to physics.
 
@@ -32,13 +32,13 @@ After this lecture you should be able to state the **Atiyah–Singer index theor
 
 ## Key ideas: What Are Differential Topology, Elliptic Operators, and Index Theory, and What Do They Study?
 
-The Atiyah–Singer Index Theorem stands at the crossroads of three major mathematical territories. Anchor each pillar before stepping into the formula:
+The Atiyah–Singer Index Theorem stands at the crossroads of three major mathematical territories. Anchor each main part before stepping into the formula:
 
 ### 1. Differential Topology and Characteristic Classes
 Where geometry measures distances and angles, **topology** tracks properties that survive stretching without tearing—like the number of holes in a surface, recorded by the **Euler characteristic** $$\chi$$ (sphere $$\chi = 2$$, donut $$\chi = 0$$). In higher dimensions, spaces carry twisted vector bundles (like a Möbius strip compared to an untwisted cylinder), and topologists generalize $$\chi$$ into **characteristic classes** (Chern, Pontryagin, Todd, $$\hat{A}$$-genus) that measure global twisting.
 
 ### 2. Elliptic Differential Operators
-Linear PDEs come in three famous flavors: wave (hyperbolic), heat (parabolic), and Laplace’s equation $$\Delta u = u_{xx} + u_{yy} = 0$$ (**elliptic**). The superpower of elliptic operators is strong smoothing: on a closed, boundaryless space (**compact manifold**, like a sphere or torus), both their solution space and obstruction space are **finite-dimensional** (the Fredholm property)—behaving like a finite linear system!
+Linear PDEs come in three famous flavors: wave (hyperbolic), heat (parabolic), and Laplace’s equation $$\Delta u = u_{xx} + u_{yy} = 0$$ (**elliptic**). The strength of elliptic operators is strong smoothing: on a closed, boundaryless space (**compact manifold**, like a sphere or torus), both their solution space and obstruction space are **finite-dimensional** (the Fredholm property)—behaving like a finite linear system!
 
 ### 3. Analytic Index vs. Topological Index
 For a linear operator $$D$$, the number of solutions $$\dim \ker D$$ can jump abruptly if you wiggle the coefficients. Yet the difference **$$\mathrm{ind}(D) = \dim \ker D - \dim \mathrm{coker}\, D$$** is rock-solid: whenever a new solution appears, a matching obstruction appears in $$\mathrm{coker}\, D$$ so the difference never budges! Because this integer is invariant under continuous deformations, it must be topological—and Atiyah–Singer gives its exact integral formula.
@@ -170,7 +170,7 @@ About 3 min 13 s, silent for now (on-screen text is in Vietnamese; Vietnamese na
 
 ## 3. Classical special cases (feel the theorem)
 
-You do not need the full K-theoretic machinery to feel why the result is world-changing. Several pillars of geometry reappear as index computations.
+You do not need the full K-theoretic machinery to feel why the result is world-changing. Several main parts of geometry reappear as index computations.
 
 ### Euler characteristic and Gauss–Bonnet flavor
 

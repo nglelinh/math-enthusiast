@@ -13,7 +13,7 @@ In the early 1960s, two young mathematicians at Cambridge—Bryan Birch and Pete
 
 Searching for rational solutions directly is brutally hard, because even the simplest solution can have numerators and denominators dozens of digits long. So they tried a clever detour: instead of hunting over all of $$\mathbb{Q}$$, they asked EDSAC-2 to count solutions modulo primes $$p = 2, 3, 5, 7, \ldots$$—a finite task computers handle effortlessly. Plotting the resulting data revealed an astonishing whisper: **curves with more rational points seemed to have systematically more solutions modulo $$p$$, and that abundance showed up directly in how deeply an analytic function vanished at $$s = 1$$!**
 
-That daring computational discovery became the **Birch and Swinnerton-Dyer (BSD) conjecture**, one of the Clay Millennium Prize Problems. It builds a breathtaking bridge between two worlds of an elliptic curve over $$\mathbb{Q}$$:
+That daring computational discovery became the **Birch and Swinnerton-Dyer (BSD) conjecture**, one of the Clay Millennium Prize Problems. It builds a breathtaking link between two worlds of an elliptic curve over $$\mathbb{Q}$$:
 
 - an **algebraic** invariant: the **rank** $$r$$ of its group of rational points;
 - an **analytic** invariant: the order of vanishing of its **$$L$$-function** at the central point $$s = 1$$.
@@ -41,7 +41,7 @@ After this lecture you should be able to:
 
 ## Key ideas: Algebraic Geometry, Arithmetic Geometry, and $$L$$-Functions
 
-To a university graduate trained in linear algebra and calculus, *algebraic geometry* and *arithmetic geometry* can sound intimidating—yet they rest on three approachable pillars:
+To a university graduate trained in linear algebra and calculus, *algebraic geometry* and *arithmetic geometry* can sound intimidating—yet they rest on three approachable main parts:
 
 ### 1. Algebraic Geometry
 Linear algebra studies solution sets of *degree-1* equations (lines, planes, subspaces). **Algebraic geometry** steps up to higher degrees: shapes defined by **polynomial equations** of degree 2, 3, or higher (circles $$x^2+y^2=1$$, cubics $$y^2 = x^3 + Ax + B$$, higher-dimensional varieties). Its signature strength is two-way translation—turning dry algebra into visual geometry (curvature, intersections, symmetry), and using algebra to compute geometric invariants exactly. Beyond pure math, it underpins robot kinematics, 3D computer vision, satellite error-correcting codes, and cryptography.

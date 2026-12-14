@@ -13,7 +13,7 @@
 
 ### Key ideas
 
-Với sân khấu đó, định lý hồi quy của Poa phát biểu thế này. Nếu ta không thể chẻ nó thành hai phần tách chẻ nó thành hai phần tách biệt mà phép biến đổi không bao giờ trộn biệt mà phép biến đổi không bao giờ trộn lẫn vào nhau. Và đây là trái tim của toàn bộ câu Và đây là trái tim của toàn bộ câu chuyện định lý của Bơ năm chuyện định lý của Bơ năm 1931.
+Với sân khấu đó, định lý hồi quy của Poa phát biểu thế này. Nếu ta không thể chẻ nó thành hai phần tách chẻ nó thành hai phần tách biệt mà phép biến đổi không bao giờ trộn biệt mà phép biến đổi không bao giờ trộn lẫn vào nhau. Và đây là phần chính của toàn bộ câu Và đây là phần chính của toàn bộ câu chuyện định lý của Bơ năm chuyện định lý của Bơ năm 1931.
 
 ### Status / open questions
 

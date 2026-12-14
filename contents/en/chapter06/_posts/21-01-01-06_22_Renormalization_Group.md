@@ -14,7 +14,7 @@ The answer is one of the deepest ideas of twentieth-century mathematical physics
 
 ---
 
-## Key ideas: What Three Pillars Underlie the Renormalization Group?
+## Key ideas: What Three Main parts Underlie the Renormalization Group?
 
 If you have seen dynamical systems and probability as an undergraduate, you have already met the spirit of RG in disguise:
 

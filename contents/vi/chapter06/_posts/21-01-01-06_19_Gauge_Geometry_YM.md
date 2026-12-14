@@ -11,13 +11,13 @@ lesson_type: bridge_flagship
 
 Trong điện từ học cổ điển, các nhà vật lý sớm nhận ra một "sự dư thừa kỳ lạ": cùng một điện trường và từ trường vật lý đo được, nhưng thế vector $$A$$ lại không duy nhất — bạn có thể cộng thêm gradient của một hàm tùy ý ($$A \mapsto A + d\lambda$$) mà cường độ trường $$F = dA$$ vẫn y nguyên. Thoạt nhìn, người ta tưởng đó chỉ là chuyện tiện lợi về ký hiệu toán học. Nhưng năm 1954, Dương Chấn Ninh (Chen-Ning Yang) và Robert Mills đặt một câu hỏi táo bạo: điều gì xảy ra nếu ta mở rộng sự tự do đổi hệ quy chiếu nội tại ấy từ nhóm đường tròn giao hoán $$U(1)$$ sang các nhóm quay không giao hoán như $$SU(2)$$ hay $$SU(3)$$? Hai mươi năm sau, cộng đồng toán học và vật lý sửng sốt nhận ra hai bên đang nói về cùng một đối tượng: **trường gauge chính là một liên thông (connection) trên phân thớ chính, còn cường độ trường chính là độ cong (curvature) của liên thông đó.**
 
-Đây là **bài cầu nối chính** của nhánh Vật lý–Toán: một cơ chế hình học duy nhất làm khung xương cho Mô hình chuẩn của vật lý hạt, cho giải tích hình học cổ điển (Uhlenbeck, Donaldson), và cho bài toán Thiên niên kỷ còn mở [khe khối lượng Yang–Mills]({{ site.baseurl }}/contents/vi/chapter01/01_10_Yang_Mills_Mass_Gap/). Nên đọc sau bài [nhóm Lie]({{ site.baseurl }}/contents/vi/chapter03/03_11_Lie_Groups_Particle_Physics/) và đọc song song với bài [vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).
+Đây là **bài liên kết chính** của nhánh Vật lý–Toán: một cơ chế hình học duy nhất làm khung xương cho Mô hình chuẩn của vật lý hạt, cho giải tích hình học cổ điển (Uhlenbeck, Donaldson), và cho bài toán Thiên niên kỷ còn mở [khe khối lượng Yang–Mills]({{ site.baseurl }}/contents/vi/chapter01/01_10_Yang_Mills_Mass_Gap/). Nên đọc sau bài [nhóm Lie]({{ site.baseurl }}/contents/vi/chapter03/03_11_Lie_Groups_Particle_Physics/) và đọc song song với bài [vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).
 
 ---
 
 ## Kiến thức cần nhớ: Hình học vi phân, Phân thớ chính và Lý thuyết trường chuẩn nghiên cứu những gì?
 
-Với hành trang giải tích nhiều biến và ma trận đại học, bạn có thể nắm trọn ba trụ cột của **hình học trường chuẩn (gauge geometry)** qua ẩn dụ tỉ giá hối đoái và vận chuyển song song:
+Với hành trang giải tích nhiều biến và ma trận đại học, bạn có thể nắm trọn ba phần chính của **hình học trường chuẩn (gauge geometry)** qua ẩn dụ tỉ giá hối đoái và vận chuyển song song:
 
 ### 1. Phân thớ chính (Principal Bundle) — "hệ quy chiếu nội tại ở từng điểm"
 Hãy tưởng tượng mỗi điểm $$x$$ trên bản đồ không–thời gian $$M$$ có một "đồng tiền nội tệ" hay một "hệ trục quay nội tại" riêng, được mô tả bởi một nhóm Lie $$G$$ (chẳng hạn $$U(1)$$ là vòng tròn pha, $$SU(2)$$ là nhóm quay spin/isospin, $$SU(3)$$ là đối xứng màu). Toàn bộ các bản sao của $$G$$ dính mượt mà lên từng điểm của $$M$$ tạo thành một **phân thớ chính**. Điểm tinh tế của tô pô là ở cấp toàn cục, phân thớ có thể bị "xoắn" (giống dải Möbius khác hình trụ) nên không phải lúc nào cũng chọn được một hệ quy chiếu chung cho cả không gian.
@@ -159,7 +159,7 @@ là một bất biến tô pô nhận giá trị nguyên (số Chern thứ hai, 
 
 **Về vật lý.** Instanton mô tả hiệu ứng đường hầm lượng tử giữa các chân không khác nhau, tạo nên cấu trúc chân không $$\theta$$, và tham gia vào các quy tắc chọn liên quan đến dị thường. **Về toán học.** Cũng số nguyên đó đánh dấu các thành phần liên thông của không gian moduli và là nền tảng cho các phép dựng kiểu Donaldson.
 
-Bạn không cần học đầy đủ lý thuyết Chern–Weil, chỉ cần nắm bài học cốt lõi: **một phiếm hàm năng lượng trên các liên thông "nhìn thấy" được tô pô**, vì vậy giải tích và tô pô đại số phải làm việc cùng nhau.
+Bạn không cần học đầy đủ lý thuyết Chern–Weil, chỉ cần nắm bài học chính: **một phiếm hàm năng lượng trên các liên thông "nhìn thấy" được tô pô**, vì vậy giải tích và tô pô đại số phải làm việc cùng nhau.
 
 ---
 
@@ -209,7 +209,7 @@ Lượng tử hóa bức tranh hình học nghĩa là định nghĩa một lý t
 
 ## 9. Các phép đối ngẫu và những phát triển hiện đại
 
-Đối ngẫu điện–từ, đối ngẫu S của Yang–Mills siêu đối xứng, và cầu nối Langlands hình học xem xét **cả một họ lý thuyết** liên hệ với nhau qua các phép đối ngẫu, thay vì một Lagrangian duy nhất ([Nguyên lý đối ngẫu]({{ site.baseurl }}/contents/vi/chapter06/06_12_Duality_Principle/)). Đối xứng gương và AdS/CFT mở rộng cuộc đối thoại "hình học từ trường, trường từ hình học". Luôn ghi rõ: đâu là định lý, đâu là chương trình dựa trên giả thuyết.
+Đối ngẫu điện–từ, đối ngẫu S của Yang–Mills siêu đối xứng, và liên kết Langlands hình học xem xét **cả một họ lý thuyết** liên hệ với nhau qua các phép đối ngẫu, thay vì một Lagrangian duy nhất ([Nguyên lý đối ngẫu]({{ site.baseurl }}/contents/vi/chapter06/06_12_Duality_Principle/)). Đối xứng gương và AdS/CFT mở rộng cuộc đối thoại "hình học từ trường, trường từ hình học". Luôn ghi rõ: đâu là định lý, đâu là chương trình dựa trên giả thuyết.
 
 ---
 

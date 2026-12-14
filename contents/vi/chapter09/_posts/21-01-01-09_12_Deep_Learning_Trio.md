@@ -78,7 +78,7 @@ Các thuật toán SGD và Adam cập nhật $$\theta$$ bằng gradient ước l
 
 ### Ví dụ làm từng bước: Chạy tay 1 bước lan truyền xuôi–ngược và 1 phép tích chập 2×2
 
-Để thấy rõ mạng nơ-ron không hề có "ma thuật", hãy tự tay thực hiện hai phép tính cốt lõi nhất của học sâu:
+Để thấy rõ mạng nơ-ron không hề có "ma thuật", hãy tự tay thực hiện hai phép tính chính nhất của học sâu:
 
 **Phần A — Một bước huấn luyện mạng 2 lớp bằng lan truyền ngược.** Xét mạng cực nhỏ đầu vào $$x = 2$$, nhãn mục tiêu $$y = 1$$, hai trọng số khởi tạo $$w_1 = 0{,}5$$ và $$w_2 = 1{,}5$$ (bỏ hệ số lệch để tính nhanh), hàm kích hoạt lớp 1 là $$\mathrm{ReLU}(z) = \max(0, z)$$ và hàm mất mát bình phương $$L = \tfrac{1}{2}(\hat{y} - y)^2$$:
 
@@ -170,7 +170,7 @@ Hinton công khai tỏ ra nghi ngờ một số hướng, như mạng capsule ha
 
 ### Học biểu diễn
 
-Bengio hệ thống hóa và truyền bá một mục tiêu: không chỉ làm giảm hàm mất mát trên tập huấn luyện, mà còn học các **đặc trưng tách bạch và dùng lại được**. Các bài tổng quan về học biểu diễn của ông là cầu nối giữa ý tưởng lấy cảm hứng từ khoa học thần kinh và ngôn ngữ tối ưu hóa.
+Bengio hệ thống hóa và truyền bá một mục tiêu: không chỉ làm giảm hàm mất mát trên tập huấn luyện, mà còn học các **đặc trưng tách bạch và dùng lại được**. Các bài tổng quan về học biểu diễn của ông nối giữa ý tưởng lấy cảm hứng từ khoa học thần kinh và ngôn ngữ tối ưu hóa.
 
 ### Chuỗi và cơ chế chú ý
 
@@ -201,7 +201,7 @@ Mạng rất rộng có thể khớp cả nhiễu mà vẫn dự đoán tốt tr
 
 ### Mạng phần dư, chuẩn hóa và kỹ thuật để mạng huấn luyện được
 
-ResNet viết mỗi lớp dưới dạng $$x\mapsto x+f_\theta(x)$$. Nhờ đó gradient có đường đi tắt, và mạng rất sâu trở nên *huấn luyện được*. Chuẩn hóa theo lô (batch normalization) và chuẩn hóa theo lớp (layer normalization) điều chỉnh thang đo của các giá trị kích hoạt. Lịch trình tốc độ học và cách khởi tạo trọng số (He, Xavier) là một nửa thực dụng của câu chuyện “học sâu chạy được”. Nên hiểu rằng đây là việc **thiết kế một hệ động lực rời rạc** (ánh xạ lặp ổn định), chứ không đơn giản là “thêm lớp cho vui”. Phân tích theo thời gian liên tục (dòng gradient, ODE nơ-ron) là cầu nối sang [hệ động lực và tư duy kiểu phương trình đạo hàm riêng]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/). Cách này hữu ích, nhưng chưa thay thế được các thí nghiệm cắt bỏ thành phần (ablation) trong thực nghiệm.
+ResNet viết mỗi lớp dưới dạng $$x\mapsto x+f_\theta(x)$$. Nhờ đó gradient có đường đi tắt, và mạng rất sâu trở nên *huấn luyện được*. Chuẩn hóa theo lô (batch normalization) và chuẩn hóa theo lớp (layer normalization) điều chỉnh thang đo của các giá trị kích hoạt. Lịch trình tốc độ học và cách khởi tạo trọng số (He, Xavier) là một nửa thực dụng của câu chuyện “học sâu chạy được”. Nên hiểu rằng đây là việc **thiết kế một hệ động lực rời rạc** (ánh xạ lặp ổn định), chứ không đơn giản là “thêm lớp cho vui”. Phân tích theo thời gian liên tục (dòng gradient, ODE nơ-ron) là chuyển sang [hệ động lực và tư duy kiểu phương trình đạo hàm riêng]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/). Cách này hữu ích, nhưng chưa thay thế được các thí nghiệm cắt bỏ thành phần (ablation) trong thực nghiệm.
 
 ### Cơ chế chú ý là dạng song tuyến tính kết hợp softmax
 

@@ -286,7 +286,7 @@ Undergrad honesty: you will not “compute a $$D$$-module” fluently after one 
 
 ## Crystal bases: combinatorics shadowing representation theory
 
-Kashiwara’s **crystal bases** give combinatorial skeletons of representations of quantum groups as $$q\to 0$$. Highest-weight data becomes graphs with colored operators; characters and branching rules gain crystal calculus. This is a second infrastructure pillar recognized by Abel 2025: not only PDE-modules, but a combinatorial language now standard in geometric representation theory.
+Kashiwara’s **crystal bases** give combinatorial skeletons of representations of quantum groups as $$q\to 0$$. Highest-weight data becomes graphs with colored operators; characters and branching rules gain crystal calculus. This is a second infrastructure main part recognized by Abel 2025: not only PDE-modules, but a combinatorial language now standard in geometric representation theory.
 
 Tiny $$\mathfrak{sl}_2$$ intuition (slogan only): weights on a line; raising/lowering operators move dots; crystal operators are a $$q=0$$ shadow of the quantum group action. Surveys supply the pictures; this lecture supplies the “why it exists” motivation.
 

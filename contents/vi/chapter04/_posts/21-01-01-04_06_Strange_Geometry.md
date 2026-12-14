@@ -183,10 +183,10 @@ Video dùng để **định hướng và xây dựng trực giác**, không thay
 
 **Thứ tự xem gợi ý**
 
-1. **Cốt lõi** — Vsauce — The Banach–Tarski Paradox: [https://www.youtube.com/watch?v=s86-Z-CbaHA](https://www.youtube.com/watch?v=s86-Z-CbaHA).
+1. **Ý chính** — Vsauce — The Banach–Tarski Paradox: [https://www.youtube.com/watch?v=s86-Z-CbaHA](https://www.youtube.com/watch?v=s86-Z-CbaHA).
 2. **Định hướng** — Numberphile — Unexpected Shapes / dải Möbius (Tokieda): [https://www.youtube.com/watch?v=wKV0GYvR2X8](https://www.youtube.com/watch?v=wKV0GYvR2X8).
 3. **Trực giác** — Numberphile — An Unexpected Twist on Möbius Strips: [https://www.youtube.com/watch?v=izIKV98Awnw](https://www.youtube.com/watch?v=izIKV98Awnw).
-4. **Cốt lõi** — Numberphile — Space-Filling Curves: [https://www.youtube.com/watch?v=x-DgL49CFlM](https://www.youtube.com/watch?v=x-DgL49CFlM).
+4. **Ý chính** — Numberphile — Space-Filling Curves: [https://www.youtube.com/watch?v=x-DgL49CFlM](https://www.youtube.com/watch?v=x-DgL49CFlM).
 5. **Nâng cao (nhẹ)** — Mặt cầu có sừng Alexander (Wikipedia): [https://en.wikipedia.org/wiki/Alexander_horned_sphere](https://en.wikipedia.org/wiki/Alexander_horned_sphere).
 6. **Định hướng** — Numberphile — Klein Bottles: [https://www.youtube.com/watch?v=AAsICMPwGPY](https://www.youtube.com/watch?v=AAsICMPwGPY).
 

@@ -74,7 +74,7 @@ For Calabi–Yau threefolds, mirror symmetry classically swaps Hodge numbers in 
 
 ## 4. SYZ — mirror symmetry as T-duality
 
-**Strominger–Yau–Zaslow (1996)** proposed a geometric mechanism: both $$X$$ and $$\check X$$ should fiber over a common base by **special Lagrangian** tori, with mirror fibers dual tori (T-duality fiberwise). Singular fibers encode crucial monodromy and discriminant data.
+**Strominger–Yau–Zaslow (1996)** proposed a geometric mechanism: both $$X$$ and $$\check X$$ should fiber over a common base by **special Lagrangian** tori, with mirror fibers dual tori (T-duality fiberwise). Singular fibers encode important monodromy and discriminant data.
 
 | SYZ strength | SYZ hardness |
 |--------------|--------------|

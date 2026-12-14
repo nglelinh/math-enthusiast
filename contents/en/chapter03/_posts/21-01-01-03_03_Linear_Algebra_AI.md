@@ -17,7 +17,7 @@ From Netflix movie recommendations and smartphone face unlock to hundred-billion
 
 ## Key ideas: What Is Linear Algebra and What Does It Study?
 
-Many students first meet linear algebra as a mechanical course on determinants and Gaussian elimination, then forget it after finals. At its heart, **linear algebra** is the mathematics of **high-dimensional geometry** and **transformations that preserve straight lines** (linear maps), organized around **four pillars**:
+Many students first meet linear algebra as a mechanical course on determinants and Gaussian elimination, then forget it after finals. At its heart, **linear algebra** is the mathematics of **high-dimensional geometry** and **transformations that preserve straight lines** (linear maps), organized around **four main parts**:
 
 1. **Vector Spaces & Coordinates:** Representing any complex object—an image, an audio clip, a sentence, a user profile—as a point in $$\mathbb{R}^d$$ so we can add, scale, and measure distances.
 2. **Matrices as Geometric Transformations:** Instead of viewing a matrix $$W$$ as a static grid of numbers, view it as a machine that *rotates, stretches, shears, or projects* an entire cloud of data into coordinates where classes become separable.

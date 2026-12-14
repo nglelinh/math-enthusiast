@@ -36,7 +36,7 @@ Sau bài này, bạn cần:
 
 ## Kiến thức cần nhớ: Lý thuyết tập hợp và Nền tảng toán học là gì, nghiên cứu những gì?
 
-Mọi ngành toán học bạn từng học ở đại học — từ giải tích, đại số tuyến tính đến xác suất — đều đứng trên cùng một nền móng: **Lý thuyết tập hợp (Set Theory)** và **Logic toán / Nền tảng toán học (Foundations of Mathematics)**. Ngành này đứng trên ba trụ cột lớn:
+Mọi ngành toán học bạn từng học ở đại học — từ giải tích, đại số tuyến tính đến xác suất — đều đứng trên cùng một cơ sở: **Lý thuyết tập hợp (Set Theory)** và **Logic toán / Nền tảng toán học (Foundations of Mathematics)**. Ngành này đứng trên ba phần chính lớn:
 
 ### 1. Đo đạc vô hạn bằng song ánh: Bản số (Cardinal) và Số thứ tự (Ordinal)
 

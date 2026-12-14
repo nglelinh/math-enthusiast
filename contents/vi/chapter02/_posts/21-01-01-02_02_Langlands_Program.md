@@ -12,7 +12,7 @@ Mùa đông năm 1967, một nhà toán học trẻ người Canada tên là Rob
 
 Thế nhưng, trong suốt gần ba thập kỷ, rất nhiều định lý quan trọng bậc nhất của chương trình ấy đều phải treo một dấu ngoặc đầy day dứt ở dòng đầu tiên: *"Giả sử Bổ đề Cơ bản là đúng..."* Chỉ một đẳng thức tích phân địa phương, ban đầu bị tưởng là một bước kiểm tra kỹ thuật phụ nên mới mang cái tên khiêm nhường là **"Bổ đề Cơ bản"** (*Fundamental Lemma*), lại trở thành tảng đá chắn ngang toàn bộ xa lộ. Mọi nỗ lực tính trực tiếp tích phân ấy đều bế tắc ngay khi cỡ ma trận vượt quá 3 hay 4.
 
-Mãi đến cuối thập niên 2000, **Ngô Bảo Châu** (khi đó làm việc tại Université Paris-Sud) đã chọn một lối đi hoàn toàn khác: thay vì cố gắng tính một tích phân $$p$$-adic rối rắm, ông dịch toàn bộ đẳng thức giải tích đó sang ngôn ngữ của **hình học đại số**, biến những con số bí ẩn thành hình dạng của một họ không gian hình học gọi là **phân thớ Hitchin**. Bước ngoặt ấy đã chứng minh trọn vẹn Bổ đề Cơ bản, tháo gỡ nút thắt gần 30 năm và mang về cho ông **Huy chương Fields 2010**. Cần phân biệt rạch ròi ngay từ đầu: Ngô Bảo Châu không "sáng lập" chương trình Langlands, và chứng minh của ông cũng không khép lại toàn bộ chương trình; nhưng nó đã gỡ bỏ chữ *"giả sử"* khỏi hàng loạt định lý trụ cột của toán học hiện đại.
+Mãi đến cuối thập niên 2000, **Ngô Bảo Châu** (khi đó làm việc tại Université Paris-Sud) đã chọn một lối đi hoàn toàn khác: thay vì cố gắng tính một tích phân $$p$$-adic rối rắm, ông dịch toàn bộ đẳng thức giải tích đó sang ngôn ngữ của **hình học đại số**, biến những con số bí ẩn thành hình dạng của một họ không gian hình học gọi là **phân thớ Hitchin**. Bước ngoặt ấy đã chứng minh trọn vẹn Bổ đề Cơ bản, tháo gỡ nút thắt gần 30 năm và mang về cho ông **Huy chương Fields 2010**. Cần phân biệt rạch ròi ngay từ đầu: Ngô Bảo Châu không "sáng lập" chương trình Langlands, và chứng minh của ông cũng không khép lại toàn bộ chương trình; nhưng nó đã gỡ bỏ chữ *"giả sử"* khỏi hàng loạt định lý phần chính của toán học hiện đại.
 
 **Mạch bài học:** Kiến thức cần nhớ (hình học đại số, số $$p$$-adic, giải tích trên nhóm) → Tầm nhìn Langlands qua ví dụ số nhỏ → Công thức vết và bài toán nội soi bằng ma trận $$2\times 2$$ → Bổ đề Cơ bản → Giải thích: từ tích phân đến phân thớ Hitchin và vết Frobenius → Laumon–Ngô đến Ngô (2010) → Hệ quả & phân biệt Langlands số học với Langlands hình học.
 
@@ -24,7 +24,7 @@ Sau bài học, bạn có thể:
 
 - Đặt Bổ đề Cơ bản vào chương trình Langlands và vào bộ máy công thức vết Arthur–Selberg.
 - Giải thích trực giác vì sao hai ma trận đồng dạng trên $$\mathbb{C}$$ nhưng không đồng dạng trên $$\mathbb{R}$$ (hoặc $$\mathbb{Q}_p$$) lại sinh ra **lý thuyết nội soi** (endoscopy).
-- Hiểu được bước chuyển ngôn ngữ cốt lõi: vì sao **đếm điểm trên trường hữu hạn** và **hình học phân thớ Hitchin** có thể chứng minh một đẳng thức tích phân $$p$$-adic.
+- Hiểu được bước chuyển ngôn ngữ chính: vì sao **đếm điểm trên trường hữu hạn** và **hình học phân thớ Hitchin** có thể chứng minh một đẳng thức tích phân $$p$$-adic.
 - Phân biệt kết quả của **Laumon–Ngô (2004)** (cho nhóm unita) với định lý tổng quát của **Ngô (2010)** (cho đại số Lie tổng quát).
 - Phân biệt rõ **Langlands số học** với **Langlands hình học**, và tránh nhầm lẫn giữa **Giải Abel 2018** của Robert Langlands với **Huy chương Fields 2010** của Ngô Bảo Châu.
 
@@ -77,7 +77,7 @@ thông qua các hệ **hàm $$L$$** tương thích với nhau.
 
 ![Cầu Langlands]({{ site.baseurl }}/img/chapter_img/ngo_langlands_bridge.svg)
 
-*Hình. Sơ đồ tương ứng Langlands, với hàm $$L$$ làm cầu nối.*
+*Hình. Sơ đồ tương ứng Langlands, với hàm $$L$$ làm liên kết.*
 
 ### Hai ví dụ làm từng bước để thấy "phép màu" Langlands
 
@@ -172,8 +172,8 @@ $$
 Bổ đề Cơ bản không phải là câu chuyện của một người đơn độc từ vạch xuất phát; nó là một cuộc chạy tiếp sức kéo dài hơn ba thập kỷ:
 
 - **Thập niên 1980 (Xây dựng khung):** Robert Langlands và Diana Shelstad định nghĩa chính xác **hệ số chuyển** $$\Delta(\gamma_H, \gamma)$$ và phát biểu đầy đủ Bổ đề Cơ bản; Robert Kottwitz chỉ ra cách gắn tích phân quỹ đạo với việc đếm điểm trên các đa tạp đại số.
-- **Thập niên 1990 (Những trường hợp riêng & Cầu nối đặc số):** Thomas Hales chứng minh cho nhóm $$\mathrm{Sp}_4$$ bằng tính toán trực tiếp cực kỳ công phu; quan trọng nhất, **Jean-Loup Waldspurger** chứng minh một định lý chuyển đổi tuyệt đẹp: nếu Bổ đề Cơ bản đúng cho **đại số Lie** trên **trường hàm đặc số $$p$$** (như $$\mathbb{F}_q((t))$$ — nơi có đầy đủ công cụ hình học đại số!), thì nó tự động kéo theo trường hợp đặc số 0 ($$\mathbb{Q}_p$$) và trường hợp nhóm!
-- **Laumon–Ngô (2004):** Gérard Laumon và Ngô Bảo Châu chứng minh Bổ đề Cơ bản cho **nhóm unita** $$U(n)$$ bằng cách đưa **phân thớ Hitchin** vào cuộc. Đây là bước đột phá chứng tỏ "lối đi hình học" không chỉ đẹp về lý thuyết mà thực sự giải được bài toán cho mọi số chiều $$n$$.
+- **Thập niên 1990 (Những trường hợp riêng & Liên kết đặc số):** Thomas Hales chứng minh cho nhóm $$\mathrm{Sp}_4$$ bằng tính toán trực tiếp cực kỳ công phu; quan trọng nhất, **Jean-Loup Waldspurger** chứng minh một định lý chuyển đổi tuyệt đẹp: nếu Bổ đề Cơ bản đúng cho **đại số Lie** trên **trường hàm đặc số $$p$$** (như $$\mathbb{F}_q((t))$$ — nơi có đầy đủ công cụ hình học đại số!), thì nó tự động kéo theo trường hợp đặc số 0 ($$\mathbb{Q}_p$$) và trường hợp nhóm!
+- **Laumon–Ngô (2004):** Gérard Laumon và Ngô Bảo Châu chứng minh Bổ đề Cơ bản cho **nhóm unita** $$U(n)$$ bằng cách đưa **phân thớ Hitchin** vào cuộc. Đây là bước tiến lớn chứng tỏ "lối đi hình học" không chỉ đẹp về lý thuyết mà thực sự giải được bài toán cho mọi số chiều $$n$$.
 - **Ngô Bảo Châu (2008 / xuất bản IHÉS 2010):** Trong công trình *Le lemme fondamental pour les algèbres de Lie*, Ngô Bảo Châu hoàn thiện và mở rộng toàn bộ bộ máy hình học — đặc biệt là chứng minh **Định lý về giá (Support Theorem)** tổng quát — để giải quyết trọn vẹn Bổ đề Cơ bản cho mọi đại số Lie rút gọn được.
 
 ---
@@ -262,15 +262,15 @@ Chứng minh của Ngô Bảo Châu không chỉ đóng lại một bài toán c
 
 - **Trao giải:** Đại hội Toán học Thế giới (ICM) tại Hyderabad, Ấn Độ (tháng 8/2010), khi Ngô Bảo Châu đang công tác tại **Université Paris-Sud** (và Viện Nghiên cứu Cao cấp IAS, Princeton).
 - **Quá trình tiếp theo:** Sau năm 2010, ông giảng dạy tại Đại học Chicago, đồng thời giữ vai trò Giám đốc khoa học của Viện Nghiên cứu Cao cấp về Toán (VIASM) tại Việt Nam, góp phần xây dựng cộng đồng nghiên cứu toán học trong nước.
-- **Giải thưởng liên quan:** **Robert Langlands** nhận **Giải Abel 2018** cho toàn bộ tầm nhìn và chương trình nối lý thuyết biểu diễn với lý thuyết số. Ghi nhận công lao cho rạch ròi: Langlands đề xuất tầm nhìn; Langlands–Shelstad, Kottwitz, Waldspurger, Hales đặt nền móng lý thuyết nội soi và cầu nối đặc số; Laumon–Ngô (2004) mở khóa lối đi hình học; Ngô (2010) hoàn tất Bổ đề Cơ bản tổng quát; cả cộng đồng gỡ điều kiện cho hàng loạt định lý lớn.
+- **Giải thưởng liên quan:** **Robert Langlands** nhận **Giải Abel 2018** cho toàn bộ tầm nhìn và chương trình nối lý thuyết biểu diễn với lý thuyết số. Ghi nhận công lao cho rạch ròi: Langlands đề xuất tầm nhìn; Langlands–Shelstad, Kottwitz, Waldspurger, Hales xây dựng cơ sở lý thuyết nội soi và liên kết đặc số; Laumon–Ngô (2004) mở khóa lối đi hình học; Ngô (2010) hoàn tất Bổ đề Cơ bản tổng quát; cả cộng đồng gỡ điều kiện cho hàng loạt định lý lớn.
 
 ---
 
 ## 7. Vị trí trong bản đồ Chương 2 và nhìn lại điều nghịch lý
 
-Chủ đề xuyên suốt của Chương 2 là toán học hiện đại tầm giải Fields nhìn như những **cây cầu nối giữa các lĩnh vực tưởng chừng tách biệt**:
+Chủ đề xuyên suốt của Chương 2 là toán học hiện đại tầm giải Fields nhìn như những **mối liên hệ giữa giữa các lĩnh vực tưởng chừng tách biệt**:
 
-| Cầu nối | Công trình tiêu biểu |
+| Liên kết | Công trình tiêu biểu |
 |---------|----------------------|
 | Giải tích PDE ↔ Tô pô 3 chiều | [Perelman]({{ site.baseurl }}/contents/vi/chapter02/02_03_Perelman_Poincare/) |
 | Tổ hợp cộng tính ↔ Số nguyên tố | [Green–Tao]({{ site.baseurl }}/contents/vi/chapter02/02_04_Green_Tao/) |
@@ -295,9 +295,9 @@ Chủ đề xuyên suốt của Chương 2 là toán học hiện đại tầm g
 | Đối tượng "tự đẳng cấu" | Biểu diễn tự đẳng cấu của $$G(\mathbb{A})$$ | Bó / $$D$$-môđun trên không gian $$\mathrm{Bun}_G(C)$$ |
 | Đối tượng "Galois / phổ" | Biểu diễn Galois / motive | Hệ địa phương (local systems) cho nhóm đối ngẫu $$G^\vee$$ |
 | Nhóm đối ngẫu | $$G^\vee$$ | $$G^\vee$$ |
-| Vai trò Bổ đề của Ngô | Công cụ cốt lõi cho **nội soi / công thức vết** | Không phải cùng một định lý (dù chia sẻ hình học Hitchin) |
+| Vai trò Bổ đề của Ngô | Công cụ chính cho **nội soi / công thức vết** | Không phải cùng một định lý (dù chia sẻ hình học Hitchin) |
 
-**Cầu nối với vật lý lý thuyết:** Năm 2007, Anton Kapustin và Edward Witten diễn giải Langlands hình học như biểu hiện toán học của **đối ngẫu S** (đối ngẫu điện–từ) trong lý thuyết trường siêu Yang–Mills $$\mathcal{N}=4$$ trong 4 chiều, với đối xứng gương của không gian Hitchin đóng vai trò cốt lõi. Đây là một bộ từ điển và nguồn cảm hứng nghiên cứu tuyệt vời (xem thêm [bài về Witten]({{ site.baseurl }}/contents/vi/chapter06/06_17_Witten_Physics_Math/)), nhưng bản thân trực giác vật lý không thay thế cho chứng minh toán học chặt chẽ.
+**Liên kết với vật lý lý thuyết:** Năm 2007, Anton Kapustin và Edward Witten diễn giải Langlands hình học như biểu hiện toán học của **đối ngẫu S** (đối ngẫu điện–từ) trong lý thuyết trường siêu Yang–Mills $$\mathcal{N}=4$$ trong 4 chiều, với đối xứng gương của không gian Hitchin đóng vai trò quan trọng. Đây là một bộ từ điển và nguồn cảm hứng nghiên cứu tuyệt vời (xem thêm [bài về Witten]({{ site.baseurl }}/contents/vi/chapter06/06_17_Witten_Physics_Math/)), nhưng bản thân trực giác vật lý không thay thế cho chứng minh toán học chặt chẽ.
 
 **Một câu tóm tắt chuẩn xác khi thảo luận:** *"Ngô Bảo Châu chứng minh Bổ đề Cơ bản để mở khóa phép so sánh nội soi trong công thức vết; chương trình Langlands số học nói chung vẫn là một mạng lưới giả thuyết đang phát triển; còn Langlands hình học là một chương trình song song ở ngôn ngữ phạm trù có chung nhóm đối ngẫu $$G^\vee$$."*
 
@@ -309,7 +309,7 @@ Chủ đề xuyên suốt của Chương 2 là toán học hiện đại tầm g
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/langlands-arithmetic-vs-geometric_vi.mp4"></video>
 </div>
 
-Video dài khoảng 1 phút 8 giây (có thuyết minh tiếng Việt giọng Algenib): phân biệt Langlands số học với Langlands hình học, cầu nối đối ngẫu S của Kapustin–Witten, và 4 hiểu lầm phổ biến về Huy chương Fields 2010.
+Video dài khoảng 1 phút 8 giây (có thuyết minh tiếng Việt giọng Algenib): phân biệt Langlands số học với Langlands hình học, liên kết đối ngẫu S của Kapustin–Witten, và 4 hiểu lầm phổ biến về Huy chương Fields 2010.
 
 ## Hiểu lầm thường gặp
 

@@ -32,7 +32,7 @@ Sau bài này, bạn có thể phát biểu hiện tượng tập trung của đ
 
 ## Kiến thức cần nhớ: Lý thuyết xác suất chiều cao và giải tích hàm là gì và nghiên cứu những gì?
 
-Trong xác suất bậc đại học, ta chủ yếu làm việc với 1 hoặc 2 biến ngẫu nhiên (một lần tung xúc xắc, một đường cong hình chuông 1D). Nhưng thế giới hiện đại—từ mạng nơ-ron hàng tỷ tham số, ma trận dữ liệu lớn đến vật lý thống kê—sống trong **không gian hàng nghìn đến hàng triệu chiều**. Ba trụ cột sau mở khóa thế giới của Talagrand:
+Trong xác suất bậc đại học, ta chủ yếu làm việc với 1 hoặc 2 biến ngẫu nhiên (một lần tung xúc xắc, một đường cong hình chuông 1D). Nhưng thế giới hiện đại—từ mạng nơ-ron hàng tỷ tham số, ma trận dữ liệu lớn đến vật lý thống kê—sống trong **không gian hàng nghìn đến hàng triệu chiều**. Ba phần chính sau mở khóa thế giới của Talagrand:
 
 ### 1. Hình học không gian chiều cao và Tập trung độ đo (Concentration of Measure)
 Trực giác 3 chiều của ta sụp đổ hoàn toàn ở chiều $$n = 1000$$. Trên mặt cầu đơn vị $$S^{n-1}$$ nhiều chiều, gần như toàn bộ diện tích bề mặt tập trung sát **đường xích đạo** (ứng với bất kỳ trục nào bạn chọn). Do đó, bất kỳ hàm số nào thay đổi "êm ái" (hàm Lipschitz) trên mặt cầu đều có giá trị gần như không đổi trên 99,99% mặt cầu!
@@ -117,7 +117,7 @@ $$
 \sup_{f\in\mathcal{F}} \Big\lvert \frac{1}{n}\sum_{i=1}^n f(X_i) - \mathbb{E} f(X) \Big\rvert.
 $$
 
-Xác suất nhiều chiều ngày nay là ngôn ngữ cốt lõi của học thống kê; xem thêm [lý thuyết ML]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/) và [toán của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/).
+Xác suất nhiều chiều ngày nay là ngôn ngữ phần chính của học thống kê; xem thêm [lý thuyết ML]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/) và [toán của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/).
 
 ### Đồ thị ngẫu nhiên và xác suất tổ hợp
 
@@ -182,7 +182,7 @@ Chernoff và Hoeffding (thập niên 1950–1960) kiểm soát tổng của các
 | “Toán về spin glass chỉ là mô phỏng.” | Giải Abel vinh danh những định lý chặt chẽ về hệ mất trật tự. |
 | “Lipschitz chỉ là một chi tiết kỹ thuật nhỏ.” | Hằng số Lipschitz kiểm soát độ nhạy; đó là cái giá của hiện tượng tập trung. |
 | “Số chiều cao luôn làm mọi thứ tập trung.” | Giả thiết rất quan trọng (Lipschitz, cấu trúc tích, tính lồi, …). |
-| “Talagrand chỉ làm spin glass.” | Hiện tượng tập trung và giải tích hàm là những trụ cột ngang hàng. |
+| “Talagrand chỉ làm spin glass.” | Hiện tượng tập trung và giải tích hàm là những phần chính ngang hàng. |
 
 **Những điều không nên tuyên bố.** Rằng xác suất “đã xong” vì đã có hiện tượng tập trung. Đừng nhầm luật số lớn hầu chắc chắn với chặn đuôi ở $$n$$ hữu hạn dùng trong thuật toán. Đừng đồng nhất “high probability” trong bài báo khoa học máy tính với những thảo luận về hiện tượng bệnh lý độ đo bằng không trong giải tích tập hợp: cùng một cụm tiếng Anh nhưng là các đối tượng hình thức khác nhau.
 
@@ -199,8 +199,8 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 
 **Thứ tự xem gợi ý**
 
-1. **Cốt lõi**: bài giảng Abel của Talagrand, Chaining: a long story: [https://www.youtube.com/watch?v=3yIwl6XC0xA](https://www.youtube.com/watch?v=3yIwl6XC0xA).  
-2. **Cốt lõi**: Assaf Naor, Talagrand almost everywhere: [https://www.youtube.com/watch?v=atrxvobEdOo](https://www.youtube.com/watch?v=atrxvobEdOo).  
+1. **Ý chính**: bài giảng Abel của Talagrand, Chaining: a long story: [https://www.youtube.com/watch?v=3yIwl6XC0xA](https://www.youtube.com/watch?v=3yIwl6XC0xA).  
+2. **Ý chính**: Assaf Naor, Talagrand almost everywhere: [https://www.youtube.com/watch?v=atrxvobEdOo](https://www.youtube.com/watch?v=atrxvobEdOo).  
 3. **Định hướng**: danh sách phát các bài giảng Abel 2024: [https://www.youtube.com/playlist?list=PLKeZo7pFBx1tm7M9d6KYBPcPuazokxqkm](https://www.youtube.com/playlist?list=PLKeZo7pFBx1tm7M9d6KYBPcPuazokxqkm).  
 
 **Cổng chính thức và tài liệu**

@@ -32,7 +32,7 @@ After this lecture you should be able to state concentration of measure for Lips
 
 ## Key ideas: What Are High-Dimensional Probability and Functional Analysis, and What Do They Study?
 
-Undergraduate probability lives mostly in 1 or 2 dimensions (a die roll, a 1D bell curve). Modern science—from billion-parameter neural networks and huge data matrices to statistical physics—lives in **thousands or millions of dimensions**. Three pillars unlock Talagrand’s world:
+Undergraduate probability lives mostly in 1 or 2 dimensions (a die roll, a 1D bell curve). Modern science—from billion-parameter neural networks and huge data matrices to statistical physics—lives in **thousands or millions of dimensions**. Three main parts unlock Talagrand’s world:
 
 ### 1. High-Dimensional Geometry and Concentration of Measure
 Our 3D intuition breaks down completely at dimension $$n = 1000$$. On a high-dimensional unit sphere $$S^{n-1}$$, almost all surface area crowds tightly around the **equator** (relative to any axis you pick). Consequently, any smoothly varying (**Lipschitz**) function on the sphere is nearly constant on 99.99% of the entire sphere!
@@ -170,7 +170,7 @@ Concentration is a **strengthening and geometric deepening** of the intuition th
 | “Spin glass math is only simulation.” | Abel honors rigorous theorems about disordered systems. |
 | “Lipschitz is a minor technicality.” | Lipschitz constants control sensitivity; they are the price of concentration. |
 | “High dimension always makes everything concentrate.” | Hypotheses matter (Lipschitz, product structure, convexity, …). |
-| “Talagrand only did spin glasses.” | Concentration and functional analysis are co-equal pillars. |
+| “Talagrand only did spin glasses.” | Concentration and functional analysis are co-equal main parts. |
 
 ---
 

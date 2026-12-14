@@ -24,7 +24,7 @@ After this optional note you should be able to:
 - Point to three 2022–2026 computer-science deployments that reuse mathematical objects featured in Chapter 2: **Neural Optimal Transport (NOT)**, **module-lattice post-quantum cryptography (ML-KEM / FIPS 203)**, and **phase-transition thinking in SAT solvers and graph transformers (GraphGPS)**.
 - Work out a toy **Module-LWE** sample modulo $$17$$ by hand to see why a tiny noise vector defeats Gaussian elimination and ties security to lattice geometry.
 - Separate strict mathematical theorems ([Figalli]({{ site.baseurl }}/contents/en/chapter02/02_20_Figalli_Optimal_Transport/), [Viazovska]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/), Duminil-Copin, Smirnov) from neural approximations, cryptographic hardness assumptions, and heuristic architectures.
-- Keep the scope clean: this page is neither a Fields biography nor a repetition of the Tao six-pillar hub in Chapter 4.
+- Keep the scope clean: this page is neither a Fields biography nor a repetition of the Tao six-main part hub in Chapter 4.
 
 **Prerequisites.** Skim the thematic map in the [overview]({{ site.baseurl }}/contents/en/chapter02/02_00_Overview/). You do **not** need the individual medal essays to use this page. Do not read this as a substitute for [Figalli / optimal transport]({{ site.baseurl }}/contents/en/chapter02/02_20_Figalli_Optimal_Transport/), [Viazovska / packing]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/), or the statistical-physics portraits.
 

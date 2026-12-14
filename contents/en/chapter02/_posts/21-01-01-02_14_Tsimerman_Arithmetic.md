@@ -94,7 +94,7 @@ The **Pila–Wilkie theorem** proves that this gap is universal: on **any** o-mi
 
 Inside a Shimura variety—especially the **Siegel modular variety $$\mathcal{A}_g$$** classifying $$g$$-dimensional principally polarized abelian varieties—the **André–Oort conjecture** predicts that the Zariski closure of any set of special (CM) points is a finite union of **special subvarieties**.
 
-A second pillar is **period maps**: given a family of algebraic varieties over a base $$B$$, the period map $$\Phi: B \to \Gamma \backslash D$$ tracks how each fiber’s Hodge structure varies. A priori, $$\Phi$$ is purely analytic and transcendental. Yet **Griffiths’ conjecture** predicted that its image $$\Phi(B)$$ must be a bona fide **algebraic variety**.
+A second main part is **period maps**: given a family of algebraic varieties over a base $$B$$, the period map $$\Phi: B \to \Gamma \backslash D$$ tracks how each fiber’s Hodge structure varies. A priori, $$\Phi$$ is purely analytic and transcendental. Yet **Griffiths’ conjecture** predicted that its image $$\Phi(B)$$ must be a bona fide **algebraic variety**.
 
 ---
 
@@ -103,7 +103,7 @@ A second pillar is **period maps**: given a family of algebraic varieties over a
 How do you combine a theorem from mathematical logic (Pila–Wilkie) with number theory to prove André–Oort for $$\mathcal{A}_g$$ and Griffiths’ conjecture? Follow the four-step engine slowly:
 
 #### Step 1: Prove the uniformization / period map is definable in $$\mathbb{R}_{\mathrm{an},\exp}$$
-Period maps and modular uniformizations (like $$j: \mathbb{H} \to \mathbb{C}$$) are periodic, so globally they have infinitely many preimages—which looks wild! The crucial insight (Peterzil–Starchenko for $$\mathcal{A}_g$$, and **Bakker–Brunebarbe–Tsimerman** for arbitrary period maps!) is to restrict the map to a **fundamental domain** $$\mathcal{F}$$! On $$\mathcal{F}$$, the transcendental period map becomes **definable in the o-minimal structure $$\mathbb{R}_{\mathrm{an},\exp}$$**!
+Period maps and modular uniformizations (like $$j: \mathbb{H} \to \mathbb{C}$$) are periodic, so globally they have infinitely many preimages—which looks wild! The important insight (Peterzil–Starchenko for $$\mathcal{A}_g$$, and **Bakker–Brunebarbe–Tsimerman** for arbitrary period maps!) is to restrict the map to a **fundamental domain** $$\mathcal{F}$$! On $$\mathcal{F}$$, the transcendental period map becomes **definable in the o-minimal structure $$\mathbb{R}_{\mathrm{an},\exp}$$**!
 
 #### Step 2: Pit Pila–Wilkie upper bounds against Galois-orbit lower bounds (for André–Oort)
 Suppose an algebraic subvariety $$V \subset \mathcal{A}_g$$ contains infinitely many CM points. Lift $$V$$ back into the fundamental domain $$\mathcal{F}$$ to get an o-minimal definable set $$X$$. Now two opposing forces collide:

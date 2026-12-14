@@ -18,7 +18,7 @@ In 1994, Peter Shor revealed a crack in the foundation: on a sufficiently large 
 
 ## Key ideas: What Is Post-Quantum Cryptography and What Does It Study?
 
-With basic linear algebra and modular arithmetic, you can grasp the landscape of **Modern & Post-Quantum Cryptography** through **four pillars**:
+With basic linear algebra and modular arithmetic, you can grasp the landscape of **Modern & Post-Quantum Cryptography** through **four main parts**:
 
 1. **Quantum-Resistant Hardness Problems (Lattices, Codes, Hashes):** Shor’s algorithm excels at finding *hidden periods* in abelian groups (the algebraic engine behind RSA and ECC). Post-quantum cryptography shifts to geometric and combinatorial problems without that periodic trapdoor—especially high-dimensional **lattices**, where finding a short vector or solving noisy linear equations (Learning With Errors) resists all known classical and quantum algorithms.
 2. **Provable Security via Reductions:** Cryptographers rarely prove unconditionally that “no attack exists.” Instead, they prove a reduction: *if* someone breaks my cipher, I can use them as a subroutine to solve a famous hard mathematical problem.

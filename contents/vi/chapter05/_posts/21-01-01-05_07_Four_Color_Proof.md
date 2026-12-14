@@ -33,10 +33,10 @@ Sau bài này, bạn có thể:
 
 ## Kiến thức cần nhớ: Đồ thị phẳng, Sắc số và Chứng minh có máy tính hỗ trợ là gì?
 
-Để người tốt nghiệp đại học nắm ngay tổng quan trước khi bước vào kỹ thuật *discharging*, hãy xem ba trụ cột đứng sau Định lý Bốn Màu:
+Để người tốt nghiệp đại học nắm ngay tổng quan trước khi bước vào kỹ thuật *discharging*, hãy xem ba phần chính đứng sau Định lý Bốn Màu:
 
 ### 1. Đồ thị phẳng (Planar Graph), Đối ngẫu và Công thức Euler
-Một đồ thị gọi là **phẳng** nếu vẽ được nó trên mặt giấy mà không có hai cạnh nào cắt chéo nhau. Mỗi bản đồ chính trị đều biến thành một đồ thị phẳng bằng phép **đối ngẫu (duality)**: đặt một đỉnh vào thủ đô mỗi nước và vẽ một cạnh nối hai nước có chung một đoạn biên giới. Khi đó, "tô màu bản đồ" trở thành "tô màu đỉnh đồ thị sao cho hai đỉnh kề nhau khác màu". Trái tim của mọi đồ thị phẳng liên thông là **công thức Euler**:
+Một đồ thị gọi là **phẳng** nếu vẽ được nó trên mặt giấy mà không có hai cạnh nào cắt chéo nhau. Mỗi bản đồ chính trị đều biến thành một đồ thị phẳng bằng phép **đối ngẫu (duality)**: đặt một đỉnh vào thủ đô mỗi nước và vẽ một cạnh nối hai nước có chung một đoạn biên giới. Khi đó, "tô màu bản đồ" trở thành "tô màu đỉnh đồ thị sao cho hai đỉnh kề nhau khác màu". Phần chính của mọi đồ thị phẳng liên thông là **công thức Euler**:
 
 $$
 V - E + F = 2,
@@ -174,7 +174,7 @@ Bài học về phương pháp: *ý tưởng chứng minh có thể bao gồm vi
 2. "Con người không chứng minh gì cả." Con người thiết kế phần discharging, tập không tránh được và các cấu hình rút gọn được.
 3. "Bốn màu cho đồ thị phẳng nghĩa là bốn màu cho mọi đồ thị." Hoàn toàn sai; đồ thị không phẳng có thể cần nhiều màu tùy ý.
 4. "Hai nước chạm nhau tại một điểm thì phải khác màu." Phát biểu chuẩn dùng đoạn biên, không tính trường hợp chạm tại một điểm.
-5. "Ý tưởng chứng minh nghĩa là bỏ qua danh sách kiểm tra hữu hạn." Danh sách đó *chính là* xương sống; "ý tưởng" nghĩa là hiểu vì sao danh sách đó hoạt động.
+5. "Ý tưởng chứng minh nghĩa là bỏ qua danh sách kiểm tra hữu hạn." Danh sách đó *chính là* phần chính; "ý tưởng" nghĩa là hiểu vì sao danh sách đó hoạt động.
 
 ---
 
@@ -186,7 +186,7 @@ Tóm tắt dùng khi thảo luận (đối chiếu với nguồn viết; **khôn
 
 **Đã được chứng minh** (Appel–Haken, 1976; sau đó được đơn giản hóa và kiểm chứng bởi Robertson cùng cộng sự, và bằng các bản hình thức hóa có máy kiểm tra). Cuộc tranh luận triết học về chứng minh có máy tính tách biệt với tình trạng của định lý.
 
-### Phát biểu cốt lõi
+### Phát biểu chính
 
 Mọi đồ thị phẳng đều tô được bằng 4 màu (tương đương, mọi bản đồ trên mặt phẳng hoặc mặt cầu đều tô được bằng 4 màu sao cho các vùng kề nhau khác màu). Cấu trúc chứng minh: một tập không tránh được gồm các cấu hình rút gọn được, cùng với discharging.
 
@@ -210,7 +210,7 @@ Dùng video để **định hướng và làm quen với cách nghiên cứu**, 
 **Thứ tự gợi ý**
 
 1. **Định hướng** — Numberphile — Four Color Map Theorem (James Grime): [https://www.youtube.com/watch?v=NgbK43jB4rQ](https://www.youtube.com/watch?v=NgbK43jB4rQ).  
-2. **Cốt lõi** — Quanta — Math's Map Coloring Problem / first computer-assisted proof: [https://www.youtube.com/watch?v=h7kqlYUV1l8](https://www.youtube.com/watch?v=h7kqlYUV1l8).  
+2. **Ý chính** — Quanta — Math's Map Coloring Problem / first computer-assisted proof: [https://www.youtube.com/watch?v=h7kqlYUV1l8](https://www.youtube.com/watch?v=h7kqlYUV1l8).  
 3. **Làm rõ khái niệm** — Up and Atom — Four Color Theorem: What Counts as a Proof?: [https://www.youtube.com/watch?v=42-ws3bkrKM](https://www.youtube.com/watch?v=42-ws3bkrKM).  
 4. **Phụ** — Numberphile2 — Four Color extra footage: [https://www.youtube.com/watch?v=laMkuPrad3s](https://www.youtube.com/watch?v=laMkuPrad3s).  
 

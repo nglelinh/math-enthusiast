@@ -36,7 +36,7 @@ Sau bài học, bạn có thể:
 - Tự tính tay độ đo bằng $$0$$ nhưng chiều fractal $$\frac{\ln 2}{\ln 3} \approx 0{,}631$$ của tập Cantor để hiểu vì sao **thể tích bằng 0** không ép **chiều Hausdorff** nhỏ hơn 3.
 - Phát biểu bài toán chiếc kim của Kakeya, cách dựng tập Besicovitch độ đo 0, và **giả thuyết tập Kakeya** trong $$\mathbb{R}^n$$ (đã giải cho $$n = 2, 3$$, còn mở cho $$n \ge 4$$).
 - Tự ước lượng thể tích của họ $$\delta^{-2}$$ **ống $$\delta$$** trong $$\mathbb{R}^3$$ và hiểu mạch 4 bước phân tích đa thang (dính, hạt, phẳng, tự cải thiện) của **Wang–Zahl (2025)**.
-- Giải thích cầu nối từ hình học ống $$\delta$$ sang **bó sóng**, bài toán hạn chế Fourier và phương trình sóng.
+- Giải thích chuyển từ hình học ống $$\delta$$ sang **bó sóng**, bài toán hạn chế Fourier và phương trình sóng.
 - Tóm tắt các đóng góp của Wang **ngoài** Kakeya (làm trơn địa phương cùng Guth–Zhang; Falconer cùng Guth–Iosevich–Ou; Furstenberg cùng Ren).
 
 **Kiến thức cần có.** Không gian Euclid 2D/3D, thể tích hình trụ, logarit cơ bản và khái niệm biến đổi Fourier.
@@ -110,7 +110,7 @@ Video dài khoảng 34 giây (có thuyết minh tiếng Việt): tập Besicovit
 
 ## 2. Giải thích: Wang và Zahl giải Giả thuyết Kakeya 3 chiều bằng 4 bước như thế nào?
 
-Tại sao từ 2 chiều (Davies 1971) lên 3 chiều lại mất hơn nửa thế kỷ? Trên mặt phẳng, hai đường thẳng không song song *bắt buộc cắt nhau tại đúng một điểm*, nên chỉ cần bất đẳng thức Cauchy–Schwarz đơn giản là xong. Trong không gian 3 chiều, hàng triệu "sợi mì spaghetti" (ống $$\delta$$) có thể **chéo nhau không cắt**, bó chặt trong những tấm mỏng, hoặc xếp lên mặt cong hyperboloid một tầng (**regulus**)! Hãy đọc chậm 4 bước đột phá của **Hong Wang và Joshua Zahl** ([arXiv:2502.17655](https://arxiv.org/abs/2502.17655), 127 trang):
+Tại sao từ 2 chiều (Davies 1971) lên 3 chiều lại mất hơn nửa thế kỷ? Trên mặt phẳng, hai đường thẳng không song song *bắt buộc cắt nhau tại đúng một điểm*, nên chỉ cần bất đẳng thức Cauchy–Schwarz đơn giản là xong. Trong không gian 3 chiều, hàng triệu "sợi mì spaghetti" (ống $$\delta$$) có thể **chéo nhau không cắt**, bó chặt trong những tấm mỏng, hoặc xếp lên mặt cong hyperboloid một tầng (**regulus**)! Hãy đọc chậm 4 bước tiến lớn của **Hong Wang và Joshua Zahl** ([arXiv:2502.17655](https://arxiv.org/abs/2502.17655), 127 trang):
 
 ![δ-tube chồng lấp]({{ site.baseurl }}/img/chapter_img/kakeya_delta_tubes.svg)
 
@@ -156,7 +156,7 @@ Mọi tập Kakeya $$K\subset\mathbb{R}^3$$ thỏa $$\dim_H(K) = \dim_M(K) = 3$$
 
 Video dài khoảng 32 giây (có thuyết minh tiếng Việt): quy nạp đa thang chặt cộng hưởng ống δ-mảnh, kỷ lục hạn chế Fourier ℝ³ và hệ sinh thái PDE tán sắc.
 
-## 3. Cầu nối Giải tích điều hòa và các công trình khác trong lời trích dẫn IMU
+## 3. Liên kết Giải tích điều hòa và các công trình khác trong lời trích dẫn IMU
 
 ![Từ Kakeya đến harmonic analysis]({{ site.baseurl }}/img/chapter_img/kakeya_to_harmonic_analysis.svg)
 

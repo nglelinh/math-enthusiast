@@ -19,13 +19,13 @@ Yet the closer you stand to a live frontier, the easier it is for headlines to b
 
 For a university graduate comfortable with calculus, linear algebra, probability, and differential equations, a natural first question is: *what connects language-model scaling, protein folding, fluid simulation, and post-quantum cryptography in a single lesson?*
 
-All four belong to modern high-dimensional mathematics under uncertainty, resting on **three distinct pillars** with very different levels of mathematical certainty:
+All four belong to modern high-dimensional mathematics under uncertainty, resting on **three distinct main parts** with very different levels of mathematical certainty:
 
 - **Empirical Optimization & Scaling Laws:** Deep neural loss surfaces are wildly nonconvex, so instead of proving global convergence from scratch, researchers measure how test loss decays as power laws of parameter count $$N$$ and dataset size $$D$$, then solve a constrained optimization problem for a fixed compute budget $$C$$.
 - **Generative Modeling on Geometric & Function Spaces:** In structural biology, diffusion models invert a stochastic differential equation to denoise a random cloud of coordinates into 3D atomic structures. In scientific computing, **neural operators** lift neural networks from maps $$\mathbb{R}^d \to \mathbb{R}^k$$ to maps between infinite-dimensional *function spaces* (such as mapping an initial velocity field directly to the solution of a PDE at time $$t$$).
 - **Computational Complexity & Lattice Cryptography:** Because Shor’s quantum algorithm threatens integer factoring (RSA) and discrete logarithms (ECC) on a future fault-tolerant quantum computer, cryptographers have migrated toward geometric problems on high-dimensional **lattices** (like Learning With Errors) that currently resist both classical and quantum attacks.
 
-Keeping these three pillars apart lets you see immediately when a headline is describing a useful engineering surrogate versus a mathematical guarantee.
+Keeping these three main parts apart lets you see immediately when a headline is describing a useful engineering surrogate versus a mathematical guarantee.
 
 ---
 

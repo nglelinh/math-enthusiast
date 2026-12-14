@@ -61,7 +61,7 @@ Một mô hình phương trình vi phân hoàn chỉnh luôn có đủ ba mảnh
 
 Dạng tổng quát là $$\dot{x}=f(x,t)$$ với $$x\in\mathbb{R}^d$$ (nếu $$f$$ không chứa $$t$$ tường minh thì gọi là hệ **ôtônôm**, nghĩa là quy luật tự nhiên không đổi theo thời gian).
 
-- **Hệ tuyến tính $$\dot{x}=Ax+Bu(t)$$:** trái tim của lý thuyết điều khiển cổ điển; tính ổn định quyết định hoàn toàn bởi dấu phần thực các giá trị riêng của $$A$$.
+- **Hệ tuyến tính $$\dot{x}=Ax+Bu(t)$$:** phần chính của lý thuyết điều khiển cổ điển; tính ổn định quyết định hoàn toàn bởi dấu phần thực các giá trị riêng của $$A$$.
 - **Các hệ phi tuyến kinh điển:** phương trình tăng trưởng giới hạn logistic, con lắc lớn, hệ thú săn mồi – con mồi Lotka–Volterra, và **mô hình dịch bệnh SIR**:
 $$
 \dot{S} = -\beta S I,\qquad \dot{I} = \beta S I - \gamma I,\qquad \dot{R} = \gamma I,

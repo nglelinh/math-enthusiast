@@ -117,7 +117,7 @@ Every deterministic $$c$$-bit protocol partitions $$M_f$$ into at most $$2^c$$ m
 $$
 M_{\mathrm{DISJ}} = \begin{pmatrix} 1 & 1 & 1 & 1 \\ 1 & 1 & 0 & 0 \\ 1 & 0 & 1 & 0 \\ 1 & 0 & 0 & 0 \end{pmatrix} \implies \det(M_{\mathrm{DISJ}}) = 1 \neq 0 \implies \operatorname{rank}(M_{\mathrm{DISJ}}) = 4.
 $$
-Remarkably, unlike Equality, even when coin flips are allowed, $$\mathrm{DISJ}$$ stays locked at $$\Theta(n)$$ bits—making it the cornerstone reduction target for proving RAM lower bounds in streaming algorithms!
+Remarkably, unlike Equality, even when coin flips are allowed, $$\mathrm{DISJ}$$ stays locked at $$\Theta(n)$$ bits—making it the basis reduction target for proving RAM lower bounds in streaming algorithms!
 
 ### Rectangles and lower-bound geometry
 

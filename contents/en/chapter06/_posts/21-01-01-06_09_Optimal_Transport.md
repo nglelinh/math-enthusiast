@@ -20,7 +20,7 @@ This lecture traces the arc from Monge’s maps to Kantorovich’s couplings, Wa
 
 If you learned statistics or information theory at university, you probably compared probability distributions using KL divergence or total variation. Yet those classical divergences compare densities only *point-by-point at the same coordinate*—making them blind to geometry: two identical hills sitting 1 cm apart or 100 km apart both yield KL $$= +\infty$$ as soon as their supports stop overlapping!
 
-**Optimal Transport Theory** fixes this blind spot by asking: *what is the minimum physical work needed to reshape distribution $$\mu$$ into distribution $$\nu$$?* It stands on **four pillars**:
+**Optimal Transport Theory** fixes this blind spot by asking: *what is the minimum physical work needed to reshape distribution $$\mu$$ into distribution $$\nu$$?* It stands on **four main parts**:
 
 1. **Monge Maps vs. Kantorovich Couplings:** Relaxing deterministic transport maps $$T(x)$$ (which fail whenever mass must split) to joint plans $$\pi(x,y)$$ converts a hard nonlinear problem into a convex linear program.
 2. **Wasserstein Geometry ($$W_p$$):** Endowing the space of probability measures with a true geometric metric—enabling smooth geodesics and Wasserstein barycenters between shapes or datasets.

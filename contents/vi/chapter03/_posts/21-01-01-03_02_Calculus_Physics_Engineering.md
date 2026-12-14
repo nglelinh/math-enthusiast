@@ -41,11 +41,11 @@ Khi rời khỏi phổ thông, nhiều người nhớ giải tích như một lo
 
 Cấu trúc của ngành này mở rộng theo ba tầng tự nhiên:
 
-1. **Giải tích một biến:** nghiên cứu một đại lượng thay đổi theo một biến duy nhất (như vị trí theo thời gian). Hai trụ cột là *đạo hàm* (phóng đại cục bộ đến mức đường cong trông như đường thẳng) và *tích phân* (cắt nhỏ rồi cộng dồn).
+1. **Giải tích một biến:** nghiên cứu một đại lượng thay đổi theo một biến duy nhất (như vị trí theo thời gian). Hai phần chính là *đạo hàm* (phóng đại cục bộ đến mức đường cong trông như đường thẳng) và *tích phân* (cắt nhỏ rồi cộng dồn).
 2. **Giải tích nhiều biến & Giải tích vector:** thế giới thật có ba chiều không gian cộng thêm thời gian. Nhiệt độ, áp suất, điện trường hay vận tốc gió không phải một con số mà là các **trường** biến thiên khắp không gian. Giải tích vector phát minh ra các toán tử gradient, divergence, curl và các định lý tích phân (Gauss, Stokes) để liên kết những gì xảy ra *bên trong* một khối thể tích với dòng chảy đi qua *bề mặt biên* của nó.
 3. **Phương trình vi phân & Phép tính biến phân:** thay vì tìm một con số $$x$$, ta đi tìm cả một *hàm số* $$u(x,t)$$ — chẳng hạn hình dạng võng xuống của cả một cây cầu hay phân bố nhiệt độ trên cả một cánh tua-bin — sao cho nó thỏa mãn quy luật cân bằng vật lý hoặc làm cực tiểu năng lượng.
 
-Nói ngắn gọn: **tự nhiên hiếm khi viết ra đáp án cuối cùng; tự nhiên chỉ viết ra quy luật thay đổi cục bộ.** Giải tích là chiếc cầu nối từ quy luật cục bộ ấy đến hành vi toàn cục mà kỹ sư có thể đo đạc và thiết kế.
+Nói ngắn gọn: **tự nhiên hiếm khi viết ra đáp án cuối cùng; tự nhiên chỉ viết ra quy luật thay đổi cục bộ.** Giải tích là chiếc chuyển từ quy luật cục bộ ấy đến hành vi toàn cục mà kỹ sư có thể đo đạc và thiết kế.
 
 ---
 
@@ -67,7 +67,7 @@ $$
 $$
 </div>
 
-**Vì sao định lý này lại hữu ích đến thế?** Vì trước Newton và Leibniz, muốn tính diện tích một hình cong hay thể tích một thùng rượu, người ta phải nghĩ ra một mẹo hình học riêng cho từng hình. Định lý cơ bản biến bài toán cộng dồn vô hạn cực khó thành bài toán tìm ngược đạo hàm — và đặt nền móng cho toàn bộ vật lý hiện đại.
+**Vì sao định lý này lại hữu ích đến thế?** Vì trước Newton và Leibniz, muốn tính diện tích một hình cong hay thể tích một thùng rượu, người ta phải nghĩ ra một mẹo hình học riêng cho từng hình. Định lý cơ bản biến bài toán cộng dồn vô hạn cực khó thành bài toán tìm ngược đạo hàm — và làm cơ sở cho toàn bộ vật lý hiện đại.
 
 Tóm lại: **giải tích là ngôn ngữ toán học của sự thay đổi liên tục.**
 
@@ -143,7 +143,7 @@ Làm sao các nhà vật lý biết viết ra đúng phương trình nhiệt hay
 3. **Chuyển từ tích phân sang PDE nhờ định lý phân kỳ** (định lý Green, Stokes, Gauss cùng một họ; xem [Vật lý toán / Stokes→Maxwell]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/)). Định lý này biến tích phân trên mặt biên thành tích phân trên thể tích; cho hộp thu nhỏ lại về một điểm, ta thu được một phương trình vi phân đúng tại *mọi điểm*.  
 4. **Đóng hệ phương trình bằng một định luật cấu thành** mang tính thực nghiệm của vật liệu (định luật Fourier: dòng nhiệt chảy từ nóng sang lạnh $$\mathbf{q} = -k\nabla u$$; định luật Hooke: ứng suất tỷ lệ với biến dạng; định luật Ohm; …).
 
-Với truyền nhiệt: ghép cân bằng năng lượng ($$\partial_t u + \nabla\cdot \mathbf{q} = 0$$) với định luật Fourier ($$\mathbf{q} = -k\nabla u$$), ta thu ngay phương trình nhiệt $$\partial_t u = \kappa \Delta u$$. Toán học ở đây không phải để trang trí: định lý phân kỳ chính là cầu nối biến phép "cân đối sổ sách vào – ra" thành một PDE.
+Với truyền nhiệt: ghép cân bằng năng lượng ($$\partial_t u + \nabla\cdot \mathbf{q} = 0$$) với định luật Fourier ($$\mathbf{q} = -k\nabla u$$), ta thu ngay phương trình nhiệt $$\partial_t u = \kappa \Delta u$$. Toán học ở đây không phải để trang trí: định lý phân kỳ chính là liên kết biến phép "cân đối sổ sách vào – ra" thành một PDE.
 
 **Tóm tắt.** *Định luật bảo toàn cộng với định luật cấu thành cho ra PDE; hình dạng miền và điều kiện biên chọn ra nghiệm có ý nghĩa vật lý.*
 
@@ -229,7 +229,7 @@ Curl là **tích có hướng** $$\nabla\times\mathbf{v}$$, kết quả là mộ
 
 ## 6. Nguyên lý biến phân
 
-Thay vì viết cân bằng lực tại từng điểm, tự nhiên còn có một góc nhìn thanh lịch đến kinh ngạc: **nguyên lý biến phân**. Cấu hình vật lý thực tế chính là cấu hình làm cực tiểu (hoặc làm dừng) một đại lượng tổng thể gọi là *năng lượng* hay *tác dụng (action)*.
+Thay vì viết cân bằng lực tại từng điểm, tự nhiên còn có một cách nhìn thanh lịch đến kinh ngạc: **nguyên lý biến phân**. Cấu hình vật lý thực tế chính là cấu hình làm cực tiểu (hoặc làm dừng) một đại lượng tổng thể gọi là *năng lượng* hay *tác dụng (action)*.
 
 Hãy tưởng tượng bạn nhúng một khung dây uốn lượn vào nước xà phòng. Màng xà phòng tự căng ra thành một bề mặt mượt mà sao cho diện tích (năng lượng bề mặt) nhỏ nhất có thể. Theo nguyên lý Dirichlet, trong số tất cả các hàm $$u$$ khớp với độ cao của khung dây ở biên, hàm làm cực tiểu năng lượng đàn hồi
 
@@ -239,7 +239,7 @@ $$
 
 chính là nghiệm của phương trình Laplace $$\Delta u = 0$$ (với giả thiết phù hợp). Đó là bề mặt "êm phẳng nhất" có thể nối các điểm trên biên lại với nhau.
 
-**Vì sao góc nhìn biến phân lại quý giá đến thế?** Vì với một khung cầu hay vỏ động cơ có hình dạng cực kỳ méo mó, ta gần như không bao giờ tìm được công thức giải tích cho PDE. Nhưng nếu bài toán là *tìm cực tiểu của năng lượng* $$E[u]$$, ta có thể xấp xỉ bề mặt $$u$$ bằng hàng nghìn mảnh tam giác phẳng rồi tìm giá trị độ cao tại các đỉnh để tổng năng lượng nhỏ nhất. Chuỗi bước công nghiệp là: **phép tính biến phân → ma trận thưa → bộ giải đại số tuyến tính**.
+**Vì sao cách nhìn biến phân lại quý giá đến thế?** Vì với một khung cầu hay vỏ động cơ có hình dạng cực kỳ méo mó, ta gần như không bao giờ tìm được công thức giải tích cho PDE. Nhưng nếu bài toán là *tìm cực tiểu của năng lượng* $$E[u]$$, ta có thể xấp xỉ bề mặt $$u$$ bằng hàng nghìn mảnh tam giác phẳng rồi tìm giá trị độ cao tại các đỉnh để tổng năng lượng nhỏ nhất. Chuỗi bước công nghiệp là: **phép tính biến phân → ma trận thưa → bộ giải đại số tuyến tính**.
 
 **Tóm tắt.** *Trạng thái cân bằng là điểm dừng của năng lượng; FEM xấp xỉ không gian hàm rồi tìm cực tiểu (hoặc giải dạng yếu tương đương).*
 

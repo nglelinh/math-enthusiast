@@ -32,7 +32,7 @@ Sau bài này, bạn có thể giải thích các đối tượng gauge (liên t
 
 ## Kiến thức cần nhớ: Giải tích hình học và lý thuyết trường chuẩn (Gauge Theory) là gì và nghiên cứu những gì?
 
-Khi nghe hai cụm từ **giải tích hình học (geometric analysis)** và **lý thuyết trường chuẩn (gauge theory)**, nhiều sinh viên đại học dễ nghĩ ngay đến các phương trình phức tạp trong vật lý hạt cơ bản. Thật ra, ý tưởng cốt lõi của chúng đứng trên ba trụ cột hình học vô cùng gần gũi:
+Khi nghe hai cụm từ **giải tích hình học (geometric analysis)** và **lý thuyết trường chuẩn (gauge theory)**, nhiều sinh viên đại học dễ nghĩ ngay đến các phương trình phức tạp trong vật lý hạt cơ bản. Thật ra, ý chính của chúng đứng trên ba phần chính hình học vô cùng gần gũi:
 
 ### 1. Phân thớ (Bundle) và Liên thông (Connection)
 Hãy tưởng tượng bề mặt Trái Đất (một đa tạp $$M$$). Tại mỗi điểm trên mặt đất, ta gắn thêm một "không gian nội tại"—ví dụ một mặt đồng hồ hay một hệ trục tọa độ để đo pha lượng tử của hạt. Tập hợp tất cả các không gian nội tại gắn trên mọi điểm của $$M$$ gọi là một **phân thớ**. Vấn đề là: không gian nội tại ở Hà Nội và ở TP.HCM không có sẵn một "mốc 12 giờ" chung để so sánh trực tiếp. Một **liên thông** $$A$$ chính là *quy tắc vận chuyển song song*—cho biết cách mang một vector nội tại đi dọc theo một con đường từ điểm này sang điểm khác sao cho "không bị xoay oan".
@@ -63,7 +63,7 @@ $$
 
 Các điểm tới hạn của phiếm hàm này là những **liên thông Yang–Mills**—tương tự như màng xà phòng là điểm tới hạn của phiếm hàm diện tích. Ở chiều 4 (không–thời gian Euclid 4 chiều), những nghiệm cực tiểu đặc biệt gọi là **instanton** (liên thông phản tự đối ngẫu) bất ngờ trở thành chìa khóa giải mã tôpô của các 4-đa tạp trơn.
 
-Thế nhưng để chiết xuất thông tin tôpô từ **không gian moduli** của các nghiệm instanton (như Simon Donaldson đã làm để giành Huy chương Fields năm 1986), giới toán học buộc phải có những định lý giải tích chặt chẽ: sự tồn tại, tính compact, tính chính quy và khả năng kiểm soát kỳ dị. Nếu thiếu nền móng giải tích đó, mọi tính toán hình thức của vật lý hay tôpô đại số chỉ dừng lại ở mức trực giác chứ không thể trở thành định lý. Cụm *"fundamental impact"* trong lời trao giải Abel 2019 chính là sự ghi nhận cho tầng hạ tầng tối quan trọng ấy.
+Thế nhưng để chiết xuất thông tin tôpô từ **không gian moduli** của các nghiệm instanton (như Simon Donaldson đã làm để giành Huy chương Fields năm 1986), giới toán học buộc phải có những định lý giải tích chặt chẽ: sự tồn tại, tính compact, tính chính quy và khả năng kiểm soát kỳ dị. Nếu thiếu cơ sở giải tích đó, mọi tính toán hình thức của vật lý hay tôpô đại số chỉ dừng lại ở mức trực giác chứ không thể trở thành định lý. Cụm *"fundamental impact"* trong lời trao giải Abel 2019 chính là sự ghi nhận cho tầng hạ tầng tối quan trọng ấy.
 
 ### Video ngắn: Plaquette: đại lượng không đổi khi đổi chuẩn
 
@@ -126,7 +126,7 @@ Nếu không kiểm soát được những bong bóng ấy, không gian moduli s
 
 ### Kỳ dị khử được và tính chính quy epsilon
 
-Hai trụ cột kỹ thuật đi kèm định lý compact là:
+Hai phần chính kỹ thuật đi kèm định lý compact là:
 
 - **Tính chính quy epsilon ($$\varepsilon$$-regularity):** Tồn tại một ngưỡng năng lượng dương $$\varepsilon_0 > 0$$ sao cho hễ năng lượng độ cong trong một quả cầu nhỏ thấp hơn $$\varepsilon_0$$, thì liên thông trong quả cầu đó bắt buộc phải trơn tru và bị kiểm soát chặt (sau khi chọn gauge). Nói cách khác, **năng lượng nhỏ cấm mọi hành vi hoang dại**—muốn tạo ra kỳ dị hay bong bóng, thiên nhiên bắt buộc phải trả một "mức phí năng lượng" tối thiểu.
 - **Định lý kỳ dị khử được (Removable singularities):** Nếu một liên thông Yang–Mills có một điểm kỳ dị cô lập (chẳng hạn tại gốc tọa độ $$0 \in \mathbb{R}^4$$) nhưng tổng năng lượng xung quanh nó là hữu hạn, thì điểm kỳ dị ấy thực chất chỉ là "ảo giác" do chọn hệ tọa độ xấu: luôn có một phép biến đổi gauge làm nó trơn tru trở lại hoàn toàn! Đây là kết quả kỳ diệu giúp "lấp lỗ hổng" khi compact hóa không gian moduli.
@@ -207,8 +207,8 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 
 **Thứ tự xem gợi ý**
 
-1. **Cốt lõi**: bài giảng Abel của Uhlenbeck về Phép tính biến phân: [https://www.youtube.com/watch?v=1WepO8tFGto](https://www.youtube.com/watch?v=1WepO8tFGto).  
-2. **Cốt lõi**: Bryant, về bong bóng và kỳ dị (nói về công trình của Uhlenbeck): [https://www.youtube.com/watch?v=EZNpi8H6q1Q](https://www.youtube.com/watch?v=EZNpi8H6q1Q).  
+1. **Ý chính**: bài giảng Abel của Uhlenbeck về Phép tính biến phân: [https://www.youtube.com/watch?v=1WepO8tFGto](https://www.youtube.com/watch?v=1WepO8tFGto).  
+2. **Ý chính**: Bryant, về bong bóng và kỳ dị (nói về công trình của Uhlenbeck): [https://www.youtube.com/watch?v=EZNpi8H6q1Q](https://www.youtube.com/watch?v=EZNpi8H6q1Q).  
 3. **Định hướng**: phỏng vấn Uhlenbeck của giải Abel: [https://www.youtube.com/watch?v=0fOaetX4eHM](https://www.youtube.com/watch?v=0fOaetX4eHM).  
 4. **Định hướng**: phỏng vấn trực tiếp Uhlenbeck: [https://www.youtube.com/watch?v=mmWdPPwSi64](https://www.youtube.com/watch?v=mmWdPPwSi64).  
 5. **Lịch sử**: buổi công bố giải Abel 2019: [https://www.youtube.com/watch?v=arrl_nM0T4s](https://www.youtube.com/watch?v=arrl_nM0T4s).  

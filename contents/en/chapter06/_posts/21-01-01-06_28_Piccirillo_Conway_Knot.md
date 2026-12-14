@@ -18,9 +18,9 @@ This lecture turns that inspiring story into sharp seminar mathematics: what sli
 
 ---
 
-## Key ideas: What Three Pillars Connect Knot Theory, Sliceness, and 4D Topology?
+## Key ideas: What Three Main parts Connect Knot Theory, Sliceness, and 4D Topology?
 
-If you have ever tied a shoelace, you can grasp all three pillars behind Piccirillo's theorem:
+If you have ever tied a shoelace, you can grasp all three main parts behind Piccirillo's theorem:
 
 ### 1. 3D Knot Theory and Knot Invariants
 A **knot** is a closed loop embedded in 3D space (or $$S^3$$). The classical problem is deciding whether two tangled diagrams can be deformed into each other without cutting the string. Mathematicians build **knot invariants**—polynomials (Alexander–Conway, Jones) or homology groups (Khovanov homology)—that stay unchanged under every tangle move. Beyond pure math, knot theory models how topoisomerase enzymes untangle supercoiled DNA strands and how polymer chains knot.

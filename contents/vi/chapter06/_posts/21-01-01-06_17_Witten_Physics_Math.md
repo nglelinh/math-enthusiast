@@ -36,7 +36,7 @@ Sau bài này bạn có thể:
 
 - Đặt Huy chương Fields 1990 của Witten vào bối cảnh "toán học được gợi ý từ vật lý".
 - Nêu ít nhất 3 chủ đề có ảnh hưởng lớn trong hình học và tô pô hiện đại (bất biến nút và lý thuyết Chern–Simons, đối xứng gương, Langlands hình học và đối ngẫu S, …).
-- Nắm nguyên tắc của khóa học: **vật lý là nguồn cảm hứng và cầu nối, không tự động thành chứng minh**.
+- Nắm nguyên tắc của khóa học: **vật lý là nguồn cảm hứng và liên kết, không tự động thành chứng minh**.
 - Liên hệ Witten với các bài [Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/), [đối xứng gương]({{ site.baseurl }}/contents/vi/chapter06/06_13_Mirror_Symmetry/), [Langlands hình học và đối ngẫu S]({{ site.baseurl }}/contents/vi/chapter06/06_15_Geometric_Langlands_SDuality/).
 - Tránh việc chỉ tôn vinh tên tuổi: luôn nêu rõ **cấu trúc toán học** cụ thể, không chỉ nêu tên người.
 
@@ -84,7 +84,7 @@ Vai trò đặc biệt của Witten nằm ở khả năng biến những trực 
 | TQFT / Chern–Simons | Bất biến của nút và của đa tạp 3 chiều | Giao giữa tô pô và vật lý |
 | Đối xứng gương | Mô hình A và mô hình B; hình học đếm | [Đối xứng gương]({{ site.baseurl }}/contents/vi/chapter06/06_13_Mirror_Symmetry/) |
 | Seiberg–Witten / đối ngẫu | Bất biến của đa tạp 4 chiều; các lý thuyết trường lượng tử đối ngẫu | Gauge / [Uhlenbeck]({{ site.baseurl }}/contents/vi/chapter08/08_04_Uhlenbeck_Gauge/) |
-| Cầu nối Langlands hình học | Đối ngẫu S của lý thuyết $$\mathcal N=4$$ SYM → phạm trù trên không gian moduli Hitchin | [Langlands hình học và đối ngẫu S]({{ site.baseurl }}/contents/vi/chapter06/06_15_Geometric_Langlands_SDuality/) |
+| Liên kết Langlands hình học | Đối ngẫu S của lý thuyết $$\mathcal N=4$$ SYM → phạm trù trên không gian moduli Hitchin | [Langlands hình học và đối ngẫu S]({{ site.baseurl }}/contents/vi/chapter06/06_15_Geometric_Langlands_SDuality/) |
 | Trực giác về chỉ số / dị thường | Toán tử Dirac, lớp đặc trưng | [Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/) |
 
 Một điểm rất đáng chú ý ở bảng trên là sự lặp lại của cùng một nhịp điệu. Chẳng hạn, với **tô pô 4 chiều**: vào thập niên 1980, Simon Donaldson dùng phương trình Yang–Mills phi tuyến rất khó để phân biệt các cấu trúc trơn khác nhau trên cùng một không gian 4 chiều. Đến năm 1994, Nathan Seiberg và Edward Witten dùng đối ngẫu điện–từ trong lý thuyết trường siêu đối xứng để đưa ra một hệ phương trình đơn giản hơn hẳn (phương trình Seiberg–Witten) — vẫn thu được sức mạnh phân biệt tương đương, nhưng việc tính toán trở nên nhẹ nhàng hơn rất nhiều.
@@ -111,7 +111,7 @@ Kapustin và Witten đề xuất đặt cả hai thế giới đó vào cùng m�
 
 1. Cặp nhóm đối ngẫu $$G\leftrightarrow G^\vee$$ xuất hiện ở cả hai phía (ví dụ $$SU(n)$$ đi cặp với $$PSU(n)$$, còn $$SO(2n+1)$$ đi cặp với $$Sp(2n)$$).  
 2. Phạm trù các brane hoặc bó (sheaf) thay cho khái niệm "trạng thái" mơ hồ, giúp nhà toán học có đối tượng xác định để kiểm tra.  
-3. Bài báo là một **cầu nối**, không thay thế được chứng minh thuần túy toán học của Langlands hình học.  
+3. Bài báo là một **liên kết**, không thay thế được chứng minh thuần túy toán học của Langlands hình học.  
 4. Vẫn phải ghi rõ trạng thái: phần lớn chương trình Langlands số học (gắn với lý thuyết số và các trường hữu hạn hay trường số) vẫn còn mở.
 
 ---
@@ -125,7 +125,7 @@ Khi đọc lịch sử toán học hiện đại, ta thường gặp hai giải 
 | Fields (dưới 40 tuổi, đột phá về một đối tượng cụ thể) | Witten 1990; Ngô Bảo Châu 2010; nhiều nhà toán học ở chương 2 |
 | Abel (thành tựu cả đời, xây nền tảng) | Serre 2003; Atiyah–Singer 2004; Langlands 2018 |
 
-Lời tuyên dương Fields dành cho Witten gần với ý "mở ra con đường cao tốc giữa vật lý và hình học" hơn là giải quyết trọn vẹn một bài toán đơn lẻ. Về tinh thần, nó mang dáng dấp của những giải Abel trao cho các công trình kiến tạo cầu nối, chỉ khác ở giới hạn độ tuổi của Huy chương Fields.
+Lời tuyên dương Fields dành cho Witten gần với ý "mở ra con đường cao tốc giữa vật lý và hình học" hơn là giải quyết trọn vẹn một bài toán đơn lẻ. Về tinh thần, nó mang dáng dấp của những giải Abel trao cho các công trình kiến tạo liên kết, chỉ khác ở giới hạn độ tuổi của Huy chương Fields.
 
 ---
 

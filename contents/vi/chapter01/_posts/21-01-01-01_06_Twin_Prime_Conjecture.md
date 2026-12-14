@@ -39,7 +39,7 @@ Sau bài học, bạn có thể:
 
 ## Kiến thức cần nhớ: Lý thuyết sàng và Lý thuyết số cộng tính là gì?
 
-Vì sao những câu hỏi trông cực kỳ đơn giản như số nguyên tố sinh đôi ($$p$$ và $$p+2$$) hay giả thuyết Goldbach (mọi số chẵn $$>2$$ là tổng hai số nguyên tố) lại khó hơn nhiều so với Định lý số nguyên tố? Hãy nhìn vào ba trụ cột đứng sau bài học:
+Vì sao những câu hỏi trông cực kỳ đơn giản như số nguyên tố sinh đôi ($$p$$ và $$p+2$$) hay giả thuyết Goldbach (mọi số chẵn $$>2$$ là tổng hai số nguyên tố) lại khó hơn nhiều so với Định lý số nguyên tố? Hãy nhìn vào ba phần chính đứng sau bài học:
 
 ### 1. Cuộc xung đột Phép nhân vs. Phép cộng
 Số nguyên tố được định nghĩa hoàn toàn bằng **phép nhân** (không chia hết cho số nào ngoài 1 và chính nó). Nhưng cặp sinh đôi $$(p, p+2)$$ lại nối hai số nguyên tố bằng **phép cộng** ($$+2$$)! Khi bạn cộng 2 vào một số nguyên tố $$p$$, cấu trúc thừa số nguyên tố của $$p+2$$ bị xáo trộn hoàn toàn — đó là lý do mọi chứng minh thuần túy phép nhân kiểu Euclid đều bó tay.
@@ -50,7 +50,7 @@ Bạn từng học *Sàng Eratosthenes* thời tiểu học: viết các số t�
 ### 3. Phân bố trong cấp số cộng & Lý thuyết số cộng tính
 Muốn sàng hoạt động chính xác, ta cần biết số nguyên tố phân bố đều đến đâu trong các lớp chia dư $$a \pmod q$$ (ví dụ các số chia 4 dư 1 so với chia 4 dư 3). Công cụ mạnh nhất không cần giả thiết chưa chứng minh là **Định lý Bombieri–Vinogradov** (mức phân bố trung bình $$\theta = 1/2$$), còn mơ ước mạnh hơn là **Giả thuyết Elliott–Halberstam** ($$\theta = 1$$).
 
-**Ứng dụng thực tiễn:** Lý thuyết sàng là xương sống trực tiếp của các thuật toán phân tích thừa số nguyên tố nhanh nhất hiện nay (như *Sàng trường số* — Number Field Sieve), quyết định độ dài khóa an toàn của mật mã RSA trên toàn cầu.
+**Ứng dụng thực tiễn:** Lý thuyết sàng là phần chính trực tiếp của các thuật toán phân tích thừa số nguyên tố nhanh nhất hiện nay (như *Sàng trường số* — Number Field Sieve), quyết định độ dài khóa an toàn của mật mã RSA trên toàn cầu.
 
 ---
 
@@ -162,7 +162,7 @@ $$
 $$
 thì bắt buộc phải tồn tại vô hạn $$n$$ sao cho chùm đó chứa **ít nhất 2 số nguyên tố**! Và hai số nguyên tố ấy chắc chắn cách nhau không quá đường kính $$H = h_k - h_1$$ của chùm!
 
-#### Bước 2: Bước đột phá của Yitang Zhang (2013)
+#### Bước 2: Bước tiến lớn của Yitang Zhang (2013)
 Trọng số một chiều của GPY dừng lại ngay sát ngưỡng — nó chỉ thiếu đúng một chút xíu thông tin phân bố số nguyên tố trong cấp số cộng vượt qua mức $$\theta = 1/2$$ của Định lý Bombieri–Vinogradov. Năm 2013, **Yitang Zhang** chứng minh được một phiên bản mức phân bố $$\theta = \frac{1}{2} + \frac{1}{1168}$$ cho các môđun "trơn", đủ để tổng trọng số vượt ngưỡng $$1$$ khi chọn $$k = 3{,}5 \times 10^6$$ số → thu được:
 $$
 \liminf_{n\to\infty}(p_{n+1}-p_n) < 70{,}000{,}000.
@@ -265,7 +265,7 @@ Các video của Numberphile (Zhang, Maynard), bài giảng của Maynard và b�
 **Thứ tự gợi ý**
 
 1. **Định hướng** — Numberphile, *Gaps between Primes*: [YouTube](https://www.youtube.com/watch?v=vkMXdShDdtY).  
-2. **Cốt lõi (phổ thông)** — Numberphile, *Twin Prime Conjecture* (Maynard): [YouTube](https://www.youtube.com/watch?v=QKHKD8bRAro).  
+2. **Ý chính (phổ thông)** — Numberphile, *Twin Prime Conjecture* (Maynard): [YouTube](https://www.youtube.com/watch?v=QKHKD8bRAro).  
 3. **Bài giảng nghiên cứu** — Maynard, *Small Gaps Between Primes*: [YouTube](https://www.youtube.com/watch?v=E-W47F9upkU).  
 4. **Bài viết** — Quanta (2013): [bài](https://www.quantamagazine.org/mathematicians-team-up-on-twin-primes-conjecture-20131119/).  
 5. **Bài báo** — Maynard [arXiv:1311.4600](https://arxiv.org/abs/1311.4600).
@@ -301,7 +301,7 @@ Danh sách URL: `research/video-research/Twin_Prime_Conjecture/references.md`.
 
 ## Hướng đi tiếp
 
-Có thể chọn làm đề tài cho bài **A3**. Bài thực hành: đếm số cặp sinh đôi đến $$N$$ và so sánh với lập luận gần đúng. Khi đọc bài Maynard, chú ý rằng Giải Fields ghi nhận *phương pháp*, không chỉ con số $$H$$. Bảng ở mục 5 là phần cốt lõi: hãy chỉ đúng những ô còn mở.
+Có thể chọn làm đề tài cho bài **A3**. Bài thực hành: đếm số cặp sinh đôi đến $$N$$ và so sánh với lập luận gần đúng. Khi đọc bài Maynard, chú ý rằng Giải Fields ghi nhận *phương pháp*, không chỉ con số $$H$$. Bảng ở mục 5 là phần chính: hãy chỉ đúng những ô còn mở.
 
 ## Video tham khảo
 

@@ -46,7 +46,7 @@ In **linear algebra**, duality pairs a vector space $$V$$ with its space of line
 
 ### 2. Analytic Duality (Fourier and Pontryagin)
 
-The Fourier transform translates signals between *time* and *frequency*. Here duality shows its real superpower: heavy time-domain operations like **convolution** $$(f*g)(t)$$ and **differentiation** $$f'(t)$$ collapse into simple **pointwise multiplication** $$\hat f(\xi)\hat g(\xi)$$ and $$2\pi i \xi \hat f(\xi)$$ on the frequency side!
+The Fourier transform translates signals between *time* and *frequency*. Here duality shows its real strength: heavy time-domain operations like **convolution** $$(f*g)(t)$$ and **differentiation** $$f'(t)$$ collapse into simple **pointwise multiplication** $$\hat f(\xi)\hat g(\xi)$$ and $$2\pi i \xi \hat f(\xi)$$ on the frequency side!
 
 ### 3. Twenty-First-Century Duality Programs (and Symmetry vs. Duality)
 

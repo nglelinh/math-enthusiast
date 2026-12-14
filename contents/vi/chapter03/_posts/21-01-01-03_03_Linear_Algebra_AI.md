@@ -15,7 +15,7 @@ Từ hệ thống gợi ý phim trên Netflix, nhận diện khuôn mặt trên 
 
 Bài học này không dừng ở câu khẩu hiệu "AI dùng nhiều toán". Chúng ta sẽ đi thẳng vào từng bánh răng để thấy rõ *chính xác phép toán đại số tuyến tính nào* đứng sau việc biểu diễn dữ liệu, nén thông tin, huấn luyện và suy luận của trí tuệ nhân tạo hiện đại.
 
-**Lộ trình:** bản đồ ngành đại số tuyến tính → dữ liệu nhìn như hình học → lớp tuyến tính và vai trò của phi tuyến → độ sâu và biểu diễn → SVD/PCA → gradient trên không gian tham số → tích chập và attention → góc nhìn phổ → những giới hạn và nhầm lẫn thường gặp.
+**Lộ trình:** bản đồ ngành đại số tuyến tính → dữ liệu nhìn như hình học → lớp tuyến tính và vai trò của phi tuyến → độ sâu và biểu diễn → SVD/PCA → gradient trên không gian tham số → tích chập và attention → cách nhìn phổ → những giới hạn và nhầm lẫn thường gặp.
 
 ---
 
@@ -40,12 +40,12 @@ Sau bài học, bạn có thể:
 
 Ở năm nhất đại học, nhiều sinh viên học đại số tuyến tính như một môn "tính định thức và giải hệ phương trình bằng khử Gauss" rồi quên sạch sau kỳ thi. Thực chất, **đại số tuyến tính (linear algebra)** là ngành toán học nghiên cứu **hình học của các không gian nhiều chiều** và **các phép biến đổi giữ nguyên cấu trúc đường thẳng** (ánh xạ tuyến tính).
 
-Ngành này xoay quanh bốn trụ cột lớn gắn chặt với thực tế:
+Ngành này xoay quanh bốn phần chính lớn gắn chặt với thực tế:
 
 1. **Không gian vector & Hệ tọa độ:** biến mọi đối tượng phức tạp (ảnh, âm thanh, câu văn, hồ sơ người dùng) thành một điểm trong không gian $$\mathbb{R}^d$$ để có thể cộng, nhân tỷ lệ và đo khoảng cách.
 2. **Ma trận như một phép biến đổi hình học:** thay vì xem ma trận $$W$$ là một bảng số tĩnh, hãy xem nó là một cỗ máy *xoay, kéo giãn, chiếu hoặc gập* cả không gian dữ liệu sang một không gian mới nơi dữ liệu dễ phân tách hơn.
 3. **Tích vô hướng & Trực giao:** cung cấp khái niệm *góc* và *độ giống nhau* trong không gian hàng nghìn chiều — nền tảng của tìm kiếm ngữ nghĩa (vector search), cơ chế attention và phép chiếu bình phương tối thiểu.
-4. **Phân tích ma trận (Giá trị riêng, SVD):** tìm ra những "trục xương sống" quan trọng nhất của một phép biến đổi hoặc một bảng dữ liệu khổng lồ, cho phép nén dữ liệu, khử nhiễu và chẩn đoán sự ổn định của hệ thống.
+4. **Phân tích ma trận (Giá trị riêng, SVD):** tìm ra những "trục phần chính" quan trọng nhất của một phép biến đổi hoặc một bảng dữ liệu khổng lồ, cho phép nén dữ liệu, khử nhiễu và chẩn đoán sự ổn định của hệ thống.
 
 Nói ngắn gọn: **máy tính chỉ giỏi cộng và nhân song song trên mảng số.** Đại số tuyến tính là cây cầu biến thế giới hỗn độn của ảnh, chữ và hành vi thành những phép biến đổi hình học mà GPU có thể chạy với tốc độ ánh sáng.
 
@@ -73,7 +73,7 @@ Tích vô hướng $$\langle u,v\rangle=u^\top v$$ và độ tương đồng cos
 
 ## 2. Lớp tuyến tính: viên gạch affine
 
-Viên gạch cơ bản nhất của mọi mạng nơ-ron có dạng:
+Thành phần cơ bản nhất của mọi mạng nơ-ron có dạng:
 
 $$
 x \mapsto \sigma(Wx + b),
@@ -138,7 +138,7 @@ Nếu chỉ giữ lại $$k$$ giá trị kỳ dị lớn nhất và bỏ phần 
 
 <div class="textbook-statement" markdown="1">
 **Ý chính.**  
-*Dữ liệu nhiều chiều ngoài đời thật hiếm khi lấp đầy cả không gian; nó thường nằm sát một cấu trúc ít chiều, và SVD/PCA tìm ra đúng các trục xương sống đó.*
+*Dữ liệu nhiều chiều ngoài đời thật hiếm khi lấp đầy cả không gian; nó thường nằm sát một cấu trúc ít chiều, và SVD/PCA tìm ra đúng các trục phần chính đó.*
 </div>
 
 ### Video ngắn: Bình phương tối thiểu và phương trình chuẩn
@@ -168,7 +168,7 @@ Vì $$L$$ là hàm hợp của các phép nhân ma trận và các hàm phi tuy�
   - $$\frac{\partial L}{\partial w_1} = \frac{\partial L}{\partial y}\cdot w_2 \cdot x = (-4)\cdot 3 \cdot 2 = -24$$.
 - Với tốc độ học $$\eta=0{,}1$$, ta đẩy $$w_2 \leftarrow 3 - 0{,}1(-8)=3{,}8$$ và $$w_1 \leftarrow 1 - 0{,}1(-24)=3{,}4$$ — cả hai trọng số đều tăng lên để kéo dự đoán tiến sát về $$10$$!
 
-Không có phép toán nào mới ngoài giải tích nhiều biến và nhân ma trận. Nhưng *đồ thị tính toán* có hàng tỷ nút, nên các công cụ tự động lấy đạo hàm (auto-diff như PyTorch, JAX) mới trở thành xương sống kỹ thuật. Các lỗi quen thuộc khi huấn luyện (gradient triệt tiêu, gradient bùng nổ, tràn số khi dùng độ chính xác FP16/BF16) thực chất đều là bài toán số điều kiện và thang đo trong đại số tuyến tính số.
+Không có phép toán nào mới ngoài giải tích nhiều biến và nhân ma trận. Nhưng *đồ thị tính toán* có hàng tỷ nút, nên các công cụ tự động lấy đạo hàm (auto-diff như PyTorch, JAX) mới trở thành phần chính kỹ thuật. Các lỗi quen thuộc khi huấn luyện (gradient triệt tiêu, gradient bùng nổ, tràn số khi dùng độ chính xác FP16/BF16) thực chất đều là bài toán số điều kiện và thang đo trong đại số tuyến tính số.
 
 <div class="textbook-statement" markdown="1">
 **Ý chính.**  
@@ -185,7 +185,7 @@ Nếu nối đầy đủ mọi điểm ảnh của một bức ảnh HD với l�
 
 **Tích chập (convolution)** dùng cho ảnh và âm thanh là một ánh xạ tuyến tính dùng **bộ lọc cục bộ dùng chung**: cùng một nhân (kernel) nhỏ $$3\times 3$$ trượt qua mọi vị trí của ảnh. Viết dưới dạng ma trận khổng lồ, nó là một ma trận rất thưa có cấu trúc Toeplitz theo khối (các đường chéo lặp lại giống hệt nhau). Nhờ đó số tham số giảm hàng triệu lần, và mô hình tự động có tính đẳng biến với phép tịnh tiến: một con mèo ở góc trái hay góc phải đều được nhận diện bằng cùng một bộ lọc.
 
-**Self-attention** (trái tim của kiến trúc Transformer đứng sau ChatGPT, Gemini) trộn thông tin giữa các từ (token) trong câu theo công thức:
+**Self-attention** (phần chính của kiến trúc Transformer đứng sau ChatGPT, Gemini) trộn thông tin giữa các từ (token) trong câu theo công thức:
 
 $$
 \mathrm{Attention}(Q,K,V)=\mathrm{softmax}\Bigl(\frac{QK^\top}{\sqrt{d}}\Bigr)V,
@@ -221,11 +221,11 @@ $$
 
 Nhìn kết quả ta thấy ngay cơ chế: token 1 chia đều sự chú ý 50%–50% cho cả hai từ, còn token 2 chú ý 67% vào nội dung của chính nó và chỉ lấy 33% từ token 1. Toàn bộ đột phá Transformer vẫn chỉ là **ba phép chiếu tuyến tính, hai phép nhân ma trận và một hàm softmax**.
 
-**Cấu trúc thưa và đồ thị.** Mạng nơ-ron đồ thị (GNN) thay ma trận $$W$$ dày đặc bằng việc truyền thông điệp dọc theo các cạnh của đồ thị (tương đương nhân với ma trận kề chuẩn hóa). Đó là cầu nối trực tiếp sang [lý thuyết đồ thị]({{ site.baseurl }}/contents/vi/chapter03/03_06_Graph_Theory_Networks/).
+**Cấu trúc thưa và đồ thị.** Mạng nơ-ron đồ thị (GNN) thay ma trận $$W$$ dày đặc bằng việc truyền thông điệp dọc theo các cạnh của đồ thị (tương đương nhân với ma trận kề chuẩn hóa). Đó là liên kết trực tiếp sang [lý thuyết đồ thị]({{ site.baseurl }}/contents/vi/chapter03/03_06_Graph_Theory_Networks/).
 
 ---
 
-## 7. Góc nhìn phổ: ổn định, mode, kernel
+## 7. Cách nhìn phổ: ổn định, mode, kernel
 
 Giá trị riêng và vector riêng xuất hiện ngay lập tức mỗi khi một phép biến đổi được lặp lại nhiều lần hoặc khi ta phân tích độ cong:
 

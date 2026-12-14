@@ -37,7 +37,7 @@ After this lecture you should be able to:
 
 ## Key ideas: Complex Analysis and Analytic Number Theory
 
-A university graduate with real calculus, linear algebra, and probability naturally asks: *if prime numbers are completely discrete positive integers, why on earth do we bring complex numbers and calculus into the room?* The answer sits at the crossroads of three pillars:
+A university graduate with real calculus, linear algebra, and probability naturally asks: *if prime numbers are completely discrete positive integers, why on earth do we bring complex numbers and calculus into the room?* The answer sits at the crossroads of three main parts:
 
 ### 1. Complex Analysis (Functions $$f: \mathbb{C} \to \mathbb{C}$$)
 In undergraduate calculus you studied differentiable real functions $$f: \mathbb{R} \to \mathbb{R}$$. **Complex analysis** studies functions of a complex variable $$s = \sigma + it$$. Complex differentiability (**holomorphicity**) is dramatically stricter than real differentiability: a function differentiable once in $$\mathbb{C}$$ is automatically infinitely differentiable and equal to its Taylor series! Because of this extraordinary **rigidity**, knowing a holomorphic function on even a tiny patch forces a **unique** extension to the rest of the complex plane—this is **analytic continuation**. Beyond pure math, complex analysis powers Laplace/Fourier transforms in signal processing, 2D aerodynamics, and quantum mechanics.
@@ -122,7 +122,7 @@ $$
 \prod_{p} \bigl(1 - p^{-s}\bigr)^{-1} = \bigl(1 + 2^{-s} + 4^{-s} + 8^{-s} + \cdots\bigr)\bigl(1 + 3^{-s} + 9^{-s} + \cdots\bigr)\bigl(1 + 5^{-s} + 25^{-s} + \cdots\bigr)\cdots
 $$
 
-When you multiply these parentheses out, how can you produce the term $$12^{-s}$$? Since $$12 = 2^2 \cdot 3$$ has a **unique prime factorization**, there is **exactly one way**: pick $$4^{-s} = (2^2)^{-s}$$ from the first factor, $$3^{-s}$$ from the second factor, and $$1$$ from every remaining factor! By the Fundamental Theorem of Arithmetic, every $$n^{-s}$$ appears once and only once. Thus **$$\zeta(s)$$ is a golden bridge between "all integers" and "all primes."**
+When you multiply these parentheses out, how can you produce the term $$12^{-s}$$? Since $$12 = 2^2 \cdot 3$$ has a **unique prime factorization**, there is **exactly one way**: pick $$4^{-s} = (2^2)^{-s}$$ from the first factor, $$3^{-s}$$ from the second factor, and $$1$$ from every remaining factor! By the Fundamental Theorem of Arithmetic, every $$n^{-s}$$ appears once and only once. Thus **$$\zeta(s)$$ is a golden link between "all integers" and "all primes."**
 
 <div class="textbook-statement" markdown="1">
 **Theorem (Euler product).** For every $$s>1$$ (more generally, $$\operatorname{Re}(s)>1$$),
@@ -349,7 +349,7 @@ In 2004 Gourdon (with Demichel) checked the first $$10^{13}$$ zeros (up to heigh
 
 ### Function-field and geometric analogues
 
-For zeta functions attached to curves (and more generally varieties) over finite fields, the analogue of RH was proved by **Weil** (curves) and in greater generality by **Deligne**. Those theorems are pillars of modern arithmetic geometry. They show that “RH-type” statements can be true in neighboring worlds—while the original zeta of $$\mathbb{Q}$$ remains open.
+For zeta functions attached to curves (and more generally varieties) over finite fields, the analogue of RH was proved by **Weil** (curves) and in greater generality by **Deligne**. Those theorems are main parts of modern arithmetic geometry. They show that “RH-type” statements can be true in neighboring worlds—while the original zeta of $$\mathbb{Q}$$ remains open.
 
 ![Timeline]({{ site.baseurl }}/img/chapter_img/riemann_timeline.svg)
 

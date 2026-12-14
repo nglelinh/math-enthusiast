@@ -38,7 +38,7 @@ After this studio you should be able to:
 
 ## Key ideas: What Are Graph Theory and Surface Topology?
 
-Behind the childhood pastime of coloring maps stand three pillars of modern mathematics and computer science:
+Behind the childhood pastime of coloring maps stand three main parts of modern mathematics and computer science:
 
 ### 1. Graph Theory and Chromatic Number
 

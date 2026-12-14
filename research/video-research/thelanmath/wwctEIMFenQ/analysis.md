@@ -13,7 +13,7 @@ Vậy mà cả ba sâu bên dưới lại được vẽ Vậy mà cả ba sâu b
 
 ### Key ideas
 
-Nhưng hãy nhìn khi ta kéo hai vết tho Nhưng hãy nhìn khi ta kéo hai vết tho trùng hướng nhau, trùng hướng nhau, hình bình hành dẹt lại thành một đường. Đây là chìa khóa định thức bằng không Đây là chìa khóa định thức bằng không đúng khi hai vecor thẳng hạn, đúng khi hai vecor thẳng hạn, tức khi thứ vừa va vào nhau. Nhìn hai con sóng nước tiến lại gần, Nhìn hai con sóng nước tiến lại gần, chừng nào con số còn dương, chúng lướt chừng nào con số còn dương, chúng lướt qua nhau êm ả.
+Nhưng hãy nhìn khi ta kéo hai vết tho Nhưng hãy nhìn khi ta kéo hai vết tho trùng hướng nhau, trùng hướng nhau, hình bình hành dẹt lại thành một đường. Đây là điều quan trọng định thức bằng không Đây là điều quan trọng định thức bằng không đúng khi hai vecor thẳng hạn, đúng khi hai vecor thẳng hạn, tức khi thứ vừa va vào nhau. Nhìn hai con sóng nước tiến lại gần, Nhìn hai con sóng nước tiến lại gần, chừng nào con số còn dương, chúng lướt chừng nào con số còn dương, chúng lướt qua nhau êm ả.
 
 ### Status / open questions
 

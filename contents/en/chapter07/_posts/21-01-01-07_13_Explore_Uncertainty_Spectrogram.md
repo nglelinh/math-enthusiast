@@ -38,7 +38,7 @@ After this studio you should be able to:
 
 ## Key ideas: What Are Time–Frequency Analysis and Mathematical Quantum Mechanics, and What Do They Study?
 
-Electrical engineers encounter uncertainty while designing audio filters, radar pulses, and image compression; physicists encounter it in atoms and qubits. Underneath both worlds sit three pillars sharing the same analytic core:
+Electrical engineers encounter uncertainty while designing audio filters, radar pulses, and image compression; physicists encounter it in atoms and qubits. Underneath both worlds sit three main parts sharing the same analytic core:
 
 ### 1. Time–Frequency Analysis and Spectrograms
 

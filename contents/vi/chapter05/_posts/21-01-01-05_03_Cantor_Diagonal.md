@@ -35,7 +35,7 @@ Sau bài này, bạn có thể:
 
 ## Kiến thức cần nhớ: Lý thuyết tập hợp và Tập vô hạn Cantor là gì?
 
-Để người tốt nghiệp đại học nắm chắc ngữ cảnh mà không bị ngợp bởi ký hiệu, hãy nhìn **Lý thuyết tập hợp (Set Theory)** qua ba trụ cột cốt lõi:
+Để người tốt nghiệp đại học nắm chắc ngữ cảnh mà không bị ngợp bởi ký hiệu, hãy nhìn **Lý thuyết tập hợp (Set Theory)** qua ba phần chính:
 
 ### 1. Lý thuyết tập hợp là gì và nghiên cứu những gì?
 Lý thuyết tập hợp đóng vai trò như "hệ điều hành nền" của toán học hiện đại: số tự nhiên, hàm số, không gian vector, đồ thị hay đa tạp tôpô đều có thể được xây dựng từ tập hợp. Ngành này nghiên cứu cách so sánh kích cỡ vô hạn (**lực lượng**), cách sắp thứ tự các tập vô hạn (**số thứ tự**), và hệ tiên đề nào (chuẩn mực ngày nay là **ZFC** — Zermelo–Fraenkel cùng Tiên đề Chọn) đủ vững để tránh các nghịch lý tự quy chiếu.
@@ -259,7 +259,7 @@ Tóm tắt dùng khi thảo luận (đối chiếu với nguồn viết; **khôn
 
 **Đã được chứng minh** (Cantor). Việc $$\mathbb{R}$$ và tập lũy thừa của $$\mathbb{N}$$ không đếm được là định lý chuẩn; lỗi hay gặp nhất của người học là chuyện biểu diễn số thập phân.
 
-### Phát biểu cốt lõi
+### Phát biểu chính
 
 Không có toàn ánh $$\mathbb{N}\to\{0,1\}^{\mathbb{N}}$$ (tương đương, $$\mathbb{R}$$ không đếm được). Ta đổi phần tử $$a_{nn}$$ trên đường chéo để dựng một dãy không có trong danh sách.
 

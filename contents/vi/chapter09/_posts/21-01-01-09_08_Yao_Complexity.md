@@ -10,12 +10,12 @@ categories:
 
 Hãy thử tưởng tượng hai nhà khoa học dữ liệu ở hai châu lục khác nhau: Alice giữ một tệp tin khổng lồ gồm $$1$$ tỉ bit $$x$$, Bob giữ một tệp $$1$$ tỉ bit $$y$$. Họ chỉ muốn trả lời đúng một câu hỏi: *hai tệp của chúng ta có giống hệt nhau từng bit một hay không?* Nếu yêu cầu câu trả lời chắc chắn 100% không bao giờ sai, họ gần như buộc phải gửi toàn bộ $$1$$ tỉ bit qua đường truyền. Nhưng nếu cho phép tung vài đồng xu ngẫu nhiên và chấp nhận sai sót nhỏ hơn một phần tỉ, Alice chỉ cần gửi một mã băm ngắn vài chục bit là đủ!
 
-Chính câu hỏi tưởng chừng giản dị đó đã khai sinh ra cả một đế chế nghiên cứu trong khoa học máy tính lý thuyết do **Andrew Chi-Chih Yao** đặt nền móng. Năm **2000**, ông nhận **Giải A.M. Turing** với lời trích dẫn:
+Chính câu hỏi tưởng chừng giản dị đó đã khai sinh ra cả một đế chế nghiên cứu trong khoa học máy tính lý thuyết do **Andrew Chi-Chih Yao** xây dựng cơ sở. Năm **2000**, ông nhận **Giải A.M. Turing** với lời trích dẫn:
 
 > “in recognition of his fundamental contributions to the theory of computation, including the complexity-based theory of pseudorandom number generation, cryptography, and communication complexity.”  
 > — [ACM Turing Award](https://amturing.acm.org/)
 
-Bài này không liệt kê lý lịch sự nghiệp của Yao, mà dựng lên **ba ý tưởng lớn** đã trở thành công cụ mặc định của ngành: (1) **Nguyên lý Minimax của Yao** giúp chứng minh chặn dưới cho mọi thuật toán ngẫu nhiên bằng tư duy lý thuyết trò chơi; (2) **Độ phức tạp giao tiếp** coi *số bit trao đổi* là tài nguyên cốt lõi thay vì thời gian CPU; và (3) cây cầu **tính giả ngẫu nhiên & tính toán bảo mật đa bên**. Liên kết nền: [độ phức tạp]({{ site.baseurl }}/contents/vi/chapter06/06_07_Complexity_Theory/), [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/), [Wigderson]({{ site.baseurl }}/contents/vi/chapter09/09_13_Wigderson_Complexity/).
+Bài này không liệt kê lý lịch sự nghiệp của Yao, mà dựng lên **ba ý tưởng lớn** đã trở thành công cụ mặc định của ngành: (1) **Nguyên lý Minimax của Yao** giúp chứng minh chặn dưới cho mọi thuật toán ngẫu nhiên bằng tư duy lý thuyết trò chơi; (2) **Độ phức tạp giao tiếp** coi *số bit trao đổi* là tài nguyên chính thay vì thời gian CPU; và (3) cây cầu **tính giả ngẫu nhiên & tính toán bảo mật đa bên**. Liên kết nền: [độ phức tạp]({{ site.baseurl }}/contents/vi/chapter06/06_07_Complexity_Theory/), [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/), [Wigderson]({{ site.baseurl }}/contents/vi/chapter09/09_13_Wigderson_Complexity/).
 
 ---
 
@@ -29,7 +29,7 @@ Sau bài, bạn có thể phát biểu **nguyên lý Yao** (minimax) ở mức t
 
 ## Kiến thức cần nhớ: Độ phức tạp giao tiếp và Nguyên lý Minimax trong tính toán là gì, nghiên cứu những gì?
 
-Khi chứng minh một bài toán *khó* trong mô hình máy Turing thông thường (như P vs NP), ta thường đâm đầu vào ngõ cụt vì thời gian CPU quá phức tạp để phân tích. **Lý thuyết độ phức tạp giao tiếp (Communication Complexity)** do Yao đề xuất năm 1979 mở ra một góc nhìn thông minh đến bất ngờ: **cho phép Alice và Bob có sức mạnh tính toán vô hạn, chỉ đếm đúng số bit họ phải gửi cho nhau!**
+Khi chứng minh một bài toán *khó* trong mô hình máy Turing thông thường (như P vs NP), ta thường đâm đầu vào ngõ cụt vì thời gian CPU quá phức tạp để phân tích. **Lý thuyết độ phức tạp giao tiếp (Communication Complexity)** do Yao đề xuất năm 1979 mở ra một cách nhìn thông minh đến bất ngờ: **cho phép Alice và Bob có sức mạnh tính toán vô hạn, chỉ đếm đúng số bit họ phải gửi cho nhau!**
 
 Tại sao mô hình tưởng chừng "phi thực tế" này lại cực kỳ quyền năng? Bởi vì chặn dưới về **lượng thông tin tối thiểu phải đi qua một lát cắt** dễ chứng minh hơn nhiều (dùng đại số tuyến tính như hạng ma trận, tổ hợp hình chữ nhật, hay lý thuyết thông tin), rồi sau đó **lan truyền** sang hàng loạt bài toán thực tế:
 - **Thuật toán luồng dữ liệu (Streaming):** muốn biết bộ nhớ RAM tối thiểu cần dùng để đếm số phần tử phân biệt trong một luồng 10 tỉ bản ghi? Hãy cắt đôi luồng thành nửa đầu (Alice) và nửa sau (Bob) — toàn bộ trạng thái bộ nhớ RAM chuyển giao ở điểm cắt chính là tin nhắn Alice gửi cho Bob!

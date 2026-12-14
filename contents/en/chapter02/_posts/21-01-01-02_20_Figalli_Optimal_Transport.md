@@ -28,7 +28,7 @@ After this lecture you should be able to:
 - Place Figalli’s 2018 citation inside the long history of OT (Monge, Kantorovich, Brenier, Caffarelli, Ambrosio, Villani) without crediting the whole field to one person.
 - Solve a discrete 2-pile transport problem by hand and explain the "torn disk" experiment showing why target non-convexity creates singularities.
 - State Brenier’s theorem: for quadratic cost, an optimal map is the gradient of a convex potential $$\phi$$ solving the **Monge–Ampère** equation.
-- Explain the three pillars of Figalli and De Philippis: $$W^{2,1}$$ Sobolev regularity, partial regularity (smoothness off a closed null set), and quantitative stability.
+- Explain the three main parts of Figalli and De Philippis: $$W^{2,1}$$ Sobolev regularity, partial regularity (smoothness off a closed null set), and quantitative stability.
 - Show how map regularity unlocks quantitative anisotropic isoperimetric inequalities (Wulff shapes) and global weak solutions of the semigeostrophic equations.
 - Distinguish **Figalli 2018 (OT + applications)** from **Villani 2010 (Landau damping / Boltzmann)**.
 

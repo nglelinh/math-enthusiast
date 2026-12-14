@@ -15,7 +15,7 @@ Nhận **Giải A.M. Turing năm 1986** với lời trích dẫn:
 > “for fundamental achievements in the design and analysis of algorithms and data structures.”  
 > — [ACM Turing Award](https://amturing.acm.org/)
 
-Nếu Cook–Karp cho ta thấy bức tường của những bài toán NP-đầy đủ, thì Hopcroft–Tarjan mở ra cánh cửa rực rỡ ở phía ngược lại: những bài toán cấu trúc đồ thị có thể giải **tuyệt đẹp và gần như tức thời**. Chỉ bằng việc gắn thêm vài con số phụ vào DFS (thời điểm thăm, giá trị `low-link`, ngăn xếp), Tarjan tìm ra thành phần liên thông mạnh (SCC), cầu và khớp trong $$O(n+m)$$, rồi cùng phân tích **khấu hao (amortized)** chứng minh cấu trúc Union–Find chạy gần như hằng số $$O(\alpha(n))$$. Liên kết: [đồ thị & mạng]({{ site.baseurl }}/contents/vi/chapter03/03_06_Graph_Theory_Networks/) và [độ phức tạp]({{ site.baseurl }}/contents/vi/chapter06/06_07_Complexity_Theory/).
+Nếu Cook–Karp cho ta thấy bức tường của những bài toán NP-đầy đủ, thì Hopcroft–Tarjan mở đường rực rỡ ở phía ngược lại: những bài toán cấu trúc đồ thị có thể giải **tuyệt đẹp và gần như tức thời**. Chỉ bằng việc gắn thêm vài con số phụ vào DFS (thời điểm thăm, giá trị `low-link`, ngăn xếp), Tarjan tìm ra thành phần liên thông mạnh (SCC), cầu và khớp trong $$O(n+m)$$, rồi cùng phân tích **khấu hao (amortized)** chứng minh cấu trúc Union–Find chạy gần như hằng số $$O(\alpha(n))$$. Liên kết: [đồ thị & mạng]({{ site.baseurl }}/contents/vi/chapter03/03_06_Graph_Theory_Networks/) và [độ phức tạp]({{ site.baseurl }}/contents/vi/chapter06/06_07_Complexity_Theory/).
 
 ---
 

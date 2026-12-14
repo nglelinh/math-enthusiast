@@ -14,9 +14,9 @@ The answer is **no**—and the Fourier-analytic theorem that forces the wave to 
 
 ---
 
-## Key ideas: What Three Pillars Support the Fractal Uncertainty Principle?
+## Key ideas: What Three Main parts Support the Fractal Uncertainty Principle?
 
-With undergraduate Fourier transforms, wave equations, and the Cantor set, three pillars explain why FUP is one of the hottest tools in modern analysis:
+With undergraduate Fourier transforms, wave equations, and the Cantor set, three main parts explain why FUP is one of the hottest tools in modern analysis:
 
 ### 1. Fractal Geometry and Porosity
 A fractal like the middle-thirds Cantor set has zero length yet spans all of $$[0,1]$$, so classical variance inequalities fail to rule it out! Instead of length or variance, fractal geometry measures **porosity**: zoom in on *any* piece at *any* scale, and you always find a missing gap occupying a fixed fraction of that interval.

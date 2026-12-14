@@ -38,7 +38,7 @@ Tại sao một phép toán chỉ dùng phép nhân 3, cộng 1 và chia 2 lại
 
 ### 1. Hệ động lực rời rạc và Động lực số học (Arithmetic Dynamics)
 
-Hệ động lực nghiên cứu quỹ đạo $$x, f(x), f(f(x)), \dots$$ khi áp dụng lặp đi lặp lại một ánh xạ $$f$$. Các câu hỏi cốt lõi luôn là: *Quỹ đạo có tiến ra vô cùng không? Có bị hút vào điểm cố định hay chu trình tuần hoàn không? Hai điểm sát nhau (như $$26$$ và $$27$$) có tách xa hỗn loạn không?* Khi $$f$$ tác động lên số thực (như ánh xạ logistic hay phương pháp Newton), ta có đạo hàm và giải tích để đo độ ổn định. Nhưng khi $$f$$ tác động lên **số nguyên** như Collatz, ta bước vào **động lực số học** — nơi không có đạo hàm liên tục thông thường!
+Hệ động lực nghiên cứu quỹ đạo $$x, f(x), f(f(x)), \dots$$ khi áp dụng lặp đi lặp lại một ánh xạ $$f$$. Các câu hỏi chính luôn là: *Quỹ đạo có tiến ra vô cùng không? Có bị hút vào điểm cố định hay chu trình tuần hoàn không? Hai điểm sát nhau (như $$26$$ và $$27$$) có tách xa hỗn loạn không?* Khi $$f$$ tác động lên số thực (như ánh xạ logistic hay phương pháp Newton), ta có đạo hàm và giải tích để đo độ ổn định. Nhưng khi $$f$$ tác động lên **số nguyên** như Collatz, ta bước vào **động lực số học** — nơi không có đạo hàm liên tục thông thường!
 
 ### 2. Xung đột giữa cấu trúc cộng và cấu trúc nhân của số nguyên
 
@@ -318,8 +318,8 @@ Video dùng để **định hướng và làm quen với cách làm nghiên cứ
 1. **Định hướng** — Veritasium — Collatz: [https://www.youtube.com/watch?v=094y1Z2wpJg](https://www.youtube.com/watch?v=094y1Z2wpJg).  
 2. **Trực giác** — Numberphile — UNCRACKABLE Collatz: [https://www.youtube.com/watch?v=5mFpVDpKX70](https://www.youtube.com/watch?v=5mFpVDpKX70).  
 3. **Nền tảng** — Chamberland, tình hình bài toán 3x+1, phần 1: [https://www.youtube.com/watch?v=t1I9uHF9X5Y](https://www.youtube.com/watch?v=t1I9uHF9X5Y).  
-4. **Cốt lõi** — Tao, "The Notorious Collatz Conjecture" (mathtube): [https://mathtube.org/lecture/video/notorious-collatz-conjecture](https://mathtube.org/lecture/video/notorious-collatz-conjecture).  
-5. **Cốt lõi** — Tao, "The Notorious Collatz Conjecture" (YouTube): [https://www.youtube.com/watch?v=X2p5eMWyaFs](https://www.youtube.com/watch?v=X2p5eMWyaFs).  
+4. **Ý chính** — Tao, "The Notorious Collatz Conjecture" (mathtube): [https://mathtube.org/lecture/video/notorious-collatz-conjecture](https://mathtube.org/lecture/video/notorious-collatz-conjecture).  
+5. **Ý chính** — Tao, "The Notorious Collatz Conjecture" (YouTube): [https://www.youtube.com/watch?v=X2p5eMWyaFs](https://www.youtube.com/watch?v=X2p5eMWyaFs).  
 6. **Mới nhất** — Tao tại IAS về kết quả "hầu hết" cho Collatz: [https://www.youtube.com/watch?v=k-dtx8s2ehM](https://www.youtube.com/watch?v=k-dtx8s2ehM).  
 
 **Tài liệu gốc**

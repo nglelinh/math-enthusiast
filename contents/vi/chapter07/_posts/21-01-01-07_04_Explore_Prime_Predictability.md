@@ -36,7 +36,7 @@ Sau bài thực hành, bạn có thể:
 
 ## Kiến thức cần nhớ: Lý thuyết số giải tích là gì và nghiên cứu những gì?
 
-Khi nghe tới số nguyên tố, nhiều người nghĩ ngay tới đại số rời rạc hay phép chia hết ở bậc phổ thông. Vậy tại sao những đột phá lớn nhất về số nguyên tố lại gắn với tích phân, biến số phức và sóng? Câu trả lời nằm ở **Lý thuyết số giải tích (Analytic Number Theory)** — ngành toán dùng công cụ liên tục (giải tích phức, chuỗi, biến đổi Fourier, xác suất) để trả lời những câu hỏi rời rạc về số nguyên. Ngành này đứng trên ba trụ cột chính:
+Khi nghe tới số nguyên tố, nhiều người nghĩ ngay tới đại số rời rạc hay phép chia hết ở bậc phổ thông. Vậy tại sao những đột phá lớn nhất về số nguyên tố lại gắn với tích phân, biến số phức và sóng? Câu trả lời nằm ở **Lý thuyết số giải tích (Analytic Number Theory)** — ngành toán dùng công cụ liên tục (giải tích phức, chuỗi, biến đổi Fourier, xác suất) để trả lời những câu hỏi rời rạc về số nguyên. Ngành này đứng trên ba phần chính:
 
 ### 1. Từ rời rạc sang liên tục qua hàm Zeta và không điểm
 
@@ -88,7 +88,7 @@ với hằng số số nguyên tố sinh đôi $$C_2\approx 0.66016$$.
 
 #### Giải thích: Cầm tay kiểm tra số nguyên tố $$\le 100$$ và quy luật chia hết của cấp số cộng
 
-Trước khi viết mã cho $$X = 10^6$$, hãy dành 2 phút tự kiểm tra bằng tay trên đoạn $$[1, 100]$$ để thấy ngay hai hiện tượng cốt lõi:
+Trước khi viết mã cho $$X = 10^6$$, hãy dành 2 phút tự kiểm tra bằng tay trên đoạn $$[1, 100]$$ để thấy ngay hai hiện tượng chính:
 
 1. **Đếm trực tiếp dưới $$x = 100$$:** Có đúng **25** số nguyên tố:
    $$
@@ -269,7 +269,7 @@ Video dùng để **định hướng và làm quen với cách làm nghiên cứ
 
 1. **Định hướng** — Quanta — Riemann Hypothesis Explained: [https://www.youtube.com/watch?v=zlm1aajH6gY](https://www.youtube.com/watch?v=zlm1aajH6gY).  
 2. **Trực giác** — Numberphile — số nguyên tố sinh đôi và khoảng cách: [https://www.youtube.com/watch?v=QKHKD8bRAro](https://www.youtube.com/watch?v=QKHKD8bRAro).  
-3. **Cốt lõi** — Wikipedia — định lý Green–Tao: [https://en.wikipedia.org/wiki/Green%E2%80%93Tao_theorem](https://en.wikipedia.org/wiki/Green%E2%80%93Tao_theorem).  
+3. **Ý chính** — Wikipedia — định lý Green–Tao: [https://en.wikipedia.org/wiki/Green%E2%80%93Tao_theorem](https://en.wikipedia.org/wiki/Green%E2%80%93Tao_theorem).  
 
 **Tài liệu gốc**
 

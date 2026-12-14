@@ -10,9 +10,9 @@ categories:
 
 Step into a modern mathematics library and it is easy to feel overwhelmed: prime numbers sit on one shelf, curved manifolds on another, probability in a side aisle, and fluid equations behind a locked door. From the outside, mathematics can look like a giant warehouse of unrelated techniques.
 
-In a [Big Think conversation](https://www.youtube.com/watch?v=OOMx2BHHWtE) introducing his forthcoming book *Six Math Essentials*, Terence Tao offers a far more welcoming picture. Rather than splintering the subject into hundreds of narrow subfields, he organizes a huge stretch of mathematics around **six familiar pillars**: numbers, algebra, geometry, probability, analysis, and dynamics. Each pillar begins with an everyday question—how many, how to combine operations, how to measure space, how to live with uncertainty—and then matures over centuries into a razor-sharp language for clear thought.
+In a [Big Think conversation](https://www.youtube.com/watch?v=OOMx2BHHWtE) introducing his forthcoming book *Six Math Essentials*, Terence Tao offers a far more welcoming picture. Rather than splintering the subject into hundreds of narrow subfields, he organizes a huge stretch of mathematics around **six familiar main parts**: numbers, algebra, geometry, probability, analysis, and dynamics. Each main part begins with an everyday question—how many, how to combine operations, how to measure space, how to live with uncertainty—and then matures over centuries into a razor-sharp language for clear thought.
 
-This lecture is a **course map**, not an endorsement of one textbook and not a claim that Tao's six themes exhaust mathematics. The pillars do not replace the Clay problems, the Fields portraits, or the proof essays elsewhere on the site. They give those pages a **shared grammar**. Once you can name which ancient pillar a modern story is practicing, you can travel across every chapter without losing the plot.
+This lecture is a **course map**, not an endorsement of one textbook and not a claim that Tao's six themes exhaust mathematics. The main parts do not replace the Clay problems, the Fields portraits, or the proof essays elsewhere on the site. They give those pages a **shared grammar**. Once you can name which ancient main part a modern story is practicing, you can travel across every chapter without losing the plot.
 
 **Watch.** [One of the world's greatest mathematicians explains 6 essential concepts of math](https://www.youtube.com/watch?v=OOMx2BHHWtE) (Terence Tao, Big Think). Paraphrases below follow that conversation; they are not invented quotations.
 
@@ -24,7 +24,7 @@ This lecture is a **course map**, not an endorsement of one textbook and not a c
 
 After this lecture you should be able to:
 
-- Name Tao’s six pillars and give one accessible example of each, without treating the list as a complete atlas of mathematics.
+- Name Tao’s six main parts and give one accessible example of each, without treating the list as a complete atlas of mathematics.
 - Explain, in a sentence each, how number systems extend ($$\mathbb{N}\to\mathbb{Z}\to\mathbb{Q}\to\mathbb{R}\to\mathbb{C}$$) and why the $$\sqrt{2}$$ shock belongs to that story.
 - Distinguish **almost-sure eventual occurrence** from a **usable waiting time**, using the infinite-monkeys thought experiment.
 - Connect one “curiosity first” story (parallel postulate, sphere packing, or compressed sensing) to a later scientific or technological use—without claiming mathematics always pays on a schedule.
@@ -34,9 +34,9 @@ After this lecture you should be able to:
 
 ---
 
-## Key ideas: What Are the Six Pillars and How Do They Power Modern Mathematics?
+## Key ideas: What Are the Six Main parts and How Do They Power Modern Mathematics?
 
-In university, we usually take Calculus, Linear Algebra, and Probability as separate exam courses. Tao's lens helps a university graduate snap those separate pieces back into a single unified picture: **each pillar is a distinct habit of abstraction** applied to the same physical and logical world:
+In university, we usually take Calculus, Linear Algebra, and Probability as separate exam courses. Tao's lens helps a university graduate snap those separate pieces back into a single unified picture: **each main part is a distinct habit of abstraction** applied to the same physical and logical world:
 
 - **Numbers (Arithmetic & Number Theory):** Separate quantity from specific objects and extend the number system whenever an equation hits a wall ($$\mathbb{N}\to\mathbb{Z}\to\mathbb{Q}\to\mathbb{R}\to\mathbb{C}$$). Underpins cryptography, coding theory, and numerical computation.
 - **Algebra:** Studies the *laws of operations* rather than individual numbers—scaling from scalar arithmetic to groups, rings, fields, and matrices. Forms the core engine of neural networks, 3D graphics, and particle physics.
@@ -53,7 +53,7 @@ The real magic of modern mathematics happens at the **intersections**: MRI compr
 
 Tao’s starting observation is modest and useful. The six themes are old—some prehistoric, some a few centuries old—and they remain the words mathematicians reach for when a new subject has to be explained to a non-specialist. Strip away the technical clothing and you are left with ideas that are almost embarrassingly intuitive: how many, how to operate, how to measure space, how to live with uncertainty, how to control error and infinity, how things change in time. The sophistication is in the **language**, not in a secret seventh ingredient.
 
-The list is a spine, not a census. Category theory, logic, and combinatorics are not expelled; they often appear as ways of talking *across* the pillars. This course already has other spines: famous unsolved problems, prize portraits, world-changing applications, famous proofs. Use the six essentials when you want to ask, “Which ancient habit of mind is this modern page still practicing?”
+The list is a spine, not a census. Category theory, logic, and combinatorics are not expelled; they often appear as ways of talking *across* the main parts. This course already has other spines: famous unsolved problems, prize portraits, world-changing applications, famous proofs. Use the six essentials when you want to ask, “Which ancient habit of mind is this modern page still practicing?”
 
 ---
 
@@ -76,14 +76,14 @@ The deeper story is that numbers **take on a life of their own**—every time an
 
 Algebra, in Tao’s layering, is a second abstraction. Numbers already replaced sheep by symbols you can add. Algebra replaces specific numbers by $$x$$ and $$y$$, and then studies the **operations themselves**. Addition is commutative: $$A+B=B+A$$. Rotations of an object by $$30^\circ$$ then $$60^\circ$$ in the plane commute in the same algebraic sense; putting on socks and then shoes does not.
 
-Why is spotting these abstract laws so powerful? Try multiplying two tiny $$2\times 2$$ matrices:
+Why is spotting these abstract laws so useful? Try multiplying two tiny $$2\times 2$$ matrices:
 
 $$
 A = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}, \qquad B = \begin{pmatrix} 1 & 0 \\ 1 & 1 \end{pmatrix}
 \implies AB = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix} \neq \begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix} = BA.
 $$
 
-Matrices drop commutativity, yet they still obey associativity $$(AB)C = A(BC)$$ and distributivity $$A(B+C) = AB + AC$$. Because so much algebraic structure survives, techniques built for scalars scale seamlessly to giant arrays—the exact arrays that large language models multiply at industrial scale. See [linear algebra and AI]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/).
+Matrices drop commutativity, yet they still obey associativity $$(AB)C = A(BC)$$ and distributivity $$A(B+C) = AB + AC$$. Because so much algebraic structure survives, techniques built for scalars scale smoothly to giant arrays—the exact arrays that large language models multiply at industrial scale. See [linear algebra and AI]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/).
 
 ### Worked Example: Kepler at the Austrian Wine Market (1613)
 
@@ -119,7 +119,7 @@ School word problems are sanitized: Annie has thirty apples and nothing is in do
 
 The subject’s origin story, as Tao tells it, is gambling correspondence: if you can compute the odds you can (in the long run) avoid being the person who cannot. It then escaped the casino. Any system too complicated for a complete mechanistic model—markets, a drug trial, a genetic lottery—invites a stochastic description. Probability works best on events that repeat often enough to estimate frequencies. **Once-in-a-century** events are a poorer fit; mathematics for truly rare disasters is still being built. Against that sobriety sits a miracle: **universality**. Sum 100 dice rolls, measurement noise in a lab, or height influenced by hundreds of independent genes, and wildly different microscopic mechanisms all converge to the exact same Gaussian bell curve (the Central Limit Theorem).
 
-**Course landing.** [Probability and data science]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/). The analysis pillar will immediately warn you not to confuse “probability one” with “soon.”
+**Course landing.** [Probability and data science]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/). The analysis main part will immediately warn you not to confuse “probability one” with “soon.”
 
 ---
 
@@ -166,7 +166,7 @@ Why do ideas invented purely for play—complex numbers, curved space, 8-dimensi
 
 ---
 
-## 8. How the pillars talk to science (and to this course)
+## 8. How the main parts talk to science (and to this course)
 
 Tao treats STEM as a pipeline: curiosity-driven basic science, then applied science, then engineering, then industry. Remove any community and the pipeline breaks. Eugene Wigner’s “unreasonable effectiveness” is the mystery that concepts invented for play—complex numbers, curved space—later fit a laboratory. Tao’s own working theory, offered as a theory and not as a theorem, is that short explanations are scarce, so a concise mathematical language and a concise physical language sometimes coincide after both sides have **unlearned** a bad assumption (absolute time is the relativity example).
 
@@ -223,7 +223,7 @@ Use the conversation for **orientation and stories**, not as a substitute for th
 
 ## Further directions
 
-Read [Infinity]({{ site.baseurl }}/contents/en/chapter04/04_02_Infinity/) next if you want the analysis pillar in slow motion; [Chaos]({{ site.baseurl }}/contents/en/chapter04/04_05_Chaos/) if you want dynamics. For prize-scale payoffs of the same habits of mind, jump to [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/) and [Viazovska]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/). For the AI chapter of the same conversation, go to [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/). The point of a hub is not to finish the six pillars. It is to know which door you are opening.
+Read [Infinity]({{ site.baseurl }}/contents/en/chapter04/04_02_Infinity/) next if you want the analysis main part in slow motion; [Chaos]({{ site.baseurl }}/contents/en/chapter04/04_05_Chaos/) if you want dynamics. For prize-scale payoffs of the same habits of mind, jump to [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/) and [Viazovska]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/). For the AI chapter of the same conversation, go to [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/). The point of a hub is not to finish the six main parts. It is to know which door you are opening.
 
 ## Video tham khảo
 

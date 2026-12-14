@@ -42,7 +42,7 @@ Sau bài thực hành, bạn có thể:
 
 ## Kiến thức cần nhớ: Hình học nhiều chiều và Xác suất hình học là gì, nghiên cứu những gì?
 
-Vì sao người vừa tốt nghiệp đại học ngành kỹ thuật, khoa học dữ liệu hay toán ứng dụng lại cần hiểu không gian 4 chiều, 100 chiều, hay 10.000 chiều khi ta sống trong thế giới 3D? Câu trả lời nằm ở ba trụ cột hiện đại:
+Vì sao người vừa tốt nghiệp đại học ngành kỹ thuật, khoa học dữ liệu hay toán ứng dụng lại cần hiểu không gian 4 chiều, 100 chiều, hay 10.000 chiều khi ta sống trong thế giới 3D? Câu trả lời nằm ở ba phần chính hiện đại:
 
 ### 1. Hình học nhiều chiều (High-Dimensional Geometry)
 
@@ -258,7 +258,7 @@ Video dùng để **định hướng và làm quen với cách làm nghiên cứ
 **Thứ tự xem gợi ý**
 
 1. **Trực giác** — Numberphile — các hình đặc biệt trong không gian nhiều chiều (liên quan đến xếp cầu): [https://www.youtube.com/watch?v=mceaM2_zQd8](https://www.youtube.com/watch?v=mceaM2_zQd8).  
-2. **Cốt lõi** — Viazovska nói về xếp cầu (mật độ trong không gian nhiều chiều): [https://www.youtube.com/watch?v=fH6KNlUJux0](https://www.youtube.com/watch?v=fH6KNlUJux0).  
+2. **Ý chính** — Viazovska nói về xếp cầu (mật độ trong không gian nhiều chiều): [https://www.youtube.com/watch?v=fH6KNlUJux0](https://www.youtube.com/watch?v=fH6KNlUJux0).  
 
 **Tài liệu gốc**
 

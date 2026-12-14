@@ -32,7 +32,7 @@ After this lecture you should be able to state FLT precisely for integers $$n\ge
 
 ## Key ideas: What Are Number Theory, Elliptic Curves, and Modular Forms, and What Do They Study?
 
-If you graduated in engineering or the natural sciences, calculus and linear algebra feel like home, while "elliptic curves" and "modular forms" can sound like objects from another planet. In reality, they rest on three clear, vivid pillars:
+If you graduated in engineering or the natural sciences, calculus and linear algebra feel like home, while "elliptic curves" and "modular forms" can sound like objects from another planet. In reality, they rest on three clear, vivid main parts:
 
 ### 1. Number Theory and Diophantine Equations
 Number theory studies the hidden laws of integers and primes. One of its oldest branches is **Diophantine equations**: finding integer or rational solutions to polynomial equations, like $$a^2 + b^2 = c^2$$ (Pythagorean triples, with infinitely many solutions like $$3^2 + 4^2 = 5^2$$) or $$a^n + b^n = c^n$$. What makes integer equations treacherous is that calculus cannot approximate your way to an answer—a real solution that misses an integer by $$0.00001$$ is completely useless.
@@ -142,7 +142,7 @@ Read off the coefficients of $$q^2, q^3, q^5$$ in $$f(q)$$: they are **$$-2,\ -1
 
 > If enough modularity is known for the relevant class of curves, FLT follows.
 
-**Wiles’s breakthrough.** Wiles proved modularity for the crucial class of **semistable** elliptic curves over $$\mathbb{Q}$$. Semistability is a reduction-type condition at primes, and Frey curves arising from FLT counterexamples always satisfy it. The methods—**deformation theory of Galois representations** and a numerical criterion for **modularity lifting**—became a new industrial standard in number theory. A subtle gap in the 1993 argument was repaired in joint work with **Richard Taylor** (the Taylor–Wiles patching method).
+**Wiles’s breakthrough.** Wiles proved modularity for the important class of **semistable** elliptic curves over $$\mathbb{Q}$$. Semistability is a reduction-type condition at primes, and Frey curves arising from FLT counterexamples always satisfy it. The methods—**deformation theory of Galois representations** and a numerical criterion for **modularity lifting**—became a new industrial standard in number theory. A subtle gap in the 1993 argument was repaired in joint work with **Richard Taylor** (the Taylor–Wiles patching method).
 
 Later, **Breuil–Conrad–Diamond–Taylor** completed modularity for **all** elliptic curves over $$\mathbb{Q}$$, not only the semistable ones. Abel’s wording carefully says “by way of the modularity conjecture for **semistable** elliptic curves”—historically exact.
 

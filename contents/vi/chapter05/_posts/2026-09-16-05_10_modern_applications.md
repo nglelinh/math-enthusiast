@@ -25,7 +25,7 @@ Sau bài tùy chọn này, bạn có thể mô tả ba hệ thống tính toán 
 
 ## Kiến thức cần nhớ: Chứng minh hình thức, Lý thuyết kiểu và Lý thuyết phạm trù là gì?
 
-Khi đọc các tin tức về Lean, Liquid Tensor Experiment hay AlphaProof, người tốt nghiệp đại học thường gặp ba thuật ngữ nghe rất "hàn lâm". Dưới đây là trực giác rõ ràng cho cả ba trụ cột:
+Khi đọc các tin tức về Lean, Liquid Tensor Experiment hay AlphaProof, người tốt nghiệp đại học thường gặp ba thuật ngữ nghe rất "hàn lâm". Dưới đây là trực giác rõ ràng cho cả ba phần chính:
 
 ### 1. Chứng minh hình thức (Formal Proof) & Lý thuyết kiểu (Curry–Howard)
 Trong lập trình thông thường, một hàm nhận đầu vào kiểu `Int` và trả về kiểu `Bool`, và trình biên dịch kiểm tra kiểu dữ liệu để bắt lỗi. Nhờ **Tương ứng Curry–Howard**, các trợ lý chứng minh như **Lean** hay **Coq** biến toán học thành lập trình kiểu phụ thuộc (*dependent type theory*):
@@ -34,7 +34,7 @@ Trong lập trình thông thường, một hàm nhận đầu vào kiểu `Int` 
 Nếu bạn viết một lập luận có lỗ hổng nhỏ nhất, chương trình đơn giản là **không biên dịch được**.
 
 ### 2. Lý thuyết phạm trù (Category Theory) — ngôn ngữ của các cấu trúc và mũi tên
-Nếu đại số đại học nghiên cứu từng cấu trúc riêng lẻ (nhóm, vành, không gian vector), thì **lý thuyết phạm trù** đứng cao hơn một tầng để nghiên cứu **các cấu trúc và những mũi tên (cấu xạ — morphisms)** nối giữa chúng. Một phạm trù gồm: (a) các *đối tượng*, (b) các *mũi tên* giữa chúng, (c) phép *hợp thành* mũi tên có tính kết hợp, và (d) mũi tên *đồng nhất* tại mỗi đối tượng. Các cầu nối bảo toàn cấu trúc giữa hai phạm trù gọi là **hàm tử (functor)** (ví dụ: ánh xạ gán mỗi không gian tôpô với nhóm cơ bản $$\pi_1$$ của nó chính là một hàm tử từ Tôpô sang Đại số!). Chính ngôn ngữ phạm trù (phạm trù Abel, nhóm đối đồng điều $$\mathrm{Ext}$$) là hạ tầng mà Liquid Tensor Experiment phải xây trong Lean.
+Nếu đại số đại học nghiên cứu từng cấu trúc riêng lẻ (nhóm, vành, không gian vector), thì **lý thuyết phạm trù** đứng cao hơn một tầng để nghiên cứu **các cấu trúc và những mũi tên (cấu xạ — morphisms)** nối giữa chúng. Một phạm trù gồm: (a) các *đối tượng*, (b) các *mũi tên* giữa chúng, (c) phép *hợp thành* mũi tên có tính kết hợp, và (d) mũi tên *đồng nhất* tại mỗi đối tượng. Các liên kết bảo toàn cấu trúc giữa hai phạm trù gọi là **hàm tử (functor)** (ví dụ: ánh xạ gán mỗi không gian tôpô với nhóm cơ bản $$\pi_1$$ của nó chính là một hàm tử từ Tôpô sang Đại số!). Chính ngôn ngữ phạm trù (phạm trù Abel, nhóm đối đồng điều $$\mathrm{Ext}$$) là hạ tầng mà Liquid Tensor Experiment phải xây trong Lean.
 
 ### 3. Nghịch lý "người gác cổng của người gác cổng" và Nguyên lý de Bruijn
 Trong đời thường, khi AI viết ra một bài chứng minh dài 5 trang, ta rơi vào nghịch lý: *"AI hay ảo giác, vậy ai kiểm tra AI? Nếu dùng AI thứ hai kiểm tra thì ai kiểm tra AI thứ hai?"* Các trợ lý chứng minh dập tắt vòng lặp vô hạn đó bằng **nguyên lý de Bruijn**: tách hẳn **bộ tìm kiếm** (con người hoặc mạng nơ-ron khổng lồ hàng tỷ tham số, được phép thử sai thoải mái) khỏi **lõi kiểm chứng (kernel)** cực nhỏ chỉ vài nghìn dòng mã thuần túy. Con người chỉ cần kiểm toán đúng lõi nhỏ ấy — nếu kernel gật đầu, chứng minh chắc chắn hợp lệ từ tiên đề!

@@ -16,7 +16,7 @@ This is a centerpiece of the Physics–Math Bridge: **physics-inspired geometry 
 
 ## Key ideas: What Do Smooth 4-Manifold Topology and Donaldson–Seiberg–Witten Theory Study?
 
-With undergraduate linear algebra (symmetric matrices, quadratic forms) and multivariable calculus (smooth $$C^\infty$$ functions), three clear pillars explain why dimension 4 broke every rule:
+With undergraduate linear algebra (symmetric matrices, quadratic forms) and multivariable calculus (smooth $$C^\infty$$ functions), three clear main parts explain why dimension 4 broke every rule:
 
 ### 1. Homeomorphism (Continuous) vs. Diffeomorphism (Smooth)
 In dimensions 1, 2, and 3, if two spaces can be continuously stretched into one another (*homeomorphic*), that deformation can always be smoothed into a differentiable map (*diffeomorphic*). **Dimension 4** is the unique battleground where these two worlds tear apart: there exist topological 4-manifolds that admit **no smooth structure at all**, and manifolds like $$\mathbb{R}^4$$ itself that admit **uncountably many** inequivalent smooth structures!
@@ -37,7 +37,7 @@ After this lecture you should be able to:
 - Explain why analysis (compactness, bubbling) is indispensable—not optional physics flavor.
 - Contrast homeomorphism vs **diffeomorphism** classification problems in dimension 4 (slogan).
 - Describe Seiberg–Witten equations as a later, dual gauge-theoretic tool with practical advantages.
-- Locate Witten’s TQFT interpretation as a bridge between path-integral thinking and invariants.
+- Locate Witten’s TQFT interpretation as a link between path-integral thinking and invariants.
 - Avoid claiming “QCD experiments prove Donaldson theorems” or the reverse category error.
 
 **Prerequisites.** Gauge curvature slogan; willingness to accept “moduli space = space of solutions modulo symmetry.” No prior 4-manifold course.

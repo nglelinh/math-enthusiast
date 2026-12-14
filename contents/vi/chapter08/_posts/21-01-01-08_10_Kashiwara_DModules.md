@@ -11,14 +11,14 @@ lesson_type: required
 
 Khi giải một hệ phương trình vi phân tuyến tính, phản xạ tự nhiên của hầu hết chúng ta là tìm nghiệm $$u(x)$$ bằng tích phân, chuỗi lũy thừa hay ước lượng giải tích. Thế nhưng năm 1970, một cậu sinh viên thạc sĩ 23 tuổi tại Đại học Tokyo tên là **Masaki Kashiwara**—dưới sự dẫn dắt của bậc thầy Mikio Sato—lại đặt ra một câu hỏi ngược đời: *tại sao ta cứ mãi đi săn lùng từng nghiệm riêng lẻ, thay vì nghiên cứu chính **cấu trúc đại số** của hệ phương trình vi phân đó?*
 
-Từ luận văn thạc sĩ đặt nền móng ấy, Kashiwara đã xây dựng cả một ngôn ngữ mới kéo dài hơn nửa thế kỷ, nối liền phương trình vi phân với tôpô hình học và lý thuyết biểu diễn—đồng thời hai thập niên sau lại khám phá ra một cấu trúc tổ hợp đẹp như viên pha lê mang tên **crystal base** (cơ sở tinh thể) khi "đóng băng" các đối xứng lượng tử về nhiệt độ tuyệt đối! Năm **2025**, **Masaki Kashiwara** (RIMS, Đại học Kyoto; Viện Nghiên cứu Cao cấp Đại học Kyoto) trở thành **nhà toán học Nhật Bản đầu tiên** nhận **Giải Abel**:
+Từ luận văn thạc sĩ xây dựng cơ sở ấy, Kashiwara đã xây dựng cả một ngôn ngữ mới kéo dài hơn nửa thế kỷ, nối liền phương trình vi phân với tôpô hình học và lý thuyết biểu diễn—đồng thời hai thập niên sau lại khám phá ra một cấu trúc tổ hợp đẹp như viên pha lê mang tên **crystal base** (cơ sở tinh thể) khi "đóng băng" các đối xứng lượng tử về nhiệt độ tuyệt đối! Năm **2025**, **Masaki Kashiwara** (RIMS, Đại học Kyoto; Viện Nghiên cứu Cao cấp Đại học Kyoto) trở thành **nhà toán học Nhật Bản đầu tiên** nhận **Giải Abel**:
 
 > “for his fundamental contributions to algebraic analysis and representation theory, in particular the development of the theory of $$D$$-modules and the discovery of crystal graphs.”  
 > — [Citation của ủy ban Abel](https://abelprize.no/citation/citation-abel-prize-committee-masaki-kashiwara)
 
 (Tài liệu của giải cũng dùng cụm **crystal base**; “crystal graph” và “crystal base” chỉ cùng một bộ khung tổ hợp của các biểu diễn nhóm lượng tử.) Trang chính thức: [abelprize.no](https://abelprize.no/).
 
-**Mạch bài học:** Ta sẽ xây nền tảng trực giác qua ba trụ cột (giải tích đại số & $$D$$-module, lý thuyết biểu diễn & nhóm lượng tử, đồ thị tinh thể & tương ứng Riemann–Hilbert) → tự tay kiểm tra đại số Weyl, đơn đạo của $$\sqrt{x}$$ và tích tensor đồ thị tinh thể $$\mathfrak{sl}_2$$ trong khung giải thích → đi sâu vào vai trò hạ tầng của Kashiwara trong bản đồ Giải Abel.
+**Mạch bài học:** Ta sẽ xây nền tảng trực giác qua ba phần chính (giải tích đại số & $$D$$-module, lý thuyết biểu diễn & nhóm lượng tử, đồ thị tinh thể & tương ứng Riemann–Hilbert) → tự tay kiểm tra đại số Weyl, đơn đạo của $$\sqrt{x}$$ và tích tensor đồ thị tinh thể $$\mathfrak{sl}_2$$ trong khung giải thích → đi sâu vào vai trò hạ tầng của Kashiwara trong bản đồ Giải Abel.
 
 ---
 
@@ -46,7 +46,7 @@ Trong đại số tuyến tính, một hệ phương trình tuyến tính $$Ax =
 
 ### Giải thích: Tự tay tính đại số Weyl, đơn đạo của $$\sqrt{x}$$ và tích tensor tinh thể $$\mathfrak{sl}_2$$
 
-Để thấy cả hai trụ cột của Kashiwara đều chạm tay vào được mà không cần ngôn ngữ quá cao siêu, ta hãy làm hai phép tính nhỏ hoàn toàn bằng tay.
+Để thấy cả hai phần chính của Kashiwara đều chạm tay vào được mà không cần ngôn ngữ quá cao siêu, ta hãy làm hai phép tính nhỏ hoàn toàn bằng tay.
 
 **Ví dụ 1 — Đại số Weyl và đơn đạo (monodromy) quanh điểm kỳ dị:**  
 Xét vành toán tử vi phân một biến $$D = \mathbb{C}\langle x, \partial_x \rangle$$. Kiểm tra tính không giao hoán bằng cách tác động lên một hàm khả vi $$u(x)$$ bất kỳ:
@@ -89,7 +89,7 @@ Tổng số chiều: $$2 \times 2 = 3 + 1$$, khôi phục chính xác định lu
 
 ## 1. Giải tích đại số
 
-Giải tích cổ điển viết ra một phương trình đạo hàm riêng rồi dùng tích phân, chuỗi hay bất đẳng thức để ước lượng nghiệm. Trường phái **Mikio Sato** tại Nhật Bản—với Masaki Kashiwara là người kiến tạo trụ cột—chọn một góc nhìn hoàn toàn khác: xử lý các hệ PDE tuyến tính bằng **đại số**.
+Giải tích cổ điển viết ra một phương trình đạo hàm riêng rồi dùng tích phân, chuỗi hay bất đẳng thức để ước lượng nghiệm. Trường phái **Mikio Sato** tại Nhật Bản—với Masaki Kashiwara là người kiến tạo phần chính—chọn một cách nhìn hoàn toàn khác: xử lý các hệ PDE tuyến tính bằng **đại số**.
 
 Một toán tử vi phân tuyến tính một biến có dạng:
 
@@ -97,7 +97,7 @@ $$
 P = a_m(x)\frac{d^m}{dx^m} + \cdots + a_1(x)\frac{d}{dx} + a_0(x).
 $$
 
-**Góc nhìn đồng cấu nghiệm:** Với phương trình $$P u = 0$$ (chẳng hạn $$P = x \frac{d}{dx} - \alpha$$ có nghiệm $$u(x) = C x^\alpha$$), thay vì chỉ giữ hàm đa trị $$x^\alpha$$, giải tích đại số xét thương của vành toán tử $$D$$ cho ideal sinh bởi $$P$$:
+**Cách nhìn đồng cấu nghiệm:** Với phương trình $$P u = 0$$ (chẳng hạn $$P = x \frac{d}{dx} - \alpha$$ có nghiệm $$u(x) = C x^\alpha$$), thay vì chỉ giữ hàm đa trị $$x^\alpha$$, giải tích đại số xét thương của vành toán tử $$D$$ cho ideal sinh bởi $$P$$:
 
 $$
 M = D / D\cdot P.
@@ -111,7 +111,7 @@ $$
 
 **$$D$$-module** là module trên chùm (hoặc vành) $$D$$ các toán tử vi phân trên một đa tạp phức $$X$$. Khung lý thuyết mà Kashiwara phát triển từ thập niên 1970 mang lại bốn sức mạnh lớn:
 
-### Góc nhìn vi địa phương (Microlocal Analysis)
+### Cách nhìn vi địa phương (Microlocal Analysis)
 
 Khi một nghiệm PDE có kỳ dị (chẳng hạn một mặt sóng truyền đi), giải tích vi địa phương (Sato–Kashiwara–Kawai) không chỉ hỏi kỳ dị nằm ở *điểm $$x$$ nào*, mà còn hỏi nó lan truyền theo *hướng đối tiếp tuyến $$\xi$$ nào* trong không gian pha $$T^*X$$. Tập hợp các cặp $$(x, \xi)$$ đó tạo nên **đa tạp đặc trưng** (*characteristic variety*)—biến bản chất kỳ dị của PDE thành một đối tượng hình học tường minh.
 
@@ -231,7 +231,7 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 
 **Thứ tự xem gợi ý**
 
-1. **Cốt lõi**: danh sách phát các bài giảng Abel 2025: [https://www.youtube.com/playlist?list=PLKeZo7pFBx1uGqwO463MpxuvxMpBCnddj](https://www.youtube.com/playlist?list=PLKeZo7pFBx1uGqwO463MpxuvxMpBCnddj).  
+1. **Ý chính**: danh sách phát các bài giảng Abel 2025: [https://www.youtube.com/playlist?list=PLKeZo7pFBx1uGqwO463MpxuvxMpBCnddj](https://www.youtube.com/playlist?list=PLKeZo7pFBx1uGqwO463MpxuvxMpBCnddj).  
 2. **Liên quan**: danh sách phát các bài giảng liên quan của IHES (các sự kiện về Kashiwara): [https://www.youtube.com/playlist?list=PLx5f8IelFRgEe8LACp8Pt3ijJb6PLIbgC](https://www.youtube.com/playlist?list=PLx5f8IelFRgEe8LACp8Pt3ijJb6PLIbgC).  
 
 **Cổng chính thức và tài liệu**

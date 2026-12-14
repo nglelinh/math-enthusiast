@@ -89,7 +89,7 @@ Với số mũ $$e$$ có 2.048 bit, phương pháp này chỉ cần khoảng $$O
 
 **Mật mã khóa công khai** (Diffie–Hellman 1976; RSA 1978; sau này là đường cong elliptic) giải quyết ngoạn mục bài toán đó: mỗi người công bố một **khóa công khai** (giống như một chiếc ổ khóa bấm đang mở, ai cũng lấy dùng được) và giữ riêng **khóa bí mật** (chiếc chìa duy nhất mở được ổ khóa ấy). Ai cũng có thể khóa tin nhắn gửi cho bạn, nhưng chỉ bạn mới mở được. Chữ ký số thì đảo ngược lại: chỉ bạn mới ký được bằng khóa bí mật, còn cả thế giới đều kiểm tra được bằng khóa công khai của bạn.
 
-Ý tưởng toán học cốt lõi là **hàm một chiều có cửa sập**: dễ tính xuôi, bất khả thi tính ngược nếu chỉ biết thông tin công khai, nhưng lại dễ tính ngược nếu nắm giữ bí mật "cửa sập".
+Ý tưởng toán học chính là **hàm một chiều có cửa sập**: dễ tính xuôi, bất khả thi tính ngược nếu chỉ biết thông tin công khai, nhưng lại dễ tính ngược nếu nắm giữ bí mật "cửa sập".
 
 <div class="textbook-statement" markdown="1">
 **Nguyên lý Kerckhoffs.** Độ an toàn của hệ mật phải dựa hoàn toàn vào việc giữ bí mật *khóa*, tuyệt đối không dựa vào việc giấu *thuật toán*. Mọi hệ mật đáng tin cậy ngày nay đều công khai mã nguồn để hàng nghìn chuyên gia toàn cầu kiểm chứng.
@@ -252,13 +252,13 @@ Năm 1994, Peter Shor phát hiện ra **thuật toán Shor** chạy trên máy t
 Viện Tiêu chuẩn và Công nghệ Quốc gia Mỹ (NIST) đã chính thức ban hành các chuẩn PQC đầu tiên (như **ML-KEM** từ Kyber cho trao đổi khóa, **ML-DSA** từ Dilithium và **SLH-DSA** cho chữ ký số), và các trình duyệt lớn đã bắt đầu triển khai lai ghép ECC + ML-KEM. Xem thêm [Mật mã tương lai]({{ site.baseurl }}/contents/vi/chapter06/06_06_Future_Cryptography/) và [Cập nhật 2022–2026]({{ site.baseurl }}/contents/vi/chapter03/03_10_modern_applications/).
 
 **Tóm tắt sự chuyển đổi.**  
-*Mật mã khóa công khai cổ điển dựa trên số học của nhóm nhân và đường cong elliptic; mật mã hậu lượng tử chuyển sang hình học của lưới nhiều chiều và hàm băm. Toán học thuần túy vẫn tiếp tục là nền móng của an ninh số.*
+*Mật mã khóa công khai cổ điển dựa trên số học của nhóm nhân và đường cong elliptic; mật mã hậu lượng tử chuyển sang hình học của lưới nhiều chiều và hàm băm. Toán học thuần túy vẫn tiếp tục là cơ sở của an ninh số.*
 
 ---
 
 ## 9. Vì sao lý thuyết số đã "sẵn sàng"
 
-Kiểm tra tính nguyên tố, nghịch đảo modulo, định lý Euler, cấu trúc nhóm và đường cong elliptic đều đã được các nhà toán học mài giũa hàng thế kỷ trước khi có mạng Internet. Khi Diffie, Hellman, Rivest, Shamir và Adleman đi tìm một hàm cửa sập, cả một kho vũ khí toán học đã nằm sẵn trên kệ. Bước đột phá không nằm ở việc đổi tên ngành học, mà ở việc nhận ra rằng **một bài toán khó giải cũng hữu ích ngang bằng một công thức giải được**.
+Kiểm tra tính nguyên tố, nghịch đảo modulo, định lý Euler, cấu trúc nhóm và đường cong elliptic đều đã được các nhà toán học mài giũa hàng thế kỷ trước khi có mạng Internet. Khi Diffie, Hellman, Rivest, Shamir và Adleman đi tìm một hàm cửa sập, cả một kho vũ khí toán học đã nằm sẵn trên kệ. Bước tiến lớn không nằm ở việc đổi tên ngành học, mà ở việc nhận ra rằng **một bài toán khó giải cũng hữu ích ngang bằng một công thức giải được**.
 
 Giả thuyết Riemann ([Ch.1]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/)) vẫn là câu hỏi thuần túy hàng đầu về sự phân bố của số nguyên tố. Mật mã tiếp cận số nguyên từ góc độ tính toán, nhưng cả hai cùng chứng minh rằng thế giới của những con số nguyên chưa bao giờ cạn kiệt bất ngờ.
 

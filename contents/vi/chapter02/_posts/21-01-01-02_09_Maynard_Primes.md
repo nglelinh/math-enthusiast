@@ -86,7 +86,7 @@ Trước đó, Goldston–Pintz–Yıldırım (GPY, 2005) đã chứng minh khun
 
 ## 2. Giải thích: Trọng số nhiều chiều của Maynard tạo nên bước nhảy vọt như thế nào?
 
-Chỉ vài tháng sau Zhang, **James Maynard** (và độc lập là Terence Tao) đã khiến giới toán học sững sờ khi không cần đến phần chứng minh siêu khó về môđun trơn của Zhang mà chỉ dùng đúng **Định lý Bombieri–Vinogradov (1965)** đã có sẵn — vừa hạ chặn từ 70 triệu xuống 600 (rồi Polymath8 kéo xuống **246**), vừa chứng minh được tồn tại vô hạn khoảng ngắn chứa **$$m$$ số nguyên tố** với mọi $$m \ge 2$$! Hãy đọc chậm 4 bước cốt lõi:
+Chỉ vài tháng sau Zhang, **James Maynard** (và độc lập là Terence Tao) đã khiến giới toán học sững sờ khi không cần đến phần chứng minh siêu khó về môđun trơn của Zhang mà chỉ dùng đúng **Định lý Bombieri–Vinogradov (1965)** đã có sẵn — vừa hạ chặn từ 70 triệu xuống 600 (rồi Polymath8 kéo xuống **246**), vừa chứng minh được tồn tại vô hạn khoảng ngắn chứa **$$m$$ số nguyên tố** với mọi $$m \ge 2$$! Hãy đọc chậm 4 bước chính:
 
 #### Bước 1: Chỉ ra nút thắt 1 chiều của sàng GPY cổ điển
 Trong sàng GPY (2005), trọng số $$w_n$$ có dạng bình phương phụ thuộc vào **một biến duy nhất** là tích $$d_1 d_2 \cdots d_k$$ của các ước $$d_j \mid (n + h_j)$$:
@@ -193,7 +193,7 @@ Chi tiết: `research/video-research/Maynard_Primes/`.
 
 1. **Định hướng** — Numberphile *Twin Prime Conjecture* (Maynard): [YouTube](https://www.youtube.com/watch?v=QKHKD8bRAro).  
 2. **Lịch sử** — Numberphile *Gaps between Primes*: [YouTube](https://www.youtube.com/watch?v=vkMXdShDdtY).  
-3. **Cốt lõi** — Maynard, *Patterns in prime numbers*: [YouTube](https://www.youtube.com/watch?v=ey_57qWhGEM).  
+3. **Ý chính** — Maynard, *Patterns in prime numbers*: [YouTube](https://www.youtube.com/watch?v=ey_57qWhGEM).  
 4. **Về giải thưởng** — video của Simons về Maynard nhận giải Fields: [link](https://www.simonsfoundation.org/2022/07/05/fields-medal-video-james-maynard/).
 
 **Nhắc lại:** khoảng cách bị chặn **đã được chứng minh**; giả thuyết số nguyên tố sinh đôi vẫn **còn mở**.

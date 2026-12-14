@@ -43,7 +43,7 @@ Sau bài học, bạn có thể:
 
 ## Kiến thức cần nhớ: Lý thuyết đồ thị, Tôpô bề mặt và Kiểm chứng hình thức là gì?
 
-Đằng sau câu hỏi tô bản đồ có ba trụ cột toán học và tin học cực kỳ hữu dụng mà bất kỳ người học đại học nào cũng nên biết:
+Đằng sau câu hỏi tô bản đồ có ba phần chính toán học và tin học cực kỳ hữu dụng mà bất kỳ người học đại học nào cũng nên biết:
 
 ### 1. Lý thuyết đồ thị & Đồ thị phẳng (Graph Theory)
 Thay vì quan tâm một quốc gia có hình thù méo mó hay diện tích bao nhiêu km², lý thuyết đồ thị lược bỏ hết chi tiết thừa và chỉ giữ lại **đỉnh** (đối tượng) và **cạnh** (mối quan hệ kề nhau). **Đồ thị phẳng** (*planar graph*) là đồ thị có thể vẽ lên mặt giấy sao cho không có hai cạnh nào cắt nhau. Công cụ nền tảng nhất của đồ thị phẳng là **công thức Euler** $$v - e + f = 2$$ (số đỉnh trừ số cạnh cộng số mặt luôn bằng 2).

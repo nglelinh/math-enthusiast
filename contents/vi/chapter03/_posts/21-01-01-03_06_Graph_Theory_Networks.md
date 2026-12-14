@@ -121,7 +121,7 @@ $$
 
 ## 5. Bước ngẫu nhiên và PageRank
 
-Trước khi Google ra đời năm 1998, các công cụ tìm kiếm xếp hạng trang web chủ yếu bằng cách đếm số lần từ khóa xuất hiện — và lập tức bị đánh lừa bởi những trang nhồi nhét hàng nghìn từ khóa ẩn. Larry Page và Sergey Brin đã đặt ra một góc nhìn đồ thị đột phá: **một siêu liên kết từ trang A sang trang B là một phiếu bầu tín nhiệm** — và phiếu bầu từ một trang uy tín phải nặng ký hơn phiếu bầu từ một trang vô danh.
+Trước khi Google ra đời năm 1998, các công cụ tìm kiếm xếp hạng trang web chủ yếu bằng cách đếm số lần từ khóa xuất hiện — và lập tức bị đánh lừa bởi những trang nhồi nhét hàng nghìn từ khóa ẩn. Larry Page và Sergey Brin đã đặt ra một cách nhìn đồ thị đột phá: **một siêu liên kết từ trang A sang trang B là một phiếu bầu tín nhiệm** — và phiếu bầu từ một trang uy tín phải nặng ký hơn phiếu bầu từ một trang vô danh.
 
 Họ mô hình hóa một "người lướt web ngẫu nhiên": với xác suất $$\alpha$$ (thường chọn $$\alpha = 0{,}85$$), người đó bấm ngẫu nhiên vào một liên kết trên trang hiện tại; với xác suất $$1-\alpha = 0{,}15$$, người đó chán và nhảy thẳng (teleport) sang một trang bất kỳ trên web (nhờ bước nhảy 15% này, người lướt web không bao giờ bị mắc kẹt ở trang cụt không có link ra ngoài).
 
@@ -244,7 +244,7 @@ Lý thuyết đồ thị vừa trao cho ta những thuật toán chạy trên h�
 
 - **Luồng cực đại – lát cắt cực tiểu:** dung lượng của mạng vừa là câu hỏi về luồng, vừa là câu hỏi về lát cắt.
 - **PageRank:** vector riêng trội, hay phân phối dừng của bước ngẫu nhiên có hệ số tắt dần; đại số tuyến tính trên đồ thị web.
-- **Đồ thị giãn nở:** thưa nhưng kết nối rất tốt; khoảng cách phổ là thước đo định lượng cốt lõi.
+- **Đồ thị giãn nở:** thưa nhưng kết nối rất tốt; khoảng cách phổ là thước đo định lượng chính.
 - Nên bắt đầu với các khóa toán rời rạc và thuật toán trên MIT OCW, rồi đến phần phổ trong bài này.
 
 ## Nhầm lẫn thường gặp

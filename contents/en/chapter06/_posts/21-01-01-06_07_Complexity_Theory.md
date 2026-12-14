@@ -18,7 +18,7 @@ This lecture maps the landscape of **P**, **NP**, NP-completeness, randomness, i
 
 ## Key ideas: What Is Complexity Theory and What Does It Study?
 
-Whereas practical computer science asks *“how do I write a faster program?”*, **Computational Complexity Theory** asks the far harder converse: *“how do we prove that NO program can solve this problem faster than a given bound?”* It stands on **four pillars**:
+Whereas practical computer science asks *“how do I write a faster program?”*, **Computational Complexity Theory** asks the far harder converse: *“how do we prove that NO program can solve this problem faster than a given bound?”* It stands on **four main parts**:
 
 1. **Resource Classes:** Grouping problems into complexity worlds—**P** (fast to solve), **NP** (fast to verify), **PSPACE** (polynomial memory), **BPP** (randomized), and **BQP** (quantum).
 2. **Reductions & Completeness:** Because proving direct lower bounds is notoriously hard, complexity builds a web of polynomial-time translations showing that solving one **NP-complete** problem fast would immediately solve thousands of others.

@@ -16,9 +16,9 @@ Bài tổng quan này đi sâu vào mục 4 của [bài trung tâm về vật l�
 
 ---
 
-## Kiến thức cần nhớ: Cơ học thống kê toán học đứng trên ba trụ cột nào?
+## Kiến thức cần nhớ: Cơ học thống kê toán học đứng trên ba phần chính nào?
 
-Nếu bạn đã học xác suất thống kê ở đại học (luật số lớn, hàm softmax trong học máy, kỳ vọng và phương sai), bạn có thể nắm trọn ba trụ cột của ngành này:
+Nếu bạn đã học xác suất thống kê ở đại học (luật số lớn, hàm softmax trong học máy, kỳ vọng và phương sai), bạn có thể nắm trọn ba phần chính của ngành này:
 
 ### 1. Phân bố Boltzmann–Gibbs và Cuộc giằng co Năng lượng – Entropy
 Công thức softmax quen thuộc trong mạng nơ-ron thực chất chính là **phân bố Boltzmann–Gibbs** $$p(s) = \frac{1}{Z} e^{-\beta E(s)}$$ với nhiệt độ nghịch đảo $$\beta = 1/(k_B T)$$. Mọi hiện tượng cân bằng đều là cuộc giằng co giữa **năng lượng** (kéo hệ về trạng thái trật tự năng lượng thấp) và **entropy** (số lượng áp đảo của các cấu hình hỗn loạn): khi $$T$$ cao ($$\beta \to 0$$) entropy thắng (pha khí/thuận từ); khi $$T$$ thấp ($$\beta \to \infty$$) năng lượng thắng (tinh thể/sắt từ).
@@ -27,7 +27,7 @@ Công thức softmax quen thuộc trong mạng nơ-ron thực chất chính là 
 Với hệ hữu hạn $$N$$ hạt, $$Z_N(\beta)$$ là tổng hữu hạn các hàm mũ trơn nên không bao giờ có bước nhảy hay góc nhọn. **Chuyển pha** theo nghĩa toán học chặt chẽ chỉ xuất hiện khi lấy giới hạn $$N \to \infty$$: mật độ năng lượng tự do $$f(\beta) = \lim_{N\to\infty} -\frac{1}{\beta N}\log Z_N(\beta)$$ xuất hiện **điểm không giải tích**, tương ứng với việc xuất hiện *nhiều hơn một* độ đo Gibbs trên thể tích vô hạn.
 
 ### 3. Xác suất của hệ tương tác mạnh và Kết nối liên ngành
-Khác với xác suất đại học chỉ xét biến ngẫu nhiên *độc lập*, cơ học thống kê nghiên cứu vô số biến **tương tác mạnh với hàng xóm** trên lưới $$\mathbb{Z}^d$$. Từ đây nảy sinh lý thuyết độ lệch lớn, thuật toán lấy mẫu MCMC / mô hình khuếch tán trong khoa học dữ liệu, quá trình SLE trong 2 chiều, và cầu nối trực tiếp sang lý thuyết trường lượng tử Euclid.
+Khác với xác suất đại học chỉ xét biến ngẫu nhiên *độc lập*, cơ học thống kê nghiên cứu vô số biến **tương tác mạnh với hàng xóm** trên lưới $$\mathbb{Z}^d$$. Từ đây nảy sinh lý thuyết độ lệch lớn, thuật toán lấy mẫu MCMC / mô hình khuếch tán trong khoa học dữ liệu, quá trình SLE trong 2 chiều, và liên kết trực tiếp sang lý thuyết trường lượng tử Euclid.
 
 ---
 
@@ -117,7 +117,7 @@ Video dài khoảng 3 phút 6 giây, bản đầu chưa có lời (thuyết minh
 
 ---
 
-## 4. Cầu nối với lý thuyết trường lượng tử và nhóm tái chuẩn hóa
+## 4. Liên kết với lý thuyết trường lượng tử và nhóm tái chuẩn hóa
 
 Về mặt hình thức, lý thuyết trường lượng tử Euclid trông giống hệt một lý thuyết trường thống kê liên tục, trong đó tác dụng Euclid $$S_E[\phi]$$ đóng vai trò năng lượng $$E(s)$$ và $$\hbar$$ đóng vai trò nhiệt độ $$k_B T$$ ([tích phân đường]({{ site.baseurl }}/contents/vi/chapter06/06_20_Path_Integrals_Math_Status/)). Hiện tượng tới hạn (nơi độ dài tương quan tiến ra vô cùng) và quá trình lấy giới hạn liên tục từ mạng lưới được tổ chức bằng nhóm tái chuẩn hóa ([nhóm tái chuẩn hóa]({{ site.baseurl }}/contents/vi/chapter06/06_22_Renormalization_Group/)). Lý thuyết trường kiến thiết thường kiểm soát các xấp xỉ trên mạng lưới hữu hạn rồi lấy giới hạn nhiệt động và giới hạn bước lưới về $$0$$ — cùng một tinh thần giải tích với cơ học thống kê trên thể tích vô hạn.
 

@@ -14,9 +14,9 @@ Bí mật hình học của phép quay $$720^\circ$$ nằm ở **nhóm Spin**, *
 
 ---
 
-## Kiến thức cần nhớ: Spinor, Đại số Clifford và Hình học spin đứng trên ba trụ cột nào?
+## Kiến thức cần nhớ: Spinor, Đại số Clifford và Hình học spin đứng trên ba phần chính nào?
 
-Với hành trang đại số tuyến tính (ma trận quay $$3\times 3$$, số phức, ma trận Pauli) và phương trình vi phân bậc hai (phương trình sóng, toán tử Laplace), ta có thể nắm trọn ba trụ cột của bài này mà không cần phép màu nào:
+Với hành trang đại số tuyến tính (ma trận quay $$3\times 3$$, số phức, ma trận Pauli) và phương trình vi phân bậc hai (phương trình sóng, toán tử Laplace), ta có thể nắm trọn ba phần chính của bài này mà không cần phép màu nào:
 
 ### 1. Nhóm Spin và Phủ kép của nhóm quay
 Không gian mọi phép quay 3 chiều $$SO(3)$$ có một đặc tính tô pô kỳ lạ: một đường cong khép kín ứng với phép quay $$360^\circ$$ quanh một trục *không thể* co liên tục về điểm đứng yên, nhưng đường cong ứng với phép quay $$720^\circ$$ thì *co được*! Vì thế nhóm cơ bản của $$SO(3)$$ là $$\mathbb{Z}/2\mathbb{Z}$$, và nó có một **không gian phủ kép đơn liên** là $$\mathrm{Spin}(3) \cong SU(2)$$ — trong đó hai phần tử đối nhau $$+U$$ và $$-U$$ cùng chiếu xuống đúng một phép quay vật lý. Trong cơ học lượng tử, trạng thái chỉ xác định sai khác một pha, nên tự nhiên được phép dùng biểu diễn của phủ kép $$SU(2)$$ — đó chính là **spinor** (hạt spin-$$1/2$$).
@@ -25,7 +25,7 @@ Không gian mọi phép quay 3 chiều $$SO(3)$$ có một đặc tính tô pô 
 Muốn viết tổng bình phương $$\partial_x^2 + \partial_y^2 + \partial_z^2$$ thành bình phương của một biểu thức tuyến tính $$\gamma_1 \partial_x + \gamma_2 \partial_y + \gamma_3 \partial_z$$, các hệ số $$\gamma_k$$ không thể là số thực hay số phức giao hoán mà buộc phải **phản giao hoán** ($$\gamma_j\gamma_k + \gamma_k\gamma_j = 0$$ với $$j \neq k$$). **Đại số Clifford** chính là hệ đại số sinh bởi quy tắc phản giao hoán đó — tổng quát hóa cả số phức $$\mathbb{C}$$, quaternion $$\mathbb{H}$$ (ứng dụng rộng rãi trong đồ họa 3D và định hướng robot/vệ tinh) lẫn các ma trận Pauli và Dirac.
 
 ### 3. Toán tử Dirac và Hình học spin
-Khi mang phép "lấy căn bậc hai của toán tử Laplace" lên một đa tạp cong (như mặt cầu hay không–thời gian 4 chiều), ta thu được **toán tử Dirac** $$D$$. Nó là chiếc cầu nối vĩ đại nhất giữa hình học vi phân và tô pô: chỉ số của $$D$$ (đếm số nghiệm độc lập của $$D\psi = 0$$ theo tính chẵn lẻ) là một bất biến tô pô sâu sắc ($$\hat{A}$$-genus), đồng thời đặt ra những ràng buộc mạnh lên độ cong vô hướng của không gian.
+Khi mang phép "lấy căn bậc hai của toán tử Laplace" lên một đa tạp cong (như mặt cầu hay không–thời gian 4 chiều), ta thu được **toán tử Dirac** $$D$$. Nó là chiếc liên kết vĩ đại nhất giữa hình học vi phân và tô pô: chỉ số của $$D$$ (đếm số nghiệm độc lập của $$D\psi = 0$$ theo tính chẵn lẻ) là một bất biến tô pô sâu sắc ($$\hat{A}$$-genus), đồng thời đặt ra những ràng buộc mạnh lên độ cong vô hướng của không gian.
 
 ---
 
@@ -61,7 +61,7 @@ Thay $$\theta = 2\pi$$ ($$360^\circ$$), ta thu được $$U_z(2\pi) = -I$$ — c
 
 ## 2. Đại số Clifford
 
-Cho một không gian vector với dạng toàn phương (Euclid hoặc Minkowski), **đại số Clifford** là đại số kết hợp sinh bởi các vector với quy tắc phản giao hoán cốt lõi:
+Cho một không gian vector với dạng toàn phương (Euclid hoặc Minkowski), **đại số Clifford** là đại số kết hợp sinh bởi các vector với quy tắc phản giao hoán chính:
 
 $$
 vw+wv=2\langle v,w\rangle.

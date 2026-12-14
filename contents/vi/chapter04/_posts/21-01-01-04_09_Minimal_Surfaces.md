@@ -35,7 +35,7 @@ Sau bài học, bạn có thể:
 
 Ở giải tích đại cương, để tìm điểm $$x$$ làm cực tiểu hàm số $$f(x)$$, ta giải phương trình đạo hàm $$f'(x) = 0$$. Nhưng nếu ẩn số không còn là một con số $$x$$, mà là **cả một đường cong** (như đường đi ngắn nhất giữa hai điểm) hay **cả một mặt cong $$S$$** (như màng xà phòng có diện tích nhỏ nhất căng trên khung dây), thì ta bước sang **Phép tính biến phân** (Calculus of Variations) và **Giải tích hình học**. Đây là ngôn ngữ lõi của cơ học cổ điển (nguyên lý tác dụng tối thiểu), thuyết tương đối rộng (chứng minh định lý khối lượng dương của Schoen–Yau), thiết kế kết cấu kiến trúc siêu nhẹ và xử lý lưới 3D trong đồ họa máy tính.
 
-Tư duy cốt lõi gồm ba bước cực kỳ tự nhiên:
+Tư duy chính gồm ba bước cực kỳ tự nhiên:
 1. **Định nghĩa phiếm hàm năng lượng:** Gán cho mỗi mặt cong $$S$$ một con số — diện tích $$\mathrm{Area}(S)$$.
 2. **Đẩy nhẹ mặt cong và cho "đạo hàm" bằng $$0$$:** Nếu mặt đang ở trạng thái dừng, mọi biến dạng nhỏ giữ nguyên khung biên sẽ không làm thay đổi diện tích ở bậc nhất. Điều kiện "đạo hàm bằng $$0$$" trong thế giới mặt cong hóa ra lại chính là **độ cong trung bình $$H = 0$$** tại mọi điểm!
 3. **Phân biệt điểm dừng, cực tiểu địa phương và cực tiểu toàn cục:** Giống như $$f'(x)=0$$ có thể là cực tiểu, cực đại hay điểm uốn, điều kiện $$H=0$$ chỉ đảm bảo *diện tích dừng* — còn muốn biết màng xà phòng có vỡ hay nhảy sang dạng khác hay không, ta phải xét tính ổn định (biến phân bậc hai) và so sánh diện tích toàn cục.
@@ -150,7 +150,7 @@ Các định lý của Fischer-Colbrie, do Carmo, Schoen và những người kh
 - **Giải tích hình học:** siêu mặt tối thiểu là công cụ để nghiên cứu đa tạp chứa nó (phương pháp min-max; sự tồn tại của nhiều siêu mặt tối thiểu).
 - **Hình học calibrated:** phiên bản nhiều chiều, liên quan đến hình học lấy cảm hứng từ lý thuyết dây.
 
-Mặt tối thiểu là cầu nối giữa **thị giác** và **giải tích**: thứ ta gần như nhìn thấy trong thí nghiệm khung dây trở thành phương trình đạo hàm riêng và cả một chương trình nghiên cứu.
+Mặt tối thiểu nối giữa **thị giác** và **giải tích**: thứ ta gần như nhìn thấy trong thí nghiệm khung dây trở thành phương trình đạo hàm riêng và cả một chương trình nghiên cứu.
 
 ---
 

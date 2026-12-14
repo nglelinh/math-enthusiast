@@ -16,7 +16,7 @@ categories:
 
 Năm 1799, đoàn thám hiểm Pháp tìm thấy phiến đá Rosetta ở Ai Cập. Nhờ cùng một sắc lệnh được khắc bằng hai hệ chữ khác nhau, các học giả đã giải mã được chữ tượng hình cổ đại vốn bị đóng băng suốt hơn một thiên niên kỷ. Trong toán học và vật lý hiện đại, những "phiến đá Rosetta" vĩ đại nhất được gọi là **đối ngẫu (duality)**: hai lý thuyết thoạt nhìn thuộc hai thế giới hoàn toàn xa lạ, nhưng lại mô tả cùng một thực tại toán học sâu xa — đến mức một bài toán cực khó ở phía bên này bỗng biến thành một phép tính gọn nhẹ ở phía bên kia.
 
-Bạn không cần chứng minh tương ứng AdS/CFT hay giả thuyết đối xứng gương đồng điều (HMS) trong một buổi chiều. Thay vào đó, bài thực hành này mời bạn đóng vai một **nhà biên soạn từ điển**: chọn đúng một cặp đối ngẫu, vẽ ra bảng dịch song ngữ hai cột, gắn nhãn trung thực xem dòng nào đã là **định lý** vững chắc và dòng nào mới là **chương trình nghiên cứu** hay **từ điển vật lý**, và giữ một cuốn nhật ký ghi lại cả những lần dịch nhầm cần sửa.
+Bạn không cần chứng minh tương ứng AdS/CFT hay giả thuyết đối xứng gương đồng điều (HMS) trong một buổi chiều. Thay vào đó, bài thực hành này mời bạn đóng vai một **nhà biên soạn từ điển**: chọn một cặp đối ngẫu, vẽ ra bảng dịch song ngữ hai cột, gắn nhãn trung thực xem dòng nào đã là **định lý** vững chắc và dòng nào mới là **chương trình nghiên cứu** hay **từ điển vật lý**, và giữ một cuốn nhật ký ghi lại cả những lần dịch nhầm cần sửa.
 
 **Mạch bài học:** Kiến thức cần nhớ (đối ngẫu tuyến tính, Fourier & các đại chương trình thế kỷ XXI) → Bảng tổng hợp các cặp đối ngẫu → Giải thích: tự tay tính toán hai cặp đối ngẫu (ánh xạ chuyển vị $$f^*$$ và tích chập DFT cỡ $$n=4$$) → Nhiệm vụ biên soạn từ điển & nhật ký.
 
@@ -180,7 +180,7 @@ Mỗi mục gồm: dự định → việc đã làm → kết quả → nhãn �
 | Tài liệu | Vai trò |
 |------------|---------|
 | [Nguyên lý đối ngẫu]({{ site.baseurl }}/contents/vi/chapter06/06_12_Duality_Principle/) | Bài tổng quan |
-| [Đối ngẫu Pontryagin / Fourier]({{ site.baseurl }}/contents/vi/chapter06/06_16_Pontryagin_Fourier_Duality/) | Cầu nối ở trình độ đại học |
+| [Đối ngẫu Pontryagin / Fourier]({{ site.baseurl }}/contents/vi/chapter06/06_16_Pontryagin_Fourier_Duality/) | Liên kết ở trình độ đại học |
 | [Đối xứng gương]({{ site.baseurl }}/contents/vi/chapter06/06_13_Mirror_Symmetry/) | Đọc sâu |
 | [AdS/CFT]({{ site.baseurl }}/contents/vi/chapter06/06_14_AdS_CFT/) | Đọc sâu |
 | [Langlands hình học]({{ site.baseurl }}/contents/vi/chapter06/06_15_Geometric_Langlands_SDuality/) | Đọc sâu |

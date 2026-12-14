@@ -18,7 +18,7 @@ Chồng chập, vướng víu và phép đo hoàn toàn không phải phép thu�
 
 ## Kiến thức cần nhớ: Thông tin lượng tử là gì và nghiên cứu những gì?
 
-Nếu lý thuyết thông tin cổ điển của Shannon nghiên cứu cách nén, truyền và bảo vệ các chuỗi bit $$0/1$$ qua kênh nhiễu, thì **Khoa học Thông tin Lượng tử** (Quantum Information Science) đặt lại đúng những câu hỏi đó khi vật mang tin tuân theo định luật lượng tử. Bạn không cần học trước cơ học lượng tử vật lý để nắm trục xương sống toán học của ngành này — cốt lõi của nó đứng trên **bốn trụ cột**:
+Nếu lý thuyết thông tin cổ điển của Shannon nghiên cứu cách nén, truyền và bảo vệ các chuỗi bit $$0/1$$ qua kênh nhiễu, thì **Khoa học Thông tin Lượng tử** (Quantum Information Science) đặt lại đúng những câu hỏi đó khi vật mang tin tuân theo định luật lượng tử. Bạn không cần học trước cơ học lượng tử vật lý để nắm trục phần chính toán học của ngành này — phần chính của nó đứng trên **bốn phần chính**:
 
 1. **Hình học trạng thái & tiến hóa (Đại số tuyến tính trên $$\mathbb{C}$$):** Một qubit là vector đơn vị trong $$\mathbb{C}^2$$; $$n$$ qubit sống trong không gian khổng lồ $$\mathbb{C}^{2^n}$$. Các phép biến đổi (cổng lượng tử) là ma trận unitary bảo toàn độ dài, giống như phép xoay trong không gian phức.
 2. **Thuật toán lượng tử (Giao thoa biên độ & Độ phức tạp):** Điểm mạnh của máy tính lượng tử không phải là "thử mọi đáp án cùng lúc", mà là thiết kế phép xoay sao cho các nhánh sai **giao thoa triệt tiêu** (như hai con sóng ngược pha gặp nhau thành phẳng lặng), còn nhánh đúng **giao thoa cộng hưởng** để khi đo ta trúng đáp án với xác suất cao.
@@ -113,7 +113,7 @@ là ví dụ chuẩn. Thử kiểm tra nhanh bằng đại số: nếu $$\lvert\
    - **Chiến lược cổ điển:** Alice chọn hai số định sẵn $$a_0, a_1 \in \{-1, +1\}$$ và Bob chọn $$b_0, b_1 \in \{-1, +1\}$$. Xét tổ hợp
      $$S = a_0 b_0 + a_0 b_1 + a_1 b_0 - a_1 b_1 = a_0(b_0 + b_1) + a_1(b_0 - b_1).$$
      Vì $$b_0, b_1 \in \{\pm 1\}$$, một trong hai ngoặc $$(b_0 + b_1)$$ hoặc $$(b_0 - b_1)$$ bắt buộc bằng $$0$$, ngoặc còn lại bằng $$\pm 2$$. Do đó mọi chiến lược cổ điển (kể cả trộn ngẫu nhiên) luôn thỏa $$\lvert S \rvert \le 2$$.
-   - **Chiến lược lượng tử trên cặp $$\lvert \Phi^+\rangle$$:** Nếu Alice đo theo góc $$\alpha$$ và Bob đo theo góc $$\beta$$ (quy ước góc spin trên mặt phẳng Bloch), kỳ vọng tích hai kết quả đo bằng $$E(\alpha, \beta) = \cos(\alpha - \beta)$$. Chọn đúng bốn góc trong video trên: $$\alpha_0 = 0^\circ,\ \alpha_1 = 90^\circ,\ \beta_0 = 45^\circ,\ \beta_1 = -45^\circ$$:
+   - **Chiến lược lượng tử trên cặp $$\lvert \Phi^+\rangle$$:** Nếu Alice đo theo góc $$\alpha$$ và Bob đo theo góc $$\beta$$ (quy ước góc spin trên mặt phẳng Bloch), kỳ vọng tích hai kết quả đo bằng $$E(\alpha, \beta) = \cos(\alpha - \beta)$$. Chọn bốn góc trong video trên: $$\alpha_0 = 0^\circ,\ \alpha_1 = 90^\circ,\ \beta_0 = 45^\circ,\ \beta_1 = -45^\circ$$:
      - $$E(0^\circ, 45^\circ) = \cos(-45^\circ) = \frac{\sqrt{2}}{2}$$,
      - $$E(0^\circ, -45^\circ) = \cos(45^\circ) = \frac{\sqrt{2}}{2}$$,
      - $$E(90^\circ, 45^\circ) = \cos(45^\circ) = \frac{\sqrt{2}}{2}$$,
@@ -221,7 +221,7 @@ Phần này dùng cho buổi seminar; hãy đối chiếu với nguồn gốc v�
 
 **Khung toán học đã chín muồi** (trạng thái, kênh, vướng víu), trong khi **ranh giới kỹ thuật** (chịu lỗi, thuật toán NISQ) vẫn đang mở. Shor và Grover là định lý trong mô hình mạch; khả năng mở rộng quy mô vật lý thì còn là thực nghiệm.
 
-### Phát biểu cốt lõi
+### Phát biểu chính
 
 Trạng thái qubit $$\vert \psi\rangle=\alpha\vert 0\rangle+\beta\vert 1\rangle$$ trong $$\mathbb{C}^2$$; hệ nhiều phần dùng tích tensor. Tiến hóa unitary và các phép chiếu đo. Định lý không nhân bản là một định lý; tính phi địa phương Bell đã được xác nhận bằng thực nghiệm.
 
@@ -243,7 +243,7 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 
 **Thứ tự gợi ý**
 
-1. **Cốt lõi**: Michael Nielsen, Quantum computing for the determined (danh sách phát): [https://www.youtube.com/playlist?list=PL1826E60FD05B44E4](https://www.youtube.com/playlist?list=PL1826E60FD05B44E4).  
+1. **Ý chính**: Michael Nielsen, Quantum computing for the determined (danh sách phát): [https://www.youtube.com/playlist?list=PL1826E60FD05B44E4](https://www.youtube.com/playlist?list=PL1826E60FD05B44E4).  
 2. **Định hướng**: Veritasium, How does a quantum computer work?: [https://www.youtube.com/watch?v=g_IaVepNDT4](https://www.youtube.com/watch?v=g_IaVepNDT4).  
 3. **Định hướng**: Veritasium, How to make a quantum bit: [https://www.youtube.com/watch?v=zNzzGgr2mhk](https://www.youtube.com/watch?v=zNzzGgr2mhk).  
 4. **Nền tảng**: Ronald de Wolf, Intro to Quantum Computing (bài 1): [https://www.youtube.com/watch?v=MvSYyxZcAr8](https://www.youtube.com/watch?v=MvSYyxZcAr8).  
@@ -268,7 +268,7 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 
 ### Video (lộ trình gợi ý)
 
-- Michael Nielsen, Quantum computing for the determined (danh sách phát) (cốt lõi): https://www.youtube.com/playlist?list=PL1826E60FD05B44E4
+- Michael Nielsen, Quantum computing for the determined (danh sách phát) (chính): https://www.youtube.com/playlist?list=PL1826E60FD05B44E4
 - Veritasium, How does a quantum computer work? (định hướng): https://www.youtube.com/watch?v=g_IaVepNDT4
 - Veritasium, How to make a quantum bit (định hướng): https://www.youtube.com/watch?v=zNzzGgr2mhk
 - Ronald de Wolf, Intro to Quantum Computing (bài 1) (nền tảng): https://www.youtube.com/watch?v=MvSYyxZcAr8

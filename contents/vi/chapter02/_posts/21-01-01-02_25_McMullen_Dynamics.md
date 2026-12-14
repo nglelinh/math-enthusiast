@@ -16,7 +16,7 @@ Tại ICM Berlin năm 1998, **Curtis T. McMullen** nhận **Huy chương Fields*
 
 *Tạm dịch: vì những đóng góp cho lý thuyết động lực học chỉnh hình và hình học hóa đa tạp ba chiều, trong đó có chứng minh giả thuyết Bers về tính trù mật của các điểm cusp trên biên không gian Teichmüller, và giả thuyết hàm theta của Kra.*
 
-Bài học này dẫn bạn từ những ví dụ lặp hàm bậc hai cầm tay đến **không gian Teichmüller**, **biên Bers**, toán tử chuỗi Poincaré của **Kra**, và cầu nối sang **đa tạp hyperbolic ba chiều phân thớ trên đường tròn**. Cần phân định rõ ngay từ đầu: McMullen đóng góp các công cụ sắc bén *bên trong* chương trình hình học hóa của Thurston, chứ **không** phải người hoàn tất toàn bộ giả thuyết hình học hóa hay giả thuyết Poincaré — kỳ tích đó thuộc về [Grigori Perelman]({{ site.baseurl }}/contents/vi/chapter02/02_03_Perelman_Poincare/).
+Bài học này dẫn bạn từ những ví dụ lặp hàm bậc hai cầm tay đến **không gian Teichmüller**, **biên Bers**, toán tử chuỗi Poincaré của **Kra**, và chuyển sang **đa tạp hyperbolic ba chiều phân thớ trên đường tròn**. Cần phân định rõ ngay từ đầu: McMullen đóng góp các công cụ sắc bén *bên trong* chương trình hình học hóa của Thurston, chứ **không** phải người hoàn tất toàn bộ giả thuyết hình học hóa hay giả thuyết Poincaré — kỳ tích đó thuộc về [Grigori Perelman]({{ site.baseurl }}/contents/vi/chapter02/02_03_Perelman_Poincare/).
 
 **Mạch bài học:** Kiến thức cần nhớ (động lực chỉnh hình, không gian Teichmüller, từ điển Sullivan) → Ví dụ làm từng bước: lặp $$z^2 + c$$ tại $$c = 0, -2, -1$$ và hình ảnh bóp thắt vòng eo mặt giống $$g=2$$ thành cusp → Giả thuyết Bers & Giả thuyết hàm theta của Kra → Giải thích: tái chuẩn hóa nối tập Mandelbrot với đa tạp 3 chiều phân thớ trên đường tròn → Liên hệ tới Mirzakhani và Perelman.
 
@@ -119,7 +119,7 @@ Nhờ tiêu chuẩn khả trung bình (chứng minh $$\|\Theta\| < 1$$ cho giả
 Hệ quả là McMullen vừa chứng minh tính cứng cho lớp lớn các đa thức tái chuẩn hóa vô hạn lần trong tập Mandelbrot, vừa dựng nên một chứng minh hoàn toàn mới, thống nhất cho **định lý hyperbolic hóa của Thurston trên đa tạp 3 chiều phân thớ trên đường tròn**!
 Nhưng cần nói thật chính xác: McMullen làm việc *bên trong* chương trình hình học hóa của Thurston bằng động lực học bảo giác; còn người **hoàn tất toàn bộ giả thuyết hình học hóa và giả thuyết Poincaré** cho mọi đa tạp 3 chiều bằng dòng Ricci có phẫu thuật là [Grigori Perelman]({{ site.baseurl }}/contents/vi/chapter02/02_03_Perelman_Poincare/).
 
-Tóm tắt cầu nối McMullen:
+Tóm tắt liên kết McMullen:
 
 $$
 \text{Từ điển Sullivan}

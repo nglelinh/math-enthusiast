@@ -13,7 +13,7 @@ Khi bước vào Chương 4, ta từng hỏi: *những ý tưởng nào đẹp v
 
 ## Mục tiêu học tập
 
-Sau bài tùy chọn này, bạn liên hệ được ba chủ đề "đẹp" đã gặp trong chương (trật tự không tuần hoàn, mô hình sinh dựa trên động lực học, và hiện tượng nảy sinh) với các thành tựu khoa học máy tính giai đoạn 2022–2026. Bài này không lặp lại bài tổng quan [Sáu Điều Cốt Yếu]({{ site.baseurl }}/contents/vi/chapter04/04_01_Six_Math_Essentials/) và không kể lại sáu trụ cột trong bài nói Big Think của Tao.
+Sau bài tùy chọn này, bạn liên hệ được ba chủ đề "đẹp" đã gặp trong chương (trật tự không tuần hoàn, mô hình sinh dựa trên động lực học, và hiện tượng nảy sinh) với các thành tựu khoa học máy tính giai đoạn 2022–2026. Bài này không lặp lại bài tổng quan [Sáu Điều Cốt Yếu]({{ site.baseurl }}/contents/vi/chapter04/04_01_Six_Math_Essentials/) và không kể lại sáu phần chính trong bài nói Big Think của Tao.
 
 ## Kiến thức cần có
 
@@ -28,7 +28,7 @@ Với người đã qua bậc đại học, khoảng cách giữa một định 
 
 ## Mở đầu
 
-Chương 4 mời bạn thưởng thức những cú sốc: vô hạn cũng có kích thước; một bộ gạch có thể buộc cách lát phải không tuần hoàn; một hệ tất định có thể trông như ngẫu nhiên; một đám đông có thể làm điều mà không cá thể nào làm được. Ngày nay những cú sốc ấy đã có mặt trong mã nguồn. Viên gạch "hat" năm 2023 được tìm ra với sự hỗ trợ của tính toán kiểu SAT. Mô hình sinh dựa trên score là một hệ động lực được huấn luyện ở quy mô công nghiệp. "Năng lực nảy sinh" của mô hình ngôn ngữ trở thành khẩu hiệu năm 2022 và thành một cuộc tranh luận về cách đo năm 2023. Không điều nào trong số đó thay đổi sáu trụ cột.
+Chương 4 mời bạn thưởng thức những cú sốc: vô hạn cũng có kích thước; một bộ gạch có thể buộc cách lát phải không tuần hoàn; một hệ tất định có thể trông như ngẫu nhiên; một đám đông có thể làm điều mà không cá thể nào làm được. Ngày nay những cú sốc ấy đã có mặt trong mã nguồn. Viên gạch "hat" năm 2023 được tìm ra với sự hỗ trợ của tính toán kiểu SAT. Mô hình sinh dựa trên score là một hệ động lực được huấn luyện ở quy mô công nghiệp. "Năng lực nảy sinh" của mô hình ngôn ngữ trở thành khẩu hiệu năm 2022 và thành một cuộc tranh luận về cách đo năm 2023. Không điều nào trong số đó thay đổi sáu phần chính.
 
 ## Phát triển khái niệm
 
@@ -38,7 +38,7 @@ Một viên gạch đơn không tuần hoàn (aperiodic monotile) là một hìn
 
 ### 1. Viên gạch hat và lát gạch có SAT hỗ trợ
 
-Smith, Myers, Kaplan và Goodman-Strauss (2023/2024) giới thiệu "hat", một hình ghép từ 8 hình cánh diều (polykite) lát mặt phẳng chỉ theo cách không tuần hoàn, cùng với một họ liên tục các đa giác liên quan và một lập luận tổ hợp có máy tính hỗ trợ. Trước khi viên hat xuất hiện, Craig Kaplan đã xây dựng phần mềm dùng bộ giải SAT để tính **số Heesch** (số vòng tròn đồng tâm tối đa có thể xếp bao quanh một mảnh trước khi bị kẹt) nhằm săn tìm những đa giác có hành vi lát bất thường. Khi David Smith phát hiện viên hat, chính công cụ SAT và kiểm tra vét cạn cục bộ giúp nhóm nhanh chóng xác nhận các ràng buộc ghép cạnh và xây dựng chứng minh phân tầng siêu mảnh. Đây là lúc bài lát gạch của Chương 4 bỗng trở nên cụ thể, và cũng là một câu chuyện khoa học máy tính: tìm kiếm vét cạn và mã hóa SAT được dùng như công cụ nghiên cứu, chứ không phải một trụ cột mới của Tao.
+Smith, Myers, Kaplan và Goodman-Strauss (2023/2024) giới thiệu "hat", một hình ghép từ 8 hình cánh diều (polykite) lát mặt phẳng chỉ theo cách không tuần hoàn, cùng với một họ liên tục các đa giác liên quan và một lập luận tổ hợp có máy tính hỗ trợ. Trước khi viên hat xuất hiện, Craig Kaplan đã xây dựng phần mềm dùng bộ giải SAT để tính **số Heesch** (số vòng tròn đồng tâm tối đa có thể xếp bao quanh một mảnh trước khi bị kẹt) nhằm săn tìm những đa giác có hành vi lát bất thường. Khi David Smith phát hiện viên hat, chính công cụ SAT và kiểm tra vét cạn cục bộ giúp nhóm nhanh chóng xác nhận các ràng buộc ghép cạnh và xây dựng chứng minh phân tầng siêu mảnh. Đây là lúc bài lát gạch của Chương 4 bỗng trở nên cụ thể, và cũng là một câu chuyện khoa học máy tính: tìm kiếm vét cạn và mã hóa SAT được dùng như công cụ nghiên cứu, chứ không phải một phần chính mới của Tao.
 
 ### 2. Khuếch tán như một hệ động lực được huấn luyện
 

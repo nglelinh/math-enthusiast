@@ -16,7 +16,7 @@ Two stars rule this deeper layer: **instantons** (finite-action field configurat
 
 ## Key ideas: What Do Gauge Topology, Instantons, and Index Theory Study?
 
-With undergraduate multivariable calculus, linear algebra, and differential equations, the three mathematical pillars behind this lesson are remarkably intuitive:
+With undergraduate multivariable calculus, linear algebra, and differential equations, the three mathematical main parts behind this lesson are remarkably intuitive:
 
 ### 1. Topology of Maps and Characteristic Classes (Winding & Chern Numbers)
 Picture a rubber band looped tightly around a pole (the circle $$S^1$$): you can wind it 0 times, 1 time, or 2 times before gluing its ends. No continuous stretching can change that integer without cutting the band—it is a **topological invariant** (winding number). In 4D Euclidean spacetime, finite-energy Yang–Mills bundles similarly split into disconnected sectors labeled by an integer $$k \in \mathbb{Z}$$ called the **second Chern number** (instanton number), computed by the curvature integral $$\frac{1}{8\pi^2}\int \operatorname{tr}(F\wedge F)$$.

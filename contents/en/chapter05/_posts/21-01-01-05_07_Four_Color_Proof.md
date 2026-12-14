@@ -33,7 +33,7 @@ After this lecture you should be able to:
 
 ## Key ideas: Planar Graphs, Chromatic Number, and Computer-Assisted Proofs
 
-Before diving into discharging and reducibility, anchor the theorem in three pillars of university discrete mathematics and computer science:
+Before diving into discharging and reducibility, anchor the theorem in three main parts of university discrete mathematics and computer science:
 
 ### 1. Planar Graphs, Duality, and Euler’s Formula
 A graph is **planar** if it can be drawn on a flat sheet without any two edges crossing. Every political map turns into a planar graph by **duality**: drop one vertex into each country’s capital and draw an edge between any two countries sharing a positive-length border. Coloring countries becomes coloring vertices so adjacent vertices differ. Every connected planar graph obeys **Euler’s formula**:

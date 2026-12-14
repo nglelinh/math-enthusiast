@@ -35,7 +35,7 @@ After this lecture you should be able to:
 
 ## Key ideas: Set Theory and Cantor’s Infinite Sets
 
-To anchor Cantor’s revolution in university-level intuition without drowning in axiomatic jargon, view **Set Theory** through three pillars:
+To anchor Cantor’s revolution in university-level intuition without drowning in axiomatic jargon, view **Set Theory** through three main parts:
 
 ### 1. What Is Set Theory and What Does It Study?
 Set theory serves as the "operating system" of modern mathematics: numbers, functions, vector spaces, graphs, and topological manifolds can all be built from sets. The field studies how to compare infinite sizes (**cardinalities**), how to order infinite collections (**ordinals**), and which axioms—today standardized as **ZFC** (Zermelo–Fraenkel with the Axiom of Choice)—keep the system free of self-referential paradoxes.

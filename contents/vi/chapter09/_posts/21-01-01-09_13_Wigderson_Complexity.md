@@ -106,7 +106,7 @@ Vì sao đồ thị giãn trộn nhanh đến vậy? Hãy kiểm tra phổ của
 
 Để nắm trọn triết lý **"Hardness vs. Randomness"** — viên ngọc vương miện của Giải Turing 2023 — hãy đi qua 4 bước suy luận sau:
 
-1. **Bước 1 — Đảo ngược góc nhìn về bài toán khó:** Thông thường ta sợ bài toán khó (không có mạch nhỏ giải được). Wigderson nhìn ngược lại: nếu một hàm Boolean $$f$$ đủ khó đến mức không thuật toán thời gian đa thức nào đoán đúng giá trị của $$f$$ tốt hơn $$50\%$$, thì đầu ra của $$f$$ trông **không thể phân biệt nổi với tung đồng xu** đối với mọi thuật toán hiệu quả!
+1. **Bước 1 — Đảo ngược cách nhìn về bài toán khó:** Thông thường ta sợ bài toán khó (không có mạch nhỏ giải được). Wigderson nhìn ngược lại: nếu một hàm Boolean $$f$$ đủ khó đến mức không thuật toán thời gian đa thức nào đoán đúng giá trị của $$f$$ tốt hơn $$50\%$$, thì đầu ra của $$f$$ trông **không thể phân biệt nổi với tung đồng xu** đối với mọi thuật toán hiệu quả!
 2. **Bước 2 — Kéo dài hạt giống bằng PRG:** Bộ sinh Nisan–Wigderson dùng một hạt giống ngắn $$s$$ dài $$O(\log n)$$ bit, cắt thành nhiều tập con ít giao nhau rồi đưa qua hàm khó $$f$$ để tạo ra $$n$$ bit đầu ra giả ngẫu nhiên.
 3. **Bước 3 — Vét cạn mọi hạt giống để xóa sạch ngẫu nhiên:** Một khi chuỗi ngẫu nhiên $$n$$ bit đã được nén xuống chỉ còn $$c\log n$$ bit hạt giống, thuật toán tất định chỉ việc **chạy vòng lặp duyệt qua tất cả $$2^{c\log n} = n^c$$ hạt giống** (một số đa thức!) rồi lấy đa số kết quả. Đồng xu biến mất hoàn toàn: $$\mathbf{BPP} = \mathbf{P}$$.
 4. **Bước 4 — Tính đối ngẫu hai chiều:** Kabanets và Impagliazzo còn chứng minh chiều ngược lại: ngay cả việc khử ngẫu nhiên riêng bài toán PIT (ở Phần A) cũng *kéo theo* chứng minh chặn dưới cho mạch! Nghĩa là: hoặc ta chứng minh được chặn dưới độ phức tạp (toán thuần siêu khó), hoặc ta không bao giờ khử ngẫu nhiên hoàn toàn được.
@@ -140,7 +140,7 @@ Một họ vô hạn các đồ thị $$d$$-chính quy là **họ đồ thị gi
 - khử ngẫu nhiên và khuếch đại xác suất thành công một cách tất định;  
 - mã sửa lỗi;  
 - thiết kế mạng có độ bền cao;  
-- cầu nối sang toán thuần (lý thuyết nhóm, hình học phổ), cũng xuất hiện trong câu chuyện giải Abel cùng các cách dựng kiểu Margulis (xem thêm [Furstenberg–Margulis]({{ site.baseurl }}/contents/vi/chapter08/08_05_Furstenberg_Margulis/)).
+- chuyển sang toán thuần (lý thuyết nhóm, hình học phổ), cũng xuất hiện trong câu chuyện giải Abel cùng các cách dựng kiểu Margulis (xem thêm [Furstenberg–Margulis]({{ site.baseurl }}/contents/vi/chapter08/08_05_Furstenberg_Margulis/)).
 
 Trong thế giới của Wigderson, đồ thị giãn là công cụ chuẩn, giống như cơ sở Fourier đối với người làm giải tích. Xem thêm phần về đồ thị giãn trong [bài về giải Abel của Lovász–Wigderson]({{ site.baseurl }}/contents/vi/chapter08/08_06_Lovasz_Wigderson/).
 

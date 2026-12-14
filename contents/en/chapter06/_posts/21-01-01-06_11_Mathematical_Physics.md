@@ -18,7 +18,7 @@ This lecture maps the main territories of mathematical physics—continuum PDEs 
 
 ## Key ideas: What Is Mathematical Physics and What Does It Study?
 
-Mathematical physics is **not** simply “theoretical physics with extra equations” or “applied PDE solving.” It is **pure mathematics driven by physical models**, held to full mathematical proof standards, standing on **four pillars**:
+Mathematical physics is **not** simply “theoretical physics with extra equations” or “applied PDE solving.” It is **pure mathematics driven by physical models**, held to full mathematical proof standards, standing on **four main parts**:
 
 1. **Analysis & PDEs (Continuum Mechanics):** Establishing well-posedness (existence, uniqueness, smoothness, or blow-up) for fluids (Euler, Navier–Stokes), waves, electromagnetism (Maxwell), and gravity (Einstein).
 2. **Functional Analysis & Operator Theory (Quantum Mechanics):** Putting infinite-dimensional quantum observables and energies on rigorous footing via Hilbert spaces, self-adjoint domains, and the spectral theorem.
@@ -72,7 +72,7 @@ $$
 \iint_{S} (\nabla\times\mathbf F)\cdot d\mathbf S.
 $$
 
-**Slogan:** *circulation of $$\mathbf F$$ on the boundary equals flux of the curl through the surface.* Any two surfaces with the same oriented boundary give the same flux of $$\nabla\times\mathbf F$$—that is why the identity is so powerful.
+**Slogan:** *circulation of $$\mathbf F$$ on the boundary equals flux of the curl through the surface.* Any two surfaces with the same oriented boundary give the same flux of $$\nabla\times\mathbf F$$—that is why the identity is so useful.
 
 **Micro-example (unit circle / cap).** Take $$\mathbf F=(-y,x,0)$$. Then $$\nabla\times\mathbf F=(0,0,2)$$. On the unit circle in the $$xy$$-plane one finds
 
@@ -223,10 +223,10 @@ Textbook calculations often diagonalize finite matrices or ignore domains of unb
 |-------|---------|------------|
 | “Physicists already solved Navier–Stokes.” | Category mix | Engineering use ≠ Clay regularity theorem. |
 | “Path integrals are fully rigorous in all QFTs.” | False | Heuristic gold standard in physics; math incomplete in general. |
-| “Gauge theory = proved Theory of Everything.” | Hype | Powerful framework; unification claims are physical programs. |
+| “Gauge theory = proved Theory of Everything.” | Hype | Useful framework; unification claims are physical programs. |
 | “Quantum mechanics is only matrices for qubits.” | Incomplete | Infinite-dimensional operators and domains matter for continuum systems. |
 | “A phase transition is when a simulation looks jumpy.” | Loose | Mathematical phase transitions concern thermodynamic limits and singularities. |
-| “Mathematical physics is just applied PDE.” | Too narrow | Geometry, probability, algebra are equal pillars. |
+| “Mathematical physics is just applied PDE.” | Too narrow | Geometry, probability, algebra are equal main parts. |
 | “$$dF=0$$ is just notation for fancy Maxwell.” | Incomplete | Exterior calculus unifies Stokes-type theorems and makes $$d^2=0$$ / conservation transparent. |
 | “Stokes equality on one example proves Maxwell.” | False | The example checks Stokes for a field; Maxwell is a system of field equations on spacetime. |
 

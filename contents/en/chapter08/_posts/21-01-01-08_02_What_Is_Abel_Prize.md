@@ -13,7 +13,7 @@ Every March in Oslo, while winter snow still lingers on Norwegian rooftops, the 
 
 If we only skim the winner’s name and nod, we miss the real story. The deeper question is: **what kind of mathematical achievement was the Abel Prize invented to recognize** that the Fields Medal and million-dollar problem bounties do not cover? And how can you read a two-line committee citation not as a press release, but as a working map into modern research?
 
-**Lesson arc:** The research-mathematics ecosystem (Key ideas) → Why the Abel Prize exists → Reading citations like a mathematician → Explanation: why "infrastructure mathematics" is so powerful (via a hand-calculated matrix diagonalization) → Comparing Abel, Fields, and Clay Millennium → Common confusions.
+**Lesson arc:** The research-mathematics ecosystem (Key ideas) → Why the Abel Prize exists → Reading citations like a mathematician → Explanation: why "infrastructure mathematics" is so useful (via a hand-calculated matrix diagonalization) → Comparing Abel, Fields, and Clay Millennium → Common confusions.
 
 ---
 
@@ -27,7 +27,7 @@ After this lecture you should be able to describe the Abel Prize’s institution
 
 ## Key ideas: What Is the Research Mathematics Ecosystem and What Does "Mathematical Infrastructure" Mean?
 
-In high school and early college, mathematics often feels like a solo sprint through isolated problems: read a prompt, find the answer, move on. At the research frontier, however, mathematics works like an **architectural ecosystem** resting on three interlocking pillars:
+In high school and early college, mathematics often feels like a solo sprint through isolated problems: read a prompt, find the answer, move on. At the research frontier, however, mathematics works like an **architectural ecosystem** resting on three interlocking main parts:
 
 ### 1. Summit Climbs (Solving Famous Open Problems)
 These are crisp questions that have resisted attack for decades or centuries—like Fermat’s Last Theorem or the Poincaré Conjecture. They are the easiest achievements for the public to applaud, yet in practice, no one reaches the summit without ropes, camps, and roads built by previous generations.
@@ -36,7 +36,7 @@ These are crisp questions that have resisted attack for decades or centuries—l
 Sometimes a mathematician invents a new language (like Serre’s *coherent sheaves* or Kashiwara’s *$$D$$-modules*) or a set of analytic estimates that everyone relies on (like Uhlenbeck’s *compactness* or Talagrand’s *concentration inequalities*). Such work may not come attached to a famous riddle, yet it turns once-impossible calculations into routine steps for thousands of later researchers.
 
 ### 3. Building Bridges (Dictionaries Between Distant Fields)
-Many of the greatest leaps happen when someone proves that two seemingly unrelated branches of mathematics are secretly talking about the same object: Atiyah–Singer’s *index theorem* translates PDEs into topology; Wiles’s *modularity* translates arithmetic into complex analysis; Furstenberg–Margulis’s *homogeneous dynamics* translates integer problems into orbits on Lie groups. The Abel Prize is uniquely attuned to all three pillars—especially the second and third.
+Many of the greatest leaps happen when someone proves that two seemingly unrelated branches of mathematics are secretly talking about the same object: Atiyah–Singer’s *index theorem* translates PDEs into topology; Wiles’s *modularity* translates arithmetic into complex analysis; Furstenberg–Margulis’s *homogeneous dynamics* translates integer problems into orbits on Lie groups. The Abel Prize is uniquely attuned to all three main parts—especially the second and third.
 
 ---
 

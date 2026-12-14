@@ -33,7 +33,7 @@ After this lecture you should be able to:
 
 ## Key ideas: Graph Theory, Adjacency Matrices, and Early Topology
 
-Before 1736, "geometry" meant lengths, angles, areas, and coordinates. Euler’s short memoir opened three foundational pillars that every modern science, engineering, and economics graduate encounters:
+Before 1736, "geometry" meant lengths, angles, areas, and coordinates. Euler’s short memoir opened three foundational main parts that every modern science, engineering, and economics graduate encounters:
 
 ### 1. What Is Graph Theory and What Does It Study?
 **Graph theory** studies pure **connectivity**. A graph $$G = (V, E)$$ consists solely of objects (**vertices** $$V$$) and connections (**edges** $$E$$). Subway maps, social networks, circuit boards, and supply chains are all graphs: stretching a line or rotating a diagram by $$90^\circ$$ changes nothing about the underlying network. Core questions include shortest paths (Dijkstra), maximum network flow, graph coloring (scheduling), and edge/vertex traversals (Eulerian vs. Hamiltonian).
@@ -123,7 +123,7 @@ $$
 
 Sum all four rows: $$5 + 3 + 3 + 3 = 14 = 2 \times 7$$, matching the **Handshaking Lemma** $$\sum \deg(v) = 2\lvert E\rvert$$! With **4 odd vertices**, no Eulerian path exists.
 
-### Worked Check 2: What If the City Builds Just ONE New Bridge Between $$B$$ and $$C$$?
+### Worked Check 2: What If the City Builds Just ONE New Link between $$B$$ and $$C$$?
 Add $$+1$$ to entries $$(B, C)$$ and $$(C, B)$$ of $$M$$. Immediately:
 - $$\deg(A) = 5$$ (odd),
 - $$\deg(B) = 3 + 1 = 4$$ (even!),

@@ -47,7 +47,7 @@ Hóa ra "độ khó tính toán" không phải là điều xui xẻo—nó chín
 
 ## 1. Một giải thưởng về văn hóa cũng như về khoa học
 
-Trong nhiều thập niên, đồ thị, thuật toán và độ phức tạp từng bị xem là địa hạt riêng của khoa Khoa học máy tính, tách khỏi "toán thuần túy cốt lõi". Giải Abel 2021 chính thức khép lại ranh giới nhân tạo ấy: toán rời rạc và TCS chứa **những định lý cấu trúc sâu sắc** và tương tác bình đẳng với hình học, đại số, giải tích và xác suất ở trình độ cao nhất.
+Trong nhiều thập niên, đồ thị, thuật toán và độ phức tạp từng bị xem là địa hạt riêng của khoa Khoa học máy tính, tách khỏi "toán thuần túy chính". Giải Abel 2021 chính thức khép lại ranh giới nhân tạo ấy: toán rời rạc và TCS chứa **những định lý cấu trúc sâu sắc** và tương tác bình đẳng với hình học, đại số, giải tích và xác suất ở trình độ cao nhất.
 
 Hãy đọc kỹ vế thứ hai của lời tuyên dương: *"shaping them into central fields."* Đây là sự vinh danh dành cho những người **kiến tạo lĩnh vực**—qua hàng thập niên định lý nền tảng, những cuốn sách kinh điển, việc đào tạo thế hệ mới và dựng nên các cây cầu liên ngành. Cũng vì thế, đọc citation của Abel 2021 là một bài học về sự tỉnh táo: giải thưởng tôn vinh việc **định hình cả một ngành**, hoàn toàn khác với tin đồn rằng "bài toán P vs NP đã có lời giải".
 
@@ -95,7 +95,7 @@ Xét ma trận kề $$A$$ của một đồ thị $$d$$-chính quy (mọi đỉn
 
 ### Xây dựng một lĩnh vực
 
-Vượt lên từng định lý cụ thể, Lovász đã thiết lập chuẩn mực chứng minh, xây cầu nối vững chắc giữa toán rời rạc với hình học, tối ưu và giải tích, đồng thời dẫn dắt cộng đồng toán học quốc tế (ông từng là Chủ tịch Liên đoàn Toán học Quốc tế IMU). Cụm *"leading role"* trong lời trao giải Abel chính là sự ghi nhận xứng đáng cho tầm vóc đó.
+Vượt lên từng định lý cụ thể, Lovász đã thiết lập chuẩn mực chứng minh, xây liên kết vững chắc giữa toán rời rạc với hình học, tối ưu và giải tích, đồng thời dẫn dắt cộng đồng toán học quốc tế (ông từng là Chủ tịch Liên đoàn Toán học Quốc tế IMU). Cụm *"leading role"* trong lời trao giải Abel chính là sự ghi nhận xứng đáng cho tầm vóc đó.
 
 ### Video ngắn: Dung lượng Shannon của chu trình 5 đỉnh
 
@@ -121,7 +121,7 @@ Nói cách khác, dưới các giả thiết độ phức tạp rất tự nhiê
 
 ### Expander, chứng minh tương tác và Zero-Knowledge
 
-Wigderson cùng cộng sự còn phát minh ra **tích zig-zag** cho đồ thị—một cách dựng hoàn toàn tổ hợp cho họ **đồ thị expander**, dẫn tới lời giải nổi tiếng về không gian bộ nhớ logarit cho bài toán liên thông đồ thị vô hướng ($$\mathrm{SL} = \mathrm{L}$$ của Reingold). Ông cũng là một trong những kiến trúc sư của **chứng minh tương tác** và **chứng minh không tiết lộ thông tin (Zero-Knowledge Proofs)**: chứng minh rằng mọi khẳng định trong lớp NP đều có thể thuyết phục người kiểm tra tin là đúng **mà không tiết lộ bất kỳ một bit bí mật nào về lời giải** (dưới giả thiết mật mã cơ bản)—ý tưởng ngày nay nằm ở trái tim của mật mã học hiện đại và công nghệ bảo mật riêng tư. Cuốn sách *Mathematics and Computation* của ông là bản tuyên ngôn tuyệt đẹp giới thiệu TCS như một nhánh toán học thuần túy cho toàn thể cộng đồng toán học.
+Wigderson cùng cộng sự còn phát minh ra **tích zig-zag** cho đồ thị—một cách dựng hoàn toàn tổ hợp cho họ **đồ thị expander**, dẫn tới lời giải nổi tiếng về không gian bộ nhớ logarit cho bài toán liên thông đồ thị vô hướng ($$\mathrm{SL} = \mathrm{L}$$ của Reingold). Ông cũng là một trong những kiến trúc sư của **chứng minh tương tác** và **chứng minh không tiết lộ thông tin (Zero-Knowledge Proofs)**: chứng minh rằng mọi khẳng định trong lớp NP đều có thể thuyết phục người kiểm tra tin là đúng **mà không tiết lộ bất kỳ một bit bí mật nào về lời giải** (dưới giả thiết mật mã cơ bản)—ý tưởng ngày nay nằm ở phần chính của mật mã học hiện đại và công nghệ bảo mật riêng tư. Cuốn sách *Mathematics and Computation* của ông là bản tuyên ngôn tuyệt đẹp giới thiệu TCS như một nhánh toán học thuần túy cho toàn thể cộng đồng toán học.
 
 ---
 
@@ -185,7 +185,7 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 
 **Thứ tự xem gợi ý**
 
-1. **Cốt lõi**: các bài giảng Abel của Lovász và Wigderson: [https://www.youtube.com/watch?v=zqiL57ebP-k](https://www.youtube.com/watch?v=zqiL57ebP-k).  
+1. **Ý chính**: các bài giảng Abel của Lovász và Wigderson: [https://www.youtube.com/watch?v=zqiL57ebP-k](https://www.youtube.com/watch?v=zqiL57ebP-k).  
 2. **Lịch sử**: phỏng vấn Lovász và Wigderson của giải Abel: [https://www.youtube.com/watch?v=VAk0rtlKtMA](https://www.youtube.com/watch?v=VAk0rtlKtMA).  
 3. **Định hướng**: WFSJ gặp Lovász và Wigderson: [https://www.youtube.com/watch?v=J4yssMTZqC4](https://www.youtube.com/watch?v=J4yssMTZqC4).  
 4. **Định hướng**: phỏng vấn ngắn với Lovász: [https://www.youtube.com/watch?v=wg0di8dK0eI](https://www.youtube.com/watch?v=wg0di8dK0eI).  

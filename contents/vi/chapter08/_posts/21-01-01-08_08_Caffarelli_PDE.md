@@ -16,7 +16,7 @@ Suốt hơn bốn thập niên, **Luis A. Caffarelli** (Đại học Texas tại
 > “for his seminal contributions to regularity theory for nonlinear partial differential equations including free-boundary problems and the Monge–Ampère equation.”  
 > — [Citation của ủy ban Abel](https://abelprize.no/abel-prize-laureates/2023)
 
-Từ những bài toán biên tự do như băng tan và màng đàn hồi, phương trình hoàn toàn phi tuyến Monge–Ampère ở trái tim của vận chuyển tối ưu, cho đến định lý chính quy từng phần nổi tiếng **Caffarelli–Kohn–Nirenberg (CKN)** cho phương trình dòng chảy Navier–Stokes, sự nghiệp của Caffarelli đã dạy cho cả cộng đồng giải tích cách "đặt kính hiển vi" vào những nơi phương trình phi tuyến có nguy cơ gãy vỡ. Tài liệu chính thức: [abelprize.no](https://abelprize.no/).
+Từ những bài toán biên tự do như băng tan và màng đàn hồi, phương trình hoàn toàn phi tuyến Monge–Ampère ở phần chính của vận chuyển tối ưu, cho đến định lý chính quy từng phần nổi tiếng **Caffarelli–Kohn–Nirenberg (CKN)** cho phương trình dòng chảy Navier–Stokes, sự nghiệp của Caffarelli đã dạy cho cả cộng đồng giải tích cách "đặt kính hiển vi" vào những nơi phương trình phi tuyến có nguy cơ gãy vỡ. Tài liệu chính thức: [abelprize.no](https://abelprize.no/).
 
 **Mạch bài học:** Kiến thức cần nhớ (PDE phi tuyến, lý thuyết chính quy, bài toán biên tự do) → Biên tự do và bài toán chướng ngại → Giải thích: tự tay giải bài toán chướng ngại 1D và thấy bước nhảy đạo hàm bậc hai → Phương trình Monge–Ampère → Định lý CKN cho Navier–Stokes.
 
@@ -24,7 +24,7 @@ Từ những bài toán biên tự do như băng tan và màng đàn hồi, phư
 
 ## Mục tiêu học tập
 
-Sau bài này, bạn có thể định nghĩa bài toán biên tự do và cho một ví dụ vật lý; giải thích mục tiêu của lý thuyết chính quy (khi nào nghiệm và mặt phân cách là trơn); đặt Monge–Ampère vào họ phương trình hoàn toàn phi tuyến; nêu tính chính quy từng phần CKN làm được gì và **không** làm được gì cho Navier–Stokes; và phân biệt việc suy ra phương trình chất lỏng (cầu nối động học) với tính chính quy của Navier–Stokes trong môi trường liên tục.
+Sau bài này, bạn có thể định nghĩa bài toán biên tự do và cho một ví dụ vật lý; giải thích mục tiêu của lý thuyết chính quy (khi nào nghiệm và mặt phân cách là trơn); đặt Monge–Ampère vào họ phương trình hoàn toàn phi tuyến; nêu tính chính quy từng phần CKN làm được gì và **không** làm được gì cho Navier–Stokes; và phân biệt việc suy ra phương trình chất lỏng (liên kết động học) với tính chính quy của Navier–Stokes trong môi trường liên tục.
 
 **Kiến thức nền.** Giải tích nhiều biến; ý niệm về PDE như phương trình Laplace $$\Delta u=0$$. Liên kết: [Navier–Stokes (Millennium)]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/), [Deng và PDE]({{ site.baseurl }}/contents/vi/chapter02/02_12_Deng_PDE/), [ứng dụng của phương trình vi phân]({{ site.baseurl }}/contents/vi/chapter03/03_09_Differential_Equations_Applications/).
 
@@ -32,7 +32,7 @@ Sau bài này, bạn có thể định nghĩa bài toán biên tự do và cho m
 
 ## Kiến thức cần nhớ: Phương trình đạo hàm riêng (PDE) phi tuyến và bài toán biên tự do là gì và nghiên cứu những gì?
 
-Hầu hết sinh viên đại học đều từng gặp **phương trình đạo hàm riêng (PDE) tuyến tính** như phương trình nhiệt, phương trình sóng hay phương trình Laplace $$\Delta u = u_{xx} + u_{yy} = 0$$. Trong thế giới tuyến tính, mọi thứ rất "dễ bảo": tổng của hai nghiệm vẫn là nghiệm, và dữ liệu trơn thường cho nghiệm trơn. Thế nhưng thế giới thực hiếm khi tuyến tính, và ba trụ cột sau mở ra cánh cửa vào lý thuyết của Caffarelli:
+Hầu hết sinh viên đại học đều từng gặp **phương trình đạo hàm riêng (PDE) tuyến tính** như phương trình nhiệt, phương trình sóng hay phương trình Laplace $$\Delta u = u_{xx} + u_{yy} = 0$$. Trong thế giới tuyến tính, mọi thứ rất "dễ bảo": tổng của hai nghiệm vẫn là nghiệm, và dữ liệu trơn thường cho nghiệm trơn. Thế nhưng thế giới thực hiếm khi tuyến tính, và ba phần chính sau mở đường vào lý thuyết của Caffarelli:
 
 ### 1. PDE phi tuyến và Hoàn toàn phi tuyến (Nonlinear / Fully Nonlinear PDE)
 Là phương trình trong đó hàm ẩn $$u$$ hoặc các đạo hàm của nó nhân với nhau hay nằm trong một hàm phi tuyến (như $$u \cdot \nabla u$$ trong dòng chảy Navier–Stokes, hay định thức ma trận đạo hàm bậc hai $$\det D^2 u = f$$ trong phương trình Monge–Ampère). Trong thế giới phi tuyến, ta không thể cộng hai nghiệm lại, và ngay cả khi dữ liệu ban đầu hoàn toàn trơn tru, nghiệm vẫn có thể đột ngột hình thành **kỳ dị** (vết gãy, sóng xung kích, độ cong bùng nổ lên vô cực).
@@ -69,7 +69,7 @@ Ba ví dụ kinh điển từ đời thực đến tài chính:
 
 ### Caffarelli làm thay đổi lĩnh vực
 
-Trước Caffarelli (thập niên 1970), người ta biết bài toán chướng ngại có nghiệm yếu, nhưng gần như mù mờ về hình dạng của biên tự do ở chiều $$n \ge 3$$—liệu nó có thể là một tập fractal lởm chởm không? Năm 1977, Caffarelli tạo ra bước ngoặt lịch sử bằng kỹ thuật **phóng đại (blow-up)**, kết hợp các ước lượng hình học và **công thức đơn điệu**. Ông chứng minh rằng tại mọi điểm "chính quy", biên tự do của bài toán chướng ngại thực chất là một siêu mặt **trơn mượt** (thậm chí giải tích thực), còn tại các điểm kỳ dị hiếm hoi, tập kỳ dị bị giam gọn trong một siêu mặt trơn có chiều thấp hơn. Câu hỏi của ngành lập tức nâng tầm: từ *"nghiệm có tồn tại không?"* sang *"biên tự do trơn đến mức nào và phân loại kỳ dị ra sao?"*.
+Trước Caffarelli (thập niên 1970), người ta biết bài toán chướng ngại có nghiệm yếu, nhưng gần như mù mờ về hình dạng của biên tự do ở chiều $$n \ge 3$$—liệu nó có thể là một tập fractal lởm chởm không? Năm 1977, Caffarelli tạo ra bước ngoặt lịch sử bằng kỹ thuật **phóng đại (blow-up)**, kết hợp các ước lượng hình học và **công thức đơn điệu**. Ông chứng minh rằng tại mọi điểm "chính quy", biên tự do của bài toán chướng ngại thực chất là một siêu mặt **trơn mượt** (thậm chí giải tích thực), còn tại các điểm kỳ dị hiếm hoi, tập kỳ dị bị giam gọn trong một siêu mặt trơn có chiều thấp hơn. Câu hỏi của ngành lập tức cải thiện: từ *"nghiệm có tồn tại không?"* sang *"biên tự do trơn đến mức nào và phân loại kỳ dị ra sao?"*.
 
 ---
 
@@ -125,7 +125,7 @@ Vì sao định thức của ma trận Hessian lại xuất hiện khắp nơi?
 1. **Hình học vi phân:** Với một mặt cong $$z = u(x,y)$$, độ cong Gauss tại mỗi điểm tỷ lệ trực tiếp với $$\det D^2 u$$. Vì vậy bài toán tìm một mặt lồi có độ cong Gauss cho trước chính là phương trình Monge–Ampère.
 2. **Vận chuyển tối ưu (Optimal Transport):** Giả sử bạn cần di chuyển một đống cát có phân bố mật độ $$\mu$$ sang lấp một cái hố có hình dạng mật độ $$\nu$$ sao cho tổng chi phí vận chuyển (bình phương khoảng cách) là nhỏ nhất. Theo định lý Brenier, ánh xạ vận chuyển tối ưu có dạng $$T(x) = \nabla u(x)$$ với $$u$$ là một hàm lồi, và điều kiện bảo toàn khối lượng cát viết đúng thành phương trình Monge–Ampère: $$\det D^2 u(x) = \frac{\mu(x)}{\nu(\nabla u(x))}$$!
 
-Nếu hàm $$u$$ trơn, ta có thể di chuyển từng hạt cát một cách liên tục không bị xé rách; nếu $$u$$ có vết gãy, đống cát phải bị "chẻ đôi" ở ranh giới. Lý thuyết chính quy của Caffarelli cho phương trình Monge–Ampère (thập niên 1990) đã xác định chính xác khi nào nghiệm $$u$$ trơn $$C^{1,\alpha}$$ hay $$C^{2,\alpha}$$, trở thành trụ cột của cả giải tích hình học lẫn lý thuyết vận chuyển tối ưu hiện đại (và ứng dụng sâu vào học máy, thị giác máy tính ngày nay).
+Nếu hàm $$u$$ trơn, ta có thể di chuyển từng hạt cát một cách liên tục không bị xé rách; nếu $$u$$ có vết gãy, đống cát phải bị "chẻ đôi" ở ranh giới. Lý thuyết chính quy của Caffarelli cho phương trình Monge–Ampère (thập niên 1990) đã xác định chính xác khi nào nghiệm $$u$$ trơn $$C^{1,\alpha}$$ hay $$C^{2,\alpha}$$, trở thành phần chính của cả giải tích hình học lẫn lý thuyết vận chuyển tối ưu hiện đại (và ứng dụng sâu vào học máy, thị giác máy tính ngày nay).
 
 ---
 
@@ -139,17 +139,17 @@ Cho đến tận hôm nay, chưa ai biết liệu một dòng chất lỏng 3D x
 
 | Trục | Câu hỏi | Trạng thái |
 |------|---------|------------|
-| Suy ra phương trình / cầu nối động học | Mô hình liên tục liên hệ thế nào với mô hình hạt | Nghiên cứu sôi nổi ([Deng]({{ site.baseurl }}/contents/vi/chapter02/02_12_Deng_PDE/)) |
+| Suy ra phương trình / liên kết động học | Mô hình liên tục liên hệ thế nào với mô hình hạt | Nghiên cứu sôi nổi ([Deng]({{ site.baseurl }}/contents/vi/chapter02/02_12_Deng_PDE/)) |
 | Tính chính quy từng phần CKN | Tập kỳ dị của nghiệm yếu lớn đến mức nào? | Định lý lớn; tập kỳ dị được kiểm soát |
 | Bài toán Millennium còn mở | Nghiệm trơn 3D có luôn trơn toàn cục không? | Còn mở |
 
-Đừng gộp ba trục này thành một khẩu hiệu. Điểm cốt lõi cần nhớ: **tính chính quy từng phần CKN là đỉnh cao giải tích, nhưng không có nghĩa là bài toán Millennium Navier–Stokes đã được giải.**
+Đừng gộp ba trục này thành một khẩu hiệu. Điểm chính cần nhớ: **tính chính quy từng phần CKN là đỉnh cao giải tích, nhưng không có nghĩa là bài toán Millennium Navier–Stokes đã được giải.**
 
 ---
 
 ## 6. Vì sao đáng giải Abel 2023
 
-Tính chính quy của PDE phi tuyến là tầng hạ tầng âm thầm chống đỡ cho hình học, vật lý và khoa học ứng dụng. Biên tự do hiện diện trong vật liệu chuyển pha, dòng chảy ngầm và tài chính; Monge–Ampère nằm ở lõi của vận chuyển tối ưu và thiết kế gương phản xạ quang học; còn Navier–Stokes là trái tim của cơ học chất lỏng. Các ước lượng và kỹ thuật hình học của Caffarelli đã trở thành **ngôn ngữ chung** của hàng thế hệ nhà giải tích.
+Tính chính quy của PDE phi tuyến là tầng hạ tầng âm thầm chống đỡ cho hình học, vật lý và khoa học ứng dụng. Biên tự do hiện diện trong vật liệu chuyển pha, dòng chảy ngầm và tài chính; Monge–Ampère nằm ở lõi của vận chuyển tối ưu và thiết kế gương phản xạ quang học; còn Navier–Stokes là phần chính của cơ học chất lỏng. Các ước lượng và kỹ thuật hình học của Caffarelli đã trở thành **ngôn ngữ chung** của hàng thế hệ nhà giải tích.
 
 Giải Abel 2023 vinh danh một chương trình nghiên cứu trọn đời: dạy toán học cách chứng minh một biên tự do là trơn, hoặc phân loại chính xác hình dáng của nó khi nó không thể trơn.
 
@@ -209,7 +209,7 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 
 **Thứ tự xem gợi ý**
 
-1. **Cốt lõi**: bài giảng Abel của Caffarelli, về cấu trúc mặt phi tuyến: [https://www.youtube.com/watch?v=dVGX6QhO8rU](https://www.youtube.com/watch?v=dVGX6QhO8rU).  
+1. **Ý chính**: bài giảng Abel của Caffarelli, về cấu trúc mặt phi tuyến: [https://www.youtube.com/watch?v=dVGX6QhO8rU](https://www.youtube.com/watch?v=dVGX6QhO8rU).  
 2. **Lịch sử**: phỏng vấn Caffarelli của giải Abel 2023: [https://www.youtube.com/watch?v=rz3uPOIL9AA](https://www.youtube.com/watch?v=rz3uPOIL9AA).  
 3. **Định hướng**: phim ngắn về Caffarelli: [https://www.youtube.com/watch?v=tdUBLu4fHbw](https://www.youtube.com/watch?v=tdUBLu4fHbw).  
 4. **Định hướng**: phản ứng khi nhận cuộc gọi về giải Abel: [https://www.youtube.com/watch?v=ze4SKx5yBFw](https://www.youtube.com/watch?v=ze4SKx5yBFw).  

@@ -19,7 +19,7 @@ That rule is a **differential equation**. If calculus is the alphabet, different
 
 Solving an algebraic equation like $$x^2 - 5x + 6 = 0$$ yields a few numbers. Solving a **differential equation** means finding an **entire unknown function** $$x(t)$$ or field $$u(x,y,z,t)$$ describing a system’s whole evolution.
 
-Many students leave undergraduate courses thinking differential equations are a bag of integration tricks for closed-form formulas. In reality, 99% of real-world scientific equations **have no closed-form solution**. Modern differential-equation theory therefore focuses on **four deeper pillars**:
+Many students leave undergraduate courses thinking differential equations are a bag of integration tricks for closed-form formulas. In reality, 99% of real-world scientific equations **have no closed-form solution**. Modern differential-equation theory therefore focuses on **four deeper main parts**:
 
 1. **Well-Posedness (Hadamard):** Does a solution exist, is it unique, and does a $$0.1\%$$ measurement error stay small or explode?
 2. **Qualitative Analysis & Dynamical Systems:** Without ever writing a formula, determining whether trajectories settle to stable equilibria, oscillate periodically, or enter chaos.

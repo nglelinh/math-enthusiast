@@ -36,7 +36,7 @@ After this studio you should be able to:
 
 ## Key ideas: What Are the Probabilistic Method and Additive Combinatorics?
 
-Most undergraduates learn probability as a tool for noisy data and combinatorics as counting permutations. In modern research, fusing the two created three vibrant pillars behind this studio:
+Most undergraduates learn probability as a tool for noisy data and combinatorics as counting permutations. In modern research, fusing the two created three vibrant main parts behind this studio:
 
 ### 1. The Probabilistic Method (Erdős)
 

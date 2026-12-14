@@ -13,7 +13,7 @@ Một đội kỹ sư phấn khởi tung ra mô hình nhận diện gian lận �
 
 Chuyện gì đã xảy ra trong cả ba tình huống ấy? Thế giới ngoài kia đầy nhiễu, mẫu dữ liệu ta thu được luôn hữu hạn, và trực giác tự nhiên của con người cực kỳ dễ bị đánh lừa bởi sự ngẫu nhiên. **Xác suất** là ngôn ngữ duy nhất giúp ta gọi tên chính xác những cái bẫy đó, đo lường mức độ bất định, và đưa ra quyết định tỉnh táo dù không bao giờ có đủ 100% thông tin.
 
-Bài học này không phải cả một giáo trình xác suất dày cộp. Nó tập trung giải thích **vì sao xác suất trở thành nền móng không thể thiếu của khoa học dữ liệu và học máy hiện đại**.
+Bài học này không phải cả một giáo trình xác suất dày cộp. Nó tập trung giải thích **vì sao xác suất trở thành cơ sở không thể thiếu của khoa học dữ liệu và học máy hiện đại**.
 
 **Lộ trình:** bản đồ ngành xác suất & thống kê → xem sự ngẫu nhiên như một mô hình → kỳ vọng và phương sai → luật số lớn (LLN) và định lý giới hạn trung tâm (CLT) → suy diễn thống kê → rủi ro trong học máy → tư duy Bayes, nhân quả và dịch chuyển phân phối → bất đẳng thức tập trung → nhầm lẫn thường gặp.
 
@@ -66,7 +66,7 @@ $$
 
 $$\mathbb{E}[X]$$ là giá trị trung bình có trọng số theo xác suất (tâm cân bằng của phân phối). $$\mathrm{Var}(X)=\mathbb{E}[(X-\mathbb{E}X)^2]$$ đo độ phân tán quanh tâm đó.
 
-Hai quy tắc đơn giản nhưng cực kỳ mạnh mẽ trong thực hành:
+Hai quy tắc đơn giản nhưng rất hữu ích trong thực hành:
 
 1. **Tính tuyến tính của kỳ vọng:**
 $$
@@ -188,11 +188,11 @@ $$
 
 **ERM (cực tiểu hóa rủi ro thực nghiệm)** chọn hàm $$f$$ làm nhỏ nhất $$\hat{R}_n(f)$$. Nhưng nếu lớp hàm $$\mathcal{F}$$ quá phức tạp, mô hình có thể "học vẹt" toàn bộ tập huấn luyện ($$\hat{R}_n(f)=0$$) mà vẫn đoán sai thảm hại trên dữ liệu mới ($$R(f)$$ rất lớn) — đó là hiện tượng **quá khớp (overfitting)**.
 
-Lý thuyết tổng quát hóa (chiều VC, độ phức tạp Rademacher, PAC-Bayes, và các nghiên cứu hiện đại về "double descent") trả lời câu hỏi cốt lõi: *khi nào thì việc làm nhỏ mất mát huấn luyện đảm bảo rủi ro ngoài đời thật cũng nhỏ?* Xem thêm [Tối ưu]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/) và [Lý thuyết ML]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/).
+Lý thuyết tổng quát hóa (chiều VC, độ phức tạp Rademacher, PAC-Bayes, và các nghiên cứu hiện đại về "double descent") trả lời câu hỏi chính: *khi nào thì việc làm nhỏ mất mát huấn luyện đảm bảo rủi ro ngoài đời thật cũng nhỏ?* Xem thêm [Tối ưu]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/) và [Lý thuyết ML]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/).
 
 <div class="textbook-statement" markdown="1">
 **Ý chính.**  
-*"Độ chính xác trên tập huấn luyện" chỉ là một giá trị mẫu; "hiệu quả ngoài đời thật" là kỳ vọng. Xác suất là chiếc cầu nối hai thứ đó, đồng thời là còi báo động chống ảo tưởng.*
+*"Độ chính xác trên tập huấn luyện" chỉ là một giá trị mẫu; "hiệu quả ngoài đời thật" là kỳ vọng. Xác suất là chiếc liên kết hai thứ đó, đồng thời là còi báo động chống ảo tưởng.*
 </div>
 
 ---

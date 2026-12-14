@@ -10,13 +10,13 @@ categories:
 
 Từ thời Descartes, ta quen nghĩ về hình học theo một chiều duy nhất: trước hết có một không gian gồm **các điểm** (như mặt phẳng, mặt cầu, hay không–thời gian), rồi sau đó ta mới viết các **hàm tọa độ** $$x, y, z$$ lên không gian đó. Nhưng vào thập niên 1940, Israel Gelfand chứng minh một điều bất ngờ: chỉ cần cho tôi *đại số các hàm liên tục* trên một không gian, tôi có thể dựng lại toàn bộ các điểm và dáng tô pô của không gian ấy mà không hề thất thoát chút thông tin nào! Thế thì điều gì xảy ra nếu ta bước sang thế giới lượng tử, nơi các tọa độ không còn giao hoán ($$xy \neq yx$$) nên không còn "điểm" theo nghĩa cổ điển nữa? **Hình học không giao hoán (Noncommutative Geometry — NCG)**, được nhà toán học Pháp Alain Connes xây dựng thành một tòa lâu đài đồ sộ, trả lời câu hỏi đó bằng một bước nhảy táo bạo: **hãy coi bản thân đại số không giao hoán là "không gian"**, và thay thước đo khoảng cách cổ điển bằng **dữ liệu phổ** của một toán tử kiểu Dirac!
 
-Bài này giống như một buổi seminar định hướng trong một giờ, giúp bạn định vị NCG trên bản đồ nhánh Cầu nối Vật lý–Toán mà không cần học hết cả một học kỳ: bạn sẽ nắm được cơ chế cốt lõi và phân biệt rạch ròi giữa định lý đã chứng minh với các chương trình vật lý còn đang mở. Liên kết: [đại số toán tử]({{ site.baseurl }}/contents/vi/chapter06/06_24_Operator_Algebras_QM/), [spinor và toán tử Dirac]({{ site.baseurl }}/contents/vi/chapter06/06_26_Spinors_Clifford_Dirac/), [định lý chỉ số Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/), [nhóm tái chuẩn hóa]({{ site.baseurl }}/contents/vi/chapter06/06_22_Renormalization_Group/).
+Bài này giống như một buổi seminar định hướng trong một giờ, giúp bạn định vị NCG trên bản đồ nhánh Liên kết Vật lý–Toán mà không cần học hết cả một học kỳ: bạn sẽ nắm được cơ chế chính và phân biệt rạch ròi giữa định lý đã chứng minh với các chương trình vật lý còn đang mở. Liên kết: [đại số toán tử]({{ site.baseurl }}/contents/vi/chapter06/06_24_Operator_Algebras_QM/), [spinor và toán tử Dirac]({{ site.baseurl }}/contents/vi/chapter06/06_26_Spinors_Clifford_Dirac/), [định lý chỉ số Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/), [nhóm tái chuẩn hóa]({{ site.baseurl }}/contents/vi/chapter06/06_22_Renormalization_Group/).
 
 ---
 
-## Kiến thức cần nhớ: Hình học không giao hoán (NCG) đứng trên ba trụ cột nào?
+## Kiến thức cần nhớ: Hình học không giao hoán (NCG) đứng trên ba phần chính nào?
 
-Nếu bạn đã quen với phép nhân hàm số thông thường ($$(fg)(x) = f(x)g(x) = g(x)f(x)$$) và phép nhân ma trận không giao hoán ($$AB \neq BA$$), hãy nhìn qua ba trụ cột tạo nên cuốn "từ điển dịch ngược" của NCG:
+Nếu bạn đã quen với phép nhân hàm số thông thường ($$(fg)(x) = f(x)g(x) = g(x)f(x)$$) và phép nhân ma trận không giao hoán ($$AB \neq BA$$), hãy nhìn qua ba phần chính tạo nên cuốn "từ điển dịch ngược" của NCG:
 
 ### 1. Đối ngẫu Gelfand: Tô pô ↔ Đại số giao hoán
 Trong toán học cổ điển, có những không gian thương "tệ" đến mức công cụ thông thường bó tay — ví dụ không gian các đường thẳng có độ dốc vô tỉ cuốn dày đặc trên mặt xuyến, hay không gian quỹ đạo của một hệ động lực hỗn loạn. Thay vì cố định nghĩa "điểm", NCG gắn cho chúng một **C*-đại số không giao hoán** (như *mặt xuyến không giao hoán* sinh bởi hai toán tử unita thỏa $$UV = e^{2\pi i\theta} VU$$), nơi toàn bộ thông tin hình học tinh vi lập tức sống lại.
@@ -42,7 +42,7 @@ Ngoài toán thuần túy (như giải thích hiệu ứng Hall lượng tử s�
 Sau bài học, bạn có thể:
 
 - Phát biểu ý chính của định lý Gelfand: C*-đại số giao hoán ↔ không gian (Hausdorff compact địa phương).
-- Giải thích ý tưởng cốt lõi của NCG: **coi một đại số không giao hoán như một không gian suy rộng**.
+- Giải thích ý chính của NCG: **coi một đại số không giao hoán như một không gian suy rộng**.
 - Kể tên các thành phần của một **bộ ba phổ** (spectral triple) $$(A,\mathcal{H},D)$$ ở mức ý tưởng.
 - Nêu một động lực từ vật lý (tính không giao hoán trong cơ học lượng tử; tác dụng phổ cho Mô hình chuẩn, đây là một chương trình nghiên cứu, không phải định lý về tự nhiên).
 - Phân biệt việc biết đọc công trình Connes–Kreimer về đại số Hopf trong tái chuẩn hóa với khẳng định sai "NCG đã giải quyết xong lý thuyết trường lượng tử".

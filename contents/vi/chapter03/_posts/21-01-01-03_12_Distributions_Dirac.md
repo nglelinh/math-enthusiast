@@ -14,7 +14,7 @@ Các nhà toán học giải tích cổ điển lập tức phản đối kịch
 
 Hai mươi năm sau, nhà toán học Pháp Laurent Schwartz đã giành Huy chương Fields (1950) khi chứng minh rằng Dirac không hề phá vỡ toán học — ông chỉ vô tình mở cánh cửa bước vào một thế giới rộng lớn hơn hàm số thông thường: **Lý thuyết phân bố (hay hàm suy rộng)**. Trong thế giới mới ấy, mọi hàm khả tích địa phương đều có đạo hàm đến vô hạn cấp, xung Dirac $$\delta$$ trở thành một đối tượng hoàn toàn hợp pháp, và biến đổi Fourier được giải phóng khỏi những điều kiện hội tụ chật hẹp.
 
-Đây là bài mở đầu cho mạch Cầu nối về chủ đề "kiểm soát cái vô hạn": **vật lý cần gì, toán học cung cấp gì, và đâu là ranh giới an toàn khi tính toán**. Nên đọc kèm [Fourier]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/), [Hilbert / cơ học lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/), và [bài tổng quan về vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).
+Đây là bài mở đầu cho mạch Liên kết về chủ đề "kiểm soát cái vô hạn": **vật lý cần gì, toán học cung cấp gì, và đâu là ranh giới an toàn khi tính toán**. Nên đọc kèm [Fourier]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/), [Hilbert / cơ học lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/), và [bài tổng quan về vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).
 
 ---
 
@@ -41,7 +41,7 @@ Trong giải tích cổ điển, ta định nghĩa một hàm số $$f$$ bằng 
 - Một chiếc nhiệt kế thật không bao giờ đo được nhiệt độ tại *một điểm toán học có thể tích bằng 0*; nó luôn đo **trung bình có trọng số** trên một vùng nhỏ trơn tru quanh đầu cảm biến: $$\int f(x)\,\varphi(x)\,dx$$.
 - Thay vì hỏi *"đối tượng $$T$$ có giá trị bao nhiêu tại điểm $$x$$?"*, ta định nghĩa $$T$$ hoàn toàn thông qua **kết quả đo $$\langle T, \varphi \rangle$$ khi cho nó tương tác với mọi "cảm biến siêu trơn" (hàm thử $$\varphi$$)**.
 
-Nhờ cú xoay góc nhìn đối ngẫu này, toàn bộ giải tích được nới rộng mà không mất đi một chút chặt chẽ nào: những đối tượng "nhọn vô hạn" hay "gãy khúc" giờ đều được cộng, lấy đạo hàm vô hạn lần và biến đổi Fourier một cách hoàn toàn hợp pháp.
+Nhờ cú xoay cách nhìn đối ngẫu này, toàn bộ giải tích được nới rộng mà không mất đi một chút chặt chẽ nào: những đối tượng "nhọn vô hạn" hay "gãy khúc" giờ đều được cộng, lấy đạo hàm vô hạn lần và biến đổi Fourier một cách hoàn toàn hợp pháp.
 
 ---
 
@@ -161,7 +161,7 @@ $$
 
 ## 6. Ký hiệu trong cơ học lượng tử và lý thuyết trường
 
-Trong sách vật lý lượng tử, ket vị trí $$\lvert x\rangle$$ và đẳng thức trực giao liên tục $$\langle x\vert x'\rangle=\delta(x-x')$$ thực chất là các đối tượng nằm ngoài không gian Hilbert $$L^2$$ (không thể chuẩn hóa tích phân bình phương bằng 1). Cách đặt nền móng chặt chẽ là dùng định lý phổ (độ đo giá trị phép chiếu) hoặc **không gian Hilbert được trang bị (rigged Hilbert space)** kẹp giữa ba tầng: $$\mathcal{S}\subset L^2\subset\mathcal{S}'$$ ([Hilbert / cơ học lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/)).
+Trong sách vật lý lượng tử, ket vị trí $$\lvert x\rangle$$ và đẳng thức trực giao liên tục $$\langle x\vert x'\rangle=\delta(x-x')$$ thực chất là các đối tượng nằm ngoài không gian Hilbert $$L^2$$ (không thể chuẩn hóa tích phân bình phương bằng 1). Cách xây dựng cơ sở chặt chẽ là dùng định lý phổ (độ đo giá trị phép chiếu) hoặc **không gian Hilbert được trang bị (rigged Hilbert space)** kẹp giữa ba tầng: $$\mathcal{S}\subset L^2\subset\mathcal{S}'$$ ([Hilbert / cơ học lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/)).
 
 Trong lý thuyết trường lượng tử, các trường lượng tử tự bản thân chúng cũng là các **phân bố có giá trị toán tử** (tiên đề Wightman). Khó khăn lớn nhất về mặt toán học luôn nằm ở khâu nhân các phân bố đó lại với nhau (tái chuẩn hóa); xem thêm [tích phân đường]({{ site.baseurl }}/contents/vi/chapter06/06_20_Path_Integrals_Math_Status/) và [nhóm tái chuẩn hóa]({{ site.baseurl }}/contents/vi/chapter06/06_22_Renormalization_Group/).
 

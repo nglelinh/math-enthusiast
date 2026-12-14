@@ -49,7 +49,7 @@ At university, combinatorics (counting graphs, subsets, and colorings) and algeb
 **What is it?** On a smooth complex projective variety (like a complex torus or a smooth hypersurface), **Hodge theory** studies the cohomology ring—an algebraic record of how sub-shapes intersect each other.
 
 **What does it study?**
-- **The Kähler / Hodge package:** Three miracle properties—Poincaré duality, Hard Lefschetz, and the **Hodge–Riemann bilinear relations**. Crucially, the Hodge–Riemann relations say a certain intersection pairing has a strict signature (one positive sign, the rest negative), which instantly spits out Cauchy–Schwarz-style inequalities of the form $$a_k^2 \ge a_{k-1}a_{k+1}$$!
+- **The Kähler / Hodge package:** Three miracle properties—Poincaré duality, Hard Lefschetz, and the **Hodge–Riemann bilinear relations**. Importantly, the Hodge–Riemann relations say a certain intersection pairing has a strict signature (one positive sign, the rest negative), which instantly spits out Cauchy–Schwarz-style inequalities of the form $$a_k^2 \ge a_{k-1}a_{k+1}$$!
 
 ### 3. Incidence Geometry, Expanders & the Polynomial Method
 **What is it?** Beyond Hodge theory, three other geometric toolkits now power combinatorics:

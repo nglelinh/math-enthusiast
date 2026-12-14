@@ -122,7 +122,7 @@ $$
 
 Alongside kinetic theory, Villani popularized **optimal transport** through two classic books and co-developed **Lott–Villani** synthetic Ricci curvature—mentoring [Alessio Figalli]({{ site.baseurl }}/contents/en/chapter02/02_20_Figalli_Optimal_Transport/) (Fields 2018). Keep the two tracks cleanly separated: **Fields 2010 = nonlinear Landau damping (Mouhot–Villani) + Boltzmann equilibration (Desvillettes–Villani, hypocoercivity)**; optimal transport is a towering parallel oeuvre.
 
-**Why a Fields Medal 2010:** Villani and his collaborators turned two iconic pillars of statistical physics—Landau’s 1946 linear calculation and Boltzmann’s qualitative $$H$$-theorem—into rigorous, quantitative nonlinear PDE theorems with explicit rates.
+**Why a Fields Medal 2010:** Villani and his collaborators turned two iconic main parts of statistical physics—Landau’s 1946 linear calculation and Boltzmann’s qualitative $$H$$-theorem—into rigorous, quantitative nonlinear PDE theorems with explicit rates.
 
 ---
 

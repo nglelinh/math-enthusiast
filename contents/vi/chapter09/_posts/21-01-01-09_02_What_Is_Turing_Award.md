@@ -33,7 +33,7 @@ Sau bài này bạn có thể:
 Khi một người tốt nghiệp đại học nhìn vào danh sách Giải Turing gần 60 năm qua, họ thường thấy một bức tranh tưởng chừng rất phân mảnh: người làm trình biên dịch, người làm hệ điều hành UNIX, người làm cơ sở dữ liệu quan hệ, người lại chứng minh định lý về đồ thị giãn hay số nguyên tố. Điểm chung sâu xa của họ là gì?
 
 Khoa học máy tính hiện đại đứng trên **hai chân** bổ sung chặt chẽ cho nhau:
-1. **Chân lý thuyết (Toán học tính toán):** xây dựng mô hình hình thức cho máy tính, định nghĩa lớp độ phức tạp (P, NP, #P, BPP, IP), chứng minh thuật toán đúng và nhanh, thiết kế giao thức mật mã có chứng minh an ninh, và đặt nền móng thống kê–logic cho học máy và suy luận nhân quả.
+1. **Chân lý thuyết (Toán học tính toán):** xây dựng mô hình hình thức cho máy tính, định nghĩa lớp độ phức tạp (P, NP, #P, BPP, IP), chứng minh thuật toán đúng và nhanh, thiết kế giao thức mật mã có chứng minh an ninh, và xây dựng cơ sở thống kê–logic cho học máy và suy luận nhân quả.
 2. **Chân hệ thống (Kỹ nghệ tính toán):** hiện thực hóa những ý tưởng đó thành kiến trúc phần cứng (RISC, GPU), mạng Internet (TCP/IP), hệ quản trị dữ liệu, đồ họa máy tính và các thư viện học sâu chạy ở quy mô toàn cầu.
 
 Trong khóa học *Math Enthusiast*, Chương 9 cố ý chọn lọc những Giải Turing **giàu cấu trúc toán học nhất** để làm nổi bật sợi dây nối giữa toán thuần túy và khoa học máy tính. Ví dụ rõ nhất là trường hợp **Avi Wigderson**: ông nhận **Giải Abel 2021** (toán thuần túy) và **Giải Turing 2023** (khoa học máy tính) cho cùng một cụm công trình về tính ngẫu nhiên, độ phức tạp và đồ thị giãn — chứng minh rằng khi câu hỏi đủ sâu, ranh giới giữa hai ngành tự khắc tan biến.
@@ -46,13 +46,13 @@ Trong nửa sau thế kỷ XX, tin học trở thành một ngành khoa học c�
 
 **Nobel** không có hạng mục cho tin học thuần túy. **Fields** vinh danh toán thuần túy, có giới hạn tuổi và bốn năm mới trao một lần. **Abel** vinh danh cả sự nghiệp toán học, không giới hạn tuổi, nhưng vẫn thuộc phạm vi toán học theo nghĩa truyền thống. Giải Turing của ACM lấp khoảng trống đó: vinh danh **khoa học máy tính** ở mức cao nhất, thường dành cho những ý tưởng đã được kiểm nghiệm qua nhiều năm và lan sang thực tiễn công nghiệp hoặc chương trình đào tạo trên toàn thế giới.
 
-Việc đặt tên giải theo Turing cũng có ý nghĩa văn hóa. Năm 1936, khi máy tính điện tử chưa phổ biến, Turing đã tách **điều gì có thể tính được về nguyên tắc** ra khỏi chi tiết kỹ thuật của một thiết bị cụ thể. Ông chứng minh có những bài toán không quyết định được, dựng nên mô hình máy phổ quát, và về sau đặt ra những câu hỏi về học máy và trí tuệ nhân tạo. Giải mang tên ông không chỉ tôn vinh một người; nó khẳng định rằng tin học có **cốt lõi toán học và khái niệm** ngang tầm các ngành khoa học lớn khác.
+Việc đặt tên giải theo Turing cũng có ý nghĩa văn hóa. Năm 1936, khi máy tính điện tử chưa phổ biến, Turing đã tách **điều gì có thể tính được về nguyên tắc** ra khỏi chi tiết kỹ thuật của một thiết bị cụ thể. Ông chứng minh có những bài toán không quyết định được, dựng nên mô hình máy phổ quát, và về sau đặt ra những câu hỏi về học máy và trí tuệ nhân tạo. Giải mang tên ông không chỉ tôn vinh một người; nó khẳng định rằng tin học có **Ý chính toán học và khái niệm** ngang tầm các ngành khoa học lớn khác.
 
 ---
 
 ## 2. Lời trích dẫn thường nhấn mạnh điều gì
 
-Mở bất kỳ lời trích dẫn nào trên [amturing.acm.org](https://amturing.acm.org/), ta thường thấy các cụm như **nền tảng của một lĩnh vực**, **mô hình mới**, **công cụ mà mọi người dùng**, hoặc **cầu nối giữa lý thuyết và thực hành**. Hội đồng hiếm khi dừng ở một đoạn mã cụ thể. Một số ví dụ (tóm tắt theo tinh thần trích dẫn chính thức):
+Mở bất kỳ lời trích dẫn nào trên [amturing.acm.org](https://amturing.acm.org/), ta thường thấy các cụm như **nền tảng của một lĩnh vực**, **mô hình mới**, **công cụ mà mọi người dùng**, hoặc **liên kết giữa lý thuyết và thực hành**. Hội đồng hiếm khi dừng ở một đoạn mã cụ thể. Một số ví dụ (tóm tắt theo tinh thần trích dẫn chính thức):
 
 - **Cook (1982) / Karp (1985):** NP-đầy đủ và ngôn ngữ để nói về độ khó tổ hợp.  
 - **Knuth (1974):** phân tích thuật toán; bộ sách *The Art of Computer Programming*.  
@@ -64,7 +64,7 @@ Các động từ hay gặp là *mở ra*, *tiên phong*, *định hình*, *đ�
 
 ### Ví dụ làm từng bước: "Giải phẫu" một lời trích dẫn Giải Turing thành phép tính cụ thể
 
-Khi đọc trích dẫn Giải Turing 2012 của Shafi Goldwasser và Silvio Micali (*"transformative work that laid the complexity-theoretic foundations for the science of cryptography"*), đừng chỉ đọc lướt qua các tính từ khen ngợi. Hãy bóc tách đúng một ý tưởng cốt lõi bên trong — **mã hóa xác suất** — bằng phép tính số nhỏ modulo $$N = 3 \times 5 = 15$$:
+Khi đọc trích dẫn Giải Turing 2012 của Shafi Goldwasser và Silvio Micali (*"transformative work that laid the complexity-theoretic foundations for the science of cryptography"*), đừng chỉ đọc lướt qua các tính từ khen ngợi. Hãy bóc tách đúng một ý chính bên trong — **mã hóa xác suất** — bằng phép tính số nhỏ modulo $$N = 3 \times 5 = 15$$:
 
 - Giả sử bạn muốn mã hóa một bit bí mật $$b \in \{0, 1\}$$ (ví dụ `0 = Mua`, `1 = Bán`).
 - Nếu dùng hàm tất định (như RSA thuần không phần đệm), lần nào mã hóa `0` cũng ra đúng một số cố định — kẻ nghe lén chỉ cần thấy hai bản mã giống nhau là biết ngay hôm nay bạn lặp lại lệnh hôm qua!
@@ -184,7 +184,7 @@ Trang chính thức và tài liệu:
 ## Hướng đi tiếp
 
 - So sánh bảng trong bài này với [Abel]({{ site.baseurl }}/contents/vi/chapter08/08_02_Giai_Abel_la_gi/) và [Fields]({{ site.baseurl }}/contents/vi/chapter02/02_00_Tong_quan/): nêu ba khác biệt chính xác.  
-- Diễn đạt ý tưởng cốt lõi của giải Turing trong một đoạn cho người không học tin học.  
+- Diễn đạt ý chính của giải Turing trong một đoạn cho người không học tin học.  
 - Ghi một câu hỏi còn mở bên cạnh mỗi lời trích dẫn trong chương (P vs NP, an toàn cụ thể, khử ngẫu nhiên, …).  
 - Bài tiếp theo: [Turing, Tính được và Bất khả quyết định]({{ site.baseurl }}/contents/vi/chapter09/09_03_Turing_Computability/).
 

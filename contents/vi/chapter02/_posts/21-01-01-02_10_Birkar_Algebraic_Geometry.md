@@ -10,7 +10,7 @@ categories:
 
 Hãy thử tưởng tượng một khu rừng vô tận chứa mọi hình dạng có thể tạo ra từ nghiệm của các phương trình đa thức nhiều biến: từ đường tròn, mặt cầu quen thuộc đến những đa tạp 3 chiều, 10 chiều hay 100 chiều kỳ lạ và xoắn xuýt. Làm sao các nhà toán học có thể lập ra một **"bảng tuần hoàn"** — giống như bảng tuần hoàn các nguyên tố hóa học — để sắp xếp trật tự cho khu rừng vô tận ấy?
 
-Ở chiều 1 (đường cong) và chiều 2 (mặt đại số), các nhà toán học thế kỷ XIX–XX đã vẽ xong bản đồ phân loại. Nhưng khi bước sang chiều 3 trở lên, mọi thứ bỗng trở nên hỗn loạn bởi những kỳ dị phức tạp và các phép "cắt dán" nhiều chiều. **Chương trình mô hình tối thiểu** (*Minimal Model Program*, viết tắt là MMP) ra đời để giải quyết đúng thách thức đó: rút gọn mọi đa tạp đại số về ba "viên gạch cơ bản" theo dấu của độ cong đại số — trong đó nhóm "cong dương" được gọi là **đa tạp Fano**.
+Ở chiều 1 (đường cong) và chiều 2 (mặt đại số), các nhà toán học thế kỷ XIX–XX đã vẽ xong bản đồ phân loại. Nhưng khi bước sang chiều 3 trở lên, mọi thứ bỗng trở nên hỗn loạn bởi những kỳ dị phức tạp và các phép "cắt dán" nhiều chiều. **Chương trình mô hình tối thiểu** (*Minimal Model Program*, viết tắt là MMP) ra đời để giải quyết đúng thách thức đó: rút gọn mọi đa tạp đại số về ba "thành phần cơ bản" theo dấu của độ cong đại số — trong đó nhóm "cong dương" được gọi là **đa tạp Fano**.
 
 Nhưng một nỗi lo lớn kéo dài hàng chục năm: nhỡ đâu ở một số chiều cố định, số kiểu đa tạp Fano lại nhiều vô hạn và ngày càng "hoang dã" đến mức không thể lập danh mục nổi? Năm 2016, **Caucher Birkar** — một nhà toán học gốc Kurd lớn lên giữa chiến tranh và đến Anh tị nạn — đã chứng minh **tính bị chặn của các đa tạp Fano** (giả thuyết BAB), khép lại một câu hỏi trung tâm và mang về **Huy chương Fields 2018**.
 
@@ -135,7 +135,7 @@ Video dài khoảng 1 phút 10 giây (có thuyết minh tiếng Việt): ngưỡ
 | Mốc / nhóm | Vai trò (tóm tắt) |
 |------------|---------------------|
 | Mori, Kawamata, Shokurov, Kollár… | Nền tảng của MMP, định lý nón, lý thuyết kỳ dị |
-| Hacon–McKernan và cộng sự | Bước đột phá ở chiều cao, sự tồn tại của flip trong nhiều trường hợp |
+| Hacon–McKernan và cộng sự | Bước tiến lớn ở chiều cao, sự tồn tại của flip trong nhiều trường hợp |
 | **BCHM** (Birkar–Cascini–Hacon–McKernan) | Tính hữu hạn sinh của vành chính tắc / MMP cho đa tạp kiểu tổng quát ở mọi chiều |
 | **Birkar** | Tính bị chặn của đa tạp Fano (giả thuyết BAB); các định lý bổ sung về MMP; Fields 2018 |
 

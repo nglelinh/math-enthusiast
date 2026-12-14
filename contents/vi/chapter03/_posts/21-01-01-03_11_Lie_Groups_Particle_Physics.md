@@ -16,7 +16,7 @@ $$
 G_{\mathrm{SM}} = U(1)_Y \times SU(2)_L \times SU(3)_c.
 $$
 
-Bài học này giải mã biểu thức tưởng chừng bí hiểm ấy ở mức trực giác đại học: nhóm Lie là gì, vì sao vật lý cần lý thuyết biểu diễn, định lý Noether nối đối xứng với bảo toàn ra sao, và sự khác biệt then chốt giữa đối xứng toàn cục với đối xứng gauge. Nên đọc kèm bài [Đối xứng]({{ site.baseurl }}/contents/vi/chapter04/04_04_Symmetry/) và [Gauge như hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/).
+Bài học này giải mã biểu thức tưởng chừng bí hiểm ấy ở mức trực giác đại học: nhóm Lie là gì, vì sao vật lý cần lý thuyết biểu diễn, định lý Noether nối đối xứng với bảo toàn ra sao, và sự khác biệt quan trọng giữa đối xứng toàn cục với đối xứng gauge. Nên đọc kèm bài [Đối xứng]({{ site.baseurl }}/contents/vi/chapter04/04_04_Symmetry/) và [Gauge như hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/).
 
 ---
 

@@ -10,13 +10,13 @@ categories:
 
 Trong cơ học lượng tử cho một hạt hay một vài qubit, mọi thứ gói gọn đẹp đẽ trong một không gian Hilbert duy nhất $$\mathcal{H}$$: định lý Stone–von Neumann thậm chí còn bảo đảm rằng với hữu hạn bậc tự do, mọi cách biểu diễn hệ thức giao hoán chuẩn đều tương đương nhau — chỉ cần chọn một không gian Hilbert là xong. Nhưng khi ta bước sang một **mảnh tinh thể vô hạn chứa $$10^{23}$$ spin** hay một **trường lượng tử** trải khắp không–thời gian, định lý duy nhất đó sụp đổ! Có vô số không gian Hilbert *không tương đương nhau* ứng với các pha vật chất khác nhau (như pha sắt từ hướng lên so với hướng xuống, hay hai nhiệt độ khác nhau). Trước tình thế ấy, John von Neumann, Francis Murray, Israel Gelfand và Mark Naimark đề xuất một cuộc đảo ngược tư duy: **đừng bắt đầu từ không gian trạng thái — hãy bắt đầu từ đại số các đại lượng đo được (đại số toán tử)**, còn không gian Hilbert chỉ xuất hiện sau như một *biểu diễn* phụ thuộc vào trạng thái vật lý bạn đang đứng trong đó.
 
-Đây là một **bài tổng quan** trong nhánh Cầu nối Vật lý–Toán: đủ cấu trúc để bạn đọc tiếp các tài liệu sâu hơn, nhưng không phải giáo trình giải tích hàm. Mục tiêu là nắm cơ chế chính và học cách nói chính xác, tránh thổi phồng. Nên đọc kèm bài [không gian Hilbert và cơ học lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/) và bài [vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).
+Đây là một **bài tổng quan** trong nhánh Liên kết Vật lý–Toán: đủ cấu trúc để bạn đọc tiếp các tài liệu sâu hơn, nhưng không phải giáo trình giải tích hàm. Mục tiêu là nắm cơ chế chính và học cách nói chính xác, tránh thổi phồng. Nên đọc kèm bài [không gian Hilbert và cơ học lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/) và bài [vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).
 
 ---
 
-## Kiến thức cần nhớ: Lý thuyết Đại số toán tử đứng trên ba trụ cột nào?
+## Kiến thức cần nhớ: Lý thuyết Đại số toán tử đứng trên ba phần chính nào?
 
-Ở đại học, bạn đã quen với tập $$M_n(\mathbb{C})$$ các ma trận vuông $$n \times n$$: ta cộng được, nhân được (không giao hoán), lấy chuyển vị liên hợp $$A \mapsto A^*$$, và đo kích thước bằng chuẩn toán tử $$\|A\|$$. **Lý thuyết đại số toán tử** mở rộng giải tích ma trận sang vô hạn chiều qua ba trụ cột:
+Ở đại học, bạn đã quen với tập $$M_n(\mathbb{C})$$ các ma trận vuông $$n \times n$$: ta cộng được, nhân được (không giao hoán), lấy chuyển vị liên hợp $$A \mapsto A^*$$, và đo kích thước bằng chuẩn toán tử $$\|A\|$$. **Lý thuyết đại số toán tử** mở rộng giải tích ma trận sang vô hạn chiều qua ba phần chính:
 
 ### 1. C*-đại số = "Tô pô học không giao hoán"
 Một C*-đại số là đại số Banach có phép liên hợp thỏa đồng nhất thức vàng $$\|a^*a\| = \|a\|^2$$. Khi giao hoán, nó luôn có dạng $$C_0(X)$$ (hàm liên tục trên không gian $$X$$). Khi không giao hoán, nó là ngôn ngữ trừu tượng chuẩn để mô tả tập hợp các đại lượng đo được của một hệ lượng tử mà chưa cần gắn cứng vào một không gian Hilbert duy nhất.
@@ -75,7 +75,7 @@ Hai ví dụ nền tảng luôn đáng nhớ:
 1. **Không giao hoán:** $$B(\mathcal{H})$$ — đại số tất cả toán tử tuyến tính bị chặn trên một không gian Hilbert $$\mathcal{H}$$ (ví dụ hữu hạn chiều chính là $$M_n(\mathbb{C})$$).
 2. **Giao hoán:** $$C_0(X)$$ — đại số các hàm liên tục triệt tiêu ở vô cực trên một không gian Hausdorff compact địa phương $$X$$, với chuẩn cực đại $$\|f\| = \sup_{x\in X}\vert f(x)\vert $$ và phép đối hợp là liên hợp phức $$f^*(x) = \overline{f(x)}$$. **Định lý Gelfand–Naimark** khẳng định *mọi* C*-đại số giao hoán đều có dạng này!
 
-**Cầu nối sang hình học.** Hình học không giao hoán bắt đầu khi ta coi một C*-đại số không giao hoán như "đại số hàm trên một không gian lượng tử" (xem [bài tổng quan về NCG]({{ site.baseurl }}/contents/vi/chapter06/06_25_Noncommutative_Geometry_Map/)).
+**Chuyển sang hình học.** Hình học không giao hoán bắt đầu khi ta coi một C*-đại số không giao hoán như "đại số hàm trên một không gian lượng tử" (xem [bài tổng quan về NCG]({{ site.baseurl }}/contents/vi/chapter06/06_25_Noncommutative_Geometry_Map/)).
 
 ---
 
@@ -118,7 +118,7 @@ Phép dựng GNS nghe rất trừu tượng, nhưng trên đại số ma trận 
 
 ## 5. Lý thuyết trường lượng tử đại số (ý chính)
 
-**Lưới Haag–Kastler** (Algebraic QFT) gán cho mỗi vùng mở bị chặn $$\mathcal{O}$$ trong không–thời gian Minkowski một đại số von Neumann $$\mathcal{A}(\mathcal{O})$$ gồm các đại lượng có thể đo đạc bên trong vùng $$\mathcal{O}$$, thỏa ba tiên đề vật lý cốt lõi:
+**Lưới Haag–Kastler** (Algebraic QFT) gán cho mỗi vùng mở bị chặn $$\mathcal{O}$$ trong không–thời gian Minkowski một đại số von Neumann $$\mathcal{A}(\mathcal{O})$$ gồm các đại lượng có thể đo đạc bên trong vùng $$\mathcal{O}$$, thỏa ba tiên đề vật lý chính:
 1. *Đẳng điệu:* vùng lớn hơn chứa đại số lớn hơn ($$\mathcal{O}_1 \subset \mathcal{O}_2 \Rightarrow \mathcal{A}(\mathcal{O}_1) \subset \mathcal{A}(\mathcal{O}_2)$$).
 2. *Tính địa phương (nhân quả Einstein):* hai đại lượng đo ở hai vùng cách nhau kiểu không gian (ánh sáng không kịp truyền tới nhau) thì phải **giao hoán** ($$[\mathcal{A}(\mathcal{O}_1), \mathcal{A}(\mathcal{O}_2)] = 0$$).
 3. *Tính hiệp biến Poincaré:* đối xứng không–thời gian tác động nhất quán lên lưới đại số.
@@ -133,7 +133,7 @@ Hạt, tán xạ và trường được dựng lại từ chính cấu trúc c�
 |------------|------|-----|
 | "Mọi lý thuyết lượng tử chỉ là ma trận." | Thiếu | Hệ vô hạn cần đến đại số và biểu diễn. |
 | "von Neumann đã giải xong lý thuyết trường lượng tử." | Nói quá | Lý thuyết cấu trúc rất sâu, nhưng việc dựng các lý thuyết cụ thể vẫn còn mở. |
-| "Có C*-đại số là xong hình học không giao hoán." | Sai | C*-đại số chỉ là một trụ cột; bộ ba phổ còn đi xa hơn. |
+| "Có C*-đại số là xong hình học không giao hoán." | Sai | C*-đại số chỉ là một phần chính; bộ ba phổ còn đi xa hơn. |
 
 ---
 

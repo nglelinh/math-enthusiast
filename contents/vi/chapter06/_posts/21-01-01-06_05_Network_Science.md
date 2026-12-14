@@ -46,7 +46,7 @@ Sau bài này, bạn có thể:
 
 Đồ thị đơn vô hướng $$G=(V,E)$$; bậc $$k_i$$ là số cạnh nối với đỉnh $$i$$; ma trận kề $$A$$ có $$A_{ij}=1$$ nếu $$\{i,j\}\in E$$, và đối xứng khi đồ thị vô hướng. Đường đi, thành phần liên thông, khoảng cách $$d(i,j)$$, đường kính và hệ số cụm mô tả hình học rời rạc trên $$(V,E)$$.
 
-Một chi tiết thú vị của ma trận kề là lũy thừa của nó có ý nghĩa tổ hợp ngay lập tức: phần tử $$(A^2)_{ij}$$ đếm đúng số đường đi độ dài 2 từ đỉnh $$i$$ đến đỉnh $$j$$, còn $$(A^3)_{ii}$$ đếm số tam giác đi qua đỉnh $$i$$. Nhờ cầu nối này, những câu hỏi hình học về đường đi và cụm trên đồ thị biến thành phép tính đại số tuyến tính.
+Một chi tiết thú vị của ma trận kề là lũy thừa của nó có ý nghĩa tổ hợp ngay lập tức: phần tử $$(A^2)_{ij}$$ đếm đúng số đường đi độ dài 2 từ đỉnh $$i$$ đến đỉnh $$j$$, còn $$(A^3)_{ii}$$ đếm số tam giác đi qua đỉnh $$i$$. Nhờ liên kết này, những câu hỏi hình học về đường đi và cụm trên đồ thị biến thành phép tính đại số tuyến tính.
 
 Đồ thị có hướng, có trọng số, có cạnh theo thời gian, hay siêu đồ thị làm mô hình phong phú hơn. Việc quyết định “cạnh nghĩa là gì” đã là một lựa chọn khoa học: “mạng xã hội” có thể là bạn bè, cuộc gọi, đồng tác giả hoặc cùng địa điểm, và mỗi lựa chọn cho ra một đồ thị khác nhau.
 
@@ -78,7 +78,7 @@ Nhiều mạng thực vừa có **đường đi rất ngắn** (giống đồ th
 
 **Bước ngẫu nhiên và xếp hạng:** phân phối dừng của bước ngẫu nhiên là nền tảng của việc xếp hạng (PageRank là bước ngẫu nhiên có damping); độ trung tâm vector riêng dùng vector riêng chính của $$A$$. Nói chung, bậc cao không kéo theo betweenness cao, và cũng không kéo theo PageRank cao — một đỉnh chỉ có bậc 2 nhưng là cây cầu duy nhất nối hai thành phố lớn sẽ có betweenness cực lớn dù bậc rất nhỏ.
 
-### PageRank dưới góc nhìn đại số tuyến tính
+### PageRank dưới cách nhìn đại số tuyến tính
 
 Ý tưởng thô: một trang quan trọng nếu có những trang quan trọng trỏ tới nó. Với ma trận siêu liên kết ngẫu nhiên theo cột $$P$$ (hoặc quy ước theo hàng; miễn là nhất quán khi cài đặt), ta tìm phân phối xác suất $$\pi$$ thỏa:
 
@@ -127,7 +127,7 @@ Hãy tự nhân ma trận $$L$$ với bốn vector nguyên sau để kiểm tra 
    Lv_2 = \begin{pmatrix}2(1)-1(1)-1(0)+0\\-1(1)+2(1)-1(0)+0\\-1(1)-1(1)+3(0)-1(-2)\\0+0-1(0)+1(-2)\end{pmatrix}
    = \begin{pmatrix}1\\1\\0\\-2\end{pmatrix} = 1 \cdot v_2.
    $$
-   **Hãy nhìn dấu của các tọa độ trong $$v_2 = (+1, +1, 0, -2)^\top$$:** hai đỉnh thuộc tam giác $$\{1, 2\}$$ mang dấu **dương**, đỉnh đuôi $$4$$ mang dấu **âm**, còn đúng đỉnh cầu nối $$3$$ đứng ngay tại $$0$$! Phân cụm phổ cắt đồ thị ngay tại nút thắt cổ chai $$\{3,4\}$$ mà không cần "nhìn" hình vẽ.
+   **Hãy nhìn dấu của các tọa độ trong $$v_2 = (+1, +1, 0, -2)^\top$$:** hai đỉnh thuộc tam giác $$\{1, 2\}$$ mang dấu **dương**, đỉnh đuôi $$4$$ mang dấu **âm**, còn đúng đỉnh liên kết $$3$$ đứng ngay tại $$0$$! Phân cụm phổ cắt đồ thị ngay tại nút thắt cổ chai $$\{3,4\}$$ mà không cần "nhìn" hình vẽ.
 3. **Hai trị riêng còn lại:** tương tự, bạn có thể nhân tay kiểm tra $$v_3 = (1, -1, 0, 0)^\top$$ cho $$Lv_3 = 3v_3$$ ($$\lambda_3 = 3$$), và $$v_4 = (1, 1, -3, 1)^\top$$ cho $$Lv_4 = 4v_4$$ ($$\lambda_4 = 4$$). Kiểm tra nhanh vết ma trận: $$\operatorname{tr}(L) = 2+2+3+1 = 8 = 0+1+3+4$$, khớp hoàn hảo!
 
 Trong bài toán khuếch tán $$\dot x = -Lx$$, mọi sai lệch dọc theo $$v_2$$ tắt dần theo $$e^{-\lambda_2 t} = e^{-t}$$ — nghĩa là $$\lambda_2$$ càng nhỏ thì thông tin đi qua nút thắt cổ chai càng chậm.
@@ -204,7 +204,7 @@ Phần này dùng cho buổi seminar; hãy đối chiếu với nguồn gốc v�
 
 **Một lĩnh vực liên ngành đang hoạt động.** Erdős–Rényi, small-world và scale-free là các mô hình cổ điển để đối chiếu; suy luận và động lực trên mạng vẫn đang được nghiên cứu.
 
-### Phát biểu cốt lõi
+### Phát biểu chính
 
 Đồ thị ngẫu nhiên ER $$G(n,p)$$ có ngưỡng xuất hiện thành phần khổng lồ ở $$p\sim 1/n$$. Gắn kết ưu tiên (Barabási–Albert) tạo ra đuôi lũy thừa của phân bố bậc dưới các cơ chế đã nêu; còn khẳng định về dữ liệu thực cần thống kê cẩn thận.
 
@@ -226,8 +226,8 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 
 **Thứ tự gợi ý**
 
-1. **Cốt lõi**: Barabási, Network Science: From Abstract to Physical (UiO): [https://www.youtube.com/watch?v=oqOyTdLsq3o](https://www.youtube.com/watch?v=oqOyTdLsq3o).  
-2. **Cốt lõi**: Barabási, DTU Ørsted Lecture: Architecture of Complexity: [https://www.youtube.com/watch?v=ZmJ9c-daNDY](https://www.youtube.com/watch?v=ZmJ9c-daNDY).  
+1. **Ý chính**: Barabási, Network Science: From Abstract to Physical (UiO): [https://www.youtube.com/watch?v=oqOyTdLsq3o](https://www.youtube.com/watch?v=oqOyTdLsq3o).  
+2. **Ý chính**: Barabási, DTU Ørsted Lecture: Architecture of Complexity: [https://www.youtube.com/watch?v=ZmJ9c-daNDY](https://www.youtube.com/watch?v=ZmJ9c-daNDY).  
 3. **Định hướng**: Systems Innovation, Centralized & Scale Free Networks: [https://www.youtube.com/watch?v=qmCrtuS9vtU](https://www.youtube.com/watch?v=qmCrtuS9vtU).  
 
 **Lưu ý về hiện trạng:** đây là lĩnh vực liên ngành đang hoạt động. Các mô hình Erdős–Rényi, small-world và scale-free là mốc so sánh cổ điển; suy luận và động lực trên mạng vẫn là chủ đề nghiên cứu.
@@ -250,8 +250,8 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 
 ### Video (lộ trình gợi ý)
 
-- Barabási, Network Science: From Abstract to Physical (UiO) (cốt lõi): https://www.youtube.com/watch?v=oqOyTdLsq3o
-- Barabási, DTU Ørsted Lecture: Architecture of Complexity (cốt lõi): https://www.youtube.com/watch?v=ZmJ9c-daNDY
+- Barabási, Network Science: From Abstract to Physical (UiO) (chính): https://www.youtube.com/watch?v=oqOyTdLsq3o
+- Barabási, DTU Ørsted Lecture: Architecture of Complexity (chính): https://www.youtube.com/watch?v=ZmJ9c-daNDY
 - Systems Innovation, Centralized & Scale Free Networks (định hướng): https://www.youtube.com/watch?v=qmCrtuS9vtU
 
 ### Bài báo và web

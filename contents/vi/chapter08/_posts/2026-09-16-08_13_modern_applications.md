@@ -23,9 +23,9 @@ Phần tổng quan của chương, cùng ít nhất một trong các bài [Talag
 
 ---
 
-## Kiến thức cần nhớ: Cầu nối từ toán học trọn đời đến học máy và tính toán hiện đại là gì?
+## Kiến thức cần nhớ: Chuyển từ toán học trọn đời đến học máy và tính toán hiện đại là gì?
 
-Vì sao những định lý tưởng chừng xa xôi trên bảng đen lại tái xuất hiện trong phòng thí nghiệm AI và khoa học dữ liệu hiện đại? Có ba trụ cột kết nối trực tiếp:
+Vì sao những định lý tưởng chừng xa xôi trên bảng đen lại tái xuất hiện trong phòng thí nghiệm AI và khoa học dữ liệu hiện đại? Có ba phần chính kết nối trực tiếp:
 
 ### 1. Từ tập trung độ đo đến chứng nhận tổng quát hóa (PAC–Bayes) — nghiên cứu gì?
 Khi huấn luyện một mô hình học máy trên $$n$$ mẫu dữ liệu, ta chỉ đo được sai số trên tập huấn luyện $$\hat R_S(\hat h)$$, nhưng điều ta thật sự cần là sai số ngoài đời thực $$R(\hat h)$$. Khoảng chênh $$R(\hat h) - \hat R_S(\hat h)$$ chính là độ lệch của một đại lượng ngẫu nhiên phụ thuộc vào $$n$$ mẫu độc lập—địa hạt trực tiếp của các bất đẳng thức tập trung độ đo (Hoeffding, McDiarmid, Talagrand), giúp cấp "giấy chứng nhận xác suất" cho sai số ngoài mẫu.
@@ -71,7 +71,7 @@ Các bài về giải Abel nói về những công cụ được xây dựng qua
 
 ## Phát triển khái niệm
 
-Một hàm Lipschitz $$f$$ của nhiều biến độc lập tập trung cực chặt quanh kỳ vọng: xác suất lệch cỡ $$t$$ giảm nhanh theo $$e^{-t^2/c}$$. Lý thuyết học máy chuyển hóa trực giác này thành các cận **PAC–Bayes** và cận dựa trên lý thuyết thông tin cho độ chênh tổng quát hóa $$R(\hat h)-\hat R_S(\hat h)$$. Với PDE liên tục, câu hỏi cốt lõi là liệu một biên tự do hay một dòng chảy Navier–Stokes có thể sinh ra kỳ dị hay không; một neural operator không đặt câu hỏi ấy vẫn có thể nội suy mượt mà trên tập dữ liệu huấn luyện—nhưng chỉ trong chế độ đã được làm trơn. Còn toán rời rạc chỉ ra những cấu trúc đồ thị (như mã hóa vị trí phổ, khoảng cách ngắn kiểu expander) mà một mạng nơ-ron đồ thị cần có để truyền thông tin hiệu quả.
+Một hàm Lipschitz $$f$$ của nhiều biến độc lập tập trung cực chặt quanh kỳ vọng: xác suất lệch cỡ $$t$$ giảm nhanh theo $$e^{-t^2/c}$$. Lý thuyết học máy chuyển hóa trực giác này thành các cận **PAC–Bayes** và cận dựa trên lý thuyết thông tin cho độ chênh tổng quát hóa $$R(\hat h)-\hat R_S(\hat h)$$. Với PDE liên tục, câu hỏi chính là liệu một biên tự do hay một dòng chảy Navier–Stokes có thể sinh ra kỳ dị hay không; một neural operator không đặt câu hỏi ấy vẫn có thể nội suy mượt mà trên tập dữ liệu huấn luyện—nhưng chỉ trong chế độ đã được làm trơn. Còn toán rời rạc chỉ ra những cấu trúc đồ thị (như mã hóa vị trí phổ, khoảng cách ngắn kiểu expander) mà một mạng nơ-ron đồ thị cần có để truyền thông tin hiệu quả.
 
 ## Ba ví dụ
 

@@ -35,7 +35,7 @@ After this lecture you should be able to:
 
 ## Key ideas: Mathematical Logic, Formal Proofs, and Computability
 
-Many university graduates hear about Gödel’s theorems in philosophy essays yet feel hazy on the mechanics because three pillars of **Mathematical Logic** are rarely laid out side by side:
+Many university graduates hear about Gödel’s theorems in philosophy essays yet feel hazy on the mechanics because three main parts of **Mathematical Logic** are rarely laid out side by side:
 
 ### 1. Syntax ($$\vdash$$) vs. Semantics ($$\models$$)
 Mathematical logic draws a razor-sharp wall between two worlds:

@@ -18,7 +18,7 @@ Bài này vẽ bản đồ những lãnh địa chính của vật lý toán h�
 
 ## Kiến thức cần nhớ: Vật lý toán học là gì và nghiên cứu những gì?
 
-Nhiều người hay nhầm **Vật lý Toán học** với "vật lý lý thuyết nhiều công thức" hay "toán ứng dụng giải PDE". Thực chất, Vật lý Toán học là **toán học thuần túy lấy nguồn cảm hứng và đối tượng trực tiếp từ vật lý**, tuân theo tiêu chuẩn chứng minh chặt chẽ của toán học. Bốn trụ cột lớn của ngành gồm:
+Nhiều người hay nhầm **Vật lý Toán học** với "vật lý lý thuyết nhiều công thức" hay "toán ứng dụng giải PDE". Thực chất, Vật lý Toán học là **toán học thuần túy lấy nguồn cảm hứng và đối tượng trực tiếp từ vật lý**, tuân theo tiêu chuẩn chứng minh chặt chẽ của toán học. Bốn phần chính lớn của ngành gồm:
 
 1. **Giải tích & Phương trình đạo hàm riêng (PDE — Môi trường liên tục):** Nghiên cứu tính đặt chỉnh (tồn tại, duy nhất, tính trơn, kỳ dị) của các phương trình mô tả chất lỏng (Euler, Navier–Stokes), sóng, điện từ (Maxwell) và hấp dẫn (Einstein).
 2. **Giải tích hàm & Lý thuyết toán tử (Cơ học lượng tử):** Đưa đại lượng quan sát và năng lượng của hệ lượng tử vô hạn chiều vào khung không gian Hilbert, toán tử tự liên hợp và định lý phổ, xử lý cẩn thận miền xác định và sự ổn định của vật chất.
@@ -146,7 +146,7 @@ Vật lý ngoài cân bằng (sinh entropy, định lý thăng giáng, giới h�
 
 ### Giải thích: giải tay phương trình nhiệt và hàm phân hoạch 2 trạng thái
 
-Để không bị lạc giữa hàng loạt tên gọi lớn (Navier–Stokes, không gian Hilbert, hàm phân hoạch), hãy tự tay thực hiện hai phép tính mini nhưng chạm đúng tim của hai trụ cột vật lý toán: **PDE làm mịn** và **cơ học thống kê**.
+Để không bị lạc giữa hàng loạt tên gọi lớn (Navier–Stokes, không gian Hilbert, hàm phân hoạch), hãy tự tay thực hiện hai phép tính mini nhưng chạm đúng tim của hai phần chính vật lý toán: **PDE làm mịn** và **cơ học thống kê**.
 
 1. **PDE — Tại sao phương trình nhiệt làm mịn tức thì (còn Navier–Stokes thì khó)?**
    Xét phương trình nhiệt 1 chiều $$\partial_t u = \partial_{xx} u$$ trên đoạn $$[0, \pi]$$ với biên giữ ở $$0$$ và dữ kiện đầu có một gợn sóng tần số cao:
@@ -223,7 +223,7 @@ Sách giáo khoa chéo hóa ma trận hữu hạn và bỏ qua miền xác đị
 | Dòng gradient trong môi trường liên tục | Vận chuyển tối ưu |
 | Mô hình thay thế học từ dữ liệu | Toán học của AI / lý thuyết học máy |
 | Mạng tương tác | Khoa học mạng / sinh học toán |
-| Đối ngẫu (điện từ, S/T, nguyên lý toàn ảnh, cầu nối Langlands) | [Đối ngẫu như một nguyên lý]({{ site.baseurl }}/contents/vi/chapter06/06_12_Duality_Principle/) |
+| Đối ngẫu (điện từ, S/T, nguyên lý toàn ảnh, liên kết Langlands) | [Đối ngẫu như một nguyên lý]({{ site.baseurl }}/contents/vi/chapter06/06_12_Duality_Principle/) |
 
 ### Bài thực hành thảo luận
 
@@ -254,7 +254,7 @@ Tóm tắt dùng cho thảo luận (đã đối chiếu với nguồn viết; **
 
 **Lĩnh vực giao thoa rộng.** Nhiều phương trình đạo hàm riêng của vật lý chưa có lý thuyết toàn cục đầy đủ; tính chính quy của Navier–Stokes là một Bài toán Thiên niên kỷ của Viện Clay (vẫn **mở** tính đến 2026). Lý thuyết trường lượng tử mới được tiên đề hóa một phần.
 
-### Phát biểu cốt lõi
+### Phát biểu chính
 
 Navier–Stokes (Clay): sự tồn tại toàn cục và tính trơn của nghiệm trơn, năng lượng hữu hạn cho phương trình Navier–Stokes không nén được 3 chiều trên $$\mathbb{R}^3$$ vẫn là bài toán mở. Định lý phổ và lý thuyết toán tử là nền tảng chặt chẽ của cơ học lượng tử trong các trường hợp chuẩn.
 
@@ -272,11 +272,11 @@ Navier–Stokes (Clay): sự tồn tại toàn cục và tính trơn của nghi�
 
 ## Nguồn video
 
-Dùng video để **định hướng và hiểu không khí nghiên cứu**, không thay cho chứng minh hay bài báo gốc khi cần khẳng định điều then chốt. Chi tiết xếp hạng: `research/video-research/mathematical-physics/`.
+Dùng video để **định hướng và hiểu không khí nghiên cứu**, không thay cho chứng minh hay bài báo gốc khi cần khẳng định điều quan trọng. Chi tiết xếp hạng: `research/video-research/mathematical-physics/`.
 
 **Thứ tự gợi ý**
 
-1. **Cốt lõi:** Clay, Luis Caffarelli, sự tồn tại và tính trơn của Navier–Stokes: [https://www.youtube.com/watch?v=ta6Q70y6YVU](https://www.youtube.com/watch?v=ta6Q70y6YVU).  
+1. **Ý chính:** Clay, Luis Caffarelli, sự tồn tại và tính trơn của Navier–Stokes: [https://www.youtube.com/watch?v=ta6Q70y6YVU](https://www.youtube.com/watch?v=ta6Q70y6YVU).  
 2. **Hướng nghiên cứu:** Clay, Vladimir Šverak, báo cáo về bài toán Navier–Stokes: [https://www.youtube.com/watch?v=BaDxv5Z4LkU](https://www.youtube.com/watch?v=BaDxv5Z4LkU).  
 3. **Bổ sung:** Clay, Peter Constantin về Navier–Stokes: [https://www.youtube.com/watch?v=vw77s3yRlu0](https://www.youtube.com/watch?v=vw77s3yRlu0).  
 4. **Tổng hợp:** danh sách phát loạt bài Thiên niên kỷ: [https://www.youtube.com/playlist?list=PL0NRmB0fnLJQMoxt798STT8ztdHHHa1TV](https://www.youtube.com/playlist?list=PL0NRmB0fnLJQMoxt798STT8ztdHHHa1TV).  
@@ -307,7 +307,7 @@ Danh mục URL đầy đủ: `research/video-research/mathematical-physics/refer
 
 ### Video (lộ trình gợi ý)
 
-- Clay, Luis Caffarelli, sự tồn tại và tính trơn của Navier–Stokes (cốt lõi): https://www.youtube.com/watch?v=ta6Q70y6YVU
+- Clay, Luis Caffarelli, sự tồn tại và tính trơn của Navier–Stokes (chính): https://www.youtube.com/watch?v=ta6Q70y6YVU
 - Clay, Vladimir Šverak, báo cáo về bài toán Navier–Stokes (hướng nghiên cứu): https://www.youtube.com/watch?v=BaDxv5Z4LkU
 - Clay, Peter Constantin về Navier–Stokes (bổ sung): https://www.youtube.com/watch?v=vw77s3yRlu0
 - Danh sách phát loạt bài Thiên niên kỷ (tổng hợp): https://www.youtube.com/playlist?list=PL0NRmB0fnLJQMoxt798STT8ztdHHHa1TV

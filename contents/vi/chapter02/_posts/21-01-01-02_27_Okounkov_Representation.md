@@ -10,7 +10,7 @@ categories:
 
 Hãy thử một trò chơi tưởng chừng thuần túy giải trí: bạn lấy một bộ bài gồm $$n = 1{,}000{,}000$$ lá đánh số từ $$1$$ đến $$n$$, xáo trộn hoàn toàn ngẫu nhiên rồi tìm độ dài của **dãy con tăng dài nhất**. Ai có thể ngờ rằng dao động thống kê của con số ấy lại tuân theo **chính xác** cùng một định luật xác suất (luật Tracy–Widom) với trị riêng lớn nhất của một ma trận ngẫu nhiên khổng lồ? Và càng khó tin hơn nữa: cùng những bảng ô vuông (biểu đồ Young) điều khiển bộ bài xáo trộn ấy lại đang âm thầm điều khiển cả việc **đếm đường cong trong hình học đại số** lẫn việc **đếm instanton trong lý thuyết trường lượng tử bốn chiều**!
 
-Người đã nhìn thấu và dựng nên những cây cầu nối liền ba lục địa tưởng chừng cách biệt ấy là **Andrei Okounkov**. Tại ICM Madrid năm 2006 — cùng đợt với **Terence Tao**, **Wendelin Werner** và **Grigori Perelman** — ông nhận **Huy chương Fields** với lời trao giải chỉ một câu đầy cô đọng:
+Người đã nhìn thấu và dựng nên những mối liên hệ giữa liền ba lục địa tưởng chừng cách biệt ấy là **Andrei Okounkov**. Tại ICM Madrid năm 2006 — cùng đợt với **Terence Tao**, **Wendelin Werner** và **Grigori Perelman** — ông nhận **Huy chương Fields** với lời trao giải chỉ một câu đầy cô đọng:
 
 > For his contributions bridging probability, representation theory and algebraic geometry.
 
@@ -53,7 +53,7 @@ $$
 
 Khi $$n \to \infty$$, **Vershik–Kerov** và **Logan–Shepp** (cuối thập niên 1970) chứng minh rằng nếu co nhỏ biểu đồ Young ngẫu nhiên đi $$\sqrt{n}$$ lần, đường viền của nó tập trung chặt quanh một **hình dạng giới hạn** trơn tất định!
 
-### 3. Không gian Fock — cầu nối từ biểu đồ Young sang hình học đếm
+### 3. Không gian Fock — chuyển từ biểu đồ Young sang hình học đếm
 Nếu coi mỗi biểu đồ Young $$\lambda$$ (ở mọi kích thước $$n \ge 0$$) là một vector cơ sở trực chuẩn $$\vert\lambda\rangle$$ của một không gian Hilbert vô hạn chiều, ta thu được **không gian Fock** (không gian trạng thái của các hạt fermion 1 chiều). Phép thêm/bớt một ô vuông trên biểu đồ trở thành các toán tử sinh/hủy quen thuộc của vật lý lượng tử — và kỳ diệu thay, các hàm sinh của **hình học đếm (Gromov–Witten)** lại có thể viết gọn thành giá trị kỳ vọng $$\langle 0 \vert \cdots \vert 0 \rangle$$ của đúng các toán tử ấy!
 
 ---
@@ -100,7 +100,7 @@ Làm sao cùng một bộ công cụ "biểu đồ Young + độ đo ngẫu nhi�
 #### Bước 1: Lý thuyết Gromov–Witten của đường cong qua không gian Fock (Okounkov–Pandharipande)
 **Lý thuyết Gromov–Witten** đếm (theo nghĩa ảo) số ánh xạ chỉnh hình từ đường cong giống $$g$$ vào đa tạp đích $$X$$. Khi đa tạp đích là **$$\mathbb{P}^1$$**, **Okounkov và Pandharipande** (*Ann. of Math.* 163, 2006; [arXiv:math/0207233](https://arxiv.org/abs/math/0207233)) đồng nhất phần dừng với **số Hurwitz** (đếm phủ phân nhánh — vốn là phép nhân trong tâm đại số nhóm $$S_n$$) có chèn các toán tử **chu trình hoàn chỉnh** (*completed cycles*). Khi chuyển sang cơ sở biểu đồ Young trong không gian Fock, toàn bộ hàm sinh Gromov–Witten đẳng biến của $$\mathbb{P}^1$$ hóa thành một hàm tau của **hệ phương trình khả tích 2-Toda**!
 
-#### Bước 2: Giả thuyết cầu nối Gromov–Witten $$\leftrightarrow$$ Donaldson–Thomas (MNOP)
+#### Bước 2: Giả thuyết liên kết Gromov–Witten $$\leftrightarrow$$ Donaldson–Thomas (MNOP)
 Cùng **Maulik, Nekrasov và Pandharipande**, Okounkov đề xuất bộ giả thuyết nối lý thuyết **Gromov–Witten** (đếm đường cong trong đa tạp 3 chiều) với lý thuyết **Donaldson–Thomas** (đếm bó lý tưởng — mà trên không gian xuyến chính là đếm **phân hoạch phẳng 3D**!).
 
 #### Bước 3: Hàm phân hoạch instanton Nekrasov biến thành độ đo trên phân hoạch (Nekrasov–Okounkov)
@@ -109,7 +109,7 @@ Năm 2002, **Nikita Nekrasov** định nghĩa chặt chẽ hàm phân hoạch in
 #### Bước 4: Quá trình Schur — khung xác suất định thức chung
 Để thống nhất tất cả các mô hình tăng trưởng, phân hoạch phẳng và dimer, **Okounkov** giới thiệu **độ đo Schur** (trọng số $$s_\lambda(x)s_\lambda(y)$$), rồi cùng **Reshetikhin** (và nhóm **Borodin–Okounkov–Olshanski**) xây dựng **quá trình Schur** — các độ đo trên dãy phân hoạch có hàm tương quan dạng định thức tính được tường minh.
 
-Tóm tắt tam giác cầu nối của Okounkov:
+Tóm tắt tam giác liên kết của Okounkov:
 
 $$
 \text{Xác suất (Plancherel / Schur)}
@@ -125,11 +125,11 @@ $$
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/okounkov-fock-gw-instanton_vi.mp4"></video>
 </div>
 
-Video dài khoảng 49 giây (có thuyết minh tiếng Việt): không gian Fock bắc cầu biểu đồ Young sang lý thuyết Gromov–Witten, cầu nối GW–DT (MNOP) và instanton Nekrasov–Okounkov.
+Video dài khoảng 49 giây (có thuyết minh tiếng Việt): không gian Fock bắc cầu biểu đồ Young sang lý thuyết Gromov–Witten, liên kết GW–DT (MNOP) và instanton Nekrasov–Okounkov.
 
 ## 4. Những điều Okounkov không làm và vì sao là Huy chương Fields
 
-- Ông **không** phân loại mọi biểu diễn bất khả quy của mọi nhóm (công trình thế kỷ trải rộng trên nhóm hữu hạn, nhóm Lie, nhóm $$p$$-adic); sở trường của ông là nhóm đối xứng và lý thuyết biểu diễn tổ hợp làm cầu nối.
+- Ông **không** phân loại mọi biểu diễn bất khả quy của mọi nhóm (công trình thế kỷ trải rộng trên nhóm hữu hạn, nhóm Lie, nhóm $$p$$-adic); sở trường của ông là nhóm đối xứng và lý thuyết biểu diễn tổ hợp làm liên kết.
 - Ông **không** thay thế hình học đại số bằng tổ hợp, và **không** phát minh lý thuyết gauge hay Seiberg–Witten (Nekrasov định nghĩa hàm phân hoạch; Nekrasov–Okounkov dựng từ điển nối với phân hoạch ngẫu nhiên).
 
 **Vì sao là Huy chương Fields 2006:** Như Giovanni Felder tổng kết trong bài giới thiệu tại ICM (*"The work of Andrei Okounkov"*, [arXiv:math/0609847](https://arxiv.org/abs/math/0609847)), huy chương tôn vinh một **bộ từ điển phi thường** cho phép ba ngành lớn — xác suất, lý thuyết biểu diễn và hình học đại số — mượn công cụ của nhau để giải những bài toán tưởng chừng bất khả xâm phạm.
@@ -178,7 +178,7 @@ Video dài khoảng 49 giây (có thuyết minh tiếng Việt): không gian Foc
 
 ## Hướng đi tiếp
 
-- Đọc bài giới thiệu ngắn của Felder, rồi phần mở đầu một bài của Okounkov–Pandharipande, rồi bài tổng quan về instanton. Đừng bắt đầu từ lý thuyết Seiberg–Witten theo góc nhìn vật lý.
+- Đọc bài giới thiệu ngắn của Felder, rồi phần mở đầu một bài của Okounkov–Pandharipande, rồi bài tổng quan về instanton. Đừng bắt đầu từ lý thuyết Seiberg–Witten theo cách nhìn vật lý.
 - So sánh độ đo Plancherel với độ đo đều trên các phân hoạch: cùng tập biểu đồ, nhưng hình dạng điển hình khác nhau.
 - Bài tập thêm: vẽ một trang "sơ đồ cây cầu" với ba nút (xác suất, lý thuyết biểu diễn, hình học đếm) và hai cạnh mà bạn thực sự nêu tên được (độ đo Plancherel; toán tử Gromov–Witten / Hurwitz).
 

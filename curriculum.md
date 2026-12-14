@@ -42,7 +42,7 @@
 - Studios linked to Ch.1–2 theory (Kakeya, map colors, packing, primes, …)
 
 ## Chapter 04 — Beautiful Mathematics
-- Overview; **Six Math Essentials (after Terence Tao)** hub (EN+VI, 2026-09-16) — Big Think OOMx2BHHWtE; six pillars with cross-links
+- Overview; **Six Math Essentials (after Terence Tao)** hub (EN+VI, 2026-09-16) — Big Think OOMx2BHHWtE; six main parts with cross-links
 - Infinity *(enriched: infinite monkeys, almost-sure vs waiting time, doubling-bet caution)*; fractals; symmetry; chaos *(2-body vs 3-body)*; strange geometry; paradoxes; higher dimensions; minimal surfaces; tilings; impossible shapes; emergence
 - Pack: `research/video-research/tao-six-essentials/`
 

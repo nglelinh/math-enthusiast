@@ -44,7 +44,7 @@ Sau bài này bạn có thể:
 - Giải thích **đối ngẫu S** của $$\mathcal N=4$$ SYM: đổi mạnh thành yếu và $$G\leftrightarrow G^\vee$$.
 - Phác họa bức tranh compact hóa của **Kapustin–Witten** (lý thuyết 4 chiều trên $$C\times\Sigma$$ → mô hình sigma 2 chiều / phạm trù brane).
 - Nối **hệ Hitchin** của $$G$$ và $$G^\vee$$ với đối xứng gương.
-- Nói đúng trạng thái: vật lý là **cầu nối và nguồn gợi ý**, không tự động cho chứng minh.
+- Nói đúng trạng thái: vật lý là **liên kết và nguồn gợi ý**, không tự động cho chứng minh.
 
 **Kiến thức cần có.** Bài nguyên lý đối ngẫu; tổng quan Langlands ở Chương 2. Nhóm khử được (reductive) và stack moduli chỉ cần biết tên.
 
@@ -88,11 +88,11 @@ Với $$\mathcal N=4$$ SYM bốn chiều, đối ngẫu S đặc biệt rõ: h�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/modular-sl2z-s-duality_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 29 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: lưới sinh bởi $$1$$ và $$\tau$$; hai phép $$T:\tau\mapsto\tau+1$$ và $$S:\tau\mapsto-1/\tau$$ sinh ra $$SL(2,\mathbb Z)$$ với $$S^2=(ST)^3=-I$$; thuật toán đưa $$\tau$$ về miền cơ bản $$\lvert\mathrm{Re}\,\tau\rvert\le\tfrac12$$, $$\lvert\tau\rvert\ge 1$$; các bản sao lát kín nửa mặt phẳng; đối ngẫu S đổi $$g\leftrightarrow 4\pi/g$$ và điện ↔ từ; cầu nối Kapustin–Witten. Câu đố: đưa $$\tau=0{,}3+0{,}2i$$ về miền cơ bản.
+Video dài khoảng 3 phút 29 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: lưới sinh bởi $$1$$ và $$\tau$$; hai phép $$T:\tau\mapsto\tau+1$$ và $$S:\tau\mapsto-1/\tau$$ sinh ra $$SL(2,\mathbb Z)$$ với $$S^2=(ST)^3=-I$$; thuật toán đưa $$\tau$$ về miền cơ bản $$\lvert\mathrm{Re}\,\tau\rvert\le\tfrac12$$, $$\lvert\tau\rvert\ge 1$$; các bản sao lát kín nửa mặt phẳng; đối ngẫu S đổi $$g\leftrightarrow 4\pi/g$$ và điện ↔ từ; liên kết Kapustin–Witten. Câu đố: đưa $$\tau=0{,}3+0{,}2i$$ về miền cơ bản.
 
 ---
 
-## 4. Cầu nối Kapustin–Witten
+## 4. Liên kết Kapustin–Witten
 
 **Kapustin–Witten** (arXiv:hep-th/0604151) lập luận, nói gần đúng:
 
@@ -155,7 +155,7 @@ Mirror symmetry của hệ Hitchin
 Geometric Langlands correspondence
 ```
 
-Sơ đồ này là nội dung cốt lõi trong cách nhìn của Kapustin–Witten.
+Sơ đồ này là nội dung chính trong cách nhìn của Kapustin–Witten.
 
 ---
 
@@ -166,7 +166,7 @@ Sơ đồ này là nội dung cốt lõi trong cách nhìn của Kapustin–Witt
 | Nhóm đối ngẫu tổ chức cả chương trình số học lẫn hình học | Nguyên lý thiết kế đã ổn định |
 | Bổ đề cơ bản (Ngô và các tác giả khác) | **Định lý** (công cụ nội soi trong Langlands số học) |
 | Langlands hình học (các cách phát biểu) | Tiến bộ lớn: năm 2024, nhóm Gaitsgory–Raskin và cộng sự công bố chứng minh phỏng đoán không phân nhánh (dạng de Rham); các dạng khác vẫn đang nghiên cứu |
-| Từ điển Kapustin–Witten | Ảnh hưởng lớn; cầu nối vật lý ↔ toán |
+| Từ điển Kapustin–Witten | Ảnh hưởng lớn; liên kết vật lý ↔ toán |
 | Tính hàm tử (functoriality) đầy đủ của Langlands số học | Phần lớn còn **mở** |
 
 ---
@@ -206,7 +206,7 @@ Phương trình Maxwell cổ điển (không có điện tích) có một đối
 
 ### C2. Đường Wilson (điện) và khuyết tật từ
 
-**Vòng hay đường Wilson** mô tả việc đưa vào đường thế giới của một điện tích. **Toán tử đường từ** đối ngẫu (toán tử 't Hooft) là đại lượng quan sát tương ứng ở phía đối ngẫu. Trong từ điển vật lý, Langlands hình học sắp xếp các phạm trù từ dữ liệu đối ngẫu sau khi compact hóa trên đường cong. Đây là **cầu nối, không phải chứng minh toán học**.
+**Vòng hay đường Wilson** mô tả việc đưa vào đường thế giới của một điện tích. **Toán tử đường từ** đối ngẫu (toán tử 't Hooft) là đại lượng quan sát tương ứng ở phía đối ngẫu. Trong từ điển vật lý, Langlands hình học sắp xếp các phạm trù từ dữ liệu đối ngẫu sau khi compact hóa trên đường cong. Đây là **liên kết, không phải chứng minh toán học**.
 
 ### C3. Gukov: vì sao có Langlands hình học, rồi đến vật lý
 
@@ -229,7 +229,7 @@ Gói: `research/video-research/geometric-langlands-sduality/`.
 1. **Nội dung chính / ghi chú ở trên:** Kapustin: [https://www.youtube.com/watch?v=oJRD3PshFjY](https://www.youtube.com/watch?v=oJRD3PshFjY) · phụ đề có trong gói  
 2. **Nội dung chính / ghi chú ở trên:** Gukov: [https://www.youtube.com/watch?v=bCpVL6flCxo](https://www.youtube.com/watch?v=bCpVL6flCxo) · phụ đề có trong gói  
 3. **Định hướng / ghi chú ở trên:** Frenkel: [https://www.youtube.com/watch?v=8Pkw25J-Bg0](https://www.youtube.com/watch?v=8Pkw25J-Bg0) · phụ đề có trong gói  
-4. **Cầu nối:** Witten: [https://www.youtube.com/watch?v=S02ghGCdNDo](https://www.youtube.com/watch?v=S02ghGCdNDo) · phụ đề nằm trong gói đối xứng gương  
+4. **Liên kết:** Witten: [https://www.youtube.com/watch?v=S02ghGCdNDo](https://www.youtube.com/watch?v=S02ghGCdNDo) · phụ đề nằm trong gói đối xứng gương  
 
 Danh sách URL đầy đủ: `research/video-research/geometric-langlands-sduality/references.md`.  
 Trạng thái phụ đề: `research/video-research/geometric-langlands-sduality/TRANSCRIPT_STATUS.md`.

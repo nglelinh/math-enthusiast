@@ -33,12 +33,12 @@ After this lecture you should be able to:
 
 ## Key ideas: Why Topology Loves "Monsters"
 
-In the nineteenth century, mathematicians called space-filling curves and nowhere-differentiable paths "monsters" and tried to banish them. By the twentieth century, they realized those monsters were actually lighthouses marking the exact boundaries of theorems across four pillars:
+In the nineteenth century, mathematicians called space-filling curves and nowhere-differentiable paths "monsters" and tried to banish them. By the twentieth century, they realized those monsters were actually lighthouses marking the exact boundaries of theorems across four main parts:
 
 1. **Topology of Surfaces (Quotient Spaces):** Topologists build surfaces by taking flat polygons and gluing their edges according to rules. Two surfaces can look identical in every tiny neighborhood (both are locally flat 2D planes) yet differ globally—some are **orientable** (consistent "clockwise" everywhere, like a sphere or torus), while others are **non-orientable** (a Möbius band or Klein bottle).
 2. **Dimension Theory & Continuity:** Before 1890, people assumed a continuous curve could only trace a 1D thin thread. Peano and Hilbert shattered that assumption, forcing mathematicians to prove **invariance of domain** (Brouwer): dimension *is* preserved by **homeomorphisms** (continuous bijections with continuous inverses), not by mere continuous surjections.
 3. **Geometric Topology & Embeddings:** Knowing *what* a space is intrinsically (say, a sphere $$S^2$$) does not tell you *how* it sits inside a larger ambient space $$\mathbb{R}^3$$. Knot theory and wild embeddings like Alexander’s horned sphere study the topology of the *complement*—the space left over around the object.
-4. **Measure Theory & Foundations:** Everyday volume works seamlessly on cubes, spheres, and smooth shapes. Vitali sets and the Banach–Tarski theorem prove that if you accept the **axiom of choice**, no volume function can measure *every* subset of $$\mathbb{R}^3$$ while staying invariant under rigid motions. That discovery gave birth to modern **Lebesgue measure theory**.
+4. **Measure Theory & Foundations:** Everyday volume works smoothly on cubes, spheres, and smooth shapes. Vitali sets and the Banach–Tarski theorem prove that if you accept the **axiom of choice**, no volume function can measure *every* subset of $$\mathbb{R}^3$$ while staying invariant under rigid motions. That discovery gave birth to modern **Lebesgue measure theory**.
 
 ---
 

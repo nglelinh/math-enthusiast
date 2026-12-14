@@ -36,7 +36,7 @@ After this studio you should be able to:
 
 ## Key ideas: What Is Analytic Number Theory and What Does It Study?
 
-Prime numbers belong to discrete arithmetic, so university graduates are often surprised that the deepest breakthroughs about primes use integrals, complex variables, and waves. That bridge is **Analytic Number Theory**, built on three main pillars:
+Prime numbers belong to discrete arithmetic, so university graduates are often surprised that the deepest breakthroughs about primes use integrals, complex variables, and waves. That bridge is **Analytic Number Theory**, built on three main main parts:
 
 ### 1. From Discrete Primes to Complex Functions via the Zeta Function
 

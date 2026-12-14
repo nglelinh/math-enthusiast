@@ -16,7 +16,7 @@ Where classical mechanics tracks a point moving through phase space, quantum mec
 
 ## Key ideas: What Do Functional Analysis, Hilbert Spaces, and Spectral Theory Study?
 
-With undergraduate linear algebra (inner products, eigenvalues, orthonormal bases) and calculus in hand, the mathematical backbone of quantum mechanics rests on three clear pillars:
+With undergraduate linear algebra (inner products, eigenvalues, orthonormal bases) and calculus in hand, the mathematical backbone of quantum mechanics rests on three clear main parts:
 
 ### 1. Functional Analysis and Hilbert Spaces
 When a "vector" is no longer a 3-component arrow but a **function** $$\psi(x)$$ (infinitely many components), **functional analysis** asks which parts of Euclidean geometry survive. A **Hilbert space** is the nicest possible infinite-dimensional cousin of $$\mathbb{C}^n$$: it has an **inner product** (so lengths, angles, Pythagoras, and orthonormal expansions like Fourier series still work) and **completeness** (every Cauchy sequence converges to a point *inside* the space, leaving no missing holes). Beyond quantum mechanics, Hilbert spaces underpin PDEs (Sobolev spaces), signal processing, and kernel methods in machine learning.

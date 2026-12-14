@@ -16,7 +16,7 @@ Nếu cơ học cổ điển theo dõi một điểm chuyển động trong khô
 
 ## Kiến thức cần nhớ: Giải tích hàm, Không gian Hilbert và Lý thuyết phổ nghiên cứu những gì?
 
-Với nền tảng đại số tuyến tính (vector trong $$\mathbb{R}^3$$, tích vô hướng, trị riêng – vector riêng) và giải tích, bạn có thể nhìn rõ ba trụ cột toán học của cơ học lượng tử:
+Với nền tảng đại số tuyến tính (vector trong $$\mathbb{R}^3$$, tích vô hướng, trị riêng – vector riêng) và giải tích, bạn có thể nhìn rõ ba phần chính toán học của cơ học lượng tử:
 
 ### 1. Giải tích hàm và Không gian Hilbert
 Khi đối tượng không còn là mũi tên 3 tọa độ mà là **một hàm số** $$\psi(x)$$ (vector vô hạn thành phần), **giải tích hàm** hỏi: *những tính chất nào của hình học Euclid còn sống sót?* **Không gian Hilbert** là phiên bản vô hạn chiều "ngoan ngoãn" nhất của $$\mathbb{C}^n$$: nó có **tích vô hướng** (nên vẫn có độ dài, góc vuông, định lý Pythagoras và chuỗi trực chuẩn như chuỗi Fourier) và có **tính đầy đủ** (mọi dãy Cauchy đều hội tụ về một phần tử nằm bên trong không gian, không bị "rơi ra lỗ thủng"). Ngoài cơ học lượng tử, không gian Hilbert là nền tảng của phương trình đạo hàm riêng (không gian Sobolev), xử lý tín hiệu và phương pháp hạt nhân (kernel methods) trong học máy.

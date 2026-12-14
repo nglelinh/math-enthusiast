@@ -32,7 +32,7 @@ After this lecture you should be able to place Sullivan across algebraic topolog
 
 ## Key ideas: What Are Algebraic Topology, Geometric Topology, and Complex Dynamics, and What Do They Study?
 
-The three phrases in Sullivan’s citation sound specialized, yet their core intuition rests on three pillars accessible to any university graduate:
+The three phrases in Sullivan’s citation sound specialized, yet their core intuition rests on three main parts accessible to any university graduate:
 
 ### 1. Algebraic Topology and Rational Homotopy
 How do you prove beyond doubt that a sphere and a donut (torus) can never be continuously deformed into each other without cutting? You attach an **"algebraic signature"** (fundamental group, homology, homotopy groups) that stays unchanged under stretching. **Rational homotopy theory**—where Sullivan invented *minimal models*—is a brilliant noise filter: by ignoring messy finite torsion details, it turns the entire homotopy shape of a space into clean polynomial algebra over $$\mathbb{Q}$$.

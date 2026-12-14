@@ -16,9 +16,9 @@ This lecture maps four faces of the same law—the **Fourier form**, the **Heise
 
 ---
 
-## Key ideas: What Three Pillars Unify Uncertainty Principles?
+## Key ideas: What Three Main parts Unify Uncertainty Principles?
 
-With undergraduate Fourier transforms and the Cauchy–Schwarz inequality, three pillars reveal the entire landscape of uncertainty theorems:
+With undergraduate Fourier transforms and the Cauchy–Schwarz inequality, three main parts reveal the entire landscape of uncertainty theorems:
 
 ### 1. Harmonic Analysis: Time–Frequency Trade-Offs
 Every signal $$f(x)$$ wears two dual faces: its spatial/time profile ($$|f(x)|^2$$) and its frequency/momentum spectrum ($$|\hat f(\xi)|^2$$). Measuring spread by variance yields the **Heisenberg–Pauli–Weyl** (and **Kennard** $$\sigma_x\sigma_p \ge \hbar/2$$) bound, saturated uniquely by **Gaussian** bell curves—governing radar resolution, audio spectrograms, and sparse signal recovery (Donoho–Stark / compressed sensing).

@@ -9,7 +9,7 @@ categories:
 lesson_type: optional
 ---
 
-Những ý tưởng nền tảng của Chương 3 — số học đồng dư trong RSA, đồ thị trong tìm kiếm, gradient trong tối ưu hóa, và biến đổi Fourier trong xử lý tín hiệu — đều đã có tuổi đời từ vài thập kỷ đến hàng thế kỷ. Vậy liệu chúng đã "đóng khung" thành lịch sử chưa? Hoàn toàn ngược lại! Chỉ trong giai đoạn **2022–2026**, chính trên bốn nền móng cổ điển ấy đã mọc lên bốn bước ngoặt công nghệ định hình lại hạ tầng Internet, AI khoa học và mô phỏng vật lý: mật mã dựa trên lưới trở thành chuẩn liên bang chính thức của Mỹ, Transformer kết hợp với đồ thị, mạng nơ-ron học trực tiếp toán tử giải PDE trong miền Fourier, và các mô hình tạo ảnh khuếch tán giải ngược phương trình vi phân ngẫu nhiên.
+Những ý tưởng nền tảng của Chương 3 — số học đồng dư trong RSA, đồ thị trong tìm kiếm, gradient trong tối ưu hóa, và biến đổi Fourier trong xử lý tín hiệu — đều đã có tuổi đời từ vài thập kỷ đến hàng thế kỷ. Vậy liệu chúng đã "đóng khung" thành lịch sử chưa? Hoàn toàn ngược lại! Chỉ trong giai đoạn **2022–2026**, chính trên bốn cơ sở cổ điển ấy đã mọc lên bốn bước ngoặt công nghệ định hình lại hạ tầng Internet, AI khoa học và mô phỏng vật lý: mật mã dựa trên lưới trở thành chuẩn liên bang chính thức của Mỹ, Transformer kết hợp với đồ thị, mạng nơ-ron học trực tiếp toán tử giải PDE trong miền Fourier, và các mô hình tạo ảnh khuếch tán giải ngược phương trình vi phân ngẫu nhiên.
 
 Bài cập nhật tùy chọn này không lặp lại các cơ chế nền tảng đã học ở các bài chính; nó nối thẳng từng bài toán cổ điển của Chương 3 với **các chuẩn công nghiệp và công trình cột mốc giai đoạn 2022–2026**.
 

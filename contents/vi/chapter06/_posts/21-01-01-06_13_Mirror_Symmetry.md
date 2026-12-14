@@ -78,7 +78,7 @@ Sâu hơn, hàm sinh các bất biến Gromov–Witten giống 0 ở một phía
 
 ## 4. SYZ: đối xứng gương như đối ngẫu T
 
-**Strominger, Yau và Zaslow (1996)** đề xuất một cơ chế hình học: cả $$X$$ và $$\check X$$ đều là phân thớ trên cùng một đáy, với thớ là các xuyến **Lagrange đặc biệt**, và các thớ của đa tạp gương là xuyến đối ngẫu (đối ngẫu T theo từng thớ: thay bán kính $$R$$ của vòng tròn bằng $$1/R$$). Các thớ kỳ dị mang theo dữ liệu đơn đạo (monodromy) và tập phân biệt, đóng vai trò then chốt.
+**Strominger, Yau và Zaslow (1996)** đề xuất một cơ chế hình học: cả $$X$$ và $$\check X$$ đều là phân thớ trên cùng một đáy, với thớ là các xuyến **Lagrange đặc biệt**, và các thớ của đa tạp gương là xuyến đối ngẫu (đối ngẫu T theo từng thớ: thay bán kính $$R$$ của vòng tròn bằng $$1/R$$). Các thớ kỳ dị mang theo dữ liệu đơn đạo (monodromy) và tập phân biệt, đóng vai trò quan trọng.
 
 | Điểm mạnh của SYZ | Khó khăn của SYZ |
 |--------------|-------------|
@@ -145,7 +145,7 @@ $$
 
 ---
 
-## 7. Cầu nối trong khóa học
+## 7. Liên kết trong khóa học
 
 | Bài liên quan | Liên hệ |
 |------------|----------|

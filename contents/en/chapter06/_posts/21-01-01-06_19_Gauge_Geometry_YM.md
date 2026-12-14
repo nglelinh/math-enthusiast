@@ -17,7 +17,7 @@ This is the **deep bridge essay** of the Physics–Math track: one geometric mec
 
 ## Key ideas: What Do Differential Geometry, Principal Bundles, and Gauge Theory Study?
 
-With multivariable calculus and matrices, you can picture all three pillars of **gauge geometry** through an everyday metaphor—currency exchange rates and parallel transport:
+With multivariable calculus and matrices, you can picture all three main parts of **gauge geometry** through an everyday metaphor—currency exchange rates and parallel transport:
 
 ### 1. Principal Bundles — "An Internal Reference Frame at Every Point"
 Imagine that every city $$x$$ on a world map (spacetime $$M$$) uses its own local currency or internal coordinate axes, governed by a symmetry Lie group $$G$$ (such as $$U(1)$$ phase rotations, $$SU(2)$$ isospin, or $$SU(3)$$ color). Gluing a smooth copy of $$G$$ over every point of $$M$$ forms a **principal $$G$$-bundle**. Globally, the bundle can twist (just as a Möbius strip twists compared to a cylinder), which is why a single global gauge choice may not exist.

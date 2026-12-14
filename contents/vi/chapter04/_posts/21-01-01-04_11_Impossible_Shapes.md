@@ -69,7 +69,7 @@ Hãy kiểm tra trực tiếp bằng đại số tuyến tính năm nhất:
 2. **Toàn cục vô nghiệm:** Cộng cả 3 hàng của ma trận $$D$$ lại, ta được hàng không $$(0, 0, 0)$$ (do đó $$\operatorname{rank}(D) = 2$$ và mọi vector $$\mathbf{y} = D\mathbf{h}$$ trong không gian ảnh $$\operatorname{Im}(D)$$ đều bắt buộc thỏa $$y_1 + y_2 + y_3 = 0$$). Thế nhưng vế phải $$\mathbf{b} = (1, 1, 1)^T$$ lại có tổng $$1 + 1 + 1 = \mathbf{3} \neq 0$$!
 3. **Liên hệ thẳng tới đối đồng điều $$H^1$$:** Không gian thương $$\mathbb{R}^3 / \operatorname{Im}(D) \cong \mathbb{R}$$ chính là **nhóm đối đồng điều thứ nhất $$H^1$$** của đồ thị tam giác, và con số $$3 \neq 0$$ là **lớp đối đồng điều** đo mức độ "bất khả" toàn cục của bản vẽ!
 
-Những "tam giác Penrose" thật trong các công viên điêu khắc hoạt động nhờ **phối cảnh cưỡng bức**: từ một góc nhìn duy nhất, hai đầu hở của khối chữ L khổng lồ trùng khít trên võng mạc nên trông như một vòng kín; bước sang một bên vài bước, các thanh dầm lập tức tách rời nhau.
+Những "tam giác Penrose" thật trong các công viên điêu khắc hoạt động nhờ **phối cảnh cưỡng bức**: từ một cách nhìn duy nhất, hai đầu hở của khối chữ L khổng lồ trùng khít trên võng mạc nên trông như một vòng kín; bước sang một bên vài bước, các thanh dầm lập tức tách rời nhau.
 
 ---
 

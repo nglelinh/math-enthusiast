@@ -20,11 +20,11 @@ Bài này trình bày hành trình từ bài toán Monge, bản nới lỏng c�
 
 Nếu bạn đã quen với xác suất và tối ưu hóa bậc đại học, có lẽ bạn từng dùng phân kỳ KL (Kullback–Leibler) hay sai số bình phương để so sánh hai phân phối xác suất. Nhưng các thước đo truyền thống chỉ so sánh chiều cao của hai đồ thị *tại cùng một tọa độ*, nên chúng hoàn toàn mù trước hình học không gian: hai ngọn đồi giống hệt nhau nằm cách nhau 1 cm hay 100 km đều cho cùng một giá trị KL bằng vô cùng nếu chúng không chồng lên nhau!
 
-**Lý thuyết Vận chuyển Tối ưu** (Optimal Transport) khắc phục điểm mù đó bằng cách hỏi: *"Tốn ít nhất bao nhiêu công sức để đẩy khối lượng của phân phối $$\mu$$ thành hình dạng của phân phối $$\nu$$?"* Ngành này đứng trên **bốn trụ cột**:
+**Lý thuyết Vận chuyển Tối ưu** (Optimal Transport) khắc phục điểm mù đó bằng cách hỏi: *"Tốn ít nhất bao nhiêu công sức để đẩy khối lượng của phân phối $$\mu$$ thành hình dạng của phân phối $$\nu$$?"* Ngành này đứng trên **bốn phần chính**:
 
 1. **Bài toán Monge và bản nới lỏng Kantorovich:** Từ ánh xạ đẩy từng điểm $$T(x)$$ (đôi khi không tồn tại vì không cho phép chia nhỏ khối lượng) đến kế hoạch ghép nối (*coupling*) $$\pi(x,y)$$ — biến một bài toán phi tuyến cực khó thành quy hoạch tuyến tính lồi.
 2. **Khoảng cách Wasserstein ($$W_p$$) và hình học không gian độ đo:** Biến tập hợp tất cả các phân phối xác suất thành một không gian hình học thực thụ, nơi ta có thể lấy trung bình hình học của hai phân phối (Wasserstein barycenter) và định nghĩa các đường trắc địa biến hình mượt mà.
-3. **Đối ngẫu Kantorovich–Rubinstein:** Thay vì tìm kế hoạch vận chuyển (góc nhìn nhà vận tải), ta tìm bảng giá mua–bán tại từng địa điểm sao cho chênh lệch giá không vượt quá chi phí chở hàng (góc nhìn nhà kinh tế).
+3. **Đối ngẫu Kantorovich–Rubinstein:** Thay vì tìm kế hoạch vận chuyển (cách nhìn nhà vận tải), ta tìm bảng giá mua–bán tại từng địa điểm sao cho chênh lệch giá không vượt quá chi phí chở hàng (cách nhìn nhà kinh tế).
 4. **OT tính toán (Computational OT — Sinkhorn):** Thêm điều chuẩn entropy để biến bài toán quy hoạch tuyến tính nặng nề thành phép nhân–chia ma trận siêu nhanh chạy mượt trên GPU.
 
 ---
@@ -241,7 +241,7 @@ Phần này dùng cho buổi seminar; hãy đối chiếu với nguồn gốc v�
 
 **Lý thuyết đã chín muồi, ứng dụng đang bùng nổ.** Lý thuyết Monge–Kantorovich là cổ điển; Sinkhorn (OT entropy) và các dòng gradient là những động cơ tính toán hiện đại.
 
-### Phát biểu cốt lõi
+### Phát biểu chính
 
 Bài toán Kantorovich: $$\inf_{\pi\in\Pi(\mu,\nu)}\int c\,d\pi$$. Khoảng cách Wasserstein-$$p$$ metric hóa hội tụ yếu (trên các không gian phù hợp). Brenier: dưới các điều kiện nhất định, ánh xạ tối ưu là gradient của một thế lồi.
 
@@ -263,7 +263,7 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 
 **Thứ tự gợi ý**
 
-1. **Cốt lõi**: Villani, Optimal Transport Theory (Imperial College): [https://www.youtube.com/watch?v=6DZjBcDfPHs](https://www.youtube.com/watch?v=6DZjBcDfPHs).  
+1. **Ý chính**: Villani, Optimal Transport Theory (Imperial College): [https://www.youtube.com/watch?v=6DZjBcDfPHs](https://www.youtube.com/watch?v=6DZjBcDfPHs).  
 2. **Nền tảng**: Fields Institute, Optimal Transportation Lecture 01: [https://www.youtube.com/watch?v=TAnoqeYfO1Y](https://www.youtube.com/watch?v=TAnoqeYfO1Y).  
 3. **Định hướng**: Simons, Crash Course on Optimal Transport: [https://www.youtube.com/watch?v=GMC7uOPAa_Y](https://www.youtube.com/watch?v=GMC7uOPAa_Y).  
 4. **Tính toán**: UniHeidelberg, Sinkhorn iterations (discrete OT): [https://www.youtube.com/watch?v=BfOjrQAhG4M](https://www.youtube.com/watch?v=BfOjrQAhG4M).  
@@ -288,7 +288,7 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 
 ### Video (lộ trình gợi ý)
 
-- Villani, Optimal Transport Theory (Imperial College) (cốt lõi): https://www.youtube.com/watch?v=6DZjBcDfPHs
+- Villani, Optimal Transport Theory (Imperial College) (chính): https://www.youtube.com/watch?v=6DZjBcDfPHs
 - Fields Institute, Optimal Transportation Lecture 01 (nền tảng): https://www.youtube.com/watch?v=TAnoqeYfO1Y
 - Simons, Crash Course on Optimal Transport (định hướng): https://www.youtube.com/watch?v=GMC7uOPAa_Y
 - UniHeidelberg, Sinkhorn iterations (discrete OT) (tính toán): https://www.youtube.com/watch?v=BfOjrQAhG4M

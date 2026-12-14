@@ -24,7 +24,7 @@ Sau bài tùy chọn này, bạn có thể:
 - Nêu và giải thích ba ứng dụng tiêu biểu trong khoa học máy tính giai đoạn 2022–2026 kế thừa trực tiếp đối tượng toán học của Chương 2: **vận chuyển tối ưu bằng mạng nơ-ron (NOT)**, **mật mã hậu lượng tử trên lưới module (ML-KEM / FIPS 203)**, và **tư duy chuyển pha trong SAT và học sâu trên đồ thị (GraphGPS)**.
 - Tự tay tính một mẫu bài toán **Module-LWE** nhỏ theo modulo $$17$$ để thấy vì sao nhiễu nhỏ và hình học lưới bảo vệ khóa bí mật.
 - Phân biệt rành mạch ranh giới giữa định lý toán học chặt chẽ ([Figalli]({{ site.baseurl }}/contents/vi/chapter02/02_20_Figalli_Optimal_Transport/), [Viazovska]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/), Duminil-Copin, Smirnov) với các xấp xỉ mạng nơ-ron, giả thiết độ khó mật mã và kiến trúc kỹ thuật.
-- Nắm rõ phạm vi bài tùy chọn này: không kể thêm tiểu sử Fields và không lặp lại bài tổng hợp sáu trụ cột của Terence Tao ở Chương 4.
+- Nắm rõ phạm vi bài tùy chọn này: không kể thêm tiểu sử Fields và không lặp lại bài tổng hợp sáu phần chính của Terence Tao ở Chương 4.
 
 **Kiến thức cần có.** Lướt qua bản đồ chủ đề trong [tổng quan]({{ site.baseurl }}/contents/vi/chapter02/02_00_Tong_quan/). Bạn **không** cần đọc từng bài về các huy chương mới dùng được trang này. Tuy nhiên, trang này không thay thế được các bài [Figalli / vận chuyển tối ưu]({{ site.baseurl }}/contents/vi/chapter02/02_20_Figalli_Optimal_Transport/), [Viazovska / xếp cầu]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/), hay các bài về vật lý thống kê.
 
@@ -75,7 +75,7 @@ Cho $$n = 1000$$ biến Boolean và $$m$$ mệnh đề ngẫu nhiên dạng $$(x
 
 ## 2. Giải thích: Ba ứng dụng khoa học máy tính 2022–2026 kế thừa ý tưởng Fields ra sao?
 
-Hãy nhìn kỹ 3 công trình tiêu biểu giai đoạn 2022–2026 để thấy rõ cầu nối và ranh giới ghi công:
+Hãy nhìn kỹ 3 công trình tiêu biểu giai đoạn 2022–2026 để thấy rõ liên kết và ranh giới ghi công:
 
 #### Bước 1: Vận chuyển tối ưu bằng mạng nơ-ron (Korotin–Selikhanovych–Burnaev, ICLR 2023)
 **Korotin, Selikhanovych và Burnaev (2023)** xây dựng khung **Neural Optimal Transport (NOT)**: huấn luyện mạng nơ-ron theo bài toán đối ngẫu minimax Kantorovich để biểu diễn trực tiếp các phương án vận chuyển tối ưu (theo cả nghĩa mạnh và nghĩa yếu), kèm định lý xấp xỉ phổ quát và ứng dụng dịch ảnh không cặp.
@@ -89,7 +89,7 @@ Tháng 8 năm 2024, **NIST** ban hành tiêu chuẩn **FIPS 203** chuẩn hóa *
 Các cuộc thi SAT hiện nay vẫn dùng các bộ đề nằm sát ngưỡng chuyển pha làm thước đo phân loại sức mạnh thuật toán. Ở mảng học sâu trên đồ thị, **GraphGPS** (**Rampášek, Galkin, Dwivedi, Luu, Wolf và Beaini, 2022**) kết hợp truyền tin cục bộ (MPNN) với cơ chế chú ý (*attention*) toàn cục tuyến tính $$O(N+E)$$, giải quyết hiện tượng nghẽn thông tin tầm xa.
 - *Ghi công đúng:* Đây không phải chứng minh chuyển pha liên tục kiểu Duminil-Copin hay Smirnov, mà là một **thói quen tư duy vật lý thống kê**: luôn cân bằng giữa lân cận cục bộ với chế độ toàn cục và khảo sát ngưỡng tới hạn trước khi tin vào một thuật toán hay GNN.
 
-Tóm tắt cầu nối từ Chương 2 sang công nghệ 2022–2026:
+Tóm tắt chuyển từ Chương 2 sang công nghệ 2022–2026:
 
 $$
 \text{Định lý Fields (OT / Lưới / Chuyển pha)}
