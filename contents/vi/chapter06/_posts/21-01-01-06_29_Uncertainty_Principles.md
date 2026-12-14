@@ -54,7 +54,7 @@ Một sóng sin kéo dài vô hạn có tần số tuyệt đối chính xác nh
 
 *Hình. Không thể sắc nét đồng thời ở cả hai miền. Trên: một xung ngắn và biến đổi Fourier trải rộng của nó. Dưới: một nốt gần thuần, kéo dài, và hai đỉnh tần số (hàm cosin).*
 
-Đây là thông điệp phần chính của video 3Blue1Brown, và là cách vào đề chuẩn xác nhất. Xung radar đo đồng thời khoảng cách và vận tốc Doppler, nốt nhạc, và phổ đồ dùng cửa sổ trong [bài Fourier ứng dụng]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/) đều có cùng một cấu trúc hình học. Cơ học lượng tử là trường hợp đặc biệt mà biến đối ngẫu tần số mang ý nghĩa vật lý là **động lượng**.
+Đây là thông điệp chính của video 3Blue1Brown, và là cách vào đề chuẩn xác nhất. Xung radar đo đồng thời khoảng cách và vận tốc Doppler, nốt nhạc, và phổ đồ dùng cửa sổ trong [bài Fourier ứng dụng]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/) đều có cùng một cấu trúc hình học. Cơ học lượng tử là trường hợp đặc biệt mà biến đối ngẫu tần số mang ý nghĩa vật lý là **động lượng**.
 
 ---
 

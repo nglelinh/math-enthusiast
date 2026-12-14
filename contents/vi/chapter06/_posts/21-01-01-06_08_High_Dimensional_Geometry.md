@@ -12,7 +12,7 @@ Hãy tưởng tượng bạn mua một quả cam 100 chiều bán kính 10 cm, c
 
 Não bộ con người tiến hóa để săn bắt và định hướng trong thế giới 2 và 3 chiều, nên trực giác hình học hằng ngày của ta thường hoàn toàn phản bội ta khi bước vào $$\mathbb{R}^{1000}$$ — thế giới thật của ảnh số, embedding ngôn ngữ và trọng số mạng nơ-ron. **Hình học nhiều chiều**, kết hợp với xác suất và hiện tượng tập trung độ đo, chính là nền tảng âm thầm đứng sau phân tích dữ liệu, cảm biến nén, phép chiếu ngẫu nhiên và lý thuyết học thống kê. Nó không chỉ tạo ra những "lời nguyền" đáng sợ, mà còn ban tặng những món quà bất ngờ: ở chiều cao, nhiều đại lượng ngẫu nhiên lại trở nên cực kỳ ổn định và dễ dự đoán.
 
-Bài này dẫn bạn qua các hiện tượng phần chính của thế giới cao chiều: thể tích dồn ra lớp vỏ và xích đạo, các vector ngẫu nhiên gần như trực giao, tập trung độ đo cho hàm Lipschitz, bổ đề Johnson–Lindenstrauss, và những hệ quả trực tiếp cho học máy — luôn phân định rạch ròi đâu là định lý, đâu là lập luận gần đúng và đâu là lời thổi phồng.
+Bài này dẫn bạn qua các hiện tượng chính của thế giới cao chiều: thể tích dồn ra lớp vỏ và xích đạo, các vector ngẫu nhiên gần như trực giao, tập trung độ đo cho hàm Lipschitz, bổ đề Johnson–Lindenstrauss, và những hệ quả trực tiếp cho học máy — luôn phân định rạch ròi đâu là định lý, đâu là lập luận gần đúng và đâu là lời thổi phồng.
 
 ---
 

@@ -32,7 +32,7 @@ Sau bài này, bạn có thể đặt Sullivan vào ba mảng: tôpô đại s�
 
 ## Kiến thức cần nhớ: Tôpô đại số, tôpô hình học và động lực phức là gì và nghiên cứu những gì?
 
-Ba cụm từ trong lời trao giải của Sullivan nghe có vẻ rất chuyên sâu, nhưng trực giác phần chính của chúng đứng trên ba phần chính rất gần gũi với người học toán đại học:
+Ba cụm từ trong lời trao giải của Sullivan nghe có vẻ rất chuyên sâu, nhưng trực giác chính của chúng đứng trên ba phần chính rất gần gũi với người học toán đại học:
 
 ### 1. Tôpô đại số (Algebraic Topology) và Đồng luân hữu tỉ
 Làm sao biết chắc chắn một quả cầu và một chiếc bánh donut (hình xuyến) không thể bóp méo liên tục thành nhau mà không cắt xé? Ta gắn cho mỗi không gian một **"chữ ký đại số"** (như nhóm cơ bản, nhóm đồng điều hay nhóm đồng luân) không thay đổi khi kéo giãn. **Đồng luân hữu tỉ** (nơi Sullivan phát minh ra *mô hình tối tiểu*) là cách "lọc nhiễu" thiên tài: bỏ qua các chi tiết xoắn hữu hạn phức tạp để biến toàn bộ hình dạng tôpô thành đại số đa thức gọn gàng trên $$\mathbb{Q}$$.

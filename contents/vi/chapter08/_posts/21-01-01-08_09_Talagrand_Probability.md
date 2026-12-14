@@ -117,7 +117,7 @@ $$
 \sup_{f\in\mathcal{F}} \Big\lvert \frac{1}{n}\sum_{i=1}^n f(X_i) - \mathbb{E} f(X) \Big\rvert.
 $$
 
-Xác suất nhiều chiều ngày nay là ngôn ngữ phần chính của học thống kê; xem thêm [lý thuyết ML]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/) và [toán của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/).
+Xác suất nhiều chiều ngày nay là ngôn ngữ chính của học thống kê; xem thêm [lý thuyết ML]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/) và [toán của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/).
 
 ### Đồ thị ngẫu nhiên và xác suất tổ hợp
 

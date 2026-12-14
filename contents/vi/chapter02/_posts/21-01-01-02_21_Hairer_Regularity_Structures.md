@@ -29,7 +29,7 @@ Sau bài học, bạn có thể:
 
 - Tự tính ví dụ đỉnh hộp $$\delta_\varepsilon^2$$ và bảng đếm bậc chính quy để giải thích chính xác vì sao số hạng $$(\partial_x h)^2$$ trong KPZ và $$\Phi^3$$ trong $$\Phi^4_3$$ là bất hợp pháp theo nghĩa cổ điển.
 - Mô tả **cấu trúc chính quy** $$(\mathcal{A}, T, G)$$ như một khai triển Taylor mở rộng chứa thêm các đơn thức hình cây xây từ nhiễu trắng.
-- Phát biểu rõ chuỗi 3 bước phần chính của Hairer: **định lý tái dựng**, **tái chuẩn hóa mô hình**, và **điểm bất động Banach**.
+- Phát biểu rõ chuỗi 3 bước chính của Hairer: **định lý tái dựng**, **tái chuẩn hóa mô hình**, và **điểm bất động Banach**.
 - Ghi công đúng cho **đường thô của Terry Lyons** (tiền đề) và **phân phối paracontrol của Gubinelli–Imkeller–Perkowski** (bộ công cụ song song độc lập).
 - Xác định đúng phạm vi: lớp **SPDE parabolic dưới tới hạn**, không phải mọi SPDE và không phải bài toán Clay về Navier–Stokes 3D tất định.
 

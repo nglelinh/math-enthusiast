@@ -155,7 +155,7 @@ Video dài khoảng 44 giây (có thuyết minh tiếng Việt): tính cứng đ
 
 Elon Lindenstrauss (sinh 1970) bảo vệ tiến sĩ năm 1999 tại Đại học Hebrew dưới sự hướng dẫn của Benjamin Weiss, là nghiên cứu viên dài hạn Viện Clay (2003–2005), giảng dạy tại Princeton và Đại học Hebrew, và từ 2024 là giáo sư thường trực tại IAS. Ông là người Israel đầu tiên nhận Huy chương Fields.
 
-**Vì sao là Huy chương Fields:** Văn bản IMU 2010 tôn vinh một **phương pháp mới đầy uy lực**: kết hợp entropy dương, bất biến hạng cao (hoặc đối xứng Hecke/adelic) và động lực học thuần nhất để chinh phục những câu hỏi phần chính của lý thuyết số — nối tiếp trực tiếp tinh thần Giải Abel 2020 trong [Chương 8]({{ site.baseurl }}/contents/vi/chapter08/).
+**Vì sao là Huy chương Fields:** Văn bản IMU 2010 tôn vinh một **phương pháp mới đầy uy lực**: kết hợp entropy dương, bất biến hạng cao (hoặc đối xứng Hecke/adelic) và động lực học thuần nhất để chinh phục những câu hỏi chính của lý thuyết số — nối tiếp trực tiếp tinh thần Giải Abel 2020 trong [Chương 8]({{ site.baseurl }}/contents/vi/chapter08/).
 
 ---
 

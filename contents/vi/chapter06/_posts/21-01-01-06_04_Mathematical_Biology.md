@@ -12,7 +12,7 @@ Vào năm 1952, khi tên tuổi đã gắn liền với máy tính và mật mã
 
 Từ lâu, sinh học vẫn nổi tiếng là thế giới ồn ào, nhiều tầng thang đo và đầy ngoại lệ, trái ngược hẳn với vẻ sạch sẽ của vật lý. Thế nhưng hễ muốn trả lời một câu hỏi định lượng nghiêm túc — dịch bệnh sẽ đạt đỉnh vào tuần nào, một gen có thể bật/tắt ngẫu nhiên ra sao, hay loài ăn thịt và con mồi có cùng tồn tại nổi không — ta đều phải tìm đến toán học: tốc độ biến thiên, trạng thái cân bằng, hình học không gian, quá trình ngẫu nhiên và suy luận từ dữ liệu nhiễu. **Sinh học toán học** không phải là một định lý duy nhất; nó là nghệ thuật chọn ngôn ngữ toán cho đúng thang đo của sự sống.
 
-Điều khó nhất trong ngành này là sự **trung thực về thang đo**: một hệ phương trình vi phân đẹp có thể mô tả tốt một bể vi khuẩn khuấy đều nhưng hoàn toàn sai cho một khối mô rắn; một mạng lưới tương tác ở quy mô toàn bộ hệ gen trông rất ấn tượng về mặt đồ thị nhưng vẫn không đủ tham số để dự đoán điều gì sẽ xảy ra khi tế bào nhận thuốc. Bài này điểm qua những lớp mô hình phần chính của sinh học toán học và giúp bạn giữ đầu óc tỉnh táo trước làn sóng “AI đã giải xong sinh học”.
+Điều khó nhất trong ngành này là sự **trung thực về thang đo**: một hệ phương trình vi phân đẹp có thể mô tả tốt một bể vi khuẩn khuấy đều nhưng hoàn toàn sai cho một khối mô rắn; một mạng lưới tương tác ở quy mô toàn bộ hệ gen trông rất ấn tượng về mặt đồ thị nhưng vẫn không đủ tham số để dự đoán điều gì sẽ xảy ra khi tế bào nhận thuốc. Bài này điểm qua những lớp mô hình chính của sinh học toán học và giúp bạn giữ đầu óc tỉnh táo trước làn sóng “AI đã giải xong sinh học”.
 
 ---
 
