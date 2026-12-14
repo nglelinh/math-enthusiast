@@ -26,12 +26,12 @@ Sau bài học, bạn có thể:
 - Giải thích ngắn gọn **trường Yang–Mills cổ điển** là gì (liên thông, độ cong, tác dụng) và vì sao nhóm chuẩn **không giao hoán** làm lý thuyết khác với lý thuyết Maxwell.
 - Phân biệt **thành công của lý thuyết trường lượng tử nhiễu loạn**, **bằng chứng từ tính toán trên lưới** và **định lý tồn tại theo hướng kiến thiết**.
 - Nói được khe khối lượng có nghĩa gì đối với phổ, và vì sao nó liên quan đến lực tầm ngắn và các glueball có khối lượng trong lý thuyết chuẩn thuần.
-- Đặt bài toán vào bản đồ khóa học, cạnh bài [trường chuẩn dưới cách nhìn hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/) và [vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).
+- Đặt bài toán vào bản đồ khóa học, cạnh bài [trường chuẩn theo cách nhìn hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/) và [vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).
 - Chỉ ra điểm sai trong ít nhất một khẳng định quá đà (ví dụ "Mô hình chuẩn đã hoàn toàn chặt chẽ về mặt toán học").
 
 **Kiến thức cần có.** Đại số tuyến tính (ma trận, trị riêng) và một chút về phương trình đạo hàm riêng hoặc phiếm hàm năng lượng. Không cần lý thuyết trường lượng tử ở mức cao học; mục tiêu là hiểu chính xác phát biểu của bài toán mở.
 
-**Kết nối trong khóa học.** Bài toán mở cùng tinh thần về môi trường liên tục là [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/). Để đi sâu hơn về nền tảng hình học, xem [Trường chuẩn dưới cách nhìn hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/) và bài về người nhận Giải Abel [Karen Uhlenbeck]({{ site.baseurl }}/contents/vi/chapter08/08_04_Uhlenbeck_Gauge/).
+**Kết nối trong khóa học.** Bài toán mở cùng tinh thần về môi trường liên tục là [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/). Để đi sâu hơn về nền tảng hình học, xem [Trường chuẩn theo cách nhìn hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/) và bài về người nhận Giải Abel [Karen Uhlenbeck]({{ site.baseurl }}/contents/vi/chapter08/08_04_Uhlenbeck_Gauge/).
 
 ---
 
@@ -201,7 +201,7 @@ Nhiều công cụ sâu sắc đã phát triển xung quanh bài toán: lý thuy
 
 - **Chương 1:** các bài toán mở và cách nhìn nhận chúng.  
 - **Chương 3:** [nhóm Lie]({{ site.baseurl }}/contents/vi/chapter03/03_11_Lie_Groups_Particle_Physics/).  
-- **Chương 6:** [Trường chuẩn dưới cách nhìn hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/); [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).  
+- **Chương 6:** [Trường chuẩn theo cách nhìn hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/); [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).  
 - **Chương 8:** Uhlenbeck và Atiyah–Singer.
 
 ---

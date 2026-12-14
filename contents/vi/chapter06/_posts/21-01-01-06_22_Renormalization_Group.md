@@ -56,7 +56,7 @@ RG đặt câu hỏi một cách chính xác: **nếu thay đổi độ phân gi
 
 Để tránh các tích phân phân kỳ ở khoảng cách bằng $$0$$ (xung lượng vô hạn), ta chính quy hóa lý thuyết bằng một **mức cắt $$\Lambda$$** (chẳng hạn đặt trường lên mạng lưới có bước $$a \sim 1/\Lambda$$, hoặc chỉ giữ các sóng có xung lượng nhỏ hơn $$\Lambda$$). Hằng số "trần" (bare) $$g_0(\Lambda)$$ xuất hiện trong Lagrangian ở thang cắt sẽ phụ thuộc vào $$\Lambda$$. Các đại lượng vật lý đo được ở thang thí nghiệm $$\mu \ll \Lambda$$ cần có giới hạn hữu hạn khi $$\Lambda \to \infty$$, sau khi ta điều chỉnh $$g_0(\Lambda)$$ thích hợp. Đó là ý tưởng cổ điển về **tính tái chuẩn hóa được** (bao gồm điện động lực học lượng tử QED và Yang–Mills 4 chiều, theo nghĩa nhiễu loạn).
 
-**Liên hệ với phân bố và giới hạn liên tục.** Dưới cách nhìn giải tích, bỏ mức cắt ($$\Lambda \to \infty$$) là lấy giới hạn trong một không gian hàm suy rộng; vấn đề "nhân hai phân bố tại cùng một điểm không xác định" xuất hiện trở lại chính dưới dạng các vòng phân kỳ tử ngoại cần phản số hạng (counterterm) để điều chỉnh.
+**Liên hệ với phân bố và giới hạn liên tục.** Theo cách nhìn giải tích, bỏ mức cắt ($$\Lambda \to \infty$$) là lấy giới hạn trong một không gian hàm suy rộng; vấn đề "nhân hai phân bố tại cùng một điểm không xác định" xuất hiện trở lại chính dưới dạng các vòng phân kỳ tử ngoại cần phản số hạng (counterterm) để điều chỉnh.
 
 ---
 

@@ -78,7 +78,7 @@ Nhiều mạng thực vừa có **đường đi rất ngắn** (giống đồ th
 
 **Bước ngẫu nhiên và xếp hạng:** phân phối dừng của bước ngẫu nhiên là nền tảng của việc xếp hạng (PageRank là bước ngẫu nhiên có damping); độ trung tâm vector riêng dùng vector riêng chính của $$A$$. Nói chung, bậc cao không kéo theo betweenness cao, và cũng không kéo theo PageRank cao — một đỉnh chỉ có bậc 2 nhưng là cây cầu duy nhất nối hai thành phố lớn sẽ có betweenness cực lớn dù bậc rất nhỏ.
 
-### PageRank dưới cách nhìn đại số tuyến tính
+### PageRank theo cách nhìn đại số tuyến tính
 
 Ý tưởng thô: một trang quan trọng nếu có những trang quan trọng trỏ tới nó. Với ma trận siêu liên kết ngẫu nhiên theo cột $$P$$ (hoặc quy ước theo hàng; miễn là nhất quán khi cài đặt), ta tìm phân phối xác suất $$\pi$$ thỏa:
 

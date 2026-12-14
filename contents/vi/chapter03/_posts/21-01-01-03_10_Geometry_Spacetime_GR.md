@@ -115,7 +115,7 @@ trong đó $$G_{\mu\nu}$$ là tensor Einstein xây dựng hoàn toàn từ metri
 
 Vì hệ số $$\frac{8\pi G}{c^4} \approx 2 \times 10^{-43}\text{ s}^2/(\text{kg}\cdot\text{m})$$ vô cùng nhỏ, không–thời gian thực chất **cực kỳ cứng**: phải cần khối lượng cỡ cả một ngôi sao mới bẻ cong nó đáng kể! Trong chân không ($$T_{\mu\nu}=0$$), phương trình rút về $$R_{\mu\nu}=0$$ — các nghiệm nổi tiếng như lỗ đen **Schwarzschild** (không quay) và **Kerr** (đang quay) đều nằm ở đây.
 
-**Dưới cách nhìn PDE.** Khai triển ra thành phần, phương trình Einstein là một hệ gồm 10 phương trình đạo hàm riêng phi tuyến bậc hai cho ẩn số là 10 thành phần của metric $$g_{\mu\nu}(x)$$. Tính đặt chỉnh của bài toán giá trị ban đầu (Cauchy), tính ổn định phi tuyến của lỗ đen Kerr và giả thuyết kiểm duyệt vũ trụ là những mũi nhọn rực rỡ của giải tích hình học hiện đại.
+**Theo cách nhìn PDE.** Khai triển ra thành phần, phương trình Einstein là một hệ gồm 10 phương trình đạo hàm riêng phi tuyến bậc hai cho ẩn số là 10 thành phần của metric $$g_{\mu\nu}(x)$$. Tính đặt chỉnh của bài toán giá trị ban đầu (Cauchy), tính ổn định phi tuyến của lỗ đen Kerr và giả thuyết kiểm duyệt vũ trụ là những mũi nhọn rực rỡ của giải tích hình học hiện đại.
 
 ---
 
