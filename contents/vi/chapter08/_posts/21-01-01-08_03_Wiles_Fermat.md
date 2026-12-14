@@ -45,7 +45,7 @@ Lý thuyết số nghiên cứu các quy luật ẩn giấu của số nguyên v
 ### 3. Dạng modular và "Mã ADN giải tích" $$c_p$$
 **Dạng modular (Modular Form)** lại thuộc về một thế giới hoàn toàn khác: **giải tích phức**. Đó là những hàm số $$f(z)$$ sống trên nửa mặt phẳng trên của mặt phẳng phức ($$\operatorname{Im}(z) > 0$$) nhưng mang tính đối xứng khổng lồ: giá trị của hàm biến đổi theo một quy luật cực kỳ chặt dưới hàng vô hạn phép biến đổi phân tuyến tính $$z \mapsto \frac{az+b}{cz+d}$$ với $$ad - bc = 1$$. Vì có tính tuần hoàn $$f(z+1) = f(z)$$, dạng modular có thể khai triển thành chuỗi Fourier $$f(z) = \sum_{n=1}^{\infty} c_n q^n$$ (với $$q = e^{2\pi i z}$$). Dãy hệ số $$(c_2, c_3, c_5, c_7, \dots)$$ là **mã ADN giải tích** của dạng modular.
 
-**Cú sốc của thế kỷ XX (Định lý Modular):** Hai thế giới hoàn toàn xa lạ—một bên là phương trình bậc ba đếm điểm trên số nguyên, một bên là hàm phức siêu đối xứng—lại có **cùng một bảng mã ADN**! Mọi đường cong elliptic trên $$\mathbb{Q}$$ đều có một dạng modular "song sinh" sao cho $$a_p = c_p$$ với hầu hết mọi số nguyên tố $$p$$. Chính chiếc liên kết tưởng như phép màu này đã hạ gục Định lý Cuối cùng của Fermat.
+**Cú sốc của thế kỷ XX (Định lý Modular):** Hai thế giới hoàn toàn xa lạ—một bên là phương trình bậc ba đếm điểm trên số nguyên, một bên là hàm phức siêu đối xứng—lại có **cùng một bảng mã ADN**! Mọi đường cong elliptic trên $$\mathbb{Q}$$ đều có một dạng modular "song sinh" sao cho $$a_p = c_p$$ với hầu hết mọi số nguyên tố $$p$$. Chính mối liên kết tưởng như phép màu này đã hạ gục Định lý Cuối cùng của Fermat.
 
 ---
 

@@ -90,7 +90,7 @@ Muốn định nghĩa bất biến Gromov–Witten hay đồng điều Floer, ta
 Một **đa tạp con Lagrange** $$L \subset (M, \omega)$$ có số chiều bằng một nửa $$\dim M$$ (tức $$n$$ trong không gian $$2n$$ chiều) và thỏa $$\omega\vert_L = 0$$ (ví dụ không gian vị trí $$(q_1, \dots, q_n)$$ trong không gian pha). **Phạm trù Fukaya** gom các đa tạp con Lagrange làm đối tượng, lấy giao điểm giữa chúng làm cấu xạ, và định nghĩa phép hợp thành bằng cách **đếm các đĩa chỉnh hình** căng giữa 3 (hay $$k$$) đa tạp con Lagrange (tạo thành cấu trúc phạm trù $$A_\infty$$). Giả thuyết **đối xứng gương đồng điều** của Kontsevich dự đoán phạm trù Fukaya này tương đương với phạm trù các bó nhất quán bên hình học đại số phức! Nhờ bộ máy chu trình ảo và kỹ thuật cắt dán *Liouville sectors* (cùng Sheel Ganatra và Vivek Shende), Pardon đã biến phạm trù Fukaya từ một ý tưởng đầy hứa hẹn thành công cụ tính toán được một cách chặt chẽ.
 
 #### Bước 4: Vượt ra ngoài Symplectic — Tôpô chiều thấp và Giả thuyết Hilbert–Smith
-Không chỉ làm cơ sở cho hình học symplectic, Pardon còn giải quyết **giả thuyết Hilbert–Smith trong 3 chiều** (chứng minh nhóm số nguyên $$p$$-adic $$\mathbb{Z}_p$$ không thể tác động trung thành lên đa tạp 3 chiều) và đóng góp sâu sắc vào lý thuyết nút — cho thấy tầm vóc toàn diện về cả hình học lẫn tôpô.
+Không chỉ mở đường cho hình học symplectic, Pardon còn giải quyết **giả thuyết Hilbert–Smith trong 3 chiều** (chứng minh nhóm số nguyên $$p$$-adic $$\mathbb{Z}_p$$ không thể tác động trung thành lên đa tạp 3 chiều) và đóng góp sâu sắc vào lý thuyết nút — cho thấy tầm vóc toàn diện về cả hình học lẫn tôpô.
 
 Tóm tắt mạch đóng góp:
 

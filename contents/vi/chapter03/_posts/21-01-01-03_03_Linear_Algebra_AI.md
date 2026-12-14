@@ -71,7 +71,7 @@ Tích vô hướng $$\langle u,v\rangle=u^\top v$$ và độ tương đồng cos
 
 ---
 
-## 2. Lớp tuyến tính: viên gạch affine
+## 2. Lớp tuyến tính: thành phần affine
 
 Thành phần cơ bản nhất của mọi mạng nơ-ron có dạng:
 

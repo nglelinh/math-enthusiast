@@ -192,7 +192,7 @@ Lý thuyết tổng quát hóa (chiều VC, độ phức tạp Rademacher, PAC-B
 
 <div class="textbook-statement" markdown="1">
 **Ý chính.**  
-*"Độ chính xác trên tập huấn luyện" chỉ là một giá trị mẫu; "hiệu quả ngoài đời thật" là kỳ vọng. Xác suất là chiếc liên kết hai thứ đó, đồng thời là còi báo động chống ảo tưởng.*
+*"Độ chính xác trên tập huấn luyện" chỉ là một giá trị mẫu; "hiệu quả ngoài đời thật" là kỳ vọng. Xác suất là mối liên kết hai thứ đó, đồng thời là còi báo động chống ảo tưởng.*
 </div>
 
 ---

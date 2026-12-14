@@ -131,7 +131,7 @@ Nhiều quan hệ tách giữa các lớp vẫn còn mở. Relativization, natur
 
 ## 5. Tính ngẫu nhiên và khử ngẫu nhiên
 
-Các thuật toán ngẫu nhiên (kiểm tra đồng nhất thức đa thức, kiểm tra số nguyên tố Miller–Rabin trong lịch sử) nằm trong BPP. Về khử ngẫu nhiên: nếu giả thiết có những chặn dưới đủ mạnh cho mạch, thì tính ngẫu nhiên có lẽ không làm tăng nhiều sức mạnh của thời gian đa thức ($$\mathbf{P}=\mathbf{BPP}$$ trong một số thế giới được giả định). Bộ sinh giả ngẫu nhiên nối độ khó với tính ngẫu nhiên, và là chuyển sang mật mã.
+Các thuật toán ngẫu nhiên (kiểm tra đồng nhất thức đa thức, kiểm tra số nguyên tố Miller–Rabin trong lịch sử) nằm trong BPP. Về khử ngẫu nhiên: nếu giả thiết có những chặn dưới đủ mạnh cho mạch, thì tính ngẫu nhiên có lẽ không làm tăng nhiều sức mạnh của thời gian đa thức ($$\mathbf{P}=\mathbf{BPP}$$ trong một số thế giới được giả định). Bộ sinh giả ngẫu nhiên nối độ khó với tính ngẫu nhiên, và là bước chuyển sang mật mã.
 
 ---
 

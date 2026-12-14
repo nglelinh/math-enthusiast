@@ -124,7 +124,7 @@ Nếu định lý tái hồi Poincaré cổ điển (thế kỷ XIX) chỉ bảo
 
 ### Ứng dụng số học và biên
 
-Ngoài tái hồi nhiều lần, Furstenberg còn làm cơ sở cho **lý thuyết biên (Furstenberg boundary)** của các bước đi ngẫu nhiên trên nhóm Lie và nhóm rời rạc—biến việc nghiên cứu xác suất của bước đi ngẫu nhiên thành công cụ khám phá cấu trúc hình học ở vô cùng của nhóm. Phong cách của ông mang dấu ấn không thể lẫn: dịch một câu hỏi rời rạc khô cứng thành bài toán động lực có độ đo, rồi thu hoạch tính tái hồi và cấu trúc.
+Ngoài tái hồi nhiều lần, Furstenberg còn mở đường cho **lý thuyết biên (Furstenberg boundary)** của các bước đi ngẫu nhiên trên nhóm Lie và nhóm rời rạc—biến việc nghiên cứu xác suất của bước đi ngẫu nhiên thành công cụ khám phá cấu trúc hình học ở vô cùng của nhóm. Phong cách của ông mang dấu ấn không thể lẫn: dịch một câu hỏi rời rạc khô cứng thành bài toán động lực có độ đo, rồi thu hoạch tính tái hồi và cấu trúc.
 
 ---
 

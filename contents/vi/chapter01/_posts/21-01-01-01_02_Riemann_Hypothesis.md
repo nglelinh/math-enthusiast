@@ -31,7 +31,7 @@ Sau bài học, bạn có thể:
 
 **Kiến thức cần có.** Biểu diễn số phức như điểm trên mặt phẳng; chuỗi và tích vô hạn như các biểu thức hình thức; biết rằng số nguyên tố thưa dần nhưng không bao giờ hết. Không cần học giải tích phức chuyên sâu; phần thác triển giải tích được trình bày bằng trực giác và ví dụ quen thuộc.
 
-**Kết nối trong khóa học.** Bài này làm cơ sở cho cách tư duy về "kích thước" và "tính đều đặn" trong toàn bộ phần đầu khóa học. Bạn nên đọc song song với bài về số nguyên tố sinh đôi, giả thuyết BSD và bài thực hành về dự đoán số nguyên tố.
+**Kết nối trong khóa học.** Bài này mở đường cho cách tư duy về "kích thước" và "tính đều đặn" trong toàn bộ phần đầu khóa học. Bạn nên đọc song song với bài về số nguyên tố sinh đôi, giả thuyết BSD và bài thực hành về dự đoán số nguyên tố.
 
 ---
 

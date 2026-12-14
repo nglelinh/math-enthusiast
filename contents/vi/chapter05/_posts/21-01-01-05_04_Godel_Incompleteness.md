@@ -49,7 +49,7 @@ Một hệ hình thức như **Số học Peano (PA)** hay **Lý thuyết tập 
 - **Tiên đề hóa hiệu quả (Effectively axiomatized):** Có thuật toán hữu hạn nhận diện một dòng có phải tiên đề hay không.
 
 ### 3. Tính tính toán được (Computability) và ranh giới giữa Chân lý với Chứng minh
-Định lý bất toàn thứ nhất của Gödel khẳng định một giới hạn cấu trúc vĩnh viễn: *chân lý số học ($$\models$$) rộng lớn hơn mọi hệ chứng minh cơ học ($$\vdash$$)*. Nói theo ngôn ngữ khoa học máy tính (Alan Turing, 1936): tập các định lý chứng minh được bởi $$T$$ là đệ quy đếm được (có máy tính liệt kê dần được), còn tập mọi chân lý số học thì không. Gödel không phá hủy toán học — ông làm cơ sở cho toàn bộ lý thuyết tính toán hiện đại và kiểm chứng phần mềm.
+Định lý bất toàn thứ nhất của Gödel khẳng định một giới hạn cấu trúc vĩnh viễn: *chân lý số học ($$\models$$) rộng lớn hơn mọi hệ chứng minh cơ học ($$\vdash$$)*. Nói theo ngôn ngữ khoa học máy tính (Alan Turing, 1936): tập các định lý chứng minh được bởi $$T$$ là đệ quy đếm được (có máy tính liệt kê dần được), còn tập mọi chân lý số học thì không. Gödel không phá hủy toán học — ông mở đường cho toàn bộ lý thuyết tính toán hiện đại và kiểm chứng phần mềm.
 
 ---
 

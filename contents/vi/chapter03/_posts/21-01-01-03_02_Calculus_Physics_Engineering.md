@@ -67,7 +67,7 @@ $$
 $$
 </div>
 
-**Vì sao định lý này lại hữu ích đến thế?** Vì trước Newton và Leibniz, muốn tính diện tích một hình cong hay thể tích một thùng rượu, người ta phải nghĩ ra một mẹo hình học riêng cho từng hình. Định lý cơ bản biến bài toán cộng dồn vô hạn cực khó thành bài toán tìm ngược đạo hàm — và làm cơ sở cho toàn bộ vật lý hiện đại.
+**Vì sao định lý này lại hữu ích đến thế?** Vì trước Newton và Leibniz, muốn tính diện tích một hình cong hay thể tích một thùng rượu, người ta phải nghĩ ra một mẹo hình học riêng cho từng hình. Định lý cơ bản biến bài toán cộng dồn vô hạn cực khó thành bài toán tìm ngược đạo hàm — và mở đường cho toàn bộ vật lý hiện đại.
 
 Tóm lại: **giải tích là ngôn ngữ toán học của sự thay đổi liên tục.**
 

@@ -170,7 +170,7 @@ Bài này không có bộ tài liệu video riêng của khóa học. Nên ưu t
 ## Hướng đi tiếp
 
 - Đọc một bài tổng quan ngắn về cocycle một tần số, đến khi bạn giải thích được "tính gần khả quy" mà không cần trích từ blog.
-- So sánh tính trộn yếu của IET với dòng tịnh tiến trên mặt phẳng. Đây là chuyển sang không gian moduli của Mirzakhani và sang bài toán bi-a.
+- So sánh tính trộn yếu của IET với dòng tịnh tiến trên mặt phẳng. Đây là bước chuyển sang không gian moduli của Mirzakhani và sang bài toán bi-a.
 - Bài seminar A3 (tùy chọn): viết một trang về "các bài toán mở sau Avila" (toán tử Schrödinger nhiều tần số; hằng số hiệu quả; vi phôi bảo toàn thể tích), không khẳng định rằng huy chương đã khép lại lý thuyết hệ động lực.
 - Khi gặp hình con bướm Hofstadter, hãy viết *định lý* Ten Martini bên cạnh để hình vẽ không thay thế cho phát biểu toán học.
 

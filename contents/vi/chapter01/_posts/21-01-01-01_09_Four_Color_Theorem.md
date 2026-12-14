@@ -100,7 +100,7 @@ Hãy kiểm tra ngay trên 3 đồ thị đầy đủ (mọi cặp đỉnh đề
 2. **$$K_5$$ trên mặt phẳng:** $$v = 5,\, e = \binom{5}{2} = 10$$. Kiểm tra: $$10 > 3(5) - 6 = 9$$ → **bất khả thi!** Do đó không bao giờ có 5 nước trên mặt phẳng mà nước nào cũng tiếp giáp cả 4 nước kia.
 3. **$$K_7$$ trên mặt xuyến ($$g = 1$$):** Công thức Euler đổi thành $$v - e + f = 2 - 2(1) = 0 \implies e \le 3v$$! Thử với $$K_7$$ ($$v = 7,\, e = \binom{7}{2} = 21$$): $$21 \le 3(7) = 21$$ — vừa khít! Thực sự vẽ được $$K_7$$ không cắt cạnh trên bánh donut, nên mặt xuyến cần tới 7 màu!
 
-Ngoài ra, trên mặt phẳng, vì tổng bậc bằng $$2e$$ nên **bậc trung bình** là $$\frac{2e}{v} \le 6 - \frac{12}{v} < 6$$! Một dãy số có trung bình nhỏ hơn 6 thì **chắc chắn có ít nhất một đỉnh bậc $$\le 5$$**. Kết quả nhỏ bé này chính là viên gạch khởi đầu cho cả chứng minh năm màu lẫn bốn màu.
+Ngoài ra, trên mặt phẳng, vì tổng bậc bằng $$2e$$ nên **bậc trung bình** là $$\frac{2e}{v} \le 6 - \frac{12}{v} < 6$$! Một dãy số có trung bình nhỏ hơn 6 thì **chắc chắn có ít nhất một đỉnh bậc $$\le 5$$**. Kết quả nhỏ bé này chính là bước khởi đầu cho cả chứng minh năm màu lẫn bốn màu.
 
 **Lưu ý về mô hình.** 4CT ở dạng chuẩn giả thiết các miền là liên thông (mỗi nước là một mảnh liền). Nếu một nước **không liên thông** (gồm nhiều mảnh rời nhau phải tô cùng màu) thì bài toán thay đổi hẳn và có thể cần nhiều màu tùy ý.
 

@@ -51,7 +51,7 @@ Sau bài này bạn có thể:
 
 ---
 
-## 1. Đặc trưng: viên gạch của nhóm đối ngẫu
+## 1. Đặc trưng: thành phần của nhóm đối ngẫu
 
 Cho $$G$$ là một nhóm **abel compact địa phương** (hãy nghĩ đến $$\mathbb{R}$$, $$\mathbb{Z}$$, $$S^1$$, $$\mathbb{Z}/n\mathbb{Z}$$). Một **đặc trưng** là một đồng cấu liên tục
 

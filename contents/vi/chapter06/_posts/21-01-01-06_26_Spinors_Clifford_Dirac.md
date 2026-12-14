@@ -25,7 +25,7 @@ Không gian mọi phép quay 3 chiều $$SO(3)$$ có một đặc tính tô pô 
 Muốn viết tổng bình phương $$\partial_x^2 + \partial_y^2 + \partial_z^2$$ thành bình phương của một biểu thức tuyến tính $$\gamma_1 \partial_x + \gamma_2 \partial_y + \gamma_3 \partial_z$$, các hệ số $$\gamma_k$$ không thể là số thực hay số phức giao hoán mà buộc phải **phản giao hoán** ($$\gamma_j\gamma_k + \gamma_k\gamma_j = 0$$ với $$j \neq k$$). **Đại số Clifford** chính là hệ đại số sinh bởi quy tắc phản giao hoán đó — tổng quát hóa cả số phức $$\mathbb{C}$$, quaternion $$\mathbb{H}$$ (ứng dụng rộng rãi trong đồ họa 3D và định hướng robot/vệ tinh) lẫn các ma trận Pauli và Dirac.
 
 ### 3. Toán tử Dirac và Hình học spin
-Khi mang phép "lấy căn bậc hai của toán tử Laplace" lên một đa tạp cong (như mặt cầu hay không–thời gian 4 chiều), ta thu được **toán tử Dirac** $$D$$. Nó là chiếc liên kết vĩ đại nhất giữa hình học vi phân và tô pô: chỉ số của $$D$$ (đếm số nghiệm độc lập của $$D\psi = 0$$ theo tính chẵn lẻ) là một bất biến tô pô sâu sắc ($$\hat{A}$$-genus), đồng thời đặt ra những ràng buộc mạnh lên độ cong vô hướng của không gian.
+Khi mang phép "lấy căn bậc hai của toán tử Laplace" lên một đa tạp cong (như mặt cầu hay không–thời gian 4 chiều), ta thu được **toán tử Dirac** $$D$$. Nó là mối liên kết vĩ đại nhất giữa hình học vi phân và tô pô: chỉ số của $$D$$ (đếm số nghiệm độc lập của $$D\psi = 0$$ theo tính chẵn lẻ) là một bất biến tô pô sâu sắc ($$\hat{A}$$-genus), đồng thời đặt ra những ràng buộc mạnh lên độ cong vô hướng của không gian.
 
 ---
 

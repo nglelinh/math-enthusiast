@@ -16,7 +16,7 @@ $$
 
 không có nghiệm nguyên dương $$a, b, c$$ nào — và ông viết thêm: *"Tôi đã tìm ra một chứng minh thực sự kỳ diệu cho mệnh đề này, nhưng lề sách quá hẹp để viết vào."*
 
-Dòng ghi chú bên lề ấy đã ám ảnh nhân loại suốt **358 năm**. Hàng nghìn lời giải sai đổ về các viện hàn lâm; những bộ óc vĩ đại như Euler, Sophie Germain, Kummer khai sinh cả những ngành đại số mới chỉ để chinh phục từng phần nhỏ của nó. Mãi đến thập niên 1990, sau bảy năm làm việc bí mật trên căn gác mái ở Princeton, **Andrew Wiles** (cùng phần sửa chữa bước ngoặt với **Richard Taylor**) mới khép lại câu chuyện. Điều làm giới toán học kinh ngạc nhất không phải độ dài của bản chứng minh, mà là **chiếc liên kết xuyên lục địa** giữa hai thế giới tưởng chừng không liên quan gì đến nhau:
+Dòng ghi chú bên lề ấy đã ám ảnh nhân loại suốt **358 năm**. Hàng nghìn lời giải sai đổ về các viện hàn lâm; những bộ óc vĩ đại như Euler, Sophie Germain, Kummer khai sinh cả những ngành đại số mới chỉ để chinh phục từng phần nhỏ của nó. Mãi đến thập niên 1990, sau bảy năm làm việc bí mật trên căn gác mái ở Princeton, **Andrew Wiles** (cùng phần sửa chữa bước ngoặt với **Richard Taylor**) mới khép lại câu chuyện. Điều làm giới toán học kinh ngạc nhất không phải độ dài của bản chứng minh, mà là **mối liên kết xuyên lục địa** giữa hai thế giới tưởng chừng không liên quan gì đến nhau:
 
 **Phương trình Diophantine → đường cong elliptic Frey → tính modular → mâu thuẫn.**
 

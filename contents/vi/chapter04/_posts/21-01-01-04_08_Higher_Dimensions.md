@@ -270,7 +270,7 @@ Thực hành: [Khám phá chiều bốn]({{ site.baseurl }}/contents/vi/chapter0
 
 ## Thể tích, mặt cầu và sự tập trung độ đo
 
-Ở số chiều cao, phần lớn thể tích của quả cầu đơn vị nằm gần xích đạo (và cũng gần biên); nhiều hàm Lipschitz gần như là hằng số trên phần lớn không gian. Đây là chuyển sang [hình học nhiều chiều]({{ site.baseurl }}/contents/vi/chapter06/06_08_High_Dimensional_Geometry/) và [Talagrand]({{ site.baseurl }}/contents/vi/chapter08/08_09_Talagrand_Probability/). Bài này chỉ cần ghi nhớ: **số chiều cao làm thay đổi hình học của độ đo**, chứ không chỉ là "thêm một trục tọa độ".
+Ở số chiều cao, phần lớn thể tích của quả cầu đơn vị nằm gần xích đạo (và cũng gần biên); nhiều hàm Lipschitz gần như là hằng số trên phần lớn không gian. Đây là bước chuyển sang [hình học nhiều chiều]({{ site.baseurl }}/contents/vi/chapter06/06_08_High_Dimensional_Geometry/) và [Talagrand]({{ site.baseurl }}/contents/vi/chapter08/08_09_Talagrand_Probability/). Bài này chỉ cần ghi nhớ: **số chiều cao làm thay đổi hình học của độ đo**, chứ không chỉ là "thêm một trục tọa độ".
 
 ## Hình dung thứ không vẽ được
 

@@ -14,7 +14,7 @@ Hãy thử tưởng tượng một khu rừng vô tận chứa mọi hình dạn
 
 Nhưng một nỗi lo lớn kéo dài hàng chục năm: nhỡ đâu ở một số chiều cố định, số kiểu đa tạp Fano lại nhiều vô hạn và ngày càng "hoang dã" đến mức không thể lập danh mục nổi? Năm 2016, **Caucher Birkar** — một nhà toán học gốc Kurd lớn lên giữa chiến tranh và đến Anh tị nạn — đã chứng minh **tính bị chặn của các đa tạp Fano** (giả thuyết BAB), khép lại một câu hỏi trung tâm và mang về **Huy chương Fields 2018**.
 
-**Mạch bài học:** Kiến thức cần nhớ (tính tay phép chiếu lập thể & phép nổ, bảng tuần hoàn 3 viên gạch theo $$K_X = (d-n-1)H$$) → Phân loại song hữu tỉ → Giải thích 4 bước: từ phép co chiều 2 đến flip, BCHM và tính bị chặn đa tạp Fano của Birkar → Vị trí trong hình học đại số hiện đại.
+**Mạch bài học:** Kiến thức cần nhớ (tính tay phép chiếu lập thể & phép nổ, bảng tuần hoàn 3 loại cơ bản theo $$K_X = (d-n-1)H$$) → Phân loại song hữu tỉ → Giải thích 4 bước: từ phép co chiều 2 đến flip, BCHM và tính bị chặn đa tạp Fano của Birkar → Vị trí trong hình học đại số hiện đại.
 
 ---
 
@@ -54,7 +54,7 @@ $$
 
   Đường cong mới là một parabol **trơn hoàn hảo**! Hai nhánh từng đâm sầm vào nhau tại $$(0, 0)$$ nay tách hẳn thành hai điểm riêng biệt $$(x, t) = (0, 1)$$ và $$(0, -1)$$!
 
-### 2. Lớp chính tắc $$K_X$$ và "Bảng tuần hoàn" 3 viên gạch (Tính tay với siêu mặt bậc $$d$$)
+### 2. Lớp chính tắc $$K_X$$ và "Bảng tuần hoàn" 3 loại cơ bản (Tính tay với siêu mặt bậc $$d$$)
 Trong hình học đại số, **lớp chính tắc $$K_X$$** đóng vai trò là thước đo ngược dấu với độ cong. Một công thức cầm tay cực kỳ nổi tiếng cho siêu mặt trơn $$X$$ bậc $$d$$ trong không gian xạ ảnh $$\mathbb{P}^n$$ (định nghĩa bởi một đa thức thuần nhất bậc $$d$$) là:
 
 $$
@@ -67,7 +67,7 @@ Thử ngay với **mặt cong trong $$\mathbb{P}^3$$** ($$n = 3$$, nên $$K_X = 
 - **$$d \ge 5$$**: $$d - 4 > 0 \implies K_X > 0$$ → **Đa tạp kiểu tổng quát** ("cong âm", cứng và ít đối xứng).
 
 ### 3. Mục tiêu của Chương trình mô hình tối thiểu (MMP)
-Toàn bộ MMP đặt mục tiêu chứng minh rằng **mọi** đa tạp đại số nhiều chiều bất kỳ đều có thể cắt tỉa bằng hữu hạn bước song hữu tỉ để xây nên từ đúng ba viên gạch trên: hoặc dừng ở **mô hình tối thiểu** ($$K_X \ge 0$$ — Calabi–Yau / kiểu tổng quát), hoặc trở thành **không gian thớ Mori** (một họ các **đa tạp Fano** xếp trên một đáy chiều thấp hơn).
+Toàn bộ MMP đặt mục tiêu chứng minh rằng **mọi** đa tạp đại số nhiều chiều bất kỳ đều có thể cắt tỉa bằng hữu hạn bước song hữu tỉ để xây nên từ đúng ba loại trên: hoặc dừng ở **mô hình tối thiểu** ($$K_X \ge 0$$ — Calabi–Yau / kiểu tổng quát), hoặc trở thành **không gian thớ Mori** (một họ các **đa tạp Fano** xếp trên một đáy chiều thấp hơn).
 
 ---
 

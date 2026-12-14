@@ -8,7 +8,7 @@ categories:
 - chapter06
 ---
 
-Suốt bảy thập niên qua, mọi bức ảnh bạn chụp, mọi dòng tin nhắn bạn gửi đi, và cả mô hình AI phức tạp nhất đều được dựng nên từ một viên gạch duy nhất: **bit cổ điển** — hoặc $$0$$, hoặc $$1$$, giống như một công tắc đèn chỉ có hai trạng thái bật và tắt. Nhưng vào những năm 1980, Richard Feynman đặt ra một câu hỏi ngược đời: nếu tự nhiên ở tầng vi mô vận hành theo cơ học lượng tử chứ không phải cơ học cổ điển, thì điều gì xảy ra khi ta dùng chính một hệ lượng tử làm đơn vị mang thông tin?
+Suốt bảy thập niên qua, mọi bức ảnh bạn chụp, mọi dòng tin nhắn bạn gửi đi, và cả mô hình AI phức tạp nhất đều được dựng nên từ một đơn vị duy nhất: **bit cổ điển** — hoặc $$0$$, hoặc $$1$$, giống như một công tắc đèn chỉ có hai trạng thái bật và tắt. Nhưng vào những năm 1980, Richard Feynman đặt ra một câu hỏi ngược đời: nếu tự nhiên ở tầng vi mô vận hành theo cơ học lượng tử chứ không phải cơ học cổ điển, thì điều gì xảy ra khi ta dùng chính một hệ lượng tử làm đơn vị mang thông tin?
 
 Câu trả lời mở ra cả một thế giới mới: **qubit**. Không còn là một công tắc hai nấc, qubit là một vector đơn vị trong không gian phức hai chiều $$\mathbb{C}^2$$, nơi hai trạng thái $$0$$ và $$1$$ có thể chồng chập với biên độ là *số phức*, có thể cộng hưởng tăng cường hoặc triệt tiêu lẫn nhau như sóng nước. Và khi ghép nhiều qubit lại, không gian trạng thái không cộng lại mà nhân lên theo **tích tensor**, mở đường cho hiện tượng kỳ lạ nhất của tự nhiên: **vướng víu lượng tử** (entanglement).
 
