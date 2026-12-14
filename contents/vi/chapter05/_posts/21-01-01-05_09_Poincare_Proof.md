@@ -33,7 +33,7 @@ Sau bài này, bạn có thể:
 
 ## Kiến thức cần nhớ: Tôpô học, Đa tạp 3 chiều và Giải tích hình học (Dòng Ricci) là gì?
 
-Để người tốt nghiệp đại học không bị choáng ngợp bởi thuật ngữ "đa tạp", "đơn liên" hay "tenxơ Ricci", hãy nhìn qua ba phần chính phần chính của bài toán:
+Để người tốt nghiệp đại học không bị choáng ngợp bởi thuật ngữ "đa tạp", "đơn liên" hay "tenxơ Ricci", hãy nhìn qua ba phần chính của bài toán:
 
 ### 1. Tôpô học (Topology) và Nhóm cơ bản ($$\pi_1$$)
 Nếu hình học cổ điển phân biệt quả bóng tròn với quả trứng gà, thì **tôpô học** ("hình học cao su") coi chúng là **như nhau (đồng phôi)** vì ta có thể nắn quả bóng thành quả trứng mà không cắt rách hay dán thêm. Thứ tôpô quan tâm là các bất biến qua biến dạng liên tục — chẳng hạn số lỗ hổng. Để một cư dân sống *bên trong* không gian tự đo được không gian có lỗ hay không mà không cần nhìn từ bên ngoài, tôpô đại số dùng **nhóm cơ bản** $$\pi_1(M)$$ (mã hóa các lớp vòng dây không co về nhau được). Nếu mọi vòng dây đều co về một điểm được, ta nói $$M$$ **đơn liên** ($$\pi_1(M) = 0$$).
