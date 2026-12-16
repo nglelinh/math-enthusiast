@@ -1,6 +1,6 @@
 # Setup
 title:               "Math Enthusiast"
-description:         "Explore the ideas, problems, and discoveries that make modern mathematics fascinating."
+description:         "A collection of interesting problems and stories from mathematics."
 url:                 https://nglelinh.github.io
 baseurl:             '/math-enthusiast'
 imgurl:              https://nglelinh.github.io/math-enthusiast/img
@@ -17,14 +17,14 @@ parallel_localization: true
 t:
   en:
     title: "Math Enthusiast"
-    description: "Explore the ideas, problems, and discoveries that make modern mathematics fascinating."
+    description: "A collection of interesting problems and stories from mathematics."
     home: "Home"
     chapters: "Sections"
     language: "Language"
     switch_language: "Switch to Vietnamese"
   vi:
     title: "Toán Học Cho Người Yêu Toán"
-    description: "Khám phá các ý tưởng, bài toán và phát kiến làm nên sức hấp dẫn của toán học hiện đại."
+    description: "Tuyển tập những bài toán và câu chuyện thú vị của toán học."
     home: "Trang chủ"
     chapters: "Các phần"
     language: "Ngôn ngữ"
