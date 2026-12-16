@@ -257,7 +257,7 @@ Danh sách URL đầy đủ (mọi đường dẫn tìm được khi nghiên c�
 
 ### Bộ tư liệu nghiên cứu
 
-14. Bộ tư liệu của khóa học: `research/video-research/Viazovska_Sphere_Packing/`.
+14. Bộ tư liệu của tuyển tập: `research/video-research/Viazovska_Sphere_Packing/`.
 
 1. **M. Viazovska** (2017), *Annals of Mathematics* — 8 chiều.  
 2. **Cohn–Kumar–Miller–Radchenko–Viazovska**, *Annals* — 24 chiều.  

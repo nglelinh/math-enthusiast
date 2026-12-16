@@ -33,7 +33,7 @@ Sau bài học, bạn có thể:
 
 **Kiến thức cần có.** Giải tích nhiều biến; hiểu phương trình đạo hàm riêng như các định luật cân bằng địa phương. Không cần khóa học nâng cao về phương trình đạo hàm riêng; các định lý chỉ được nêu tên và ý chính.
 
-**Kết nối trong khóa học.** Bạn nên đọc kèm bài [Yu Deng]({{ site.baseurl }}/contents/vi/chapter02/02_12_Deng_PDE/) (nền tảng động học của chất lưu) và phần ứng dụng phương trình vi phân trong khóa học.
+**Kết nối trong tuyển tập.** Bạn nên đọc kèm bài [Yu Deng]({{ site.baseurl }}/contents/vi/chapter02/02_12_Deng_PDE/) (nền tảng động học của chất lưu) và phần ứng dụng phương trình vi phân trong tuyển tập.
 
 ---
 

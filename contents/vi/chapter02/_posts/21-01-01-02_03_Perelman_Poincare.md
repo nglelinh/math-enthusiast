@@ -342,7 +342,7 @@ Danh sách URL đầy đủ (mọi đường dẫn tìm được khi nghiên c�
 
 ### Bộ tư liệu nghiên cứu
 
-18. Bộ tư liệu của khóa học: `research/video-research/Perelman_Poincare/`.
+18. Bộ tư liệu của tuyển tập: `research/video-research/Perelman_Poincare/`.
 
 1. **G. Perelman** (2002). *The entropy formula…*. [arXiv:math/0211159](https://arxiv.org/abs/math/0211159).  
 2. **G. Perelman** (2003). *Ricci flow with surgery…*. [arXiv:math/0303109](https://arxiv.org/abs/math/0303109).  
@@ -361,7 +361,7 @@ Danh sách URL đầy đủ (mọi đường dẫn tìm được khi nghiên c�
 
 ## Hướng đi tiếp
 
-- Xem lại phần **Các bài toán lớn** nếu khóa học có bàn rộng hơn về các Bài toán Thiên niên kỷ.  
+- Xem lại phần **Các bài toán lớn** nếu tuyển tập có bàn rộng hơn về các Bài toán Thiên niên kỷ.  
 - So sánh với câu chuyện **chứng minh có máy tính hỗ trợ** (bốn màu) và **công thức chính xác** (bài toán xếp cầu của Viazovska).  
 - Bước kỹ thuật tiếp theo nếu muốn đi sâu: nguyên lý cực đại cho tensor của Hamilton, rồi công thức entropy của Perelman.  
 - Ghi lại một câu hỏi cụ thể bạn vẫn còn thắc mắc; đặt được câu hỏi tốt cũng là một phần của việc làm toán.

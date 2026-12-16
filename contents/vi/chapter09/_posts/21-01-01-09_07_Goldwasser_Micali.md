@@ -195,7 +195,7 @@ Các video gợi ý nằm ở phần *Video tham khảo* cuối bài. Hãy dùng
 
 - Viết một trang: “an ninh là trò chơi” với IND-CPA tự mô tả.  
 - Quay lại [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/) và giải thích vì sao average-case one-way functions không suy ra từ NP-đầy đủ worst-case.  
-- Các bài sau chương 09 (Yao, Valiant, Pearl, deep learning, …) mở rộng spotlight Turing sang communication complexity, learning, causality—giữ thói quen: citation → đối tượng → cơ chế → liên kết khóa.
+- Các bài sau chương 09 (Yao, Valiant, Pearl, deep learning, …) mở rộng spotlight Turing sang communication complexity, learning, causality—giữ thói quen: citation → đối tượng → cơ chế → liên kết với các bài khác.
 
 ---
 
@@ -220,7 +220,7 @@ Nhân hai ciphertext GM (mod $$n$$) cho ciphertext của XOR hai bit—ví dụ 
 | DH / RSA | Cửa sập số học trên kênh công cộng |
 | Goldwasser–Micali | Định nghĩa an ninh + zero-knowledge |
 
-Đọc theo thứ tự: từ “cái gì tính được” tới “cái gì tính được *hiệu quả*,” tới “cái gì *chứng minh được là khó đủ* để tin cậy.” Đó là nền toán học của tính toán trong khóa *Math Enthusiast*.
+Đọc theo thứ tự: từ “cái gì tính được” tới “cái gì tính được *hiệu quả*,” tới “cái gì *chứng minh được là khó đủ* để tin cậy.” Đó là nền toán học của tính toán trong tuyển tập *Math Enthusiast*.
 
 ## Video tham khảo
 

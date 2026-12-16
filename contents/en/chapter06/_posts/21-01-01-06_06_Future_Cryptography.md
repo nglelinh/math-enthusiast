@@ -193,7 +193,7 @@ Even perfect reductions fail if implementations leak keys through timing, cache,
 
 ## Knowledge extracted from video research
 
-Seminar-facing distillation (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/future-cryptography/analysis.md`.
+Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/future-cryptography/analysis.md`.
 
 ### Status
 
@@ -246,7 +246,7 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 3. Regev. On lattices, learning with errors, random linear codes, and cryptography.
 4. Shor (1994/1997). Quantum factoring/discrete log algorithms.
 5. Surveys on FHE, ZK proof systems, and MPC (Boneh–Shoup chapters; recent SoK papers).
-6. Course links: [Quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/), [Complexity theory]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/), [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/) (threat models vs hype patterns).
+6. Related lessons: [Quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/), [Complexity theory]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/), [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/) (threat models vs hype patterns).
 
 ---
 
@@ -268,7 +268,7 @@ Full URL bibliography from video research: `research/video-research/future-crypt
 - Wikipedia — Post-quantum cryptography: https://en.wikipedia.org/wiki/Post-quantum_cryptography
 - Wikipedia — Shor's algorithm: https://en.wikipedia.org/wiki/Shor%27s_algorithm
 
-### Course
+### In this collection
 
 - Research pack: `research/video-research/future-cryptography/` (especially `references.md`, `learning_path.md`).
 

@@ -375,7 +375,7 @@ Danh sách URL đầy đủ (mọi đường dẫn tìm được khi nghiên c�
 
 ### Bộ tư liệu nghiên cứu
 
-17. Bộ tư liệu của khóa học: `research/video-research/Langlands_Program/`.
+17. Bộ tư liệu của tuyển tập: `research/video-research/Langlands_Program/`.
 
 1. Tư liệu của **IMU về Huy chương Fields 2010** cho Ngô Bảo Châu.  
 2. **B. C. Ngô** (2010). *Le lemme fondamental pour les algèbres de Lie*. *Publ. Math. IHÉS*.  

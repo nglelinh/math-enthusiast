@@ -250,7 +250,7 @@ Complete list: `research/video-research/furstenberg-margulis/references.md`.
 1. Abel Prize 2020 — [abelprize.no/abel-prize-laureates/2020](https://abelprize.no/abel-prize-laureates/2020).  
 2. Expositions on homogeneous dynamics and Margulis’s work; surveys on Furstenberg multiple recurrence.  
 3. Szemerédi’s theorem: combinatorial and ergodic proofs as parallel literatures.  
-4. Course: [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/); later [Lovász–Wigderson]({{ site.baseurl }}/contents/en/chapter08/08_06_Lovasz_Wigderson/) on discrete math/TCS.
+4. Related lesson: [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/); later [Lovász–Wigderson]({{ site.baseurl }}/contents/en/chapter08/08_06_Lovasz_Wigderson/) on discrete math/TCS.
 
 ---
 

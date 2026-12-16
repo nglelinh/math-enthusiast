@@ -38,7 +38,7 @@ Sau bài học, bạn có thể:
 
 **Kiến thức cần có.** Đồng dư modulo; hiểu "nhóm điểm" như một cấu trúc đại số. Không cần học hình học đại số. Biết sơ qua về hàm zeta từ [bài Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/) sẽ có ích, nhưng không bắt buộc.
 
-**Kết nối trong khóa học.** Bài này nối trực tiếp với [Giả thuyết Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/) (hàm $$L$$ và không điểm) và đối chiếu với [Mật mã ECC]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/) (đường cong elliptic trong thực tế).
+**Kết nối trong tuyển tập.** Bài này nối trực tiếp với [Giả thuyết Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/) (hàm $$L$$ và không điểm) và đối chiếu với [Mật mã ECC]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/) (đường cong elliptic trong thực tế).
 
 ---
 

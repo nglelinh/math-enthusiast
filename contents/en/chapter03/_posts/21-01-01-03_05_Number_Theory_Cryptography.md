@@ -38,7 +38,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Integers, primes, basic exponents. No prior crypto course.
 
-**Seminar link.** LO4; pairs with [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/) (hardness culture), [Future cryptography]({{ site.baseurl }}/contents/en/chapter06/06_06_Future_Cryptography/), [Riemann]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/) (primes as pure math).
+**Related lessons.** LO4; pairs with [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/) (hardness culture), [Future cryptography]({{ site.baseurl }}/contents/en/chapter06/06_06_Future_Cryptography/), [Riemann]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/) (primes as pure math).
 
 ---
 
@@ -315,13 +315,13 @@ Full URL bibliography from video research (including secondary finds): `research
 14. Wikipedia — Diffie–Hellman key exchange: https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange
 15. Wikipedia — Post-quantum cryptography: https://en.wikipedia.org/wiki/Post-quantum_cryptography
 
-### Course
+### In this collection
 
-16. Course: [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/), [Future cryptography]({{ site.baseurl }}/contents/en/chapter06/06_06_Future_Cryptography/), [Riemann]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/), [Overview]({{ site.baseurl }}/contents/en/chapter03/03_00_Overview/). Pack: `research/video-research/number-theory-cryptography/`.
+16. Related lesson: [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/), [Future cryptography]({{ site.baseurl }}/contents/en/chapter06/06_06_Future_Cryptography/), [Riemann]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/), [Overview]({{ site.baseurl }}/contents/en/chapter03/03_00_Overview/). Pack: `research/video-research/number-theory-cryptography/`.
 
 ## Further directions
 
-- Seminar path uses this flagship for LO4 mechanism writing.  
+- This lesson is a good place to practice explaining one mechanism in writing.  
 - Stretch: implement toy RSA with tiny primes (not secure); then discuss why toy sizes fail and why padding matters.  
 - Continue to [Graph Theory → Networks]({{ site.baseurl }}/contents/en/chapter03/03_06_Graph_Theory_Networks/) or jump to [Future cryptography]({{ site.baseurl }}/contents/en/chapter06/06_06_Future_Cryptography/) for PQC depth.  
 - Restate the core mechanism of this essay in one paragraph; note one precise question you still have.

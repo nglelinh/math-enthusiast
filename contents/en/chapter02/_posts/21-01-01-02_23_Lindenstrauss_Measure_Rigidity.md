@@ -33,7 +33,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Group actions; the idea of an invariant measure and of ergodicity; hyperbolic geometry of the upper half-plane at slogan level ($$\mathrm{SL}_2(\mathbb{Z})\backslash\mathbb{H}$$). Homogeneous spaces $$\Gamma\backslash G$$ as “lattices acting on Lie groups” can be taken as a picture rather than a theory.
 
-**Seminar links.** [Furstenberg & Margulis]({{ site.baseurl }}/contents/en/chapter08/08_05_Furstenberg_Margulis/) for the Abel 2020 worldview (dynamics as a tool for number theory). [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/) for a different ergodic-to-arithmetic export. [Venkatesh]({{ site.baseurl }}/contents/en/chapter02/02_07_Venkatesh_Number_Theory/) for homogeneous dynamics in a later Fields portrait.
+**Related lessons.** [Furstenberg & Margulis]({{ site.baseurl }}/contents/en/chapter08/08_05_Furstenberg_Margulis/) for the Abel 2020 worldview (dynamics as a tool for number theory). [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/) for a different ergodic-to-arithmetic export. [Venkatesh]({{ site.baseurl }}/contents/en/chapter02/02_07_Venkatesh_Number_Theory/) for homogeneous dynamics in a later Fields portrait.
 
 ---
 
@@ -178,14 +178,14 @@ Elon Lindenstrauss (born 1970) earned his 1999 PhD at the Hebrew University unde
 6. R. Holowinsky and K. Soundararajan, “Mass equidistribution for Hecke eigenforms,” *Ann. of Math.* 172 (2010) — holomorphic QUE, different methods.
 7. M. Ratner, measure and orbit classification for unipotent flows; H. Furstenberg, $$\times 2,\times 3$$ and disjointness; G. Margulis, unipotent flows and Oppenheim.
 8. B. Host and B. Kra, structure theorem for multiple ergodic averages (nilfactors).
-9. Course: [Furstenberg & Margulis]({{ site.baseurl }}/contents/en/chapter08/08_05_Furstenberg_Margulis/), [Chapter 8 overview]({{ site.baseurl }}/contents/en/chapter08/), [Venkatesh]({{ site.baseurl }}/contents/en/chapter02/02_07_Venkatesh_Number_Theory/).
+9. Related lesson: [Furstenberg & Margulis]({{ site.baseurl }}/contents/en/chapter08/08_05_Furstenberg_Margulis/), [Chapter 8 overview]({{ site.baseurl }}/contents/en/chapter08/), [Venkatesh]({{ site.baseurl }}/contents/en/chapter02/02_07_Venkatesh_Number_Theory/).
 
 ---
 
 ## Further directions
 
 - Read a short exposition of Ratner’s theorem before EKL, so the missing diagonal classification is felt as a gap rather than as a synonym.
-- Seminar option: a one-page status sheet “Littlewood after EKL” that lists what a full proof would still need—without inventing one.
+- Writing option: a one-page status sheet “Littlewood after EKL” that lists what a full proof would still need—without inventing one.
 
 ## Video tham khảo
 

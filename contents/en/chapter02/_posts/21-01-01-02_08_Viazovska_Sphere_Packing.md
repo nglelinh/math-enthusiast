@@ -117,7 +117,7 @@ Terence Tao, in a [Big Think conversation](https://www.youtube.com/watch?v=OOMx2
 
 Once cell phones send digital signals, each message is a string of bits. You want distinct signals far apart in that high-dimensional cube so interference does not confuse one for another. Tao’s slogan is that this is still sphere packing—high-dimensional and discrete—and that packing mathematics supplies both constructions and **theoretical limits** on bits per second through a slice of spectrum (hence, in the economic layer, how one might price that spectrum). The wireless industry, in that telling, is in the business of packing oranges in very high dimensions.
 
-Two literacy guards. First, Viazovska’s Fields work is about **continuous** Euclidean packing in dimensions 8 and 24, not a theorem that she designed 5G. Second, the historical compression in a popular talk (dates, “British sailor,” exact efficiencies) should be checked against the dedicated packing literature when you need a citation. The course hub is [Six Math Essentials]({{ site.baseurl }}/contents/en/chapter04/04_01_Six_Math_Essentials/); the studio is [Explore sphere packing]({{ site.baseurl }}/contents/en/chapter07/07_03_Explore_Sphere_Packing/).
+Two literacy guards. First, Viazovska’s Fields work is about **continuous** Euclidean packing in dimensions 8 and 24, not a theorem that she designed 5G. Second, the historical compression in a popular talk (dates, “British sailor,” exact efficiencies) should be checked against the dedicated packing literature when you need a citation. The collection hub is [Six Math Essentials]({{ site.baseurl }}/contents/en/chapter04/04_01_Six_Math_Essentials/); the studio is [Explore sphere packing]({{ site.baseurl }}/contents/en/chapter07/07_03_Explore_Sphere_Packing/).
 
 ---
 
@@ -379,7 +379,7 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### Research pack
 
-14. Course pack: `research/video-research/Viazovska_Sphere_Packing/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
+14. Related lesson: pack: `research/video-research/Viazovska_Sphere_Packing/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
 
 1. **M. Viazovska** (2017). The sphere packing problem in dimension 8. *Annals of Mathematics*.  
 2. **H. Cohn, A. Kumar, S. D. Miller, D. Radchenko, M. Viazovska.** The sphere packing problem in dimension 24. *Annals of Mathematics*.  

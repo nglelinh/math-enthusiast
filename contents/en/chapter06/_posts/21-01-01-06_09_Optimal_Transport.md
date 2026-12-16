@@ -224,7 +224,7 @@ Training a generative model is, abstractly, making a pushforward measure $$G_\#\
 
 ## Knowledge extracted from video research
 
-Seminar-facing distillation (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/optimal-transport/analysis.md`.
+Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/optimal-transport/analysis.md`.
 
 ### Status
 
@@ -277,7 +277,7 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 2. Peyré & Cuturi. *Computational Optimal Transport* (now classic applied monograph/survey).
 3. Santambrogio. *Optimal Transport for Applied Mathematicians*.
 4. Foundational: Monge; Kantorovich; Brenier.
-5. Course links: [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/), [High-dimensional geometry]({{ site.baseurl }}/contents/en/chapter06/06_08_High_Dimensional_Geometry/), [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/).
+5. Related lessons: [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/), [High-dimensional geometry]({{ site.baseurl }}/contents/en/chapter06/06_08_High_Dimensional_Geometry/), [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/).
 
 ---
 
@@ -299,7 +299,7 @@ Full URL bibliography from video research: `research/video-research/optimal-tran
 - Carmin.tv OT intro lectures: https://www.carmin.tv/en/video/introduction-to-optimal-transport-theory-lecture-2
 - Wikipedia — Earth mover's distance: https://en.wikipedia.org/wiki/Earth_mover%27s_distance
 
-### Course
+### In this collection
 
 - Research pack: `research/video-research/optimal-transport/` (especially `references.md`, `learning_path.md`).
 

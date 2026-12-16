@@ -106,7 +106,7 @@ Uhlenbeck gauge theory, Kashiwara $$D$$-modules, and Atiyah–Singer are left to
 - Alquier, P. (2024). User-friendly introduction to PAC–Bayes bounds. *Foundations and Trends in Machine Learning*. [arXiv:2110.11216](https://arxiv.org/abs/2110.11216).
 - Kovachki, N., et al. (2023). Neural operator. *JMLR*, 24(89).
 - Rampášek, L., et al. (2022). Recipe for a general, powerful, scalable graph transformer. *NeurIPS*. [arXiv:2205.12454](https://arxiv.org/abs/2205.12454).
-- Course: [Talagrand]({{ site.baseurl }}/contents/en/chapter08/08_09_Talagrand_Probability/), [Caffarelli]({{ site.baseurl }}/contents/en/chapter08/08_08_Caffarelli_PDE/), [Lovász–Wigderson]({{ site.baseurl }}/contents/en/chapter08/08_06_Lovasz_Wigderson/).
+- Related: [Talagrand]({{ site.baseurl }}/contents/en/chapter08/08_09_Talagrand_Probability/), [Caffarelli]({{ site.baseurl }}/contents/en/chapter08/08_08_Caffarelli_PDE/), [Lovász–Wigderson]({{ site.baseurl }}/contents/en/chapter08/08_06_Lovasz_Wigderson/).
 
 ## Video tham khảo
 

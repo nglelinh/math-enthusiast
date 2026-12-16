@@ -141,4 +141,4 @@ Hạt, tán xạ và trường được dựng lại từ chính cấu trúc c�
 
 1. Bratteli & Robinson, *Operator Algebras and Quantum Statistical Mechanics* (Đại số toán tử và cơ học thống kê lượng tử).  
 2. Haag, *Local Quantum Physics* (Vật lý lượng tử địa phương).  
-3. Trong khóa học: [Không gian Hilbert và cơ học lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/), [Hình học không giao hoán]({{ site.baseurl }}/contents/vi/chapter06/06_25_Noncommutative_Geometry_Map/), [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).  
+3. Trong tuyển tập: [Không gian Hilbert và cơ học lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/), [Hình học không giao hoán]({{ site.baseurl }}/contents/vi/chapter06/06_25_Noncommutative_Geometry_Map/), [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).  

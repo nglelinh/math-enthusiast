@@ -103,7 +103,7 @@ Path space $$C([0,T],\mathbb{R}^d)$$ is infinite-dimensional. There is no transl
 
 ## 4. Rigorous footholds
 
-| Setting | Mathematical object | Status (seminar) |
+| Setting | Mathematical object | Status |
 |---------|---------------------|------------------|
 | Brownian motion | **Wiener measure** on continuous paths | Fully rigorous; expectation of functionals well-defined |
 | Imaginary-time QM | Feynman–Kac formula linking semigroups $$e^{-\tau H/\hbar}$$ to path expectations | Theorems under hypotheses on $$V$$ |
@@ -149,4 +149,4 @@ In QFT, path integrals formally compute correlation functions by integrating ove
 1. Feynman & Hibbs — *Quantum Mechanics and Path Integrals* (physics classic).  
 2. Simon — *Functional Integration and Quantum Physics*.  
 3. Glimm & Jaffe — constructive tradition.  
-4. Course: [Hilbert / QM]({{ site.baseurl }}/contents/en/chapter06/06_18_Hilbert_Spectral_QM/), [Instantons]({{ site.baseurl }}/contents/en/chapter06/06_21_Instantons_Anomalies/), [RG]({{ site.baseurl }}/contents/en/chapter06/06_22_Renormalization_Group/), [YM mass gap]({{ site.baseurl }}/contents/en/chapter01/01_10_Yang_Mills_Mass_Gap/).  
+4. Related lesson: [Hilbert / QM]({{ site.baseurl }}/contents/en/chapter06/06_18_Hilbert_Spectral_QM/), [Instantons]({{ site.baseurl }}/contents/en/chapter06/06_21_Instantons_Anomalies/), [RG]({{ site.baseurl }}/contents/en/chapter06/06_22_Renormalization_Group/), [YM mass gap]({{ site.baseurl }}/contents/en/chapter01/01_10_Yang_Mills_Mass_Gap/).  

@@ -277,12 +277,12 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### Research pack
 
-14. Course pack: `research/video-research/Modern_Combinatorics_Geometry/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
+14. Related lesson: pack: `research/video-research/Modern_Combinatorics_Geometry/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
 
 1. **T. Tao and V. Vu**, *Additive Combinatorics*, Cambridge University Press.
 2. Surveys on incidence geometry and the polynomial method (Guth; Zahl; Tao’s blog notes).
 3. **S. Hoory, N. Linial, A. Wigderson**, “Expander graphs and their applications,” *Bull. AMS* — standard survey entry.
-4. Cross-links in this course: [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/), [Maynard]({{ site.baseurl }}/contents/en/chapter02/02_09_Maynard_Primes/), [Viazovska]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/), [Wang]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/), [Kakeya map]({{ site.baseurl }}/contents/en/chapter01/01_08_Kakeya_Conjecture/).
+4. Cross-links in this collection: [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/), [Maynard]({{ site.baseurl }}/contents/en/chapter02/02_09_Maynard_Primes/), [Viazovska]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/), [Wang]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/), [Kakeya map]({{ site.baseurl }}/contents/en/chapter01/01_08_Kakeya_Conjecture/).
 5. Classical: Appel–Haken four color theorem expositions (for the “topology constrains coloring” peak).
 
 ---
@@ -291,7 +291,7 @@ Full URL bibliography from video research (including secondary finds): `research
 
 - Jump to [Explorations (Chapter 7)]({{ site.baseurl }}/contents/en/chapter07/) for discrete-geometry studio topics.
 - Build a personal reading list of five survey first pages—one per method family on this map.
-- Seminar option: present a 10-minute “method passport” (definitions only, no full proofs) for either incidences or expanders.
+- Writing option: present a 10-minute “method passport” (definitions only, no full proofs) for either incidences or expanders.
 - Note open questions this survey raises: high-dimensional incidence bounds, explicit expanders with extreme parameters, and the ongoing dialogue between Kakeya-type analysis and discrete geometry.
 
 ## Video tham khảo

@@ -185,4 +185,4 @@ Hệ tiên đề của von Neumann đã biến cơ học ma trận và cơ học
 
 1. Hall, *Quantum Theory for Mathematicians* (Lý thuyết lượng tử cho nhà toán học).  
 2. Reed & Simon, *Methods of Modern Mathematical Physics* (Các phương pháp của vật lý toán hiện đại), tập I.  
-3. Trong khóa học: [Thông tin lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_03_Quantum_Information/), [Nguyên lý bất định]({{ site.baseurl }}/contents/vi/chapter06/06_29_Uncertainty_Principles/), [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/), [Lý thuyết gauge như hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/).  
+3. Trong tuyển tập: [Thông tin lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_03_Quantum_Information/), [Nguyên lý bất định]({{ site.baseurl }}/contents/vi/chapter06/06_29_Uncertainty_Principles/), [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/), [Lý thuyết gauge như hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/).  

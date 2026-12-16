@@ -150,7 +150,7 @@ Characters are roots of unity $$\chi_k(m) = e^{2\pi i km/n}$$. The **discrete Fo
 1. **Prototype of “dual of dual = original.”** Trains the involution pattern before AdS/CFT-style theory equivalence.  
 2. **Computational leverage.** Convolution theorems are the same moral as strong/weak dualities: move the hard operation.  
 3. **Number theory.** Dirichlet characters, adelic Fourier analysis, and Tate’s thesis sit on Pontryagin foundations—neighbors of Langlands culture without claiming Langlands.  
-4. **Signals and PDE.** Course links to Fourier in applications chapters without redoing analysis.
+4. **Signals and PDE.** The collection links to Fourier in applications chapters without redoing analysis.
 
 ---
 
@@ -165,7 +165,7 @@ Characters are roots of unity $$\chi_k(m) = e^{2\pi i km/n}$$. The **discrete Fo
 
 ---
 
-## Course landscape
+## Where this fits in the collection
 
 | Lesson | Link |
 |--------|------|

@@ -103,7 +103,7 @@ $$
 
 Một mạng vận chuyển "chạy mượt" trên tập ảnh CelebA **không** phải là một định lý về tính chính quy của phương trình Monge–Ampère. Một cơ chế đóng gói khóa vượt qua tiêu chuẩn NIST **không** phải là một định lý xếp cầu tối ưu. Một GNN đạt điểm cao trên tập ZINC **không** chứng minh tính sắc hay bất biến bảo giác của chuyển pha. Các kết quả Huy chương Fields là những phát biểu toán học chặt chẽ; các hệ thống tin học là những xấp xỉ kỹ thuật đã được tinh chỉnh để vận hành thực tế.
 
-Bài tùy chọn này cố ý không bàn về Hong Wang (bài toán Kakeya), Yu Deng (phương trình Boltzmann), cảm biến nén (Candès–Tao) hay các Huy chương Fields năm 2026 vì các nội dung đó thuộc các trang khác của khóa học.
+Bài tùy chọn này cố ý không bàn về Hong Wang (bài toán Kakeya), Yu Deng (phương trình Boltzmann), cảm biến nén (Candès–Tao) hay các Huy chương Fields năm 2026 vì các nội dung đó thuộc các trang khác của tuyển tập.
 
 ---
 
@@ -112,7 +112,7 @@ Bài tùy chọn này cố ý không bàn về Hong Wang (bài toán Kakeya), Yu
 - Korotin, A., Selikhanovych, D., & Burnaev, E. (2023). Neural optimal transport. *ICLR*. [arXiv:2201.12220](https://arxiv.org/abs/2201.12220).
 - NIST. (2024). *FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard*. [doi:10.6028/NIST.FIPS.203](https://doi.org/10.6028/NIST.FIPS.203).
 - Rampášek, L., Galkin, M., Dwivedi, V. P., Luu, A. T., Wolf, G., & Beaini, D. (2022). Recipe for a general, powerful, scalable graph transformer. *NeurIPS*. [arXiv:2205.12454](https://arxiv.org/abs/2205.12454).
-- Chân dung khóa học (không lặp ở đây): [Figalli]({{ site.baseurl }}/contents/vi/chapter02/02_20_Figalli_Optimal_Transport/), [Viazovska]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/).
+- Chân dung trong tuyển tập (không lặp ở đây): [Figalli]({{ site.baseurl }}/contents/vi/chapter02/02_20_Figalli_Optimal_Transport/), [Viazovska]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/).
 
 ## Video tham khảo
 

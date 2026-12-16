@@ -280,7 +280,7 @@ Không phải 3, không phải 5, không phải 11: chỉ có **bốn** là ngo�
 | Donaldson / SW | Không gian moduli các liên thông / đơn cực trên đa tạp 4 chiều đóng |
 | Piccirillo (nút Conway) | Vết của nút + bất biến $$s$$ của Khovanov–Rasmussen |
 
-Cùng loại câu hỏi (nhúng trơn trong chiều 4), nhưng công cụ khác nhau. Khóa học xếp cả hai dưới chủ đề "chiều bốn đặc biệt".
+Cùng loại câu hỏi (nhúng trơn trong chiều 4), nhưng công cụ khác nhau. Tuyển tập xếp cả hai dưới chủ đề "chiều bốn đặc biệt".
 
 ---
 
@@ -297,7 +297,7 @@ Cùng loại câu hỏi (nhúng trơn trong chiều 4), nhưng công cụ khác 
 
 ---
 
-## 10. Liên hệ trong khóa học
+## 10. Liên hệ trong tuyển tập
 
 | Bài | Liên hệ |
 |--------------|-----|

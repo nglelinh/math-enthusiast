@@ -220,7 +220,7 @@ Before trusting a simulation, nondimensionalize. Logistic growth has a natural t
 
 ## Knowledge extracted from video research
 
-Seminar-facing distillation (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/mathematical-biology/analysis.md`.
+Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/mathematical-biology/analysis.md`.
 
 ### Status
 
@@ -274,7 +274,7 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 3. M. Feinberg. Chemical reaction network theory expositions.
 4. N. G. van Kampen. *Stochastic Processes in Physics and Chemistry* (master equations).
 5. Turing (1952). The chemical basis of morphogenesis.
-6. Course links: [Network science]({{ site.baseurl }}/contents/en/chapter06/06_05_Network_Science/), [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/), [Optimal transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/) (for distribution comparison in data).
+6. Related lessons: [Network science]({{ site.baseurl }}/contents/en/chapter06/06_05_Network_Science/), [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/), [Optimal transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/) (for distribution comparison in data).
 
 ---
 
@@ -296,7 +296,7 @@ Full URL bibliography from video research: `research/video-research/mathematical
 - Wikipedia — Lotka–Volterra equations: https://en.wikipedia.org/wiki/Lotka%E2%80%93Volterra_equations
 - Wikipedia — Chemical master equation: https://en.wikipedia.org/wiki/Chemical_master_equation
 
-### Course
+### In this collection
 
 - Research pack: `research/video-research/mathematical-biology/` (especially `references.md`, `learning_path.md`).
 

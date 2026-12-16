@@ -154,7 +154,7 @@ The pedagogical point is not nostalgia for ancient hardware. It is that **models
 
 Much of TAOCP is **combinatorics in executable form**: generating all trees, permutations, partitions; traversing graphs; hashing; combinatorial number systems. Analysis asks how many structures exist and how long generation or search takes.
 
-Connections for this course:
+Connections for this collection:
 
 - Graph algorithms link to [networks]({{ site.baseurl }}/contents/en/chapter03/03_06_Graph_Theory_Networks/).  
 - Search and backtracking meet hardness when problems are NP-complete ([Cook–Karp]({{ site.baseurl }}/contents/en/chapter09/09_04_Cook_Karp_NP/)).  
@@ -168,7 +168,7 @@ Knuth’s style treats the boundary between “programming trick” and “combi
 
 Knuth later advocated **literate programming**: write programs as literature explaining themselves, with tools (WEB, CWEB) that tangle code for compilers and weave documentation for humans. The idea is epistemological as much as stylistic: the primary audience of source text is the human reader who must understand *why* the algorithm is correct and efficient.
 
-For a mathematics course, the moral is portable even if you never use WEB: **proofs and programs both need exposition**. Comments that restate syntax are noise; explanations of invariants and complexity are signal.
+For a mathematics reader, the moral is portable even if you never use WEB: **proofs and programs both need exposition**. Comments that restate syntax are noise; explanations of invariants and complexity are signal.
 
 ---
 
@@ -261,7 +261,7 @@ Complete list: `research/video-research/knuth-algorithms/references.md`.
 3. D. Knuth, papers on analysis of algorithms; literate programming essays.  
 4. T. Cormen, C. Leiserson, R. Rivest, C. Stein, *Introduction to Algorithms* (CLRS)—modern standard course text in the same spirit.  
 5. R. Sedgewick & P. Flajolet, *An Introduction to the Analysis of Algorithms*—analytic combinatorics flavor.  
-6. Course: [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/); [Cook–Karp]({{ site.baseurl }}/contents/en/chapter09/09_04_Cook_Karp_NP/).
+6. Related lesson: [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/); [Cook–Karp]({{ site.baseurl }}/contents/en/chapter09/09_04_Cook_Karp_NP/).
 
 ---
 

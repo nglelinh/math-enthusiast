@@ -294,9 +294,9 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 14. Wikipedia — Lagrange multiplier: https://en.wikipedia.org/wiki/Lagrange_multiplier
 15. Wikipedia — Stochastic gradient descent: https://en.wikipedia.org/wiki/Stochastic_gradient_descent
 
-### Trong khóa
+### Trong tuyển tập
 
-16. Khóa: [Đại số tuyến tính]({{ site.baseurl }}/contents/vi/chapter03/03_03_Linear_Algebra_AI/), [Xác suất]({{ site.baseurl }}/contents/vi/chapter03/03_04_Probability_Data_Science/), [Đồ thị]({{ site.baseurl }}/contents/vi/chapter03/03_06_Graph_Theory_Networks/), [Optimal Transport]({{ site.baseurl }}/contents/vi/chapter06/06_09_Optimal_Transport/). Gói: `research/video-research/optimization-operations-ai/`.
+16. Bài liên quan: [Đại số tuyến tính]({{ site.baseurl }}/contents/vi/chapter03/03_03_Linear_Algebra_AI/), [Xác suất]({{ site.baseurl }}/contents/vi/chapter03/03_04_Probability_Data_Science/), [Đồ thị]({{ site.baseurl }}/contents/vi/chapter03/03_06_Graph_Theory_Networks/), [Optimal Transport]({{ site.baseurl }}/contents/vi/chapter06/06_09_Optimal_Transport/). Gói: `research/video-research/optimization-operations-ai/`.
 
 ## Hướng đi tiếp
 

@@ -26,7 +26,7 @@ Bạn không cần chứng minh tương ứng AdS/CFT hay giả thuyết đối 
 
 Sau bài này, bạn có thể:
 
-- Chọn một cặp đối ngẫu trong khóa học và nêu rõ **cái gì được hoán đổi**.
+- Chọn một cặp đối ngẫu trong tuyển tập và nêu rõ **cái gì được hoán đổi**.
 - Lập một **từ điển hai cột** (ít nhất 6 dòng) gồm các đối tượng hoặc phát biểu tương ứng.
 - Gắn nhãn cho mỗi khẳng định quan trọng: **định lý / chương trình nghiên cứu / giả thuyết / từ điển vật lý / phép so sánh**.
 - Phân biệt **đối xứng của một lý thuyết** với **sự tương đương giữa hai lý thuyết**.
@@ -98,7 +98,7 @@ Xét hai dãy độ dài 4 trên $$\mathbb{Z}/4\mathbb{Z}$$: $$x = (1, 1, 0, 0)$
   - $$\hat y = (1+1,\; 1-1,\; 1+1,\; 1-1) = (2,\; 0,\; 2,\; 0)$$.
   Nhân từng tọa độ (phép nhân cực gọn!): $$\hat x \odot \hat y = (4,\; 0,\; 0,\; 0)$$. Biến đổi ngược $$\frac{1}{4}\sum_{k=0}^{3} (\hat x \odot \hat y)_k\, i^{mk} = \frac{1}{4}(4, 4, 4, 4) = (1, 1, 1, 1)$$ — **trùng khít từng con số!**
 
-Các cặp lớn đã gặp trong khóa học để bạn lựa chọn:
+Các cặp lớn đã gặp trong tuyển tập để bạn lựa chọn:
 
 | Cặp | Cái được hoán đổi | Lưu ý về trạng thái |
 |-----|--------------|----------------------|
@@ -118,7 +118,7 @@ Các cặp lớn đã gặp trong khóa học để bạn lựa chọn:
 
 | Nhãn | Dùng khi |
 |------|----------|
-| **Định lý** | Đã được chứng minh dưới các giả thiết nêu rõ (trích bài trong khóa hoặc tên chuẩn của định lý) |
+| **Định lý** | Đã được chứng minh dưới các giả thiết nêu rõ (trích bài trong tuyển tập hoặc tên chuẩn của định lý) |
 | **Chương trình / giả thuyết** | Còn mở, hoặc mới chứng minh được một phần |
 | **Từ điển vật lý** | Được chấp nhận rộng rãi trong vật lý lý thuyết; trạng thái về mặt toán học có thể khác |
 | **Phép so sánh** | Chỉ để dễ hình dung khi giảng dạy, không được coi là định lý |
@@ -175,7 +175,7 @@ Mỗi mục gồm: dự định → việc đã làm → kết quả → nhãn �
 
 ---
 
-## 5. Liên kết trong khóa học
+## 5. Liên kết trong tuyển tập
 
 | Tài liệu | Vai trò |
 |------------|---------|

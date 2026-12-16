@@ -193,7 +193,7 @@ Huy chương năm 1998 tôn vinh những bộ **từ điển đồ thị–tích
 5. V. Vassiliev, bất biến nút kiểu hữu hạn; D. Bar-Natan, hệ trọng và phức sơ đồ.
 6. M. Kontsevich, “Homological algebra of mirror symmetry,” *Proc. ICM Zürich 1994* — chương trình liên quan, không phải gạch thứ ba 1998.
 7. J. Denef và F. Loeser, các bài về tích phân motivic (sau bài giảng Orsay của Kontsevich).
-8. Khóa học: [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/), [Đối xứng gương]({{ site.baseurl }}/contents/vi/chapter06/06_13_Mirror_Symmetry/).
+8. Bài liên quan: [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/), [Đối xứng gương]({{ site.baseurl }}/contents/vi/chapter06/06_13_Mirror_Symmetry/).
 
 ---
 

@@ -42,7 +42,7 @@ Tại sao mô hình tưởng chừng "phi thực tế" này lại cực kỳ quy
 
 Cuối thập niên 1970–80, complexity không chỉ hỏi “bài này thuộc P hay NP-đầy đủ?”. Người ta hỏi **tài nguyên tinh**: số bit ngẫu nhiên, số bit giao tiếp, độ sâu mạch, số truy vấn. Yao là một trong những người biến các câu hỏi đó thành **định lý và phương pháp**, không chỉ heuristic kỹ thuật.
 
-Citation Turing 2000 nhấn ba cột: pseudorandomness dựa hardness, cryptography, communication complexity. Bài này tập trung **minimax + communication**, vì chúng là “toán thuần” rõ nhất cho khóa học Math Enthusiast: định lý cấu trúc, chặn dưới thông tin, và một chuyển đổi maxim–min đẹp như lý thuyết trò chơi. Phần PRG/crypto sẽ chạm nhẹ và trỏ sang [mật mã]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/) cùng bài Wigderson.
+Citation Turing 2000 nhấn ba cột: pseudorandomness dựa hardness, cryptography, communication complexity. Bài này tập trung **minimax + communication**, vì chúng là “toán thuần” rõ nhất cho tuyển tập Math Enthusiast: định lý cấu trúc, chặn dưới thông tin, và một chuyển đổi maxim–min đẹp như lý thuyết trò chơi. Phần PRG/crypto sẽ chạm nhẹ và trỏ sang [mật mã]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/) cùng bài Wigderson.
 
 Hình ảnh hữu ích: nếu Knuth dạy ta *phân tích* thuật toán, Cook–Karp dạy ta *độ khó worst-case có điều kiện*, thì Yao dạy ta **tách mô hình tài nguyên** và **đổi thứ tự lượng tử hóa** (minimax) để chứng minh cái không thể.
 
@@ -154,7 +154,7 @@ Mỗi bên thấy mọi input *trừ* input trán mình—mô hình lạ nhưng 
 
 Yao còn gắn với quan điểm **computational indistinguishability**: hai phân phối “giống nhau” nếu mọi test hiệu quả không phân biệt được với lợi thế không đáng kể. Từ đó: định nghĩa modern của bit generator an toàn, và cầu “hardness ⇒ pseudorandomness” mà chương trình derandomization (Impagliazzo, Wigderson, …) khai thác.
 
-Khẩu hiệu khóa học: **hardness không chỉ là rào cản; hardness là nguyên liệu**. Hàm đủ khó có thể ép bit trông ngẫu nhiên với mọi observer poly-time. Xem [mật mã số học]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/) và [Wigderson]({{ site.baseurl }}/contents/vi/chapter09/09_13_Wigderson_Complexity/). Turing 2000 vinh danh đúng sự thống nhất đó—không chỉ một paper communication.
+Khẩu hiệu: **hardness không chỉ là rào cản; hardness là nguyên liệu**. Hàm đủ khó có thể ép bit trông ngẫu nhiên với mọi observer poly-time. Xem [mật mã số học]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/) và [Wigderson]({{ site.baseurl }}/contents/vi/chapter09/09_13_Wigderson_Complexity/). Turing 2000 vinh danh đúng sự thống nhất đó—không chỉ một paper communication.
 
 ### Yao’s millionaires và secure computation (bối cảnh)
 
@@ -216,7 +216,7 @@ Các video gợi ý nằm ở phần *Video tham khảo* cuối bài. Hãy dùng
 2. Kushilevitz & Nisan — *Communication Complexity* (sách nền).  
 3. Rao & Yehudayoff — *Communication Complexity* (Cambridge; hiện đại, information).  
 4. Yao — papers nền về minimax principle và communication protocols (thập niên 1970–80).  
-5. Khóa: [độ phức tạp]({{ site.baseurl }}/contents/vi/chapter06/06_07_Complexity_Theory/); [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/); [Wigderson]({{ site.baseurl }}/contents/vi/chapter09/09_13_Wigderson_Complexity/); [mật mã]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/).
+5. Bài liên quan: [độ phức tạp]({{ site.baseurl }}/contents/vi/chapter06/06_07_Complexity_Theory/); [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/); [Wigderson]({{ site.baseurl }}/contents/vi/chapter09/09_13_Wigderson_Complexity/); [mật mã]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/).
 
 ---
 

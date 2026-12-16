@@ -137,4 +137,4 @@ Euclidean quantum field theory formally looks like a continuum statistical field
 
 1. Baxter — *Exactly Solved Models in Statistical Mechanics*.  
 2. Georgii — *Gibbs Measures and Phase Transitions*.  
-3. Course: [Math physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [RG]({{ site.baseurl }}/contents/en/chapter06/06_22_Renormalization_Group/), [Probability]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/).  
+3. Related lesson: [Math physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [RG]({{ site.baseurl }}/contents/en/chapter06/06_22_Renormalization_Group/), [Probability]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/).  

@@ -191,7 +191,7 @@ Mỗi định lý cổ điển ấy từng đòi hỏi những chứng minh hoà
 
 ## 4. Người ta chứng minh một định lý cỡ này như thế nào (chỉ nói về cách làm, không chứng minh đầy đủ)
 
-Khóa học này không chứng minh Atiyah–Singer. Nó chỉ giới thiệu **các cách tiếp cận chứng minh** mà bạn sẽ gặp sau này:
+Tuyển tập này không chứng minh Atiyah–Singer. Nó chỉ giới thiệu **các cách tiếp cận chứng minh** mà bạn sẽ gặp sau này:
 
 - **Tiếp cận cobordism và K-lý thuyết** (hướng gốc của Atiyah–Singer): rút gọn qua K-lý thuyết tôpô của symbol, bất biến cobordism, rồi tính trên các phần tử sinh.  
 - **Hạt nhân nhiệt và tiệm cận** (McKean–Singer, Atiyah–Bott–Patodi, Getzler, Bismut, …): chỉ số xuất hiện như siêu vết của toán tử nhiệt; tiệm cận thời gian ngắn của hạt nhân nhiệt cho mật độ địa phương mà tích phân của nó là lớp đặc trưng.  
@@ -226,7 +226,7 @@ Bài tổng quan khôi phục Euler, Riemann–Roch, signature và Dirac như nh
 
 ### Phỏng vấn Abel (Atiyah và Singer)
 
-Buổi phỏng vấn nói về quá trình khám phá, sự hợp tác và đối thoại với vật lý, chứ không phải chứng minh trên bảng. Những điểm đáng đưa vào seminar: citation nhấn mạnh **liên kết**; vật lý là cuộc đối thoại đến sau, chứ không phải “vật lý chứng minh định lý”; lý thuyết dây và QFT là những đối tác về sau (anomaly, toán tử Dirac).
+Buổi phỏng vấn nói về quá trình khám phá, sự hợp tác và đối thoại với vật lý, chứ không phải chứng minh trên bảng. Những điểm đáng ghi nhớ: citation nhấn mạnh **liên kết**; vật lý là cuộc đối thoại đến sau, chứ không phải “vật lý chứng minh định lý”; lý thuyết dây và QFT là những đối tác về sau (anomaly, toán tử Dirac).
 
 ### Cách dùng
 
@@ -265,7 +265,7 @@ Sự chuyển đổi tư duy hiện đại ở đây rất sâu: câu hỏi hay 
 
 ---
 
-## 7. Vị trí trong khóa học
+## 7. Vị trí trong tuyển tập
 
 | Bài gần | Liên hệ với chỉ số |
 |---------|---------------------|
@@ -276,7 +276,7 @@ Sự chuyển đổi tư duy hiện đại ở đây rất sâu: câu hỏi hay 
 | [Đối ngẫu như một nguyên lý]({{ site.baseurl }}/contents/vi/chapter06/06_12_Duality_Principle/) | Poincaré, EM, S-duality, Langlands đối ngẫu dưới một mái nhà |
 | [Kashiwara và $$D$$-module]({{ site.baseurl }}/contents/vi/chapter08/08_10_Kashiwara_DModules/) | Một ngôn ngữ đại số khác cho PDE tuyến tính |
 
-Việc so sánh trong seminar luôn đáng làm: **lý thuyết chỉ số tính chiều bằng tôpô; giải tích hình học kiểm soát tính compact và độ chính quy.** Cả hai đều cần trước khi moduli trở thành một định lý thay vì một giấc mơ.
+Việc so sánh này luôn đáng làm: **lý thuyết chỉ số tính chiều bằng tôpô; giải tích hình học kiểm soát tính compact và độ chính quy.** Cả hai đều cần trước khi moduli trở thành một định lý thay vì một giấc mơ.
 
 ---
 

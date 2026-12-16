@@ -36,7 +36,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Euclidean geometry, area/volume intuition, and logarithms. No graduate measure theory course is required—Hausdorff dimension and $$\delta$$-tubes are built from concrete examples below.
 
-**Course links.** Continue to the [Ch.2 Wang lecture]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/) and [Ch.7 Kakeya studio]({{ site.baseurl }}/contents/en/chapter07/07_02_Explore_Kakeya/). Compare solved vs. open research culture with the [Four Color Theorem]({{ site.baseurl }}/contents/en/chapter01/01_09_Four_Color_Theorem/).
+**Related lessons.** Continue to the [Ch.2 Wang lecture]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/) and [Ch.7 Kakeya studio]({{ site.baseurl }}/contents/en/chapter07/07_02_Explore_Kakeya/). Compare solved vs. open research culture with the [Four Color Theorem]({{ site.baseurl }}/contents/en/chapter01/01_09_Four_Color_Theorem/).
 
 ---
 
@@ -483,7 +483,7 @@ From the same Quanta reconstruction (details in Ch.2 Wang + arXiv:2502.17655):
 
 ---
 
-## 6. How this problem page relates to the rest of the course
+## 6. How this problem page relates to the rest of the collection
 
 | Location | Role |
 |----------|------|
@@ -561,7 +561,7 @@ Use for **intuition only**; theorems live in Ch.2 Wang + arXiv.
 
 *Figure. Popular-video card on Bourgain’s improvements in the Kakeya dimension race (TOÁN PRO).*
 
-**Caution (especially VI auto-captions).** Names/years often mangled (e.g. “Kakja”, “1977” for Kakeya 1917, “Hous Dof”, “Minsky”, “Josu”, “Furier”, “caca needle”). Prefer course names: **Kakeya (1917)**, **Besicovitch**, **Perron tree**, **Hausdorff**, **Minkowski**, **Davies**, **Wolff**, **Bourgain**, **Joshua Zahl**, **Hong Wang**, **Fourier**, **Terry Tao**.
+**Caution (especially VI auto-captions).** Names/years often mangled (e.g. “Kakja”, “1977” for Kakeya 1917, “Hous Dof”, “Minsky”, “Josu”, “Furier”, “caca needle”). Prefer standard names: **Kakeya (1917)**, **Besicovitch**, **Perron tree**, **Hausdorff**, **Minkowski**, **Davies**, **Wolff**, **Bourgain**, **Joshua Zahl**, **Hong Wang**, **Fourier**, **Terry Tao**.
 
 ---
 
@@ -605,7 +605,7 @@ Full bibliography: `research/video-research/Kakeya_Conjecture/references.md`.
 9. IAS Ideas: https://www.ias.edu/ideas/three-dimensional-breakthrough  
 10. Wikipedia — [Kakeya set](https://en.wikipedia.org/wiki/Kakeya_set)  
 
-### Course
+### In this collection
 
 11. [Wang Ch.2]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/); [Explore Kakeya]({{ site.baseurl }}/contents/en/chapter07/07_02_Explore_Kakeya/). Pack: `research/video-research/Kakeya_Conjecture/`.
 

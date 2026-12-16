@@ -311,9 +311,9 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 14. Wikipedia — Expander graph: https://en.wikipedia.org/wiki/Expander_graph
 15. Spielman — Spectral Graph Theory notes: https://cs-www.cs.yale.edu/homes/spielman/sagt/
 
-### Trong khóa
+### Trong tuyển tập
 
-16. Khóa: [Network Science]({{ site.baseurl }}/contents/vi/chapter06/06_05_Network_Science/), [Tối ưu]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/), [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/). Gói: `research/video-research/graph-theory-networks/`.
+16. Bài liên quan: [Network Science]({{ site.baseurl }}/contents/vi/chapter06/06_05_Network_Science/), [Tối ưu]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/), [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/). Gói: `research/video-research/graph-theory-networks/`.
 
 ## Hướng đi tiếp
 

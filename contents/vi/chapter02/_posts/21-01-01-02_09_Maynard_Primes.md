@@ -30,7 +30,7 @@ Sau bài học, bạn có thể:
 
 **Kiến thức cần có.** Số nguyên tố, phép chia lấy dư modulo $$p$$, sàng Eratosthenes và định lý số nguyên tố $$\pi(x) \sim x/\ln x$$.
 
-**Liên hệ với khóa học.** Đọc cùng [Green–Tao]({{ site.baseurl }}/contents/vi/chapter02/02_04_Green_Tao/) để so sánh tổ hợp cộng tính với phương pháp sàng; [Giả thuyết Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/) chỉ đóng vai trò bối cảnh về phân bố, vì kết quả khoảng cách bị chặn cổ điển không giả sử RH.
+**Liên hệ trong tuyển tập.** Đọc cùng [Green–Tao]({{ site.baseurl }}/contents/vi/chapter02/02_04_Green_Tao/) để so sánh tổ hợp cộng tính với phương pháp sàng; [Giả thuyết Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/) chỉ đóng vai trò bối cảnh về phân bố, vì kết quả khoảng cách bị chặn cổ điển không giả sử RH.
 
 ---
 
@@ -234,7 +234,7 @@ Danh sách URL đầy đủ (mọi đường dẫn tìm được khi nghiên c�
 
 ### Bộ tư liệu nghiên cứu
 
-16. Bộ tư liệu của khóa học: `research/video-research/Maynard_Primes/`.
+16. Bộ tư liệu của tuyển tập: `research/video-research/Maynard_Primes/`.
 
 1. IMU, Huy chương Fields 2022 — James Maynard.
 2. Y. Zhang, *Bounded gaps between primes* (2013).
@@ -242,7 +242,7 @@ Danh sách URL đầy đủ (mọi đường dẫn tìm được khi nghiên c�
 4. Goldston–Pintz–Yıldırım — khung GPY.
 5. Polymath8; blog và các bài tổng hợp của T. Tao.
 6. Bài tổng quan nhập môn về phương pháp sàng (Selberg; các phương pháp sàng hiện đại).
-7. Trong khóa học: [Green–Tao]({{ site.baseurl }}/contents/vi/chapter02/02_04_Green_Tao/), [Tổng quan Chương 2]({{ site.baseurl }}/contents/vi/chapter02/).
+7. Trong tuyển tập: [Green–Tao]({{ site.baseurl }}/contents/vi/chapter02/02_04_Green_Tao/), [Tổng quan Chương 2]({{ site.baseurl }}/contents/vi/chapter02/).
 
 ---
 

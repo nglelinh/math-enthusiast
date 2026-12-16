@@ -163,4 +163,4 @@ In noncommutative geometry, $$D$$ is elevated to a primary geometric datum in sp
 
 1. Lawson & Michelsohn — *Spin Geometry* (advanced).  
 2. Peskin & Schroeder — Dirac chapter (physics).  
-3. Course links above.  
+3. Related lessons above.  

@@ -140,7 +140,7 @@ About 3 min 53 s, silent for now (on-screen text is in Vietnamese; Vietnamese na
 
 Pearl’s **do-calculus** is a set of inference rules for expressions involving $$do(\cdot)$$ and ordinary conditioning, justified by graphical criteria (properties of d-separation in surgically modified graphs). In practice, textbooks show how repeated rule applications can eliminate $$do$$ operators and leave estimable observational quantities.
 
-For this course you need not memorize the three rules’ formal statements. You need the meta-theorem:
+For this collection you need not memorize the three rules’ formal statements. You need the meta-theorem:
 
 > Under an assumed causal DAG, some interventional queries reduce algorithmically to observational statistics; others are marked impossible without more data or assumptions.
 
@@ -152,7 +152,7 @@ That is mathematics of causality: **syntax and rewrite rules** for causal expres
 
 Linear regression coefficients are not automatically causal effects. A coefficient in $$Y=\beta X+\gamma Z+\varepsilon$$ estimates a causal parameter only under assumptions (no unmeasured confounding for the target contrast, correct functional form, etc.). Machine learning predictors minimize predictive risk; they can be ingredients in causal estimators (nuisance functions in double machine learning, propensity models) but **prediction ≠ causation**.
 
-Connections to course chapters:
+Connections to chapters of this collection:
 
 - [Probability & data science]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/): conditionals, Bayes, estimation.  
 - [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/): generalization under i.i.d. draws—often the *observational* regime.  
@@ -178,7 +178,7 @@ Pearl often describes a hierarchy: (1) association—what is? (2) intervention�
 
 ### Compatibility with potential outcomes
 
-Statisticians often write potential outcomes $$Y(1),Y(0)$$ for treatment and control. Pearl’s graphs and the potential-outcomes framework are largely **translatable** when assumptions are stated carefully; tribal debates sometimes obscure that both are languages for the same scientific need. For this course, fluency means: never confuse a predictive conditional with an interventional contrast, whatever notation a paper prefers.
+Statisticians often write potential outcomes $$Y(1),Y(0)$$ for treatment and control. Pearl’s graphs and the potential-outcomes framework are largely **translatable** when assumptions are stated carefully; tribal debates sometimes obscure that both are languages for the same scientific need. For this collection, fluency means: never confuse a predictive conditional with an interventional contrast, whatever notation a paper prefers.
 
 ---
 
@@ -244,7 +244,7 @@ Complete list: `research/video-research/pearl-causality/references.md`.
 1. ACM Turing Award — Judea Pearl — [amturing.acm.org](https://amturing.acm.org/).  
 2. J. Pearl, *Causality* (Cambridge); Pearl–Glymour–Jewell, *Causal Inference in Statistics: A Primer*.  
 3. Spirtes–Glymour–Scheines; modern surveys on causal graphical models; potential-outcomes texts for a parallel language.  
-4. Course: [probability]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/); [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/); [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/).
+4. Related lesson: [probability]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/); [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/); [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/).
 
 ---
 

@@ -22,7 +22,7 @@ Sau bài này bạn có thể:
 - so sánh chính xác giải Turing với Fields, Abel và giải Thiên niên kỷ của Clay về chu kỳ, độ tuổi và kiểu thành tựu;
 - rút ra đối tượng toán–thuật toán từ một câu trích dẫn ngắn;
 - giải thích vì sao một bộ công cụ (độ phức tạp, mật mã, phân tích thuật toán) có thể xứng đáng nhận giải dù không gắn với một định lý nổi tiếng;
-- áp dụng cách đọc của chương (trích dẫn → đối tượng → một ý giải thích được → liên hệ với khóa học) cho bất kỳ người đoạt giải gần đây nào.
+- áp dụng cách đọc của chương (trích dẫn → đối tượng → một ý giải thích được → liên hệ với các bài khác) cho bất kỳ người đoạt giải gần đây nào.
 
 **Kiến thức cần có.** Không cần chuyên sâu. Chỉ cần đọc được một đoạn tiếng Anh kỹ thuật ngắn và nhận ra tên các lĩnh vực lớn (độ phức tạp, thuật toán, mật mã, học máy, đồ thị, logic). [Tổng quan chương]({{ site.baseurl }}/contents/vi/chapter09/09_00_Tong_quan/), [Giải Abel là gì?]({{ site.baseurl }}/contents/vi/chapter08/08_02_Giai_Abel_la_gi/) và [Tổng quan Fields]({{ site.baseurl }}/contents/vi/chapter02/02_00_Tong_quan/) giúp so sánh, nhưng không bắt buộc đọc trước.
 
@@ -36,7 +36,7 @@ Khoa học máy tính hiện đại đứng trên **hai chân** bổ sung chặt
 1. **Chân lý thuyết (Toán học tính toán):** xây dựng mô hình hình thức cho máy tính, định nghĩa lớp độ phức tạp (P, NP, #P, BPP, IP), chứng minh thuật toán đúng và nhanh, thiết kế giao thức mật mã có chứng minh an ninh, và xây dựng cơ sở thống kê–logic cho học máy và suy luận nhân quả.
 2. **Chân hệ thống (Kỹ nghệ tính toán):** hiện thực hóa những ý tưởng đó thành kiến trúc phần cứng (RISC, GPU), mạng Internet (TCP/IP), hệ quản trị dữ liệu, đồ họa máy tính và các thư viện học sâu chạy ở quy mô toàn cầu.
 
-Trong khóa học *Math Enthusiast*, Chương 9 cố ý chọn lọc những Giải Turing **giàu cấu trúc toán học nhất** để làm nổi bật sợi dây nối giữa toán thuần túy và khoa học máy tính. Ví dụ rõ nhất là trường hợp **Avi Wigderson**: ông nhận **Giải Abel 2021** (toán thuần túy) và **Giải Turing 2023** (khoa học máy tính) cho cùng một cụm công trình về tính ngẫu nhiên, độ phức tạp và đồ thị giãn — chứng minh rằng khi câu hỏi đủ sâu, ranh giới giữa hai ngành tự khắc tan biến.
+Trong tuyển tập *Math Enthusiast*, Chương 9 cố ý chọn lọc những Giải Turing **giàu cấu trúc toán học nhất** để làm nổi bật sợi dây nối giữa toán thuần túy và khoa học máy tính. Ví dụ rõ nhất là trường hợp **Avi Wigderson**: ông nhận **Giải Abel 2021** (toán thuần túy) và **Giải Turing 2023** (khoa học máy tính) cho cùng một cụm công trình về tính ngẫu nhiên, độ phức tạp và đồ thị giãn — chứng minh rằng khi câu hỏi đủ sâu, ranh giới giữa hai ngành tự khắc tan biến.
 
 ---
 
@@ -129,7 +129,7 @@ Bốn bước cho mỗi bài từ 09_03 trở đi:
 1. **Đọc kỹ câu trích dẫn** (chép từ amturing.acm.org nếu được).  
 2. **Nhận ra đối tượng toán–tin** (lớp bài toán, mô hình, giao thức, định lý).  
 3. **Phát biểu một ý giải thích được** bằng lời thường (một đoạn).  
-4. **Ghi một liên hệ với khóa học**: P vs NP ở ch.01, mật mã ch.03, độ phức tạp ch.06, Abel/Wigderson ch.08, AI ch.06.
+4. **Ghi một liên hệ với các bài khác**: P vs NP ở ch.01, mật mã ch.03, độ phức tạp ch.06, Abel/Wigderson ch.08, AI ch.06.
 
 Hãy tránh hai lỗi: **sùng bái cá nhân mà không hiểu cơ chế**, và **nói quá** (giải Turing cho học sâu không có nghĩa là "AI đã giải được bài toán ý thức"; NP-đầy đủ không có nghĩa là "mọi trường hợp thực tế đều không thể giải"; mật mã khóa công khai không có nghĩa là "an toàn tuyệt đối").
 
@@ -153,7 +153,7 @@ Năm 1936, Turing định nghĩa **hàm tính được** qua máy với băng v�
 | “Fields hơn / giải Turing hạng hai.” | Hai giải đo những điều khác nhau và thuộc về cộng đồng khác nhau; không có xếp hạng tuyệt đối. |
 | “Lời trích dẫn chứng minh mọi khẩu hiệu báo chí.” | Báo chí nén thông tin. Hãy tách định lý và giao thức khỏi các ẩn dụ. |
 | “Clay giống giải Turing.” | Clay thưởng cho **bài toán**; giải Turing vinh danh **con người và công trình nghiên cứu**. |
-| “Biết tên người đoạt giải là hiểu khoa học.” | Mục tiêu của khóa học là hiểu cơ chế: phép quy dẫn, máy Turing, hàm cửa sập, zero-knowledge. |
+| “Biết tên người đoạt giải là hiểu khoa học.” | Mục tiêu của tuyển tập là hiểu cơ chế: phép quy dẫn, máy Turing, hàm cửa sập, zero-knowledge. |
 
 ---
 

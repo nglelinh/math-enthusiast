@@ -145,7 +145,7 @@ $$
 
 ---
 
-## 7. Liên kết trong khóa học
+## 7. Liên kết trong tuyển tập
 
 | Bài liên quan | Liên hệ |
 |------------|----------|
@@ -183,7 +183,7 @@ Trong số các lý thuyết gauge 4 chiều, lý thuyết có siêu đối xứ
 
 ### C3. Đối xứng gương và hệ Hitchin (không phải chứng minh)
 
-Bài nói kết hợp **đối xứng gương** (brane, hình học đối ngẫu) với dữ liệu về **hệ Hitchin / không gian moduli các phân thớ**, vốn là nền tảng của Langlands hình học. Với khóa học này, đó là **bối cảnh nghiên cứu và từ điển**, không phải chứng minh đầy đủ HMS hay giả thuyết Langlands hình học. Đọc kèm [Langlands hình học và đối ngẫu S]({{ site.baseurl }}/contents/vi/chapter06/06_15_Geometric_Langlands_SDuality/) và [chân dung Witten]({{ site.baseurl }}/contents/vi/chapter06/06_17_Witten_Physics_Math/).
+Bài nói kết hợp **đối xứng gương** (brane, hình học đối ngẫu) với dữ liệu về **hệ Hitchin / không gian moduli các phân thớ**, vốn là nền tảng của Langlands hình học. Với tuyển tập này, đó là **bối cảnh nghiên cứu và từ điển**, không phải chứng minh đầy đủ HMS hay giả thuyết Langlands hình học. Đọc kèm [Langlands hình học và đối ngẫu S]({{ site.baseurl }}/contents/vi/chapter06/06_15_Geometric_Langlands_SDuality/) và [chân dung Witten]({{ site.baseurl }}/contents/vi/chapter06/06_17_Witten_Physics_Math/).
 
 ### C4. Ghi chú về phụ đề
 

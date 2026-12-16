@@ -71,7 +71,7 @@ Mạng sâu **ghép** nhiều lớp như vậy với nhiều kiến trúc chuyê
 
 ![Pipeline toán dưới ML]({{ site.baseurl }}/img/chapter_img/ai_math_pipeline.svg)
 
-*Hình. Chồng khái niệm từ hình học dữ liệu tới lý thuyết mở (nếu asset có trong khóa).*
+*Hình. Chồng khái niệm từ hình học dữ liệu tới lý thuyết mở (nếu asset có trong tuyển tập).*
 
 ---
 
@@ -194,7 +194,7 @@ Trong [buổi nói chuyện Big Think](https://www.youtube.com/watch?v=OOMx2BHHW
 
 Về các mô hình ngôn ngữ lớn, ông cố ý không lãng mạn hóa. Chúng là những “cỗ máy” thống kê được huấn luyện ở quy mô khổng lồ, và bổ sung cho **chiều sâu** của con người nhờ có **chiều rộng**. Đưa cho chúng một nghìn bài toán có độ khó lẫn lộn, chúng có thể giải được một phần, trong khi không chuyên gia nào kịp nhớ ra rằng bài đó khớp với một bài báo năm 1970 ít người biết. Nhưng đưa cho chúng bài mà chưa phương pháp chuẩn nào giải được, thì theo ông, chúng vẫn chỉ đang đoán. Việc của nghề toán là ghép chiều rộng ấy với những bài toán sâu và chậm mà con người vẫn chủ động chọn.
 
-Cũng trong buổi nói chuyện đó, ông cho rằng một chứng minh có vòng đời: được sinh ra, được kiểm tra, được viết lại để người đọc thấy chỗ khó nằm ở đâu, được công nhận là thú vị, rồi được đưa vào giáo trình. Điều ông lo là khâu sinh ra và khâu kiểm tra đang tăng tốc, còn khâu tiêu hóa thì không. Cộng đồng sẽ phải đối mặt với **tình trạng không tiêu hóa nổi chứng minh**: có quá nhiều lời giải trông đúng đến mức không phân loại xuể, và có nguy cơ tối ưu nhầm bảng điểm của khoa học. Ông vẫn bênh vực nghiên cứu xuất phát từ sự tò mò, và bênh vực việc truyền thông phải cho thấy *quá trình*, không chỉ tiện ích. Không điều nào ở đây là lời quảng bá sản phẩm cho khóa học; chúng chỉ là một khung để đọc cho tỉnh táo. Trang tổng hợp: [Sáu Điều Cốt Yếu]({{ site.baseurl }}/contents/vi/chapter04/04_01_Six_Math_Essentials/).
+Cũng trong buổi nói chuyện đó, ông cho rằng một chứng minh có vòng đời: được sinh ra, được kiểm tra, được viết lại để người đọc thấy chỗ khó nằm ở đâu, được công nhận là thú vị, rồi được đưa vào giáo trình. Điều ông lo là khâu sinh ra và khâu kiểm tra đang tăng tốc, còn khâu tiêu hóa thì không. Cộng đồng sẽ phải đối mặt với **tình trạng không tiêu hóa nổi chứng minh**: có quá nhiều lời giải trông đúng đến mức không phân loại xuể, và có nguy cơ tối ưu nhầm bảng điểm của khoa học. Ông vẫn bênh vực nghiên cứu xuất phát từ sự tò mò, và bênh vực việc truyền thông phải cho thấy *quá trình*, không chỉ tiện ích. Không điều nào ở đây là lời quảng bá sản phẩm; chúng chỉ là một khung để đọc cho tỉnh táo. Trang tổng hợp: [Sáu Điều Cốt Yếu]({{ site.baseurl }}/contents/vi/chapter04/04_01_Six_Math_Essentials/).
 
 ---
 
@@ -250,7 +250,7 @@ với mất mát cross-entropy; gradient descent cập nhật $$(w,b)$$ trên t�
 
 ## Tóm tắt từ phần nghiên cứu video
 
-Phần này dùng cho buổi seminar; hãy đối chiếu với nguồn gốc và không coi là bản chép lời.
+Phần này là bản tóm lược; hãy đối chiếu với nguồn gốc và không coi là bản chép lời.
 
 ### Hiện trạng
 
@@ -322,11 +322,11 @@ Chú thích tự động của video được tải về chỉ để điều hư
 - Trang của 3Blue1Brown: https://www.3blue1brown.com/
 - Wikipedia — Deep learning: https://en.wikipedia.org/wiki/Deep_learning
 
-### Khóa học
+### Trong tuyển tập
 
 - Gói: `research/video-research/mathematics-of-ai/` (đặc biệt `references.md`, `learning_path.md`).
 - Terence Tao — Big Think OOMx2BHHWtE (mode khoa học, trực thăng/đi bộ, khó tiêu chứng minh): https://www.youtube.com/watch?v=OOMx2BHHWtE
-- Hub khóa học: [Sáu Điều Cốt Yếu]({{ site.baseurl }}/contents/vi/chapter04/04_01_Six_Math_Essentials/).
+- Trang tổng hợp: [Sáu Điều Cốt Yếu]({{ site.baseurl }}/contents/vi/chapter04/04_01_Six_Math_Essentials/).
 - Terence Tao — Big Think OOMx2BHHWtE (các mode khoa học, trực thăng và đi bộ, tiêu hóa chứng minh): https://www.youtube.com/watch?v=OOMx2BHHWtE
 
 ## Hướng đi tiếp

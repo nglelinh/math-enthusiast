@@ -124,7 +124,7 @@ About 3 min 7 s, silent for now (on-screen text is in Vietnamese; Vietnamese nar
 
 ---
 
-## 5. Relation to the rest of the course
+## 5. Relation to the rest of the collection
 
 - Classical geometry of connections: [Gauge as geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/)  
 - Non-perturbative topology in QFT: [Instantons & anomalies]({{ site.baseurl }}/contents/en/chapter06/06_21_Instantons_Anomalies/)  
@@ -152,4 +152,4 @@ About 3 min 7 s, silent for now (on-screen text is in Vietnamese; Vietnamese nar
 1. Donaldson & Kronheimer — *The Geometry of Four-Manifolds*.  
 2. Morgan — *The Seiberg–Witten Equations and Applications to the Topology of Smooth Four-Manifolds*.  
 3. Witten — “Topological quantum field theory” (1988); “Monopoles and four-manifolds” (1994).  
-4. Course links above.  
+4. Related lessons above.  

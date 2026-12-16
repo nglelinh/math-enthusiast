@@ -34,7 +34,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** The idea of a moduli space of curves; Poisson brackets on $$\mathbb{R}^{2n}$$ or on a symplectic manifold; the Jones polynomial as “a knot invariant that is not just the fundamental group.” Complex analysis and a first algebraic geometry course help; quantum field theory is optional atmosphere.
 
-**Seminar links.** [Mirror symmetry]({{ site.baseurl }}/contents/en/chapter06/06_13_Mirror_Symmetry/) for the HMS program as a *later reading*, kept separate from 1998. [Pardon / symplectic]({{ site.baseurl }}/contents/en/chapter02/02_13_Pardon_Symplectic/) for Fukaya-side consumers of HMS.
+**Related lessons.** [Mirror symmetry]({{ site.baseurl }}/contents/en/chapter06/06_13_Mirror_Symmetry/) for the HMS program as a *later reading*, kept separate from 1998. [Pardon / symplectic]({{ site.baseurl }}/contents/en/chapter02/02_13_Pardon_Symplectic/) for Fukaya-side consumers of HMS.
 
 ---
 
@@ -174,7 +174,7 @@ $$
 5. V. Vassiliev, finite-type knot invariants; D. Bar-Natan, weight systems and diagram complexes.
 6. M. Kontsevich, “Homological algebra of mirror symmetry,” *Proc. ICM Zürich 1994* — related program, not the third 1998 bullet.
 7. J. Denef and F. Loeser, papers on motivic integration (after Kontsevich’s Orsay lecture).
-8. Course: [Mathematical Physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [Mirror Symmetry]({{ site.baseurl }}/contents/en/chapter06/06_13_Mirror_Symmetry/).
+8. Related lesson: [Mathematical Physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [Mirror Symmetry]({{ site.baseurl }}/contents/en/chapter06/06_13_Mirror_Symmetry/).
 
 ---
 

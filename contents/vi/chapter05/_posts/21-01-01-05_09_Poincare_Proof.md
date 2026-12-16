@@ -242,7 +242,7 @@ Transcript caption và unit theo thời gian: `research/video-research/poincare-
 3. Kleiner & Lott — ghi chú và bài viết về công trình của Perelman.
 4. Morgan & Tian — chuyên khảo về dòng Ricci và giả thuyết Poincaré.
 5. Tham khảo về giả thuyết hình học hóa của Thurston; mô tả của Viện Clay về Bài toán Thiên niên kỷ.
-6. Trong khóa học: [FLT]({{ site.baseurl }}/contents/vi/chapter05/05_08_Fermat_Last_Theorem/) cho một chiếc cầu sử thi khác.
+6. Trong tuyển tập: [FLT]({{ site.baseurl }}/contents/vi/chapter05/05_08_Fermat_Last_Theorem/) cho một chiếc cầu sử thi khác.
 
 ---
 
@@ -265,7 +265,7 @@ Danh mục URL đầy đủ: `research/video-research/poincare-proof/references.
 - Numberphile Ricci Flow page: https://www.numberphile.com/videos/ricci-flow
 - Numberphile Poincaré page: https://www.numberphile.com/videos/poincar-conjecture
 
-### Khóa học
+### Trong tuyển tập
 
 - Gói: `research/video-research/poincare-proof/` (đặc biệt `references.md`, `learning_path.md`).
 

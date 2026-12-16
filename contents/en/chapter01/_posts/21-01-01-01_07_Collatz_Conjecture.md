@@ -13,7 +13,7 @@ Pick any positive whole number. If it is even, cut it in half. If it is odd, tri
 
 Try $$6$$: it glides straight down to $$1$$ in eight steps. Try $$27$$: suddenly it leaps like a hailstone caught in a thunderstorm, climbing all the way to $$9{,}232$$ before finally tumbling down to $$1$$ after $$111$$ steps. The **Collatz conjecture** (also known as the $$3x+1$$ problem or Syracuse problem) claims that **every** positive integer, no matter how monstrous, eventually lands in the tiny loop $$4 \to 2 \to 1$$.
 
-A middle-schooler can test it on a napkin in thirty seconds. Yet after nearly a century of effort, nobody knows how to prove it. Paul Erdős famously warned that *“mathematics may not be ready for such problems,”* and Jeffrey Lagarias—its foremost chronicler—calls it extraordinarily resistant precisely because its one-line rule tangles multiplication by $$3$$ with division by $$2$$. That clash—**effortless to state, ferocious to prove**—is why Collatz is one of the finest mirrors of mathematical culture in this course.
+A middle-schooler can test it on a napkin in thirty seconds. Yet after nearly a century of effort, nobody knows how to prove it. Paul Erdős famously warned that *“mathematics may not be ready for such problems,”* and Jeffrey Lagarias—its foremost chronicler—calls it extraordinarily resistant precisely because its one-line rule tangles multiplication by $$3$$ with division by $$2$$. That clash—**effortless to state, ferocious to prove**—is why Collatz is one of the finest mirrors of mathematical culture in this collection.
 
 ---
 
@@ -30,7 +30,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Positive integers, even/odd parity, basic probability (geometric distribution / expected value), and comfort iterating a simple rule by hand or in code.
 
-**Course links.** Pair with [Exploration studio — Iterate]({{ site.baseurl }}/contents/en/chapter07/07_09_Explore_Iteration/), [Riemann Hypothesis]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/) (verification vs. proof), and [Chaos]({{ site.baseurl }}/contents/en/chapter04/04_05_Chaos/) (iteration culture in continuous dynamics).
+**Related lessons.** Pair with [Exploration studio — Iterate]({{ site.baseurl }}/contents/en/chapter07/07_09_Explore_Iteration/), [Riemann Hypothesis]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/) (verification vs. proof), and [Chaos]({{ site.baseurl }}/contents/en/chapter04/04_05_Chaos/) (iteration culture in continuous dynamics).
 
 ---
 
@@ -258,7 +258,7 @@ Why does a one-line recurrence resist a century of mathematics? Because it mixes
 
 ---
 
-## 9. Course role: problem page vs exploration studio
+## 9. Role in the collection: problem page vs exploration studio
 
 | This page (Ch.1) | Studio (Ch.7) |
 |------------------|---------------|
@@ -328,7 +328,7 @@ Full URL bibliography from video research (including secondary finds): `research
 ### Research papers and author writing
 
 1. J. C. Lagarias — *The 3x+1 Problem: An Overview*: [arXiv:2111.02635](https://arxiv.org/abs/2111.02635) · [PDF](https://arxiv.org/pdf/2111.02635).  
-2. J. C. Lagarias — classical survey mirror: [SFU organics](http://www.cecm.sfu.ca/organics/papers/lagarias/); course PDF copy of *3x+1 and its generalizations*: [Williams](https://web.williams.edu/Mathematics/sjmiller/public_html/372Fa15/addcomments/Lagarias_3x+1AndItsGeneralizations.pdf).  
+2. J. C. Lagarias — classical survey mirror: [SFU organics](http://www.cecm.sfu.ca/organics/papers/lagarias/); PDF copy of *3x+1 and its generalizations*: [Williams](https://web.williams.edu/Mathematics/sjmiller/public_html/372Fa15/addcomments/Lagarias_3x+1AndItsGeneralizations.pdf).  
 3. T. Tao — *Almost all Collatz orbits attain almost bounded values*: [arXiv:1909.03562](https://arxiv.org/abs/1909.03562) · [PDF](https://arxiv.org/pdf/1909.03562) · [blog](https://terrytao.wordpress.com/2019/09/10/almost-all-collatz-orbits-attain-almost-bounded-values/).  
 4. T. Tao — earlier Collatz notes (2011): [blog](https://terrytao.wordpress.com/2011/08/25/the-collatz-conjecture-littlewood-offord-theory-and-powers-of-2-and-3/).  
 5. M. Chamberland — 2003 update survey PDF: [Grinnell](http://www.math.grinnell.edu/~chamberl/papers/3x_survey_eng.pdf).  
@@ -359,7 +359,7 @@ Full URL bibliography from video research (including secondary finds): `research
 21. Pitt Mathematics note: https://www.mathematics.pitt.edu/content/note-collatz-conjecture  
 22. Study.com history lesson (low research trust): https://study.com/academy/lesson/history-of-the-collatz-conjecture.html  
 
-### Course
+### In this collection
 
 23. [Collatz / iteration studio]({{ site.baseurl }}/contents/en/chapter07/07_09_Explore_Iteration/), [Chaos]({{ site.baseurl }}/contents/en/chapter04/04_05_Chaos/), [Riemann]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/). Research pack: `research/video-research/collatz/` (especially `references.md`).
 

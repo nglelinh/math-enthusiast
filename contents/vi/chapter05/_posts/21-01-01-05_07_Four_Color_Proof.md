@@ -233,7 +233,7 @@ Transcript caption và unit theo thời gian: `research/video-research/four-colo
 2. Robertson, Sanders, Seymour, Thomas (1997). The four-colour theorem.
 3. Gonthier — chứng minh hình thức (Coq) của Định lý Bốn Màu.
 4. Lịch sử nỗ lực của Kempe và định lý năm màu của Heawood.
-5. Trong khóa học: [Euler–Königsberg]({{ site.baseurl }}/contents/vi/chapter05/05_05_Euler_Konigsberg/).
+5. Trong tuyển tập: [Euler–Königsberg]({{ site.baseurl }}/contents/vi/chapter05/05_05_Euler_Konigsberg/).
 
 ---
 
@@ -255,7 +255,7 @@ Danh mục URL đầy đủ: `research/video-research/four-color-proof/reference
 - Numberphile page: https://www.numberphile.com/videos/the-four-color-map-theorem
 - Quanta Magazine related articles (map coloring / computer proofs): https://www.quantamagazine.org/
 
-### Khóa học
+### Trong tuyển tập
 
 - Gói: `research/video-research/four-color-proof/` (đặc biệt `references.md`, `learning_path.md`).
 

@@ -305,7 +305,7 @@ Caption tải tự động (yt-dlp), dùng để điều hướng, **không** th
 
 1. Giáo trình nhập môn lý thuyết tập hợp hoặc giải tích: chương về tập đếm được.
 2. Stillwell — *Roads to Infinity*.
-3. Trong khóa học: [Euclid–Cantor]({{ site.baseurl }}/contents/vi/chapter05/05_02_Euclid_Infinite_Primes/), [Vô hạn]({{ site.baseurl }}/contents/vi/chapter04/04_02_Infinity/), [Gödel]({{ site.baseurl }}/contents/vi/chapter05/05_04_Godel_Incompleteness/).
+3. Trong tuyển tập: [Euclid–Cantor]({{ site.baseurl }}/contents/vi/chapter05/05_02_Euclid_Infinite_Primes/), [Vô hạn]({{ site.baseurl }}/contents/vi/chapter04/04_02_Infinity/), [Gödel]({{ site.baseurl }}/contents/vi/chapter05/05_04_Godel_Incompleteness/).
 
 ---
 
@@ -326,7 +326,7 @@ Danh mục URL đầy đủ: `research/video-research/cantor-diagonal/references
 - Wikipedia — Uncountable set: https://en.wikipedia.org/wiki/Uncountable_set
 - MathStack discussion: what diagonalization proves: https://math.stackexchange.com/questions/2176304/georg-cantors-diagonal-argument-what-exactly-does-it-prove
 
-### Khóa học
+### Trong tuyển tập
 
 - Gói: `research/video-research/cantor-diagonal/` (đặc biệt `references.md`, `learning_path.md`).
 

@@ -283,7 +283,7 @@ Transcript caption và unit theo thời gian: `research/video-research/godel-inc
 1. Gödel (1931). *Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I* (bản tiếng Anh: *On formally undecidable propositions…*).
 2. Sách logic chuẩn: Enderton; Mendelson; hoặc Smullyan về các định lý của Gödel.
 3. Nagel & Newman — *Gödel's Proof*.
-4. Trong khóa học: [Cantor]({{ site.baseurl }}/contents/vi/chapter05/05_03_Cantor_Diagonal/), [Vô hạn]({{ site.baseurl }}/contents/vi/chapter04/04_02_Infinity/).
+4. Trong tuyển tập: [Cantor]({{ site.baseurl }}/contents/vi/chapter05/05_03_Cantor_Diagonal/), [Vô hạn]({{ site.baseurl }}/contents/vi/chapter04/04_02_Infinity/).
 
 ---
 
@@ -306,7 +306,7 @@ Danh mục URL đầy đủ: `research/video-research/godel-incompleteness/refer
 - TED-Ed lesson page: https://ed.ted.com/lessons/the-paradox-at-the-heart-of-mathematics-godel-s-incompleteness-theorem-marcus-du-sautoy
 - Wikipedia — Hilbert's program (context): https://en.wikipedia.org/wiki/Hilbert%27s_program
 
-### Khóa học
+### Trong tuyển tập
 
 - Gói: `research/video-research/godel-incompleteness/` (đặc biệt `references.md`, `learning_path.md`).
 

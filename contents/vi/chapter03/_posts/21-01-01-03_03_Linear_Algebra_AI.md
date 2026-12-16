@@ -344,9 +344,9 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 14. Wikipedia — Singular value decomposition: https://en.wikipedia.org/wiki/Singular_value_decomposition
 15. 3Blue1Brown linear algebra topic hub: https://www.3blue1brown.com/topics/linear-algebra
 
-### Trong khóa
+### Trong tuyển tập
 
-16. Khóa: [Tối ưu]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/), [Xác suất]({{ site.baseurl }}/contents/vi/chapter03/03_04_Probability_Data_Science/), [Toán AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/). Gói: `research/video-research/linear-algebra-ai/`.
+16. Bài liên quan: [Tối ưu]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/), [Xác suất]({{ site.baseurl }}/contents/vi/chapter03/03_04_Probability_Data_Science/), [Toán AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/). Gói: `research/video-research/linear-algebra-ai/`.
 
 ## Hướng đi tiếp
 

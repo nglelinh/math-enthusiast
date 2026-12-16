@@ -32,7 +32,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Holomorphic functions on $$\mathbb{C}$$ and the Riemann sphere $$\widehat{\mathbb{C}}$$; the idea of a compact Riemann surface of genus $$g\ge 2$$ with a hyperbolic metric; comfort with “iteration” as repeating a map. No prior Kleinian-group course is assumed.
 
-**Seminar links.** Geometry cousins: [Mirzakhani / moduli]({{ site.baseurl }}/contents/en/chapter02/02_05_Mirzakhani_Moduli/), [Perelman / Poincaré]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/). Complex-dynamics landscape: Fatou, Julia, Sullivan, Douady–Hubbard, Thurston, Yoccoz.
+**Related lessons.** Geometry cousins: [Mirzakhani / moduli]({{ site.baseurl }}/contents/en/chapter02/02_05_Mirzakhani_Moduli/), [Perelman / Poincaré]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/). Complex-dynamics landscape: Fatou, Julia, Sullivan, Douady–Hubbard, Thurston, Yoccoz.
 
 ---
 
@@ -146,7 +146,7 @@ The same conformal-dynamics sensibility passed directly to McMullen’s doctoral
 - IMU Fields Medals 1998: [https://www.mathunion.org/imu-awards/fields-medal/fields-medals-1998](https://www.mathunion.org/imu-awards/fields-medal/fields-medals-1998)
 - Wikipedia, Curtis T. McMullen: [https://en.wikipedia.org/wiki/Curtis_T._McMullen](https://en.wikipedia.org/wiki/Curtis_T._McMullen)
 - McMullen’s Harvard page: [https://people.math.harvard.edu/~ctm/](https://people.math.harvard.edu/~ctm/)
-- Course: [Mirzakhani / moduli]({{ site.baseurl }}/contents/en/chapter02/02_05_Mirzakhani_Moduli/), [Perelman / Poincaré]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/)
+- Related: [Mirzakhani / moduli]({{ site.baseurl }}/contents/en/chapter02/02_05_Mirzakhani_Moduli/), [Perelman / Poincaré]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/)
 - arXiv search, McMullen dynamics: [https://arxiv.org/search/?query=McMullen+Teichmuller+dynamics&searchtype=all](https://arxiv.org/search/?query=McMullen+Teichmuller+dynamics&searchtype=all)
 
 ---
@@ -160,7 +160,7 @@ The same conformal-dynamics sensibility passed directly to McMullen’s doctoral
 5. **C. T. McMullen**, *Complex Dynamics and Renormalization*, Ann. of Math. Studies **135**, Princeton, 1994.
 6. **C. T. McMullen**, *Renormalization and 3-Manifolds Which Fiber over the Circle*, Ann. of Math. Studies **142**, Princeton, 1996.
 7. Background: Douady–Hubbard on quadratic-like maps and the Mandelbrot set; Sullivan on Riemann surface laminations and the dictionary with Kleinian groups; Thurston on geometrization (Haken / fibered cases).
-8. Course: [Mirzakhani]({{ site.baseurl }}/contents/en/chapter02/02_05_Mirzakhani_Moduli/), [Perelman]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/).
+8. Related lesson: [Mirzakhani]({{ site.baseurl }}/contents/en/chapter02/02_05_Mirzakhani_Moduli/), [Perelman]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/).
 
 ---
 
@@ -168,7 +168,7 @@ The same conformal-dynamics sensibility passed directly to McMullen’s doctoral
 
 - Read Smale’s short ICM portrait before the 1994/1996 books.
 - Compare Bers’s boundary with the boundary of the Mandelbrot set: both are conjecturally organized by laminations (Thurston; Douady–Hubbard); McMullen’s density of cusps supports one side of that analogy.
-- Seminar A3: a one-page “dictionary” of three parallel words (rational map / Kleinian group; Julia set / limit set; renormalization / fibered hyperbolization)—without claiming the dictionary is an equivalence of categories.
+- Writing prompt: a one-page “dictionary” of three parallel words (rational map / Kleinian group; Julia set / limit set; renormalization / fibered hyperbolization)—without claiming the dictionary is an equivalence of categories.
 
 ## Video tham khảo
 

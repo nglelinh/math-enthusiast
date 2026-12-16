@@ -103,7 +103,7 @@ $$
 
 A transport network that “works” on CelebA is not a theorem about Monge–Ampère regularity. A key-encapsulation mechanism that survives a NIST standardization process is not a sphere-packing theorem. A graph transformer that scores well on ZINC is not a proof of a continuum phase transition. The Fields objects remain the clean, rigorous statements; the CS systems are calibrated approximations built to run in the real world.
 
-This note deliberately skips Hong Wang / Kakeya and Yu Deng portraits, does not retell Green–Tao compressed sensing (those pages already exist elsewhere in the course), and does not survey the 2026 medal citations.
+This note deliberately skips Hong Wang / Kakeya and Yu Deng portraits, does not retell Green–Tao compressed sensing (those pages already exist elsewhere in the collection), and does not survey the 2026 medal citations.
 
 ---
 
@@ -112,7 +112,7 @@ This note deliberately skips Hong Wang / Kakeya and Yu Deng portraits, does not 
 - Korotin, A., Selikhanovych, D., & Burnaev, E. (2023). Neural optimal transport. *ICLR*. [arXiv:2201.12220](https://arxiv.org/abs/2201.12220).
 - NIST. (2024). *FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard*. [doi:10.6028/NIST.FIPS.203](https://doi.org/10.6028/NIST.FIPS.203).
 - Rampášek, L., Galkin, M., Dwivedi, V. P., Luu, A. T., Wolf, G., & Beaini, D. (2022). Recipe for a general, powerful, scalable graph transformer. *NeurIPS*. [arXiv:2205.12454](https://arxiv.org/abs/2205.12454).
-- Course portraits (do not duplicate here): [Figalli]({{ site.baseurl }}/contents/en/chapter02/02_20_Figalli_Optimal_Transport/), [Viazovska]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/).
+- Portraits in this collection (do not duplicate here): [Figalli]({{ site.baseurl }}/contents/en/chapter02/02_20_Figalli_Optimal_Transport/), [Viazovska]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/).
 
 ## Video tham khảo
 

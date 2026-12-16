@@ -126,7 +126,7 @@ Video dài khoảng 3 phút 7 giây, bản đầu chưa có lời (thuyết minh
 
 ---
 
-## 5. Liên hệ với phần còn lại của khóa học
+## 5. Liên hệ với phần còn lại của tuyển tập
 
 - Hình học của liên thông: [Lý thuyết gauge như hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/)  
 - Tô pô phi nhiễu loạn trong lý thuyết trường lượng tử: [Instanton và dị thường]({{ site.baseurl }}/contents/vi/chapter06/06_21_Instantons_Anomalies/)  
@@ -152,4 +152,4 @@ Video dài khoảng 3 phút 7 giây, bản đầu chưa có lời (thuyết minh
 
 1. Donaldson & Kronheimer, *The Geometry of Four-Manifolds* (Hình học của đa tạp bốn chiều).  
 2. Witten, bài về TQFT (1988); bài "Monopoles and four-manifolds" (Đơn cực và đa tạp bốn chiều, 1994).  
-3. Các liên kết trong khóa học ở trên.  
+3. Các liên kết trong tuyển tập ở trên.  

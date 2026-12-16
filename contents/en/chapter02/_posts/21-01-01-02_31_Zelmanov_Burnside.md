@@ -35,7 +35,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Groups given by generators and relations; the difference between “every element has finite order” and “there is a uniform $$n$$ with $$x^n=1$$”; the idea of a Lie algebra as a bilinear bracket with Jacobi and $$[x,x]=0$$. No prior combinatorial group theory is assumed.
 
-**Seminar links.** A classical question that split into several theorems, and medal hype that drops the word “restricted.” Pair with other “one named problem, several meanings” portraits in this chapter, and with the Abel-side culture of long structural programs in [Chapter 8]({{ site.baseurl }}/contents/en/chapter08/).
+**Related lessons.** A classical question that split into several theorems, and medal hype that drops the word “restricted.” Pair with other “one named problem, several meanings” portraits in this chapter, and with the Abel-side culture of long structural programs in [Chapter 8]({{ site.baseurl }}/contents/en/chapter08/).
 
 ---
 
@@ -174,7 +174,7 @@ The theorem gives a **uniform bound** (though effective bounds are astronomical)
 ## Further directions
 
 - Read a survey page on why large odd exponents make $$B(d,n)$$ infinite (small cancellation), then return to the Lie-ring machine; note that $$B(2,5)$$ remains a famous open bounded case.
-- Seminar prompt: if effective bounds are huge, what is the theorem *for*?
+- Prompt: if effective bounds are huge, what is the theorem *for*?
 
 ## Video tham khảo
 

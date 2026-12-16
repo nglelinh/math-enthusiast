@@ -369,7 +369,7 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### Research pack
 
-16. Course pack: `research/video-research/Wang_Harmonic_Analysis/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
+16. Related lesson: pack: `research/video-research/Wang_Harmonic_Analysis/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
 
 1. **H. Wang & J. Zahl** (2025). *Volume estimates for unions of convex sets, and the Kakeya set conjecture in three dimensions*. [arXiv:2502.17655](https://arxiv.org/abs/2502.17655).  
 2. **H. Wang & J. Zahl** (2026). Sticky Kakeya sets and the sticky Kakeya conjecture. *Journal of the American Mathematical Society*, *39*, 515–585. [arXiv:2210.09581](https://arxiv.org/abs/2210.09581).  
@@ -381,7 +381,7 @@ Full URL bibliography from video research (including secondary finds): `research
 8. **L. Guth**. Outline / survey notes of the Wang–Zahl argument (circulating expositions, 2025–2026).  
 9. **Quanta Magazine** (2025). *‘Once in a Century’ Proof Settles Math’s Kakeya Conjecture*; (2026) coverage of Wang’s Fields Medal.  
 10. **NYU / IHES / CNRS** institutional announcements of the 2026 Fields Medal.  
-11. Cross-links in this course: Great Problems (Kakeya) and Explorations (smallest Kakeya set).  
+11. Cross-links in this collection: Great Problems (Kakeya) and Explorations (smallest Kakeya set).  
 12. **Popular video ★ (English, Quanta):** [A Once-in-a-Century Proof: The Kakeya Conjecture](https://www.youtube.com/watch?v=5J3tYU_-IZI) (~15 min) — tower narrative, Fefferman hinge, sticky/grains/induction; interviews Tao/Hickman/Wang/Zahl. Article: [Quanta 2025-03-14](https://www.quantamagazine.org/once-in-a-century-proof-settles-maths-kakeya-conjecture-20250314/). Accessed 2026-08-03.  
 13. **Popular video A (English, CHALK):** [What is Hausdorff Dimension?](https://www.youtube.com/watch?v=LJcWhcM4okQ) (~13 min) — gauge functions, $$\mathcal{H}^s$$, critical $$s=\dim_H$$; deep-link `&t=19s`. Accessed 2026-08-03.  
 14. **Popular video A′ (English, CHALK):** [Estimating Hausdorff Dimension / Mass Distribution Principle](https://www.youtube.com/watch?v=FQXbRGmAbUY) (~9 min) — covering upper bounds + MDP lower bounds. Accessed 2026-08-03.  

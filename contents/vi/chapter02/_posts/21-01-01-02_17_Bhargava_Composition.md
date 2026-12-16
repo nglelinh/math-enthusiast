@@ -29,7 +29,7 @@ Sau bài học, bạn có thể:
 
 **Kiến thức cần có.** Ma trận $$2\times 2$$, định thức, biệt thức $$b^2 - 4ac$$ và khái niệm nhóm hữu hạn sinh $$E(\mathbb{Q}) \simeq \mathbb{Z}^r \oplus E(\mathbb{Q})_{\mathrm{tors}}$$. Không cần biết trước lý thuyết trường lớp.
 
-**Liên hệ với khóa học.** Câu chuyện về hạng gắn chặt với [BSD]({{ site.baseurl }}/contents/vi/chapter01/01_04_Birch_Swinnerton_Dyer/). Các bài liên quan: [Tsimerman]({{ site.baseurl }}/contents/vi/chapter02/02_14_Tsimerman_Arithmetic/), [Venkatesh]({{ site.baseurl }}/contents/vi/chapter02/02_07_Venkatesh_Number_Theory/), [Langlands / Ngô]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/). Cùng năm 2014: [Avila]({{ site.baseurl }}/contents/vi/chapter02/02_16_Avila_Dynamics/), [Mirzakhani]({{ site.baseurl }}/contents/vi/chapter02/02_05_Mirzakhani_Moduli/).
+**Liên hệ trong tuyển tập.** Câu chuyện về hạng gắn chặt với [BSD]({{ site.baseurl }}/contents/vi/chapter01/01_04_Birch_Swinnerton_Dyer/). Các bài liên quan: [Tsimerman]({{ site.baseurl }}/contents/vi/chapter02/02_14_Tsimerman_Arithmetic/), [Venkatesh]({{ site.baseurl }}/contents/vi/chapter02/02_07_Venkatesh_Number_Theory/), [Langlands / Ngô]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/). Cùng năm 2014: [Avila]({{ site.baseurl }}/contents/vi/chapter02/02_16_Avila_Dynamics/), [Mirzakhani]({{ site.baseurl }}/contents/vi/chapter02/02_05_Mirzakhani_Moduli/).
 
 ---
 
@@ -180,14 +180,14 @@ Bhargava sinh năm 1974 tại Hamilton (Canada), làm việc tại Đại học 
 
 ## Nguồn video và đọc thêm
 
-Bài này không có bộ tài liệu video riêng của khóa học.
+Bài này không có bộ tài liệu video riêng.
 
 1. Lời trích dẫn Huy chương Fields 2014 của IMU: [mathunion.org](https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2014).
 2. Bản tin của IMU, *The Work of Manjul Bhargava*: [PDF](https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/2014/news_release_bhargava.pdf).
 3. Bách khoa: [Manjul Bhargava](https://en.wikipedia.org/wiki/Manjul_Bhargava).
 4. Bài giới thiệu của Quanta (2014): [The Musical, Magical Number Theorist](https://www.quantamagazine.org/number-theorist-manjul-bhargava-is-awarded-fields-medal-20140812/).
 5. Tìm trên arXiv: [Bhargava composition](https://arxiv.org/search/?query=Bhargava+composition&searchtype=all); [Bhargava Shankar elliptic](https://arxiv.org/search/?query=Bhargava+Shankar+elliptic&searchtype=all).
-6. Bài đọc sâu trong khóa học về hạng và hàm $$L$$: [BSD]({{ site.baseurl }}/contents/vi/chapter01/01_04_Birch_Swinnerton_Dyer/).
+6. Bài đọc sâu trong tuyển tập về hạng và hàm $$L$$: [BSD]({{ site.baseurl }}/contents/vi/chapter01/01_04_Birch_Swinnerton_Dyer/).
 
 <div class="textbook-statement" markdown="1">
 **Ghi nhớ:** Đây là các định lý về kích thước Selmer trung bình và hạng trung bình, **không** phải lời giải của BSD.
@@ -202,7 +202,7 @@ Bài này không có bộ tài liệu video riêng của khóa học.
 3. **M. Bhargava, A. Shankar**, *Binary quartic forms having bounded invariants, and the boundedness of the average rank of elliptic curves*, *Ann. of Math.* 181 (2015).
 4. **M. Bhargava, A. Shankar**, *Ternary cubic forms having bounded invariants, and the existence of a positive proportion of elliptic curves having rank 0*, *Ann. of Math.* 181 (2015).
 5. Truyền thống đếm trước đó: Davenport–Heilbronn; Datskovsky–Wright; các bài tổng quan về không gian vector tiền thuần nhất (Wright, Yukie).
-6. Trong khóa học: [BSD]({{ site.baseurl }}/contents/vi/chapter01/01_04_Birch_Swinnerton_Dyer/), [Tsimerman]({{ site.baseurl }}/contents/vi/chapter02/02_14_Tsimerman_Arithmetic/), [Avila]({{ site.baseurl }}/contents/vi/chapter02/02_16_Avila_Dynamics/).
+6. Trong tuyển tập: [BSD]({{ site.baseurl }}/contents/vi/chapter01/01_04_Birch_Swinnerton_Dyer/), [Tsimerman]({{ site.baseurl }}/contents/vi/chapter02/02_14_Tsimerman_Arithmetic/), [Avila]({{ site.baseurl }}/contents/vi/chapter02/02_16_Avila_Dynamics/).
 
 ---
 
@@ -210,7 +210,7 @@ Bài này không có bộ tài liệu video riêng của khóa học.
 
 - Tự tính một ví dụ về luật Gauss (biệt thức $$-23$$ hoặc $$-31$$) trước khi đọc *Higher composition laws I*.
 - Đọc một tài liệu giải thích về nhóm 2-Selmer (ví dụ một chương đầu trong sách của Silverman, kèm một bài tổng quan về thống kê số học) cho đến khi dãy khớp ở trên trở nên tự nhiên với bạn.
-- Bài seminar A3 (tùy chọn): viết một trang về *những gì vẫn còn mở* (giá trị đúng của hạng trung bình, BSD, đếm trường bậc $$\ge 6$$), không thổi phồng công trình năm 2014 thành việc khép lại lý thuyết số.
+- Gợi ý viết (tùy chọn): viết một trang về *những gì vẫn còn mở* (giá trị đúng của hạng trung bình, BSD, đếm trường bậc $$\ge 6$$), không thổi phồng công trình năm 2014 thành việc khép lại lý thuyết số.
 - Nếu bạn thích khối lập phương hơn hạng, hãy tiếp tục với các phép tham số hóa. Nếu thích hạng hơn, hãy chuyển sang bài [BSD]({{ site.baseurl }}/contents/vi/chapter01/01_04_Birch_Swinnerton_Dyer/) và luôn phân biệt rõ nhóm Selmer với hàm $$L$$.
 
 ## Video tham khảo

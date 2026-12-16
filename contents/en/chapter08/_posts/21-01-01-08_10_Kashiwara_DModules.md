@@ -146,7 +146,7 @@ $$
 
 (under appropriate geometric hypotheses; slogans omit technical hypotheses carefully).
 
-Kashiwara’s contributions sit at the birth and growth of that dictionary. For this course, keep the takeaway: **linear PDE systems can be rewritten as topological objects**, and back again. That is as transformative for algebra/geometry as modularity was for elliptic curves—different subject, same “dictionary” spirit.
+Kashiwara’s contributions sit at the birth and growth of that dictionary. For this collection, keep the takeaway: **linear PDE systems can be rewritten as topological objects**, and back again. That is as transformative for algebra/geometry as modularity was for elliptic curves—different subject, same “dictionary” spirit.
 
 ---
 
@@ -192,7 +192,7 @@ That is why algebraic analysis is not a cosmetic rewrite: **the category of $$D$
 
 ---
 
-## 6. Course landscape
+## 6. Where this fits in the collection
 
 - [Langlands]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/) — another grand dictionary culture (automorphic ↔ Galois); different objects, similar “correspondence” spirit.  
 - [Scholze]({{ site.baseurl }}/contents/en/chapter02/02_06_Scholze_Perfectoid/) — infrastructure geometry in arithmetic.  
@@ -256,7 +256,7 @@ Complete list: `research/video-research/kashiwara-dmodules/references.md`.
 1. Abel Prize 2025 — citation PDF and laureate page: [abelprize.no](https://abelprize.no/citation/citation-abel-prize-committee-masaki-kashiwara).  
 2. Introductory surveys on $$D$$-modules (e.g. notes following Kashiwara–Schapira traditions) and on crystal bases.  
 3. IAS/RIMS announcements for historical context.  
-4. Course: Langlands; Scholze; representation-adjacent Fields essays.
+4. Related: Langlands; Scholze; representation-adjacent Fields essays.
 
 ---
 
@@ -265,9 +265,9 @@ Complete list: `research/video-research/kashiwara-dmodules/references.md`.
 
 Some prizes honor a problem solved. Abel 2025 honors a **language built**: once $$D$$-modules and crystals exist as standard tools, hundreds of theorems become writable. Compare perfectoid geometry (Fields-scale infrastructure by Scholze) with algebraic analysis (Abel-scale infrastructure by Kashiwara)—different eras, same phenomenon: mathematics advances when new native tongues appear.
 
-## Seminar prompt
+## Question to try
 
-Name three “infrastructure” notions you have met in this course (e.g. modular forms, expanders, concentration) and one theorem each that depends on them.
+Name three “infrastructure” notions you have met in this collection (e.g. modular forms, expanders, concentration) and one theorem each that depends on them.
 
 ## Further directions
 
@@ -282,7 +282,7 @@ Name three “infrastructure” notions you have met in this course (e.g. modula
 
 Classical analysis studies solutions of differential equations by estimates and function spaces. **Algebraic analysis** (Sato school; Kashiwara as a central architect) packages linear PDE systems as modules over rings of differential operators ($$D$$-modules), then imports homological algebra, sheaf theory, and functorial constructions. Singularities of solutions, holonomic systems, and Riemann–Hilbert-type correspondences become statements about categories of modules rather than only about individual solution formulas.
 
-Undergrad honesty: you will not “compute a $$D$$-module” fluently after one seminar. You *can* learn the organizational claim: **operators form an algebra; solutions form a module; geometry of characteristics governs singularities.**
+Undergrad honesty: you will not “compute a $$D$$-module” fluently after one reading. You *can* learn the organizational claim: **operators form an algebra; solutions form a module; geometry of characteristics governs singularities.**
 
 ## Crystal bases: combinatorics shadowing representation theory
 
@@ -298,7 +298,7 @@ Wiles–Fermat (Abel 2016) is a problem-shaped public story. Kashiwara 2025 is a
 
 Open the official Abel citation PDF for 2025. Underline nouns: $$D$$-module, holonomic, crystal basis, representation, singularity. Rewrite the citation as three bullets in your own words without copying. That exercise trains prize literacy for Chapter 08 as a whole.
 
-## Bridges inside this course
+## Bridges inside this collection
 
 - Modular and geometric Langlands vocabulary (Chapter 02) lives near sheaves and categories—different details, similar “new native tongue” feeling.
 - PDE regularity (Caffarelli lecture; Deng flagship) asks analytic questions; $$D$$-modules reorganize linear PDE algebraically.

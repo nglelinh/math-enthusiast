@@ -205,7 +205,7 @@ Then:
 
 *Figure. Slide from John Pardon’s 2026 Fields Medal lecture (ICM 2026), as captured in a public reel — theorem marked **in progress** on the slide itself.*
 
-### How to read this (for this course)
+### How to read this (for this collection)
 
 - **Not** a replacement for the IMU Fields citation (virtual cycles, Fukaya categories, 3-manifold topology). It is **ongoing/advanced** work presented at the prize lecture.
 - **Theme continuity:** both the prize work and this theorem concern **moduli of maps/sections** when classical smoothness and transversality fail—here in a **logarithmic + derived** setting rather than classical almost-complex curve counts alone.
@@ -289,14 +289,14 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### Research pack
 
-14. Course pack: `research/video-research/Pardon_Symplectic/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
+14. Related lesson: pack: `research/video-research/Pardon_Symplectic/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
 
 1. IMU Fields Medal 2026 — John Pardon (citation PDF / mathunion.org).
 2. Selected papers of John Pardon on virtual cycles / symplectic topology / low-dimensional topology.
 3. Background: **D. McDuff and D. Salamon**, *J-holomorphic Curves and Symplectic Topology*; surveys on Floer/Fukaya theory.
 4. University / Simons Center announcements (2026).
 5. **Source video (ICM 2026 reel):** [2026 Fields Medal Lecture: John Pardon](https://www.facebook.com/reel/1666056391140628) — logarithmic derived regularity slide (accessed 2026-08-03). Visual reconstruction; no official captions on the reel.
-6. Course: [Mirzakhani]({{ site.baseurl }}/contents/en/chapter02/02_05_Mirzakhani_Moduli/), [Perelman]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/), [Scholze]({{ site.baseurl }}/contents/en/chapter02/02_06_Scholze_Perfectoid/) (foundations of a different kind).
+6. Related lesson: [Mirzakhani]({{ site.baseurl }}/contents/en/chapter02/02_05_Mirzakhani_Moduli/), [Perelman]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/), [Scholze]({{ site.baseurl }}/contents/en/chapter02/02_06_Scholze_Perfectoid/) (foundations of a different kind).
 
 ---
 
@@ -306,7 +306,7 @@ Full URL bibliography from video research (including secondary finds): `research
 - Compare foundational medals (Pardon, Scholze) with single-conjecture medals in this chapter.
 - For log geometry vocabulary: look up *log smooth morphisms* and *derived stacks* in a survey before chasing research papers.
 - If a full ICM lecture video appears, re-run knowledge extraction for multi-unit segmentation beyond this single theorem slide.
-- Seminar A3 option: write a one-page brief “What must a virtual fundamental class satisfy?” with three axioms in your own words.
+- Writing option: write a one-page brief “What must a virtual fundamental class satisfy?” with three axioms in your own words.
 
 ## Video tham khảo
 

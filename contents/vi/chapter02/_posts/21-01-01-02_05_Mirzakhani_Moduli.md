@@ -29,7 +29,7 @@ Sau bài học, bạn có thể:
 
 **Kiến thức cần có.** Mặt giống $$g$$ (mặt cầu, mặt xuyến, …); khái niệm đường trắc địa; tích phân và số phức cơ bản. Không cần biết trước lý thuyết Teichmüller.
 
-**Liên hệ trong khóa học.** Các bài liên quan: [Perelman]({{ site.baseurl }}/contents/vi/chapter02/02_03_Perelman_Poincare/), [vô hạn / hình dạng]({{ site.baseurl }}/contents/vi/chapter04/04_02_Infinity/), [Furstenberg–Margulis]({{ site.baseurl }}/contents/vi/chapter08/08_05_Furstenberg_Margulis/).
+**Liên hệ trong tuyển tập.** Các bài liên quan: [Perelman]({{ site.baseurl }}/contents/vi/chapter02/02_03_Perelman_Poincare/), [vô hạn / hình dạng]({{ site.baseurl }}/contents/vi/chapter04/04_02_Infinity/), [Furstenberg–Margulis]({{ site.baseurl }}/contents/vi/chapter08/08_05_Furstenberg_Margulis/).
 
 ---
 
@@ -230,7 +230,7 @@ Danh sách URL đầy đủ (mọi đường dẫn tìm được khi nghiên c�
 
 ### Bộ tư liệu nghiên cứu
 
-12. Bộ tư liệu của khóa học: `research/video-research/Mirzakhani_Moduli/`.
+12. Bộ tư liệu của tuyển tập: `research/video-research/Mirzakhani_Moduli/`.
 
 1. IMU, Huy chương Fields 2014 — Maryam Mirzakhani (lời trích dẫn và bài ca ngợi).  
 2. Luận án và các bài báo về thể tích Weil–Petersson / đếm đường trắc địa.  
@@ -243,7 +243,7 @@ Danh sách URL đầy đủ (mọi đường dẫn tìm được khi nghiên c�
 ## Hướng đi tiếp
 
 - Tìm hiểu mặt phẳng dịch chuyển và bi-a trong đa giác như một chủ đề anh em.  
-- So sánh với các câu chuyện khác trong khóa học về "hệ động lực gặp hình học".  
+- So sánh với các câu chuyện khác trong tuyển tập về "hệ động lực gặp hình học".  
 - Đọc một bản trình bày về thể tích Weil–Petersson trước khi đọc bài báo gốc.  
 - Ghi lại một câu hỏi cụ thể, ví dụ "độ đo nào khiến dòng động đất là ergodic?"  
 - Đọc song song bài [Venkatesh]({{ site.baseurl }}/contents/vi/chapter02/02_07_Venkatesh_Number_Theory/) để so sánh hai truyền thống nghiên cứu hệ động lực.

@@ -39,7 +39,7 @@ Nghịch lý kỳ dị ấy đã khai sinh ra một câu hỏi còn sâu hơn g�
 
 **Kiến thức cần có.** Không gian Euclid, diện tích và thể tích, ý niệm sơ lược về số chiều fractal. Đọc kèm bài về Wang ở Chương 2 để có trình bày đầy đủ.
 
-**Kết nối trong khóa học.** Bạn có thể đọc song song bài này với số nguyên tố sinh đôi (cấu trúc trong tập thưa), định lý bốn màu (đã giải so với còn mở) và bài thực hành khám phá tập Kakeya nhỏ nhất ở Chương 7.
+**Kết nối trong tuyển tập.** Bạn có thể đọc song song bài này với số nguyên tố sinh đôi (cấu trúc trong tập thưa), định lý bốn màu (đã giải so với còn mở) và bài thực hành khám phá tập Kakeya nhỏ nhất ở Chương 7.
 
 ---
 
@@ -423,7 +423,7 @@ Nếu Kakeya sai ở một số chiều nào đó, nhiều tầng phía trên s�
 
 ---
 
-## 6. Vị trí trong khóa học
+## 6. Vị trí trong tuyển tập
 
 | Vị trí | Vai trò |
 |--------|---------|
@@ -542,7 +542,7 @@ Danh sách URL: `research/video-research/Kakeya_Conjecture/references.md`.
 8. IAS Ideas: https://www.ias.edu/ideas/three-dimensional-breakthrough  
 9. Wikipedia — [Kakeya set](https://en.wikipedia.org/wiki/Kakeya_set)  
 
-### Trong khóa học
+### Trong tuyển tập
 
 10. [Bài về Wang, Chương 2]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/); [Khám phá Kakeya]({{ site.baseurl }}/contents/vi/chapter07/07_02_Explore_Kakeya/). Bộ tư liệu: `research/video-research/Kakeya_Conjecture/`.
 

@@ -31,7 +31,7 @@ Sau bài học, bạn có thể:
 
 **Kiến thức cần có.** Mô hình thấm Bernoulli độc lập ở mức hình dung (mỗi cạnh mở với xác suất $$p$$); ý tưởng về thành phần liên thông vô hạn; hàm Hamilton và độ đo Gibbs cho mô hình Ising với nghịch đảo nhiệt độ $$\beta$$. Không cần biết trước SLE hay lý thuyết trường lượng tử kiến thiết.
 
-**Liên hệ với khóa học.** Cùng được trao giải năm 2022: [Maynard]({{ site.baseurl }}/contents/vi/chapter02/02_09_Maynard_Primes/), [Viazovska]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/). Các bài liên quan về xác suất và vật lý trong chương này: [Smirnov và mô hình thấm]({{ site.baseurl }}/contents/vi/chapter02/02_28_Smirnov_Percolation/), [Werner và SLE]({{ site.baseurl }}/contents/vi/chapter02/02_30_Werner_SLE/). Một hướng khác của vật lý thống kê, về động học: [Deng]({{ site.baseurl }}/contents/vi/chapter02/02_12_Deng_PDE/).
+**Liên hệ trong tuyển tập.** Cùng được trao giải năm 2022: [Maynard]({{ site.baseurl }}/contents/vi/chapter02/02_09_Maynard_Primes/), [Viazovska]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/). Các bài liên quan về xác suất và vật lý trong chương này: [Smirnov và mô hình thấm]({{ site.baseurl }}/contents/vi/chapter02/02_28_Smirnov_Percolation/), [Werner và SLE]({{ site.baseurl }}/contents/vi/chapter02/02_30_Werner_SLE/). Một hướng khác của vật lý thống kê, về động học: [Deng]({{ site.baseurl }}/contents/vi/chapter02/02_12_Deng_PDE/).
 
 ---
 
@@ -192,7 +192,7 @@ Cơ học thống kê trên lưới nổi tiếng giàu dự đoán vật lý nh
 
 ## Nguồn video và đọc thêm
 
-Bài này không có bộ tài liệu video riêng của khóa học.
+Bài này không có bộ tài liệu video riêng.
 
 1. Huy chương Fields 2022 của IMU (trích dẫn ngắn): [mathunion.org](https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2022).
 2. Lời trích dẫn dài của IMU (PDF): [IMU_Fields22_Duminil-Copin_citation.pdf](https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/2022/IMU_Fields22_Duminil-Copin_citation.pdf).
@@ -214,7 +214,7 @@ Bài này không có bộ tài liệu video riêng của khóa học.
 3. Các công trình của Duminil-Copin cùng **Aizenman, Sidoravicius, Raoufi, Tassion, Manolescu** và những người khác về tính liên tục, tính sắc và mô hình FK trên mặt phẳng (xem lời trích dẫn của IMU để biết cách nhóm các kết quả).
 4. **H. Duminil-Copin, S. Smirnov**, hằng số liên thông của lưới tổ ong, *Ann. of Math.* 175 (2012). Đây là công trình thời kỳ đầu, không thuộc phần ba chiều và bốn chiều của lời trích dẫn.
 5. Tài liệu nền: lời giải mô hình Ising hai chiều của Onsager; sách về mô hình cụm ngẫu nhiên của Grimmett; các bài tổng quan về tính tầm thường trong lý thuyết trường kiến thiết (Aizenman, Fröhlich, …) để tham khảo.
-6. Trong khóa học: [Smirnov]({{ site.baseurl }}/contents/vi/chapter02/02_28_Smirnov_Percolation/), [Werner]({{ site.baseurl }}/contents/vi/chapter02/02_30_Werner_SLE/), [Viazovska]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/).
+6. Trong tuyển tập: [Smirnov]({{ site.baseurl }}/contents/vi/chapter02/02_28_Smirnov_Percolation/), [Werner]({{ site.baseurl }}/contents/vi/chapter02/02_30_Werner_SLE/), [Viazovska]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/).
 
 ---
 
@@ -222,7 +222,7 @@ Bài này không có bộ tài liệu video riêng của khóa học.
 
 - Học biểu diễn FK cho đến khi giải thích được vì sao mô hình Potts tương ứng với một mô hình thấm có phụ thuộc.
 - Đọc một tài liệu giải thích về dòng ngẫu nhiên trước khi đọc bài báo về tính liên tục ở chiều ba.
-- Bài seminar A3 (tùy chọn): viết một trang về *các câu hỏi về bất biến bảo giác còn mở* (bất biến bảo giác đầy đủ cho mô hình FK hai chiều; CFT cho mô hình Ising ba chiều, về mặt vật lý và về mặt toán học), không gán các định lý đó cho huy chương năm 2022.
+- Gợi ý viết (tùy chọn): viết một trang về *các câu hỏi về bất biến bảo giác còn mở* (bất biến bảo giác đầy đủ cho mô hình FK hai chiều; CFT cho mô hình Ising ba chiều, về mặt vật lý và về mặt toán học), không gán các định lý đó cho huy chương năm 2022.
 - Nếu bạn thích tổ hợp chính xác, hãy bắt đầu từ hằng số liên thông của lưới tổ ong (cùng Smirnov), rồi chuyển sang các kết quả ba chiều và bốn chiều trong lời trích dẫn của IMU để thấy rõ trọng tâm của huy chương.
 
 ## Video tham khảo

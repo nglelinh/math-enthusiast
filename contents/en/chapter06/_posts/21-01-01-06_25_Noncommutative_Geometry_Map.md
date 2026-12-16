@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Noncommutative Geometry in One Seminar Hour"
+title: "Noncommutative Geometry in One Hour"
 chapter: '06'
 order: 25
 lang: en
@@ -10,7 +10,7 @@ categories:
 
 Since Descartes, geometry has always run in one direction: first you specify a space of **points** (a plane, a sphere, spacetime), and only afterward do you define **coordinate functions** $$x, y, z$$ on it. In the 1940s, Israel Gelfand proved a remarkable reversal: hand me *only the commutative algebra of continuous functions* on a space, and I can reconstruct every point and every topological feature without losing a scrap of information! What happens, then, in quantum worlds where coordinates no longer commute ($$xy \neq yx$$) and classical "points" evaporate? **Noncommutative geometry (NCG)**—championed by French Fields Medalist Alain Connes—takes the bold leap: **treat the noncommutative algebra itself as the space**, and reconstruct distances, curvature, and integration from **spectral data** built around a Dirac-type operator!
 
-This one-hour seminar map places NCG cleanly on the Physics–Math Bridge without pretending to replace a full course. Links: [operator algebras]({{ site.baseurl }}/contents/en/chapter06/06_24_Operator_Algebras_QM/), [spinors / Dirac]({{ site.baseurl }}/contents/en/chapter06/06_26_Spinors_Clifford_Dirac/), [Atiyah–Singer]({{ site.baseurl }}/contents/en/chapter08/08_11_Atiyah_Singer_Index/), [RG]({{ site.baseurl }}/contents/en/chapter06/06_22_Renormalization_Group/).
+This one-hour map places NCG cleanly on the Physics–Math Bridge without pretending to replace a full course. Links: [operator algebras]({{ site.baseurl }}/contents/en/chapter06/06_24_Operator_Algebras_QM/), [spinors / Dirac]({{ site.baseurl }}/contents/en/chapter06/06_26_Spinors_Clifford_Dirac/), [Atiyah–Singer]({{ site.baseurl }}/contents/en/chapter08/08_11_Atiyah_Singer_Index/), [RG]({{ site.baseurl }}/contents/en/chapter06/06_22_Renormalization_Group/).
 
 ---
 
@@ -119,7 +119,7 @@ About 3 min 13 s, silent for now (on-screen text is in Vietnamese; Vietnamese na
 
 ---
 
-## 4. What to read next in this course
+## 4. What to read next in this collection
 
 - Algebraic backbone: [Operator algebras]({{ site.baseurl }}/contents/en/chapter06/06_24_Operator_Algebras_QM/)  
 - Dirac operator origin: [Spinors]({{ site.baseurl }}/contents/en/chapter06/06_26_Spinors_Clifford_Dirac/), [Atiyah–Singer]({{ site.baseurl }}/contents/en/chapter08/08_11_Atiyah_Singer_Index/)  
@@ -142,4 +142,4 @@ About 3 min 13 s, silent for now (on-screen text is in Vietnamese; Vietnamese na
 
 1. Connes — *Noncommutative Geometry* (advanced).  
 2. van Suijlekom — *Noncommutative Geometry and Particle Physics* (bridge).  
-3. Course links above.  
+3. Related lessons above.  

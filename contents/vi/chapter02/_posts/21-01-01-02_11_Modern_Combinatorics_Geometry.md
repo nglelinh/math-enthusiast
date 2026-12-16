@@ -138,7 +138,7 @@ Video dài khoảng 49 giây (có thuyết minh tiếng Việt): chữ ký Hessi
 
 ## 3. Bản đồ nối các bài Fields trong Chương 2
 
-| Chủ đề | Bài liên quan trong khóa |
+| Chủ đề | Bài liên quan trong tuyển tập |
 |------------|---------------------------|
 | Cấp số cộng / mật độ / nguyên lý chuyển | [Green–Tao]({{ site.baseurl }}/contents/vi/chapter02/02_04_Green_Tao/) |
 | Sàng / khoảng cách giữa các số nguyên tố | [Maynard]({{ site.baseurl }}/contents/vi/chapter02/02_09_Maynard_Primes/) |
@@ -208,13 +208,13 @@ Danh sách URL đầy đủ (mọi đường dẫn tìm được khi nghiên c�
 
 ### Bộ tư liệu nghiên cứu
 
-14. Bộ tư liệu của khóa học: `research/video-research/Modern_Combinatorics_Geometry/`.
+14. Bộ tư liệu của tuyển tập: `research/video-research/Modern_Combinatorics_Geometry/`.
 
 1. T. Tao, V. Vu — *Additive Combinatorics*.
 2. Các bài tổng quan về hình học liên thuộc và phương pháp đa thức (ghi chú của Guth; các bài tổng quan sau Guth–Katz).
 3. S. Hoory, N. Linial, A. Wigderson — bài tổng quan về đồ thị mở rộng.
 4. N. Alon — định lý không điểm tổ hợp (bài gốc và các bài giới thiệu).
-5. Liên kết trong khóa học: [Green–Tao]({{ site.baseurl }}/contents/vi/chapter02/02_04_Green_Tao/), [Maynard]({{ site.baseurl }}/contents/vi/chapter02/02_09_Maynard_Primes/), [Wang]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/), [Viazovska]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/).
+5. Liên kết trong tuyển tập: [Green–Tao]({{ site.baseurl }}/contents/vi/chapter02/02_04_Green_Tao/), [Maynard]({{ site.baseurl }}/contents/vi/chapter02/02_09_Maynard_Primes/), [Wang]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/), [Viazovska]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/).
 6. [Tổng quan Chương 2]({{ site.baseurl }}/contents/vi/chapter02/).
 
 ---

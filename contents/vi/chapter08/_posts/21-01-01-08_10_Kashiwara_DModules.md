@@ -186,7 +186,7 @@ Wiles và Định lý Fermat (Abel 2016) là câu chuyện chinh phục một ng
 
 ---
 
-## 6. Vị trí trong khóa học
+## 6. Vị trí trong tuyển tập
 
 - [Langlands]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/): một nền văn hóa “từ điển” lớn khác (dạng tự đồng cấu ↔ Galois); khác đối tượng nhưng cùng tinh thần về sự tương ứng.  
 - [Scholze]({{ site.baseurl }}/contents/vi/chapter02/02_06_Scholze_Perfectoid/): hình học làm hạ tầng cho số học.  
@@ -216,7 +216,7 @@ Mở bản PDF citation 2025 trên [abelprize.no](https://abelprize.no/). Gạch
 
 Một số giải thưởng vinh danh những bài toán đã được giải. Giải Abel 2025 vinh danh **ngôn ngữ đã được xây dựng**: một khi $$D$$-module và crystal trở thành công cụ chuẩn, hàng trăm định lý trở nên có thể viết ra. Hãy so perfectoid (hạ tầng của thời Fields) với giải tích đại số (hạ tầng của thời Abel): khác thời đại, cùng một hiện tượng, đó là toán học tiến lên khi có một “tiếng mẹ đẻ” mới.
 
-**Gợi ý cho seminar.** Nêu ba khái niệm “hạ tầng” bạn đã gặp trong khóa (dạng modular, expander, hiện tượng tập trung, …) và với mỗi khái niệm, nêu một định lý phụ thuộc vào nó.
+**Gợi ý.** Nêu ba khái niệm “hạ tầng” bạn đã gặp trong tuyển tập (dạng modular, expander, hiện tượng tập trung, …) và với mỗi khái niệm, nêu một định lý phụ thuộc vào nó.
 
 ---
 
@@ -257,7 +257,7 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 1. [Abel 2025 / Kashiwara](https://abelprize.no/citation/citation-abel-prize-committee-masaki-kashiwara).  
 2. Bài khảo sát nhập môn về $$D$$-module và crystal base.  
 3. Thông báo của IAS/RIMS để hiểu ngữ cảnh lịch sử.  
-4. Trong khóa: Langlands; Scholze; các bài Fields gần với lý thuyết biểu diễn.
+4. Trong tuyển tập: Langlands; Scholze; các bài Fields gần với lý thuyết biểu diễn.
 
 ---
 

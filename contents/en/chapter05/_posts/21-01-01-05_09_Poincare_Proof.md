@@ -128,7 +128,7 @@ About 3 min 18 s, silent for now (on-screen text is in Vietnamese; Vietnamese na
 
 ---
 
-## 4. Perelman’s ideas (seminar-level)
+## 4. Perelman’s ideas
 
 Perelman’s preprints (2002–2003) supplied the analytic breakthroughs that closed Hamilton’s program:
 
@@ -188,7 +188,7 @@ Public headlines often say “Perelman proved Poincaré”; specialists add “v
 
 ## Knowledge extracted from video research
 
-Seminar-facing distillation (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/poincare-proof/analysis.md`.
+Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/poincare-proof/analysis.md`.
 
 ### Status
 
@@ -242,7 +242,7 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 3. Kleiner, B. & Lott, J. Notes and papers on Perelman’s work.  
 4. Morgan, J. & Tian, G. monographs on Ricci flow and the Poincaré conjecture.  
 5. Thurston geometrization references; Clay Millennium problem descriptions.  
-6. Course: [FLT proof ideas]({{ site.baseurl }}/contents/en/chapter05/05_08_Fermat_Last_Theorem/) for another epic bridge proof; Chapter 2 Perelman/Fields context if available.
+6. Related lesson: [FLT proof ideas]({{ site.baseurl }}/contents/en/chapter05/05_08_Fermat_Last_Theorem/) for another epic bridge proof; Chapter 2 Perelman/Fields context if available.
 
 ---
 
@@ -265,7 +265,7 @@ Full URL bibliography from video research: `research/video-research/poincare-pro
 - Numberphile Ricci Flow page: https://www.numberphile.com/videos/ricci-flow
 - Numberphile Poincaré page: https://www.numberphile.com/videos/poincar-conjecture
 
-### Course
+### In this collection
 
 - Research pack: `research/video-research/poincare-proof/` (especially `references.md`, `learning_path.md`).
 

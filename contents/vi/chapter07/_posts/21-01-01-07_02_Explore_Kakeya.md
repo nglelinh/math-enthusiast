@@ -198,7 +198,7 @@ Dùng lưới $$M\times M$$ và $$K$$ hướng (góc $$k\pi/K$$); đếm số ô
 
 ### D — Bản tin về số chiều (20–30 phút)
 
-Viết bốn câu: Besicovitch và độ đo 0; Davies và số chiều 2; Wang–Zahl và số chiều 3; phần còn mở. Có thể tham khảo thêm tư liệu (Quanta, CHALK, Mathologer, Pham Manh Tuyen, TOÁN PRO), nhưng phải đối chiếu lời giới thiệu trong video với nội dung khóa học.
+Viết bốn câu: Besicovitch và độ đo 0; Davies và số chiều 2; Wang–Zahl và số chiều 3; phần còn mở. Có thể tham khảo thêm tư liệu (Quanta, CHALK, Mathologer, Pham Manh Tuyen, TOÁN PRO), nhưng phải đối chiếu lời giới thiệu trong video với nội dung tuyển tập.
 
 **Tiêu chí:** bốn câu và một ghi chú về tư liệu *đã được đối chiếu với bài giảng*.
 

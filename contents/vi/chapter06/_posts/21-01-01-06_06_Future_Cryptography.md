@@ -184,7 +184,7 @@ Phép quy dẫn hoàn hảo vẫn thất bại nếu triển khai làm rò khóa
 
 ### Hoạt động nhóm
 
-Lấy một tuyên bố của nhà cung cấp kiểu “quantum-safe” hoặc “quantum-ready”. Kiểm tra bằng danh sách: tên hệ mật? tham số? có chế độ lai không? mô hình đe dọa (chỉ máy lượng tử hay cả kênh phụ)? có chứng minh hoặc bài báo không? Viết ba câu phản biện cho seminar: điều gì được phép nói và điều gì không được phép nói trên slide.
+Lấy một tuyên bố của nhà cung cấp kiểu “quantum-safe” hoặc “quantum-ready”. Kiểm tra bằng danh sách: tên hệ mật? tham số? có chế độ lai không? mô hình đe dọa (chỉ máy lượng tử hay cả kênh phụ)? có chứng minh hoặc bài báo không? Viết ba câu phản biện: điều gì được phép nói và điều gì không được phép nói trên slide.
 
 ---
 
@@ -203,7 +203,7 @@ Lấy một tuyên bố của nhà cung cấp kiểu “quantum-safe” hoặc �
 
 ## Tóm tắt từ phần nghiên cứu video
 
-Phần này dùng cho buổi seminar; hãy đối chiếu với nguồn gốc và không coi là bản chép lời.
+Phần này là bản tóm lược; hãy đối chiếu với nguồn gốc và không coi là bản chép lời.
 
 ### Hiện trạng
 

@@ -27,7 +27,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Modular arithmetic, binomial expansion, and basic rings/fields. No prior schemes or adic spaces required.
 
-**Seminar links.** Arithmetic geometry neighbors: [Langlands program / Ngô]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/), [Birch–Swinnerton-Dyer]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/), [Tsimerman arithmetic]({{ site.baseurl }}/contents/en/chapter02/02_14_Tsimerman_Arithmetic/), [Wiles / Fermat]({{ site.baseurl }}/contents/en/chapter08/08_03_Wiles_Fermat/), [cryptography applications of number theory]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/) (motivation for $$p$$-adics, not an application claim for perfectoids). Lifetime-foundations parallel: [Abel Prize overview]({{ site.baseurl }}/contents/en/chapter08/08_02_What_Is_Abel_Prize/).
+**Related lessons.** Arithmetic geometry neighbors: [Langlands program / Ngô]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/), [Birch–Swinnerton-Dyer]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/), [Tsimerman arithmetic]({{ site.baseurl }}/contents/en/chapter02/02_14_Tsimerman_Arithmetic/), [Wiles / Fermat]({{ site.baseurl }}/contents/en/chapter08/08_03_Wiles_Fermat/), [cryptography applications of number theory]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/) (motivation for $$p$$-adics, not an application claim for perfectoids). Lifetime-foundations parallel: [Abel Prize overview]({{ site.baseurl }}/contents/en/chapter08/08_02_What_Is_Abel_Prize/).
 
 ---
 
@@ -132,7 +132,7 @@ Short visual walkthrough (42 sec): compatible p-power root sequences in K^♭, w
 
 Perfectoid geometry rewired modern $$p$$-adic arithmetic geometry: it fueled new comparison theorems in $$p$$-adic Hodge theory, **prismatic cohomology** (with Bhargav Bhatt), geometric **local Langlands** (the Fargues–Scholze program), and Shimura varieties.
 
-| Style of Fields Achievement | Course Example | What Is Prized |
+| Style of Fields Achievement | Example in This Collection | What Is Prized |
 |-------|---------------------------|----------------|
 | Close a sharp optimization conjecture | [Viazovska packing]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/) | Exact optimal configuration via modular forms |
 | Complete a geometric PDE program | [Perelman]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/) | Ricci flow + surgery settles geometrization |
@@ -209,14 +209,14 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### Research pack
 
-13. Course pack: `research/video-research/Scholze_Perfectoid/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
+13. Related lesson: pack: `research/video-research/Scholze_Perfectoid/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
 
 1. IMU Fields Medal 2018 citation — Peter Scholze.
 2. P. Scholze, *Perfectoid spaces*, Publ. Math. IHÉS (2012).
 3. Lecture notes and surveys on perfectoid geometry (Berkeley notes; various masterclass notes).
 4. Background: Huber adic spaces; Fontaine period rings (as pointers, not required reading).
 5. Scholze–Clausen materials on condensed mathematics (for later orientation only).
-6. Course cross-links: [Langlands]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/), [BSD]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/), [Abel overview]({{ site.baseurl }}/contents/en/chapter08/08_02_What_Is_Abel_Prize/).
+6. Related lesson: cross-links: [Langlands]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/), [BSD]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/), [Abel overview]({{ site.baseurl }}/contents/en/chapter08/08_02_What_Is_Abel_Prize/).
 
 ---
 

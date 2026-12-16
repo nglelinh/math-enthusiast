@@ -286,14 +286,14 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### Research pack
 
-13. Course pack: `research/video-research/Birkar_Algebraic_Geometry/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
+13. Related lesson: pack: `research/video-research/Birkar_Algebraic_Geometry/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
 
 1. IMU Fields Medal 2018 citation — Caucher Birkar (mathunion.org).
 2. **C. Birkar**, papers on boundedness of Fano varieties (BAB-type theorems); see also surveys announcing the 2016–2018 results.
 3. **C. Birkar, P. Cascini, C. Hacon, J. McKernan (BCHM)** — existence of flips / finite generation of canonical rings in broad settings.
 4. **J. Kollár and S. Mori**, *Birational Geometry of Algebraic Varieties*, Cambridge University Press — standard graduate background.
 5. Surveys of the MMP (various authors; ICM proceedings and AMS notices expositions).
-6. Course context: Chapter 2 overview and other “program-level” portraits such as [Scholze]({{ site.baseurl }}/contents/en/chapter02/02_06_Scholze_Perfectoid/).
+6. Related lesson: context: Chapter 2 overview and other “program-level” portraits such as [Scholze]({{ site.baseurl }}/contents/en/chapter02/02_06_Scholze_Perfectoid/).
 
 ---
 
@@ -302,7 +302,7 @@ Full URL bibliography from video research (including secondary finds): `research
 - Compare surface classification (Enriques–Kodaira) with higher-dimensional MMP: which invariants survive, and which steps are new?
 - Explore how singularities of the MMP (discrepancies, klt pairs) interact with the **canonical ring** and finite generation.
 - Read a careful survey on BAB and complements to see how local thresholds become global boundedness.
-- Seminar A3 option: write a one-page “open problems after Birkar” brief (effective bounds, positive characteristic, special Fano lists)—without claiming the medal closed algebraic geometry.
+- Writing option: write a one-page “open problems after Birkar” brief (effective bounds, positive characteristic, special Fano lists)—without claiming the medal closed algebraic geometry.
 
 ## Video tham khảo
 

@@ -159,7 +159,7 @@ Video dài khoảng 49 giây (có thuyết minh tiếng Việt): không gian Foc
 - Okounkov, “Random partitions and instanton counting”: [https://arxiv.org/abs/math-ph/0601062](https://arxiv.org/abs/math-ph/0601062)
 - Okounkov–Pandharipande, GW đẳng biến của $$\mathbb{P}^1$$: [https://arxiv.org/abs/math/0207233](https://arxiv.org/abs/math/0207233)
 - Tìm arXiv theo tác giả: [https://arxiv.org/search/math?searchtype=author&query=Okounkov%2C+A](https://arxiv.org/search/math?searchtype=author&query=Okounkov%2C+A)
-- Khóa học: [Perelman, cùng ICM]({{ site.baseurl }}/contents/vi/chapter02/02_03_Perelman_Poincare/)
+- Bài liên quan: [Perelman, cùng ICM]({{ site.baseurl }}/contents/vi/chapter02/02_03_Perelman_Poincare/)
 
 ---
 
@@ -172,7 +172,7 @@ Video dài khoảng 49 giây (có thuyết minh tiếng Việt): không gian Foc
 5. **N. Nekrasov và A. Okounkov**, lý thuyết Seiberg–Witten và phân hoạch ngẫu nhiên (khảo sát trong [arXiv:math-ph/0601062](https://arxiv.org/abs/math-ph/0601062)).
 6. Độ đo Schur và quá trình Schur: Okounkov; Okounkov–Reshetikhin; Borodin–Okounkov–Olshanski và các khảo sát sau.
 7. Dimer / hình dạng giới hạn đại số: Kenyon–Okounkov (và công trình liên quan).
-8. Khóa học: [Perelman]({{ site.baseurl }}/contents/vi/chapter02/02_03_Perelman_Poincare/), [Mirzakhani]({{ site.baseurl }}/contents/vi/chapter02/02_05_Mirzakhani_Moduli/).
+8. Bài liên quan: [Perelman]({{ site.baseurl }}/contents/vi/chapter02/02_03_Perelman_Poincare/), [Mirzakhani]({{ site.baseurl }}/contents/vi/chapter02/02_05_Mirzakhani_Moduli/).
 
 ---
 

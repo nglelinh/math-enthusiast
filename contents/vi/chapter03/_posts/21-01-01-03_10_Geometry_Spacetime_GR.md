@@ -187,4 +187,4 @@ GR vừa là một **ứng dụng của hình học làm thay đổi tận gốc
 
 1. Hartle — *Gravity*.  
 2. Carroll — *Spacetime and Geometry*.  
-3. Khóa học: [Giải tích → Vật lý]({{ site.baseurl }}/contents/vi/chapter03/03_02_Calculus_Physics_Engineering/), [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/), [Gauge như hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/).  
+3. Bài liên quan: [Giải tích → Vật lý]({{ site.baseurl }}/contents/vi/chapter03/03_02_Calculus_Physics_Engineering/), [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/), [Gauge như hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/).  

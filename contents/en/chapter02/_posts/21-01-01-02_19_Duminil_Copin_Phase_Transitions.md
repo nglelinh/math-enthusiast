@@ -31,7 +31,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Independent Bernoulli percolation as a cartoon (edges open with probability $$p$$); the idea of an infinite connected component; a Hamiltonian and a Gibbs measure for the Ising model at inverse temperature $$\beta$$. No prior SLE or constructive QFT is required.
 
-**Seminar links.** Same 2022 class: [Maynard]({{ site.baseurl }}/contents/en/chapter02/02_09_Maynard_Primes/), [Viazovska]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/). Probability-and-physics cousins: [Smirnov / percolation]({{ site.baseurl }}/contents/en/chapter02/02_28_Smirnov_Percolation/), [Werner / SLE]({{ site.baseurl }}/contents/en/chapter02/02_30_Werner_SLE/). Kinetic statistical physics of a different kind: [Deng]({{ site.baseurl }}/contents/en/chapter02/02_12_Deng_PDE/).
+**Related lessons.** Same 2022 class: [Maynard]({{ site.baseurl }}/contents/en/chapter02/02_09_Maynard_Primes/), [Viazovska]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/). Probability-and-physics cousins: [Smirnov / percolation]({{ site.baseurl }}/contents/en/chapter02/02_28_Smirnov_Percolation/), [Werner / SLE]({{ site.baseurl }}/contents/en/chapter02/02_30_Werner_SLE/). Kinetic statistical physics of a different kind: [Deng]({{ site.baseurl }}/contents/en/chapter02/02_12_Deng_PDE/).
 
 ---
 
@@ -164,7 +164,7 @@ Duminil-Copin (born 1985 in France) studied at ENS and Paris-Sud, completed his 
 
 ## Video and reading links
 
-No course video-research pack is attached to this lesson.
+No video-research pack is attached to this lesson.
 
 1. IMU Fields Medals 2022 (short citation): [mathunion.org](https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2022).
 2. IMU long citation (PDF): [IMU_Fields22_Duminil-Copin_citation.pdf](https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/2022/IMU_Fields22_Duminil-Copin_citation.pdf).
@@ -184,7 +184,7 @@ No course video-research pack is attached to this lesson.
 3. Works of Duminil-Copin with **Aizenman, Sidoravicius, Raoufi, Tassion, Manolescu**, and others on continuity, sharpness, and planar FK models (see the IMU citation for the grouping).
 4. **H. Duminil-Copin, S. Smirnov**, connective constant of the honeycomb lattice, *Ann. of Math.* 175 (2012)—formation, not the 3D/4D citation.
 5. Background: Onsager’s 2D Ising solution; Grimmett’s random-cluster book; surveys of constructive triviality (Aizenman, Fröhlich, …) as pointers.
-6. Course: [Smirnov]({{ site.baseurl }}/contents/en/chapter02/02_28_Smirnov_Percolation/), [Werner]({{ site.baseurl }}/contents/en/chapter02/02_30_Werner_SLE/), [Viazovska]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/).
+6. Related lesson: [Smirnov]({{ site.baseurl }}/contents/en/chapter02/02_28_Smirnov_Percolation/), [Werner]({{ site.baseurl }}/contents/en/chapter02/02_30_Werner_SLE/), [Viazovska]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/).
 
 ---
 
@@ -192,7 +192,7 @@ No course video-research pack is attached to this lesson.
 
 - Learn the FK representation until you can say why Potts models are percolation models with dependence.
 - Read an expository account of random currents before attempting the 3D continuity paper.
-- Seminar A3 option: a one-page brief on *open conformal questions*—full 2D FK conformal invariance; 3D Ising CFT as physics versus mathematics—without awarding those theorems to 2022.
+- Writing option: a one-page brief on *open conformal questions*—full 2D FK conformal invariance; 3D Ising CFT as physics versus mathematics—without awarding those theorems to 2022.
 - If you prefer exact combinatorics, start from the honeycomb connective constant (with Smirnov) and then jump to the IMU’s 3D/4D list so the medal’s emphasis stays visible.
 
 ## Video tham khảo

@@ -118,7 +118,7 @@ About 3 min 11 s, silent for now (on-screen text is in Vietnamese; Vietnamese na
 
 ---
 
-## 3. Bundle language (seminar geometry)
+## 3. Bundle language
 
 | Physics word | Geometry word |
 |--------------|---------------|
@@ -159,7 +159,7 @@ is an integer topological invariant (second Chern number / instanton number, up 
 
 **Physics slogan.** Instantons mediate tunneling between vacua, contribute to the $$\theta$$-vacuum structure of QCD-like theories, and participate in anomaly-related selection rules. **Math slogan.** The same integer labels connected components of moduli spaces and feeds Donaldson-type constructions.
 
-You do not need the full Chern–Weil machine in this seminar—only the moral: **energy functionals on connections see topology**, so analysis and algebraic topology must talk.
+You do not need the full Chern–Weil machine here—only the moral: **energy functionals on connections see topology**, so analysis and algebraic topology must talk.
 
 ---
 
@@ -194,7 +194,7 @@ These are **theorems about classical or semi-classical geometric objects**, not 
 
 Quantizing the geometric picture means defining a continuum QFT whose classical limit relates to the Yang–Mills action. Perturbation theory and lattice gauge theory are spectacularly useful; a full constructive 4D pure YM theory with mass gap remains a [Millennium problem]({{ site.baseurl }}/contents/en/chapter01/01_10_Yang_Mills_Mass_Gap/).
 
-**Seminar separation.**
+**Keep these apart.**
 
 | Layer | Status |
 |-------|--------|
@@ -236,4 +236,4 @@ Non-abelian holonomies replace phases by matrices in $$G$$; noncommuting path-or
 2. Nakahara — *Geometry, Topology and Physics*.  
 3. David Tong — lecture notes on gauge theory.  
 4. Clay — Jaffe & Witten, Yang–Mills and mass gap description.  
-5. Course: [YM mass gap]({{ site.baseurl }}/contents/en/chapter01/01_10_Yang_Mills_Mass_Gap/), [Lie groups]({{ site.baseurl }}/contents/en/chapter03/03_11_Lie_Groups_Particle_Physics/), [Hilbert / QM]({{ site.baseurl }}/contents/en/chapter06/06_18_Hilbert_Spectral_QM/), [Duality]({{ site.baseurl }}/contents/en/chapter06/06_12_Duality_Principle/), [Uhlenbeck]({{ site.baseurl }}/contents/en/chapter08/08_04_Uhlenbeck_Gauge/), [Atiyah–Singer]({{ site.baseurl }}/contents/en/chapter08/08_11_Atiyah_Singer_Index/).  
+5. Related lesson: [YM mass gap]({{ site.baseurl }}/contents/en/chapter01/01_10_Yang_Mills_Mass_Gap/), [Lie groups]({{ site.baseurl }}/contents/en/chapter03/03_11_Lie_Groups_Particle_Physics/), [Hilbert / QM]({{ site.baseurl }}/contents/en/chapter06/06_18_Hilbert_Spectral_QM/), [Duality]({{ site.baseurl }}/contents/en/chapter06/06_12_Duality_Principle/), [Uhlenbeck]({{ site.baseurl }}/contents/en/chapter08/08_04_Uhlenbeck_Gauge/), [Atiyah–Singer]({{ site.baseurl }}/contents/en/chapter08/08_11_Atiyah_Singer_Index/).  

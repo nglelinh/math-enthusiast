@@ -35,7 +35,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Modular arithmetic and the basic idea of modular forms; linear algebra of $$\mathrm{SL}_n$$; elementary Fourier / spectral intuition. No prior course in ergodic theory is required—orbits and averages are introduced from scratch.
 
-**Related lessons.** Neighbors in this course: [Langlands program]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/), [Riemann Hypothesis]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/) ($$L$$-functions culture), [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/) (structure vs. randomness via a different engine), [Mirzakhani moduli dynamics]({{ site.baseurl }}/contents/en/chapter02/02_05_Mirzakhani_Moduli/) (dynamics on moduli spaces vs. homogeneous spaces), [Furstenberg–Margulis]({{ site.baseurl }}/contents/en/chapter08/08_05_Furstenberg_Margulis/) (the homogeneous dynamics lineage), and [BSD]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/) ($$L$$-functions of elliptic curves).
+**Related lessons.** Neighbors in this collection: [Langlands program]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/), [Riemann Hypothesis]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/) ($$L$$-functions culture), [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/) (structure vs. randomness via a different engine), [Mirzakhani moduli dynamics]({{ site.baseurl }}/contents/en/chapter02/02_05_Mirzakhani_Moduli/) (dynamics on moduli spaces vs. homogeneous spaces), [Furstenberg–Margulis]({{ site.baseurl }}/contents/en/chapter08/08_05_Furstenberg_Margulis/) (the homogeneous dynamics lineage), and [BSD]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/) ($$L$$-functions of elliptic curves).
 
 ---
 
@@ -269,7 +269,7 @@ All are deep; the **architecture** differs. Learning from Venkatesh means develo
 
 ---
 
-## 7. Why it matters on the course map
+## 7. Why it matters on the collection map
 
 Analytic number theory in the twenty-first century is inseparable from homogeneous dynamics and automorphic spectral theory. Venkatesh is a central architect of that fusion. Popular profiles often highlight that he "works across many fields," which is true—but the Fields Medal recognizes **concrete theorems and transferable methods** at the interfaces, not simply collecting subject labels.
 
@@ -331,12 +331,12 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### Research pack
 
-11. Course pack: `research/video-research/Venkatesh_Number_Theory/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
+11. Related lesson: pack: `research/video-research/Venkatesh_Number_Theory/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
 
 1. IMU Fields Medal 2018 citation — Akshay Venkatesh.
 2. Selected papers and surveys on subconvexity, equidistribution, and arithmetic quotients (Venkatesh and collaborators).
 3. Background: Duke–Rudnick–Sarnak; Einsiedler–Ward or other homogeneous dynamics introductions; Iwaniec–Kowalski for analytic $$L$$-function estimates.
-4. Course cross-links: [Langlands]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/), [RH]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/), [Furstenberg–Margulis]({{ site.baseurl }}/contents/en/chapter08/08_05_Furstenberg_Margulis/), [Scholze]({{ site.baseurl }}/contents/en/chapter02/02_06_Scholze_Perfectoid/).
+4. Related lesson: cross-links: [Langlands]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/), [RH]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/), [Furstenberg–Margulis]({{ site.baseurl }}/contents/en/chapter08/08_05_Furstenberg_Margulis/), [Scholze]({{ site.baseurl }}/contents/en/chapter02/02_06_Scholze_Perfectoid/).
 
 ---
 
@@ -345,7 +345,7 @@ Full URL bibliography from video research (including secondary finds): `research
 - Compare Venkatesh’s synthesis with Ngô / Langlands as different bridges between geometry/analysis and arithmetic.
 - Explore a single equidistribution theorem (e.g. integer points on spheres or special orthogonal orbits) as a mini-project before returning to $$L$$-functions.
 - For dynamics lovers: read an expository account of unipotent flows and Ratner-type rigidity, then ask which arithmetic applications need only mixing and which need classification of measures.
-- Pair with [Maynard]({{ site.baseurl }}/contents/en/chapter02/02_09_Maynard_Primes/) in a seminar session on “two engines of analytic number theory: sieves vs dynamics/spectra.”
+- Pair with [Maynard]({{ site.baseurl }}/contents/en/chapter02/02_09_Maynard_Primes/) in one reading session on “two engines of analytic number theory: sieves vs dynamics/spectra.”
 
 ## Video tham khảo
 

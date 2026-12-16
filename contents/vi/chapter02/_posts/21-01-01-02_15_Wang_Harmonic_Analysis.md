@@ -254,7 +254,7 @@ Danh mục URL đầy đủ (gồm mọi link dùng khi tìm video): `research/v
 
 ### Gói nghiên cứu
 
-16. Gói khóa học: `research/video-research/Wang_Harmonic_Analysis/`.
+16. Bộ tư liệu: `research/video-research/Wang_Harmonic_Analysis/`.
 
 1. **H. Wang & J. Zahl** (2025). *Volume estimates… Kakeya… three dimensions*. [arXiv:2502.17655](https://arxiv.org/abs/2502.17655).  
 2. **H. Wang & J. Zahl** (2026). Sticky Kakeya sets…. *J. Amer. Math. Soc.*, *39*, 515–585. [arXiv:2210.09581](https://arxiv.org/abs/2210.09581).  
@@ -266,7 +266,7 @@ Danh mục URL đầy đủ (gồm mọi link dùng khi tìm video): `research/v
 8. **L. Guth**. Outline / survey chứng minh Wang–Zahl.  
 9. **Quanta Magazine** (2025, 2026) — Kakeya và Fields của Wang.  
 10. Thông cáo **NYU / IHES / CNRS** về Fields 2026.  
-11. Liên kết trong khóa học: **Bài toán lớn — Kakeya** và **Khám phá — tập Kakeya nhỏ nhất**.  
+11. Liên kết trong tuyển tập: **Bài toán lớn — Kakeya** và **Khám phá — tập Kakeya nhỏ nhất**.  
 12. **Video phổ thông ★ (Quanta, tiếng Anh):** [Once-in-a-Century Proof: Kakeya](https://www.youtube.com/watch?v=5J3tYU_-IZI) (khoảng 15 phút). Nói về chuỗi giả thuyết hạn chế / Bochner–Riesz / làm trơn địa phương, về tập dính và tính "hạt", có phỏng vấn Tao, Wang và Zahl. [Bài Quanta](https://www.quantamagazine.org/once-in-a-century-proof-settles-maths-kakeya-conjecture-20250314/). Truy cập 2026-08-03.  
 13. **Video phổ thông A (CHALK, tiếng Anh):** [What is Hausdorff Dimension?](https://www.youtube.com/watch?v=LJcWhcM4okQ) (khoảng 13 phút). Giải thích hàm cỡ, $$\mathcal{H}^s$$ và $$s=\dim_H$$; nên bắt đầu từ `&t=19s`. Truy cập 2026-08-03.  
 14. **Video phổ thông A′ (CHALK, tiếng Anh):** [Estimating Hausdorff / MDP](https://www.youtube.com/watch?v=FQXbRGmAbUY) (khoảng 9 phút). Chặn trên bằng phép phủ và nguyên lý phân bố khối lượng (Mass Distribution Principle). Truy cập 2026-08-03.  

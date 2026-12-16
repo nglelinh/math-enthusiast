@@ -276,7 +276,7 @@ How can an equation with two variables and exponent 2 hide solutions bigger than
 - P. Koymans & C. Pagano, *On Stevenhagen’s conjecture*, [arXiv:2201.13424](https://arxiv.org/abs/2201.13424).
 - H. W. Lenstra Jr., *Solving the Pell equation*, Notices AMS **49** (2002) — the standard modern survey.
 - E. J. Barbeau, *Pell’s Equation* (Springer) — worked examples, including $$d=61$$.
-- Companion in this course: [Irrationality of $$\sqrt{2}$$]({{ site.baseurl }}/contents/en/chapter05/05_06_Irrationality_Sqrt2/); [Number theory → cryptography]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/) (do not conflate Pell units with RSA/CSIDH).
+- Companion in this collection: [Irrationality of $$\sqrt{2}$$]({{ site.baseurl }}/contents/en/chapter05/05_06_Irrationality_Sqrt2/); [Number theory → cryptography]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/) (do not conflate Pell units with RSA/CSIDH).
 
 ---
 

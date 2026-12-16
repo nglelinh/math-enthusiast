@@ -163,7 +163,7 @@ Video dài khoảng 45 giây (có thuyết minh tiếng Việt): nghiệm DiPern
 5. **R. J. DiPerna và P.-L. Lions**, “On the Cauchy problem for Boltzmann equations: global existence and weak stability,” *Ann. of Math.* **130** (1989).
 6. **P.-L. Lions**, các bài concentration-compactness, *Ann. Inst. H. Poincaré Anal. Non Linéaire* (1984) và *Rev. Mat. Iberoamericana* (1985).
 7. **J.-M. Lasry và P.-L. Lions**, ghi chú / *C. R. Math.* về mean field games (2006)—ảnh hưởng sau, không phải citation 1994.
-8. Ngữ cảnh khóa học: [Deng / phương trình động học]({{ site.baseurl }}/contents/vi/chapter02/02_12_Deng_PDE/), [Caffarelli]({{ site.baseurl }}/contents/vi/chapter08/08_08_Caffarelli_PDE/), [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/).
+8. Bối cảnh trong tuyển tập: [Deng / phương trình động học]({{ site.baseurl }}/contents/vi/chapter02/02_12_Deng_PDE/), [Caffarelli]({{ site.baseurl }}/contents/vi/chapter08/08_08_Caffarelli_PDE/), [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/).
 
 ---
 

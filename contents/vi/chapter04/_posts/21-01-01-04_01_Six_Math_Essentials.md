@@ -12,11 +12,11 @@ Nếu bước vào một thư viện toán học hiện đại, bạn rất dễ
 
 Trong [cuộc trò chuyện với Big Think](https://www.youtube.com/watch?v=OOMx2BHHWtE) giới thiệu cuốn sách sắp ra mắt *Six Math Essentials*, Terence Tao mở ra một cách nhìn khác hẳn. Thay vì chia toán học thành hàng trăm chuyên ngành nhỏ, ông gom phần lớn tư duy toán học quanh **sáu phần chính quen thuộc**: số, đại số, hình học, xác suất, giải tích và động lực học. Điều thú vị là mỗi phần chính đều khởi nguồn từ một câu hỏi rất đời thường — đếm bao nhiêu, xoay chuyển ra sao, đo đạc thế nào, đối phó với bất định ra sao — rồi qua hàng nghìn năm được mài giũa thành một ngôn ngữ sắc bén để suy nghĩ rõ ràng.
 
-Bài này là **bản đồ của khóa học**. Nó không thay thế các bài toán Thiên niên kỷ của viện Clay, các chân dung Huy chương Fields hay các bài chứng minh chi tiết ở các chương khác, mà mang lại cho chúng một **ngữ pháp chung**. Khi nhận ra một bài toán hiện đại đang vận hành trên phần chính cổ xưa nào, bạn sẽ đi qua cả khóa học mà không bị lạc đường.
+Bài này là **bản đồ của tuyển tập**. Nó không thay thế các bài toán Thiên niên kỷ của viện Clay, các chân dung Huy chương Fields hay các bài chứng minh chi tiết ở các chương khác, mà mang lại cho chúng một **ngữ pháp chung**. Khi nhận ra một bài toán hiện đại đang vận hành trên phần chính cổ xưa nào, bạn sẽ đi qua cả tuyển tập mà không bị lạc đường.
 
 **Xem.** [One of the world's greatest mathematicians explains 6 essential concepts of math](https://www.youtube.com/watch?v=OOMx2BHHWtE) (Terence Tao, Big Think). Các đoạn diễn giải dưới đây bám theo cuộc trò chuyện này; không có câu trích dẫn nào được bịa ra.
 
-**Ghi chú nghiên cứu.** Tư liệu của khóa học: `research/video-research/tao-six-essentials/`.
+**Ghi chú nghiên cứu.** Tư liệu của tuyển tập: `research/video-research/tao-six-essentials/`.
 
 ---
 
@@ -28,7 +28,7 @@ Sau bài này, bạn có thể:
 - Giải thích, mỗi bước một câu, cách hệ thống số được mở rộng ($$\mathbb{N}\to\mathbb{Z}\to\mathbb{Q}\to\mathbb{R}\to\mathbb{C}$$), và vì sao cú sốc về $$\sqrt{2}$$ là một phần của câu chuyện đó.
 - Phân biệt **cuối cùng sẽ xảy ra hầu chắc chắn** với **thời gian chờ có ý nghĩa thực tế**, qua thí nghiệm tưởng tượng về con khỉ gõ máy chữ.
 - Nối một câu chuyện "xuất phát từ tò mò" (tiên đề song song, xếp cầu, hoặc cảm biến nén) với một ứng dụng khoa học hay công nghệ về sau, mà không khẳng định rằng toán học lúc nào cũng được đền đáp đúng hẹn.
-- Đi từ bài tổng hợp này sang các bài khác của khóa học về [$$\sqrt{2}$$]({{ site.baseurl }}/contents/vi/chapter05/05_06_Irrationality_Sqrt2/), [vô hạn]({{ site.baseurl }}/contents/vi/chapter04/04_02_Infinity/), [xếp cầu]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/), [Green–Tao]({{ site.baseurl }}/contents/vi/chapter02/02_04_Green_Tao/), [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/), [xác suất]({{ site.baseurl }}/contents/vi/chapter03/03_04_Probability_Data_Science/), và [toán học của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/).
+- Đi từ bài tổng hợp này sang các bài khác của tuyển tập về [$$\sqrt{2}$$]({{ site.baseurl }}/contents/vi/chapter05/05_06_Irrationality_Sqrt2/), [vô hạn]({{ site.baseurl }}/contents/vi/chapter04/04_02_Infinity/), [xếp cầu]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/), [Green–Tao]({{ site.baseurl }}/contents/vi/chapter02/02_04_Green_Tao/), [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/), [xác suất]({{ site.baseurl }}/contents/vi/chapter03/03_04_Probability_Data_Science/), và [toán học của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/).
 
 **Kiến thức cần có.** Quen với số học phổ thông, một ít đại số, và hiểu rằng chứng minh là một lập luận chứ không phải một phép tính. Không cần giải tích ở bậc sau đại học.
 
@@ -53,7 +53,7 @@ Sau bài này, bạn có thể:
 
 Nhận xét mở đầu của Tao khiêm tốn và hữu ích. Sáu chủ đề này đều cũ, có cái từ thời tiền sử, có cái mới vài trăm năm, và vẫn là những từ mà nhà toán học tìm đến khi phải giải thích một lĩnh vực mới cho người ngoài ngành. Bỏ hết lớp vỏ kỹ thuật đi, còn lại những ý gần như hiển nhiên: bao nhiêu, thao tác ra sao, đo không gian thế nào, sống với bất định thế nào, kiểm soát sai số và vô hạn ra sao, sự vật thay đổi theo thời gian thế nào. Sự tinh tế nằm ở **ngôn ngữ**, không phải ở một thành phần thứ bảy bí mật nào đó.
 
-Danh sách này là bộ khung, không phải bảng kiểm kê. Lý thuyết phạm trù, logic và tổ hợp không bị loại ra; chúng thường xuất hiện như những cách nói *xuyên qua* các phần chính. Khóa học này cũng đã có những bộ khung khác: các bài toán mở nổi tiếng, chân dung người đoạt giải, các ứng dụng làm thay đổi thế giới, các chứng minh nổi tiếng. Hãy dùng sáu phần chính khi bạn muốn hỏi: "Bài viết hiện đại này vẫn đang rèn luyện thói quen tư duy cổ xưa nào?"
+Danh sách này là bộ khung, không phải bảng kiểm kê. Lý thuyết phạm trù, logic và tổ hợp không bị loại ra; chúng thường xuất hiện như những cách nói *xuyên qua* các phần chính. Tuyển tập này cũng đã có những bộ khung khác: các bài toán mở nổi tiếng, chân dung người đoạt giải, các ứng dụng làm thay đổi thế giới, các chứng minh nổi tiếng. Hãy dùng sáu phần chính khi bạn muốn hỏi: "Bài viết hiện đại này vẫn đang rèn luyện thói quen tư duy cổ xưa nào?"
 
 ---
 
@@ -68,7 +68,7 @@ Câu chuyện sâu hơn là các con số **tự có đời sống riêng** — 
 - Rồi đến cú sốc thời cổ đại: đường chéo của một hình vuông cạnh $$1$$ có độ dài $$\sqrt{2}$$, nhưng không tồn tại hai số nguyên $$p, q$$ nào sao cho $$(p/q)^2 = 2$$. Từ *irrational* gốc Latin nghĩa là "không phải tỉ số", và về sau còn mang nghĩa "phi lý", phản ánh cảm giác choáng váng lúc đó. Bổ sung mọi giới hạn như vậy tạo ra số thực $$\mathbb{R}$$.
 - Cuối cùng, phương trình $$x^2 + 1 = 0$$ không có nghiệm thực, dẫn đến số phức $$\mathbb{C}$$ với $$i^2 = -1$$. Ban đầu bị xem là "số ảo", số phức về sau lại trở thành ngôn ngữ tự nhiên nhất của điện từ học, xử lý tín hiệu và cơ học lượng tử.
 
-**Bài liên quan trong khóa học.** Chứng minh $$\sqrt{2}$$ không phải là tỉ số là một bài kinh điển ở Chương 5: [Tính vô tỉ của $$\sqrt{2}$$]({{ site.baseurl }}/contents/vi/chapter05/05_06_Irrationality_Sqrt2/). Bài học về hệ thống số trong bài đó cũng chính là ý ở đây: người ta tạo ra những loại số mới để phương trình có nghiệm, rồi bất ngờ thấy chúng hữu ích.
+**Bài liên quan trong tuyển tập.** Chứng minh $$\sqrt{2}$$ không phải là tỉ số là một bài kinh điển ở Chương 5: [Tính vô tỉ của $$\sqrt{2}$$]({{ site.baseurl }}/contents/vi/chapter05/05_06_Irrationality_Sqrt2/). Bài học về hệ thống số trong bài đó cũng chính là ý ở đây: người ta tạo ra những loại số mới để phương trình có nghiệm, rồi bất ngờ thấy chúng hữu ích.
 
 ---
 
@@ -109,7 +109,7 @@ Theo nghĩa gốc, hình học là đo đạc Trái Đất. Khoảng cách, góc
 
 Phần tiếp theo, xuất phát từ tò mò, là **tiên đề song song**. Các tiên đề khác của Euclid nghe có vẻ hiển nhiên; còn khẳng định rằng qua một điểm nằm ngoài một đường thẳng có đúng một đường song song với nó thì không hẳn. Bỏ tiên đề này đi, ta có hai hình học nhất quán khác: hình học **cầu**, nơi các đường tròn lớn luôn cắt nhau (không có đường song song, tổng ba góc tam giác lớn hơn $$180^\circ$$), và hình học **hyperbolic**, nơi có vô số đường song song (tổng ba góc tam giác nhỏ hơn $$180^\circ$$). Khi "hình học" không còn là duy nhất, người ta có thể nghĩ đến đủ loại không gian cong. Hình học Riemann sau đó cung cấp đúng ngôn ngữ mà Einstein cần: khối lượng – năng lượng cho không – thời gian biết phải cong như thế nào. Các phương trình này rất khó giải (chỉ riêng việc mô phỏng hai lỗ đen va chạm cũng đòi hỏi siêu máy tính), nhưng chúng được *phát biểu* rất tự nhiên khi đã có sẵn vốn từ hình học.
 
-**Bài liên quan trong khóa học.** Cú sốc phi Euclid được bàn trong bài [hình học lạ]({{ site.baseurl }}/contents/vi/chapter04/04_06_Strange_Geometry/). Phần xếp cầu trong cùng đoạn trò chuyện của Tao (cách xếp đạn đại bác của Kepler, chứng minh có máy tính hỗ trợ của Hales cho không gian ba chiều, rồi việc xếp cầu trong không gian nhiều chiều được dùng làm mã truyền tín hiệu vô tuyến) được trình bày trong bài [Viazovska]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/) và [bài thực hành xếp cầu]({{ site.baseurl }}/contents/vi/chapter07/07_03_Explore_Sphere_Packing/).
+**Bài liên quan trong tuyển tập.** Cú sốc phi Euclid được bàn trong bài [hình học lạ]({{ site.baseurl }}/contents/vi/chapter04/04_06_Strange_Geometry/). Phần xếp cầu trong cùng đoạn trò chuyện của Tao (cách xếp đạn đại bác của Kepler, chứng minh có máy tính hỗ trợ của Hales cho không gian ba chiều, rồi việc xếp cầu trong không gian nhiều chiều được dùng làm mã truyền tín hiệu vô tuyến) được trình bày trong bài [Viazovska]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/) và [bài thực hành xếp cầu]({{ site.baseurl }}/contents/vi/chapter07/07_03_Explore_Sphere_Packing/).
 
 ---
 
@@ -121,7 +121,7 @@ Theo Tao kể, môn học này bắt nguồn từ những lá thư thế kỷ XV
 
 Xác suất hiệu quả nhất với những sự kiện lặp lại đủ nhiều để ước lượng tần suất. Với những sự kiện **trăm năm mới có một lần**, nó kém hiệu quả hơn; toán học cho các thảm họa thực sự hiếm vẫn đang được xây dựng. Bù lại cho sự dè dặt đó là một điều kỳ diệu: **tính phổ quát** (universality). Dù bạn cộng tổng điểm của $$100$$ lần tung xúc xắc, tổng sai số đo đạc trong phòng thí nghiệm, hay chiều cao chịu ảnh hưởng của hàng trăm gen độc lập, hình dáng phân phối cuối cùng đều hội tụ về cùng một đường cong hình chuông của Gauss (Định lý Giới hạn Trung tâm). Những cơ chế vi mô khác nhau hoàn toàn lại tạo ra cùng một dáng vĩ mô.
 
-**Bài liên quan trong khóa học.** [Xác suất và khoa học dữ liệu]({{ site.baseurl }}/contents/vi/chapter03/03_04_Probability_Data_Science/). Phần chính giải tích ngay sau đây sẽ cảnh báo đừng nhầm "xác suất bằng một" với "sắp xảy ra".
+**Bài liên quan trong tuyển tập.** [Xác suất và khoa học dữ liệu]({{ site.baseurl }}/contents/vi/chapter03/03_04_Probability_Data_Science/). Phần chính giải tích ngay sau đây sẽ cảnh báo đừng nhầm "xác suất bằng một" với "sắp xảy ra".
 
 ---
 
@@ -141,7 +141,7 @@ Một ví dụ về cờ bạc làm rõ mối nguy khi dùng "vô hạn" một c
 
 Mẹo sư phạm của Tao lấy từ trò chơi điện tử thời trẻ: trước hết cho mình "máu vô hạn" để học bản đồ, rồi mới chơi với tài nguyên hữu hạn. Tức là lý tưởng hóa (không ma sát, năng lượng vô hạn), giải bài toán, rồi dùng giải tích để xem những đặc điểm nào vẫn đúng khi quay lại thực tế. Đó cũng là cách ông nhìn quá trình làm toán: thất bại không tốn kém, nên bạn được phép khám phá **phần không gian** của những phương pháp không hiệu quả cho đến khi con đường còn lại trở nên hiển nhiên. Lúc đó cảm giác thường không phải là "eureka" mà là "sao mình không nhận ra sớm hơn?" Tiêu chuẩn cao là dành cho **kết quả**; còn **quá trình** được phép là một chuỗi dài những sai lầm thông minh.
 
-**Bài liên quan trong khóa học.** Vô hạn theo bản số và theo số thứ tự: [Vô hạn]({{ site.baseurl }}/contents/vi/chapter04/04_02_Infinity/) (bài trọng tâm của chương này) và [đường chéo Cantor]({{ site.baseurl }}/contents/vi/chapter05/05_03_Cantor_Diagonal/). Bài thực hành: [Mô tả vô hạn]({{ site.baseurl }}/contents/vi/chapter07/07_08_Explore_Describe_Infinity/).
+**Bài liên quan trong tuyển tập.** Vô hạn theo bản số và theo số thứ tự: [Vô hạn]({{ site.baseurl }}/contents/vi/chapter04/04_02_Infinity/) (bài trọng tâm của chương này) và [đường chéo Cantor]({{ site.baseurl }}/contents/vi/chapter05/05_03_Cantor_Diagonal/). Bài thực hành: [Mô tả vô hạn]({{ site.baseurl }}/contents/vi/chapter07/07_08_Explore_Describe_Infinity/).
 
 ---
 
@@ -151,7 +151,7 @@ Mẹo sư phạm của Tao lấy từ trò chơi điện tử thời trẻ: trư
 
 Newton giải được bài toán **hai vật** dưới lực hấp dẫn tỷ lệ nghịch với bình phương khoảng cách, và thu lại được quỹ đạo elip của Kepler. Còn bài toán **ba vật**, theo lời Newton mà Tao thuật lại, làm ông đau đầu: không có nghiệm tường minh gọn gàng, và tính toán số hiện đại cho thấy những giai đoạn dài gần tuần hoàn bị cắt ngang bởi những lần sắp xếp lại đột ngột. Ngay cả hệ Mặt Trời, vốn êm ả trên thang thời gian của con người, cũng có thể ẩn chứa sự bất ổn định dài hạn. Vượt qua một ngưỡng thời gian nào đó, mô hình trung thực nhất cho một hệ hỗn loạn tất định thường là mô hình **xác suất**: dự báo trở nên mờ dần.
 
-**Bài liên quan trong khóa học.** [Hỗn loạn]({{ site.baseurl }}/contents/vi/chapter04/04_05_Chaos/), [hiện tượng đột sinh]({{ site.baseurl }}/contents/vi/chapter04/04_12_Emergence/), [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/), [bài thực hành về phép lặp]({{ site.baseurl }}/contents/vi/chapter07/07_09_Explore_Iteration/).
+**Bài liên quan trong tuyển tập.** [Hỗn loạn]({{ site.baseurl }}/contents/vi/chapter04/04_05_Chaos/), [hiện tượng đột sinh]({{ site.baseurl }}/contents/vi/chapter04/04_12_Emergence/), [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/), [bài thực hành về phép lặp]({{ site.baseurl }}/contents/vi/chapter07/07_09_Explore_Iteration/).
 
 ---
 
@@ -168,13 +168,13 @@ Nhiều người thắc mắc: *tại sao toán học tạo ra chỉ vì tò mò
 
 ---
 
-## 8. Các phần chính liên hệ với khoa học (và với khóa học này) như thế nào
+## 8. Các phần chính liên hệ với khoa học (và với tuyển tập này) như thế nào
 
 Tao xem STEM như một đường ống: khoa học cơ bản xuất phát từ tò mò, rồi khoa học ứng dụng, rồi kỹ thuật, rồi công nghiệp. Bỏ đi một mắt xích là đường ống bị gãy. "Hiệu quả khó hiểu" của toán học mà Eugene Wigner nói đến là một điều bí ẩn: những khái niệm được tạo ra chỉ vì tò mò, như số phức hay không gian cong, về sau lại khớp với kết quả thí nghiệm. Giả thuyết riêng của Tao, mà ông nói rõ chỉ là một giả thuyết chứ không phải định lý, là: những lời giải thích ngắn gọn rất hiếm, nên ngôn ngữ cô đọng của toán học và ngôn ngữ cô đọng của vật lý đôi khi trùng nhau, sau khi cả hai bên đã **từ bỏ** một giả định sai (thời gian tuyệt đối là ví dụ trong thuyết tương đối).
 
-Nhiều câu chuyện trong cùng cuộc trò chuyện xuất hiện lại trong các bài của khóa học:
+Nhiều câu chuyện trong cùng cuộc trò chuyện xuất hiện lại trong các bài của tuyển tập:
 
-| Câu chuyện (diễn giải từ Big Think) | Bài trong khóa học |
+| Câu chuyện (diễn giải từ Big Think) | Bài trong tuyển tập |
 |-------------------------------------|----------------|
 | $$\sqrt{2}$$ và việc mở rộng hệ thống số | [Vô tỉ của $$\sqrt{2}$$]({{ site.baseurl }}/contents/vi/chapter05/05_06_Irrationality_Sqrt2/) |
 | Tiên đề song song → hình học Riemann → hấp dẫn | [Hình học lạ]({{ site.baseurl }}/contents/vi/chapter04/04_06_Strange_Geometry/) |
@@ -196,13 +196,13 @@ Về **AI**, Tao liệt kê các phương thức làm khoa học nối tiếp nh
 2. **"Hầu chắc chắn nghĩa là sắp xảy ra."** Con khỉ gõ ra *Hamlet* với xác suất một khi có thời gian vô hạn; thời gian chờ kỳ vọng không phải là thứ ta có thể chờ được.
 3. **"Chiến lược gấp đôi tiền cược thắng được nhà cái."** Chỉ khi có vốn vô hạn; giải tích là thứ giữ cho ta an toàn.
 4. **"Hình học phi Euclid được tạo ra cho Einstein."** Hình học ra đời từ tò mò; vật lý dùng đến nó sau đó.
-5. **"Trang này coi một cuốn sách hay một video là giáo trình chính thức."** Đây là bản đồ dựa trên cách trình bày công khai của một nhà toán học, gắn với Big Think và một cuốn sách sắp ra, đặt bên cạnh các bản đồ khác của khóa học.
+5. **"Trang này coi một cuốn sách hay một video là giáo trình chính thức."** Đây là bản đồ dựa trên cách trình bày công khai của một nhà toán học, gắn với Big Think và một cuốn sách sắp ra, đặt bên cạnh các bản đồ khác của tuyển tập.
 
 ---
 
 ## Nguồn video
 
-Dùng cuộc trò chuyện để **định hướng và lấy câu chuyện**, không thay thế cho các định lý được chứng minh ở những bài khác trong khóa học.
+Dùng cuộc trò chuyện để **định hướng và lấy câu chuyện**, không thay thế cho các định lý được chứng minh ở những bài khác trong tuyển tập.
 
 1. **Định hướng / video chính**: Terence Tao, *One of the world's greatest mathematicians explains 6 essential concepts of math* (Big Think): [https://www.youtube.com/watch?v=OOMx2BHHWtE](https://www.youtube.com/watch?v=OOMx2BHHWtE).
 2. Các bài chân dung và chứng minh đi kèm trên trang này (Green–Tao, Viazovska, vô hạn, $$\sqrt{2}$$, Navier–Stokes, toán học của AI) có tư liệu video riêng.
@@ -214,9 +214,9 @@ Dùng cuộc trò chuyện để **định hướng và lấy câu chuyện**, k
 ## Tài liệu
 
 1. Terence Tao, cuộc trò chuyện với Big Think, YouTube OOMx2BHHWtE: https://www.youtube.com/watch?v=OOMx2BHHWtE
-2. Tư liệu của khóa học: `research/video-research/tao-six-essentials/`
+2. Tư liệu của tuyển tập: `research/video-research/tao-six-essentials/`
 3. Eugene Wigner, "The Unreasonable Effectiveness of Mathematics in the Natural Sciences" (bài tiểu luận mà Tao nhắc đến).
-4. Các bài liên quan trong khóa học được liệt kê ở Mục 8; [Tổng quan Chương 4]({{ site.baseurl }}/contents/vi/chapter04/).
+4. Các bài liên quan trong tuyển tập được liệt kê ở Mục 8; [Tổng quan Chương 4]({{ site.baseurl }}/contents/vi/chapter04/).
 5. Green–Tao và cảm biến nén: xem đoạn tương ứng trong bài [Green–Tao]({{ site.baseurl }}/contents/vi/chapter02/02_04_Green_Tao/) và tư liệu `research/video-research/Green_Tao/`.
 
 *Ghi chú khi đọc.* Các cuộc phỏng vấn phổ thông thường nén lịch sử lại (Kepler, Euclid, Newton, Einstein, Hales). Khi năm tháng, phát biểu định lý hay việc ghi công là điều quan trọng, hãy ưu tiên các bài chuyên sâu.

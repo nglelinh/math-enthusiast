@@ -34,7 +34,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Smooth manifolds, homology, and cup product at the level of a first algebraic topology course; the idea of a vector bundle and a connection. No prior gauge theory is assumed: treat a connection as a way to differentiate sections, and curvature as the failure of mixed partials to commute.
 
-**Seminar links.** Physics-inspired PDE as a topological machine; topological versus smooth categories. Pair with [Uhlenbeck]({{ site.baseurl }}/contents/en/chapter08/08_04_Uhlenbeck_Gauge/), [Perelman]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/) for a later geometric-analytic attack on three-manifolds, and [mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/).
+**Related lessons.** Physics-inspired PDE as a topological machine; topological versus smooth categories. Pair with [Uhlenbeck]({{ site.baseurl }}/contents/en/chapter08/08_04_Uhlenbeck_Gauge/), [Perelman]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/) for a later geometric-analytic attack on three-manifolds, and [mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/).
 
 ---
 
@@ -159,7 +159,7 @@ $$
 
 - IMU Fields Medals 1986: [https://www.mathunion.org/imu-awards/fields-medal/fields-medals-1986](https://www.mathunion.org/imu-awards/fields-medal/fields-medals-1986)
 - Wikipedia: [Simon Donaldson](https://en.wikipedia.org/wiki/Simon_Donaldson); [Exotic $$\mathbb{R}^4$$](https://en.wikipedia.org/wiki/Exotic_R4); [Donaldson’s theorem](https://en.wikipedia.org/wiki/Donaldson%27s_theorem)
-- Course: [Uhlenbeck / gauge]({{ site.baseurl }}/contents/en/chapter08/08_04_Uhlenbeck_Gauge/), [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [Perelman]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/)
+- Related: [Uhlenbeck / gauge]({{ site.baseurl }}/contents/en/chapter08/08_04_Uhlenbeck_Gauge/), [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [Perelman]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/)
 - arXiv search (later Donaldson work; the 1983 papers predate arXiv): [Donaldson four-manifold](https://arxiv.org/search/?query=Donaldson+four-manifold+instanton&searchtype=all)
 
 ---
@@ -171,7 +171,7 @@ $$
 3. **M. H. Freedman**, “The topology of four-dimensional manifolds,” *J. Differential Geom.* 17 (1982), 357–453.
 4. **R. Gompf**, “Three exotic $$\mathbf{R}^4$$’s and other anomalies,” *J. Differential Geom.* 18 (1983), 317–328.
 5. **S. K. Donaldson and P. B. Kronheimer**, *The Geometry of Four-Manifolds*, Oxford, 1990.
-6. **D. S. Freed and K. K. Uhlenbeck**, *Instantons and Four-Manifolds*, Springer, 1984; course essay [Uhlenbeck]({{ site.baseurl }}/contents/en/chapter08/08_04_Uhlenbeck_Gauge/).
+6. **D. S. Freed and K. K. Uhlenbeck**, *Instantons and Four-Manifolds*, Springer, 1984; essay [Uhlenbeck]({{ site.baseurl }}/contents/en/chapter08/08_04_Uhlenbeck_Gauge/).
 7. **E. Witten**, “Monopoles and four-manifolds,” *Math. Res. Lett.* 1 (1994), 769–796. (Descendant, not the 1986 medal.)
 8. Wikipedia, [Simon Donaldson](https://en.wikipedia.org/wiki/Simon_Donaldson), [Exotic R4](https://en.wikipedia.org/wiki/Exotic_R4).
 
@@ -180,7 +180,7 @@ $$
 ## Further directions
 
 - Read Atiyah’s ICM 1986 laudation, then Donaldson–Kronheimer Chapter 1; after the Uhlenbeck essay, note why bubbling is a feature (it produces $$\partial\mathcal{M}$$).
-- Seminar prompt: what would a classification of smooth simply connected four-manifolds still need beyond intersection forms?
+- Prompt: what would a classification of smooth simply connected four-manifolds still need beyond intersection forms?
 
 ## Video tham khảo
 

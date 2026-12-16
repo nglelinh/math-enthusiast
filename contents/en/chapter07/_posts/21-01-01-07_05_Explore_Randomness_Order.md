@@ -8,7 +8,7 @@ categories:
 - chapter07
 ---
 
-> **Course links**  
+> **Related lessons**  
 > [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/) · [Prime predictability studio]({{ site.baseurl }}/contents/en/chapter07/07_04_Explore_Prime_Predictability/) · [Chaos]({{ site.baseurl }}/contents/en/chapter04/04_05_Chaos/)
 
 Imagine tossing a fair coin for every integer from $$1$$ to $$1000$$ to decide whether to keep it or throw it away. Everyday intuition insists that randomness is the sworn enemy of order: how could coin flips ever draw a straight line or assemble a clean pattern? Yet in 1947, Paul Erdős stunned the mathematical world by using random coin-flip colorings to *prove* the existence of intricate graphs no human had been able to construct by hand for decades.
@@ -241,7 +241,7 @@ Use videos for **orientation and research culture**, not as proof substitutes. F
 
 Complete URL bibliography: `research/video-research/explore-randomness-order/references.md`.
 
-## 8. References and course links
+## 8. References and related lessons
 
 
 ### Video research pack (all URLs)
@@ -259,7 +259,7 @@ Complete list: `research/video-research/explore-randomness-order/references.md`.
 9. Quanta — patterns in primes / structure — https://www.quantamagazine.org/tag/number-theory/  
 10. Research pack folder: `research/video-research/explore-randomness-order/`.
 
-1. Course: Green–Tao lecture; prime predictability studio; chaos lecture for dynamical “order from iteration.”  
+1. Related: Green–Tao lecture; prime predictability studio; chaos lecture for dynamical “order from iteration.”  
 2. Alon–Spencer, *The Probabilistic Method* (philosophy and classics).  
 3. Expository accounts of Roth/Szemerédi (Tao blog posts are popular entry points if available).  
 4. Nearby: [Iteration / Collatz]({{ site.baseurl }}/contents/en/chapter07/07_09_Explore_Iteration/) for deterministic rules that look random.

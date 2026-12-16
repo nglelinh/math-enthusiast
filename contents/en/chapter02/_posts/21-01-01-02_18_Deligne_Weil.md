@@ -31,7 +31,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Finite fields $$\mathbb{F}_q$$; the idea of a projective variety and of counting its rational points; Euler products and the classical Riemann hypothesis as a *model* for a statement about zeros. Schemes and derived categories are not required—think “a geometric cohomology theory with a Lefschetz trace formula.”
 
-**Seminar links.** The classical RH, still open: [Riemann hypothesis]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/). Arithmetic geometry neighbors: [BSD]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/) ($$L$$-functions of curves over $$\mathbb{Q}$$), [Langlands]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/), [Scholze / $$p$$-adic cohomology]({{ site.baseurl }}/contents/en/chapter02/02_06_Scholze_Perfectoid/). Lifetime-prize parallel: [What is the Abel Prize?]({{ site.baseurl }}/contents/en/chapter08/08_02_What_Is_Abel_Prize/).
+**Related lessons.** The classical RH, still open: [Riemann hypothesis]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/). Arithmetic geometry neighbors: [BSD]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/) ($$L$$-functions of curves over $$\mathbb{Q}$$), [Langlands]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/), [Scholze / $$p$$-adic cohomology]({{ site.baseurl }}/contents/en/chapter02/02_06_Scholze_Perfectoid/). Lifetime-prize parallel: [What is the Abel Prize?]({{ site.baseurl }}/contents/en/chapter08/08_02_What_Is_Abel_Prize/).
 
 ---
 
@@ -216,14 +216,14 @@ Deligne was born in 1944 in Belgium, wrote his thesis under Grothendieck, and sp
 
 ## Video and reading links
 
-No course video-research pack is attached to this lesson.
+No video-research pack is attached to this lesson.
 
 1. IMU Fields Medals 1978 (Deligne citation): [mathunion.org](https://www.mathunion.org/imu-awards/fields-medal/fields-medals-1978).
 2. Encyclopedia: [Pierre Deligne](https://en.wikipedia.org/wiki/Pierre_Deligne); [Weil conjectures](https://en.wikipedia.org/wiki/Weil_conjectures).
 3. Abel Prize 2013 (lifetime honor, distinct from Fields): [abelprize.no/abel-prize-laureates/2013](https://abelprize.no/abel-prize-laureates/2013).
 4. IAS press release (Abel 2013): [Pierre Deligne Awarded 2013 Abel Prize](https://www.ias.edu/press-releases/pierre-deligne-awarded-2013-abel-prize).
 5. arXiv search: [Deligne Weil](https://arxiv.org/search/?query=Deligne+Weil&searchtype=all).
-6. Course: [RH]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/); [Abel overview]({{ site.baseurl }}/contents/en/chapter08/08_02_What_Is_Abel_Prize/).
+6. Related lesson: [RH]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/); [Abel overview]({{ site.baseurl }}/contents/en/chapter08/08_02_What_Is_Abel_Prize/).
 
 **Status reminder:** Weil RH analogue over finite fields—**not** the classical RH, **not** Hodge, **not** the standard conjectures.
 
@@ -238,7 +238,7 @@ No course video-research pack is attached to this lesson.
 5. **N. Katz**, *The work of Pierre Deligne*, ICM Helsinki 1978 proceedings (survey at the time of the medal).
 6. SGA and étale-cohomology background: Grothendieck–Artin; a modern first course (e.g. Milne’s notes) as a pointer, not required reading.
 7. Abel Prize 2013 citation — Pierre Deligne (abelprize.no).
-8. Course: [RH]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/), [Scholze]({{ site.baseurl }}/contents/en/chapter02/02_06_Scholze_Perfectoid/), [Langlands]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/).
+8. Related lesson: [RH]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/), [Scholze]({{ site.baseurl }}/contents/en/chapter02/02_06_Scholze_Perfectoid/), [Langlands]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/).
 
 ---
 
@@ -246,7 +246,7 @@ No course video-research pack is attached to this lesson.
 
 - Compute $$Z(\mathbb{P}^n,T)$$ by hand; it is the Weil conjectures with no cohomology needed, and it calibrates the notation.
 - Read a one-lecture account of the Lefschetz trace formula in étale cohomology before attempting Weil I.
-- Seminar A3 option: a one-page “open after Deligne” brief—standard conjectures, Hodge, motives, classical RH—explicitly separating Fields 1978 from Abel 2013.
+- Writing option: a one-page “open after Deligne” brief—standard conjectures, Hodge, motives, classical RH—explicitly separating Fields 1978 from Abel 2013.
 - If modular forms are your hook, follow Ramanujan–Petersson into Deligne’s papers and then into Deligne–Serre for weight one; keep the dimensional distinction on the page.
 
 ## Video tham khảo

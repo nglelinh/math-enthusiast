@@ -224,7 +224,7 @@ Understanding Cantor makes Gödel’s strategy feel less like a magic trick and 
 
 ## Knowledge extracted from video research
 
-Seminar-facing distillation (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/godel-incompleteness/analysis.md`.
+Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/godel-incompleteness/analysis.md`.
 
 ### Status
 
@@ -277,7 +277,7 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 1. Gödel, K. (1931). On formally undecidable propositions of *Principia Mathematica* and related systems I.  
 2. Standard logic textbooks: Enderton; Mendelson; or Smullyan on Gödel’s theorems (various levels).  
 3. Nagel & Newman — *Gödel’s Proof* (popular but classic).  
-4. Course: [Cantor diagonal]({{ site.baseurl }}/contents/en/chapter05/05_03_Cantor_Diagonal/), [Infinity]({{ site.baseurl }}/contents/en/chapter04/04_02_Infinity/).
+4. Related lesson: [Cantor diagonal]({{ site.baseurl }}/contents/en/chapter05/05_03_Cantor_Diagonal/), [Infinity]({{ site.baseurl }}/contents/en/chapter04/04_02_Infinity/).
 
 ---
 
@@ -300,7 +300,7 @@ Full URL bibliography from video research: `research/video-research/godel-incomp
 - TED-Ed lesson page: https://ed.ted.com/lessons/the-paradox-at-the-heart-of-mathematics-godel-s-incompleteness-theorem-marcus-du-sautoy
 - Wikipedia — Hilbert's program (context): https://en.wikipedia.org/wiki/Hilbert%27s_program
 
-### Course
+### In this collection
 
 - Research pack: `research/video-research/godel-incompleteness/` (especially `references.md`, `learning_path.md`).
 

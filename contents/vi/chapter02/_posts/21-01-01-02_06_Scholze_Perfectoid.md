@@ -28,7 +28,7 @@ Sau bài học, bạn có thể:
 
 **Kiến thức cần có.** Số học modulo $$p$$, khai triển nhị thức Newton, và khái niệm cơ bản về vành/trường. Không cần biết trước về lược đồ hay không gian adic.
 
-**Liên hệ trong khóa học.** Các bài gần gũi về hình học số học: [Langlands / Ngô]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/), [BSD]({{ site.baseurl }}/contents/vi/chapter01/01_04_Birch_Swinnerton_Dyer/), [Wiles / Fermat]({{ site.baseurl }}/contents/vi/chapter08/08_03_Wiles_Fermat/), [mật mã / lý thuyết số]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/) (động lực đến từ số $$p$$-adic; không khẳng định perfectoid có "ứng dụng trong mật mã"). Về các giải thưởng cho cả sự nghiệp: [Giải Abel là gì?]({{ site.baseurl }}/contents/vi/chapter08/08_02_Giai_Abel_la_gi/).
+**Liên hệ trong tuyển tập.** Các bài gần gũi về hình học số học: [Langlands / Ngô]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/), [BSD]({{ site.baseurl }}/contents/vi/chapter01/01_04_Birch_Swinnerton_Dyer/), [Wiles / Fermat]({{ site.baseurl }}/contents/vi/chapter08/08_03_Wiles_Fermat/), [mật mã / lý thuyết số]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/) (động lực đến từ số $$p$$-adic; không khẳng định perfectoid có "ứng dụng trong mật mã"). Về các giải thưởng cho cả sự nghiệp: [Giải Abel là gì?]({{ site.baseurl }}/contents/vi/chapter08/08_02_Giai_Abel_la_gi/).
 
 ---
 
@@ -239,7 +239,7 @@ Danh sách URL đầy đủ (mọi đường dẫn tìm được khi nghiên c�
 
 ### Bộ tư liệu nghiên cứu
 
-13. Bộ tư liệu của khóa học: `research/video-research/Scholze_Perfectoid/`.
+13. Bộ tư liệu của tuyển tập: `research/video-research/Scholze_Perfectoid/`.
 
 1. IMU, Huy chương Fields 2018 — Peter Scholze.  
 2. **P. Scholze**, *Perfectoid spaces*, *Publ. Math. IHÉS* (2012).  

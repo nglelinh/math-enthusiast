@@ -22,7 +22,7 @@ After this lecture you should be able to:
 - Contrast **Turing**, **Fields**, and **Abel** on cadence, age rules, institutional home, and typical emphasis.
 - Explain what a Turing **citation** emphasizes (foundational ideas, systems, theory, or field-shaping influence).
 - Give three reasons a mathematics student should care about Turing-scale computing research.
-- Extract mathematical objects from a short citation phrase and connect them to course chapters.
+- Extract mathematical objects from a short citation phrase and connect them to chapters of this collection.
 - Avoid treating “Nobel of computing” as a literal institutional claim.
 
 **Prerequisites.** No research background in computer science is required. You should be comfortable reading short technical English and recognizing names of broad fields (algorithms, cryptography, logic, networks). Familiarity with the [Fields chapter overview]({{ site.baseurl }}/contents/en/chapter02/02_00_Overview/) and [Abel Prize overview]({{ site.baseurl }}/contents/en/chapter08/08_02_What_Is_Abel_Prize/) will sharpen comparisons.
@@ -62,7 +62,7 @@ Useful student practice:
 1. **Circle the objects.** Turing machines? NP-completeness? Public-key protocols? Relational databases? Compilers? Neural nets?  
 2. **Separate mechanism from fame.** “Invented RSA” is a slogan; the mechanism is modular arithmetic plus a factoring-based trapdoor intuition.  
 3. **Ask what later work became easier.** Good citations change other people’s toolkits.  
-4. **Link to a course chapter.** Complexity → Chapters 01 and 06; crypto → Chapters 03 and 06; logic → Chapter 05; discrete math → Chapter 08’s Wigderson arc.
+4. **Link to a chapter of this collection.** Complexity → Chapters 01 and 06; crypto → Chapters 03 and 06; logic → Chapter 05; discrete math → Chapter 08’s Wigderson arc.
 
 Turing citations sometimes honor **systems that became ambient** (operating systems, languages, the Web’s protocols) and sometimes honor **theorems that became curricula**. Both can be mathematical: an architecture can embody a model of concurrency; a language design can crystallize type theory. Do not assume “systems award” means “no ideas.”
 
@@ -108,7 +108,7 @@ Second, **overlapping people and topics do not collapse the prizes.** Avi Wigder
 
 ## 4. Why mathematics enthusiasts should care
 
-A mathematics student might ask: *If this is a computing prize, why is it in a math course?*
+A mathematics student might ask: *If this is a computing prize, why is it in a math collection?*
 
 **First, origins are mathematical.** Computability, undecidability, and the Church–Turing thesis are logic and analysis of what “algorithm” means—siblings of Gödel’s incompleteness, not distant cousins of gadget catalogs. See the next lecture on [Turing, computability, and undecidability]({{ site.baseurl }}/contents/en/chapter09/09_03_Turing_Computability/) and [Gödel]({{ site.baseurl }}/contents/en/chapter05/05_04_Godel_Incompleteness/).
 
@@ -118,7 +118,7 @@ A mathematics student might ask: *If this is a computing prize, why is it in a m
 
 **Fourth, algorithms analysis is asymptotic mathematics.** Knuth’s *Art of Computer Programming* and the culture of rigorous average-case and worst-case analysis treat programs as mathematical objects. Big-$$O$$ culture is analysis, combinatorics, and discrete probability—not merely coding style.
 
-**Fifth, shared open problems.** Whether randomness is essential, how quantum computers reshape hardness, whether P equals NP—these are mathematical questions with engineering stakes. Reading Turing citations trains you to see **mechanisms**, which is this course’s permanent habit.
+**Fifth, shared open problems.** Whether randomness is essential, how quantum computers reshape hardness, whether P equals NP—these are mathematical questions with engineering stakes. Reading Turing citations trains you to see **mechanisms**, which is this collection’s permanent habit.
 
 ### Short video: Turing machines and the busy beaver
 
@@ -145,7 +145,7 @@ Read them as a set: from **what can be computed at all**, to **what can be compu
 
 ---
 
-## 6. How to study Turing essays in this course
+## 6. How to study Turing essays in this collection
 
 Use a four-step method on every later lecture.
 
@@ -214,7 +214,7 @@ Complete list: `research/video-research/what-is-turing-award/references.md`.
 
 1. Official site — citations, biographies, lectures: [ACM A.M. Turing Award](https://amturing.acm.org/).  
 2. ACM — Association for Computing Machinery; award administration and announcements.  
-3. Course cross-links: [Chapter 09 Overview]({{ site.baseurl }}/contents/en/chapter09/09_00_Overview/); [Fields overview]({{ site.baseurl }}/contents/en/chapter02/02_00_Overview/); [What Is the Abel Prize?]({{ site.baseurl }}/contents/en/chapter08/08_02_What_Is_Abel_Prize/); [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/).  
+3. Related lesson: cross-links: [Chapter 09 Overview]({{ site.baseurl }}/contents/en/chapter09/09_00_Overview/); [Fields overview]({{ site.baseurl }}/contents/en/chapter02/02_00_Overview/); [What Is the Abel Prize?]({{ site.baseurl }}/contents/en/chapter08/08_02_What_Is_Abel_Prize/); [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/).  
 4. Historical context on Alan Turing: standard biographies and the 1936 computable-numbers paper (see next lecture).  
 5. For comparison of pure-math awards: [abelprize.no](https://abelprize.no/).
 

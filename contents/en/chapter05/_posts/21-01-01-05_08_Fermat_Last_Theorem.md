@@ -141,7 +141,7 @@ Look at that freakish structure: **every prime dividing the discriminant appears
 
 ---
 
-## 4. The idea of the proof (what to narrate in a seminar)
+## 4. The idea of the proof (what to narrate)
 
 Do **not** narrate FLT as “Wiles did a long calculation.” Narrate it as:
 
@@ -157,7 +157,7 @@ Do **not** narrate FLT as “Wiles did a long calculation.” Narrate it as:
 - **Cross-field proof architecture.** Elementary statement; twentieth-century tools.  
 - **Birth and growth of modularity methods.** Techniques from the proof reorganized the Langlands program’s concrete arithmetic corner.  
 - **Cultural lesson.** A margin note can drive centuries of invention even if the note’s claimed proof never appears.  
-- **Seminar skill.** Separating *bridge ideas* from *machine rooms* is the hallmark of mature mathematical reading.
+- **Skill.** Separating *bridge ideas* from *machine rooms* is the hallmark of mature mathematical reading.
 
 ---
 
@@ -181,7 +181,7 @@ Do **not** narrate FLT as “Wiles did a long calculation.” Narrate it as:
 
 ## Knowledge extracted from video research
 
-Seminar-facing distillation (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/fermat-last-theorem/analysis.md`.
+Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/fermat-last-theorem/analysis.md`.
 
 ### Status
 
@@ -234,7 +234,7 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 3. Ribet, K. work on level lowering / Serre’s ε-conjecture (papers of the 1980s–90s).  
 4. Hellegouarch, Frey — historical construction of the curve from FLT solutions.  
 5. Accessible books: Singh — *Fermat’s Enigma*; Edwards — *Fermat’s Last Theorem* (historical/math); more advanced surveys on modularity.  
-6. Course: modern number theory essays in Chapter 2; proof culture in this chapter’s flagship.
+6. Related: modern number theory essays in Chapter 2; proof culture in this chapter’s flagship.
 
 ---
 
@@ -256,7 +256,7 @@ Full URL bibliography from video research: `research/video-research/fermat-last-
 - Numberphile podcast page: https://www.numberphile.com/videos/podcast-ken-ribet
 - Clay / public expositions of modularity idea: https://en.wikipedia.org/wiki/Modularity_theorem
 
-### Course
+### In this collection
 
 - Research pack: `research/video-research/fermat-last-theorem/` (especially `references.md`, `learning_path.md`).
 

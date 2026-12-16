@@ -233,7 +233,7 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 1. [Abel 2020](https://abelprize.no/abel-prize-laureates/2020).  
 2. Bài trình bày về động lực thuần nhất; bài khảo sát về tái hồi nhiều lần của Furstenberg.  
 3. Szemerédi: văn liệu tổ hợp và văn liệu ergodic chạy song song.  
-4. Trong khóa: Green–Tao; sau đó là Lovász–Wigderson.
+4. Trong tuyển tập: Green–Tao; sau đó là Lovász–Wigderson.
 
 ---
 
@@ -247,7 +247,7 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 
 ## Xác suất và đối xứng trên không gian thuần nhất
 
-Furstenberg–Margulis (Abel 2020) tôn vinh sự giao thoa giữa **lý thuyết ergodic, nhóm Lie và các ứng dụng số học và hình học**. Khẩu hiệu cho seminar: biến một câu hỏi số học hay hình học thành động lực học của một tác động nhóm, rồi khai thác các bất biến và độ đo.
+Furstenberg–Margulis (Abel 2020) tôn vinh sự giao thoa giữa **lý thuyết ergodic, nhóm Lie và các ứng dụng số học và hình học**. Khẩu hiệu: biến một câu hỏi số học hay hình học thành động lực học của một tác động nhóm, rồi khai thác các bất biến và độ đo.
 
 ## Đừng đồng nhất “ngẫu nhiên” với “không có cấu trúc”
 

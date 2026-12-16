@@ -200,7 +200,7 @@ Video dài khoảng 47 giây (có thuyết minh tiếng Việt): cực hạn duy
 6. R. Holowinsky và K. Soundararajan, “Mass equidistribution for Hecke eigenforms,” *Ann. of Math.* 172 (2010) — QUE chỉnh hình, phương pháp khác.
 7. M. Ratner, phân loại độ đo và quỹ đạo cho dòng unipotent; H. Furstenberg, $$\times 2,\times 3$$ và disjointness; G. Margulis, dòng unipotent và Oppenheim.
 8. B. Host và B. Kra, định lý cấu trúc cho trung bình ergodic bội (nhân tử nil).
-9. Khóa học: [Furstenberg & Margulis]({{ site.baseurl }}/contents/vi/chapter08/08_05_Furstenberg_Margulis/), [Tổng quan Chương 8]({{ site.baseurl }}/contents/vi/chapter08/), [Venkatesh]({{ site.baseurl }}/contents/vi/chapter02/02_07_Venkatesh_Number_Theory/).
+9. Bài liên quan: [Furstenberg & Margulis]({{ site.baseurl }}/contents/vi/chapter08/08_05_Furstenberg_Margulis/), [Tổng quan Chương 8]({{ site.baseurl }}/contents/vi/chapter08/), [Venkatesh]({{ site.baseurl }}/contents/vi/chapter02/02_07_Venkatesh_Number_Theory/).
 
 ---
 

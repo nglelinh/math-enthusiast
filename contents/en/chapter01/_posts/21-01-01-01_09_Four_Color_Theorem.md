@@ -33,7 +33,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Graphs as vertices and edges, basic counting, and the idea of drawing edges without crossings. Euler’s formula and discharging are built from scratch below.
 
-**Course links.** Pair with [Explore map colors]({{ site.baseurl }}/contents/en/chapter07/07_07_Explore_Map_Colors/) (studio), [Kakeya]({{ site.baseurl }}/contents/en/chapter01/01_08_Kakeya_Conjecture/) (open analytic culture vs. solved combinatorial culture), and [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/) (computation in mathematics).
+**Related lessons.** Pair with [Explore map colors]({{ site.baseurl }}/contents/en/chapter07/07_07_Explore_Map_Colors/) (studio), [Kakeya]({{ site.baseurl }}/contents/en/chapter01/01_08_Kakeya_Conjecture/) (open analytic culture vs. solved combinatorial culture), and [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/) (computation in mathematics).
 
 ---
 
@@ -330,7 +330,7 @@ Full bibliography: `research/video-research/Four_Color_Theorem/references.md`.
 8. Quanta video: https://www.youtube.com/watch?v=h7kqlYUV1l8 · [article](https://www.quantamagazine.org/only-computers-can-solve-this-map-coloring-problem-from-the-1800s-20230329/)  
 9. Conway (Simons): https://www.youtube.com/watch?v=fPVXBurxfU8  
 
-### Course
+### In this collection
 
 10. [Explore map colors]({{ site.baseurl }}/contents/en/chapter07/07_07_Explore_Map_Colors/); contrast [Kakeya]({{ site.baseurl }}/contents/en/chapter01/01_08_Kakeya_Conjecture/). Pack: `research/video-research/Four_Color_Theorem/`.
 

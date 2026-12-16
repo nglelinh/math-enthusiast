@@ -36,7 +36,7 @@ Sau bài học, bạn có thể:
 
 **Kiến thức cần có.** Bài toán Monge và Kantorovich cùng khái niệm đẩy tiến độ đo (push-forward) $$T_\#\mu=\nu$$, như trong bài OT ở Chương 6; hàm lồi và ma trận Hessian; biết rằng một PDE elliptic phi tuyến hoàn toàn (fully nonlinear) có thể có lý thuyết chính quy. Không cần học trước về phương trình Monge–Ampère.
 
-**Liên hệ với khóa học.** Đọc cùng bài [Caffarelli: biên tự do và Monge–Ampère]({{ site.baseurl }}/contents/vi/chapter08/08_08_Caffarelli_PDE/) để thấy truyền thống nghiên cứu tính chính quy (được trao Giải Abel) mà Figalli kế thừa. Bài [Deng PDE]({{ site.baseurl }}/contents/vi/chapter02/02_12_Deng_PDE/) chỉ là *một* câu chuyện Fields khác về PDE (giới hạn động học, không phải ánh xạ vận chuyển).
+**Liên hệ trong tuyển tập.** Đọc cùng bài [Caffarelli: biên tự do và Monge–Ampère]({{ site.baseurl }}/contents/vi/chapter08/08_08_Caffarelli_PDE/) để thấy truyền thống nghiên cứu tính chính quy (được trao Giải Abel) mà Figalli kế thừa. Bài [Deng PDE]({{ site.baseurl }}/contents/vi/chapter02/02_12_Deng_PDE/) chỉ là *một* câu chuyện Fields khác về PDE (giới hạn động học, không phải ánh xạ vận chuyển).
 
 ---
 
@@ -210,7 +210,7 @@ Có ba lý do rõ ràng, không cần gọi vận chuyển tối ưu là "lý th
 6. L. Ambrosio, M. Colombo, G. De Philippis và A. Figalli, các kết quả về tính đặt đúng của nghiệm Euler cho phương trình bán địa chuyển (trường hợp hai chiều tuần hoàn và ba chiều lồi).
 7. A. Figalli, *The Monge–Ampère Equation and Its Applications*, EMS (2017).
 8. C. Villani, *Topics in Optimal Transportation*; *Optimal Transport: Old and New*. Đây là tài liệu nền, không phải nội dung của huy chương năm 2010.
-9. Trong khóa học: [Vận chuyển tối ưu]({{ site.baseurl }}/contents/vi/chapter06/06_09_Optimal_Transport/), [Caffarelli]({{ site.baseurl }}/contents/vi/chapter08/08_08_Caffarelli_PDE/), [Villani]({{ site.baseurl }}/contents/vi/chapter02/02_29_Villani_Landau_Boltzmann/).
+9. Trong tuyển tập: [Vận chuyển tối ưu]({{ site.baseurl }}/contents/vi/chapter06/06_09_Optimal_Transport/), [Caffarelli]({{ site.baseurl }}/contents/vi/chapter08/08_08_Caffarelli_PDE/), [Villani]({{ site.baseurl }}/contents/vi/chapter02/02_29_Villani_Landau_Boltzmann/).
 
 ---
 

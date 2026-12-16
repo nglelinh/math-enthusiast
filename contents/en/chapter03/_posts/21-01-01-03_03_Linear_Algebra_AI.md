@@ -41,7 +41,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Matrix multiplication, basic derivatives. Helpful: eigenvalues as “stretch factors along special directions.”
 
-**Seminar links.** [Mathematics of AI (Ch.6)]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/), [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [Probability → data science]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/).
+**Related lessons.** [Mathematics of AI (Ch.6)]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/), [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [Probability → data science]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/).
 
 ---
 
@@ -311,9 +311,9 @@ Full URL bibliography from video research (including secondary finds): `research
 14. Wikipedia — Singular value decomposition: https://en.wikipedia.org/wiki/Singular_value_decomposition
 15. 3Blue1Brown linear algebra topic hub: https://www.3blue1brown.com/topics/linear-algebra
 
-### Course
+### In this collection
 
-16. Course: [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [Probability]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/), [Math of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/), [High-dimensional geometry]({{ site.baseurl }}/contents/en/chapter06/06_08_High_Dimensional_Geometry/). Pack: `research/video-research/linear-algebra-ai/`.
+16. Related lesson: [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [Probability]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/), [Math of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/), [High-dimensional geometry]({{ site.baseurl }}/contents/en/chapter06/06_08_High_Dimensional_Geometry/). Pack: `research/video-research/linear-algebra-ai/`.
 
 ## Further directions
 

@@ -26,14 +26,14 @@ Sau bài học, bạn có thể:
 - Phát biểu giả thuyết số nguyên tố sinh đôi và đưa ra ví dụ về các cặp sinh đôi.
 - So sánh **có vô hạn số nguyên tố** (Euclid, đã biết) với **có vô hạn cặp sinh đôi** (còn mở).
 - Giải thích **khoảng cách bị chặn**: tồn tại $$H$$ sao cho $$p_{n+1}-p_n\le H$$ với vô hạn chỉ số $$n$$.
-- Kể về **Zhang (2013)** và **Maynard** (cùng các cải tiến của Polymath); cận không điều kiện thường được nêu trong khóa học là **$$H=246$$**.
+- Kể về **Zhang (2013)** và **Maynard** (cùng các cải tiến của Polymath); cận không điều kiện thường được nêu trong tuyển tập là **$$H=246$$**.
 - Giải thích vì sao khoảng cách 2 vẫn nằm ngoài khả năng của các phương pháp sàng hiện nay (vấn đề chẵn lẻ, ở mức ý tưởng).
 - Liên hệ cấu trúc chi tiết của số nguyên tố với bài [Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/) và bài [Maynard]({{ site.baseurl }}/contents/vi/chapter02/02_09_Maynard_Primes/).
 - Tránh lỗi phổ biến như "Zhang đã chứng minh giả thuyết sinh đôi".
 
 **Kiến thức cần có.** Số nguyên tố; đồng dư cơ bản. Biết rằng mật độ của số nguyên tố gần $$x$$ vào khoảng $$1/\log x$$ sẽ giúp hiểu lập luận gần đúng.
 
-**Kết nối trong khóa học.** Bạn nên đọc kèm [Maynard / Giải Fields]({{ site.baseurl }}/contents/vi/chapter02/02_09_Maynard_Primes/), [Euclid và vô hạn số nguyên tố]({{ site.baseurl }}/contents/vi/chapter05/05_02_Euclid_Infinite_Primes/) và [Giả thuyết Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/).
+**Kết nối trong tuyển tập.** Bạn nên đọc kèm [Maynard / Giải Fields]({{ site.baseurl }}/contents/vi/chapter02/02_09_Maynard_Primes/), [Euclid và vô hạn số nguyên tố]({{ site.baseurl }}/contents/vi/chapter05/05_02_Euclid_Infinite_Primes/) và [Giả thuyết Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/).
 
 ---
 

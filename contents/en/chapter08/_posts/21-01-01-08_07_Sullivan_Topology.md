@@ -133,17 +133,17 @@ For some transcendental entire functions (such as $$f(z) = z + \sin(2\pi z) + 1$
 
 ---
 
-## 4. Julia sets and the course’s “beautiful mathematics”
+## 4. Julia sets and the collection’s “beautiful mathematics”
 
 Iteration on the sphere produces Julia sets—often fractal portraits that appear in popular mathematics. Beauty is real; theorems are stricter. Sullivan’s result is not a picture; it is a classification constraint on the open set where dynamics is “tame.”
 
-In this course, you can link Julia imagery to [beautiful mathematics]({{ site.baseurl }}/contents/en/chapter04/) while insisting that Abel 2022 cites **contributions to topology and dynamics**, not poster art.
+In this collection, you can link Julia imagery to [beautiful mathematics]({{ site.baseurl }}/contents/en/chapter04/) while insisting that Abel 2022 cites **contributions to topology and dynamics**, not poster art.
 
 ---
 
 ## 5. Why Abel: the virtuoso career
 
-Fields-style single-breakthrough stories (Poincaré via Ricci flow; a modularity proof of FLT) sit nearby in the curriculum. Sullivan’s Abel is the **long arc**: repeatedly introducing languages that let problems move between categories—algebraic models for homotopy, quasiconformal tools for geometry, rigidity for dynamics.
+Fields-style single-breakthrough stories (Poincaré via Ricci flow; a modularity proof of FLT) sit nearby in this collection. Sullivan’s Abel is the **long arc**: repeatedly introducing languages that let problems move between categories—algebraic models for homotopy, quasiconformal tools for geometry, rigidity for dynamics.
 
 The committee’s “virtuoso” metaphor is apt if read mathematically: virtuosity means **transfer of technique across genres**, not merely virtuoso computation inside one genre.
 
@@ -235,7 +235,7 @@ Complete list: `research/video-research/sullivan-topology/references.md`.
 1. Abel Prize 2022 — [abelprize.no/abel-prize-laureates/2022](https://abelprize.no/abel-prize-laureates/2022).  
 2. D. Sullivan, *Quasiconformal homeomorphisms and dynamics I. Solution of the Fatou-Julia problem on wandering domains*, Ann. of Math. (1985).  
 3. Popular profiles (Quanta and Abel popular PDFs) for orientation—always return to theorem statements.  
-4. Course: [Perelman]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/); beautiful mathematics chapter for Julia imagery with caution.
+4. Related lesson: [Perelman]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/); beautiful mathematics chapter for Julia imagery with caution.
 
 ---
 
@@ -244,13 +244,13 @@ Complete list: `research/video-research/sullivan-topology/references.md`.
 
 Sullivan’s career argues that classifying spaces and classifying long-term motion are not opposites. Quasi-conformal maps, surgery, and dynamical rigidity share a habit: control geometric distortion until a topological conclusion follows. The Abel citation’s “broadest sense” of topology is an invitation to stop walling dynamics outside pure math.
 
-## Seminar prompt
+## Question to try
 
 Pick a Julia-set image and write 150 words connecting visual chaos to a precise dynamical definition (orbit, Julia set, Fatou set)—without claiming you proved no wandering domains.
 
 ## Further directions
 
-- Visual seminar: Julia sets as “beautiful mathematics” with a theorem attached.  
+- Visual topic: Julia sets as “beautiful mathematics” with a theorem attached.  
 - Contrast rigidity theorems across fields (Sullivan; Margulis).  
 - Compare with a related [Fields essay]({{ site.baseurl }}/contents/en/chapter02/02_00_Overview/).  
 - Note one open direction in complex dynamics or geometric topology that still fascinates you.  

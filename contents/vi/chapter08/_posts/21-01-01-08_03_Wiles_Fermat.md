@@ -301,7 +301,7 @@ Danh sách đầy đủ: `research/video-research/wiles-fermat/references.md`.
 1. [Abel 2016](https://abelprize.no/abel-prize-laureates/2016): lời trao giải, tiểu sử, bài viết phổ thông.  
 2. Wiles, *Modular elliptic curves and Fermat’s Last Theorem*, Ann. of Math. 1995; bài của Taylor–Wiles.  
 3. Bài tổng quan: Darmon và các tác giả khác về tính modular; sách phổ thông: Singh, *Fermat’s Enigma*.  
-4. Trong khóa học: [BSD]({{ site.baseurl }}/contents/vi/chapter01/01_04_Birch_Swinnerton_Dyer/); [Langlands]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/); [Định lý Fermat ở Chương 5]({{ site.baseurl }}/contents/vi/chapter05/05_08_Fermat_Last_Theorem/).
+4. Trong tuyển tập: [BSD]({{ site.baseurl }}/contents/vi/chapter01/01_04_Birch_Swinnerton_Dyer/); [Langlands]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/); [Định lý Fermat ở Chương 5]({{ site.baseurl }}/contents/vi/chapter05/05_08_Fermat_Last_Theorem/).
 
 ---
 

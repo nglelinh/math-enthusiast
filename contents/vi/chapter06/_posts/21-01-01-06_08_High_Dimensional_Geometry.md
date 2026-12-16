@@ -284,7 +284,7 @@ Danh mục URL đầy đủ: `research/video-research/high-dimensional-geometry/
 - Wikipedia — Curse of dimensionality: https://en.wikipedia.org/wiki/Curse_of_dimensionality
 - Wikipedia — High-dimensional statistics: https://en.wikipedia.org/wiki/High-dimensional_statistics
 
-### Khóa học
+### Trong tuyển tập
 
 - Gói: `research/video-research/high-dimensional-geometry/` (đặc biệt `references.md`, `learning_path.md`).
 

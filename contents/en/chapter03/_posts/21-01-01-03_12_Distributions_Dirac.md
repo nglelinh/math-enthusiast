@@ -51,7 +51,7 @@ Dirac’s notation packaged this economy. The cost was that “$$\delta$$ is a f
 
 ## 2. Test functions and distributions
 
-Fix an open set $$\Omega\subset\mathbb{R}^n$$. **Test functions** $$\mathcal{D}(\Omega)=C_c^\infty(\Omega)$$ are smooth functions with compact support. A **distribution** $$T\in\mathcal{D}'(\Omega)$$ is a continuous linear map $$T:\mathcal{D}(\Omega)\to\mathbb{C}$$ (continuity in the appropriate inductive-limit topology—seminar slogan: “if $$\varphi_j\to 0$$ nicely, then $$T(\varphi_j)\to 0$$”).
+Fix an open set $$\Omega\subset\mathbb{R}^n$$. **Test functions** $$\mathcal{D}(\Omega)=C_c^\infty(\Omega)$$ are smooth functions with compact support. A **distribution** $$T\in\mathcal{D}'(\Omega)$$ is a continuous linear map $$T:\mathcal{D}(\Omega)\to\mathbb{C}$$ (continuity in the appropriate inductive-limit topology—slogan: “if $$\varphi_j\to 0$$ nicely, then $$T(\varphi_j)\to 0$$”).
 
 Every $$f\in L^1_{\mathrm{loc}}(\Omega)$$ defines a regular distribution
 
@@ -121,7 +121,7 @@ About 3 min 48 s, silent for now (on-screen text is in Vietnamese; Vietnamese na
 
 You may multiply a distribution by a smooth function: $$\langle fT,\varphi\rangle=\langle T,f\varphi\rangle$$. Multiplying **two** arbitrary distributions is not always defined ($$\delta^2$$ is notorious). Hörmander’s wavefront-set calculus and microlocal analysis control when products and restrictions make sense—advanced territory that QFT renormalization brushes against when multiplying operator-valued distributions at coinciding points.
 
-**Seminar rule of thumb.** Linear operations and smooth coefficients: safe distributionally. Nonlinear operations and pointwise products of singular objects: need extra structure.
+**Rule of thumb.** Linear operations and smooth coefficients: safe distributionally. Nonlinear operations and pointwise products of singular objects: need extra structure.
 
 ---
 
@@ -163,4 +163,4 @@ In quantum field theory, Wightman distributions and time-ordered products again 
 1. Strichartz — *A Guide to Distribution Theory and Fourier Transforms* (gentle).  
 2. Rudin — *Functional Analysis* (tempered distributions).  
 3. Schwartz — original distribution theory (historical).  
-4. Course: [Fourier]({{ site.baseurl }}/contents/en/chapter03/03_08_Fourier_Signal_Processing/), [Hilbert / QM]({{ site.baseurl }}/contents/en/chapter06/06_18_Hilbert_Spectral_QM/), [Path integrals]({{ site.baseurl }}/contents/en/chapter06/06_20_Path_Integrals_Math_Status/), [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/).  
+4. Related lesson: [Fourier]({{ site.baseurl }}/contents/en/chapter03/03_08_Fourier_Signal_Processing/), [Hilbert / QM]({{ site.baseurl }}/contents/en/chapter06/06_18_Hilbert_Spectral_QM/), [Path integrals]({{ site.baseurl }}/contents/en/chapter06/06_20_Path_Integrals_Math_Status/), [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/).  

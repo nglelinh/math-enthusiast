@@ -168,7 +168,7 @@ The **Church–Turing thesis** asserts that the informal notion of effective cal
 
 It is a **thesis**, not a theorem, because “effective” is pre-formal. Its strength is empirical and conceptual: every serious attempt to formalize algorithms has yielded the same computable functions. Physical proposals for “hypercomputation” either smuggle non-implementable resources or fail to enlarge the mathematical class under realistic constraints.
 
-For this course: use the thesis as a **license to think in algorithms** without obsessing over machine details—while remembering that **complexity** (time bounds) *does* care about models more finely than computability does.
+For this collection: use the thesis as a **license to think in algorithms** without obsessing over machine details—while remembering that **complexity** (time bounds) *does* care about models more finely than computability does.
 
 ---
 
@@ -250,7 +250,7 @@ Complete list: `research/video-research/turing-computability/references.md`.
 2. ACM Turing Award context and biography materials: [amturing.acm.org](https://amturing.acm.org/) (historical background on Turing).  
 3. M. Sipser, *Introduction to the Theory of Computation* — standard undergrad treatment of TMs, decidability, reductions.  
 4. H. Rogers, *Theory of Recursive Functions and Effective Computability*; or Soare’s computability texts for deeper study.  
-5. Course: [Gödel]({{ site.baseurl }}/contents/en/chapter05/05_04_Godel_Incompleteness/); [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/); [Complexity]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/).
+5. Related lesson: [Gödel]({{ site.baseurl }}/contents/en/chapter05/05_04_Godel_Incompleteness/); [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/); [Complexity]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/).
 
 ---
 

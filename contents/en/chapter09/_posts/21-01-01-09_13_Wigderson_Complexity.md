@@ -117,7 +117,7 @@ In **NP**, a powerful prover sends a short witness; a polynomial-time verifier c
 
 **Zero-knowledge proofs** convince a verifier that a statement is true without revealing anything else feasible to compute. They are central to cryptography and to the modern “proofs as protocols” worldview. Wigderson’s contributions and collaborations helped shape complexity-theoretic foundations of proof systems and randomness-efficient verification.
 
-### Seminar moral
+### Moral
 
 “Proof” in TCS is not only a static PDF of implications. It can be a **protocol** with soundness error and completeness error, analyzed like an algorithm. That conceptual shift is Turing-scale.
 
@@ -158,7 +158,7 @@ A concrete mini-theme: suppose a BPP algorithm uses many random bits and errs wi
 
 ### Circuits, nonuniformity, and advice
 
-Complexity distinguishes uniform algorithms (one machine for all lengths) from **circuit families** (possibly a different circuit per input length). Derandomization theorems often speak in circuit language because “tests” that a PRG must fool are nonuniform. Wigderson-style theory is comfortable moving between uniform classes (P, BPP) and nonuniform ones (P/poly), which is essential literacy for reading modern papers even if this seminar never builds a PRG from a hard function step by step.
+Complexity distinguishes uniform algorithms (one machine for all lengths) from **circuit families** (possibly a different circuit per input length). Derandomization theorems often speak in circuit language because “tests” that a PRG must fool are nonuniform. Wigderson-style theory is comfortable moving between uniform classes (P, BPP) and nonuniform ones (P/poly), which is essential literacy for reading modern papers even if this collection never builds a PRG from a hard function step by step.
 
 ### Zero knowledge as a definition of “knowing”
 
@@ -241,7 +241,7 @@ Complete list: `research/video-research/wigderson-complexity/references.md`.
 1. ACM Turing Award 2023 — Avi Wigderson — [amturing.acm.org](https://amturing.acm.org/).  
 2. Abel Prize 2021 — Lovász & Wigderson — [abelprize.no](https://abelprize.no/).  
 3. A. Wigderson, *Mathematics and Computation* (Princeton); Arora–Barak, *Computational Complexity*; Vadhan surveys on pseudorandomness.  
-4. Course: [Abel Lovász–Wigderson]({{ site.baseurl }}/contents/en/chapter08/08_06_Lovasz_Wigderson/); [complexity]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/); [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/); [Yao]({{ site.baseurl }}/contents/en/chapter09/09_08_Yao_Complexity/).
+4. Related lesson: [Abel Lovász–Wigderson]({{ site.baseurl }}/contents/en/chapter08/08_06_Lovasz_Wigderson/); [complexity]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/); [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/); [Yao]({{ site.baseurl }}/contents/en/chapter09/09_08_Yao_Complexity/).
 
 ---
 

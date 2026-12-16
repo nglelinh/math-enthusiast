@@ -328,7 +328,7 @@ Caption tải tự động (yt-dlp)—dùng để điều hướng, **không** t
 
 1. Euclid, *Elements*, IX.20.  
 2. Stillwell — *Roads to Infinity*; sách nhập môn chứng minh.  
-3. Khóa học: [Vô hạn]({{ site.baseurl }}/contents/vi/chapter04/04_02_Infinity/), [Cantor]({{ site.baseurl }}/contents/vi/chapter05/05_03_Cantor_Diagonal/), [Gödel]({{ site.baseurl }}/contents/vi/chapter05/05_04_Godel_Incompleteness/).
+3. Bài liên quan: [Vô hạn]({{ site.baseurl }}/contents/vi/chapter04/04_02_Infinity/), [Cantor]({{ site.baseurl }}/contents/vi/chapter05/05_03_Cantor_Diagonal/), [Gödel]({{ site.baseurl }}/contents/vi/chapter05/05_04_Godel_Incompleteness/).
 
 ---
 
@@ -351,7 +351,7 @@ Danh mục URL đầy đủ: `research/video-research/euclid-infinite-primes/ref
 - MacTutor / history of primes (background): https://mathshistory.st-andrews.ac.uk/HistTopics/Prime_numbers/
 - Stanford Encyclopedia-style / intro number theory notes (search Euclid primes): https://en.wikipedia.org/wiki/Prime_number
 
-### Khóa học
+### Trong tuyển tập
 
 - Gói: `research/video-research/euclid-infinite-primes/` (đặc biệt `references.md`, `learning_path.md`).
 

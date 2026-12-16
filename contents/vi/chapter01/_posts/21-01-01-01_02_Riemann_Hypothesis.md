@@ -12,7 +12,7 @@ Mùa thu năm 1859, nhà toán học trẻ người Đức Bernhard Riemann gử
 
 Hơn một thế kỷ rưỡi đã trôi qua. **Giả thuyết Riemann (RH)** trở thành bài toán mở danh giá bậc nhất trong danh sách các bài toán Thiên niên kỷ của Viện Clay. Nó không chỉ là câu đố một triệu đô la về một hàm biến phức, mà là chiếc chìa khóa quyết định mức độ "trật tự" sâu nhất của thế giới số nguyên. Ngày 20/11/2026, Levent Alpöge công bố một chứng minh RH viết bằng Lean và đã được máy kiểm tra; đến 04/12/2026 Viện Clay vẫn đang theo dõi và chưa trao giải (xem mục *Tình trạng* ở cuối bài và [bài về chứng minh bằng Lean]({{ site.baseurl }}/contents/vi/chapter01/01_11_Riemann_Euler_Zeta_Lean/)).
 
-Đây là **bài chính của Phần 1** trong khóa Math Enthusiast. Chúng ta sẽ đi từng bước cẩn thận qua bốn câu hỏi: **RH thực sự nói gì**, **vì sao không điểm của một hàm phức lại điều khiển được số nguyên tố**, **nhân loại đã có những bằng chứng nào**, và **những vùng đất toán học nào đã nở hoa quanh câu hỏi này**.
+Đây là **bài chính của Phần 1** trong tuyển tập Math Enthusiast. Chúng ta sẽ đi từng bước cẩn thận qua bốn câu hỏi: **RH thực sự nói gì**, **vì sao không điểm của một hàm phức lại điều khiển được số nguyên tố**, **nhân loại đã có những bằng chứng nào**, và **những vùng đất toán học nào đã nở hoa quanh câu hỏi này**.
 
 **Mạch bài học:** số nguyên tố và bài toán đếm → tích Euler → hàm zeta và thác triển giải tích → không điểm không tầm thường → phát biểu RH → định lý số nguyên tố và sai số → vì sao RH khó → các kết quả từng phần và các trường hợp tương tự → những gì còn mở.
 
@@ -31,7 +31,7 @@ Sau bài học, bạn có thể:
 
 **Kiến thức cần có.** Biểu diễn số phức như điểm trên mặt phẳng; chuỗi và tích vô hạn như các biểu thức hình thức; biết rằng số nguyên tố thưa dần nhưng không bao giờ hết. Không cần học giải tích phức chuyên sâu; phần thác triển giải tích được trình bày bằng trực giác và ví dụ quen thuộc.
 
-**Kết nối trong khóa học.** Bài này mở đường cho cách tư duy về "kích thước" và "tính đều đặn" trong toàn bộ phần đầu khóa học. Bạn nên đọc song song với bài về số nguyên tố sinh đôi, giả thuyết BSD và bài thực hành về dự đoán số nguyên tố.
+**Kết nối trong tuyển tập.** Bài này mở đường cho cách tư duy về "kích thước" và "tính đều đặn" trong toàn bộ phần đầu tuyển tập. Bạn nên đọc song song với bài về số nguyên tố sinh đôi, giả thuyết BSD và bài thực hành về dự đoán số nguyên tố.
 
 ---
 
@@ -386,7 +386,7 @@ Mặt khác, nhiều ứng dụng chỉ cần những phát biểu thay thế y�
 | P vs NP | Độ phức tạp tính toán | Cơ chế khác; cùng vai trò "bài toán trung tâm" của một ngành |
 | Kakeya (số chiều) | Lý thuyết độ đo hình học / giải tích | Lĩnh vực khác; cùng đòi hỏi khái niệm kích thước chính xác |
 
-Trong khóa học, RH là ví dụ mẫu của **một phát biểu giải tích gọn gàng, đã tồn tại hơn một thế kỷ, với rất nhiều hệ quả có điều kiện.**
+Trong tuyển tập, RH là ví dụ mẫu của **một phát biểu giải tích gọn gàng, đã tồn tại hơn một thế kỷ, với rất nhiều hệ quả có điều kiện.**
 
 ---
 
@@ -507,7 +507,7 @@ Danh sách URL đầy đủ: `research/video-research/Riemann_Hypothesis/referen
 10. Numberphile 23%: https://www.youtube.com/watch?v=dwe4-OiRw7M  
 11. Quanta essay: https://www.quantamagazine.org/how-i-learned-to-love-and-fear-the-riemann-hypothesis-20210104/  
 
-### Trong khóa học
+### Trong tuyển tập
 
 12. Số nguyên tố sinh đôi; BSD; [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/); Wang/Kakeya. Bộ tư liệu: `research/video-research/Riemann_Hypothesis/`.
 

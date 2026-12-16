@@ -180,7 +180,7 @@ Thất bại cũng được tính. Một lỗi lệch một đơn vị (off-by-o
 
 ## 5. Các thí nghiệm
 
-Làm **ít nhất hai** trong các thí nghiệm A–G; sinh viên làm bài chính cho seminar nên làm ba.
+Làm **ít nhất hai** trong các thí nghiệm A–G; nếu muốn đi sâu, hãy làm ba.
 
 ### Thí nghiệm A — Tính quỹ đạo bằng tay (20–40 phút)
 
@@ -254,7 +254,7 @@ Nộp đề xuất trước khi viết mã lớn, để tránh việc nhìn đ�
 3. Các thí nghiệm: thiết kế, kết quả, hình vẽ.  
 4. Các giả thuyết bằng số đúng hay sai theo *phép kiểm tra của bạn*.  
 5. Giới hạn (phạm vi, sai lệch, lỗi).  
-6. Liên hệ với các chủ đề khác của khóa học.  
+6. Liên hệ với các chủ đề khác của tuyển tập.  
 7. Tài liệu tham khảo + khai báo việc dùng AI.
 
 **Tiêu chí chấm chính:** câu hỏi rõ ràng, nhật ký chất lượng, tính toán nhỏ nhưng đúng, trung thực về giới hạn. Không ai chờ đợi một "định lý Collatz mới".
@@ -302,7 +302,7 @@ Danh sách URL đầy đủ: `research/video-research/collatz/references.md`. **
 
 ## Bước tiếp theo
 
-Các buổi seminar tuần W11–W13 xoay quanh bài thực hành này. Hãy mang đồ thị đến lớp; phần góp ý sẽ tập trung vào phương pháp, không phải khoe kết quả. Nếu bạn thấy mình bị cuốn vào Collatz quá mức, hãy đặt điểm dừng rõ ràng và viết về giới hạn của tính toán như một **nội dung** của dự án, không coi đó là thất bại cá nhân.
+Bài thực hành này có thể làm như một dự án kéo dài vài tuần. Hãy giữ lại các đồ thị và tự đánh giá theo phương pháp, không phải theo kết quả gây ấn tượng. Nếu bạn thấy mình bị cuốn vào Collatz quá mức, hãy đặt điểm dừng rõ ràng và viết về giới hạn của tính toán như một **nội dung** của dự án, không coi đó là thất bại cá nhân.
 
 ## Nguồn video (bộ tư liệu nghiên cứu video)
 

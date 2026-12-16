@@ -42,7 +42,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Integrals, complex numbers $$e^{i\theta}=\cos\theta+i\sin\theta$$ helpful. [Calculus]({{ site.baseurl }}/contents/en/chapter03/03_02_Calculus_Physics_Engineering/) continuum intuition.
 
-**Seminar links.** [Wang harmonic analysis]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/), [DEs]({{ site.baseurl }}/contents/en/chapter03/03_09_Differential_Equations_Applications/) (separation of variables).
+**Related lessons.** [Wang harmonic analysis]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/), [DEs]({{ site.baseurl }}/contents/en/chapter03/03_09_Differential_Equations_Applications/) (separation of variables).
 
 ---
 
@@ -291,9 +291,9 @@ Full URL bibliography from video research (including secondary finds): `research
 14. Wikipedia — Discrete cosine transform: https://en.wikipedia.org/wiki/Discrete_cosine_transform
 15. 3Blue1Brown Fourier hub: https://www.3blue1brown.com/topics/fourier-transform
 
-### Course
+### In this collection
 
-16. Course: [Calculus]({{ site.baseurl }}/contents/en/chapter03/03_02_Calculus_Physics_Engineering/), [DEs]({{ site.baseurl }}/contents/en/chapter03/03_09_Differential_Equations_Applications/), [Wang harmonic analysis]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/), [Kakeya]({{ site.baseurl }}/contents/en/chapter01/01_08_Kakeya_Conjecture/). Pack: `research/video-research/fourier-signal-processing/`.
+16. Related lesson: [Calculus]({{ site.baseurl }}/contents/en/chapter03/03_02_Calculus_Physics_Engineering/), [DEs]({{ site.baseurl }}/contents/en/chapter03/03_09_Differential_Equations_Applications/), [Wang harmonic analysis]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/), [Kakeya]({{ site.baseurl }}/contents/en/chapter01/01_08_Kakeya_Conjecture/). Pack: `research/video-research/fourier-signal-processing/`.
 
 ## Further directions
 

@@ -319,9 +319,9 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 13. Wikipedia — Concentration inequality: https://en.wikipedia.org/wiki/Concentration_inequality
 14. Blitzstein & Hwang — Introduction to Probability (Stat 110): https://stat110.net/
 
-### Trong khóa
+### Trong tuyển tập
 
-15. Khóa: [Đại số tuyến tính]({{ site.baseurl }}/contents/vi/chapter03/03_03_Linear_Algebra_AI/), [Tối ưu]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/), [Lý thuyết ML]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/). Gói: `research/video-research/probability-data-science/`.
+15. Bài liên quan: [Đại số tuyến tính]({{ site.baseurl }}/contents/vi/chapter03/03_03_Linear_Algebra_AI/), [Tối ưu]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/), [Lý thuyết ML]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/). Gói: `research/video-research/probability-data-science/`.
 
 ## Hướng đi tiếp
 

@@ -204,7 +204,7 @@ Trước khi tin một mô phỏng, hãy không thứ nguyên hóa. Mô hình lo
 
 ### Hoạt động nhóm
 
-Chọn một phần tóm tắt bài báo kiểu “AI cho khám phá thuốc” hoặc “bản sao số của tế bào”. Điền bảng năm lớp ở Mục 7. Câu nào là số đo, câu nào là mô hình thay thế, câu nào là khẳng định về chức năng cần thêm thí nghiệm? Viết một đoạn ngắn: khẳng định nào có thể trích dẫn trong seminar, khẳng định nào cần ghi chú “chưa kiểm chứng nhân quả”.
+Chọn một phần tóm tắt bài báo kiểu “AI cho khám phá thuốc” hoặc “bản sao số của tế bào”. Điền bảng năm lớp ở Mục 7. Câu nào là số đo, câu nào là mô hình thay thế, câu nào là khẳng định về chức năng cần thêm thí nghiệm? Viết một đoạn ngắn: khẳng định nào có thể trích dẫn, khẳng định nào cần ghi chú “chưa kiểm chứng nhân quả”.
 
 ---
 
@@ -223,7 +223,7 @@ Chọn một phần tóm tắt bài báo kiểu “AI cho khám phá thuốc” 
 
 ## Tóm tắt từ phần nghiên cứu video
 
-Phần này dùng cho buổi seminar; hãy đối chiếu với nguồn gốc và không coi là bản chép lời.
+Phần này là bản tóm lược; hãy đối chiếu với nguồn gốc và không coi là bản chép lời.
 
 ### Hiện trạng
 

@@ -161,7 +161,7 @@ Lý do Villani nhận Huy chương Fields 2010 rất thuyết phục: ông cùng
 - Trang Villani IMU / ICM 2010: [Fields Medal – Cédric Villani](https://www.mathunion.org/fileadmin/IMU/ICM2010/offline/www.icm2010.in/prize-winners-2010/fields-medal-cedric-villani.html)
 - Wikipedia: [Cédric Villani](https://en.wikipedia.org/wiki/C%C3%A9dric_Villani)
 - arXiv: [0904.2760](https://arxiv.org/abs/0904.2760) (Mouhot–Villani); tìm [Desvillettes Villani Boltzmann](https://arxiv.org/search/?query=Desvillettes+Villani+Boltzmann&searchtype=all)
-- Khóa học: [Vận chuyển tối ưu]({{ site.baseurl }}/contents/vi/chapter06/06_09_Optimal_Transport/), [Figalli]({{ site.baseurl }}/contents/vi/chapter02/02_20_Figalli_Optimal_Transport/), [vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/), [Smirnov]({{ site.baseurl }}/contents/vi/chapter02/02_28_Smirnov_Percolation/)
+- Bài liên quan: [Vận chuyển tối ưu]({{ site.baseurl }}/contents/vi/chapter06/06_09_Optimal_Transport/), [Figalli]({{ site.baseurl }}/contents/vi/chapter02/02_20_Figalli_Optimal_Transport/), [vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/), [Smirnov]({{ site.baseurl }}/contents/vi/chapter02/02_28_Smirnov_Percolation/)
 
 ---
 
@@ -173,7 +173,7 @@ Lý do Villani nhận Huy chương Fields 2010 rất thuyết phục: ông cùng
 4. **C. Villani**, *Hypocoercivity*, Mem. Amer. Math. Soc. 202 (2009), no. 950.
 5. **C. Villani**, *Topics in Optimal Transportation*, Grad. Stud. Math. 58, AMS, 2003; *Optimal Transport: Old and New*, Grundlehren 338, Springer, 2009. (Bối cảnh; không phải citation Fields.)
 6. **C. Villani**, *Théorème vivant*, Grasset, 2012; bản Anh *Birth of a Theorem*, Farrar, Straus and Giroux, 2015. (Hồi ký, không phải bài nghiên cứu.)
-7. Wikipedia, [Cédric Villani](https://en.wikipedia.org/wiki/C%C3%A9dric_Villani); các chương khóa học đã dẫn.
+7. Wikipedia, [Cédric Villani](https://en.wikipedia.org/wiki/C%C3%A9dric_Villani); các chương đã dẫn trong tuyển tập.
 
 ---
 

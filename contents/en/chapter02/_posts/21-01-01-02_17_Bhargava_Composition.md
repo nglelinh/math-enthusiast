@@ -224,14 +224,14 @@ The 2014 medal celebrates a **method that became a factory**. Higher composition
 
 ## Video and reading links
 
-No course video-research pack is attached to this lesson.
+No video-research pack is attached to this lesson.
 
 1. IMU Fields Medals 2014 (citation): [mathunion.org](https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2014).
 2. IMU news release, *The Work of Manjul Bhargava*: [PDF](https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/2014/news_release_bhargava.pdf).
 3. Encyclopedia: [Manjul Bhargava](https://en.wikipedia.org/wiki/Manjul_Bhargava).
 4. Quanta profile (2014): [The Musical, Magical Number Theorist](https://www.quantamagazine.org/number-theorist-manjul-bhargava-is-awarded-fields-medal-20140812/).
 5. arXiv search: [Bhargava composition](https://arxiv.org/search/?query=Bhargava+composition&searchtype=all); [Bhargava Shankar elliptic](https://arxiv.org/search/?query=Bhargava+Shankar+elliptic&searchtype=all).
-6. Course deep read on ranks and $$L$$-functions: [BSD]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/).
+6. Related lesson: deep read on ranks and $$L$$-functions: [BSD]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/).
 
 **Status reminder:** Average Selmer / average rank theorems—**not** a solution of BSD.
 
@@ -244,7 +244,7 @@ No course video-research pack is attached to this lesson.
 3. **M. Bhargava, A. Shankar**, *Binary quartic forms having bounded invariants, and the boundedness of the average rank of elliptic curves*, *Ann. of Math.* 181 (2015).
 4. **M. Bhargava, A. Shankar**, *Ternary cubic forms having bounded invariants, and the existence of a positive proportion of elliptic curves having rank 0*, *Ann. of Math.* 181 (2015).
 5. Pointers for the older counting tradition: Davenport–Heilbronn; Datskovsky–Wright; surveys of prehomogeneous vector spaces (Wright, Yukie).
-6. Course: [BSD]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/), [Tsimerman]({{ site.baseurl }}/contents/en/chapter02/02_14_Tsimerman_Arithmetic/), [Avila]({{ site.baseurl }}/contents/en/chapter02/02_16_Avila_Dynamics/).
+6. Related lesson: [BSD]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/), [Tsimerman]({{ site.baseurl }}/contents/en/chapter02/02_14_Tsimerman_Arithmetic/), [Avila]({{ site.baseurl }}/contents/en/chapter02/02_16_Avila_Dynamics/).
 
 ---
 
@@ -252,7 +252,7 @@ No course video-research pack is attached to this lesson.
 
 - Work another Gauss-composition example by hand (discriminant $$-31$$) using a $$2\times 2\times 2$$ cube before reading *Higher composition laws I*.
 - Read an expository account of 2-Selmer groups (e.g. a first chapter of Silverman plus a survey of arithmetic statistics) until the exact sequence above feels inevitable.
-- Seminar A3 option: a one-page brief on *what remains open*—the exact average rank, BSD, and counting fields of degree $$\ge 6$$—without inflating 2014 into a closing of number theory.
+- Writing option: a one-page brief on *what remains open*—the exact average rank, BSD, and counting fields of degree $$\ge 6$$—without inflating 2014 into a closing of number theory.
 - If you like cubes more than ranks, stay with the parametrizations; if you like ranks more than cubes, go to [BSD]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/) next and keep the Selmer/$$L$$-function distinction on the page.
 
 ## Video tham khảo

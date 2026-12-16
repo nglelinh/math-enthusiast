@@ -271,7 +271,7 @@ Kapustin and Witten (2007) interpreted geometric Langlands through **S-duality**
 
 ## Video sources (math-video-researcher pack)
 
-Use videos and primary sources for **orientation and research culture**, not as substitutes for reading the course essay or primary papers. Full ranking and Mode B notes: `research/video-research/Langlands_Program/`.
+Use videos and primary sources for **orientation and research culture**, not as substitutes for reading the collection essay or primary papers. Full ranking and Mode B notes: `research/video-research/Langlands_Program/`.
 
 **Recommended order**
 
@@ -319,7 +319,7 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### Research pack
 
-17. Course pack: `research/video-research/Langlands_Program/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
+17. Related lesson: pack: `research/video-research/Langlands_Program/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
 
 1. **IMU Fields Medals 2010** materials on Ngô Bảo Châu.  
 2. **B. C. Ngô** (2010). *Le lemme fondamental pour les algèbres de Lie*. *Publ. Math. IHÉS*.  

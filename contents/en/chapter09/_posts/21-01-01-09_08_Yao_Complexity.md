@@ -153,7 +153,7 @@ Pseudorandomness also links to derandomization themes you will meet again with [
 
 ## 6. Quantum computing: early contributions as awareness
 
-Yao’s name appears in the history of **quantum circuit models** and early complexity framing of quantum computation—work that helped standardize how theorists talk about quantum algorithms as circuits with unitary gates, measurement, and complexity classes. For this course, treat that as **foundations awareness**:
+Yao’s name appears in the history of **quantum circuit models** and early complexity framing of quantum computation—work that helped standardize how theorists talk about quantum algorithms as circuits with unitary gates, measurement, and complexity classes. For this collection, treat that as **foundations awareness**:
 
 - quantum computation is a precise mathematical model, not magic;  
 - complexity classes such as **BQP** live next to classical **BPP** and **P** ([complexity map]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/));  
@@ -216,7 +216,7 @@ Complete list: `research/video-research/yao-complexity/references.md`.
 1. ACM Turing Award page for Andrew C. Yao — [amturing.acm.org](https://amturing.acm.org/).  
 2. Kushilevitz–Nisan, *Communication Complexity*; Rao–Yehudayoff modern notes/books on communication complexity.  
 3. Yao, classic papers on communication complexity and on minimax / randomized complexity (see Turing bibliography).  
-4. Course: [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/); [complexity theory]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/); [cryptography]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/); [quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/).
+4. Related lesson: [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/); [complexity theory]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/); [cryptography]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/); [quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/).
 
 ---
 

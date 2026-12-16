@@ -8,7 +8,7 @@ categories:
 - chapter07
 ---
 
-> **Bài liên quan trong khóa học**  
+> **Bài liên quan trong tuyển tập**  
 > [Giả thuyết Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/) · [Số nguyên tố sinh đôi]({{ site.baseurl }}/contents/vi/chapter01/01_06_Twin_Prime_Conjecture/) · [Green–Tao]({{ site.baseurl }}/contents/vi/chapter02/02_04_Green_Tao/) · [Maynard]({{ site.baseurl }}/contents/vi/chapter02/02_09_Maynard_Primes/)
 
 Nếu bạn bước dọc theo trục số nguyên dương và gõ một tiếng chuông mỗi khi gặp một số nguyên tố — $$2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37\dots$$ — âm thanh bạn nghe thấy sẽ vô cùng khó đoán. Có lúc hai tiếng chuông vang lên sát nhau chỉ cách 2 đơn vị (như $$101$$ và $$103$$), có lúc bạn phải bước qua hàng chục, thậm chí hàng triệu hợp số im ắng mới nghe thấy tiếng tiếp theo. Nhìn gần, các số nguyên tố hành xử bất kham chẳng khác nào trò tung đồng xu.

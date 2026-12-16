@@ -405,9 +405,9 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 13. MIT OCW 18.02: https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/
 14. MIT OCW 18.03: https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/
 
-### Trong khóa
+### Trong tuyển tập
 
-15. Khóa học: [Tổng quan]({{ site.baseurl }}/contents/vi/chapter03/03_00_Tong_quan/), [PTVP]({{ site.baseurl }}/contents/vi/chapter03/03_09_Differential_Equations_Applications/), [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/), [Fourier]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/). Gói: `research/video-research/calculus-physics-engineering/`.
+15. Bài liên quan: [Tổng quan]({{ site.baseurl }}/contents/vi/chapter03/03_00_Tong_quan/), [PTVP]({{ site.baseurl }}/contents/vi/chapter03/03_09_Differential_Equations_Applications/), [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/), [Fourier]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/). Gói: `research/video-research/calculus-physics-engineering/`.
 
 ## Hướng đi tiếp
 

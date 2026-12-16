@@ -214,7 +214,7 @@ Trang giải Turing của Knuth có trong danh sách dưới đây.
 
 ## Hướng đi tiếp
 
-- Lấy một thuật toán trong khóa (Euclid gcd, lũy thừa modulo, BFS) và viết phân tích $$O$$ một trang.  
+- Lấy một thuật toán trong tuyển tập (Euclid gcd, lũy thừa modulo, BFS) và viết phân tích $$O$$ một trang.  
 - Tiếp: [Mật mã khóa công khai]({{ site.baseurl }}/contents/vi/chapter09/09_06_Public_Key_Crypto/)—nơi chi phí poly-time của lũy thừa modulo là tính năng, không chỉ tối ưu.  
 - Đọc một mục TAOCP (dù vài trang) để cảm chuẩn mực trích dẫn lịch sử + chứng minh + phân tích.
 
@@ -222,9 +222,9 @@ Trang giải Turing của Knuth có trong danh sách dưới đây.
 
 ## Nghệ thuật như kỷ luật
 
-Chữ *Art* trong TAOCP dễ bị hiểu là “khéo tay.” Knuth dùng gần nghĩa trung cổ: **kỹ nghệ có nguyên tắc**, nơi cái đẹp nằm ở chứng minh gọn, phân tích chính xác, và tôn trọng người đọc. Với khóa *Math Enthusiast*, đó là liên kết: thuật toán không ngoài toán; chúng là toán của quy trình hữu hạn dưới ràng buộc tài nguyên.
+Chữ *Art* trong TAOCP dễ bị hiểu là “khéo tay.” Knuth dùng gần nghĩa trung cổ: **kỹ nghệ có nguyên tắc**, nơi cái đẹp nằm ở chứng minh gọn, phân tích chính xác, và tôn trọng người đọc. Với tuyển tập *Math Enthusiast*, đó là liên kết: thuật toán không ngoài toán; chúng là toán của quy trình hữu hạn dưới ràng buộc tài nguyên.
 
-Khi bạn tối ưu code, hãy hỏi ba câu theo tinh thần của Knuth: *Đúng chưa? Chi phí theo $$n$$ ra sao? Có cấu trúc dữ liệu nào đổi bậc không?* Khi bạn gặp bài NP-đầy đủ, hãy thêm câu Cook–Karp: *Có thuật toán poly-time worst-case nào không, hay ta cần xấp xỉ/heuristic/cấu trúc instance?* Bốn câu đủ để điều hướng phần lớn thảo luận thuật toán trong khóa.
+Khi bạn tối ưu code, hãy hỏi ba câu theo tinh thần của Knuth: *Đúng chưa? Chi phí theo $$n$$ ra sao? Có cấu trúc dữ liệu nào đổi bậc không?* Khi bạn gặp bài NP-đầy đủ, hãy thêm câu Cook–Karp: *Có thuật toán poly-time worst-case nào không, hay ta cần xấp xỉ/heuristic/cấu trúc instance?* Bốn câu đủ để điều hướng phần lớn thảo luận thuật toán trong tuyển tập.
 
 ## Video tham khảo
 

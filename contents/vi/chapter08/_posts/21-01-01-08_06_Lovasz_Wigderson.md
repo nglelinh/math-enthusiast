@@ -169,7 +169,7 @@ Cụm từ *"central fields of modern mathematics"* trong lời trao giải khô
 
 TCS coi độ khó tính toán là một cấu trúc lý thuyết: hàm một chiều (nếu tồn tại) làm nền cho mật mã; độ khó trung bình khác với tính NP-đầy đủ trong trường hợp xấu nhất; các giả thiết độ phức tạp mịn tinh chỉnh P vs NP thành những rào cản tốc độ chính xác. Hình học tổ hợp của Lovász và cách nhìn độ phức tạp của Wigderson cùng cho thấy toán rời rạc sinh ra **những định nghĩa sâu không thua kém các lý thuyết liên tục**.
 
-**Gợi ý cho seminar.** Liệt kê ba định lý của TCS vẫn thú vị ngay cả khi P = NP (ví dụ các chặn dưới của độ phức tạp giao tiếp, các giới hạn của lý thuyết mã). Giải thích mỗi định lý bằng hai câu: vì sao.
+**Gợi ý.** Liệt kê ba định lý của TCS vẫn thú vị ngay cả khi P = NP (ví dụ các chặn dưới của độ phức tạp giao tiếp, các giới hạn của lý thuyết mã). Giải thích mỗi định lý bằng hai câu: vì sao.
 
 ---
 
@@ -220,7 +220,7 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 1. [Abel 2021](https://abelprize.no/abel-prize-laureates/2021).  
 2. Wigderson, *Mathematics and Computation* (Princeton).  
 3. Alon–Spencer, *The Probabilistic Method*; Arora–Barak, *Computational Complexity*.  
-4. Trong khóa: [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/); [đồ thị]({{ site.baseurl }}/contents/vi/chapter03/03_06_Graph_Theory_Networks/).
+4. Trong tuyển tập: [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/); [đồ thị]({{ site.baseurl }}/contents/vi/chapter03/03_06_Graph_Theory_Networks/).
 
 ---
 

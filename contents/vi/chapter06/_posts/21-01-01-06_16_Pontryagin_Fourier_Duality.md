@@ -167,7 +167,7 @@ Các đặc trưng là các căn bậc $$n$$ của đơn vị $$\chi_k(m) = e^{2
 
 ---
 
-## Bản đồ khóa học
+## Liên hệ trong tuyển tập
 
 | Bài | Liên hệ |
 |-----|----------|

@@ -193,7 +193,7 @@ Details: [Future cryptography]({{ site.baseurl }}/contents/en/chapter06/06_06_Fu
 
 ## 7. Ethics and scope
 
-Public-key mathematics protects hospitals, journalists, and ordinary users; the same mathematics can be discussed by attackers. This course teaches **definitions and mechanisms for literacy**, not operational guidance for unauthorized access, fraud, or interception. Academic crypto also studies adversarial models precisely so defenders can design better systems—see the next lecture on **semantic security** and zero-knowledge.
+Public-key mathematics protects hospitals, journalists, and ordinary users; the same mathematics can be discussed by attackers. This collection teaches **definitions and mechanisms for literacy**, not operational guidance for unauthorized access, fraud, or interception. Academic crypto also studies adversarial models precisely so defenders can design better systems—see the next lecture on **semantic security** and zero-knowledge.
 
 ---
 
@@ -256,7 +256,7 @@ Complete list: `research/video-research/public-key-crypto/references.md`.
 3. W. Diffie & M. Hellman, “New directions in cryptography,” *IEEE Trans. Inf. Theory*, 1976.  
 4. R. Rivest, A. Shamir, L. Adleman, “A method for obtaining digital signatures and public-key cryptosystems,” *Comm. ACM*, 1978.  
 5. J. Katz & Y. Lindell, *Introduction to Modern Cryptography*; D. Boneh & V. Shoup, *A Graduate Course in Applied Cryptography* (online).  
-6. Course: [Number theory → cryptography]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/); [Future cryptography]({{ site.baseurl }}/contents/en/chapter06/06_06_Future_Cryptography/).
+6. Related lesson: [Number theory → cryptography]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/); [Future cryptography]({{ site.baseurl }}/contents/en/chapter06/06_06_Future_Cryptography/).
 
 ---
 

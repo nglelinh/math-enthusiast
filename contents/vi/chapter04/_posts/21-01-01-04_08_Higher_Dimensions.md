@@ -259,7 +259,7 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 14. Wikipedia — Concentration of measure: https://en.wikipedia.org/wiki/Concentration_of_measure
 15. Wikipedia — Four-dimensional space: https://en.wikipedia.org/wiki/Four-dimensional_space
 
-### Trong khóa
+### Trong tuyển tập
 
 16. Liên kết: [Viazovska]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/), [Hình học lạ]({{ site.baseurl }}/contents/vi/chapter04/04_06_Strange_Geometry/), [Khám phá chiều bốn]({{ site.baseurl }}/contents/vi/chapter07/07_06_Explore_Fourth_Dimension/), [Đại số tuyến tính / AI]({{ site.baseurl }}/contents/vi/chapter03/03_03_Linear_Algebra_AI/). Gói: `research/video-research/higher-dimensions/`.
 

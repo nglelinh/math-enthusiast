@@ -101,13 +101,13 @@ A graph is **planar** if it can be drawn in the plane with no edge crossings (eq
 
 **Hopcroft–Tarjan linear-time planarity testing** is a classical milestone: decide planarity in $$O(n)$$ time (with $$m=O(n)$$ for simple planar graphs by Euler’s formula bounds). The algorithms are intricate—left-right embeddings, conflict graphs, stack-based implementations—but the *existence* of linear-time planarity is a theorem every algorithms student should know, the way every geometer knows that planarity is not “draw it and hope.”
 
-**Course bridges**
+**Links within the collection**
 
 - [Four color theorem]({{ site.baseurl }}/contents/en/chapter01/01_09_Four_Color_Theorem/): planar graphs are 4-colorable; algorithmic coloring and discharging live nearby.  
 - Map coloring and dual graphs: planarity is the combinatorial substrate of cartographic metaphors.  
 - Modern graph drawing and VLSI/layout problems inherit planarity and near-planarity algorithms.
 
-Seminar caution: four color is about **chromatic number of planar graphs**, not about the runtime of planarity testing. Related chapters, different theorems.
+Caution: four color is about **chromatic number of planar graphs**, not about the runtime of planarity testing. Related chapters, different theorems.
 
 ---
 
@@ -162,7 +162,7 @@ Applications that historically drove interest include compilers (control-flow gr
 
 When students meet [Euler’s Königsberg]({{ site.baseurl }}/contents/en/chapter05/05_05_Euler_Konigsberg/) or [four color]({{ site.baseurl }}/contents/en/chapter01/01_09_Four_Color_Theorem/), they see graphs as pure combinatorial objects. Hopcroft–Tarjan add a second axis: **how fast can you certify structure?** An Euler tour exists under degree conditions—and you can construct one efficiently. A graph is planar under Kuratowski–Wagner obstructions—and you can test planarity in linear time. Four-colorability of planar graphs is a theorem whose classical computer-assisted proof is a different story from “run a linear-time 4-coloring algorithm for all planar graphs” as a classroom black box; algorithmic coloring of planar graphs is possible, but the *historical* four-color proof culture is about discharging and case analysis more than Tarjan-style DFS timestamps.
 
-The seminar payoff is intellectual honesty about three layers: existence theorems, constructive algorithms, and computational hardness. Hopcroft–Tarjan trained a generation to demand the middle layer with proofs of resource bounds—not only existence, not only “NP-complete, give up.”
+The payoff is intellectual honesty about three layers: existence theorems, constructive algorithms, and computational hardness. Hopcroft–Tarjan trained a generation to demand the middle layer with proofs of resource bounds—not only existence, not only “NP-complete, give up.”
 
 ---
 
@@ -219,7 +219,7 @@ Complete list: `research/video-research/hopcroft-tarjan/references.md`.
 1. ACM Turing Award 1986 — Hopcroft & Tarjan — [amturing.acm.org](https://amturing.acm.org/).  
 2. Classic algorithms texts (CLRS; Aho–Hopcroft–Ullman) for DFS, SCCs, union-find, planarity pointers.  
 3. Hopcroft–Tarjan planarity and Tarjan SCC / data-structure papers (see Turing bibliographies).  
-4. Course: [graphs & networks]({{ site.baseurl }}/contents/en/chapter03/03_06_Graph_Theory_Networks/); [four color]({{ site.baseurl }}/contents/en/chapter01/01_09_Four_Color_Theorem/); [complexity]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/).
+4. Related lesson: [graphs & networks]({{ site.baseurl }}/contents/en/chapter03/03_06_Graph_Theory_Networks/); [four color]({{ site.baseurl }}/contents/en/chapter01/01_09_Four_Color_Theorem/); [complexity]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/).
 
 ---
 

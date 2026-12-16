@@ -39,7 +39,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** High-school calculus intuition (slope, area). Comfort with the idea of a function of several variables helps for PDEs; no prior PDE course is required.
 
-**Seminar links.** Pairs with [Differential Equations]({{ site.baseurl }}/contents/en/chapter03/03_09_Differential_Equations_Applications/), [Navier–Stokes (Ch.1)]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/), and Fourier methods later in this chapter.
+**Related lessons.** Pairs with [Differential Equations]({{ site.baseurl }}/contents/en/chapter03/03_09_Differential_Equations_Applications/), [Navier–Stokes (Ch.1)]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/), and Fourier methods later in this chapter.
 
 ---
 
@@ -57,7 +57,7 @@ $$
 \int_a^b f(x)\,dx = F(b)-F(a).
 $$
 
-The slogan for this course: **calculus is the algebra of continuous change**. Once you accept continuous state variables, nearly every classical continuum theory becomes a story about derivatives, integrals, and the equations that bind them.
+The slogan for this collection: **calculus is the algebra of continuous change**. Once you accept continuous state variables, nearly every classical continuum theory becomes a story about derivatives, integrals, and the equations that bind them.
 
 ---
 
@@ -409,9 +409,9 @@ Full URL bibliography from video research (including secondary finds): `research
 13. MIT OCW 18.02: https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/
 14. MIT OCW 18.03: https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/
 
-### Course
+### In this collection
 
-15. Course: [Overview]({{ site.baseurl }}/contents/en/chapter03/03_00_Overview/), [DEs and applications]({{ site.baseurl }}/contents/en/chapter03/03_09_Differential_Equations_Applications/), [Navier–Stokes]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/), [Fourier]({{ site.baseurl }}/contents/en/chapter03/03_08_Fourier_Signal_Processing/). Pack: `research/video-research/calculus-physics-engineering/`.
+15. Related lesson: [Overview]({{ site.baseurl }}/contents/en/chapter03/03_00_Overview/), [DEs and applications]({{ site.baseurl }}/contents/en/chapter03/03_09_Differential_Equations_Applications/), [Navier–Stokes]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/), [Fourier]({{ site.baseurl }}/contents/en/chapter03/03_08_Fourier_Signal_Processing/). Pack: `research/video-research/calculus-physics-engineering/`.
 
 ## Further directions
 

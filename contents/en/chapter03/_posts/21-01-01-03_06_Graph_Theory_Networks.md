@@ -43,7 +43,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Basic discrete math comfort. Helpful: matrix–vector multiplication from [Linear Algebra → AI]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/).
 
-**Seminar links.** [Network Science (Ch.6)]({{ site.baseurl }}/contents/en/chapter06/06_05_Network_Science/), [Four Color Theorem]({{ site.baseurl }}/contents/en/chapter01/01_09_Four_Color_Theorem/) (planar graphs culture).
+**Related lessons.** [Network Science (Ch.6)]({{ site.baseurl }}/contents/en/chapter06/06_05_Network_Science/), [Four Color Theorem]({{ site.baseurl }}/contents/en/chapter01/01_09_Four_Color_Theorem/) (planar graphs culture).
 
 ---
 
@@ -292,9 +292,9 @@ Full URL bibliography from video research (including secondary finds): `research
 14. Wikipedia — Expander graph: https://en.wikipedia.org/wiki/Expander_graph
 15. Spielman — Spectral Graph Theory notes: https://cs-www.cs.yale.edu/homes/spielman/sagt/
 
-### Course
+### In this collection
 
-16. Course: [Network Science]({{ site.baseurl }}/contents/en/chapter06/06_05_Network_Science/), [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/), [Linear Algebra → AI]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/). Pack: `research/video-research/graph-theory-networks/`.
+16. Related lesson: [Network Science]({{ site.baseurl }}/contents/en/chapter06/06_05_Network_Science/), [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/), [Linear Algebra → AI]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/). Pack: `research/video-research/graph-theory-networks/`.
 
 ## Further directions
 

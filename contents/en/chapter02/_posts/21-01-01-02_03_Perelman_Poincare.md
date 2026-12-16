@@ -257,7 +257,7 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### Research pack
 
-18. Course pack: `research/video-research/Perelman_Poincare/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
+18. Related lesson: pack: `research/video-research/Perelman_Poincare/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
 
 1. **G. Perelman** (2002). *The entropy formula for the Ricci flow and its geometric applications*. [arXiv:math/0211159](https://arxiv.org/abs/math/0211159).  
 2. **G. Perelman** (2003). *Ricci flow with surgery on three-manifolds*. [arXiv:math/0303109](https://arxiv.org/abs/math/0303109).  
@@ -276,7 +276,7 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ## Further directions
 
-- Revisit **Great Problems** if your course track discusses Millennium Problems more broadly.  
+- Revisit **Great Problems** for a broader look at the Millennium Problems.  
 - Compare this analytic–geometric resolution with **computer-assisted** classification stories (e.g. four color) and with **exact formulas** stories (e.g. Viazovska packing).  
 - Next technical step for the ambitious reader: Hamilton’s maximum principle for tensors, then Perelman’s entropy formula.  
 - Note one precise question you still have—good questions are part of mathematical practice.

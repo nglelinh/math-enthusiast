@@ -44,7 +44,7 @@ Phân tích khấu hao dùng **hàm thế năng (potential function)** — giố
 
 Giữa thập niên 1970–80, CS lý thuyết tách rõ hai cực: **NP-đầy đủ** (bạn không kỳ vọng poly-time tổng quát) và **thuật toán đa thức tinh xảo** (bạn *có* poly-time—và có thể gần tuyến tính). Hopcroft–Tarjan đứng cực thứ hai với chuẩn chứng minh runtime và correctness sắt đá. Citation không nói “một app”; nói **design and analysis**—phương pháp.
 
-Khóa học này cần cả hai cực. [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/) giải thích tường; Hopcroft–Tarjan giải thích **cửa sổ ánh sáng** nơi đồ thị chịu thuật toán đẹp. Thực hành phần mềm (compiler, mạng, GIS, verification) sống nhờ cửa sổ đó nhiều hơn nhờ slogan NP.
+Tuyển tập này cần cả hai cực. [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/) giải thích tường; Hopcroft–Tarjan giải thích **cửa sổ ánh sáng** nơi đồ thị chịu thuật toán đẹp. Thực hành phần mềm (compiler, mạng, GIS, verification) sống nhờ cửa sổ đó nhiều hơn nhờ slogan NP.
 
 ---
 
@@ -236,7 +236,7 @@ Các video gợi ý nằm ở phần *Video tham khảo* cuối bài. Hãy dùng
 2. Cormen, Leiserson, Rivest, Stein — *Introduction to Algorithms* (DFS, SCC, union–find, amortized).  
 3. Hopcroft & Tarjan — planarity testing papers; Tarjan SCC.  
 4. Ahuja, Magnanti, Orlin — *Network Flows* (bối cảnh matching/flow).  
-5. Khóa: [đồ thị]({{ site.baseurl }}/contents/vi/chapter03/03_06_Graph_Theory_Networks/); [Euler]({{ site.baseurl }}/contents/vi/chapter05/05_05_Euler_Konigsberg/); [độ phức tạp]({{ site.baseurl }}/contents/vi/chapter06/06_07_Complexity_Theory/); [Modern Themes]({{ site.baseurl }}/contents/vi/chapter09/09_14_Modern_Themes/).
+5. Bài liên quan: [đồ thị]({{ site.baseurl }}/contents/vi/chapter03/03_06_Graph_Theory_Networks/); [Euler]({{ site.baseurl }}/contents/vi/chapter05/05_05_Euler_Konigsberg/); [độ phức tạp]({{ site.baseurl }}/contents/vi/chapter06/06_07_Complexity_Theory/); [Modern Themes]({{ site.baseurl }}/contents/vi/chapter09/09_14_Modern_Themes/).
 
 ---
 

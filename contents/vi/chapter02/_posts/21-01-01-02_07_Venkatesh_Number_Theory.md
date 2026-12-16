@@ -203,7 +203,7 @@ Danh sách URL đầy đủ (mọi đường dẫn tìm được khi nghiên c�
 
 ### Bộ tư liệu nghiên cứu
 
-11. Bộ tư liệu của khóa học: `research/video-research/Venkatesh_Number_Theory/`.
+11. Bộ tư liệu của tuyển tập: `research/video-research/Venkatesh_Number_Theory/`.
 
 1. IMU, Huy chương Fields 2018 — Akshay Venkatesh.  
 2. Một số bài chọn lọc về ước lượng dưới lồi / phân bố đều (Venkatesh và các cộng sự).  

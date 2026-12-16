@@ -169,4 +169,4 @@ Trong hình học không giao hoán, $$D$$ được nâng lên thành thước �
 
 1. Lawson & Michelsohn, *Spin Geometry* (Hình học spin).  
 2. Peskin & Schroeder, chương về phương trình Dirac.  
-3. Các liên kết trong khóa học ở trên.  
+3. Các liên kết trong tuyển tập ở trên.  

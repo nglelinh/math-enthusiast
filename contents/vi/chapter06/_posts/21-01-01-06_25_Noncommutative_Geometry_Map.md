@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Hình học không giao hoán trong một giờ seminar"
+title: "Hình học không giao hoán trong một giờ"
 chapter: '06'
 order: 25
 lang: vi
@@ -10,7 +10,7 @@ categories:
 
 Từ thời Descartes, ta quen nghĩ về hình học theo một chiều duy nhất: trước hết có một không gian gồm **các điểm** (như mặt phẳng, mặt cầu, hay không–thời gian), rồi sau đó ta mới viết các **hàm tọa độ** $$x, y, z$$ lên không gian đó. Nhưng vào thập niên 1940, Israel Gelfand chứng minh một điều bất ngờ: chỉ cần cho tôi *đại số các hàm liên tục* trên một không gian, tôi có thể dựng lại toàn bộ các điểm và dáng tô pô của không gian ấy mà không hề thất thoát chút thông tin nào! Thế thì điều gì xảy ra nếu ta bước sang thế giới lượng tử, nơi các tọa độ không còn giao hoán ($$xy \neq yx$$) nên không còn "điểm" theo nghĩa cổ điển nữa? **Hình học không giao hoán (Noncommutative Geometry — NCG)**, được nhà toán học Pháp Alain Connes xây dựng thành một tòa lâu đài đồ sộ, trả lời câu hỏi đó bằng một bước nhảy táo bạo: **hãy coi bản thân đại số không giao hoán là "không gian"**, và thay thước đo khoảng cách cổ điển bằng **dữ liệu phổ** của một toán tử kiểu Dirac!
 
-Bài này giống như một buổi seminar định hướng trong một giờ, giúp bạn định vị NCG trên bản đồ nhánh Liên kết Vật lý–Toán mà không cần học hết cả một học kỳ: bạn sẽ nắm được cơ chế chính và phân biệt rạch ròi giữa định lý đã chứng minh với các chương trình vật lý còn đang mở. Liên kết: [đại số toán tử]({{ site.baseurl }}/contents/vi/chapter06/06_24_Operator_Algebras_QM/), [spinor và toán tử Dirac]({{ site.baseurl }}/contents/vi/chapter06/06_26_Spinors_Clifford_Dirac/), [định lý chỉ số Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/), [nhóm tái chuẩn hóa]({{ site.baseurl }}/contents/vi/chapter06/06_22_Renormalization_Group/).
+Bài này giống như một buổi đọc định hướng trong một giờ, giúp bạn định vị NCG trên bản đồ nhánh Liên kết Vật lý–Toán mà không cần học hết cả một học kỳ: bạn sẽ nắm được cơ chế chính và phân biệt rạch ròi giữa định lý đã chứng minh với các chương trình vật lý còn đang mở. Liên kết: [đại số toán tử]({{ site.baseurl }}/contents/vi/chapter06/06_24_Operator_Algebras_QM/), [spinor và toán tử Dirac]({{ site.baseurl }}/contents/vi/chapter06/06_26_Spinors_Clifford_Dirac/), [định lý chỉ số Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/), [nhóm tái chuẩn hóa]({{ site.baseurl }}/contents/vi/chapter06/06_22_Renormalization_Group/).
 
 ---
 
@@ -123,7 +123,7 @@ Video dài khoảng 3 phút 13 giây, bản đầu chưa có lời (thuyết min
 
 ---
 
-## 4. Đọc tiếp trong khóa học
+## 4. Đọc tiếp trong tuyển tập
 
 - Nền tảng đại số: [Đại số toán tử]({{ site.baseurl }}/contents/vi/chapter06/06_24_Operator_Algebras_QM/)  
 - Nguồn gốc toán tử Dirac: [Spinor]({{ site.baseurl }}/contents/vi/chapter06/06_26_Spinors_Clifford_Dirac/), [Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/)  
@@ -146,4 +146,4 @@ Video dài khoảng 3 phút 13 giây, bản đầu chưa có lời (thuyết min
 
 1. Connes, *Noncommutative Geometry* (Hình học không giao hoán).  
 2. van Suijlekom, *Noncommutative Geometry and Particle Physics* (Hình học không giao hoán và vật lý hạt).  
-3. Các liên kết trong khóa học ở trên.  
+3. Các liên kết trong tuyển tập ở trên.  

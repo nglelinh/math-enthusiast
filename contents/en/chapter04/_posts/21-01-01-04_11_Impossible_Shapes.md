@@ -199,7 +199,7 @@ Full URL bibliography from video research (including secondary finds): `research
 5. Projective geometry intro lectures — https://en.wikipedia.org/wiki/Projective_geometry
 6. Graphics / impossible 3D models from 2D projections — https://en.wikipedia.org/wiki/Impossible_object
 7. Penrose stairs explainers — https://en.wikipedia.org/wiki/Penrose_stairs
-8. Course strange geometry sibling (internal) (LINK).
+8. Related lesson: strange geometry sibling (internal) (LINK).
 
 ### Videos (secondary finds)
 
@@ -214,9 +214,9 @@ Full URL bibliography from video research (including secondary finds): `research
 14. Wikipedia — Necker cube: https://en.wikipedia.org/wiki/Necker_cube
 15. Wikipedia — M. C. Escher: https://en.wikipedia.org/wiki/M._C._Escher
 
-### Course
+### In this collection
 
-16. Course links: [Strange geometry]({{ site.baseurl }}/contents/en/chapter04/04_06_Strange_Geometry/), [Paradoxes]({{ site.baseurl }}/contents/en/chapter04/04_07_Paradoxes/), [Symmetry]({{ site.baseurl }}/contents/en/chapter04/04_04_Symmetry/), [Tilings]({{ site.baseurl }}/contents/en/chapter04/04_10_Tilings/). Pack: `research/video-research/impossible-shapes/`.
+16. Related lessons: [Strange geometry]({{ site.baseurl }}/contents/en/chapter04/04_06_Strange_Geometry/), [Paradoxes]({{ site.baseurl }}/contents/en/chapter04/04_07_Paradoxes/), [Symmetry]({{ site.baseurl }}/contents/en/chapter04/04_04_Symmetry/), [Tilings]({{ site.baseurl }}/contents/en/chapter04/04_10_Tilings/). Pack: `research/video-research/impossible-shapes/`.
 
 ## Further directions
 

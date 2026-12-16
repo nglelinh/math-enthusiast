@@ -180,4 +180,4 @@ Vật lý hạt không phát minh ra lý thuyết Lie, nhưng suốt một thế
 
 1. Hall — *Lie Groups, Lie Algebras, and Representations*.  
 2. Georgi — *Lie Algebras in Particle Physics*.  
-3. Khóa học: [Đối xứng]({{ site.baseurl }}/contents/vi/chapter04/04_04_Symmetry/), [Gauge như hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/), [Yang–Mills mass gap]({{ site.baseurl }}/contents/vi/chapter01/01_10_Yang_Mills_Mass_Gap/).  
+3. Bài liên quan: [Đối xứng]({{ site.baseurl }}/contents/vi/chapter04/04_04_Symmetry/), [Gauge như hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/), [Yang–Mills mass gap]({{ site.baseurl }}/contents/vi/chapter01/01_10_Yang_Mills_Mass_Gap/).  

@@ -27,7 +27,7 @@ After this lecture you should be able to:
 - Describe the non-unique decimal problem and at least one way careful proofs avoid it.
 - Contrast the countability of $$\mathbb{Q}$$ with the uncountability of $$\mathbb{R}$$.
 - Recognize diagonalization as a pattern beyond reals (power sets, computability slogans).
-- Write a short proof-idea narrative suitable for seminar practice.
+- Write a short proof-idea narrative suitable for practice.
 
 **Prerequisites.** Infinite decimal expansions at a school level; the idea of a sequence; comfort with proof by contradiction. The Chapter 4 infinity essay and the Euclid–Cantor flagship are helpful but not mandatory.
 
@@ -258,7 +258,7 @@ Once the real-number case is clear, these later theorems feel less like magic an
 
 ## Knowledge extracted from video research
 
-Seminar-facing distillation (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/cantor-diagonal/analysis.md`.
+Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/cantor-diagonal/analysis.md`.
 
 ### Status
 
@@ -311,7 +311,7 @@ Captions are auto-downloaded (yt-dlp); treat as navigation aids, not as a substi
 
 1. Standard introductions to set theory or real analysis chapters on countability (many equivalent presentations of Cantor’s theorem).  
 2. Stillwell — *Roads to Infinity*.  
-3. Course: [Euclid–Cantor flagship]({{ site.baseurl }}/contents/en/chapter05/05_02_Euclid_Infinite_Primes/), [Infinity]({{ site.baseurl }}/contents/en/chapter04/04_02_Infinity/), [Gödel]({{ site.baseurl }}/contents/en/chapter05/05_04_Godel_Incompleteness/).
+3. Related lesson: [Euclid–Cantor flagship]({{ site.baseurl }}/contents/en/chapter05/05_02_Euclid_Infinite_Primes/), [Infinity]({{ site.baseurl }}/contents/en/chapter04/04_02_Infinity/), [Gödel]({{ site.baseurl }}/contents/en/chapter05/05_04_Godel_Incompleteness/).
 
 ---
 
@@ -332,7 +332,7 @@ Full URL bibliography from video research: `research/video-research/cantor-diago
 - Wikipedia — Uncountable set: https://en.wikipedia.org/wiki/Uncountable_set
 - MathStack discussion: what diagonalization proves: https://math.stackexchange.com/questions/2176304/georg-cantors-diagonal-argument-what-exactly-does-it-prove
 
-### Course
+### In this collection
 
 - Research pack: `research/video-research/cantor-diagonal/` (especially `references.md`, `learning_path.md`).
 

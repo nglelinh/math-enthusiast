@@ -39,7 +39,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Averages, basic counting. Helpful: integrals for continuous densities; the [linear algebra]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/) view of data matrices.
 
-**Seminar links.** LO-style data literacy; pairs with [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [Math of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/).
+**Related lessons.** LO-style data literacy; pairs with [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [Math of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/).
 
 ---
 
@@ -293,9 +293,9 @@ Full URL bibliography from video research (including secondary finds): `research
 13. Wikipedia — Concentration inequality: https://en.wikipedia.org/wiki/Concentration_inequality
 14. Blitzstein & Hwang — Introduction to Probability (Stat 110): https://stat110.net/
 
-### Course
+### In this collection
 
-15. Course: [Linear Algebra → AI]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/), [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [ML Theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/), [Math of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/). Pack: `research/video-research/probability-data-science/`.
+15. Related lesson: [Linear Algebra → AI]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/), [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [ML Theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/), [Math of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/). Pack: `research/video-research/probability-data-science/`.
 
 ## Further directions
 

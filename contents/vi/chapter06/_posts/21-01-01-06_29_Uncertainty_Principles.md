@@ -170,7 +170,7 @@ Không có **toán tử thời gian** tự liên hợp $$T$$ trên không gian H
 
 Có những phát biểu thay thế hữu ích, và chúng là các định lý khác. Chẳng hạn, **Mandelstam–Tamm** chặn tốc độ một trạng thái trở nên trực giao với chính nó: nếu $$\tau$$ là thời gian để tích vô hướng giữa trạng thái ban đầu và trạng thái hiện tại giảm về không, thì $$\tau\,\sigma_H\ge\hbar/2$$ (hằng số tốt nhất là $$\pi\hbar/2$$). Đó là một giới hạn tốc độ tiến hóa lượng tử, không phải khẳng định về việc đo đồng thời một "đại lượng thời gian".
 
-**Độ trải của trạng thái và nhiễu do phép đo.** Câu chuyện kính hiển vi tia γ của Heisenberg (1927) nói về việc phép đo làm xáo trộn hạt. Bất đẳng thức Kennard/Robertson nói về **độ trải nội tại của một trạng thái đã được chuẩn bị** đối với hai đại lượng quan sát không giao hoán; trong phát biểu không có máy đo nào cả. Các bất đẳng thức hiện đại về sai số và nhiễu của phép đo (Ozawa và các tác giả sau) là một chủ đề kỹ thuật riêng; khóa học này chỉ nêu tên, không chứng minh.
+**Độ trải của trạng thái và nhiễu do phép đo.** Câu chuyện kính hiển vi tia γ của Heisenberg (1927) nói về việc phép đo làm xáo trộn hạt. Bất đẳng thức Kennard/Robertson nói về **độ trải nội tại của một trạng thái đã được chuẩn bị** đối với hai đại lượng quan sát không giao hoán; trong phát biểu không có máy đo nào cả. Các bất đẳng thức hiện đại về sai số và nhiễu của phép đo (Ozawa và các tác giả sau) là một chủ đề kỹ thuật riêng; tuyển tập này chỉ nêu tên, không chứng minh.
 
 ---
 
@@ -242,5 +242,5 @@ Hãy chọn một trạng thái qubit cụ thể: $$\psi = \begin{pmatrix} \sqrt
 - Wolff — [The uncertainty principle: variations on a theme](https://arxiv.org/html/2006.11206v3).
 - Donoho–Stark — [Uncertainty principles and signal recovery](https://epubs.siam.org/doi/10.1137/0149053), *SIAM J. Appl. Math.* 1989.
 - Maassen–Uffink, *Phys. Rev. Lett.* **60** (1988).
-- Khóa học: [Fourier]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/), [Hilbert / QM]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/), [QI]({{ site.baseurl }}/contents/vi/chapter06/06_03_Quantum_Information/), [FUP]({{ site.baseurl }}/contents/vi/chapter06/06_30_Fractal_Uncertainty/), [studio]({{ site.baseurl }}/contents/vi/chapter07/07_13_Explore_Uncertainty_Spectrogram/).
+- Bài liên quan: [Fourier]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/), [Hilbert / QM]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/), [QI]({{ site.baseurl }}/contents/vi/chapter06/06_03_Quantum_Information/), [FUP]({{ site.baseurl }}/contents/vi/chapter06/06_30_Fractal_Uncertainty/), [studio]({{ site.baseurl }}/contents/vi/chapter07/07_13_Explore_Uncertainty_Spectrogram/).
 - Gói: `research/video-research/uncertainty-principles/`.

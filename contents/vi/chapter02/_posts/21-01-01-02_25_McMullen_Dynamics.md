@@ -170,7 +170,7 @@ Cùng nhận Huy chương Fields năm 1998 tại Berlin là **Richard Borcherds*
 - Huy chương Fields 1998: [https://www.mathunion.org/imu-awards/fields-medal/fields-medals-1998](https://www.mathunion.org/imu-awards/fields-medal/fields-medals-1998)
 - Wikipedia, Curtis T. McMullen: [https://en.wikipedia.org/wiki/Curtis_T._McMullen](https://en.wikipedia.org/wiki/Curtis_T._McMullen)
 - Trang Harvard của McMullen: [https://people.math.harvard.edu/~ctm/](https://people.math.harvard.edu/~ctm/)
-- Khóa học: [Mirzakhani / moduli]({{ site.baseurl }}/contents/vi/chapter02/02_05_Mirzakhani_Moduli/), [Perelman / Poincaré]({{ site.baseurl }}/contents/vi/chapter02/02_03_Perelman_Poincare/)
+- Bài liên quan: [Mirzakhani / moduli]({{ site.baseurl }}/contents/vi/chapter02/02_05_Mirzakhani_Moduli/), [Perelman / Poincaré]({{ site.baseurl }}/contents/vi/chapter02/02_03_Perelman_Poincare/)
 - Tìm arXiv, McMullen dynamics: [https://arxiv.org/search/?query=McMullen+Teichmuller+dynamics&searchtype=all](https://arxiv.org/search/?query=McMullen+Teichmuller+dynamics&searchtype=all)
 
 ---
@@ -184,7 +184,7 @@ Cùng nhận Huy chương Fields năm 1998 tại Berlin là **Richard Borcherds*
 5. **C. T. McMullen**, *Complex Dynamics and Renormalization*, Ann. of Math. Studies **135**, Princeton, 1994.
 6. **C. T. McMullen**, *Renormalization and 3-Manifolds Which Fiber over the Circle*, Ann. of Math. Studies **142**, Princeton, 1996.
 7. Nền: Douady–Hubbard về ánh xạ quadratic-like và tập Mandelbrot; Sullivan về phân thớ mặt Riemann và từ điển với nhóm Kleinian; Thurston về hình học hóa (các trường hợp Haken / phân thớ).
-8. Khóa học: [Mirzakhani]({{ site.baseurl }}/contents/vi/chapter02/02_05_Mirzakhani_Moduli/), [Perelman]({{ site.baseurl }}/contents/vi/chapter02/02_03_Perelman_Poincare/).
+8. Bài liên quan: [Mirzakhani]({{ site.baseurl }}/contents/vi/chapter02/02_05_Mirzakhani_Moduli/), [Perelman]({{ site.baseurl }}/contents/vi/chapter02/02_03_Perelman_Poincare/).
 
 ---
 

@@ -36,7 +36,7 @@ After this lecture you should be able to:
 
 - Place Witten’s Fields Medal (1990) in the culture of “physics-inspired mathematics.”
 - Name at least three themes where his influence appears in modern geometry/topology (e.g. knot invariants / Chern–Simons, mirror symmetry culture, geometric Langlands / S-duality).
-- Explain the course rule: **physics as muse and bridge, not automatic proof**.
+- Explain the collection rule: **physics as muse and bridge, not automatic proof**.
 - Connect Witten to [Atiyah–Singer]({{ site.baseurl }}/contents/en/chapter08/08_11_Atiyah_Singer_Index/), [mirror symmetry]({{ site.baseurl }}/contents/en/chapter06/06_13_Mirror_Symmetry/), and [geometric Langlands & S-duality]({{ site.baseurl }}/contents/en/chapter06/06_15_Geometric_Langlands_SDuality/).
 - Avoid hero worship without objects: always name a **mathematical structure**, not only a person.
 
@@ -44,7 +44,7 @@ After this lecture you should be able to:
 
 ---
 
-## 1. Why a physicist appears in a mathematics course
+## 1. Why a physicist appears in a mathematics collection
 
 Twentieth-century geometry already talked to physics (Einstein, gauge theory, index theory). From the 1980s onward, **quantum field theory and string theory** generated a flood of precise *conjectural dictionaries*: correlators as intersection numbers, dualities as equivalences of categories or of moduli problems, anomalies as topological indices.
 
@@ -69,13 +69,13 @@ Pick a tiny concrete example: $$A = \mathbb{C}e_1 \oplus \mathbb{C}e_2$$ with or
 
 Witten’s distinctive role was to turn many of those insights into **mathematical programs** with clean geometric targets. Collaborators and successors proved large pieces; the method outlived any single paper.
 
-**Seminar moral.** When a duality first appears in physics, ask: *what theorem-shaped statement would make this rigorous?* That question is the bridge.
+**Moral.** When a duality first appears in physics, ask: *what theorem-shaped statement would make this rigorous?* That question is the bridge.
 
 ---
 
 ## 2. Themes (objects, not aura)
 
-| Theme | Mathematical object (slogan) | Course landing |
+| Theme | Mathematical object (slogan) | Where it appears |
 |-------|------------------------------|----------------|
 | Topological QFT / Chern–Simons | Knot and 3-manifold invariants | Topology / physics interface |
 | Mirror symmetry culture | A/B models; enumerative geometry | [Mirror deep dive]({{ site.baseurl }}/contents/en/chapter06/06_13_Mirror_Symmetry/) |
@@ -110,7 +110,7 @@ In the geometric Langlands deep dive, **Kapustin–Witten** argue that electric�
 
 ## 4. Fields culture and Abel culture
 
-| Signal | Example in course |
+| Signal | Example in this collection |
 |--------|-------------------|
 | Fields (under 40, breakthrough objects) | Witten 1990; Ngô 2010; many Ch.2 medals |
 | Abel (lifetime / infrastructure) | Serre 2003; Atiyah–Singer 2004; Langlands 2018 |
@@ -134,7 +134,7 @@ Witten’s Fields citation culture is closer to “opened highways between physi
 
 1. IMU / Fields Medal 1990 materials on Witten.  
 2. Kapustin–Witten — https://arxiv.org/abs/hep-th/0604151  
-3. Course: duality track 12–15; Atiyah–Singer; Langlands Ch.2.  
+3. Related: duality track 12–15; Atiyah–Singer; Langlands Ch.2.  
 4. Popular orientation talks (Frenkel, Witten symposium videos) — culture only.  
 
 ## Video tham khảo

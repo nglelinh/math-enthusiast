@@ -166,7 +166,7 @@ There is no self-adjoint **time operator** $$T$$ on the usual Hilbert space that
 
 Useful replacements exist and are different theorems. **Mandelstam–Tamm**, for example, bounds how fast a state can become orthogonal to itself: if $$\tau$$ is the time to reach overlap zero, then $$\tau\,\sigma_H\ge\hbar/2$$ (with sharp constant $$\pi\hbar/2$$). That is a speed limit, not a simultaneous-measurement claim about a time observable.
 
-**Preparation versus disturbance.** Heisenberg’s 1927 γ-ray microscope story is about a measurement kicking a particle. The Kennard/Robertson inequality is about the **spread of a prepared state** in two noncommuting observables, with no apparatus in the sentence. Modern measurement-disturbance inequalities (Ozawa and later work) are a separate, more technical layer; this course maps them, it does not prove them.
+**Preparation versus disturbance.** Heisenberg’s 1927 γ-ray microscope story is about a measurement kicking a particle. The Kennard/Robertson inequality is about the **spread of a prepared state** in two noncommuting observables, with no apparatus in the sentence. Modern measurement-disturbance inequalities (Ozawa and later work) are a separate, more technical layer; this collection maps them, it does not prove them.
 
 ---
 
@@ -238,5 +238,5 @@ Pontryagin duality’s smoothness-versus-decay row in the [Fourier/Pontryagin br
 - Wolff — [The uncertainty principle: variations on a theme](https://arxiv.org/html/2006.11206v3).
 - Donoho–Stark — [Uncertainty principles and signal recovery](https://epubs.siam.org/doi/10.1137/0149053), *SIAM J. Appl. Math.* 1989.
 - Maassen–Uffink, *Phys. Rev. Lett.* **60** (1988).
-- Course: [Fourier]({{ site.baseurl }}/contents/en/chapter03/03_08_Fourier_Signal_Processing/), [Hilbert / QM]({{ site.baseurl }}/contents/en/chapter06/06_18_Hilbert_Spectral_QM/), [QI]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/), [Fractal UP]({{ site.baseurl }}/contents/en/chapter06/06_30_Fractal_Uncertainty/), [studio]({{ site.baseurl }}/contents/en/chapter07/07_13_Explore_Uncertainty_Spectrogram/).
+- Related: [Fourier]({{ site.baseurl }}/contents/en/chapter03/03_08_Fourier_Signal_Processing/), [Hilbert / QM]({{ site.baseurl }}/contents/en/chapter06/06_18_Hilbert_Spectral_QM/), [QI]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/), [Fractal UP]({{ site.baseurl }}/contents/en/chapter06/06_30_Fractal_Uncertainty/), [studio]({{ site.baseurl }}/contents/en/chapter07/07_13_Explore_Uncertainty_Spectrogram/).
 - Pack: `research/video-research/uncertainty-principles/`.

@@ -144,7 +144,7 @@ About 3 min 12 s, silent for now (on-screen text is in Vietnamese; Vietnamese na
 
 ## 5. Dirac’s delta, distributions, and honesty
 
-Position eigenstates $$\vert x\rangle$$ and the Dirac delta are idealizations outside $$L^2$$. Laurent Schwartz’s **theory of distributions** and the notion of **rigged Hilbert spaces** make many Dirac manipulations precise. Seminar moral:
+Position eigenstates $$\vert x\rangle$$ and the Dirac delta are idealizations outside $$L^2$$. Laurent Schwartz’s **theory of distributions** and the notion of **rigged Hilbert spaces** make many Dirac manipulations precise. Moral:
 
 > Formal physics notation is a guide; the Hilbert-space theorem is the contract.
 
@@ -181,4 +181,4 @@ von Neumann’s axiomatization turned heuristic matrix/wave mechanics into a fra
 
 1. Hall — *Quantum Theory for Mathematicians*.  
 2. Reed & Simon — *Methods of Modern Mathematical Physics*, Vol. I.  
-3. Course: [Quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/), [Uncertainty principles]({{ site.baseurl }}/contents/en/chapter06/06_29_Uncertainty_Principles/), [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [Gauge as geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/).  
+3. Related lesson: [Quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/), [Uncertainty principles]({{ site.baseurl }}/contents/en/chapter06/06_29_Uncertainty_Principles/), [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [Gauge as geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/).  

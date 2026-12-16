@@ -260,7 +260,7 @@ Danh sách đầy đủ: `research/video-research/valiant-learning/references.md
 2. Valiant — "A theory of the learnable" (*Communications of the ACM*; bài báo đặt nền cho PAC).  
 3. Kearns & Vazirani — *An Introduction to Computational Learning Theory*.  
 4. Arora & Barak — các chương về độ phức tạp bài toán đếm và permanent.  
-5. Trong khóa học: [Lý thuyết học máy]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/); [Toán học của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/); [Độ phức tạp tính toán]({{ site.baseurl }}/contents/vi/chapter06/06_07_Complexity_Theory/); [Pearl]({{ site.baseurl }}/contents/vi/chapter09/09_11_Pearl_Causality/).
+5. Trong tuyển tập: [Lý thuyết học máy]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/); [Toán học của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/); [Độ phức tạp tính toán]({{ site.baseurl }}/contents/vi/chapter06/06_07_Complexity_Theory/); [Pearl]({{ site.baseurl }}/contents/vi/chapter09/09_11_Pearl_Causality/).
 
 ---
 

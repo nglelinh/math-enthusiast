@@ -173,7 +173,7 @@ Chia một không gian vô hạn chiều cho một nhóm vô hạn chiều là m
 
 ---
 
-## 7. Vị trí trong khóa học
+## 7. Vị trí trong tuyển tập
 
 - [Mặt cực tiểu]({{ site.baseurl }}/contents/vi/chapter04/04_09_Minimal_Surfaces/): năng lượng, tính chính quy, các kết luận hình học rút ra từ PDE.  
 - [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/): nơi trường gauge quay lại với tư cách vật lý.  
@@ -241,14 +241,14 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 1. [Abel 2019](https://abelprize.no/abel-prize-laureates/2019).  
 2. Bài khảo sát về giải tích của Yang–Mills và tính compact của Uhlenbeck.  
 3. Nhập môn tôpô gauge (Donaldson–Kronheimer, …) để lấy ngữ cảnh, không phải là điều kiện tiên quyết đầy đủ.  
-4. Liên kết trong khóa: mặt cực tiểu; vật lý toán; Perelman.
+4. Liên kết trong tuyển tập: mặt cực tiểu; vật lý toán; Perelman.
 
 ---
 
 ## Hướng đi tiếp
 
 - So sánh ngôn ngữ về bubbling với kỳ dị của Navier–Stokes (phương trình khác, triết lý thang đo tương tự).  
-- Trong seminar: phê bình những bài phổ thông chỉ gán gauge cho vật lý hạt.  
+- Bài tập: phê bình những bài phổ thông chỉ gán gauge cho vật lý hạt.  
 - Ghi lại một thách thức giải tích còn mở trong PDE hình học mà bạn quan tâm (gauge ở chiều cao hơn, mô hình kỳ dị, …).  
 - So với [Fields]({{ site.baseurl }}/contents/vi/chapter02/02_00_Tong_quan/).  
 - Tiếp theo: [Furstenberg & Margulis]({{ site.baseurl }}/contents/vi/chapter08/08_05_Furstenberg_Margulis/).

@@ -238,7 +238,7 @@ Transcript caption và unit theo thời gian: `research/video-research/fermat-la
 3. Ribet — hạ level và giả thuyết ε của Serre.
 4. Hellegouarch, Frey — dựng đường cong từ nghiệm của FLT.
 5. Sách dễ tiếp cận: Singh — *Fermat's Enigma*; Edwards; các bài tổng quan nâng cao hơn về tính modular.
-6. Trong khóa học: bài lý thuyết số hiện đại ở chương 2.
+6. Trong tuyển tập: bài lý thuyết số hiện đại ở chương 2.
 
 ---
 
@@ -260,7 +260,7 @@ Danh mục URL đầy đủ: `research/video-research/fermat-last-theorem/refere
 - Numberphile podcast page: https://www.numberphile.com/videos/podcast-ken-ribet
 - Clay / public expositions of modularity idea: https://en.wikipedia.org/wiki/Modularity_theorem
 
-### Khóa học
+### Trong tuyển tập
 
 - Gói: `research/video-research/fermat-last-theorem/` (đặc biệt `references.md`, `learning_path.md`).
 

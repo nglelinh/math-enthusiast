@@ -32,7 +32,7 @@ After this lecture you should be able to:
 - Reconstruct Cantor’s diagonal idea and explain why it shows that no complete listing of reals exists.
 - Compare the two proofs as **escape constructions** against a “too small” inventory—finite primes versus countable reals.
 - Distinguish the *idea of a proof* from *full technical hygiene* (unique decimals, base representation, existence of prime factors).
-- Produce a short **proof-idea narrative** suitable for practice toward seminar assignment A4.
+- Produce a short **proof-idea narrative** for practice.
 
 **Prerequisites.** Comfort with proof by contradiction; familiarity with prime numbers and with writing numbers as infinite decimals (or binary expansions) at a naive level. No measure theory or formal set theory is required.
 
@@ -250,13 +250,13 @@ Gödel’s incompleteness encodings, Turing’s undecidability of the halting pr
 
 **Different morals.** Euclid enlarges an infinite *collection of atoms* (primes)—showing a discrete set is infinite. Cantor enlarges *order of infinity* itself—showing that even an infinite listing of reals is too small. Euclid defeats finiteness; Cantor defeats countability.
 
-**Why teach them together.** Both train the same seminar skill: state the enemy assumption clearly, exhibit the construction, justify why the witness escapes, and name what you did *not* claim. That skeleton is exactly what assignment A4 asks you to narrate.
+**Why teach them together.** Both train the same skill: state the enemy assumption clearly, exhibit the construction, justify why the witness escapes, and name what you did *not* claim. That skeleton is exactly what assignment A4 asks you to narrate.
 
 ---
 
 ## Writing a proof-idea narrative (A4 practice)
 
-A good seminar narrative (≈1200–1500 words for the formal assignment; for now, 300–500 words practice) includes:
+A good proof-idea narrative (about 300–500 words) includes:
 
 1. **Theorem statement** in plain language and then in symbols if helpful.  
 2. **Assumption for contradiction** (or constructive outline).  
@@ -282,7 +282,7 @@ Grade the *clarity of the skeleton*, not ornamental history. A beautiful paragra
 
 ## Knowledge extracted from video research
 
-Seminar-facing distillation (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/euclid-infinite-primes/analysis.md`.
+Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/euclid-infinite-primes/analysis.md`.
 
 ### Status
 
@@ -337,7 +337,7 @@ Captions are auto-downloaded (yt-dlp); treat as navigation aids, not as a substi
 1. Euclid, *Elements*, Book IX, Proposition 20 (classical infinitude of primes).  
 2. Stillwell — *Roads to Infinity*; any introductory proofs textbook chapter on contradiction and infinite sets.  
 3. Cantor’s diagonal argument as presented in standard set-theory or analysis introductions (many equivalent writeups).  
-4. Course links: [Infinity]({{ site.baseurl }}/contents/en/chapter04/04_02_Infinity/), [Cantor page]({{ site.baseurl }}/contents/en/chapter05/05_03_Cantor_Diagonal/), [Gödel]({{ site.baseurl }}/contents/en/chapter05/05_04_Godel_Incompleteness/).
+4. Related lessons: [Infinity]({{ site.baseurl }}/contents/en/chapter04/04_02_Infinity/), [Cantor page]({{ site.baseurl }}/contents/en/chapter05/05_03_Cantor_Diagonal/), [Gödel]({{ site.baseurl }}/contents/en/chapter05/05_04_Godel_Incompleteness/).
 
 ---
 
@@ -360,7 +360,7 @@ Full URL bibliography from video research: `research/video-research/euclid-infin
 - MacTutor / history of primes (background): https://mathshistory.st-andrews.ac.uk/HistTopics/Prime_numbers/
 - Stanford Encyclopedia-style / intro number theory notes (search Euclid primes): https://en.wikipedia.org/wiki/Prime_number
 
-### Course
+### In this collection
 
 - Research pack: `research/video-research/euclid-infinite-primes/` (especially `references.md`, `learning_path.md`).
 

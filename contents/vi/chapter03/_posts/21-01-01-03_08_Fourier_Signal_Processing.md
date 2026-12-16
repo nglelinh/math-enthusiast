@@ -317,7 +317,7 @@ Danh sách URL đầy đủ (mọi đường dẫn tìm được khi nghiên c�
 14. Wikipedia — Discrete cosine transform: https://en.wikipedia.org/wiki/Discrete_cosine_transform
 15. 3Blue1Brown Fourier hub: https://www.3blue1brown.com/topics/fourier-transform
 
-### Trong khóa học
+### Trong tuyển tập
 
 16. Bài liên quan: [Giải tích]({{ site.baseurl }}/contents/vi/chapter03/03_02_Calculus_Physics_Engineering/), [Phương trình vi phân]({{ site.baseurl }}/contents/vi/chapter03/03_09_Differential_Equations_Applications/), [Wang]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/). Bộ tư liệu: `research/video-research/fourier-signal-processing/`.
 

@@ -92,7 +92,7 @@ Yet the Chapter 7 iteration studio already forbids writing “checked up to $$2^
 
 ## Interpretation and insight
 
-Computers are outstanding at filling tables and tirelessly checking billions of cases. They are poor at noticing that the table is not the theorem. The studio grade, if this course is taught, is for the log’s honesty and clarity, not for whoever owns the GPU cluster with the largest $$N$$.
+Computers are outstanding at filling tables and tirelessly checking billions of cases. They are poor at noticing that the table is not the theorem. The studio grade, if this collection is taught, is for the log’s honesty and clarity, not for whoever owns the GPU cluster with the largest $$N$$.
 
 ## Limitations and extensions
 

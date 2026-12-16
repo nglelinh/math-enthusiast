@@ -271,7 +271,7 @@ Transcript caption và unit theo thời gian: `research/video-research/euler-kon
 1. Euler (1736), bài báo về các cây cầu ở Königsberg.
 2. Sách nhập môn lý thuyết đồ thị: mục về đường Euler.
 3. Các bài lịch sử về đồ thị và tôpô thuở đầu.
-4. Trong khóa học: [Bốn màu]({{ site.baseurl }}/contents/vi/chapter05/05_07_Four_Color_Proof/) (đồ thị phẳng).
+4. Trong tuyển tập: [Bốn màu]({{ site.baseurl }}/contents/vi/chapter05/05_07_Four_Color_Proof/) (đồ thị phẳng).
 
 ---
 
@@ -293,7 +293,7 @@ Danh mục URL đầy đủ: `research/video-research/euler-konigsberg/reference
 - Mathigon course — Bridges of Königsberg: https://mathigon.org/course/graph-theory/bridges
 - Numberphile page: https://www.numberphile.com/videos/the-seven-bridges-of-knigsberg
 
-### Khóa học
+### Trong tuyển tập
 
 - Gói: `research/video-research/euler-konigsberg/` (đặc biệt `references.md`, `learning_path.md`).
 

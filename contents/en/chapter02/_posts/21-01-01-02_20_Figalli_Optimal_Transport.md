@@ -34,7 +34,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** The Monge and Kantorovich formulations and the idea of a push-forward $$T_\#\mu=\nu$$, as in the Chapter 6 OT lecture; convex functions and the Hessian; the slogan that a fully nonlinear elliptic equation can have a regularity theory. No prior Monge–Ampère course is assumed.
 
-**Seminar links.** Pair with [Caffarelli / free boundaries and Monge–Ampère]({{ site.baseurl }}/contents/en/chapter08/08_08_Caffarelli_PDE/) for the Abel-level regularity culture that Figalli inherits, and with [Deng PDE]({{ site.baseurl }}/contents/en/chapter02/02_12_Deng_PDE/) only as a *different* PDE Fields story (kinetic limits, not transport maps).
+**Related lessons.** Pair with [Caffarelli / free boundaries and Monge–Ampère]({{ site.baseurl }}/contents/en/chapter08/08_08_Caffarelli_PDE/) for the Abel-level regularity culture that Figalli inherits, and with [Deng PDE]({{ site.baseurl }}/contents/en/chapter02/02_12_Deng_PDE/) only as a *different* PDE Fields story (kinetic limits, not transport maps).
 
 ---
 
@@ -177,7 +177,7 @@ See [Villani / Landau–Boltzmann]({{ site.baseurl }}/contents/en/chapter02/02_2
 6. L. Ambrosio, M. Colombo, G. De Philippis, and A. Figalli, Eulerian well-posedness results for the semigeostrophic equations (2D periodic and 3D convex settings).
 7. A. Figalli, *The Monge–Ampère Equation and Its Applications*, EMS (2017).
 8. C. Villani, *Topics in Optimal Transportation*; *Optimal Transport: Old and New* — background language, not the 2010 Fields citation.
-9. Course: [Optimal Transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/), [Caffarelli]({{ site.baseurl }}/contents/en/chapter08/08_08_Caffarelli_PDE/), future [Villani]({{ site.baseurl }}/contents/en/chapter02/02_29_Villani_Landau_Boltzmann/).
+9. Related lesson: [Optimal Transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/), [Caffarelli]({{ site.baseurl }}/contents/en/chapter08/08_08_Caffarelli_PDE/), future [Villani]({{ site.baseurl }}/contents/en/chapter02/02_29_Villani_Landau_Boltzmann/).
 
 ---
 

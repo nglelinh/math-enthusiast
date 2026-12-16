@@ -63,7 +63,7 @@ Tidal forces—relative acceleration of nearby free-fall paths—become **curvat
 
 ---
 
-## 3. Metric, geodesics, curvature (seminar definitions)
+## 3. Metric, geodesics, curvature
 
 A **Lorentzian metric** $$g$$ assigns to each event an inner product on tangent vectors with signature $$(-,+,+,+)$$ (or reverse). Proper time along a timelike worldline $$\gamma$$ is essentially
 
@@ -163,4 +163,4 @@ GR is thus a **world-changing application of geometry** and a **generator of pur
 1. Hartle — *Gravity* (physics-first, undergraduate friendly).  
 2. Carroll — *Spacetime and Geometry* (more complete).  
 3. Misner, Thorne, Wheeler — *Gravitation* (classic encyclopedia).  
-4. Course: [Calculus → Physics]({{ site.baseurl }}/contents/en/chapter03/03_02_Calculus_Physics_Engineering/), [DE applications]({{ site.baseurl }}/contents/en/chapter03/03_09_Differential_Equations_Applications/), [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [Gauge as geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/).  
+4. Related lesson: [Calculus → Physics]({{ site.baseurl }}/contents/en/chapter03/03_02_Calculus_Physics_Engineering/), [DE applications]({{ site.baseurl }}/contents/en/chapter03/03_09_Differential_Equations_Applications/), [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [Gauge as geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/).  

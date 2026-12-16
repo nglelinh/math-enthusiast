@@ -231,7 +231,7 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 1. [Abel 2024 / Talagrand](https://abelprize.no/citation/citation-michel-talagrand).  
 2. Chuyên khảo của Talagrand; các tài liệu về xác suất nhiều chiều (Vershynin; Wainwright; Boucheron–Lugosi–Massart).  
 3. Các ghi chú giới thiệu của năm trao giải Abel.  
-4. Trong khóa: [hình học chiều cao]({{ site.baseurl }}/contents/vi/chapter06/06_08_High_Dimensional_Geometry/); [lý thuyết ML]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/); xác suất ứng dụng.
+4. Trong tuyển tập: [hình học chiều cao]({{ site.baseurl }}/contents/vi/chapter06/06_08_High_Dimensional_Geometry/); [lý thuyết ML]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/); xác suất ứng dụng.
 
 ---
 

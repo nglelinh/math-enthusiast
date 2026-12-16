@@ -186,7 +186,7 @@ Video dài khoảng 38 giây (có thuyết minh tiếng Việt): phân phối pa
 4. M. Gubinelli, P. Imkeller và N. Perkowski, “Paracontrolled distributions and singular PDEs,” *Forum Math. Pi* 3 (2015).
 5. T. Lyons, lý thuyết rough path (tiền bối cho SDE theo đường đi).
 6. M. Hairer và J. Mattingly, “Ergodicity of the 2D Navier–Stokes equations with degenerate stochastic forcing,” *Ann. of Math.* 164 (2006) — 2D ngẫu nhiên, không phải Clay 3D.
-7. Khóa học: [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/), [Deng PDE]({{ site.baseurl }}/contents/vi/chapter02/02_12_Deng_PDE/).
+7. Bài liên quan: [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/), [Deng PDE]({{ site.baseurl }}/contents/vi/chapter02/02_12_Deng_PDE/).
 
 ## Hướng đi tiếp
 

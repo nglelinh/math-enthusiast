@@ -162,7 +162,7 @@ This note does not treat RH, BSD, or twin primes as cryptographic products; thos
 - Trinh, T. H., Wu, Y., Le, Q. V., He, H., & Luong, T. (2024). Solving olympiad geometry without human demonstrations. *Nature*, 625, 476–482. [doi:10.1038/s41586-023-06747-5](https://doi.org/10.1038/s41586-023-06747-5).
 - Barina, D. (2021). Convergence verification of the Collatz problem. *Journal of Supercomputing*, 77, 2681–2688. [doi:10.1007/s11227-020-03368-x](https://doi.org/10.1007/s11227-020-03368-x).
 - [SAT Competition series](https://satcompetition.github.io/) (2022–2024 editions).
-- Course: [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/), [Navier–Stokes]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/), [Collatz]({{ site.baseurl }}/contents/en/chapter01/01_07_Collatz_Conjecture/).
+- Related: [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/), [Navier–Stokes]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/), [Collatz]({{ site.baseurl }}/contents/en/chapter01/01_07_Collatz_Conjecture/).
 
 ## Video tham khảo
 

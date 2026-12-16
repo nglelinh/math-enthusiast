@@ -33,7 +33,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Holomorphic functions and conformal maps of plane domains at the level of a first complex-analysis course; Bernoulli random variables and the idea of a scaling limit (mesh $$\delta\to 0$$); the difference between a discrete model and a continuum process. No prior SLE course is required.
 
-**Seminar links.** Pair with [Werner / SLE]({{ site.baseurl }}/contents/en/chapter02/02_30_Werner_SLE/) for the curve language, and with [Duminil-Copin]({{ site.baseurl }}/contents/en/chapter02/02_19_Duminil_Copin_Phase_Transitions/) for later sharp results on phase transitions.
+**Related lessons.** Pair with [Werner / SLE]({{ site.baseurl }}/contents/en/chapter02/02_30_Werner_SLE/) for the curve language, and with [Duminil-Copin]({{ site.baseurl }}/contents/en/chapter02/02_19_Duminil_Copin_Phase_Transitions/) for later sharp results on phase transitions.
 
 ---
 
@@ -145,7 +145,7 @@ $$
 - IMU Fields Medal index: [https://www.mathunion.org/imu-awards/fields-medal](https://www.mathunion.org/imu-awards/fields-medal)
 - Wikipedia: [Stanislav Smirnov](https://en.wikipedia.org/wiki/Stanislav_Smirnov)
 - arXiv: [0909.4499](https://arxiv.org/abs/0909.4499) (Smirnov, critical percolation); [0910.2045](https://arxiv.org/abs/0910.2045) (Chelkak–Smirnov, Ising); search [Smirnov percolation Cardy](https://arxiv.org/search/?query=Smirnov+percolation+Cardy&searchtype=all)
-- Course: [Werner / SLE]({{ site.baseurl }}/contents/en/chapter02/02_30_Werner_SLE/), [Duminil-Copin]({{ site.baseurl }}/contents/en/chapter02/02_19_Duminil_Copin_Phase_Transitions/), [Villani]({{ site.baseurl }}/contents/en/chapter02/02_29_Villani_Landau_Boltzmann/)
+- Related: [Werner / SLE]({{ site.baseurl }}/contents/en/chapter02/02_30_Werner_SLE/), [Duminil-Copin]({{ site.baseurl }}/contents/en/chapter02/02_19_Duminil_Copin_Phase_Transitions/), [Villani]({{ site.baseurl }}/contents/en/chapter02/02_29_Villani_Landau_Boltzmann/)
 
 ---
 
@@ -157,14 +157,14 @@ $$
 4. **O. Schramm**, “Scaling limits of loop-erased random walks and uniform spanning trees,” *Israel J. Math.* 118 (2000), 221–288.
 5. **D. Chelkak and S. Smirnov**, “Universality in the 2D Ising model and conformal invariance of fermionic observables,” *Invent. Math.* 189 (2012), 515–580, arXiv:0910.2045.
 6. **S. Smirnov**, “Conformal invariance in random cluster models. I. Holomorphic fermions in the Ising model,” *Ann. of Math.* 172 (2010), 1441–1473.
-7. Wikipedia, [Stanislav Smirnov](https://en.wikipedia.org/wiki/Stanislav_Smirnov); course portraits of [Werner]({{ site.baseurl }}/contents/en/chapter02/02_30_Werner_SLE/) and [Duminil-Copin]({{ site.baseurl }}/contents/en/chapter02/02_19_Duminil_Copin_Phase_Transitions/).
+7. Wikipedia, [Stanislav Smirnov](https://en.wikipedia.org/wiki/Stanislav_Smirnov); portraits in this collection of [Werner]({{ site.baseurl }}/contents/en/chapter02/02_30_Werner_SLE/) and [Duminil-Copin]({{ site.baseurl }}/contents/en/chapter02/02_19_Duminil_Copin_Phase_Transitions/).
 
 ---
 
 ## Further directions
 
 - Read a survey of the colour-switching argument before the *Comptes Rendus* note; after [Werner]({{ site.baseurl }}/contents/en/chapter02/02_30_Werner_SLE/), write a half-page on the order SLE axioms → Cardy → identification with $$\mathrm{SLE}_6$$.
-- Seminar option: a one-page “what is still open in 2D percolation” brief that does **not** claim universality is a theorem.
+- Writing option: a one-page “what is still open in 2D percolation” brief that does **not** claim universality is a theorem.
 
 ## Video tham khảo
 

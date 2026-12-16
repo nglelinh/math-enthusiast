@@ -151,4 +151,4 @@ RG is an **organizing principle and computational framework**, sometimes elevate
 1. Wilson & Kogut — Renormalization group and the $$\epsilon$$-expansion (classic).  
 2. Cardy — *Scaling and Renormalization in Statistical Physics*.  
 3. Peskin & Schroeder — QFT chapters on renormalization (physics).  
-4. Course: [Path integrals]({{ site.baseurl }}/contents/en/chapter06/06_20_Path_Integrals_Math_Status/), [YM mass gap]({{ site.baseurl }}/contents/en/chapter01/01_10_Yang_Mills_Mass_Gap/), [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/).  
+4. Related lesson: [Path integrals]({{ site.baseurl }}/contents/en/chapter06/06_20_Path_Integrals_Math_Status/), [YM mass gap]({{ site.baseurl }}/contents/en/chapter01/01_10_Yang_Mills_Mass_Gap/), [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/).  

@@ -8,7 +8,7 @@ categories:
 - chapter07
 ---
 
-> **Course links**  
+> **Related lessons**  
 > [Sphere packing / Viazovska]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/) · [Packing studio]({{ site.baseurl }}/contents/en/chapter07/07_03_Explore_Sphere_Packing/) · [Infinity studio]({{ site.baseurl }}/contents/en/chapter07/07_08_Explore_Describe_Infinity/)
 
 In 1884, schoolmaster and author Edwin A. Abbott published *Flatland*, a charming novella about a Square living in a two-dimensional plane who is visited one day by a three-dimensional Sphere. To the Square, the Sphere has no whole shape at all—it appears only as a sequence of circular cross-sections: a dot, expanding into a disk, shrinking back to a dot, and vanishing! If a four-dimensional visitor ever passed through our room, *we* would be the bewildered Square.
@@ -268,7 +268,7 @@ Use videos for **orientation and research culture**, not as proof substitutes. F
 
 Complete URL bibliography: `research/video-research/explore-fourth-dimension/references.md`.
 
-## 8. References and course links
+## 8. References and related lessons
 
 
 ### Video research pack (all URLs)
@@ -286,7 +286,7 @@ Complete list: `research/video-research/explore-fourth-dimension/references.md`.
 9. Quanta high-dimensional geometry tag — https://www.quantamagazine.org/tag/geometry/  
 10. Research pack folder: `research/video-research/explore-fourth-dimension/`.
 
-1. Course packing lectures and studio for high-$$D$$ density.  
+1. Related lesson: packing lectures and studio for high-$$D$$ density.  
 2. Coxeter, *Regular Polytopes* (classical).  
 3. High-dimensional probability notes (Vershynin-style expositions) for concentration.  
 4. Nearby: [Describe infinity]({{ site.baseurl }}/contents/en/chapter07/07_08_Explore_Describe_Infinity/) for different “sizes” of infinite-dimensional phenomena (function spaces)—keep categories straight.

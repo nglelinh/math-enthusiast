@@ -35,7 +35,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Congruences and modular arithmetic; comfort with “group of points” as an algebraic structure. No algebraic geometry course is required.
 
-**Course connections.** Pair with [Riemann Hypothesis]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/) ($$L$$-functions), [Number theory → cryptography]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/) (ECC), and [Fermat’s Last Theorem]({{ site.baseurl }}/contents/en/chapter05/05_08_Fermat_Last_Theorem/) (modularity / Wiles).
+**Connections.** Pair with [Riemann Hypothesis]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/) ($$L$$-functions), [Number theory → cryptography]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/) (ECC), and [Fermat’s Last Theorem]({{ site.baseurl }}/contents/en/chapter05/05_08_Fermat_Last_Theorem/) (modularity / Wiles).
 
 ---
 
@@ -319,7 +319,7 @@ Full bibliography: `research/video-research/Birch_Swinnerton_Dyer/references.md`
 8. Mazur CMSA 2026: https://www.youtube.com/watch?v=14-9iCoclFE  
 9. Mazur site: https://sites.harvard.edu/barry-mazur/  
 
-### Course
+### In this collection
 
 10. [RH]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/), [Cryptography]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/), [FLT]({{ site.baseurl }}/contents/en/chapter05/05_08_Fermat_Last_Theorem/). Pack: `research/video-research/Birch_Swinnerton_Dyer/`.
 
@@ -327,7 +327,7 @@ Full bibliography: `research/video-research/Birch_Swinnerton_Dyer/references.md`
 
 ## Further directions
 
-- Seminar **A3**: rank equality, modularity as stage-setting, Gross–Zagier/Kolyvagin for rank $$\le 1$$, refined formula with Sha.  
+- Writing prompt: rank equality, modularity as stage-setting, Gross–Zagier/Kolyvagin for rank $$\le 1$$, refined formula with Sha.  
 - Optional studio: LMFDB ranks 0 and 1—what BSD predicts for $$L(E,1)$$ and $$L'(E,1)$$.  
 - Stretch: class number formula as special-value sibling; twin primes as sieve neighbor in this chapter.
 

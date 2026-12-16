@@ -33,7 +33,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Partitions of an integer; the symmetric group $$S_n$$ at the level “irreducible representations are labelled by Young diagrams”; generating functions. Algebraic geometry at the level “curves in a variety can be counted in a virtual sense” is enough for Gromov–Witten slogans. No quantum field theory required.
 
-**Seminar links.** Same-year neighbor: [Perelman]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/). Geometry of moduli: [Mirzakhani]({{ site.baseurl }}/contents/en/chapter02/02_05_Mirzakhani_Moduli/) (different moduli, similar “spaces of shapes become dynamical or probabilistic”).
+**Related lessons.** Same-year neighbor: [Perelman]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/). Geometry of moduli: [Mirzakhani]({{ site.baseurl }}/contents/en/chapter02/02_05_Mirzakhani_Moduli/) (different moduli, similar “spaces of shapes become dynamical or probabilistic”).
 
 ---
 
@@ -142,7 +142,7 @@ Okounkov did **not** classify all irreducible representations of all groups, did
 - Okounkov, “Random partitions and instanton counting”: [https://arxiv.org/abs/math-ph/0601062](https://arxiv.org/abs/math-ph/0601062)
 - Okounkov–Pandharipande, equivariant GW of $$\mathbb{P}^1$$: [https://arxiv.org/abs/math/0207233](https://arxiv.org/abs/math/0207233)
 - arXiv author search: [https://arxiv.org/search/math?searchtype=author&query=Okounkov%2C+A](https://arxiv.org/search/math?searchtype=author&query=Okounkov%2C+A)
-- Course: [Perelman, same ICM]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/)
+- Related: [Perelman, same ICM]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/)
 
 ---
 
@@ -155,7 +155,7 @@ Okounkov did **not** classify all irreducible representations of all groups, did
 5. **N. Nekrasov and A. Okounkov**, Seiberg–Witten theory and random partitions (surveyed in [arXiv:math-ph/0601062](https://arxiv.org/abs/math-ph/0601062)).
 6. Schur measures and Schur processes: Okounkov; Okounkov–Reshetikhin; Borodin–Okounkov–Olshanski and later surveys.
 7. Dimers / algebraic limit shapes: Kenyon–Okounkov (and related work).
-8. Course: [Perelman]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/), [Mirzakhani]({{ site.baseurl }}/contents/en/chapter02/02_05_Mirzakhani_Moduli/).
+8. Related lesson: [Perelman]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/), [Mirzakhani]({{ site.baseurl }}/contents/en/chapter02/02_05_Mirzakhani_Moduli/).
 
 ---
 
@@ -163,7 +163,7 @@ Okounkov did **not** classify all irreducible representations of all groups, did
 
 - Read Felder’s short portrait, then one Okounkov–Pandharipande introduction, then the instanton survey—do not start with Seiberg–Witten as physics.
 - Compare Plancherel with uniform measure on partitions: same diagrams, different typical shapes.
-- Seminar A3: a one-page “bridge diagram” with three nodes (probability, representations, enumerative geometry) and two edges you can actually name (Plancherel; GW/Hurwitz operators).
+- Writing prompt: a one-page “bridge diagram” with three nodes (probability, representations, enumerative geometry) and two edges you can actually name (Plancherel; GW/Hurwitz operators).
 
 ## Video tham khảo
 

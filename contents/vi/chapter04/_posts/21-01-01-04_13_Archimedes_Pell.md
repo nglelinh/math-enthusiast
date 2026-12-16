@@ -287,7 +287,7 @@ Pell âm $$x^2-dy^2=-1$$ hỏi đơn vị cơ bản của $$\mathbb{Q}(\sqrt{d})
 - P. Koymans & C. Pagano, *On Stevenhagen’s conjecture*, [arXiv:2201.13424](https://arxiv.org/abs/2201.13424).
 - H. W. Lenstra Jr., *Solving the Pell equation*, Notices AMS **49** (2002) — survey hiện đại chuẩn.
 - E. J. Barbeau, *Pell’s Equation* (Springer) — ví dụ tính toán, gồm $$d=61$$.
-- Trong khóa: [Vô tỉ của $$\sqrt{2}$$]({{ site.baseurl }}/contents/vi/chapter05/05_06_Irrationality_Sqrt2/); [Lý thuyết số → mật mã]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/) (đừng trộn đơn vị Pell với RSA/CSIDH).
+- Trong tuyển tập: [Vô tỉ của $$\sqrt{2}$$]({{ site.baseurl }}/contents/vi/chapter05/05_06_Irrationality_Sqrt2/); [Lý thuyết số → mật mã]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/) (đừng trộn đơn vị Pell với RSA/CSIDH).
 
 ---
 

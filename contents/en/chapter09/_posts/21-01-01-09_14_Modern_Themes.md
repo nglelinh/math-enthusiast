@@ -10,7 +10,7 @@ categories:
 
 Every spring, when the ACM announces a new Turing Award laureate, the spotlight usually shines on ideas battle-tested for twenty or thirty years. Yet just beyond that spotlight—in labs and on arXiv this very week—the border between **mathematics** and **computer science** is shifting at breakneck speed: cryptographers are racing to standardize post-quantum schemes; mathematicians are formalizing hundred-page proofs inside Lean; and theorists are wrestling with why hundred-billion-parameter neural networks refuse to overfit!
 
-This **survey lecture** acts as a **compass** for those living frontiers: **differential privacy**, **optimization and ML theory**, **coding theory**, **quantum algorithms** (awareness), and **formal verification**. It also gives you a crisp routine for reading citations on [amturing.acm.org](https://amturing.acm.org/) without drowning in résumé noise—and sends you back through the rest of the course with sharpened critical habits.
+This **survey lecture** acts as a **compass** for those living frontiers: **differential privacy**, **optimization and ML theory**, **coding theory**, **quantum algorithms** (awareness), and **formal verification**. It also gives you a crisp routine for reading citations on [amturing.acm.org](https://amturing.acm.org/) without drowning in résumé noise—and sends you back through the rest of the collection with sharpened critical habits.
 
 ---
 
@@ -96,7 +96,7 @@ Their ratio is $$\dfrac{0.75}{0.25} = 3 = e^{\ln 3}$$, so the protocol is rigoro
 
 DP brings composition theorems, group privacy, conversion between divergence notions, and optimal noise mechanisms (Laplace, Gaussian) under sensitivity bounds. It is analysis + probability + algorithm design. Database reconstruction attacks motivate *why* ad hoc anonymization fails—connecting to information theory and complexity-flavored hardness of privacy.
 
-### Course bridge
+### Links within the collection
 
 Statistics and [probability]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/); cryptographic threat models ([crypto]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/)); critical scrutiny whenever a product claims “privacy-preserving AI” without a DP (or similar) definition.
 
@@ -120,9 +120,9 @@ Modern ML trains models by **iterative optimization** of empirical objectives, w
 
 Convergence rates, step-size schedules, and high-dimensional probability are theorems under hypotheses—even when deep learning practice runs ahead of tight bounds. Overparameterization changed the questions: interpolation, double descent as empirical regularity, and the search for non-vacuous certificates.
 
-### Course bridge
+### Links within the collection
 
-[Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/), [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/), [optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [Valiant PAC]({{ site.baseurl }}/contents/en/chapter09/09_09_Valiant_Learning/), [deep learning trio]({{ site.baseurl }}/contents/en/chapter09/09_12_Deep_Learning_Trio/). Seminar skill: label each sentence as theorem, empirical regularity, or engineering report.
+[Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/), [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/), [optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [Valiant PAC]({{ site.baseurl }}/contents/en/chapter09/09_09_Valiant_Learning/), [deep learning trio]({{ site.baseurl }}/contents/en/chapter09/09_12_Deep_Learning_Trio/). Skill: label each sentence as theorem, empirical regularity, or engineering report.
 
 ---
 
@@ -136,7 +136,7 @@ An **error-correcting code** is a subset $$C\subseteq\Sigma^n$$ used to encode m
 
 Algebraic geometry codes, expander codes, polar codes, LDPC ensembles, list decoding—each is a mathematical industry. Complexity enters via decoding hardness and cryptographic applications of noisy problems. Pseudorandomness and expanders ([Wigderson]({{ site.baseurl }}/contents/en/chapter09/09_13_Wigderson_Complexity/)) reappear as code constructions.
 
-### Course bridge
+### Links within the collection
 
 Information and probability; [networks]({{ site.baseurl }}/contents/en/chapter03/03_06_Graph_Theory_Networks/) for graphical codes; cryptography’s error-oriented primitives; quantum error correction as a parallel tower in [quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/).
 
@@ -152,7 +152,7 @@ Quantum algorithms act on state vectors in $$\mathbb{C}^{2^n}$$ with unitary gat
 
 Linear algebra, representation-ish structure of Fourier sampling over abelian groups, query complexity, and quantum complexity classes. Post-quantum cryptography redesigns public-key assumptions ([future crypto]({{ site.baseurl }}/contents/en/chapter06/06_06_Future_Cryptography/)).
 
-### Course bridge
+### Links within the collection
 
 [Quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/), [complexity]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/), [Yao]({{ site.baseurl }}/contents/en/chapter09/09_08_Yao_Complexity/) for early model-awareness. Separate qubit-count press releases from asymptotic complexity statements.
 
@@ -168,7 +168,7 @@ Linear algebra, representation-ish structure of Fourier sampling over abelian gr
 
 Temporal logics, decision procedures, SMT solvers, abstract interpretation, and proof assistants (Coq, Lean, Isabelle, …) are logic and algorithms braided together. The math–CS border includes both undecidability barriers and spectacular successes on chips, compilers, and increasingly cryptographic protocols and distributed systems.
 
-### Course bridge
+### Links within the collection
 
 [Gödel / limits of formal methods culture]({{ site.baseurl }}/contents/en/chapter05/05_04_Godel_Incompleteness/) as intellectual humility (undecidability and incompleteness constrain universal dreams); complexity of model checking fragments; software correctness as a different *kind* of guarantee than statistical ML metrics.
 
@@ -176,7 +176,7 @@ Temporal logics, decision procedures, SMT solvers, abstract interpretation, and 
 
 ---
 
-## 7. A walk back through the course map
+## 7. A walk back through the collection map
 
 | Theme | Chapter anchors |
 |-------|-----------------|
@@ -199,7 +199,7 @@ That pattern matches the prize essays: PAC made learning theorem-shaped; causal 
 ### A short reading recipe for the rest of the site
 
 1. Open a Turing or Abel citation; extract objects, resources, guarantees.  
-2. Jump to the matching course chapter (table above).  
+2. Jump to the matching chapter (table above).  
 3. Write one critical sentence: what popular wording gets wrong.  
 4. Write one mechanism sentence: a mathematical engine, not a brand name.  
 5. Only then decide whether a deep dive is worth your week.
@@ -229,7 +229,7 @@ Use videos for **orientation and research culture**, not as proof substitutes. F
 
 - Survey hub: complexity, crypto, learning, causality, randomness, algorithms.
 - Recent Turing themes include quantum information (e.g. 2025 Bennett–Brassard announcement culture).
-- Use official by-year list to update seminar readings each year.
+- Use official by-year list to update reading lists each year.
 
 **Recommended order**
 
@@ -276,7 +276,7 @@ Complete list: `research/video-research/modern-themes/references.md`.
 
 1. ACM Turing Award site — [amturing.acm.org](https://amturing.acm.org/) (citation reading practice).  
 2. Dwork–Roth, *The Algorithmic Foundations of Differential Privacy*; standard coding theory texts (MacWilliams–Sloane; modern lecture notes); Sipser/Arora–Barak for complexity; quantum surveys in Nielsen–Chuang or course notes; model checking / formal methods surveys.  
-3. Course anchors: [AI math]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/); [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/); [complexity]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/); [quantum]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/); [crypto]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/); [Wigderson Turing essay]({{ site.baseurl }}/contents/en/chapter09/09_13_Wigderson_Complexity/).
+3. Related lessons: [AI math]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/); [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/); [complexity]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/); [quantum]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/); [crypto]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/); [Wigderson Turing essay]({{ site.baseurl }}/contents/en/chapter09/09_13_Wigderson_Complexity/).
 
 ---
 

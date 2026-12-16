@@ -33,7 +33,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Ordinary and partial differential equations at the level of a first serious analysis course; the idea of a probability density $$f(t,x,v)$$ on position-velocity space; entropy as a Lyapunov functional. Hamiltonian mechanics and Fourier analysis help for Landau damping but are not assumed in full.
 
-**Seminar links.** Pair with [optimal transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/) and [Figalli]({{ site.baseurl }}/contents/en/chapter02/02_20_Figalli_Optimal_Transport/) for Villani’s other face, and with [mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/) for the broader culture. Same-year neighbour: [Smirnov]({{ site.baseurl }}/contents/en/chapter02/02_28_Smirnov_Percolation/).
+**Related lessons.** Pair with [optimal transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/) and [Figalli]({{ site.baseurl }}/contents/en/chapter02/02_20_Figalli_Optimal_Transport/) for Villani’s other face, and with [mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/) for the broader culture. Same-year neighbour: [Smirnov]({{ site.baseurl }}/contents/en/chapter02/02_28_Smirnov_Percolation/).
 
 ---
 
@@ -145,7 +145,7 @@ Alongside kinetic theory, Villani popularized **optimal transport** through two 
 - IMU / ICM 2010 Villani page: [Fields Medal – Cédric Villani](https://www.mathunion.org/fileadmin/IMU/ICM2010/offline/www.icm2010.in/prize-winners-2010/fields-medal-cedric-villani.html)
 - Wikipedia: [Cédric Villani](https://en.wikipedia.org/wiki/C%C3%A9dric_Villani)
 - arXiv: [0904.2760](https://arxiv.org/abs/0904.2760) (Mouhot–Villani); search [Desvillettes Villani Boltzmann](https://arxiv.org/search/?query=Desvillettes+Villani+Boltzmann&searchtype=all)
-- Course: [Optimal transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/), [Figalli]({{ site.baseurl }}/contents/en/chapter02/02_20_Figalli_Optimal_Transport/), [mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [Smirnov]({{ site.baseurl }}/contents/en/chapter02/02_28_Smirnov_Percolation/)
+- Related: [Optimal transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/), [Figalli]({{ site.baseurl }}/contents/en/chapter02/02_20_Figalli_Optimal_Transport/), [mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [Smirnov]({{ site.baseurl }}/contents/en/chapter02/02_28_Smirnov_Percolation/)
 
 ---
 
@@ -157,14 +157,14 @@ Alongside kinetic theory, Villani popularized **optimal transport** through two 
 4. **C. Villani**, *Hypocoercivity*, Mem. Amer. Math. Soc. 202 (2009), no. 950.
 5. **C. Villani**, *Topics in Optimal Transportation*, Grad. Stud. Math. 58, AMS, 2003; *Optimal Transport: Old and New*, Grundlehren 338, Springer, 2009. (Context; not the Fields citation.)
 6. **C. Villani**, *Théorème vivant*, Grasset, 2012; English *Birth of a Theorem*, Farrar, Straus and Giroux, 2015. (Memoir, not a research paper.)
-7. Wikipedia, [Cédric Villani](https://en.wikipedia.org/wiki/C%C3%A9dric_Villani); course chapters cited above.
+7. Wikipedia, [Cédric Villani](https://en.wikipedia.org/wiki/C%C3%A9dric_Villani); chapters of this collection cited above.
 
 ---
 
 ## Further directions
 
 - Read the opening of Mouhot–Villani (phase mixing versus energy loss) before the analytic norms; compare a homogeneous $$H$$-theorem with the inhomogeneous Desvillettes–Villani scheme.
-- Seminar prompt: in what regularity class would you expect nonlinear Landau damping to fail, and why is that not a contradiction with the *Acta* theorem?
+- Prompt: in what regularity class would you expect nonlinear Landau damping to fail, and why is that not a contradiction with the *Acta* theorem?
 
 ## Video tham khảo
 

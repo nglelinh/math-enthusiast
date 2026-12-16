@@ -33,7 +33,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** The heat equation and the idea of a PDE; Brownian motion as a continuous but nowhere differentiable path; distributions as continuous linear functionals on test functions. Stochastic integrals at the level of “white noise is the derivative of Brownian motion” are enough. No prior rough-path course is assumed.
 
-**Seminar links.** Place the story on the [mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/) map (which already flags Hairer’s SPDEs as a well-posedness problem). Contrast with [Deng PDE]({{ site.baseurl }}/contents/en/chapter02/02_12_Deng_PDE/) (deterministic kinetic limits) and with [Caffarelli]({{ site.baseurl }}/contents/en/chapter08/08_08_Caffarelli_PDE/) (regularity of nonlinear PDE *without* space-time white noise).
+**Related lessons.** Place the story on the [mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/) map (which already flags Hairer’s SPDEs as a well-posedness problem). Contrast with [Deng PDE]({{ site.baseurl }}/contents/en/chapter02/02_12_Deng_PDE/) (deterministic kinetic limits) and with [Caffarelli]({{ site.baseurl }}/contents/en/chapter08/08_08_Caffarelli_PDE/) (regularity of nonlinear PDE *without* space-time white noise).
 
 ---
 
@@ -165,14 +165,14 @@ $$
 4. M. Gubinelli, P. Imkeller, and N. Perkowski, “Paracontrolled distributions and singular PDEs,” *Forum Math. Pi* 3 (2015).
 5. T. Lyons, rough path theory (predecessor for pathwise SDEs).
 6. M. Hairer and J. Mattingly, “Ergodicity of the 2D Navier–Stokes equations with degenerate stochastic forcing,” *Ann. of Math.* 164 (2006) — stochastic 2D, not Clay 3D.
-7. Course: [Mathematical Physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [Deng PDE]({{ site.baseurl }}/contents/en/chapter02/02_12_Deng_PDE/).
+7. Related lesson: [Mathematical Physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [Deng PDE]({{ site.baseurl }}/contents/en/chapter02/02_12_Deng_PDE/).
 
 ---
 
 ## Further directions
 
 - Compare the Cole–Hopf transformation for KPZ with the regularity-structure construction: one exploits a special change of unknown; the other scales to equations with no such trick.
-- Seminar question: in what sense is renormalization here the same as, and different from, renormalization in constructive quantum field theory?
+- Question: in what sense is renormalization here the same as, and different from, renormalization in constructive quantum field theory?
 
 ## Video tham khảo
 

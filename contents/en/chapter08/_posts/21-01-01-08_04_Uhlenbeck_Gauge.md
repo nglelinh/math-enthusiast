@@ -174,14 +174,14 @@ In four dimensions, anti-self-dual connections (instantons) form moduli spaces w
 
 ---
 
-## 7. Course landscape
+## 7. Where this fits in the collection
 
 - [Minimal surfaces]({{ site.baseurl }}/contents/en/chapter04/04_09_Minimal_Surfaces/) — energy, regularity, and geometric conclusions from PDE.  
 - [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/) — where gauge fields re-enter as physics.  
 - [Perelman]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/) — geometric PDE conquering topology by a different route (Ricci flow with surgery).  
 - Gauge theory and four-manifold topology as a parallel “PDE → topology” story to Ricci flow’s “PDE → geometrization.”
 
-A fruitful comparison for seminars: Ricci flow deforms *metrics*; Yang–Mills studies critical *connections*. Both are geometric PDE programs that extract topology from analysis. The equations, scaling, and singularity models differ; the cultural lesson rhymes—**estimates first, classification second**.
+A fruitful comparison: Ricci flow deforms *metrics*; Yang–Mills studies critical *connections*. Both are geometric PDE programs that extract topology from analysis. The equations, scaling, and singularity models differ; the cultural lesson rhymes—**estimates first, classification second**.
 
 ---
 
@@ -252,14 +252,14 @@ Complete list: `research/video-research/uhlenbeck-gauge/references.md`.
 1. Abel Prize 2019 — citation and materials: [abelprize.no/abel-prize-laureates/2019](https://abelprize.no/abel-prize-laureates/2019).  
 2. Surveys on Yang–Mills analysis and Uhlenbeck compactness (standard geometric analysis references).  
 3. Donaldson–Kronheimer and related introductions to gauge-theoretic topology (for context, not full prerequisites).  
-4. Course links above on minimal surfaces, mathematical physics, and Perelman.
+4. Related lesson: links above on minimal surfaces, mathematical physics, and Perelman.
 
 ---
 
 ## Further directions
 
 - Compare bubbling language with singularity formation discussions in Navier–Stokes (different equations, similar scale philosophy).  
-- Seminar LO6: critique a popular article that reduces gauge theory to “particle physics only.”  
+- Exercise: critique a popular article that reduces gauge theory to “particle physics only.”  
 - Compare with a related [Fields essay]({{ site.baseurl }}/contents/en/chapter02/02_00_Overview/).  
 - Note one open analytic challenge in geometric PDE of interest to you (higher-dimensional gauge theory, singularity models, …).  
 - Next: [Furstenberg & Margulis]({{ site.baseurl }}/contents/en/chapter08/08_05_Furstenberg_Margulis/).

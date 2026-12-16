@@ -183,7 +183,7 @@ Effective field theory explains why low-energy physics can be insensitive to unk
 
 Celestial mechanics and Hamiltonian dynamics created modern dynamical systems: integrability, KAM theory (persistence of quasiperiodic motion under perturbation), chaos, and ergodicity. General relativity’s Einstein equations couple geometry to matter; mathematical GR studies global causality, singularity theorems (Penrose–Hawking), stability of black holes (major recent advances), and cosmic censorship conjectures.
 
-These areas illustrate the course theme: physical PDEs generate pure mathematical programs lasting decades.
+These areas illustrate the collection theme: physical PDEs generate pure mathematical programs lasting decades.
 
 ---
 
@@ -234,7 +234,7 @@ Textbook calculations often diagonalize finite matrices or ignore domains of unb
 
 ## Knowledge extracted from video research
 
-Seminar-facing distillation (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/mathematical-physics/analysis.md`.
+Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/mathematical-physics/analysis.md`.
 
 ### Status
 
@@ -290,7 +290,7 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 3. Arnold. *Mathematical Methods of Classical Mechanics*.
 4. Glimm & Jaffe. *Quantum Physics: A Functional Integral Point of View* (constructive tradition).
 5. Clay Mathematics Institute problem descriptions (Navier–Stokes; Yang–Mills).
-6. Course links: [Quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/), [Complexity theory]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/), [Optimal transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/), [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/).
+6. Related lessons: [Quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/), [Complexity theory]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/), [Optimal transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/), [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/).
 
 ---
 
@@ -313,7 +313,7 @@ Full URL bibliography from video research: `research/video-research/mathematical
 - Wikipedia — Yang–Mills existence and mass gap: https://en.wikipedia.org/wiki/Yang%E2%80%93Mills_existence_and_mass_gap
 - Wikipedia — Spectral theorem: https://en.wikipedia.org/wiki/Spectral_theorem
 
-### Course
+### In this collection
 
 - Research pack: `research/video-research/mathematical-physics/` (especially `references.md`, `learning_path.md`).
 

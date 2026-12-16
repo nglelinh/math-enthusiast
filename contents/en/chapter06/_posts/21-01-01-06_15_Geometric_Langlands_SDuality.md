@@ -155,7 +155,7 @@ Mirror symmetry of Hitchin systems
 Geometric Langlands correspondence
 ```
 
-That diagram is the seminar heart of the Kapustin–Witten culture.
+That diagram is the heart of the Kapustin–Witten culture.
 
 ---
 
@@ -171,7 +171,7 @@ That diagram is the seminar heart of the Kapustin–Witten culture.
 
 ---
 
-## 7. Course landscape
+## 7. Where this fits in the collection
 
 | Lesson | Link |
 |--------|------|
@@ -242,7 +242,7 @@ Transcript status: `research/video-research/geometric-langlands-sduality/TRANSCR
 2. Frenkel — Lectures on the Langlands Program and CFT — https://arxiv.org/abs/hep-th/0512172  
 3. Gukov–Witten — Gauge theory, ramification, geometric Langlands — https://arxiv.org/abs/hep-th/0612073  
 4. Hausel–Thaddeus — Mirror symmetry, Langlands duality, Hitchin — https://arxiv.org/abs/math/0205236  
-5. Course: [Langlands / Ngô]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/)  
+5. Related lesson: [Langlands / Ngô]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/)  
 6. Pack: `research/video-research/geometric-langlands-sduality/`  
 
 ## Video tham khảo

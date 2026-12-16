@@ -194,7 +194,7 @@ The Laplacian eigenvalues $$0=\lambda_1\le\lambda_2\le\cdots\le\lambda_n$$ encod
 
 ## Knowledge extracted from video research
 
-Seminar-facing distillation (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/network-science/analysis.md`.
+Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/network-science/analysis.md`.
 
 ### Status
 
@@ -247,7 +247,7 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 3. Watts & Strogatz (1998). Collective dynamics of small-world networks.
 4. Surveys on stochastic block models and community detection (Abbe; Decelle et al.).
 5. Pastor-Satorras et al. Epidemic processes in complex networks (reviews).
-6. Course links: [Mathematical biology]({{ site.baseurl }}/contents/en/chapter06/06_04_Mathematical_Biology/), [Complexity theory]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/), [High-dimensional geometry]({{ site.baseurl }}/contents/en/chapter06/06_08_High_Dimensional_Geometry/).
+6. Related lessons: [Mathematical biology]({{ site.baseurl }}/contents/en/chapter06/06_04_Mathematical_Biology/), [Complexity theory]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/), [High-dimensional geometry]({{ site.baseurl }}/contents/en/chapter06/06_08_High_Dimensional_Geometry/).
 
 ---
 
@@ -269,7 +269,7 @@ Full URL bibliography from video research: `research/video-research/network-scie
 - Wikipedia — Erdős–Rényi model: https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93R%C3%A9nyi_model
 - Wikipedia — Small-world network: https://en.wikipedia.org/wiki/Small-world_network
 
-### Course
+### In this collection
 
 - Research pack: `research/video-research/network-science/` (especially `references.md`, `learning_path.md`).
 

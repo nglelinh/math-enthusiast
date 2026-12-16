@@ -7,7 +7,7 @@ order: 1
 
 # References and Resources
 
-This page contains references and resources for the course. Add your own references as needed.
+This page contains references and resources for this collection. Add your own references as needed.
 
 ## Textbooks
 
@@ -36,4 +36,4 @@ This page contains references and resources for the course. Add your own referen
 
 ---
 
-**Note**: Replace these placeholder references with actual references relevant to your course content.
+**Note**: Replace these placeholder references with actual references relevant to this collection.

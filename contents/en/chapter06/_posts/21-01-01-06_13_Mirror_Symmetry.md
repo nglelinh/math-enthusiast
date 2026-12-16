@@ -60,7 +60,7 @@ Mathematics asked: *what theorem is hiding under the physics dictionary?* Two an
 
 Mirror symmetry claims (in refined forms) that A-data of $$X$$ equals B-data of $$\check X$$. That is a **duality of geometries**, not a continuous symmetry of one manifold.
 
-**Calabi–Yau slogan (enough for this course).** A complex manifold with trivial canonical bundle (physics usually also wants a Ricci-flat Kähler metric). Mirror partners need not be diffeomorphic; they need matching dual data.
+**Calabi–Yau slogan (enough for this collection).** A complex manifold with trivial canonical bundle (physics usually also wants a Ricci-flat Kähler metric). Mirror partners need not be diffeomorphic; they need matching dual data.
 
 ---
 
@@ -141,7 +141,7 @@ $$
 
 ---
 
-## 7. Bridges in this course
+## 7. Bridges in this collection
 
 | Neighbor | Link |
 |----------|------|
@@ -179,7 +179,7 @@ Among 4d gauge theories, the one with maximal supersymmetry—**$$\mathcal N=4$$
 
 ### C3. Mirror + Hitchin culture (not a proof)
 
-The talk mixes **mirror symmetry** (branes, dual geometries) with **Hitchin / moduli of bundles** data that feed geometric Langlands. For this course: treat as **research climate and dictionary**—not a board proof of full HMS or full geometric Langlands. Pair with [Geometric Langlands & S-duality]({{ site.baseurl }}/contents/en/chapter06/06_15_Geometric_Langlands_SDuality/) and [Witten mini]({{ site.baseurl }}/contents/en/chapter06/06_17_Witten_Physics_Math/).
+The talk mixes **mirror symmetry** (branes, dual geometries) with **Hitchin / moduli of bundles** data that feed geometric Langlands. For this collection: treat as **research climate and dictionary**—not a board proof of full HMS or full geometric Langlands. Pair with [Geometric Langlands & S-duality]({{ site.baseurl }}/contents/en/chapter06/06_15_Geometric_Langlands_SDuality/) and [Witten mini]({{ site.baseurl }}/contents/en/chapter06/06_17_Witten_Physics_Math/).
 
 ### C4. Caption hygiene
 

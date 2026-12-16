@@ -8,7 +8,7 @@ categories:
 - chapter07
 ---
 
-> **Course links**  
+> **Related lessons**  
 > [Riemann Hypothesis]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/) · [Twin primes]({{ site.baseurl }}/contents/en/chapter01/01_06_Twin_Prime_Conjecture/) · [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/) · [Maynard]({{ site.baseurl }}/contents/en/chapter02/02_09_Maynard_Primes/)
 
 Walk along the positive integers and strike a bell every time you land on a prime—$$2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37\dots$$ Up close, the rhythm feels utterly capricious: two chimes ring almost on top of each other ($$101$$ and $$103$$), and then silence stretches across dozens—or eventually millions—of consecutive composites. Zoom in, and the primes look like coin flips.
@@ -284,7 +284,7 @@ Use videos for **orientation and research culture**, not as proof substitutes. F
 
 Complete URL bibliography: `research/video-research/explore-prime-predictability/references.md`.
 
-## 8. References and course links
+## 8. References and related lessons
 
 
 ### Video research pack (all URLs)
@@ -303,7 +303,7 @@ Complete list: `research/video-research/explore-prime-predictability/references.
 10. Clay Math — Riemann Hypothesis — https://www.claymath.org/millennium/riemann-hypothesis/  
 11. Research pack folder: `research/video-research/explore-prime-predictability/`.
 
-1. Course: RH, twin primes, Green–Tao, Maynard lectures linked above.  
+1. Related: RH, twin primes, Green–Tao, Maynard lectures linked above.  
 2. Hardy–Littlewood circle method heuristics (survey level).  
 3. Soundararajan / Granville expository pieces on primes and gaps (any edition you can access).  
 4. Nearby studio: [Randomness and order]({{ site.baseurl }}/contents/en/chapter07/07_05_Explore_Randomness_Order/).

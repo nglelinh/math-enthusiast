@@ -31,7 +31,7 @@ Sau bài học, bạn có thể:
 
 **Kiến thức cần có.** Trường hữu hạn $$\mathbb{F}_q$$; ý tưởng về đa tạp xạ ảnh và việc đếm điểm hữu tỷ; tích Euler và giả thuyết Riemann cổ điển như *mô hình* cho một phát biểu về không điểm. Không bắt buộc biết lược đồ hay phạm trù dẫn xuất; chỉ cần nghĩ đến "một lý thuyết đối đồng điều có công thức vết Lefschetz".
 
-**Liên hệ với khóa học.** Giả thuyết Riemann cổ điển, vẫn còn mở: [giả thuyết Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/). Các bài liên quan về hình học số học: [BSD]({{ site.baseurl }}/contents/vi/chapter01/01_04_Birch_Swinnerton_Dyer/) (hàm $$L$$ của đường cong trên $$\mathbb{Q}$$), [Langlands]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/), [Scholze và đối đồng điều $$p$$-adic]({{ site.baseurl }}/contents/vi/chapter02/02_06_Scholze_Perfectoid/). Về giải thưởng cho cả sự nghiệp: [Giải Abel là gì?]({{ site.baseurl }}/contents/vi/chapter08/08_02_Giai_Abel_la_gi/).
+**Liên hệ trong tuyển tập.** Giả thuyết Riemann cổ điển, vẫn còn mở: [giả thuyết Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/). Các bài liên quan về hình học số học: [BSD]({{ site.baseurl }}/contents/vi/chapter01/01_04_Birch_Swinnerton_Dyer/) (hàm $$L$$ của đường cong trên $$\mathbb{Q}$$), [Langlands]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/), [Scholze và đối đồng điều $$p$$-adic]({{ site.baseurl }}/contents/vi/chapter02/02_06_Scholze_Perfectoid/). Về giải thưởng cho cả sự nghiệp: [Giải Abel là gì?]({{ site.baseurl }}/contents/vi/chapter08/08_02_Giai_Abel_la_gi/).
 
 ---
 
@@ -258,14 +258,14 @@ Các giả thuyết Weil đã định hướng cả một thế hệ toán học
 
 ## Nguồn video và đọc thêm
 
-Bài này không có bộ tài liệu video riêng của khóa học.
+Bài này không có bộ tài liệu video riêng.
 
 1. Huy chương Fields 1978 của IMU (lời trích dẫn cho Deligne): [mathunion.org](https://www.mathunion.org/imu-awards/fields-medal/fields-medals-1978).
 2. Bách khoa: [Pierre Deligne](https://en.wikipedia.org/wiki/Pierre_Deligne); [Weil conjectures](https://en.wikipedia.org/wiki/Weil_conjectures).
 3. Giải Abel 2013 (giải cho cả sự nghiệp, khác Huy chương Fields): [abelprize.no/abel-prize-laureates/2013](https://abelprize.no/abel-prize-laureates/2013).
 4. Thông cáo của IAS (Abel 2013): [Pierre Deligne Awarded 2013 Abel Prize](https://www.ias.edu/press-releases/pierre-deligne-awarded-2013-abel-prize).
 5. Tìm trên arXiv: [Deligne Weil](https://arxiv.org/search/?query=Deligne+Weil&searchtype=all).
-6. Trong khóa học: [RH]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/); [Tổng quan về Giải Abel]({{ site.baseurl }}/contents/vi/chapter08/08_02_Giai_Abel_la_gi/).
+6. Trong tuyển tập: [RH]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/); [Tổng quan về Giải Abel]({{ site.baseurl }}/contents/vi/chapter08/08_02_Giai_Abel_la_gi/).
 
 <div class="textbook-statement" markdown="1">
 **Ghi nhớ:** Đây là tương tự giả thuyết Riemann của Weil trên trường hữu hạn, **không** phải giả thuyết Riemann cổ điển, **không** phải giả thuyết Hodge, **không** phải các giả thuyết chuẩn.
@@ -282,7 +282,7 @@ Bài này không có bộ tài liệu video riêng của khóa học.
 5. **N. Katz**, *The work of Pierre Deligne*, kỷ yếu ICM Helsinki 1978 (bài tổng quan vào thời điểm trao huy chương).
 6. Nền tảng SGA và đối đồng điều étale: Grothendieck–Artin; một giáo trình hiện đại (ví dụ bài giảng của Milne) để tham khảo, không bắt buộc đọc.
 7. Lời trích dẫn Giải Abel 2013 cho Pierre Deligne (abelprize.no).
-8. Trong khóa học: [RH]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/), [Scholze]({{ site.baseurl }}/contents/vi/chapter02/02_06_Scholze_Perfectoid/), [Langlands]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/).
+8. Trong tuyển tập: [RH]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/), [Scholze]({{ site.baseurl }}/contents/vi/chapter02/02_06_Scholze_Perfectoid/), [Langlands]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/).
 
 ---
 
@@ -290,7 +290,7 @@ Bài này không có bộ tài liệu video riêng của khóa học.
 
 - Tự tính $$Z(\mathbb{P}^n,T)$$. Đây là các giả thuyết Weil trong trường hợp không cần đối đồng điều, và giúp bạn quen với ký hiệu.
 - Đọc một bài giảng (một buổi) về công thức vết Lefschetz trong đối đồng điều étale trước khi đọc Weil I.
-- Bài seminar A3 (tùy chọn): viết một trang về "những gì còn mở sau Deligne" (các giả thuyết chuẩn, giả thuyết Hodge, motive, giả thuyết Riemann cổ điển), tách rõ Huy chương Fields 1978 với Giải Abel 2013.
+- Gợi ý viết (tùy chọn): viết một trang về "những gì còn mở sau Deligne" (các giả thuyết chuẩn, giả thuyết Hodge, motive, giả thuyết Riemann cổ điển), tách rõ Huy chương Fields 1978 với Giải Abel 2013.
 - Nếu bạn quan tâm đến dạng modular, hãy theo Ramanujan–Petersson đến các bài báo của Deligne, rồi đến Deligne–Serre cho trọng số một, và luôn ghi rõ số chiều của đa tạp được dùng.
 
 ## Video tham khảo

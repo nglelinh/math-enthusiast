@@ -25,7 +25,7 @@ After this lecture you should be able to:
 - Relate the proof to infinite descent and to divisibility by 2.
 - Adapt the idea to $$\sqrt{3}$$ or to $$\sqrt{p}$$ for a prime $$p$$, noting where the same parity trick needs generalization.
 - Avoid confusions such as “$$\sqrt{2}$$ is irrational because its decimal never ends.”
-- Write a clean proof-idea narrative for seminar practice.
+- Write a clean proof-idea narrative for practice.
 
 **Prerequisites.** Integers, even and odd, fractions in lowest terms, and the statement $$p^2=2q^2$$ as the algebraic form of $$\sqrt{2}=p/q$$. Proof by contradiction.
 
@@ -182,7 +182,7 @@ Terence Tao, in a [Big Think conversation](https://www.youtube.com/watch?v=OOMx2
 
 ## Knowledge extracted from video research
 
-Seminar-facing distillation (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/irrationality-sqrt2/analysis.md`.
+Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/irrationality-sqrt2/analysis.md`.
 
 ### Status
 
@@ -234,7 +234,7 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 1. Classical Greek tradition on incommensurability (secondary historical sources).  
 2. Any introduction to proofs textbook: chapter on contradiction and integers.  
 3. Hardy & Wright — *An Introduction to the Theory of Numbers* (context for related irrationalities).  
-4. Course: [Euclid infinitude]({{ site.baseurl }}/contents/en/chapter05/05_02_Euclid_Infinite_Primes/) for another classical number-theory proof idea; [Six Math Essentials]({{ site.baseurl }}/contents/en/chapter04/04_01_Six_Math_Essentials/) for Tao’s number-system framing.
+4. Related lesson: [Euclid infinitude]({{ site.baseurl }}/contents/en/chapter05/05_02_Euclid_Infinite_Primes/) for another classical number-theory proof idea; [Six Math Essentials]({{ site.baseurl }}/contents/en/chapter04/04_01_Six_Math_Essentials/) for Tao’s number-system framing.
 5. Terence Tao — Big Think OOMx2BHHWtE: https://www.youtube.com/watch?v=OOMx2BHHWtE
 
 ---
@@ -257,7 +257,7 @@ Full URL bibliography from video research: `research/video-research/irrationalit
 - Wikipedia — Proof that √2 is irrational: https://en.wikipedia.org/wiki/Square_root_of_2#Proofs_of_irrationality
 - MathWorld — Irrational Number: https://mathworld.wolfram.com/IrrationalNumber.html
 
-### Course
+### In this collection
 
 - Research pack: `research/video-research/irrationality-sqrt2/` (especially `references.md`, `learning_path.md`).
 

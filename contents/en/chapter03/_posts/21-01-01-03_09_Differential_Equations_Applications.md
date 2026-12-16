@@ -110,7 +110,7 @@ A problem is **well-posed** (Hadamard) if:
 
 Ill-posed problems are not “useless”—they appear in inverse problems (inferring the past from the present in heat flow; tomography with limited data)—but they require regularization ([Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), statistical priors).
 
-**Engineering stakes.** Continuous dependence means small measurement or manufacturing errors do not destroy predictions. Without it, simulation can amplify nonsense. Chaos in nonlinear ODEs shows sensitive dependence even in well-posed IVPs: uniqueness can coexist with practical unpredictability over long horizons ([Chaos, Ch.4]({{ site.baseurl }}/contents/en/chapter04/04_05_Chaos/) if present in course).
+**Engineering stakes.** Continuous dependence means small measurement or manufacturing errors do not destroy predictions. Without it, simulation can amplify nonsense. Chaos in nonlinear ODEs shows sensitive dependence even in well-posed IVPs: uniqueness can coexist with practical unpredictability over long horizons ([Chaos, Ch.4]({{ site.baseurl }}/contents/en/chapter04/04_05_Chaos/) if present in this collection).
 
 **Navier–Stokes Millennium problem** asks refined existence/smoothness questions in 3D—well-posedness in the strong sense is not fully settled for the equations that fly planes in CFD practice (which uses models, numerics, and engineering margins).
 
@@ -289,9 +289,9 @@ Full URL bibliography from video research (including secondary finds): `research
 14. MIT OCW 18.03: https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/
 15. Strang — Differential Equations and Linear Algebra resources: https://math.mit.edu/~gs/dela/
 
-### Course
+### In this collection
 
-16. Course: [Calculus]({{ site.baseurl }}/contents/en/chapter03/03_02_Calculus_Physics_Engineering/), [Fourier]({{ site.baseurl }}/contents/en/chapter03/03_08_Fourier_Signal_Processing/), [Navier–Stokes]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/), [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [Deng PDE (Ch.2)]({{ site.baseurl }}/contents/en/chapter02/02_12_Deng_PDE/) if exploring modern PDE research culture. Pack: `research/video-research/differential-equations-applications/`.
+16. Related lesson: [Calculus]({{ site.baseurl }}/contents/en/chapter03/03_02_Calculus_Physics_Engineering/), [Fourier]({{ site.baseurl }}/contents/en/chapter03/03_08_Fourier_Signal_Processing/), [Navier–Stokes]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/), [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [Deng PDE (Ch.2)]({{ site.baseurl }}/contents/en/chapter02/02_12_Deng_PDE/) if exploring modern PDE research culture. Pack: `research/video-research/differential-equations-applications/`.
 
 ## Further directions
 

@@ -14,7 +14,7 @@ In modern mathematics and theoretical physics, this “two-world dictionary” i
 
 > “Duality in mathematics is not a theorem, but a *principle*.”
 
-In physics the word carries equal weight: two theories with different fields, coupling constants, or even different spacetime dimensions can describe the exact same physical reality, turning a brutally strong-coupling regime on one side into an effortless weak-coupling calculation on the other. This lecture puts the whole **principle of duality** under one roof—from dual vector spaces and Fourier analysis to Poincaré duality, Gelfand/Spec, Langlands dual groups, mirror symmetry, S/T-duality, and AdS/CFT—always marking what is proved theorem, what is deep conjecture, and what is seminar slogan.
+In physics the word carries equal weight: two theories with different fields, coupling constants, or even different spacetime dimensions can describe the exact same physical reality, turning a brutally strong-coupling regime on one side into an effortless weak-coupling calculation on the other. This lecture puts the whole **principle of duality** under one roof—from dual vector spaces and Fourier analysis to Poincaré duality, Gelfand/Spec, Langlands dual groups, mirror symmetry, S/T-duality, and AdS/CFT—always marking what is proved theorem, what is deep conjecture, and what is a slogan.
 
 Read it after [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/). Cross-links run to the [Langlands program]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/), [Atiyah–Singer]({{ site.baseurl }}/contents/en/chapter08/08_11_Atiyah_Singer_Index/), and gauge analysis ([Uhlenbeck]({{ site.baseurl }}/contents/en/chapter08/08_04_Uhlenbeck_Gauge/)).
 
@@ -39,7 +39,7 @@ After this lecture you should be able to:
 - Give three physics examples (e.g. electric–magnetic duality, T-duality or S-duality at slogan level, AdS/CFT as holography).
 - Explain why dualities are **useful**: computational leverage, classification, and conceptual identification of “two theories.”
 - Avoid treating every duality as a proved theorem, and avoid confusing ordinary symmetry of one Lagrangian with equivalence of two theories.
-- Point to at least two places in this course where dualities already appear (Langlands dual group; index / characteristic-class culture).
+- Point to at least two places in this collection where dualities already appear (Langlands dual group; index / characteristic-class culture).
 
 **Prerequisites.** Linear algebra (dual spaces help); multivariable calculus. Topology and QFT are **not** assumed—slogans and pairings are enough. Pair with the mathematical-physics map for physical PDE/QFT context.
 
@@ -47,7 +47,7 @@ After this lecture you should be able to:
 
 ## 1. What kind of thing is a duality?
 
-A working definition for this course:
+A working definition for this collection:
 
 > A **duality** is a systematic correspondence that turns objects, statements, or whole theories into complementary ones—often by reversing arrows, flipping dimensions, or swapping “hard” and “easy” regimes—so that structure on one side controls structure on the other.
 
@@ -114,7 +114,7 @@ $$
 
 (or via a perfect pairing of cohomology groups of degrees $$k$$ and $$n-k$$). Intersection numbers, the **Hodge star** ($$k$$-forms ↔ $$(n-k)$$-forms), and classical EM dualities on forms are nearby cultures.
 
-This sits next to the course path **Hairy Ball → Euler characteristic → Poincaré–Hopf → Atiyah–Singer** in the [index theorem lecture]({{ site.baseurl }}/contents/en/chapter08/08_11_Atiyah_Singer_Index/): dualities that pair complementary degrees are topological cousins of index constraints. You need not prove Poincaré duality here; you need the **shape** of the statement.
+This sits next to the collection path **Hairy Ball → Euler characteristic → Poincaré–Hopf → Atiyah–Singer** in the [index theorem lecture]({{ site.baseurl }}/contents/en/chapter08/08_11_Atiyah_Singer_Index/): dualities that pair complementary degrees are topological cousins of index constraints. You need not prove Poincaré duality here; you need the **shape** of the statement.
 
 ---
 
@@ -221,7 +221,7 @@ Modern mind-set: often the smart question is not only “solve this equation,”
 
 ---
 
-## 8. A single dictionary (seminar cheat sheet)
+## 8. A single dictionary (cheat sheet)
 
 ```text
 Dual space V*           measuring  ↔  being measured
@@ -239,7 +239,7 @@ AdS/CFT                 bulk gravity ↔ boundary QFT
 
 ---
 
-## 9. Course landscape
+## 9. Where this fits in the collection
 
 | Lesson | Duality link |
 |--------|----------------|
@@ -276,7 +276,7 @@ AdS/CFT                 bulk gravity ↔ boundary QFT
 7. Polchinski / Becker–Becker–Schwarz — string dualities (physics side).  
 8. Maldacena; Aharony–Gubser–Maldacena–Ooguri–Oz — AdS/CFT reviews.  
 9. De Haro et al. — *Dualities in Physics* (philosophy and structure of dualities).  
-10. Course: [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [Langlands]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/), [Atiyah–Singer]({{ site.baseurl }}/contents/en/chapter08/08_11_Atiyah_Singer_Index/).
+10. Related lesson: [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [Langlands]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/), [Atiyah–Singer]({{ site.baseurl }}/contents/en/chapter08/08_11_Atiyah_Singer_Index/).
 
 ---
 
@@ -290,7 +290,7 @@ AdS/CFT                 bulk gravity ↔ boundary QFT
 - **Studio:** [Draw a duality dictionary]({{ site.baseurl }}/contents/en/chapter07/07_10_Explore_Duality_Dictionary/)  
 - **Research packs:** `research/video-research/mirror-symmetry/`, `ads-cft/`, `geometric-langlands-sduality/`.  
 - **Practice habit:** keep a three-column note—*dual pair / what is swapped / theorem vs conjecture*.  
-- **Seminar question:** Is index theory a duality? (Analytic index ↔ topological index is an *equality of invariants*, dual-adjacent but not the same as theory equivalence.)
+- **Question:** Is index theory a duality? (Analytic index ↔ topological index is an *equality of invariants*, dual-adjacent but not the same as theory equivalence.)
 
 ## Video tham khảo
 

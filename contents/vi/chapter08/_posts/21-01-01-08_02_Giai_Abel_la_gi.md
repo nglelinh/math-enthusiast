@@ -19,7 +19,7 @@ Nhưng nếu chỉ đọc tên người đoạt giải rồi gật gù "người
 
 ## Mục tiêu học tập
 
-Sau bài này, bạn có thể: mô tả vai trò thể chế của giải Abel và triết lý “ghi nhận đóng góp cả sự nghiệp” không giới hạn tuổi; so sánh chính xác Abel với Fields, Clay Millennium và các giải lớn khác; rút ra đối tượng và phương pháp toán học từ một câu citation ngắn; giải thích vì sao một bộ công cụ có thể xứng đáng nhận giải ngang với một định lý nổi tiếng; và dùng cách đọc của chương này (citation → đối tượng → một ý giải thích được → liên kết với khóa học) cho bất kỳ laureate gần đây nào.
+Sau bài này, bạn có thể: mô tả vai trò thể chế của giải Abel và triết lý “ghi nhận đóng góp cả sự nghiệp” không giới hạn tuổi; so sánh chính xác Abel với Fields, Clay Millennium và các giải lớn khác; rút ra đối tượng và phương pháp toán học từ một câu citation ngắn; giải thích vì sao một bộ công cụ có thể xứng đáng nhận giải ngang với một định lý nổi tiếng; và dùng cách đọc của chương này (citation → đối tượng → một ý giải thích được → liên kết với các bài khác) cho bất kỳ laureate gần đây nào.
 
 **Kiến thức nền.** Không cần chuyên sâu về nghiên cứu. Cần đọc được một đoạn tiếng Anh kỹ thuật ngắn và nhận ra tên các lĩnh vực lớn (lý thuyết số, tôpô, PDE, xác suất, toán rời rạc). [Tổng quan về Fields]({{ site.baseurl }}/contents/vi/chapter02/02_00_Tong_quan/) giúp so sánh, nhưng không bắt buộc đọc trước.
 
@@ -122,7 +122,7 @@ Một phép thử tư duy rất hiệu quả là đặt câu hỏi ngược: *n�
 1. **Đọc kỹ câu citation** nguyên bản (tốt nhất là đối chiếu trực tiếp trên `abelprize.no`).  
 2. **Nhận diện đối tượng toán học** nằm trong câu đó (đường cong elliptic, liên thông gauge, biên tự do, $$D$$-module…).  
 3. **Diễn đạt lại một ý chính** bằng ngôn ngữ đời thường trong một đoạn ngắn—đủ rõ để một người bạn cùng lớp đại học có thể gật đầu hiểu được trực giác.  
-4. **Nối sợi dây sang phần còn lại của khóa học:** Huy chương Fields ở Chương 02, bài toán Thiên niên kỷ ở Chương 01, ứng dụng ở Chương 03, vẻ đẹp toán học ở Chương 04, nghệ thuật chứng minh ở Chương 05, và toán học hiện đại ở Chương 06.
+4. **Nối sợi dây sang phần còn lại của tuyển tập:** Huy chương Fields ở Chương 02, bài toán Thiên niên kỷ ở Chương 01, ứng dụng ở Chương 03, vẻ đẹp toán học ở Chương 04, nghệ thuật chứng minh ở Chương 05, và toán học hiện đại ở Chương 06.
 
 Và hãy tránh hai cái bẫy quen thuộc: một là **kể chuyện anh hùng mà quên mất toán học**, hai là **khẳng định quá đà** (chứng minh tính modular cho đường cong elliptic không có nghĩa là Chương trình Langlands đã xong; định lý CKN của Caffarelli không phải lời giải bài toán Thiên niên kỷ Navier–Stokes; và Giải Abel 2021 của Lovász–Wigderson không giải quyết P vs NP).
 

@@ -139,7 +139,7 @@ With **Robert Kohn** and **Louis Nirenberg**, Caffarelli proved **partial regula
 
 This is among the deepest partial results on NS regularity—and still **short of** global smoothness for all smooth initial data in 3D, which remains a [Clay Millennium Problem]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/).
 
-### Three-axis comparison (seminar gold)
+### Three-axis comparison
 
 | Axis | Question | Status |
 |------|----------|--------|
@@ -235,7 +235,7 @@ Complete list: `research/video-research/caffarelli-pde/references.md`.
 1. Abel Prize 2023 — [abelprize.no/abel-prize-laureates/2023](https://abelprize.no/abel-prize-laureates/2023).  
 2. Free-boundary surveys and Caffarelli’s papers on the obstacle problem; Monge–Ampère regularity literature.  
 3. Caffarelli–Kohn–Nirenberg, partial regularity of suitable weak solutions of Navier–Stokes.  
-4. C. Fefferman, Clay Millennium description of NS; course NS and Deng lectures.
+4. C. Fefferman, Clay Millennium description of NS; the NS and Deng lessons in this collection.
 
 ---
 
@@ -244,14 +244,14 @@ Complete list: `research/video-research/caffarelli-pde/references.md`.
 
 A recurring method in free-boundary and singularity theory: **zoom in** at a candidate bad point until the picture stabilizes to a homogeneous limit problem. Classification of those limits yields regularity or identifies possible singular shapes. Caffarelli’s school made this philosophy algorithmic for free boundaries—parallel in spirit (not identical in equation) to geometric blow-ups elsewhere in geometric analysis.
 
-## Seminar prompt
+## Question to try
 
 Explain, without formulas, why zooming in might turn a curved free boundary into a cone or half-space problem that is easier to classify.
 
 ## Further directions
 
 - Engineering analogy: phase-change simulation vs theorem.  
-- Seminar table: Millennium NS / CKN / free-boundary regularity.  
+- Comparison table: Millennium NS / CKN / free-boundary regularity.  
 - Compare with a related [Fields essay]({{ site.baseurl }}/contents/en/chapter02/02_00_Overview/).  
 - Note the open Millennium NS problem as a precise neighbor of CKN.  
 - Next: [Michel Talagrand]({{ site.baseurl }}/contents/en/chapter08/08_09_Talagrand_Probability/).
@@ -263,7 +263,7 @@ In the classical obstacle problem, a membrane is stretched above an obstacle; th
 
 ## Partial regularity and Navier–Stokes neighbors
 
-The Clay Millennium problem on 3D Navier–Stokes asks for global regularity (or a blow-up example) for smooth finite-energy data. Caffarelli–Kohn–Nirenberg proved **partial regularity** for suitable weak solutions: the singular set, if nonempty, has parabolic Hausdorff dimension small enough to be “rare.” That is not a solution of the Millennium problem; it is a sharp constraint on how bad singularities could be. Seminar essays should never collapse “partial regularity” into “NS is solved.”
+The Clay Millennium problem on 3D Navier–Stokes asks for global regularity (or a blow-up example) for smooth finite-energy data. Caffarelli–Kohn–Nirenberg proved **partial regularity** for suitable weak solutions: the singular set, if nonempty, has parabolic Hausdorff dimension small enough to be “rare.” That is not a solution of the Millennium problem; it is a sharp constraint on how bad singularities could be. Written summaries should never collapse “partial regularity” into “NS is solved.”
 
 ## Monge–Ampère and fully nonlinear regularity
 
@@ -276,7 +276,7 @@ Caffarelli also transformed regularity theory for **Monge–Ampère** equations 
 3. **Partial regularity** = smooth almost everywhere, with dimension bounds on the bad set.
 4. **Prize-level analysis** often improves the *map of possible singularities*, not only existence of classical solutions.
 
-## Seminar table (fill in class)
+## Comparison table (fill in yourself)
 
 | Theme | Toy model | Hard cousin | What “regularity” means |
 | --- | --- | --- | --- |

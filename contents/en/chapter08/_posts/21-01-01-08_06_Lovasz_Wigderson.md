@@ -137,13 +137,13 @@ Lovász’s structural/geometric graph theory and Wigderson’s pseudorandomness
 
 [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/) remains open. Abel 2021 does **not** resolve it. Lovász–Wigderson work is the **toolkit and worldview** surrounding computational hardness: positive results, structural theory, randomness, optimization, and the mathematical legitimacy of discrete complexity.
 
-A healthy seminar habit: list three “positive” TCS theorems that do not need a resolution of P vs NP (local lemma applications; expander constructions; interactive proof theorems; approximation algorithms under complexity assumptions; …). Lifetime mathematics includes the architecture of a field, not only its Everest.
+A healthy habit: list three “positive” TCS theorems that do not need a resolution of P vs NP (local lemma applications; expander constructions; interactive proof theorems; approximation algorithms under complexity assumptions; …). Lifetime mathematics includes the architecture of a field, not only its Everest.
 
 ### Hardness as a mathematical object
 
 Even without settling P vs NP, complexity theory treats **hardness** as something one can *use*: reductions, completeness, conditional lower bounds, and cryptographic assumptions. Wigderson’s program often turns hardness into a constructive resource—pseudorandom generators that fool efficient tests—so that algorithmic design and lower-bound thinking become two faces of one subject. Lovász’s combinatorial optimization similarly treats discrete structure as geometry: polytopes, dualities, and approximation thresholds that are theorems, not mere heuristics.
 
-For this course, the moral is aligned with Chapter 01’s open problems: **an unsolved flagship does not make a field empty**. Around P vs NP sits a mature mathematical civilization.
+For this collection, the moral is aligned with Chapter 01’s open problems: **an unsolved flagship does not make a field empty**. Around P vs NP sits a mature mathematical civilization.
 
 ---
 
@@ -229,7 +229,7 @@ Complete list: `research/video-research/lovasz-wigderson/references.md`.
 1. Abel Prize 2021 — [abelprize.no/abel-prize-laureates/2021](https://abelprize.no/abel-prize-laureates/2021).  
 2. A. Wigderson, *Mathematics and Computation* (Princeton).  
 3. N. Alon–J. Spencer, *The Probabilistic Method*; S. Arora–B. Barak, *Computational Complexity*.  
-4. Course: [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/); [graphs]({{ site.baseurl }}/contents/en/chapter03/03_06_Graph_Theory_Networks/).
+4. Related lesson: [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/); [graphs]({{ site.baseurl }}/contents/en/chapter03/03_06_Graph_Theory_Networks/).
 
 ---
 
@@ -238,7 +238,7 @@ Complete list: `research/video-research/lovasz-wigderson/references.md`.
 
 Theoretical computer science treats **computational hardness** not as an annoyance but as a resource and a structure theory. One-way functions (if they exist) enable cryptography; average-case hardness differs from worst-case NP-completeness; fine-grained hypotheses refine P vs NP into precise running-time barriers. Lovász’s combinatorial geometry and Wigderson’s complexity worldview together show discrete mathematics generating **definitions as deep as any continuum theory**.
 
-## Seminar prompt
+## Question to try
 
 List three theorems in TCS that remain interesting even if P = NP (e.g. communication complexity lower bounds, or coding theory limits). Explain why in two sentences each.
 

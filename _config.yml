@@ -64,6 +64,14 @@ exclude:
   - SETUP.md
   - CONTRIBUTING.md
   - DEPLOYMENT.md
+  # Planning notes from an earlier seminar format; kept in the repo, not published.
+  - syllabus.md
+  - curriculum.md
+  - alignment_report.md
+  - design_rationale.md
+  - course_passport.yaml
+  - teaching
+  - assignments
 
 # Login with Mezon (Cloudflare Pages Functions in functions/; see MEZON_LOGIN.md).
 # _config.cloudflare.yml turns it on for the Cloudflare build.

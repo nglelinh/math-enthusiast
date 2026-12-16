@@ -171,7 +171,7 @@ Sơ đồ này là nội dung chính trong cách nhìn của Kapustin–Witten.
 
 ---
 
-## 7. Bản đồ khóa học
+## 7. Liên hệ trong tuyển tập
 
 | Bài | Liên hệ |
 |-----|----------|
@@ -242,7 +242,7 @@ Trạng thái phụ đề: `research/video-research/geometric-langlands-sduality
 2. Frenkel — https://arxiv.org/abs/hep-th/0512172  
 3. Gukov–Witten — https://arxiv.org/abs/hep-th/0612073  
 4. Hausel–Thaddeus — https://arxiv.org/abs/math/0205236  
-5. Khóa: [Langlands / Ngô]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/)  
+5. Bài liên quan: [Langlands / Ngô]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/)  
 6. Gói: `research/video-research/geometric-langlands-sduality/`  
 
 ## Video tham khảo

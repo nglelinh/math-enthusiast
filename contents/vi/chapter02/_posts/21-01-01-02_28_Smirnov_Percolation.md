@@ -159,7 +159,7 @@ Video dài khoảng 38 giây (có thuyết minh tiếng Việt): nối giới h�
 - Chỉ mục Fields Medal IMU: [https://www.mathunion.org/imu-awards/fields-medal](https://www.mathunion.org/imu-awards/fields-medal)
 - Wikipedia: [Stanislav Smirnov](https://en.wikipedia.org/wiki/Stanislav_Smirnov)
 - arXiv: [0909.4499](https://arxiv.org/abs/0909.4499) (Smirnov, percolation tới hạn); [0910.2045](https://arxiv.org/abs/0910.2045) (Chelkak–Smirnov, Ising); tìm [Smirnov percolation Cardy](https://arxiv.org/search/?query=Smirnov+percolation+Cardy&searchtype=all)
-- Khóa học: [Werner / SLE]({{ site.baseurl }}/contents/vi/chapter02/02_30_Werner_SLE/), [Duminil-Copin]({{ site.baseurl }}/contents/vi/chapter02/02_19_Duminil_Copin_Phase_Transitions/), [Villani]({{ site.baseurl }}/contents/vi/chapter02/02_29_Villani_Landau_Boltzmann/)
+- Bài liên quan: [Werner / SLE]({{ site.baseurl }}/contents/vi/chapter02/02_30_Werner_SLE/), [Duminil-Copin]({{ site.baseurl }}/contents/vi/chapter02/02_19_Duminil_Copin_Phase_Transitions/), [Villani]({{ site.baseurl }}/contents/vi/chapter02/02_29_Villani_Landau_Boltzmann/)
 
 ---
 
@@ -171,7 +171,7 @@ Video dài khoảng 38 giây (có thuyết minh tiếng Việt): nối giới h�
 4. **O. Schramm**, “Scaling limits of loop-erased random walks and uniform spanning trees,” *Israel J. Math.* 118 (2000), 221–288.
 5. **D. Chelkak and S. Smirnov**, “Universality in the 2D Ising model and conformal invariance of fermionic observables,” *Invent. Math.* 189 (2012), 515–580, arXiv:0910.2045.
 6. **S. Smirnov**, “Conformal invariance in random cluster models. I. Holomorphic fermions in the Ising model,” *Ann. of Math.* 172 (2010), 1441–1473.
-7. Wikipedia, [Stanislav Smirnov](https://en.wikipedia.org/wiki/Stanislav_Smirnov); chân dung khóa học [Werner]({{ site.baseurl }}/contents/vi/chapter02/02_30_Werner_SLE/) và [Duminil-Copin]({{ site.baseurl }}/contents/vi/chapter02/02_19_Duminil_Copin_Phase_Transitions/).
+7. Wikipedia, [Stanislav Smirnov](https://en.wikipedia.org/wiki/Stanislav_Smirnov); chân dung trong tuyển tập [Werner]({{ site.baseurl }}/contents/vi/chapter02/02_30_Werner_SLE/) và [Duminil-Copin]({{ site.baseurl }}/contents/vi/chapter02/02_19_Duminil_Copin_Phase_Transitions/).
 
 ---
 

@@ -219,7 +219,7 @@ Using only the Ch.1 status table and Ch.2 slogans (not a press release alone), w
 3. One sentence on Wang–Zahl dimension 3.  
 4. One sentence on what remains open.
 
-Optional media (log what you watched and one claim you verified against the course):
+Optional media (log what you watched and one claim you verified against the collection):
 
 - **2025 story (EN, ~15 min):** [Quanta Kakeya](https://www.youtube.com/watch?v=5J3tYU_-IZI) — list the four tower levels (Kakeya → restriction → Bochner–Riesz → local smoothing) and one sentence on “grains.”  
 - **Hausdorff formal (EN):** [CHALK part 1](https://www.youtube.com/watch?v=LJcWhcM4okQ&t=19s) (~13 min); [part 2 / MDP](https://www.youtube.com/watch?v=FQXbRGmAbUY) (~9 min).  
@@ -227,7 +227,7 @@ Optional media (log what you watched and one claim you verified against the cour
 - Geometry-first (VI, ~15 min): [Pham Manh Tuyen](https://www.youtube.com/watch?v=XUkfpgFakMQ).  
 - Race-history (VI, ~9 min): [TOÁN PRO](https://www.youtube.com/watch?v=pxVMKoZsVc8) from **t≈3:38**.
 
-**Success criterion:** four sentences + one media note with a *course-checked* correction if captions err.
+**Success criterion:** four sentences + one media note with a *lesson-checked* correction if captions err.
 
 ### Experiment E — δ-tube intuition (stretch, 30–60 min)
 
@@ -290,7 +290,7 @@ Use videos for **orientation and research culture**, not as proof substitutes. F
 
 Complete URL bibliography: `research/video-research/explore-kakeya/references.md`.
 
-## 8. References and course links
+## 8. References and related lessons
 
 
 ### Video research pack (all URLs)
@@ -309,7 +309,7 @@ Complete list: `research/video-research/explore-kakeya/references.md`.
 10. Wikipedia — Kakeya set — https://en.wikipedia.org/wiki/Kakeya_set  
 11. Research pack folder: `research/video-research/explore-kakeya/`.
 
-1. Course: [Ch.1 Kakeya map]({{ site.baseurl }}/contents/en/chapter01/01_08_Kakeya_Conjecture/), [Ch.2 Wang]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/).  
+1. Related lesson: [Ch.1 Kakeya map]({{ site.baseurl }}/contents/en/chapter01/01_08_Kakeya_Conjecture/), [Ch.2 Wang]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/).  
 2. Besicovitch’s classical constructions; Davies on planar dimension (standard harmonic-analysis references).  
 3. Wang–Zahl, arXiv:2502.17655 (existence and statement level—do not claim to have read all 100+ pages unless you did).  
 4. Nearby studio: [sphere packing]({{ site.baseurl }}/contents/en/chapter07/07_03_Explore_Sphere_Packing/).

@@ -35,7 +35,7 @@ Sau bài học, bạn có thể:
 
 **Kiến thức cần có.** Đại số tuyến tính (ma trận, định thức), đạo hàm riêng và khái niệm đa tạp trơn cơ bản.
 
-**Liên hệ với khóa học.** So sánh kiểu huy chương "cho nền tảng" (Pardon, [Scholze]({{ site.baseurl }}/contents/vi/chapter02/02_06_Scholze_Perfectoid/)) với kiểu huy chương "cho một giả thuyết nổi tiếng". Có thể đọc cùng bài [Mirzakhani]({{ site.baseurl }}/contents/vi/chapter02/02_05_Mirzakhani_Moduli/), nơi không gian moduli được hiểu theo nghĩa khác (moduli của mặt Riemann).
+**Liên hệ trong tuyển tập.** So sánh kiểu huy chương "cho nền tảng" (Pardon, [Scholze]({{ site.baseurl }}/contents/vi/chapter02/02_06_Scholze_Perfectoid/)) với kiểu huy chương "cho một giả thuyết nổi tiếng". Có thể đọc cùng bài [Mirzakhani]({{ site.baseurl }}/contents/vi/chapter02/02_05_Mirzakhani_Moduli/), nơi không gian moduli được hiểu theo nghĩa khác (moduli của mặt Riemann).
 
 ---
 
@@ -225,14 +225,14 @@ Danh mục URL đầy đủ (gồm mọi link dùng khi tìm video): `research/v
 
 ### Gói nghiên cứu
 
-14. Gói khóa học: `research/video-research/Pardon_Symplectic/`.
+14. Bộ tư liệu: `research/video-research/Pardon_Symplectic/`.
 
 1. IMU, Huy chương Fields 2026, John Pardon (trích dẫn chính thức).
 2. Các bài báo chọn lọc của Pardon về chu trình ảo và tôpô symplectic.
 3. Tài liệu nền: D. McDuff, D. Salamon, *J-holomorphic Curves and Symplectic Topology*; các bài tổng quan về Floer/Fukaya.
 4. Thông cáo của trường và của Simons Center (2026).
 5. **Video nguồn (reel ICM 2026):** [2026 Fields Medal Lecture: John Pardon](https://www.facebook.com/reel/1666056391140628). Slide về logarithmic derived regularity (truy cập 2026-08-03). Nội dung được viết lại từ hình ảnh; reel không có phụ đề chính thức.
-6. Trong khóa học: [Scholze]({{ site.baseurl }}/contents/vi/chapter02/02_06_Scholze_Perfectoid/), [Mirzakhani]({{ site.baseurl }}/contents/vi/chapter02/02_05_Mirzakhani_Moduli/), [Tổng quan Chương 2]({{ site.baseurl }}/contents/vi/chapter02/).
+6. Trong tuyển tập: [Scholze]({{ site.baseurl }}/contents/vi/chapter02/02_06_Scholze_Perfectoid/), [Mirzakhani]({{ site.baseurl }}/contents/vi/chapter02/02_05_Mirzakhani_Moduli/), [Tổng quan Chương 2]({{ site.baseurl }}/contents/vi/chapter02/).
 
 ---
 

@@ -207,7 +207,7 @@ To preserve distances among $$N$$ points, JL-scale targets $$k\sim C\varepsilon^
 
 ## Knowledge extracted from video research
 
-Seminar-facing distillation (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/high-dimensional-geometry/analysis.md`.
+Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/high-dimensional-geometry/analysis.md`.
 
 ### Status
 
@@ -259,7 +259,7 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 2. Boucheron, Lugosi, Massart. *Concentration Inequalities*.
 3. Dasgupta & Gupta expositions of Johnson–Lindenstrauss.
 4. Ball. Elementary high-d volume essays; geometric functional analysis introductions.
-5. Course links: [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/), [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/), [Optimal transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/).
+5. Related lessons: [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/), [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/), [Optimal transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/).
 
 ---
 
@@ -280,7 +280,7 @@ Full URL bibliography from video research: `research/video-research/high-dimensi
 - Wikipedia — Curse of dimensionality: https://en.wikipedia.org/wiki/Curse_of_dimensionality
 - Wikipedia — High-dimensional statistics: https://en.wikipedia.org/wiki/High-dimensional_statistics
 
-### Course
+### In this collection
 
 - Research pack: `research/video-research/high-dimensional-geometry/` (especially `references.md`, `learning_path.md`).
 

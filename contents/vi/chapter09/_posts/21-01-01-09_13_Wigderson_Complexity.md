@@ -43,7 +43,7 @@ Ba ý tưởng toán học chính trong công trình của Wigderson:
 
 Giải Abel 2021 tôn vinh Lovász và Wigderson vì đã đưa toán rời rạc và khoa học máy tính lý thuyết vào vị trí trung tâm của toán học hiện đại. Giải Turing 2023 đặt ánh nhìn của cộng đồng tính toán vào vai trò dẫn dắt của Wigderson trong lý thuyết độ phức tạp: tính ngẫu nhiên, mối liên hệ với độ phức tạp mạch, hệ chứng minh, thuật toán, và nhiều thập niên xây dựng cả một lĩnh vực (kể cả cuốn sách phổ biến *Mathematics and Computation*).
 
-Với khóa học này, việc một người nhận cả hai giải là ví dụ rất đáng giá. Nhiều sinh viên nghĩ “Turing là kỹ thuật” còn “Abel là toán thuần”, và đây là phản ví dụ: cùng một nhóm định lý về đồ thị giãn, khử ngẫu nhiên và chứng minh tương tác thuộc về **cả hai** thế giới.
+Với tuyển tập này, việc một người nhận cả hai giải là ví dụ rất đáng giá. Nhiều sinh viên nghĩ “Turing là kỹ thuật” còn “Abel là toán thuần”, và đây là phản ví dụ: cùng một nhóm định lý về đồ thị giãn, khử ngẫu nhiên và chứng minh tương tác thuộc về **cả hai** thế giới.
 
 ---
 
@@ -223,7 +223,7 @@ Video gợi ý, dùng để làm quen với bối cảnh chứ không thay cho c
 1. ACM Turing Award 2023 — Avi Wigderson — [amturing.acm.org](https://amturing.acm.org/).  
 2. Abel Prize 2021 — Lovász & Wigderson — [abelprize.no](https://abelprize.no/).  
 3. A. Wigderson, *Mathematics and Computation* (Princeton); Arora–Barak, *Computational Complexity*; bài tổng quan của Vadhan về tính giả ngẫu nhiên.  
-4. Trong khóa: [Abel Lovász–Wigderson]({{ site.baseurl }}/contents/vi/chapter08/08_06_Lovasz_Wigderson/); [độ phức tạp]({{ site.baseurl }}/contents/vi/chapter06/06_07_Complexity_Theory/); [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/); [Yao]({{ site.baseurl }}/contents/vi/chapter09/09_08_Yao_Complexity/).
+4. Trong tuyển tập: [Abel Lovász–Wigderson]({{ site.baseurl }}/contents/vi/chapter08/08_06_Lovasz_Wigderson/); [độ phức tạp]({{ site.baseurl }}/contents/vi/chapter06/06_07_Complexity_Theory/); [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/); [Yao]({{ site.baseurl }}/contents/vi/chapter09/09_08_Yao_Complexity/).
 
 ---
 

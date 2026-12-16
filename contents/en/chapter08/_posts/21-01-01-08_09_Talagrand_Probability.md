@@ -24,7 +24,7 @@ From **concentration of measure** and **generic chaining** to a complete, rigoro
 
 ## Learning objectives
 
-After this lecture you should be able to state concentration of measure for Lipschitz functions of many independent variables at slogan level; explain why high dimension often makes observables “almost constant”; name applications in learning theory, random graphs, and high-dimensional geometry; describe spin-glass mathematics as making rigorous parts of the Parisi picture; and connect these ideas to [high-dimensional geometry]({{ site.baseurl }}/contents/en/chapter06/06_08_High_Dimensional_Geometry/) and [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/) in this course.
+After this lecture you should be able to state concentration of measure for Lipschitz functions of many independent variables at slogan level; explain why high dimension often makes observables “almost constant”; name applications in learning theory, random graphs, and high-dimensional geometry; describe spin-glass mathematics as making rigorous parts of the Parisi picture; and connect these ideas to [high-dimensional geometry]({{ site.baseurl }}/contents/en/chapter06/06_08_High_Dimensional_Geometry/) and [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/) in this collection.
 
 **Prerequisites.** Basic probability (expectation, variance, independence) and the idea of Lipschitz continuity: $$\lvert f(x)-f(y)\rvert \le L\, d(x,y)$$. Linear algebra helps for high-dimensional intuition.
 
@@ -227,7 +227,7 @@ Complete list: `research/video-research/talagrand-probability/references.md`.
 1. Abel Prize 2024 — [abelprize.no](https://abelprize.no/) (citation page for Michel Talagrand).  
 2. M. Talagrand monographs on concentration and spin glasses; surveys on high-dimensional probability (Vershynin; Wainwright; Boucheron–Lugosi–Massart).  
 3. Expository notes such as Guédon–Prochno and related Abel-year surveys.  
-4. Course: [high-dim geometry]({{ site.baseurl }}/contents/en/chapter06/06_08_High_Dimensional_Geometry/); [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/); [probability applications]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/).
+4. Related lesson: [high-dim geometry]({{ site.baseurl }}/contents/en/chapter06/06_08_High_Dimensional_Geometry/); [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/); [probability applications]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/).
 
 ---
 
@@ -236,7 +236,7 @@ Complete list: `research/video-research/talagrand-probability/references.md`.
 
 Classical probability often stops at laws of large numbers. Modern high-dimensional work lives in **tail bounds**: how fast is the probability of a large deviation decaying? Sub-Gaussian and sub-exponential regimes organize proofs across statistics and CS. Talagrand’s contribution is not a single inequality name to memorize—it is a portable method for converting geometric Lipschitz structure into tail control.
 
-## Seminar prompt
+## Question to try
 
 State Hoeffding’s inequality at slogan level and explain one place a learning-theory proof would use a similar tail bound.
 
@@ -268,13 +268,13 @@ Talagrand’s work sits in this abstraction layer: one learns a *method*, not on
 
 ## Spin glasses and rigorous statistical mechanics
 
-Spin glass models (Sherrington–Kirkpatrick and relatives) proposed rich predicted structure from physics (replica symmetry breaking). Turning predictions into theorems required new probabilistic technology. Abel 2024 recognizes work that made parts of this landscape mathematically solid. For the course, the LO6 message is central: **physics intuition can lead; proof standards still decide what is theorem.**
+Spin glass models (Sherrington–Kirkpatrick and relatives) proposed rich predicted structure from physics (replica symmetry breaking). Turning predictions into theorems required new probabilistic technology. Abel 2024 recognizes work that made parts of this landscape mathematically solid. For the collection, the LO6 message is central: **physics intuition can lead; proof standards still decide what is theorem.**
 
 ## Machine learning cross-links
 
 Generalization bounds, random feature models, and high-dimensional statistics routinely need concentration of empirical processes. You need not reproduce Talagrand’s sharpest forms to use the moral: control Lipschitz complexity, then integrate tails. See also [high-dimensional geometry]({{ site.baseurl }}/contents/en/chapter06/06_08_High_Dimensional_Geometry/) and [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/).
 
-## Seminar micro-proof (sketch)
+## Micro-proof (sketch)
 
 State Hoeffding for bounded independent summands; identify the Lipschitz constant of $$x\mapsto \sum x_i$$ in $$\ell_\infty$$ or related norms; rewrite the bound as a concentration statement for a Lipschitz function of independent coordinates. This is training wheels for reading modern high-dimensional probability notes.
 

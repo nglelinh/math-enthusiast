@@ -12,11 +12,11 @@ Step into a modern mathematics library and it is easy to feel overwhelmed: prime
 
 In a [Big Think conversation](https://www.youtube.com/watch?v=OOMx2BHHWtE) introducing his forthcoming book *Six Math Essentials*, Terence Tao offers a far more welcoming picture. Rather than splintering the subject into hundreds of narrow subfields, he organizes a huge stretch of mathematics around **six familiar main parts**: numbers, algebra, geometry, probability, analysis, and dynamics. Each main part begins with an everyday question—how many, how to combine operations, how to measure space, how to live with uncertainty—and then matures over centuries into a razor-sharp language for clear thought.
 
-This lecture is a **course map**, not an endorsement of one textbook and not a claim that Tao's six themes exhaust mathematics. The main parts do not replace the Clay problems, the Fields portraits, or the proof essays elsewhere on the site. They give those pages a **shared grammar**. Once you can name which ancient main part a modern story is practicing, you can travel across every chapter without losing the plot.
+This lecture is a **map of the collection**, not an endorsement of one textbook and not a claim that Tao's six themes exhaust mathematics. The main parts do not replace the Clay problems, the Fields portraits, or the proof essays elsewhere on the site. They give those pages a **shared grammar**. Once you can name which ancient main part a modern story is practicing, you can travel across every chapter without losing the plot.
 
 **Watch.** [One of the world's greatest mathematicians explains 6 essential concepts of math](https://www.youtube.com/watch?v=OOMx2BHHWtE) (Terence Tao, Big Think). Paraphrases below follow that conversation; they are not invented quotations.
 
-**Research note.** Course pack: `research/video-research/tao-six-essentials/`.
+**Research note.** Research pack: `research/video-research/tao-six-essentials/`.
 
 ---
 
@@ -28,7 +28,7 @@ After this lecture you should be able to:
 - Explain, in a sentence each, how number systems extend ($$\mathbb{N}\to\mathbb{Z}\to\mathbb{Q}\to\mathbb{R}\to\mathbb{C}$$) and why the $$\sqrt{2}$$ shock belongs to that story.
 - Distinguish **almost-sure eventual occurrence** from a **usable waiting time**, using the infinite-monkeys thought experiment.
 - Connect one “curiosity first” story (parallel postulate, sphere packing, or compressed sensing) to a later scientific or technological use—without claiming mathematics always pays on a schedule.
-- Navigate from this hub into the course essays on [$$\sqrt{2}$$]({{ site.baseurl }}/contents/en/chapter05/05_06_Irrationality_Sqrt2/), [infinity]({{ site.baseurl }}/contents/en/chapter04/04_02_Infinity/), [sphere packing]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/), [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/), [Navier–Stokes]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/), [probability]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/), and [mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/).
+- Navigate from this hub into the collection essays on [$$\sqrt{2}$$]({{ site.baseurl }}/contents/en/chapter05/05_06_Irrationality_Sqrt2/), [infinity]({{ site.baseurl }}/contents/en/chapter04/04_02_Infinity/), [sphere packing]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/), [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/), [Navier–Stokes]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/), [probability]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/), and [mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/).
 
 **Prerequisites.** Comfort with high-school numbers, a little algebra, and the idea that a proof is an argument rather than a calculation. No graduate analysis is required.
 
@@ -53,7 +53,7 @@ The real magic of modern mathematics happens at the **intersections**: MRI compr
 
 Tao’s starting observation is modest and useful. The six themes are old—some prehistoric, some a few centuries old—and they remain the words mathematicians reach for when a new subject has to be explained to a non-specialist. Strip away the technical clothing and you are left with ideas that are almost embarrassingly intuitive: how many, how to operate, how to measure space, how to live with uncertainty, how to control error and infinity, how things change in time. The sophistication is in the **language**, not in a secret seventh ingredient.
 
-The list is a spine, not a census. Category theory, logic, and combinatorics are not expelled; they often appear as ways of talking *across* the main parts. This course already has other spines: famous unsolved problems, prize portraits, world-changing applications, famous proofs. Use the six essentials when you want to ask, “Which ancient habit of mind is this modern page still practicing?”
+The list is a spine, not a census. Category theory, logic, and combinatorics are not expelled; they often appear as ways of talking *across* the main parts. This collection already has other spines: famous unsolved problems, prize portraits, world-changing applications, famous proofs. Use the six essentials when you want to ask, “Which ancient habit of mind is this modern page still practicing?”
 
 ---
 
@@ -68,7 +68,7 @@ The deeper story is that numbers **take on a life of their own**—every time an
 - Then comes the ancient shock: the diagonal of a unit square has length $$\sqrt{2}$$, yet no integers $$p, q$$ satisfy $$(p/q)^2 = 2$$. The Latin label *irrational* ("not a ratio") records how unsettling that felt. Filling all such gaps yields the real numbers $$\mathbb{R}$$.
 - Finally, $$x^2 + 1 = 0$$ has no real root, giving birth to the complex numbers $$\mathbb{C}$$ with $$i^2 = -1$$—initially dismissed as "imaginary," yet later becoming the native tongue of electromagnetism, signal processing, and quantum mechanics.
 
-**Course landing.** The proof that $$\sqrt{2}$$ is not a ratio is a Chapter 5 classic: [Irrationality of $$\sqrt{2}$$]({{ site.baseurl }}/contents/en/chapter05/05_06_Irrationality_Sqrt2/). The same extension story—new numbers invented so equations close, then unexpectedly useful—is the number-system moral of that essay.
+**In this collection.** The proof that $$\sqrt{2}$$ is not a ratio is a Chapter 5 classic: [Irrationality of $$\sqrt{2}$$]({{ site.baseurl }}/contents/en/chapter05/05_06_Irrationality_Sqrt2/). The same extension story—new numbers invented so equations close, then unexpectedly useful—is the number-system moral of that essay.
 
 ---
 
@@ -109,7 +109,7 @@ Geometry is, literally, Earth-measurement. Distances, angles, and **similarity**
 
 The curiosity-driven sequel is the **parallel postulate**. Euclid’s other axioms feel inevitable; the claim that through a point off a line there is exactly one parallel does not. Drop it and two consistent geometries appear: **spherical** geometry, where great circles always meet (no parallels, triangle angle sum $$> 180^\circ$$), and **hyperbolic** geometry, where infinitely many parallels exist (triangle angle sum $$< 180^\circ$$). Once “the” geometry is no longer unique, curved spaces of every kind become thinkable. Riemannian geometry then supplies the language Einstein needed: mass–energy tells spacetime how to curve. The equations are brutal to solve—even two colliding black holes strain supercomputers—but they are natural to *state* once the geometric vocabulary exists.
 
-**Course landings.** Non-Euclidean shock lives with [strange geometry]({{ site.baseurl }}/contents/en/chapter04/04_06_Strange_Geometry/). The packing sequel of the same chapter of Tao’s talk—Kepler’s cannonballs, Hales’s computer-assisted 3D proof, then discrete high-dimensional packings as wireless codes—lands in [Viazovska]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/) and the [sphere-packing studio]({{ site.baseurl }}/contents/en/chapter07/07_03_Explore_Sphere_Packing/).
+**In this collection.** Non-Euclidean shock lives with [strange geometry]({{ site.baseurl }}/contents/en/chapter04/04_06_Strange_Geometry/). The packing sequel of the same chapter of Tao’s talk—Kepler’s cannonballs, Hales’s computer-assisted 3D proof, then discrete high-dimensional packings as wireless codes—lands in [Viazovska]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/) and the [sphere-packing studio]({{ site.baseurl }}/contents/en/chapter07/07_03_Explore_Sphere_Packing/).
 
 ---
 
@@ -119,7 +119,7 @@ School word problems are sanitized: Annie has thirty apples and nothing is in do
 
 The subject’s origin story, as Tao tells it, is gambling correspondence: if you can compute the odds you can (in the long run) avoid being the person who cannot. It then escaped the casino. Any system too complicated for a complete mechanistic model—markets, a drug trial, a genetic lottery—invites a stochastic description. Probability works best on events that repeat often enough to estimate frequencies. **Once-in-a-century** events are a poorer fit; mathematics for truly rare disasters is still being built. Against that sobriety sits a miracle: **universality**. Sum 100 dice rolls, measurement noise in a lab, or height influenced by hundreds of independent genes, and wildly different microscopic mechanisms all converge to the exact same Gaussian bell curve (the Central Limit Theorem).
 
-**Course landing.** [Probability and data science]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/). The analysis main part will immediately warn you not to confuse “probability one” with “soon.”
+**In this collection.** [Probability and data science]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/). The analysis main part will immediately warn you not to confuse “probability one” with “soon.”
 
 ---
 
@@ -139,7 +139,7 @@ The **infinite monkeys** theorem is the same caution in another costume. If a mo
 
 Tao’s pedagogical cheat-code is borrowed from childhood video games: first give yourself infinite health, learn the map, then play the finite-resource version. Idealize (zero friction, infinite energy), solve, and use analysis to see which features survive the return trip. That is also his picture of mathematical process: failure is cheap, so you are allowed to explore the **negative space** of methods that do not work until the remaining path looks obvious—and the feeling is less “eureka” than “how did I miss this earlier?” High standards belong to **outcomes**; the **process** is allowed to be a long sequence of intelligent mistakes.
 
-**Course landings.** Cardinal and ordinal infinity: [Infinity]({{ site.baseurl }}/contents/en/chapter04/04_02_Infinity/) (this chapter’s seminar flagship) and [Cantor’s diagonal]({{ site.baseurl }}/contents/en/chapter05/05_03_Cantor_Diagonal/). Studio: [Describe infinity]({{ site.baseurl }}/contents/en/chapter07/07_08_Explore_Describe_Infinity/).
+**In this collection.** Cardinal and ordinal infinity: [Infinity]({{ site.baseurl }}/contents/en/chapter04/04_02_Infinity/) (this chapter’s main essay) and [Cantor’s diagonal]({{ site.baseurl }}/contents/en/chapter05/05_03_Cantor_Diagonal/). Studio: [Describe infinity]({{ site.baseurl }}/contents/en/chapter07/07_08_Explore_Describe_Infinity/).
 
 ---
 
@@ -149,7 +149,7 @@ Dynamics is change in time: a rule that takes a state to the next state, iterate
 
 Newton could solve the **two-body** problem under inverse-square gravity and recover Kepler’s ellipses. The **three-body** problem gave him, by his own report as Tao retells it, a headache: no neat closed-form solution, and modern numerics show long stretches of near-periodicity interrupted by sudden rearrangements. Even the solar system, calm on human timescales, can hide long-term instabilities. After a point, the honest model of a deterministic chaotic system is often a **probability** model: forecasts blur.
 
-**Course landings.** [Chaos]({{ site.baseurl }}/contents/en/chapter04/04_05_Chaos/), [emergence]({{ site.baseurl }}/contents/en/chapter04/04_12_Emergence/), [Navier–Stokes]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/), [Explore iteration]({{ site.baseurl }}/contents/en/chapter07/07_09_Explore_Iteration/).
+**In this collection.** [Chaos]({{ site.baseurl }}/contents/en/chapter04/04_05_Chaos/), [emergence]({{ site.baseurl }}/contents/en/chapter04/04_12_Emergence/), [Navier–Stokes]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/), [Explore iteration]({{ site.baseurl }}/contents/en/chapter07/07_09_Explore_Iteration/).
 
 ---
 
@@ -166,13 +166,13 @@ Why do ideas invented purely for play—complex numbers, curved space, 8-dimensi
 
 ---
 
-## 8. How the main parts talk to science (and to this course)
+## 8. How the main parts talk to science (and to this collection)
 
 Tao treats STEM as a pipeline: curiosity-driven basic science, then applied science, then engineering, then industry. Remove any community and the pipeline breaks. Eugene Wigner’s “unreasonable effectiveness” is the mystery that concepts invented for play—complex numbers, curved space—later fit a laboratory. Tao’s own working theory, offered as a theory and not as a theorem, is that short explanations are scarce, so a concise mathematical language and a concise physical language sometimes coincide after both sides have **unlearned** a bad assumption (absolute time is the relativity example).
 
-Several stories from the same conversation reappear as course essays:
+Several stories from the same conversation reappear as essays in this collection:
 
-| Story (paraphrased from Big Think) | Course page |
+| Story (paraphrased from Big Think) | Page in this collection |
 |------------------------------------|-------------|
 | $$\sqrt{2}$$ and extending the number system | [Irrationality of $$\sqrt{2}$$]({{ site.baseurl }}/contents/en/chapter05/05_06_Irrationality_Sqrt2/) |
 | Parallel postulate → Riemannian geometry → gravity | [Strange geometry]({{ site.baseurl }}/contents/en/chapter04/04_06_Strange_Geometry/) |
@@ -194,13 +194,13 @@ On **AI**, Tao lists successive modes of science—theory, experiment, simulatio
 2. **“Almost surely means it happens soon.”** — The monkey types *Hamlet* with probability one in infinite time; the expected wait is not a life skill.
 3. **“A doubling strategy beats the house.”** — Only with infinite capital; analysis is the seatbelt.
 4. **“Non-Euclidean geometry was invented for Einstein.”** — The geometry was curiosity; the physics arrived later.
-5. **“This page endorses a book or a video as official curriculum.”** — It is a map after one mathematician’s public framing, attributed to Big Think and a forthcoming book, sitting beside other maps in the course.
+5. **“This page endorses a book or a video as an official reading list.”** — It is a map after one mathematician’s public framing, attributed to Big Think and a forthcoming book, sitting beside other maps in the collection.
 
 ---
 
 ## Video sources
 
-Use the conversation for **orientation and stories**, not as a substitute for theorems proved elsewhere in the course.
+Use the conversation for **orientation and stories**, not as a substitute for theorems proved elsewhere in the collection.
 
 1. **ORIENTATION / CORE** — Terence Tao, *One of the world's greatest mathematicians explains 6 essential concepts of math* (Big Think): [https://www.youtube.com/watch?v=OOMx2BHHWtE](https://www.youtube.com/watch?v=OOMx2BHHWtE).
 2. Companion portraits and proofs on this site (Green–Tao, Viazovska, infinity, $$\sqrt{2}$$, Navier–Stokes, mathematics of AI) have their own video-research packs.
@@ -212,9 +212,9 @@ Use the conversation for **orientation and stories**, not as a substitute for th
 ## References
 
 1. Terence Tao — Big Think conversation, YouTube OOMx2BHHWtE: https://www.youtube.com/watch?v=OOMx2BHHWtE
-2. Course pack: `research/video-research/tao-six-essentials/`
+2. Related lesson: pack: `research/video-research/tao-six-essentials/`
 3. Eugene Wigner, “The Unreasonable Effectiveness of Mathematics in the Natural Sciences” (historical essay Tao alludes to).
-4. Course landings listed in Section 8; [Chapter 4 overview]({{ site.baseurl }}/contents/en/chapter04/).
+4. Related lesson: landings listed in Section 8; [Chapter 4 overview]({{ site.baseurl }}/contents/en/chapter04/).
 5. Green–Tao and compressed sensing: see the vignette in [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/) and the pack `research/video-research/Green_Tao/`.
 
 *Literacy note.* Popular interviews compress history (Kepler, Euclid, Newton, Einstein, Hales). Prefer the dedicated essays when a date, a theorem statement, or a credit line is load-bearing.

@@ -10,7 +10,7 @@ categories:
 
 Expand the smooth function $$f(g) = e^{-1/g^2}$$ in a Taylor series around $$g = 0$$, and you hit a startling wall: **every single derivative at every order is zero**, so its Taylor series is identically $$0 + 0g + 0g^2 + \cdots$$—completely blind to the function's own existence! In quantum field theory, Feynman diagrams act just like a Taylor series in the coupling $$g$$: they capture small ripples around a vacuum with extraordinary accuracy, yet remain completely blind to a deeper non-perturbative layer of size $$e^{-c/g^2}$$ locked in place by **topology**.
 
-Two stars rule this deeper layer: **instantons** (finite-action field configurations carrying a nonzero topological integer that mediate quantum tunneling between vacua) and **quantum anomalies** (classical symmetries broken upon quantization, whose strength is counted by the **topological index of the Dirac operator**). This Bridge essay ties [gauge geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/), [path integrals]({{ site.baseurl }}/contents/en/chapter06/06_20_Path_Integrals_Math_Status/), and the [Atiyah–Singer index theorem]({{ site.baseurl }}/contents/en/chapter08/08_11_Atiyah_Singer_Index/) into one coherent seminar map.
+Two stars rule this deeper layer: **instantons** (finite-action field configurations carrying a nonzero topological integer that mediate quantum tunneling between vacua) and **quantum anomalies** (classical symmetries broken upon quantization, whose strength is counted by the **topological index of the Dirac operator**). This Bridge essay ties [gauge geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/), [path integrals]({{ site.baseurl }}/contents/en/chapter06/06_20_Path_Integrals_Math_Status/), and the [Atiyah–Singer index theorem]({{ site.baseurl }}/contents/en/chapter08/08_11_Atiyah_Singer_Index/) into one coherent map.
 
 ---
 
@@ -112,7 +112,7 @@ $$
 
 equals a topological index (Atiyah–Singer). In physics language, the imbalance of left- and right-handed zero modes tracks anomaly coefficients and selection rules for correlators in instanton backgrounds (’t Hooft vertices).
 
-Seminar moral:
+Moral:
 
 > **Counting zero modes is not numerology—it is index theory meeting QFT.**
 
@@ -130,7 +130,7 @@ Naïve chiral symmetry expectations in QCD suggested a light ninth Goldstone-lik
 
 | Claim type | Example | Status |
 |------------|---------|--------|
-| Topology of bundles | Chern numbers integer-valued | Theorem (geometry) |
+| Topology of bundles | Chern numbers integer-valued | Theorem |
 | Index theorem | $$\operatorname{ind} D =$$ topological density integral | Theorem (analysis+topology) |
 | Instanton moduli dimension formulas | ADHM, index computations | Mathematical theorems in classical gauge theory |
 | Path-integral weights $$e^{-S_E}$$ | Non-perturbative physics calculus | Standard physics; full measure may be open |
@@ -138,7 +138,7 @@ Naïve chiral symmetry expectations in QCD suggested a light ninth Goldstone-lik
 
 ---
 
-## 6. Course web
+## 6. Related lessons
 
 - Geometry of $$F$$ and $$k$$: [Gauge as geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/)  
 - Path-integral saddles: [Path integrals]({{ site.baseurl }}/contents/en/chapter06/06_20_Path_Integrals_Math_Status/)  
@@ -154,4 +154,4 @@ Naïve chiral symmetry expectations in QCD suggested a light ninth Goldstone-lik
 1. Coleman — “The uses of instantons” (Erice lectures).  
 2. Nakahara — topology for physicists (selected chapters).  
 3. Atiyah–Singer literature + Abel materials.  
-4. Course links above.  
+4. Related lessons above.  

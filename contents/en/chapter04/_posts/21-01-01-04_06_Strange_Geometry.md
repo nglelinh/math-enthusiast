@@ -233,9 +233,9 @@ Full URL bibliography from video research (including secondary finds): `research
 14. Wikipedia — Alexander horned sphere: https://en.wikipedia.org/wiki/Alexander_horned_sphere
 15. Wikipedia — Axiom of choice: https://en.wikipedia.org/wiki/Axiom_of_choice
 
-### Course
+### In this collection
 
-16. Course links: [Paradoxes]({{ site.baseurl }}/contents/en/chapter04/04_07_Paradoxes/), [Fractals]({{ site.baseurl }}/contents/en/chapter04/04_03_Fractals/), [Higher dimensions]({{ site.baseurl }}/contents/en/chapter04/04_08_Higher_Dimensions/), [Impossible shapes]({{ site.baseurl }}/contents/en/chapter04/04_11_Impossible_Shapes/). Pack: `research/video-research/strange-geometry/`.
+16. Related lessons: [Paradoxes]({{ site.baseurl }}/contents/en/chapter04/04_07_Paradoxes/), [Fractals]({{ site.baseurl }}/contents/en/chapter04/04_03_Fractals/), [Higher dimensions]({{ site.baseurl }}/contents/en/chapter04/04_08_Higher_Dimensions/), [Impossible shapes]({{ site.baseurl }}/contents/en/chapter04/04_11_Impossible_Shapes/). Pack: `research/video-research/strange-geometry/`.
 
 ## Further directions
 

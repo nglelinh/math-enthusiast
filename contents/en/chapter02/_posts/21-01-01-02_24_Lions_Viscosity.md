@@ -29,7 +29,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Multivariable calculus; the idea of a first-order PDE such as a Hamilton–Jacobi equation $$u_t + H(x,\nabla u)=0$$; the classical maximum principle for harmonic or uniformly elliptic linear equations. Optimal control and kinetic theory are helpful as motivation, not required as formal courses.
 
-**Seminar links.** Analysis neighbors: [Yu Deng / kinetic PDE]({{ site.baseurl }}/contents/en/chapter02/02_12_Deng_PDE/) (Boltzmann as a later kinetic chapter), [Caffarelli]({{ site.baseurl }}/contents/en/chapter08/08_08_Caffarelli_PDE/) (fully nonlinear regularity that *uses* viscosity solutions), and [Navier–Stokes]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/) (to keep the Millennium problem distinct).
+**Related lessons.** Analysis neighbors: [Yu Deng / kinetic PDE]({{ site.baseurl }}/contents/en/chapter02/02_12_Deng_PDE/) (Boltzmann as a later kinetic chapter), [Caffarelli]({{ site.baseurl }}/contents/en/chapter08/08_08_Caffarelli_PDE/) (fully nonlinear regularity that *uses* viscosity solutions), and [Navier–Stokes]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/) (to keep the Millennium problem distinct).
 
 ---
 
@@ -139,16 +139,16 @@ $$
 5. **R. J. DiPerna and P.-L. Lions**, “On the Cauchy problem for Boltzmann equations: global existence and weak stability,” *Ann. of Math.* **130** (1989).
 6. **P.-L. Lions**, concentration-compactness papers, *Ann. Inst. H. Poincaré Anal. Non Linéaire* (1984) and *Rev. Mat. Iberoamericana* (1985).
 7. **J.-M. Lasry and P.-L. Lions**, mean field games notes / *C. R. Math.* (2006)—subsequent influence, not the 1994 citation.
-8. Course context: [Deng / kinetic equations]({{ site.baseurl }}/contents/en/chapter02/02_12_Deng_PDE/), [Caffarelli]({{ site.baseurl }}/contents/en/chapter08/08_08_Caffarelli_PDE/), [Navier–Stokes]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/).
+8. Related lesson: context: [Deng / kinetic equations]({{ site.baseurl }}/contents/en/chapter02/02_12_Deng_PDE/), [Caffarelli]({{ site.baseurl }}/contents/en/chapter08/08_08_Caffarelli_PDE/), [Navier–Stokes]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/).
 
 ---
 
 ## Further directions
 
-- Read the user’s guide as a seminar text: comparison first, examples second.
+- Read the user’s guide as a study text: comparison first, examples second.
 - Compare vanishing-viscosity limits with entropy solutions of scalar conservation laws (a cousin weak theory, not the same definition).
 - If you continue toward applications, treat mean field games as a *consumer* of viscosity solutions, dated after the medal.
-- Seminar A3 option: a one-page “what viscosity solutions are not” brief (not NS, not MFG-as-citation, not a fluid viscosity).
+- Writing option: a one-page “what viscosity solutions are not” brief (not NS, not MFG-as-citation, not a fluid viscosity).
 
 ## Video tham khảo
 

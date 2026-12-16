@@ -175,7 +175,7 @@ Key habit: cite **what was measured**, **what was assumed**, and **what remains 
 
 ---
 
-## 6. Links across the course
+## 6. Links across the collection
 
 - [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/): stack from linear algebra to open problems.  
 - [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/): generalization, overparameterization.  
@@ -183,7 +183,7 @@ Key habit: cite **what was measured**, **what was assumed**, and **what remains 
 - [Pearl]({{ site.baseurl }}/contents/en/chapter09/09_11_Pearl_Causality/): interventional questions when models act.  
 - [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/): gradient methods as applied math.
 
-Deep learning is where several course rivers meet: high-dimensional geometry, probability, optimization, and complexity-flavored caution about what efficient algorithms can guarantee.
+Deep learning is where several threads of this collection meet: high-dimensional geometry, probability, optimization, and complexity-flavored caution about what efficient algorithms can guarantee.
 
 ### What the 2010s actually changed
 
@@ -258,12 +258,12 @@ Complete list: `research/video-research/deep-learning-trio/references.md`.
 6. Wikipedia — Backpropagation — https://en.wikipedia.org/wiki/Backpropagation  
 7. Wikipedia — Convolutional neural network — https://en.wikipedia.org/wiki/Convolutional_neural_network  
 8. Valiant PAC (learning theory ancestor) — https://amturing.acm.org/award_winners/valiant_2612174.cfm  
-9. Course cross: Ch.6 Math of AI — contents/en/chapter06/  
+9. Related lessons: Ch.6 Math of AI — contents/en/chapter06/  
 10. Research pack folder: `research/video-research/deep-learning-trio/`.
 
 1. ACM Turing Award 2018 — Bengio, Hinton, LeCun — [amturing.acm.org](https://amturing.acm.org/).  
 2. Canonical surveys/textbooks: Goodfellow–Bengio–Courville *Deep Learning*; historical LeNet papers; modern transformer paper as primary source for attention architecture.  
-3. Course: [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/); [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/); [Valiant]({{ site.baseurl }}/contents/en/chapter09/09_09_Valiant_Learning/).
+3. Related lesson: [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/); [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/); [Valiant]({{ site.baseurl }}/contents/en/chapter09/09_09_Valiant_Learning/).
 
 ---
 

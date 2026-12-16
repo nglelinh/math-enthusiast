@@ -30,7 +30,7 @@ Sau bài học, bạn có thể:
 
 **Kiến thức cần có.** Phương trình đa thức, mặt cong cơ bản và ý tưởng về không gian xạ ảnh $$\mathbb{P}^n$$. Mọi khái niệm song hữu tỉ, phép nổ và lớp chính tắc $$K_X$$ đều có ví dụ tính tay ngay bên dưới.
 
-**Liên hệ với khóa học.** So sánh với phân loại mặt (Enriques–Kodaira), nơi trường hợp chiều 2 về cơ bản đã xong; MMP là nỗ lực đưa phân loại lên chiều cao hơn. Có thể đọc cùng [Scholze / perfectoid]({{ site.baseurl }}/contents/vi/chapter02/02_06_Scholze_Perfectoid/), nhưng chỉ như *một* mặt khác của hình học đại số hiện đại (hình học số học, $$p$$-adic), không đồng nhất với hình học song hữu tỉ phức.
+**Liên hệ trong tuyển tập.** So sánh với phân loại mặt (Enriques–Kodaira), nơi trường hợp chiều 2 về cơ bản đã xong; MMP là nỗ lực đưa phân loại lên chiều cao hơn. Có thể đọc cùng [Scholze / perfectoid]({{ site.baseurl }}/contents/vi/chapter02/02_06_Scholze_Perfectoid/), nhưng chỉ như *một* mặt khác của hình học đại số hiện đại (hình học số học, $$p$$-adic), không đồng nhất với hình học song hữu tỉ phức.
 
 ---
 
@@ -206,14 +206,14 @@ Danh sách URL đầy đủ (mọi đường dẫn tìm được khi nghiên c�
 
 ### Bộ tư liệu nghiên cứu
 
-13. Bộ tư liệu của khóa học: `research/video-research/Birkar_Algebraic_Geometry/`.
+13. Bộ tư liệu của tuyển tập: `research/video-research/Birkar_Algebraic_Geometry/`.
 
 1. IMU, Huy chương Fields 2018 — Caucher Birkar.
 2. C. Birkar — các bài báo về tính bị chặn của đa tạp Fano.
 3. Birkar–Cascini–Hacon–McKernan (BCHM) — tính hữu hạn sinh / MMP.
 4. J. Kollár, S. Mori — *Birational Geometry of Algebraic Varieties* (tài liệu nền).
 5. Các bài tổng quan, báo cáo ICM về MMP và tính bị chặn của đa tạp Fano (nên chọn bản viết dễ đọc).
-6. Trong khóa học: [Tổng quan Chương 2]({{ site.baseurl }}/contents/vi/chapter02/), [Scholze]({{ site.baseurl }}/contents/vi/chapter02/02_06_Scholze_Perfectoid/) (một mặt khác của hình học đại số hiện đại).
+6. Trong tuyển tập: [Tổng quan Chương 2]({{ site.baseurl }}/contents/vi/chapter02/), [Scholze]({{ site.baseurl }}/contents/vi/chapter02/02_06_Scholze_Perfectoid/) (một mặt khác của hình học đại số hiện đại).
 
 ---
 

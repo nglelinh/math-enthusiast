@@ -23,11 +23,11 @@ After this lecture you should be able to:
 - Compute a concrete $$2 \times 2$$ commutator in $$\mathfrak{su}(2)$$ and see why non-commutativity changes the physics.
 - Explain via the classic function $$e^{-1/g^2}$$ why **perturbation theory** (Feynman diagrams) is structurally blind to the mass gap.
 - Distinguish **perturbative QFT**, **Wilson lattice simulations**, and **constructive continuum existence theorems**.
-- Place Yang–Mills on the course map alongside [gauge theory as geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/), [mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), and [Karen Uhlenbeck]({{ site.baseurl }}/contents/en/chapter08/08_04_Uhlenbeck_Gauge/).
+- Place Yang–Mills on the collection map alongside [gauge theory as geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/), [mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), and [Karen Uhlenbeck]({{ site.baseurl }}/contents/en/chapter08/08_04_Uhlenbeck_Gauge/).
 
 **Prerequisites.** Linear algebra ($$2 \times 2$$ matrices, commutators, eigenvalues) and basic multivariable calculus (Taylor series, integrals). No graduate quantum field theory is required.
 
-**Course links.** Companion continuum open problem: [Navier–Stokes]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/). Deep-read bridges: [Lie groups]({{ site.baseurl }}/contents/en/chapter03/03_11_Lie_Groups_Particle_Physics/), [Gauge theory as geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/), [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), and [Uhlenbeck]({{ site.baseurl }}/contents/en/chapter08/08_04_Uhlenbeck_Gauge/).
+**Related lessons.** Companion continuum open problem: [Navier–Stokes]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/). Deep-read bridges: [Lie groups]({{ site.baseurl }}/contents/en/chapter03/03_11_Lie_Groups_Particle_Physics/), [Gauge theory as geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/), [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), and [Uhlenbeck]({{ site.baseurl }}/contents/en/chapter08/08_04_Uhlenbeck_Gauge/).
 
 ---
 
@@ -215,5 +215,5 @@ To win the Clay Millennium Prize (as formulated by Arthur Jaffe and Edward Witte
 
 1. Clay Mathematics Institute — official Yang–Mills and mass gap description (Jaffe–Witten overview).  
 2. Yang & Mills (1954) — original non-abelian gauge paper (historical).  
-3. Course: [Gauge theory as geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/), [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [Uhlenbeck]({{ site.baseurl }}/contents/en/chapter08/08_04_Uhlenbeck_Gauge/), [Navier–Stokes]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/).  
+3. Related lesson: [Gauge theory as geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/), [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [Uhlenbeck]({{ site.baseurl }}/contents/en/chapter08/08_04_Uhlenbeck_Gauge/), [Navier–Stokes]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/).  
 4. For geometry of connections: Nakahara, *Geometry, Topology and Physics* (selected chapters); Baez & Muniain, *Gauge Fields, Knots and Gravity* (gentle).  

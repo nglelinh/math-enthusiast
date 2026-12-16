@@ -115,4 +115,4 @@ Haag–Kastler nets assign to spacetime regions algebras of local observables, w
 
 1. Bratteli & Robinson — *Operator Algebras and Quantum Statistical Mechanics*.  
 2. Haag — *Local Quantum Physics*.  
-3. Course: [Hilbert / QM]({{ site.baseurl }}/contents/en/chapter06/06_18_Hilbert_Spectral_QM/), [NCG]({{ site.baseurl }}/contents/en/chapter06/06_25_Noncommutative_Geometry_Map/), [Math physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/).  
+3. Related lesson: [Hilbert / QM]({{ site.baseurl }}/contents/en/chapter06/06_18_Hilbert_Spectral_QM/), [NCG]({{ site.baseurl }}/contents/en/chapter06/06_25_Noncommutative_Geometry_Map/), [Math physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/).  

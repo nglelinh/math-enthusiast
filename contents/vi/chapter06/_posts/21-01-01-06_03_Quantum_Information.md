@@ -215,7 +215,7 @@ Trong 20 phút: (1) mỗi nhóm viết một tuyên bố báo chí về “AI l�
 
 ## Tóm tắt từ phần nghiên cứu video
 
-Phần này dùng cho buổi seminar; hãy đối chiếu với nguồn gốc và không coi là bản chép lời.
+Phần này là bản tóm lược; hãy đối chiếu với nguồn gốc và không coi là bản chép lời.
 
 ### Hiện trạng
 

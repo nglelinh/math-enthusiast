@@ -33,7 +33,7 @@ Sau bài học, bạn có thể:
 
 **Kiến thức cần có.** Hàm giải tích cơ bản ($$\sin x, e^x$$), số phức, lưới phẳng và khái niệm đa tạp đại số. Không đòi hỏi đã học lý thuyết Hodge hay logic hình thức.
 
-**Liên hệ với khóa học.** So sánh bộ công cụ của Tsimerman (o-tối tiểu và giao không điển hình) với [chương trình Langlands]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/) như *một liên kết khác giữa số học và giải tích*. Bài [Birkar]({{ site.baseurl }}/contents/vi/chapter02/02_10_Birkar_Algebraic_Geometry/) thuộc hình học đại số song hữu tỉ, là một nhánh khác với hướng số học và ánh xạ chu kỳ ở đây.
+**Liên hệ trong tuyển tập.** So sánh bộ công cụ của Tsimerman (o-tối tiểu và giao không điển hình) với [chương trình Langlands]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/) như *một liên kết khác giữa số học và giải tích*. Bài [Birkar]({{ site.baseurl }}/contents/vi/chapter02/02_10_Birkar_Algebraic_Geometry/) thuộc hình học đại số song hữu tỉ, là một nhánh khác với hướng số học và ánh xạ chu kỳ ở đây.
 
 ---
 
@@ -188,14 +188,14 @@ Danh mục URL đầy đủ (gồm mọi link dùng khi tìm video): `research/v
 
 ### Gói nghiên cứu
 
-13. Gói khóa học: `research/video-research/Tsimerman_Arithmetic/`.
+13. Bộ tư liệu: `research/video-research/Tsimerman_Arithmetic/`.
 
 1. IMU, Huy chương Fields 2026, Jacob Tsimerman (trích dẫn chính thức).
 2. Các bài báo về André–Oort cho đa tạp modular Siegel và về tính đại số của ảnh ánh xạ chu kỳ (Tsimerman và cộng sự).
 3. Các bài tổng quan về tính o-tối tiểu và giao không điển hình (Pila–Zannier; các phát triển sau; các bài giảng giới thiệu).
 4. J. Pila, A. Wilkie: định lý đếm điểm trên tập o-tối tiểu (kết quả nền).
 5. Thông cáo của Đại học Toronto (2026).
-6. Trong khóa học: [Langlands]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/), [Birkar]({{ site.baseurl }}/contents/vi/chapter02/02_10_Birkar_Algebraic_Geometry/), [Tổng quan Chương 2]({{ site.baseurl }}/contents/vi/chapter02/).
+6. Trong tuyển tập: [Langlands]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/), [Birkar]({{ site.baseurl }}/contents/vi/chapter02/02_10_Birkar_Algebraic_Geometry/), [Tổng quan Chương 2]({{ site.baseurl }}/contents/vi/chapter02/).
 
 ---
 

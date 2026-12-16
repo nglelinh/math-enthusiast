@@ -287,7 +287,7 @@ Use videos for **orientation and research culture**, not as proof substitutes. F
 
 Complete URL bibliography: `research/video-research/explore-sphere-packing/references.md`.
 
-## 8. References and course links
+## 8. References and related lessons
 
 
 ### Video research pack (all URLs)
@@ -307,7 +307,7 @@ Complete list: `research/video-research/explore-sphere-packing/references.md`.
 11. Simons Foundation Fields video page (Viazovska) — https://www.simonsfoundation.org/2022/07/05/fields-medal-video-maryna-viazovska/  
 12. Research pack folder: `research/video-research/explore-sphere-packing/`.
 
-1. Course: [Viazovska essay]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/).  
+1. Related lesson: [Viazovska essay]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/).  
 2. Conway–Sloane, *Sphere Packings, Lattices and Groups* (classical handbook).  
 3. Cohn–Elkies linear programming bounds; Viazovska 2016 $$E_8$$ paper.  
 4. Nearby studios: [Kakeya]({{ site.baseurl }}/contents/en/chapter07/07_02_Explore_Kakeya/), [Fourth dimension]({{ site.baseurl }}/contents/en/chapter07/07_06_Explore_Fourth_Dimension/).

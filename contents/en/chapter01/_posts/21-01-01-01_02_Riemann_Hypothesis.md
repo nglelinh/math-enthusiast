@@ -12,7 +12,7 @@ In the autumn of 1859, the young German mathematician Bernhard Riemann submitted
 
 More than a century and a half later, the **Riemann Hypothesis (RH)** stands as the crown jewel of the Clay Millennium Prize Problems. It is far more than a million-dollar puzzle about a complex function; it is the decisive question about how much deep order lives inside the integers. On 20 November 2026 Levent Alpöge released a machine-checked Lean proof of RH; as of 4 December 2026 the Clay Institute is still monitoring it and has not awarded the prize (see *Status* near the end and the [Lean proof lesson]({{ site.baseurl }}/contents/en/chapter01/01_11_Riemann_Euler_Zeta_Lean/)).
 
-This is the **Section 1 flagship** reading for the Math Enthusiast seminar: a careful, intuition-first tour of **what RH says**, **why zeros of a complex function control the primes**, **what evidence and partial theorems exist**, and **what mathematics blossomed around the question**.
+This is the **Section 1 flagship** reading in the Math Enthusiast collection: a careful, intuition-first tour of **what RH says**, **why zeros of a complex function control the primes**, **what evidence and partial theorems exist**, and **what mathematics blossomed around the question**.
 
 **Path through the essay:** Key ideas → primes and numerical counting → Euler product → analytic continuation (via geometric series & $$\eta(s)$$) → non-trivial zeros → RH → explicit formulas & wave harmonics → why it is hard → partial results & analogues.
 
@@ -31,7 +31,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Complex numbers as points in the plane; infinite series and products as formal objects; the idea that primes become rarer but never stop. No complex analysis course is required—analytic continuation is developed through familiar undergraduate examples.
 
-**Course connections.** This essay lays the foundation for thinking about "size" and "regularity" across the course. Natural pairings: [Twin Primes]({{ site.baseurl }}/contents/en/chapter01/01_06_Twin_Prime_Conjecture/), [BSD]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/), and [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/).
+**Connections.** This essay lays the foundation for thinking about "size" and "regularity" across the collection. Natural pairings: [Twin Primes]({{ site.baseurl }}/contents/en/chapter01/01_06_Twin_Prime_Conjecture/), [BSD]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/), and [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/).
 
 ---
 
@@ -378,7 +378,7 @@ Conversely, many applications need only weaker substitutes (such as the Bombieri
 | P vs NP | Computational complexity | Unrelated mechanism; shared “central open problem” cultural role |
 | Kakeya (dimension) | Geometric measure / analysis | Different field; both reward precise size notions |
 
-For the seminar, RH is the prototype of: **one clean analytic statement, century-scale depth, vast conditional consequences.**
+For this collection, RH is the prototype of: **one clean analytic statement, century-scale depth, vast conditional consequences.**
 
 ---
 
@@ -434,7 +434,7 @@ Longer survey lectures typically walk: unique factorization → Euler product �
 
 ### C3. “Beyond RH” culture (e.g. Lichtman / Numberphile frontier clips)
 
-Some modern results ask for arithmetic consequences that would *follow from* RH and then prove related statements **without assuming full RH**, or go past square-root barriers in special counting problems. For seminar purposes:
+Some modern results ask for arithmetic consequences that would *follow from* RH and then prove related statements **without assuming full RH**, or go past square-root barriers in special counting problems. For our purposes:
 
 | Phrase in a video | How to hear it |
 |-------------------|----------------|
@@ -504,7 +504,7 @@ Full URL bibliography from video research: `research/video-research/Riemann_Hypo
 12. Clay lectures hub: https://www.claymath.org/lectures/  
 13. Marcus du Sautoy, *The Music of the Primes* — popular history (read critically).  
 
-### Course
+### In this collection
 
 14. [Twin primes]({{ site.baseurl }}/contents/en/chapter01/01_06_Twin_Prime_Conjecture/), [BSD]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/), [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/), [Wang / Kakeya]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/). Research pack: `research/video-research/Riemann_Hypothesis/`.
 
@@ -512,7 +512,7 @@ Full URL bibliography from video research: `research/video-research/Riemann_Hypo
 
 ## Further directions
 
-- Seminar **A3**: RH is a natural open-problem brief—state it, explain hardness, name surrounding tools (explicit formulas, zero-free regions, analogues).  
+- Writing prompt: RH is a natural open-problem brief—state it, explain hardness, name surrounding tools (explicit formulas, zero-free regions, analogues).  
 - Compare the *culture* of RH (analytic number theory) with P vs NP (complexity) or Kakeya (harmonic analysis / GMT).  
 - Optional: Quanta → Conrey lecture → re-read §§2–5 here.  
 - Stretch: Dirichlet $$L$$-functions and GRH.

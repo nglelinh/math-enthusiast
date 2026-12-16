@@ -196,7 +196,7 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 5. Projective geometry intro lectures — https://en.wikipedia.org/wiki/Projective_geometry
 6. Graphics / impossible 3D models from 2D projections — https://en.wikipedia.org/wiki/Impossible_object
 7. Penrose stairs explainers — https://en.wikipedia.org/wiki/Penrose_stairs
-8. Course strange geometry sibling (internal) (LINK).
+8. Related lesson: strange geometry sibling (internal) (LINK).
 
 ### Video (tìm thêm / phụ)
 
@@ -211,7 +211,7 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 14. Wikipedia — Necker cube: https://en.wikipedia.org/wiki/Necker_cube
 15. Wikipedia — M. C. Escher: https://en.wikipedia.org/wiki/M._C._Escher
 
-### Trong khóa
+### Trong tuyển tập
 
 16. Liên kết: [Hình học lạ]({{ site.baseurl }}/contents/vi/chapter04/04_06_Strange_Geometry/), [Nghịch lý]({{ site.baseurl }}/contents/vi/chapter04/04_07_Paradoxes/), [Đối xứng]({{ site.baseurl }}/contents/vi/chapter04/04_04_Symmetry/), [Lát]({{ site.baseurl }}/contents/vi/chapter04/04_10_Tilings/). Gói: `research/video-research/impossible-shapes/`.
 

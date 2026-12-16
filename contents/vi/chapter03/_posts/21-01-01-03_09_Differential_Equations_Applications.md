@@ -271,9 +271,9 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 14. MIT OCW 18.03: https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/
 15. Strang — Differential Equations and Linear Algebra resources: https://math.mit.edu/~gs/dela/
 
-### Trong khóa
+### Trong tuyển tập
 
-16. Khóa: [Giải tích]({{ site.baseurl }}/contents/vi/chapter03/03_02_Calculus_Physics_Engineering/), [Fourier]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/), [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/), [Tối ưu]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/). Gói: `research/video-research/differential-equations-applications/`.
+16. Bài liên quan: [Giải tích]({{ site.baseurl }}/contents/vi/chapter03/03_02_Calculus_Physics_Engineering/), [Fourier]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/), [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/), [Tối ưu]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/). Gói: `research/video-research/differential-equations-applications/`.
 
 ## Hướng đi tiếp
 

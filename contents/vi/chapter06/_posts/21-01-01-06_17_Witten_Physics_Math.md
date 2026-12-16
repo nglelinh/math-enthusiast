@@ -11,7 +11,7 @@ lesson_type: profile
 
 Tháng 8 năm 1990, tại Đại hội Toán học Thế giới ở Kyoto, cả hội trường lặng đi khi **Huy chương Fields** — giải thưởng danh giá nhất của toán học thuần túy — được trao cho một nhà vật lý lý thuyết: **Edward Witten** (Viện Nghiên cứu Cao cấp Princeton, IAS). Trong suốt thế kỷ XX, toán học và vật lý đôi khi giống hai người hàng xóm nói hai thứ tiếng khác nhau: một bên đòi hỏi mọi bước chứng minh phải khớp kín kẽ, bên kia lại sẵn sàng nhảy qua vực sâu bằng trực giác vật lý để chạm tới chân lý tự nhiên. Witten đã làm một điều hiếm có trong lịch sử khoa học hiện đại: ông lắng nghe những phép đối ngẫu táo bạo của lý thuyết trường lượng tử và lý thuyết dây, rồi dịch chúng thành những bài toán hình học và tô pô sắc nét đến mức cộng đồng toán học phải vẽ lại cả bản đồ nghiên cứu suốt ba thập kỷ sau đó.
 
-Đây là một **chân dung ngắn** về phương pháp làm việc của Witten trong **nhánh đối ngẫu** của khóa học — không phải tiểu sử cá nhân, và cũng không phải giáo trình lý thuyết trường lượng tử. Điều ta muốn giữ lại sau bài này không phải là hào quang quanh một cái tên, mà là *cách một trực giác vật lý biến thành cấu trúc toán học chặt chẽ*.
+Đây là một **chân dung ngắn** về phương pháp làm việc của Witten trong **nhánh đối ngẫu** của tuyển tập — không phải tiểu sử cá nhân, và cũng không phải giáo trình lý thuyết trường lượng tử. Điều ta muốn giữ lại sau bài này không phải là hào quang quanh một cái tên, mà là *cách một trực giác vật lý biến thành cấu trúc toán học chặt chẽ*.
 
 ---
 
@@ -36,7 +36,7 @@ Sau bài này bạn có thể:
 
 - Đặt Huy chương Fields 1990 của Witten vào bối cảnh "toán học được gợi ý từ vật lý".
 - Nêu ít nhất 3 chủ đề có ảnh hưởng lớn trong hình học và tô pô hiện đại (bất biến nút và lý thuyết Chern–Simons, đối xứng gương, Langlands hình học và đối ngẫu S, …).
-- Nắm nguyên tắc của khóa học: **vật lý là nguồn cảm hứng và liên kết, không tự động thành chứng minh**.
+- Nắm nguyên tắc của tuyển tập: **vật lý là nguồn cảm hứng và liên kết, không tự động thành chứng minh**.
 - Liên hệ Witten với các bài [Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/), [đối xứng gương]({{ site.baseurl }}/contents/vi/chapter06/06_13_Mirror_Symmetry/), [Langlands hình học và đối ngẫu S]({{ site.baseurl }}/contents/vi/chapter06/06_15_Geometric_Langlands_SDuality/).
 - Tránh việc chỉ tôn vinh tên tuổi: luôn nêu rõ **cấu trúc toán học** cụ thể, không chỉ nêu tên người.
 
@@ -44,7 +44,7 @@ Sau bài này bạn có thể:
 
 ---
 
-## 1. Vì sao một nhà vật lý xuất hiện trong khóa học toán
+## 1. Vì sao một nhà vật lý xuất hiện trong một tuyển tập toán
 
 Lịch sử giao thoa giữa hình học và vật lý vốn đã rất dài: thuyết tương đối rộng của Einstein đưa hình học Riemann lên sân khấu trung tâm, còn lý thuyết trường chuẩn (gauge) và lý thuyết chỉ số Atiyah–Singer kéo giải tích, tô pô và vật lý hạt lại gần nhau. Nhưng bước ngoặt từ thập niên 1980 mang một sắc thái hoàn toàn mới: **lý thuyết trường lượng tử và lý thuyết dây** bắt đầu sinh ra hàng loạt *từ điển dạng giả thuyết* vô cùng cụ thể — hàm tương quan ứng với số giao của các đa tạp con, đối ngẫu vật lý ứng với tương đương phạm trù, còn dị thường lượng tử ứng với chỉ số tô pô của toán tử vi phân.
 
@@ -79,7 +79,7 @@ Vai trò đặc biệt của Witten nằm ở khả năng biến những trực 
 
 Để nhìn rõ di sản của Witten mà không sa vào lời khen chung chung, cách tốt nhất là đặt từng chủ đề cạnh **đối tượng toán học** cụ thể mà nó tạo ra hoặc biến đổi:
 
-| Chủ đề | Đối tượng toán học (ý chính) | Bài liên quan trong khóa học |
+| Chủ đề | Đối tượng toán học (ý chính) | Bài liên quan trong tuyển tập |
 |--------|-------------------------|------------------|
 | TQFT / Chern–Simons | Bất biến của nút và của đa tạp 3 chiều | Giao giữa tô pô và vật lý |
 | Đối xứng gương | Mô hình A và mô hình B; hình học đếm | [Đối xứng gương]({{ site.baseurl }}/contents/vi/chapter06/06_13_Mirror_Symmetry/) |
@@ -103,7 +103,7 @@ Video dài khoảng 3 phút 18 giây, bản đầu chưa có lời (thuyết min
 
 ## 3. Ví dụ cụ thể: Kapustin–Witten
 
-Trong nhánh đối ngẫu của khóa học, một trong những cây cầu ngoạn mục nhất là công trình năm 2006 của **Anton Kapustin và Edward Witten**. Ở toán học thuần túy, *chương trình Langlands hình học* đặt ra một câu hỏi đầy tham vọng: liệu có một sự tương đương sâu sắc giữa hai thế giới trông chẳng liên quan gì nhau trên cùng một mặt Riemann $$C$$ — một bên là các phân thớ phẳng gắn với nhóm đối ngẫu $$G^\vee$$, bên kia là các bó ($$D$$-module) sống trên không gian moduli các phân thớ chính của nhóm $$G$$?
+Trong nhánh đối ngẫu của tuyển tập, một trong những cây cầu ngoạn mục nhất là công trình năm 2006 của **Anton Kapustin và Edward Witten**. Ở toán học thuần túy, *chương trình Langlands hình học* đặt ra một câu hỏi đầy tham vọng: liệu có một sự tương đương sâu sắc giữa hai thế giới trông chẳng liên quan gì nhau trên cùng một mặt Riemann $$C$$ — một bên là các phân thớ phẳng gắn với nhóm đối ngẫu $$G^\vee$$, bên kia là các bó ($$D$$-module) sống trên không gian moduli các phân thớ chính của nhóm $$G$$?
 
 Kapustin và Witten đề xuất đặt cả hai thế giới đó vào cùng một mái nhà vật lý: xét lý thuyết trường chuẩn siêu đối xứng $$\mathcal N=4$$ Yang–Mills trong không–thời gian 4 chiều (đã được "xoắn" tô pô), rồi thu gọn hai chiều không gian thành một đường cong (mặt Riemann) $$C$$. Khi đó, **đối ngẫu S điện–từ** — phép hoán đổi điện tích và từ tích, đồng thời lật ngược hằng số ghép mạnh $$g$$ thành yếu $$1/g$$ — tự động hoán đổi nhóm chuẩn $$G$$ với nhóm đối ngẫu Langlands $$G^\vee$$. Ở chiều 2 sau khi thu gọn, phép đối ngẫu ấy biến thành **đối xứng gương** giữa hai mô hình trên không gian moduli Hitchin!
 
@@ -120,7 +120,7 @@ Kapustin và Witten đề xuất đặt cả hai thế giới đó vào cùng m�
 
 Khi đọc lịch sử toán học hiện đại, ta thường gặp hai giải thưởng lớn có "tính cách" khá khác nhau:
 
-| Đặc điểm | Ví dụ trong khóa học |
+| Đặc điểm | Ví dụ trong tuyển tập |
 |----------|------------------|
 | Fields (dưới 40 tuổi, đột phá về một đối tượng cụ thể) | Witten 1990; Ngô Bảo Châu 2010; nhiều nhà toán học ở chương 2 |
 | Abel (thành tựu cả đời, xây nền tảng) | Serre 2003; Atiyah–Singer 2004; Langlands 2018 |

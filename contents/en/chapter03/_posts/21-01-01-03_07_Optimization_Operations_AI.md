@@ -40,7 +40,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Multivariable derivatives (gradient). Helpful: [Linear Algebra]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/), [Probability / risk]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/).
 
-**Seminar links.** [Math of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/), [Optimal Transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/).
+**Related lessons.** [Math of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/), [Optimal Transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/).
 
 ---
 
@@ -295,9 +295,9 @@ Full URL bibliography from video research (including secondary finds): `research
 14. Wikipedia — Lagrange multiplier: https://en.wikipedia.org/wiki/Lagrange_multiplier
 15. Wikipedia — Stochastic gradient descent: https://en.wikipedia.org/wiki/Stochastic_gradient_descent
 
-### Course
+### In this collection
 
-16. Course: [Linear Algebra → AI]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/), [Probability]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/), [Graphs]({{ site.baseurl }}/contents/en/chapter03/03_06_Graph_Theory_Networks/), [Optimal Transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/), [ML Theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/). Pack: `research/video-research/optimization-operations-ai/`.
+16. Related lesson: [Linear Algebra → AI]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/), [Probability]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/), [Graphs]({{ site.baseurl }}/contents/en/chapter03/03_06_Graph_Theory_Networks/), [Optimal Transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/), [ML Theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/). Pack: `research/video-research/optimization-operations-ai/`.
 
 ## Further directions
 

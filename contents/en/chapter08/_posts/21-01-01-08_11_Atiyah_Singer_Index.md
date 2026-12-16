@@ -190,7 +190,7 @@ Each special case was historically hard on its own. The index theorem explains t
 
 ## 4. How one proves a theorem of this scale (culture, not full proof)
 
-This course does not prove Atiyah–Singer. It does mark the **cultures of proof** that students will meet later:
+This collection does not prove Atiyah–Singer. It does mark the **cultures of proof** that students will meet later:
 
 - **Cobordism / K-theory approaches** (Atiyah–Singer’s original lines): reduce operators via topological K-theory of the symbol, use cobordism invariance, compute on generators.  
 - **Heat-kernel / asymptotic methods** (McKean–Singer, Atiyah–Bott–Patodi, Getzler, Bismut, …): the index appears as a supertrace of heat operators; short-time asymptotics of the heat kernel produce local densities whose integrals are characteristic classes.  
@@ -206,7 +206,7 @@ The pedagogical point is that Abel-scale work often means **opening a highway**:
 
 ### C1. “Gang of Four” culture (Freed)
 
-Index theory is often narrated through **Atiyah, Singer, Bott, and Hirzebruch**: analysis and topology meeting characteristic classes, genera of manifolds, and later K-theoretic packaging. For this course, keep two proof *cultures* distinct even if you never execute either:
+Index theory is often narrated through **Atiyah, Singer, Bott, and Hirzebruch**: analysis and topology meeting characteristic classes, genera of manifolds, and later K-theoretic packaging. For this collection, keep two proof *cultures* distinct even if you never execute either:
 
 | Culture | Headline |
 |---------|----------|
@@ -225,7 +225,7 @@ Overview lectures recover classical theorems as index computations (Euler charac
 
 ### C4. Abel interview culture (Atiyah & Singer)
 
-The 2004 interview is about discovery, collaboration, and dialogue with physics—not a board proof. Useful seminar extractions:
+The 2004 interview is about discovery, collaboration, and dialogue with physics—not a board proof. Useful extractions:
 
 - The prize text emphasizes **bridges** (geometry–analysis–topology–physics), matching this lesson’s §6 caution.  
 - Collaboration and shared language across pure math and physics appear as historical method, not as “physics proved the theorem.”  
@@ -268,7 +268,7 @@ The modern shift of mind is deep: often the smart question is not “solve the P
 
 ---
 
-## 7. Course landscape
+## 7. Where this fits in the collection
 
 | Nearby lesson | Link to index culture |
 |---------------|------------------------|
@@ -279,7 +279,7 @@ The modern shift of mind is deep: often the smart question is not “solve the P
 | [Duality as a principle]({{ site.baseurl }}/contents/en/chapter06/06_12_Duality_Principle/) | Poincaré / EM / S-duality / Langlands duals under one roof |
 | [Kashiwara / $$D$$-modules]({{ site.baseurl }}/contents/en/chapter08/08_10_Kashiwara_DModules/) | Another algebraic language for linear PDE (different era, related spirit) |
 
-A seminar comparison that always pays: **index theory computes dimensions topologically; geometric analysis controls compactness and regularity.** Both are needed before moduli spaces become theorems rather than dreams.
+A comparison that always pays: **index theory computes dimensions topologically; geometric analysis controls compactness and regularity.** Both are needed before moduli spaces become theorems rather than dreams.
 
 ---
 

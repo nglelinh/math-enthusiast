@@ -135,7 +135,7 @@ Năm 1982, cùng với **Robert Kohn** và **Louis Nirenberg**, Caffarelli chứ
 
 Cho đến tận hôm nay, chưa ai biết liệu một dòng chất lỏng 3D xuất phát từ trạng thái hoàn toàn êm ả có thể đột ngột tạo ra điểm kỳ dị (vận tốc bùng nổ lên vô cực trong thời gian hữu hạn) hay không—đó chính là [bài toán Clay Millennium về Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/). Tuy chưa chứng minh được rằng tập kỳ dị là **rỗng**, định lý **Caffarelli–Kohn–Nirenberg (CKN)** chứng minh rằng tập kỳ dị trong không–thời gian 4 chiều (nếu có tồn tại) phải **vô cùng nhỏ bé**: độ đo Hausdorff parabolic 1 chiều của nó bằng $$0$$! Nói một cách trực quan, trong không–thời gian 4 chiều, các điểm kỳ dị (nếu có) thậm chí không đủ "dày" để tạo thành một đường cong liên tục kéo dài theo thời gian.
 
-### Ba trục cần phân biệt (rất quan trọng cho seminar)
+### Ba trục cần phân biệt (rất quan trọng)
 
 | Trục | Câu hỏi | Trạng thái |
 |------|---------|------------|
@@ -184,7 +184,7 @@ rồi cho $$r \to 0$$. Giới hạn thu được thường là một nghiệm th
 3. **Chính quy từng phần** nghĩa là trơn hầu như khắp nơi, với một chặn về chiều của tập “xấu”.  
 4. **Giải tích tầm cỡ giải thưởng** thường cải thiện *bản đồ các kỳ dị có thể có*, chứ không chỉ chứng minh sự tồn tại nghiệm cổ điển.
 
-### Bảng cho seminar (điền trong lớp)
+### Bảng so sánh (tự điền)
 
 | Chủ đề | Mô hình đơn giản | Người anh em khó | “Chính quy” nghĩa là gì |
 |--------|------------------|------------------|--------------------------|
@@ -242,14 +242,14 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 1. [Abel 2023](https://abelprize.no/abel-prize-laureates/2023).  
 2. Bài khảo sát về biên tự do; văn liệu về Monge–Ampère.  
 3. Caffarelli–Kohn–Nirenberg (chính quy từng phần của Navier–Stokes).  
-4. Bài mô tả bài toán Navier–Stokes của Fefferman cho Clay; bài về Navier–Stokes và Deng trong khóa học.
+4. Bài mô tả bài toán Navier–Stokes của Fefferman cho Clay; bài về Navier–Stokes và Deng trong tuyển tập.
 
 ---
 
 ## Hướng đi tiếp
 
 - Một ẩn dụ kỹ thuật: mô phỏng sự đổi pha so với định lý.  
-- Bảng cho seminar: Millennium Navier–Stokes / CKN / chính quy của biên tự do.  
+- Bảng: Millennium Navier–Stokes / CKN / chính quy của biên tự do.  
 - Ghi lại rằng bài toán Millennium về Navier–Stokes là người láng giềng gần nhất của CKN.  
 - So với [Fields]({{ site.baseurl }}/contents/vi/chapter02/02_00_Tong_quan/).  
 - Tiếp theo: [Talagrand]({{ site.baseurl }}/contents/vi/chapter08/08_09_Talagrand_Probability/).

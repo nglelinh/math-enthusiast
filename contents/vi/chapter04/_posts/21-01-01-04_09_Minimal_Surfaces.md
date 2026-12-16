@@ -214,7 +214,7 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 5. Helicoid and catenoid classic visualizations — https://www.youtube.com/watch?v=Cvs8iRqG6lg
 6. CMSA / IAS geometry seminar samples (advanced) — https://www.youtube.com/watch?v=aTS69X-DBiA
 7. Calculus of variations soap film intros — https://www.youtube.com/watch?v=Cvs8iRqG6lg
-8. Course calculus essay variational section (internal) (FOUNDATION).
+8. Related lesson: calculus essay variational section (internal) (FOUNDATION).
 
 ### Video (tìm thêm / phụ)
 
@@ -229,7 +229,7 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 14. Wikipedia — Catenoid: https://en.wikipedia.org/wiki/Catenoid
 15. Wikipedia — Helicoid: https://en.wikipedia.org/wiki/Helicoid
 
-### Trong khóa
+### Trong tuyển tập
 
 16. Liên kết: [Đối xứng]({{ site.baseurl }}/contents/vi/chapter04/04_04_Symmetry/), [Hình học lạ]({{ site.baseurl }}/contents/vi/chapter04/04_06_Strange_Geometry/), [Tối ưu]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/), [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/). Gói: `research/video-research/minimal-surfaces/`.
 

@@ -152,4 +152,4 @@ Trong lý thuyết trường lượng tử, tích phân đường hình thức t
 
 1. Feynman & Hibbs, *Quantum Mechanics and Path Integrals* (Cơ học lượng tử và tích phân đường).  
 2. Simon, *Functional Integration and Quantum Physics* (Tích phân hàm và vật lý lượng tử).  
-3. Trong khóa học: [Không gian Hilbert và cơ học lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/), [Instanton]({{ site.baseurl }}/contents/vi/chapter06/06_21_Instantons_Anomalies/), [Nhóm tái chuẩn hóa]({{ site.baseurl }}/contents/vi/chapter06/06_22_Renormalization_Group/), [Bài toán khe khối lượng Yang–Mills]({{ site.baseurl }}/contents/vi/chapter01/01_10_Yang_Mills_Mass_Gap/).  
+3. Trong tuyển tập: [Không gian Hilbert và cơ học lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/), [Instanton]({{ site.baseurl }}/contents/vi/chapter06/06_21_Instantons_Anomalies/), [Nhóm tái chuẩn hóa]({{ site.baseurl }}/contents/vi/chapter06/06_22_Renormalization_Group/), [Bài toán khe khối lượng Yang–Mills]({{ site.baseurl }}/contents/vi/chapter01/01_10_Yang_Mills_Mass_Gap/).  

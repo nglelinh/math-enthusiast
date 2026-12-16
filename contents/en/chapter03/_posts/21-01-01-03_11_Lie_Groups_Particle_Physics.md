@@ -162,4 +162,4 @@ Particle physics did not invent Lie theory, but it **selected and stressed** rep
 
 1. Hall — *Lie Groups, Lie Algebras, and Representations* (math-first).  
 2. Georgi — *Lie Algebras in Particle Physics* (physics-first).  
-3. Course: [Symmetry]({{ site.baseurl }}/contents/en/chapter04/04_04_Symmetry/), [Gauge as geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/), [Yang–Mills mass gap]({{ site.baseurl }}/contents/en/chapter01/01_10_Yang_Mills_Mass_Gap/), [Linear algebra]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/).  
+3. Related lesson: [Symmetry]({{ site.baseurl }}/contents/en/chapter04/04_04_Symmetry/), [Gauge as geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/), [Yang–Mills mass gap]({{ site.baseurl }}/contents/en/chapter01/01_10_Yang_Mills_Mass_Gap/), [Linear algebra]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/).  

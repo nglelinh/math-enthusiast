@@ -162,7 +162,7 @@ Appel–Haken’s 1976 announcement forced a debate: is an unreadable case bash 
 
 ## Knowledge extracted from video research
 
-Seminar-facing distillation (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/four-color-proof/analysis.md`.
+Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/four-color-proof/analysis.md`.
 
 ### Status
 
@@ -215,7 +215,7 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 2. Robertson, N., Sanders, D., Seymour, P., & Thomas, R. (1997). The four-colour theorem. *J. Combin. Theory Ser. B.*  
 3. Gonthier, G. Formal proof of the Four Color Theorem (Coq); related papers and Microsoft Research reports.  
 4. Historical surveys on Kempe’s attempt and Heawood’s five-color theorem.  
-5. Course: [Euler–Königsberg]({{ site.baseurl }}/contents/en/chapter05/05_05_Euler_Konigsberg/) for combinatorial modeling.
+5. Related lesson: [Euler–Königsberg]({{ site.baseurl }}/contents/en/chapter05/05_05_Euler_Konigsberg/) for combinatorial modeling.
 
 ---
 
@@ -237,7 +237,7 @@ Full URL bibliography from video research: `research/video-research/four-color-p
 - Numberphile page: https://www.numberphile.com/videos/the-four-color-map-theorem
 - Quanta Magazine related articles (map coloring / computer proofs): https://www.quantamagazine.org/
 
-### Course
+### In this collection
 
 - Research pack: `research/video-research/four-color-proof/` (especially `references.md`, `learning_path.md`).
 

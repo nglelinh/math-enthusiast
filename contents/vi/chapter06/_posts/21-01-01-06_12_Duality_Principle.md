@@ -15,7 +15,7 @@ Trong toán học và vật lý hiện đại, hiện tượng "từ điển hai
 > "Duality in mathematics is not a theorem, but a 'principle'."  
 > *(Đối ngẫu trong toán học là một "nguyên lý", chứ không phải một định lý.)*
 
-Từ "đối ngẫu" (duality) mang tầm vóc tương đương trong vật lý: hai lý thuyết có hình hài, chiều không gian hay hằng số tương tác khác hẳn nhau lại mô tả cùng một thực tại vật lý, và chế độ tương tác mạnh khó tính ở bên này lại biến thành chế độ tương tác yếu dễ tính ở bên kia. Bài này là **bản đồ toàn cảnh của nguyên lý đối ngẫu**: từ không gian đối ngẫu và biến đổi Fourier, qua đối ngẫu Poincaré và đại số–hình học, đến nhóm đối ngẫu Langlands, đối xứng gương, đối ngẫu điện–từ và AdS/CFT. Mỗi mục đều ghi rõ trạng thái: định lý đã đóng đinh, giả thuyết sâu, hay khẩu hiệu dẫn đường trong seminar.
+Từ "đối ngẫu" (duality) mang tầm vóc tương đương trong vật lý: hai lý thuyết có hình hài, chiều không gian hay hằng số tương tác khác hẳn nhau lại mô tả cùng một thực tại vật lý, và chế độ tương tác mạnh khó tính ở bên này lại biến thành chế độ tương tác yếu dễ tính ở bên kia. Bài này là **bản đồ toàn cảnh của nguyên lý đối ngẫu**: từ không gian đối ngẫu và biến đổi Fourier, qua đối ngẫu Poincaré và đại số–hình học, đến nhóm đối ngẫu Langlands, đối xứng gương, đối ngẫu điện–từ và AdS/CFT. Mỗi mục đều ghi rõ trạng thái: định lý đã đóng đinh, giả thuyết sâu, hay khẩu hiệu dẫn đường.
 
 Nên đọc sau bài [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/). Bài có liên kết sang [chương trình Langlands]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/), [Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/), và giải tích gauge ([Uhlenbeck]({{ site.baseurl }}/contents/vi/chapter08/08_04_Uhlenbeck_Gauge/)). Các bài đọc sâu (đối xứng gương, AdS/CFT, Langlands hình học) nằm ở sau; ở đây mục tiêu là **nhìn tất cả dưới một mái nhà** và biết đọc đúng từng loại.
 
@@ -42,7 +42,7 @@ Sau bài này bạn có thể:
 - Nêu ba ví dụ vật lý (đối ngẫu điện–từ; đối ngẫu T hoặc S ở mức ý chính; AdS/CFT như nguyên lý toàn ảnh).
 - Giải thích vì sao đối ngẫu **hữu ích**: đòn bẩy tính toán, phân loại, và gộp "hai lý thuyết" thành một.
 - Tránh coi mọi phép đối ngẫu là định lý đã chứng minh, và tránh nhầm đối xứng thông thường của một Lagrangian với sự tương đương của hai lý thuyết.
-- Chỉ ra ít nhất hai chỗ trong khóa học đã có đối ngẫu (nhóm đối ngẫu Langlands; định lý chỉ số / lớp đặc trưng).
+- Chỉ ra ít nhất hai chỗ trong tuyển tập đã có đối ngẫu (nhóm đối ngẫu Langlands; định lý chỉ số / lớp đặc trưng).
 
 **Kiến thức cần có.** Đại số tuyến tính (biết không gian đối ngẫu là có lợi); giải tích nhiều biến. Tôpô và lý thuyết trường lượng tử **không** bắt buộc; nắm ý chính và khái niệm ghép cặp là đủ. Nên đọc kèm bài vật lý toán để có bối cảnh về phương trình đạo hàm riêng và lý thuyết trường lượng tử.
 
@@ -50,7 +50,7 @@ Sau bài này bạn có thể:
 
 ## 1. Đối ngẫu là loại đối tượng gì?
 
-Định nghĩa dùng trong khóa học này:
+Định nghĩa dùng trong tuyển tập này:
 
 > **Đối ngẫu** là một tương ứng có hệ thống, biến các đối tượng, phát biểu, hoặc cả một lý thuyết thành các đối tượng "bù" với chúng (thường bằng cách đảo chiều mũi tên, đổi sang chiều bù, hoặc đổi chế độ "khó" thành "dễ"), sao cho cấu trúc ở phía này kiểm soát cấu trúc ở phía kia.
 
@@ -242,7 +242,7 @@ AdS/CFT                 hấp dẫn bulk ↔ QFT biên
 
 ---
 
-## 9. Bản đồ khóa học
+## 9. Liên hệ trong tuyển tập
 
 | Bài | Liên hệ với đối ngẫu |
 |-----|-----------------|
@@ -279,7 +279,7 @@ AdS/CFT                 hấp dẫn bulk ↔ QFT biên
 7. Polchinski / Becker–Becker–Schwarz — dualty string (phía vật lý).  
 8. Maldacena; Aharony–Gubser–Maldacena–Ooguri–Oz — review AdS/CFT.  
 9. De Haro et al. — *Dualities in Physics*.  
-10. Khóa học: [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/), [Langlands]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/), [Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/).
+10. Bài liên quan: [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/), [Langlands]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/), [Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/).
 
 ---
 

@@ -195,7 +195,7 @@ Lý thuyết trường hiệu dụng: vật lý năng lượng thấp có thể 
 
 Cơ học thiên thể và cơ học Hamilton là nguồn gốc của lý thuyết hệ động lực hiện đại: hệ khả tích, định lý KAM (chuyển động tựa tuần hoàn vẫn tồn tại dưới nhiễu nhỏ), hỗn loạn, tính ergodic. Thuyết tương đối rộng của Einstein nối hình học với vật chất. Về mặt toán học, nó đặt ra các câu hỏi về cấu trúc nhân quả toàn cục, các định lý kỳ dị Penrose–Hawking, sự ổn định của lỗ đen (có tiến bộ lớn gần đây), và giả thuyết kiểm duyệt vũ trụ.
 
-Các lĩnh vực này minh họa chủ đề của khóa học: phương trình vật lý tạo ra những chương trình toán thuần túy kéo dài hàng chục năm.
+Các lĩnh vực này minh họa chủ đề của tuyển tập: phương trình vật lý tạo ra những chương trình toán thuần túy kéo dài hàng chục năm.
 
 ---
 
@@ -321,7 +321,7 @@ Danh mục URL đầy đủ: `research/video-research/mathematical-physics/refer
 - Wikipedia, Yang–Mills existence and mass gap: https://en.wikipedia.org/wiki/Yang%E2%80%93Mills_existence_and_mass_gap
 - Wikipedia, Spectral theorem: https://en.wikipedia.org/wiki/Spectral_theorem
 
-### Khóa học
+### Trong tuyển tập
 
 - Gói: `research/video-research/mathematical-physics/` (đặc biệt `references.md`, `learning_path.md`).
 

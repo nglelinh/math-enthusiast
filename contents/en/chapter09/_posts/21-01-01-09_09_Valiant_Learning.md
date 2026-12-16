@@ -98,7 +98,7 @@ for realizable PAC (again: schematic literacy, not a claim about neural nets’ 
 - Vacuous numerical bounds (greater than 1) can be *true theorems* and still useless as certificates for a given architecture.  
 - Optimization computational cost is a separate axis from sample complexity.
 
-Seminar discipline: when a blog says “learning theory is obsolete,” ask which theorem was tested against which model class.
+Discipline: when a blog says “learning theory is obsolete,” ask which theorem was tested against which model class.
 
 ### Short video: PAC-learning a threshold and the sample size
 
@@ -114,7 +114,7 @@ About 3 min 9 s, silent for now (on-screen text is in Vietnamese; Vietnamese nar
 
 PAC includes **efficient** learnability: polynomial time in the size parameters, $$1/\varepsilon$$, $$1/\delta$$. Some classes are statistically learnable but believed computationally hard (connections to cryptography: if you could learn certain functions efficiently, you could break pseudorandom objects). Valiant’s framework thus sits at the junction of **statistics and complexity**, not in a pure statistics silo.
 
-Representation matters: decision trees, DNF formulas, finite automata, neural nets of bounded size—each class has a literature of positive algorithms and hardness results. The course does not require memorizing the catalog; it requires recognizing the *shape* of a learnability theorem.
+Representation matters: decision trees, DNF formulas, finite automata, neural nets of bounded size—each class has a literature of positive algorithms and hardness results. The collection does not require memorizing the catalog; it requires recognizing the *shape* of a learnability theorem.
 
 ---
 
@@ -141,13 +141,13 @@ Now compare the two sums:
 
 **Moral.** Counting can be harder than deciding in a precise sense: Toda’s theorem and related results place the power of #P very high in the polynomial hierarchy landscape. Even for problems whose decision version is in **P**, counting versions may be #P-complete (classic examples include counting perfect matchings in bipartite graphs—related to the permanent).
 
-For this course’s complexity map ([Ch.6]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/)), #P is the postcard: **verification of a count is different from existence**, and approximate counting / sampling became major algorithmic theories of their own.
+For this collection’s complexity map ([Ch.6]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/)), #P is the postcard: **verification of a count is different from existence**, and approximate counting / sampling became major algorithmic theories of their own.
 
 ---
 
 ## 6. Holographic algorithms (light)
 
-Valiant’s **holographic algorithms** are a surprising positive algorithmic theme: certain counting problems that look #P-hard admit polynomial-time algorithms via linear-algebraic “holographic” reductions and matchgate signatures—an exotic island of tractability. Treat this as a *light* pointer for curiosity, not a technical requirement of the seminar. The message is cultural: complexity theory is not only bad news; it also discovers unexpected algorithms when the right algebraic structure appears.
+Valiant’s **holographic algorithms** are a surprising positive algorithmic theme: certain counting problems that look #P-hard admit polynomial-time algorithms via linear-algebraic “holographic” reductions and matchgate signatures—an exotic island of tractability. Treat this as a *light* pointer for curiosity, not a technical requirement here. The message is cultural: complexity theory is not only bad news; it also discovers unexpected algorithms when the right algebraic structure appears.
 
 ---
 
@@ -162,7 +162,7 @@ Deep learning practice optimizes nonconvex losses over enormous parameter spaces
 
 [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/) stresses optimization and representation; this Valiant lecture stresses **definitions that made learning mathematical**. Both are needed for literacy: hype collapses when definitions appear.
 
-Valiant’s later popular writing on “ecorhythms” and biologically flavored computation is optional context; the Turing core for this course remains PAC + complexity.
+Valiant’s later popular writing on “ecorhythms” and biologically flavored computation is optional context; the Turing core for this collection remains PAC + complexity.
 
 ---
 
@@ -219,7 +219,7 @@ Complete list: `research/video-research/valiant-learning/references.md`.
 1. ACM Turing Award — Leslie G. Valiant — [amturing.acm.org](https://amturing.acm.org/).  
 2. L. Valiant, “A theory of the learnable,” *CACM* 1984; Kearns–Vazirani, *An Introduction to Computational Learning Theory*.  
 3. Standard complexity references for #P (Arora–Barak; textbooks treating permanent vs determinant).  
-4. Course: [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/); [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/); [complexity]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/).
+4. Related lesson: [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/); [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/); [complexity]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/).
 
 ---
 

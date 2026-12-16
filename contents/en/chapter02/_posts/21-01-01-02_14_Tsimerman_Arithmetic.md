@@ -202,14 +202,14 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### Research pack
 
-13. Course pack: `research/video-research/Tsimerman_Arithmetic/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
+13. Related lesson: pack: `research/video-research/Tsimerman_Arithmetic/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
 
 1. IMU Fields Medal 2026 — Jacob Tsimerman (citation PDF / mathunion.org).
 2. Papers on **André–Oort for Siegel modular varieties** and **algebraicity of period images** (Tsimerman and collaborators; see arXiv and Annals / Inventiones announcements).
 3. Background surveys on **o-minimality and unlikely intersections** (Pila–Zannier methods; later developments; Zannier’s monographs and lecture notes).
 4. Entry points: modular curves and CM points in any standard arithmetic geometry text; Shimura varieties at survey level.
 5. University of Toronto / ICM announcements (2026).
-6. Course: [Langlands]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/), [Venkatesh]({{ site.baseurl }}/contents/en/chapter02/02_07_Venkatesh_Number_Theory/), [Scholze]({{ site.baseurl }}/contents/en/chapter02/02_06_Scholze_Perfectoid/).
+6. Related lesson: [Langlands]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/), [Venkatesh]({{ site.baseurl }}/contents/en/chapter02/02_07_Venkatesh_Number_Theory/), [Scholze]({{ site.baseurl }}/contents/en/chapter02/02_06_Scholze_Perfectoid/).
 
 ---
 
@@ -218,7 +218,7 @@ Full URL bibliography from video research (including secondary finds): `research
 - Explore **Pila–Wilkie** point counting as the classical entry to o-minimal Diophantine geometry.
 - Compare with **modularity theorems** as another arithmetic–analytic bridge (different conjectural shape, similar “analysis produces algebra” moral).
 - Read a careful survey of the **Zilber–Pink** conjectures as the broader unlikely-intersections landscape beyond André–Oort.
-- Seminar A3 option: write an open-problem brief on “André–Oort beyond Siegel” or “effective unlikely intersections,” carefully separated from what the 2026 citation already records.
+- Writing option: write an open-problem brief on “André–Oort beyond Siegel” or “effective unlikely intersections,” carefully separated from what the 2026 citation already records.
 
 ## Video tham khảo
 

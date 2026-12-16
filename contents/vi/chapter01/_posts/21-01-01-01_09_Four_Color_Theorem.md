@@ -37,7 +37,7 @@ Sau bài học, bạn có thể:
 
 **Kiến thức cần có.** Đồ thị gồm đỉnh và cạnh; hình dung được cách vẽ trên mặt phẳng mà các cạnh không cắt nhau. Không cần lý thuyết đồ thị nâng cao.
 
-**Kết nối trong khóa học.** Bài này đặt câu hỏi sâu sắc "chứng minh là gì?" khi đặt cạnh Kakeya (một bài toán giải tích), [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/) (độ khó tính toán, khác với việc máy tính hỗ trợ chứng minh) và [bài thực hành tô màu bản đồ]({{ site.baseurl }}/contents/vi/chapter07/07_07_Explore_Map_Colors/).
+**Kết nối trong tuyển tập.** Bài này đặt câu hỏi sâu sắc "chứng minh là gì?" khi đặt cạnh Kakeya (một bài toán giải tích), [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/) (độ khó tính toán, khác với việc máy tính hỗ trợ chứng minh) và [bài thực hành tô màu bản đồ]({{ site.baseurl }}/contents/vi/chapter07/07_07_Explore_Map_Colors/).
 
 ---
 

@@ -227,7 +227,7 @@ Complete list: `research/video-research/goldwasser-micali/references.md`.
 3. S. Goldwasser, S. Micali, C. Rackoff, “The knowledge complexity of interactive proof systems,” *SIAM J. Comput.*, 1989.  
 4. O. Goldreich, *Foundations of Cryptography* (vols. 1–2); Katz–Lindell textbook chapters on definitions and ZK.  
 5. ACM Turing Award — Andrew C. Yao (2000); Abel Prize materials on Wigderson (2021) for interaction/randomness culture.  
-6. Course: [09_06 Public-key]({{ site.baseurl }}/contents/en/chapter09/09_06_Public_Key_Crypto/); [08_06 Lovász–Wigderson]({{ site.baseurl }}/contents/en/chapter08/08_06_Lovasz_Wigderson/); [06_07 Complexity]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/).
+6. Related lesson: [09_06 Public-key]({{ site.baseurl }}/contents/en/chapter09/09_06_Public_Key_Crypto/); [08_06 Lovász–Wigderson]({{ site.baseurl }}/contents/en/chapter08/08_06_Lovasz_Wigderson/); [06_07 Complexity]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/).
 
 ---
 

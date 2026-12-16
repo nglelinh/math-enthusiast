@@ -139,7 +139,7 @@ Collatz has been checked for all starting values past $$2^{68} \approx 2.95 \tim
 | Process log | W13 | Dated entries; experiments; dead ends |
 | Final report | W15 | 6–10 pages equivalent: findings + limits + next questions |
 
-**AI policy.** Code assistance allowed with disclosure; the **log of your experiments and interpretations** must be yours. Paste transcripts of AI chats if required by the syllabus.
+**AI policy.** Code assistance allowed with disclosure; the **log of your experiments and interpretations** must be yours. If you used an AI chat, keep its transcript with your log.
 
 ---
 
@@ -260,10 +260,10 @@ Submit the proposal before major coding so the question is not reverse-engineere
 3. Experiments: design, results, figures.  
 4. Conjectures you formed; which died; which survived *your* tests.  
 5. Limitations (range, bias, bugs found).  
-6. Connection to course themes (iteration, open problems, experimental math, verification vs proof).  
+6. Connection to themes of this collection (iteration, open problems, experimental math, verification vs proof).  
 7. References and AI disclosure.
 
-**Rubric emphasis (seminar):** clarity of question, quality of log, correctness of small computations, honesty about limits—not novelty of a “new Collatz theorem.”
+**What to aim for:** clarity of question, quality of log, correctness of small computations, honesty about limits—not novelty of a “new Collatz theorem.”
 
 ---
 
@@ -330,7 +330,7 @@ Caption transcripts and time-chunk units for Collatz pack videos: `research/vide
 
 *Figure. Sample still from a primary Collatz orientation video (see pack for timestamps).*
 
-## 11. References and course links
+## 11. References and related lessons
 
 
 ### Video research pack (all URLs)
@@ -357,14 +357,14 @@ Complete URL list from Collatz video research: `research/video-research/collatz/
 4. Primary videos: Veritasium https://www.youtube.com/watch?v=094y1Z2wpJg · Numberphile https://www.youtube.com/watch?v=5mFpVDpKX70 · Chamberland https://www.youtube.com/watch?v=t1I9uHF9X5Y · Tao mathtube https://mathtube.org/lecture/video/notorious-collatz-conjecture · Tao YT https://www.youtube.com/watch?v=X2p5eMWyaFs · slides https://terrytao.files.wordpress.com/2020/02/collatz.pdf · IAS https://www.youtube.com/watch?v=k-dtx8s2ehM · Easy Theory https://www.youtube.com/watch?v=Lr6qc_9M0Ks  
 5. Secondary videos: https://www.youtube.com/watch?v=m4CjXk_b8zo · https://www.youtube.com/watch?v=LqKpkdRRLZw · https://www.youtube.com/watch?v=O2_h3z1YgEU · https://youtu.be/wH141HLD57o · https://www.youtube.com/watch?v=vT4VJyXWHlo · https://www.numberphile.com/videos/uncrackable-the-collatz-conjecture  
 6. Web: Wikipedia https://en.wikipedia.org/wiki/Collatz_conjecture · Quanta https://www.quantamagazine.org/mathematician-proves-huge-result-on-dangerous-problem-20191211/ · Chamberland hub https://chamberland.math.grinnell.edu/3x.html · Basel https://dmi.unibas.ch/en/news/details/lecture-in-basel-terence-tao-and-the-notorious-collatz-conjecture/ · Stanford https://mathematics.stanford.edu/events/kiddie-colloquium/almost-almost-collatz · Pitt https://www.mathematics.pitt.edu/content/note-collatz-conjecture · Chamberland PDF http://www.math.grinnell.edu/~chamberl/papers/3x_survey_eng.pdf · Lagarias PDF https://web.williams.edu/Mathematics/sjmiller/public_html/372Fa15/addcomments/Lagarias_3x+1AndItsGeneralizations.pdf · RISM https://www.rism.it/rism-channel/2021/riemann-prize-week/the-notorious-collatz-conjecture-terence-tao  
-7. Course: [Collatz problem page]({{ site.baseurl }}/contents/en/chapter01/01_07_Collatz_Conjecture/), [Chaos]({{ site.baseurl }}/contents/en/chapter04/04_05_Chaos/), [Riemann]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/). Pack: `research/video-research/collatz/`.  
+7. Related lesson: [Collatz problem page]({{ site.baseurl }}/contents/en/chapter01/01_07_Collatz_Conjecture/), [Chaos]({{ site.baseurl }}/contents/en/chapter04/04_05_Chaos/), [Riemann]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/). Pack: `research/video-research/collatz/`.  
 8. Optional alternate studios: Kakeya, packing, primes, randomness, fourth dimension, map colors, infinity—reuse this portfolio structure.
 
 ---
 
 ## Further directions
 
-W11–W13 of the seminar are built around this studio. Bring plots to class; peer feedback targets methods, not bravado. If Collatz becomes psychologically sticky (perfectly normal), schedule a hard stop and write about limits of computation as a feature of the project, not a personal failure.
+This studio works well as a project spread over a few weeks. Keep your plots and judge the work by its methods, not by bravado. If Collatz becomes psychologically sticky (perfectly normal), schedule a hard stop and write about limits of computation as a feature of the project, not a personal failure.
 
 ### Transcript & frames (batch extract)
 

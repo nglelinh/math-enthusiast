@@ -210,7 +210,7 @@ If all degrees are even, an Eulerian circuit is a perfect postal tour. If odd de
 
 ## Knowledge extracted from video research
 
-Seminar-facing distillation (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/euler-konigsberg/analysis.md`.
+Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/euler-konigsberg/analysis.md`.
 
 ### Status
 
@@ -262,7 +262,7 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 1. Euler, L. (1736). memoir on the Königsberg bridges (various translations/reprints).  
 2. Any introductory graph theory text: sections on Eulerian paths (e.g. Bondy–Murty; Diestel; or discrete math surveys).  
 3. Historical essays on early graph theory and topology.  
-4. Course context: modeling proofs alongside [Four Color]({{ site.baseurl }}/contents/en/chapter05/05_07_Four_Color_Proof/) (planar graphs) in this chapter.
+4. Related lesson: context: modeling proofs alongside [Four Color]({{ site.baseurl }}/contents/en/chapter05/05_07_Four_Color_Proof/) (planar graphs) in this chapter.
 
 ---
 
@@ -284,7 +284,7 @@ Full URL bibliography from video research: `research/video-research/euler-konigs
 - Mathigon course — Bridges of Königsberg: https://mathigon.org/course/graph-theory/bridges
 - Numberphile page: https://www.numberphile.com/videos/the-seven-bridges-of-knigsberg
 
-### Course
+### In this collection
 
 - Research pack: `research/video-research/euler-konigsberg/` (especially `references.md`, `learning_path.md`).
 

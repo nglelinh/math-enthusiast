@@ -201,7 +201,7 @@ Deutsch’s (and Deutsch–Jozsa) problem is a teaching classic: determine wheth
 
 ## Knowledge extracted from video research
 
-Seminar-facing distillation (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/quantum-information/analysis.md`.
+Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/quantum-information/analysis.md`.
 
 ### Status
 
@@ -255,7 +255,7 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 3. P. W. Shor (1994/1997). Polynomial-time algorithms for prime factorization and discrete logarithms on a quantum computer.
 4. L. K. Grover (1996). A fast quantum mechanical algorithm for database search.
 5. Surveys on quantum error correction and surface codes (Gottesman; Fowler et al. and later reviews).
-6. Course links: [Future cryptography]({{ site.baseurl }}/contents/en/chapter06/06_06_Future_Cryptography/), [Complexity theory]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/), [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/) (for contrast on classical ML hype patterns).
+6. Related lessons: [Future cryptography]({{ site.baseurl }}/contents/en/chapter06/06_06_Future_Cryptography/), [Complexity theory]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/), [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/) (for contrast on classical ML hype patterns).
 
 ---
 
@@ -277,7 +277,7 @@ Full URL bibliography from video research: `research/video-research/quantum-info
 - OSU QIS prep resources (video list): https://u.osu.edu/quantinfo/research/researchprep/
 - Wikipedia — Qubit: https://en.wikipedia.org/wiki/Qubit
 
-### Course
+### In this collection
 
 - Research pack: `research/video-research/quantum-information/` (especially `references.md`, `learning_path.md`).
 

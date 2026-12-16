@@ -192,7 +192,7 @@ Three reasons explain the 2014 award without resorting to hype:
 
 ## Video and reading links
 
-No course video-research pack is attached to this lesson. Use official and encyclopedia sources first.
+No video-research pack is attached to this lesson. Use official and encyclopedia sources first.
 
 1. IMU Fields Medals 2014 (citation): [mathunion.org](https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2014).
 2. IMU news release, *The Work of Artur Avila*: [PDF](https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/2014/news_release_avila.pdf).
@@ -213,7 +213,7 @@ No course video-research pack is attached to this lesson. Use official and encyc
 4. **A. Avila, W. de Melo, M. Lyubich**, *Regular or stochastic dynamics in real analytic families of unimodal maps*, *Invent. Math.* (2003).
 5. **A. Avila, M. Viana**, work on simplicity of Lyapunov exponents for Teichmüller flow (Zorich–Kontsevich conjecture).
 6. Background pointers (not claimed as Avila’s theorems): Feigenbaum period-doubling; Sullivan holomorphic renormalization; surveys of quasiperiodic Schrödinger operators.
-7. Course: [Mirzakhani]({{ site.baseurl }}/contents/en/chapter02/02_05_Mirzakhani_Moduli/), [Venkatesh]({{ site.baseurl }}/contents/en/chapter02/02_07_Venkatesh_Number_Theory/), [Chapter 2 overview]({{ site.baseurl }}/contents/en/chapter02/).
+7. Related lesson: [Mirzakhani]({{ site.baseurl }}/contents/en/chapter02/02_05_Mirzakhani_Moduli/), [Venkatesh]({{ site.baseurl }}/contents/en/chapter02/02_07_Venkatesh_Number_Theory/), [Chapter 2 overview]({{ site.baseurl }}/contents/en/chapter02/).
 
 ---
 
@@ -221,7 +221,7 @@ No course video-research pack is attached to this lesson. Use official and encyc
 
 - Read a short survey on one-frequency cocycles until you can say “almost reducibility” without quoting a blog.
 - Compare IET weak mixing with translation flows on flat surfaces; this is the bridge toward Mirzakhani’s moduli world and toward billiards.
-- Seminar A3 option: a one-page “open problems after Avila” brief (higher-frequency Schrödinger operators; effective constants; conservative diffeomorphisms)—without claiming the medal closed dynamical systems.
+- Writing option: a one-page “open problems after Avila” brief (higher-frequency Schrödinger operators; effective constants; conservative diffeomorphisms)—without claiming the medal closed dynamical systems.
 - When you meet a Hofstadter butterfly picture, write the Ten Martini *theorem* next to it so the image does not replace the statement.
 
 ## Video tham khảo

@@ -69,7 +69,7 @@ with weight matrix $$W$$, bias $$b$$, and activation $$\sigma$$ (ReLU, GELU, sig
 
 ![Math pipeline under ML]({{ site.baseurl }}/img/chapter_img/ai_math_pipeline.svg)
 
-*Figure. Conceptual stack from data geometry to open theory (illustration if present in the course assets).*
+*Figure. Conceptual stack from data geometry to open theory (illustration if present in the collection assets).*
 
 ---
 
@@ -180,7 +180,7 @@ Formulations evolve; the list below is literacy, not a complete research agenda.
 5. **Scaling laws.** Empirical regularities of loss versus compute, data, and parameters are striking; full theoretical derivation remains partial.
 6. **Foundation-model behavior.** In-context learning, long-context reasoning, and “emergence” claims mix measurement, definitional ambiguity, and marketing—separate carefully.
 
-A seminar-ready stance: **empirical regularity ≠ theorem ≠ product claim.**
+A sensible stance: **empirical regularity ≠ theorem ≠ product claim.**
 
 ### Modes of science, helicopters, and proof indigestion (after Tao)
 
@@ -190,7 +190,7 @@ His hiking metaphor is pedagogical, not a ban on tools. You hear there is a wate
 
 On large language models he is deliberately unromantic: they are next-word engines trained at enormous scale, complementary to human **depth** because they have **breadth**. Point them at a thousand problems of mixed difficulty and they may solve a fraction that no single expert had time to match to an obscure 1970 paper. Point them at a problem where no standard method applies and they are still, in his picture, guessing. The professional task is to mesh that breadth with the slow, deep problems humans still choose on purpose.
 
-Proofs, in the same talk, have a life cycle: generate, verify, write so a human can see where the difficulty lived, accept as interesting, digest into textbooks. Tao’s worry is that generation and verification are accelerating while digestion is not. The community then faces **proof indigestion**—too many correct-looking solutions to triage, and a risk of optimizing the wrong scientific scoreboard. He still argues for curiosity-driven research and for outreach that shows the *process*, not only the gadget. None of this is a course endorsement of a product; it is a literacy frame. Hub: [Six Math Essentials]({{ site.baseurl }}/contents/en/chapter04/04_01_Six_Math_Essentials/).
+Proofs, in the same talk, have a life cycle: generate, verify, write so a human can see where the difficulty lived, accept as interesting, digest into textbooks. Tao’s worry is that generation and verification are accelerating while digestion is not. The community then faces **proof indigestion**—too many correct-looking solutions to triage, and a risk of optimizing the wrong scientific scoreboard. He still argues for curiosity-driven research and for outreach that shows the *process*, not only the gadget. None of this is a product endorsement; it is a literacy frame. Hub: [Six Math Essentials]({{ site.baseurl }}/contents/en/chapter04/04_01_Six_Math_Essentials/).
 
 ---
 
@@ -216,7 +216,7 @@ One clean chain for LO-style writing:
 
 Each arrow is a place where mathematics can go wrong or be improved: bad features, misspecified loss, vanishing/exploding gradients, distribution shift, or evaluation on the wrong metric. Engineering stacks (frameworks, GPUs, data pipelines) implement this chain at scale; they do not abolish it.
 
-Cross-links in this course: linear algebra and optimization in applications chapters; high-dimensional geometry, ML theory, and optimal transport later in this chapter; cryptographic and complexity frontiers when security and hardness matter.
+Cross-links in this collection: linear algebra and optimization in applications chapters; high-dimensional geometry, ML theory, and optimal transport later in this chapter; cryptographic and complexity frontiers when security and hardness matter.
 
 ### A short worked narrative: training a classifier
 
@@ -252,7 +252,7 @@ Accuracy on a test set is an **empirical estimate**, not a PAC bound. Calibratio
 
 ## Knowledge extracted from video research
 
-Seminar-facing distillation (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/mathematics-of-ai/analysis.md`.
+Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/mathematics-of-ai/analysis.md`.
 
 ### Status
 
@@ -309,7 +309,7 @@ Captions are auto-downloaded (yt-dlp); treat as navigation aids, not as a substi
 2. Survey courses and notes on generalization of deep networks (rapidly evolving; prefer recent graduate surveys over older blog folklore).
 3. Classical learning theory: Vapnik’s statistical learning framework; modern expositions of Rademacher complexity.
 4. Neural tangent kernel and mean-field limits — research literature on lazy vs feature-learning regimes.
-5. Course links: [Linear algebra → AI]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/), [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/), [High-dimensional geometry]({{ site.baseurl }}/contents/en/chapter06/06_08_High_Dimensional_Geometry/), [Optimal transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/).
+5. Related lessons: [Linear algebra → AI]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/), [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/), [High-dimensional geometry]({{ site.baseurl }}/contents/en/chapter06/06_08_High_Dimensional_Geometry/), [Optimal transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/).
 
 *Literacy note.* Product demos and press releases are not theorems. Prefer primary papers and careful surveys when a claim is load-bearing for your argument.
 
@@ -334,11 +334,11 @@ Full URL bibliography from video research: `research/video-research/mathematics-
 - 3Blue1Brown site: https://www.3blue1brown.com/
 - Wikipedia — Deep learning: https://en.wikipedia.org/wiki/Deep_learning
 
-### Course
+### In this collection
 
 - Research pack: `research/video-research/mathematics-of-ai/` (especially `references.md`, `learning_path.md`).
 - Terence Tao — Big Think OOMx2BHHWtE (science modes, helicopter/hike, proof indigestion): https://www.youtube.com/watch?v=OOMx2BHHWtE
-- Course hub: [Six Math Essentials]({{ site.baseurl }}/contents/en/chapter04/04_01_Six_Math_Essentials/).
+- Hub page: [Six Math Essentials]({{ site.baseurl }}/contents/en/chapter04/04_01_Six_Math_Essentials/).
 
 ## Further directions
 
@@ -346,7 +346,7 @@ Full URL bibliography from video research: `research/video-research/mathematics-
 - **Depth on geometry and distributions:** [High-dimensional geometry]({{ site.baseurl }}/contents/en/chapter06/06_08_High_Dimensional_Geometry/) and [Optimal transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/).
 - **Applications backbone:** [Linear algebra → AI]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/) if you want the matrix toolkit emphasized.
 - **Practice:** train a tiny model (even logistic regression or a two-layer net) and log train vs test curves; annotate where the mathematical story of Section 4 becomes visible.
-- **Seminar stance:** keep a running table of claims labeled *theorem / bound / empirical law / hype*.
+- **Stance:** keep a running table of claims labeled *theorem / bound / empirical law / hype*.
 
 ## Video tham khảo
 

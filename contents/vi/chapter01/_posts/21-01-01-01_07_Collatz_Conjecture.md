@@ -15,7 +15,7 @@ Thử với số $$6$$: $$6 \to 3 \to 10 \to 5 \to 16 \to 8 \to 4 \to 2 \to 1$$ 
 
 Nghe như một bài tập lớp 3, nhưng nó là chiếc bẫy khét tiếng nhất của toán học hiện đại. Người ta kể rằng nhà toán học huyền thoại Paul Erdős từng lắc đầu cảnh báo: *"Toán học có lẽ vẫn chưa sẵn sàng cho những bài toán như thế này"*; còn Jeffrey Lagarias thì ví nó như một căn bệnh dễ lây trong giới nghiên cứu vì ai cũng tưởng mình sắp giải được.
 
-Trong khóa Math Enthusiast, Collatz đóng hai vai trò thú vị: ở trang Chương 1 này, nó là **ví dụ mẫu kinh điển về một bài toán mở sơ cấp**, giúp bạn phân biệt sắc nét giữa bằng chứng tính toán và chứng minh toán học; còn ở [bài thực hành Chương 7]({{ site.baseurl }}/contents/vi/chapter07/07_09_Explore_Iteration/), nó là sân chơi mặc định cho bài **A5**, nơi bạn làm thí nghiệm số học có phương pháp (chứ không phải đi "chứng minh Collatz trong hồ sơ học tập").
+Trong tuyển tập Math Enthusiast, Collatz đóng hai vai trò thú vị: ở trang Chương 1 này, nó là **ví dụ mẫu kinh điển về một bài toán mở sơ cấp**, giúp bạn phân biệt sắc nét giữa bằng chứng tính toán và chứng minh toán học; còn ở [bài thực hành Chương 7]({{ site.baseurl }}/contents/vi/chapter07/07_09_Explore_Iteration/), nó là sân chơi mặc định cho bài **A5**, nơi bạn làm thí nghiệm số học có phương pháp (chứ không phải đi "chứng minh Collatz trong hồ sơ học tập").
 
 **Mạch bài học:** Kiến thức cần nhớ → quy tắc & ví dụ tính tay quỹ đạo $$N=7, 9$$ → thời gian dừng → kiểm tra so với chứng minh → phép tính kỳ vọng lực hút $$3/4$$ & chu trình âm $$-5$$ → ánh xạ Syracuse → khung giải thích chậm định lý Tao (2019) → vì sao khó & hiểu lầm thường gặp.
 
@@ -36,7 +36,7 @@ Sau bài học, bạn có thể:
 
 **Kiến thức cần có.** Số nguyên và tính chẵn lẻ. Không cần giải tích; chỉ cần quen với việc lặp lại một phép toán và đọc đồ thị là đủ cho bài thực hành.
 
-**Kết nối trong khóa học.** Bài này đi liền với [Bài thực hành về phép lặp Collatz]({{ site.baseurl }}/contents/vi/chapter07/07_09_Explore_Iteration/), đối chiếu bài học "kiểm tra không phải chứng minh" với [Giả thuyết Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/), và so sánh về độ sơ cấp lẫn độ sâu với [Số nguyên tố sinh đôi]({{ site.baseurl }}/contents/vi/chapter01/01_06_Twin_Prime_Conjecture/).
+**Kết nối trong tuyển tập.** Bài này đi liền với [Bài thực hành về phép lặp Collatz]({{ site.baseurl }}/contents/vi/chapter07/07_09_Explore_Iteration/), đối chiếu bài học "kiểm tra không phải chứng minh" với [Giả thuyết Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/), và so sánh về độ sơ cấp lẫn độ sâu với [Số nguyên tố sinh đôi]({{ site.baseurl }}/contents/vi/chapter01/01_06_Twin_Prime_Conjecture/).
 
 ---
 
@@ -143,7 +143,7 @@ Hai đại lượng cổ điển dùng để ghi chép:
 
 **Rèn cách nhìn đúng về bằng chứng.** Bài học giống như việc kiểm tra các không điểm của hàm zeta trên đường tới hạn trong bài [Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/).
 
-Collatz là "bài toán cửa ngõ": dễ bước vào, khó đi ra. Khóa học cố ý đặt nó cạnh các bài toán Thiên niên kỷ để bạn thấy được sự đa dạng của các phát biểu.
+Collatz là "bài toán cửa ngõ": dễ bước vào, khó đi ra. Tuyển tập cố ý đặt nó cạnh các bài toán Thiên niên kỷ để bạn thấy được sự đa dạng của các phát biểu.
 
 ---
 
@@ -289,7 +289,7 @@ So với [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/): ở
 
 ---
 
-## 9. Vai trò trong khóa học: trang bài toán và bài thực hành
+## 9. Vai trò trong tuyển tập: trang bài toán và bài thực hành
 
 | Trang này (Chương 1) | Bài thực hành ([Chương 7]({{ site.baseurl }}/contents/vi/chapter07/07_09_Explore_Iteration/)) |
 |------------------|---------------|
@@ -396,7 +396,7 @@ Danh sách URL đầy đủ (mọi đường dẫn tìm được khi nghiên c�
 21. Pitt note: https://www.mathematics.pitt.edu/content/note-collatz-conjecture  
 22. Study.com (độ tin cậy thấp với các khẳng định về nghiên cứu): https://study.com/academy/lesson/history-of-the-collatz-conjecture.html  
 
-### Trong khóa học
+### Trong tuyển tập
 
 23. [Bài thực hành Collatz]({{ site.baseurl }}/contents/vi/chapter07/07_09_Explore_Iteration/); [Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/). Bộ tư liệu: `research/video-research/collatz/` (đặc biệt là `references.md`).
 

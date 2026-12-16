@@ -8,7 +8,7 @@ categories:
 - chapter07
 ---
 
-> **Course links**  
+> **Related lessons**  
 > [Beautiful infinity / Cantor themes in Ch.4–5 if present]({{ site.baseurl }}/contents/en/) · [Collatz studio]({{ site.baseurl }}/contents/en/chapter07/07_09_Explore_Iteration/) · [Prime studio]({{ site.baseurl }}/contents/en/chapter07/07_04_Explore_Prime_Predictability/) · [Fourth dimension]({{ site.baseurl }}/contents/en/chapter07/07_06_Explore_Fourth_Dimension/)
 
 In the late nineteenth century, when most mathematicians still treated "infinity" as something to admire only from afar through limits, Georg Cantor dared to put infinity on a balance scale and **weigh one infinity against another**. What he discovered startled even his own former teacher, Leopold Kronecker: there is not just *one* infinity, but an **endless tower of strictly larger infinities**—the real numbers $$\mathbb{R}$$ genuinely outnumber the natural numbers $$\mathbb{N}$$ by an unbridgeable gulf!
@@ -131,7 +131,7 @@ Cardinals measure size. **Ordinals** measure order type: $$\omega$$ is the order
 
 Each is a different formal device. Your log should name the device.
 
-### 1.7 Infinity in this course’s other studios
+### 1.7 Infinity in this collection’s other studios
 
 - **Collatz:** infinite forward orbits; conjecture about all $$n\in\mathbb{N}$$.  
 - **Primes:** infinitely many primes (Euclid); open infinitudes (twins).  
@@ -198,7 +198,7 @@ Pick two textbook theorems (e.g., intermediate value theorem; definition of seri
 
 **Success criterion:** annotated theorems + one rewrite.
 
-### Experiment E — Course cross-links (20–30 min)
+### Experiment E — Cross-links in this collection (20–30 min)
 
 Choose Collatz, primes, or Kakeya. Write a half page: which infinite quantifiers appear (“for all $$n$$”, “there exist infinitely many”, “limit as $$\delta\to 0$$”)? Which are theorems vs conjectures?
 
@@ -254,7 +254,7 @@ Use videos for **orientation and research culture**, not as proof substitutes. F
 
 Complete URL bibliography: `research/video-research/explore-describe-infinity/references.md`.
 
-## 8. References and course links
+## 8. References and related lessons
 
 
 ### Video research pack (all URLs)
@@ -274,7 +274,7 @@ Complete list: `research/video-research/explore-describe-infinity/references.md`
 
 1. Any rigorous intro analysis for limits; any set theory primer for cardinality.  
 2. Hilbert’s hotel expositions (popular and textbook).  
-3. Course studios on primes, Collatz, Kakeya for quantifiers over infinite domains.  
+3. Related lesson: studios on primes, Collatz, Kakeya for quantifiers over infinite domains.  
 4. Optional: continuum hypothesis independence (historical survey level).
 
 ---

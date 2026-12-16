@@ -257,7 +257,7 @@ Phụ đề và các đoạn theo thời gian: `research/video-research/irration
 1. Truyền thống Hy Lạp về các đại lượng không thông ước (tài liệu lịch sử).  
 2. Sách nhập môn về chứng minh: chương về phản chứng và số nguyên.  
 3. Hardy & Wright — *An Introduction to the Theory of Numbers*.  
-4. Trong khóa học: [Euclid và vô hạn số nguyên tố]({{ site.baseurl }}/contents/vi/chapter05/05_02_Euclid_Infinite_Primes/); [Sáu Điều Cốt Yếu]({{ site.baseurl }}/contents/vi/chapter04/04_01_Six_Math_Essentials/) cho cách nhìn của Tao về hệ thống số.
+4. Trong tuyển tập: [Euclid và vô hạn số nguyên tố]({{ site.baseurl }}/contents/vi/chapter05/05_02_Euclid_Infinite_Primes/); [Sáu Điều Cốt Yếu]({{ site.baseurl }}/contents/vi/chapter04/04_01_Six_Math_Essentials/) cho cách nhìn của Tao về hệ thống số.
 5. Terence Tao — Big Think OOMx2BHHWtE: https://www.youtube.com/watch?v=OOMx2BHHWtE
 
 ---
@@ -280,7 +280,7 @@ Danh sách URL đầy đủ: `research/video-research/irrationality-sqrt2/refere
 - Wikipedia — Proof that √2 is irrational: https://en.wikipedia.org/wiki/Square_root_of_2#Proofs_of_irrationality
 - MathWorld — Irrational Number: https://mathworld.wolfram.com/IrrationalNumber.html
 
-### Trong khóa học
+### Trong tuyển tập
 
 - Bộ tư liệu: `research/video-research/irrationality-sqrt2/` (đặc biệt là `references.md`, `learning_path.md`).
 

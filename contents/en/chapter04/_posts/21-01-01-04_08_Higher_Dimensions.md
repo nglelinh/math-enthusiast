@@ -267,9 +267,9 @@ Full URL bibliography from video research (including secondary finds): `research
 14. Wikipedia — Concentration of measure: https://en.wikipedia.org/wiki/Concentration_of_measure
 15. Wikipedia — Four-dimensional space: https://en.wikipedia.org/wiki/Four-dimensional_space
 
-### Course
+### In this collection
 
-16. Course links: [Viazovska sphere packing]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/), [Strange geometry]({{ site.baseurl }}/contents/en/chapter04/04_06_Strange_Geometry/), [Explore fourth dimension]({{ site.baseurl }}/contents/en/chapter07/07_06_Explore_Fourth_Dimension/), [Linear algebra / AI]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/). Pack: `research/video-research/higher-dimensions/`.
+16. Related lessons: [Viazovska sphere packing]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/), [Strange geometry]({{ site.baseurl }}/contents/en/chapter04/04_06_Strange_Geometry/), [Explore fourth dimension]({{ site.baseurl }}/contents/en/chapter07/07_06_Explore_Fourth_Dimension/), [Linear algebra / AI]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/). Pack: `research/video-research/higher-dimensions/`.
 
 ## Further directions
 

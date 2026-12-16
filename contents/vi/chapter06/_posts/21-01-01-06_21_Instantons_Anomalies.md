@@ -138,7 +138,7 @@ Trong sắc động lực học lượng tử (QCD), vì khối lượng các qu
 
 ---
 
-## 6. Liên kết trong khóa học
+## 6. Liên kết trong tuyển tập
 
 - Hình học của $$F$$ và $$k$$: [Lý thuyết gauge như hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/)  
 - Điểm yên ngựa của tích phân đường: [Tích phân đường]({{ site.baseurl }}/contents/vi/chapter06/06_20_Path_Integrals_Math_Status/)  
@@ -153,4 +153,4 @@ Trong sắc động lực học lượng tử (QCD), vì khối lượng các qu
 
 1. Coleman, "The uses of instantons" (Các ứng dụng của instanton).  
 2. Nakahara, sách tô pô cho nhà vật lý (*Geometry, Topology and Physics*).  
-3. Các liên kết trong khóa học ở trên.  
+3. Các liên kết trong tuyển tập ở trên.  

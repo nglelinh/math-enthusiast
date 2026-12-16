@@ -30,7 +30,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Primes, basic modular arithmetic (remainders mod $$p$$), and the Prime Number Theorem heuristic that primes near $$x$$ have density roughly $$1/\log x$$.
 
-**Course links.** Pair with [Maynard’s Fields Medal essay]({{ site.baseurl }}/contents/en/chapter02/02_09_Maynard_Primes/), [Euclid’s infinitude of primes]({{ site.baseurl }}/contents/en/chapter05/05_02_Euclid_Infinite_Primes/), and the [Riemann Hypothesis]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/).
+**Related lessons.** Pair with [Maynard’s Fields Medal essay]({{ site.baseurl }}/contents/en/chapter02/02_09_Maynard_Primes/), [Euclid’s infinitude of primes]({{ site.baseurl }}/contents/en/chapter05/05_02_Euclid_Infinite_Primes/), and the [Riemann Hypothesis]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/).
 
 ---
 
@@ -332,7 +332,7 @@ Full bibliography: `research/video-research/Twin_Prime_Conjecture/references.md`
 9. Quanta 2013: https://www.quantamagazine.org/mathematicians-team-up-on-twin-primes-conjecture-20131119/  
 10. HK Laureate Forum note: https://www.hklaureateforum.org/en/the-twin-prime-conjecture-and-the-polymath-project  
 
-### Course
+### In this collection
 
 11. [Maynard Ch.2]({{ site.baseurl }}/contents/en/chapter02/02_09_Maynard_Primes/), [RH]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/), [Euclid]({{ site.baseurl }}/contents/en/chapter05/05_02_Euclid_Infinite_Primes/). Pack: `research/video-research/Twin_Prime_Conjecture/`.
 
@@ -340,7 +340,7 @@ Full bibliography: `research/video-research/Twin_Prime_Conjecture/references.md`
 
 ## Further directions
 
-- Seminar brief: twins vs Euclid; Zhang→Maynard→$$H=246$$; gap $$2$$ open / parity barrier.  
+- Writing prompt: twins vs Euclid; Zhang→Maynard→$$H=246$$; gap $$2$$ open / parity barrier.  
 - Studio: count twins vs Hardy–Littlewood integral—evidence, not proof.  
 - Read the [Maynard Fields essay]({{ site.baseurl }}/contents/en/chapter02/02_09_Maynard_Primes/) for multidimensional weights.
 

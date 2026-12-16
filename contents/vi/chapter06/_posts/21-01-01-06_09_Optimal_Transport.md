@@ -235,7 +235,7 @@ Tìm một bài báo ML có chữ “Wasserstein”. Kiểm tra theo danh sách:
 
 ## Tóm tắt từ phần nghiên cứu video
 
-Phần này dùng cho buổi seminar; hãy đối chiếu với nguồn gốc và không coi là bản chép lời.
+Phần này là bản tóm lược; hãy đối chiếu với nguồn gốc và không coi là bản chép lời.
 
 ### Hiện trạng
 

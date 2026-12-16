@@ -180,7 +180,7 @@ Complexity theory is asymptotic and model-relative. It does not tell you the con
 
 ## Knowledge extracted from video research
 
-Seminar-facing distillation (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/complexity-theory/analysis.md`.
+Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/complexity-theory/analysis.md`.
 
 ### Status
 
@@ -211,7 +211,7 @@ Use videos for **orientation and research culture**, not as substitutes for prim
 
 1. **Core** — Michael Sipser — Beyond Computation: P vs NP (Harvard): [https://www.youtube.com/watch?v=msp2y_Y5MLE](https://www.youtube.com/watch?v=msp2y_Y5MLE).  
 2. **Foundation** — MIT OCW Sipser — NP-Completeness lecture: [https://www.youtube.com/watch?v=iZPzBHGDsWI](https://www.youtube.com/watch?v=iZPzBHGDsWI).  
-3. **Orientation** — Quanta — Biggest Puzzle in CS: P vs NP (course-linked): [https://www.youtube.com/watch?v=pQsdygaYcE4](https://www.youtube.com/watch?v=pQsdygaYcE4).  
+3. **Orientation** — Quanta — Biggest Puzzle in CS: P vs NP: [https://www.youtube.com/watch?v=pQsdygaYcE4](https://www.youtube.com/watch?v=pQsdygaYcE4).  
 
 **Status reminder:** **P vs NP remains open** (as of 2026). NP-completeness theory is mature; circuit lower bounds and derandomization are major frontiers.
 
@@ -233,7 +233,7 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 3. Cook (1971); Levin; Karp’s reducibility paper — historical NP-completeness.
 4. Survey notes on complexity barriers (relativization, natural proofs).
 5. Wigderson. *Mathematics and Computation* — broad vision essay/book.
-6. Course links: [Future cryptography]({{ site.baseurl }}/contents/en/chapter06/06_06_Future_Cryptography/), [Quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/), [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/).
+6. Related lessons: [Future cryptography]({{ site.baseurl }}/contents/en/chapter06/06_06_Future_Cryptography/), [Quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/), [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/).
 
 ---
 
@@ -244,7 +244,7 @@ Full URL bibliography from video research: `research/video-research/complexity-t
 
 - Michael Sipser — Beyond Computation: P vs NP (Harvard) (CORE): https://www.youtube.com/watch?v=msp2y_Y5MLE
 - MIT OCW Sipser — NP-Completeness lecture (FOUNDATION): https://www.youtube.com/watch?v=iZPzBHGDsWI
-- Quanta — Biggest Puzzle in CS: P vs NP (course-linked) (ORIENTATION): https://www.youtube.com/watch?v=pQsdygaYcE4
+- Quanta — Biggest Puzzle in CS: P vs NP (ORIENTATION): https://www.youtube.com/watch?v=pQsdygaYcE4
 
 ### Papers and web (from research pack)
 
@@ -255,7 +255,7 @@ Full URL bibliography from video research: `research/video-research/complexity-t
 - Wikipedia — Complexity class: https://en.wikipedia.org/wiki/Complexity_class
 - Wikipedia — Cook–Levin theorem: https://en.wikipedia.org/wiki/Cook%E2%80%93Levin_theorem
 
-### Course
+### In this collection
 
 - Research pack: `research/video-research/complexity-theory/` (especially `references.md`, `learning_path.md`).
 

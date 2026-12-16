@@ -231,7 +231,7 @@ Full URL bibliography from video research (including secondary finds): `research
 5. Helicoid and catenoid classic visualizations — https://www.youtube.com/watch?v=Cvs8iRqG6lg
 6. CMSA / IAS geometry seminar samples (advanced) — https://www.youtube.com/watch?v=aTS69X-DBiA
 7. Calculus of variations soap film intros — https://www.youtube.com/watch?v=Cvs8iRqG6lg
-8. Course calculus essay variational section (internal) (FOUNDATION).
+8. Related lesson: calculus essay variational section (internal) (FOUNDATION).
 
 ### Videos (secondary finds)
 
@@ -246,9 +246,9 @@ Full URL bibliography from video research (including secondary finds): `research
 14. Wikipedia — Catenoid: https://en.wikipedia.org/wiki/Catenoid
 15. Wikipedia — Helicoid: https://en.wikipedia.org/wiki/Helicoid
 
-### Course
+### In this collection
 
-16. Course links: [Symmetry]({{ site.baseurl }}/contents/en/chapter04/04_04_Symmetry/), [Strange geometry]({{ site.baseurl }}/contents/en/chapter04/04_06_Strange_Geometry/), [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [Navier–Stokes / continuum models]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/). Pack: `research/video-research/minimal-surfaces/`.
+16. Related lessons: [Symmetry]({{ site.baseurl }}/contents/en/chapter04/04_04_Symmetry/), [Strange geometry]({{ site.baseurl }}/contents/en/chapter04/04_06_Strange_Geometry/), [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [Navier–Stokes / continuum models]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/). Pack: `research/video-research/minimal-surfaces/`.
 
 ## Further directions
 

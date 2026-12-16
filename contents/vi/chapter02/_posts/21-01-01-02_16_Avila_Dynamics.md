@@ -27,7 +27,7 @@ Sau bài học, bạn có thể:
 
 **Kiến thức cần có.** Đạo hàm cơ bản, ma trận $$2\times 2$$, trị riêng và khái niệm tập Cantor. Không cần biết trước lý thuyết Teichmüller hay lý thuyết phổ.
 
-**Liên hệ với khóa học.** Bài gần nhất về động lực: [Mirzakhani, không gian moduli và Teichmüller]({{ site.baseurl }}/contents/vi/chapter02/02_05_Mirzakhani_Moduli/) (cùng được trao giải năm 2014). Động lực trong số học theo hướng khác: [Venkatesh]({{ site.baseurl }}/contents/vi/chapter02/02_07_Venkatesh_Number_Theory/).
+**Liên hệ trong tuyển tập.** Bài gần nhất về động lực: [Mirzakhani, không gian moduli và Teichmüller]({{ site.baseurl }}/contents/vi/chapter02/02_05_Mirzakhani_Moduli/) (cùng được trao giải năm 2014). Động lực trong số học theo hướng khác: [Venkatesh]({{ site.baseurl }}/contents/vi/chapter02/02_07_Venkatesh_Number_Theory/).
 
 ---
 
@@ -139,7 +139,7 @@ Video dài khoảng 37 giây (có thuyết minh tiếng Việt): phổ Cantor c�
 
 ## Nguồn video và đọc thêm
 
-Bài này không có bộ tài liệu video riêng của khóa học. Nên ưu tiên các nguồn chính thức và bách khoa.
+Bài này không có bộ tài liệu video riêng. Nên ưu tiên các nguồn chính thức và bách khoa.
 
 1. Lời trích dẫn Huy chương Fields 2014 của IMU: [mathunion.org](https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2014).
 2. Bản tin của IMU, *The Work of Artur Avila*: [PDF](https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/2014/news_release_avila.pdf).
@@ -163,7 +163,7 @@ Bài này không có bộ tài liệu video riêng của khóa học. Nên ưu t
 4. **A. Avila, W. de Melo, M. Lyubich**, *Regular or stochastic dynamics in real analytic families of unimodal maps*, *Invent. Math.* (2003).
 5. **A. Avila, M. Viana**, công trình về tính đơn số mũ Lyapunov của dòng Teichmüller (giả thuyết Zorich–Kontsevich).
 6. Tài liệu nền (không phải định lý của Avila): dãy nhân đôi chu kỳ của Feigenbaum; tái chuẩn hóa của Sullivan; các bài tổng quan về toán tử Schrödinger tựa tuần hoàn.
-7. Trong khóa học: [Mirzakhani]({{ site.baseurl }}/contents/vi/chapter02/02_05_Mirzakhani_Moduli/), [Venkatesh]({{ site.baseurl }}/contents/vi/chapter02/02_07_Venkatesh_Number_Theory/), [Tổng quan Chương 2]({{ site.baseurl }}/contents/vi/chapter02/).
+7. Trong tuyển tập: [Mirzakhani]({{ site.baseurl }}/contents/vi/chapter02/02_05_Mirzakhani_Moduli/), [Venkatesh]({{ site.baseurl }}/contents/vi/chapter02/02_07_Venkatesh_Number_Theory/), [Tổng quan Chương 2]({{ site.baseurl }}/contents/vi/chapter02/).
 
 ---
 
@@ -171,7 +171,7 @@ Bài này không có bộ tài liệu video riêng của khóa học. Nên ưu t
 
 - Đọc một bài tổng quan ngắn về cocycle một tần số, đến khi bạn giải thích được "tính gần khả quy" mà không cần trích từ blog.
 - So sánh tính trộn yếu của IET với dòng tịnh tiến trên mặt phẳng. Đây là bước chuyển sang không gian moduli của Mirzakhani và sang bài toán bi-a.
-- Bài seminar A3 (tùy chọn): viết một trang về "các bài toán mở sau Avila" (toán tử Schrödinger nhiều tần số; hằng số hiệu quả; vi phôi bảo toàn thể tích), không khẳng định rằng huy chương đã khép lại lý thuyết hệ động lực.
+- Gợi ý viết (tùy chọn): viết một trang về "các bài toán mở sau Avila" (toán tử Schrödinger nhiều tần số; hằng số hiệu quả; vi phôi bảo toàn thể tích), không khẳng định rằng huy chương đã khép lại lý thuyết hệ động lực.
 - Khi gặp hình con bướm Hofstadter, hãy viết *định lý* Ten Martini bên cạnh để hình vẽ không thay thế cho phát biểu toán học.
 
 ## Video tham khảo

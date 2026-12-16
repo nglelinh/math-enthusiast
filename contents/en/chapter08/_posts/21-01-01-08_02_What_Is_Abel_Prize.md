@@ -19,7 +19,7 @@ If we only skim the winner’s name and nod, we miss the real story. The deeper 
 
 ## Learning objectives
 
-After this lecture you should be able to describe the Abel Prize’s institutional role and age-unrestricted “lifetime contribution” philosophy; contrast Abel with Fields, Clay Millennium Problems, and other major awards in a precise way; extract mathematical objects and methods from a short citation phrase; explain why a body of tools can be as prize-worthy as a single famous theorem; and use this chapter’s reading method (citation → objects → one explainable idea → course cross-link) on any recent Abel laureate.
+After this lecture you should be able to describe the Abel Prize’s institutional role and age-unrestricted “lifetime contribution” philosophy; contrast Abel with Fields, Clay Millennium Problems, and other major awards in a precise way; extract mathematical objects and methods from a short citation phrase; explain why a body of tools can be as prize-worthy as a single famous theorem; and use this chapter’s reading method (citation → objects → one explainable idea → cross-link to another lesson) on any recent Abel laureate.
 
 **Prerequisites.** No specialized research background is required. You should be comfortable reading short technical English paragraphs and recognizing names of broad fields (number theory, topology, PDE, probability, discrete mathematics). Familiarity with the [Fields Medal chapter overview]({{ site.baseurl }}/contents/en/chapter02/02_00_Overview/) will sharpen the comparison, but is not mandatory on a first pass.
 
@@ -132,7 +132,7 @@ Use a four-step reading method on every essay from 08_03 onward.
 1. **Read the citation phrase** carefully. Copy the official wording from abelprize.no if you can.  
 2. **Identify mathematical objects.** Curves? Measures? Graphs? Free boundaries? Differential operators?  
 3. **State one explainable idea** in plain language (one paragraph). Prefer a mechanism over a name-drop.  
-4. **Note one course cross-link**—Fields essays in Chapter 02, Millennium problems in Chapter 01, applications in Chapter 03, beautiful ideas in Chapter 04, proofs in Chapter 05, future frontiers in Chapter 06.
+4. **Note one cross-link to another lesson**—Fields essays in Chapter 02, Millennium problems in Chapter 01, applications in Chapter 03, beautiful ideas in Chapter 04, proofs in Chapter 05, future frontiers in Chapter 06.
 
 Avoid two failure modes. The first is **hero worship without mathematics**: admiring the prize without objects. The second is **overclaiming**: treating an Abel citation as if it closed every open problem nearby (modularity ≠ full Langlands; CKN partial regularity ≠ Millennium NS; P vs NP remains open after Abel 2021).
 
@@ -211,7 +211,7 @@ Complete list: `research/video-research/what-is-abel-prize/references.md`.
 
 1. Official site, citations, biographies, and popular notes: [The Abel Prize](https://abelprize.no/).  
 2. Norwegian Academy of Science and Letters — prize administration and announcements.  
-3. Course cross-links: [Chapter 02 Overview (Fields)]({{ site.baseurl }}/contents/en/chapter02/02_00_Overview/); [Chapter 01 problems]({{ site.baseurl }}/contents/en/chapter01/).  
+3. Related lesson: cross-links: [Chapter 02 Overview (Fields)]({{ site.baseurl }}/contents/en/chapter02/02_00_Overview/); [Chapter 01 problems]({{ site.baseurl }}/contents/en/chapter01/).  
 4. Historical context on Abel the mathematician: standard histories of nineteenth-century algebra and elliptic functions.
 
 ---

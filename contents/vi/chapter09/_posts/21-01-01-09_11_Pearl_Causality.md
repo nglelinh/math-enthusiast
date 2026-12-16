@@ -167,7 +167,7 @@ Ba nấc tương ứng sức mạnh giả định:
 
 ### Potential outcomes
 
-Ngôn ngữ Neyman–Rubin $$Y(1),Y(0)$$ song song. Pearl nhấn biểu diễn đồ thị và thuật toán suy diễn; thống kê nhân quả nhấn thiết kế thí nghiệm, matching, IPW. Khóa học không “chọn phe”: cần biết **cùng câu hỏi**, hai dialect.
+Ngôn ngữ Neyman–Rubin $$Y(1),Y(0)$$ song song. Pearl nhấn biểu diễn đồ thị và thuật toán suy diễn; thống kê nhân quả nhấn thiết kế thí nghiệm, matching, IPW. Tuyển tập không “chọn phe”: cần biết **cùng câu hỏi**, hai dialect.
 
 ---
 
@@ -264,7 +264,7 @@ Video gợi ý, dùng để làm quen với bối cảnh chứ không thay cho c
 2. Pearl — *Causality* (Cambridge); *The Book of Why* (phổ thông có xương).  
 3. Pearl, Glymour, Jewell — *Causal Inference in Statistics: A Primer*.  
 4. Peters, Janzing, Schölkopf — *Elements of Causal Inference* (MIT).  
-5. Khóa: [xác suất]({{ site.baseurl }}/contents/vi/chapter03/03_04_Probability_Data_Science/); [toán AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/); [Valiant/PAC]({{ site.baseurl }}/contents/vi/chapter09/09_09_Valiant_Learning/); [DL Trio]({{ site.baseurl }}/contents/vi/chapter09/09_12_Deep_Learning_Trio/).
+5. Bài liên quan: [xác suất]({{ site.baseurl }}/contents/vi/chapter03/03_04_Probability_Data_Science/); [toán AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/); [Valiant/PAC]({{ site.baseurl }}/contents/vi/chapter09/09_09_Valiant_Learning/); [DL Trio]({{ site.baseurl }}/contents/vi/chapter09/09_12_Deep_Learning_Trio/).
 
 ---
 

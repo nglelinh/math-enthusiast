@@ -30,7 +30,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Multivariable calculus (gradients, divergence, Laplacian) and the idea of a PDE as a local balance law. No graduate fluid-mechanics course is required—everything is built from concrete examples and clear physical intuition.
 
-**Course links.** Pair with [Yu Deng / kinetic PDE]({{ site.baseurl }}/contents/en/chapter02/02_12_Deng_PDE/) (deriving continuum fluid models from colliding particles; Hilbert’s sixth problem), [Luis Caffarelli and regularity]({{ site.baseurl }}/contents/en/chapter08/) (free boundaries and partial regularity culture), and [Differential equations applications]({{ site.baseurl }}/contents/en/chapter03/03_09_Differential_Equations_Applications/).
+**Related lessons.** Pair with [Yu Deng / kinetic PDE]({{ site.baseurl }}/contents/en/chapter02/02_12_Deng_PDE/) (deriving continuum fluid models from colliding particles; Hilbert’s sixth problem), [Luis Caffarelli and regularity]({{ site.baseurl }}/contents/en/chapter08/) (free boundaries and partial regularity culture), and [Differential equations applications]({{ site.baseurl }}/contents/en/chapter03/03_09_Differential_Equations_Applications/).
 
 ---
 
@@ -335,7 +335,7 @@ Full bibliography: `research/video-research/Navier_Stokes/references.md`.
 8. Tao Einstein lecture: https://www.youtube.com/watch?v=DgmuGqeRTto  
 8b. Tao Big Think (six essentials; 2-body vs 3-body): https://www.youtube.com/watch?v=OOMx2BHHWtE  
 
-### Course
+### In this collection
 
 9. [Yu Deng]({{ site.baseurl }}/contents/en/chapter02/02_12_Deng_PDE/), [DE applications]({{ site.baseurl }}/contents/en/chapter03/03_09_Differential_Equations_Applications/). Pack: `research/video-research/Navier_Stokes/`.
 
@@ -343,7 +343,7 @@ Full bibliography: `research/video-research/Navier_Stokes/references.md`.
 
 ## Further directions
 
-- Seminar brief: global regularity vs blow-up; Leray weak solutions; one criterion (BKM or CKN); engineering CFD vs Clay boundary.  
+- Writing prompt: global regularity vs blow-up; Leray weak solutions; one criterion (BKM or CKN); engineering CFD vs Clay boundary.  
 - Optional studio: Kolmogorov cascade as a *heuristic*—not a proof.  
 - Read [Yu Deng]({{ site.baseurl }}/contents/en/chapter02/02_12_Deng_PDE/) next for kinetic derivation; return here for continuum well-posedness.
 

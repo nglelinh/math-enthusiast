@@ -12,7 +12,7 @@ In summer 2018, at a low-dimensional topology conference in Texas, graduate stud
 
 Within **less than a week** she had a complete proof: the Conway knot is **not smoothly slice**. What she did not initially realize was that this single knot had defeated experts for roughly **fifty years**: among all knots with **twelve or fewer crossings** (nearly three thousand knots!), every other case had already been settled, leaving Conway as the lone stubborn holdout. When she casually mentioned the proof to senior topologist **Cameron Gordon**, he stared in disbelief, asked why she was not more excited, and told her it belonged in the *Annals of Mathematics*. It appeared there in 2020; about **fourteen months** after her PhD, she joined the faculty at MIT.
 
-This lecture turns that inspiring story into sharp seminar mathematics: what sliceness means, why Conway slipped past every classical detector for half a century, the **0-trace transfer** and **Rasmussen $$s$$-invariant**, and what it reveals about exotic four-dimensional space. Pair with [Donaldson–Seiberg–Witten]({{ site.baseurl }}/contents/en/chapter06/06_23_Donaldson_Seiberg_Witten/) and the [fourth-dimension studio]({{ site.baseurl }}/contents/en/chapter07/07_06_Explore_Fourth_Dimension/).
+This lecture turns that inspiring story into sharp mathematics: what sliceness means, why Conway slipped past every classical detector for half a century, the **0-trace transfer** and **Rasmussen $$s$$-invariant**, and what it reveals about exotic four-dimensional space. Pair with [Donaldson–Seiberg–Witten]({{ site.baseurl }}/contents/en/chapter06/06_23_Donaldson_Seiberg_Witten/) and the [fourth-dimension studio]({{ site.baseurl }}/contents/en/chapter07/07_06_Explore_Fourth_Dimension/).
 
 **Primary source.** Lisa Piccirillo, “The Conway knot is not slice,” *Annals of Mathematics* **191** (2020), 581–591; [arXiv:1808.02923](https://arxiv.org/abs/1808.02923) (submitted 8 August 2018).
 
@@ -62,7 +62,7 @@ Classically, a knot is trivial in 3-space if it bounds an embedded disk in $$S^3
 
 There are many slice knots that are not the unknot (for instance, connecting a trefoil with its mirror image creates the *square knot*, which is smoothly slice), and many topologically slice knots that are **not** smoothly slice. That distinction is a low-dimensional probe of the same phenomenon that makes smooth four-manifolds wilder than topological ones—see §8 and [Donaldson–SW]({{ site.baseurl }}/contents/en/chapter06/06_23_Donaldson_Seiberg_Witten/).
 
-**Seminar slogan.** *Slice knots are the knots that become “unknots from the four-dimensional viewpoint”—but you must say whether the disk is smooth.*
+**Slogan.** *Slice knots are the knots that become “unknots from the four-dimensional viewpoint”—but you must say whether the disk is smooth.*
 
 ---
 
@@ -150,7 +150,7 @@ Intuition: take a 4-ball, sew a solid “cap” along the knot with framing zero
 ### 4.2. Embedding lemma (folklore; Kirby–Melvin style)
 
 <div class="textbook-lemma" markdown="1">
-**Lemma (seminar form).**  
+**Lemma.**  
 A knot $$K$$ is smoothly slice **if and only if** $$X(K)$$ smoothly embeds in $$S^4$$.
 </div>
 
@@ -186,7 +186,7 @@ $$
 X(C) \;\cong\; X(K').
 $$
 
-(Her paper’s Figures 2 and 4–5 are the handle calculus; seminar students need only the existence slogan.)
+(Her paper’s Figures 2 and 4–5 are the handle calculus; readers need only the existence slogan.)
 
 ### 5.3. Prior joint insight with Miller
 
@@ -239,7 +239,7 @@ Conway C  ── same 0-trace ──►  K'
 
 ---
 
-## 7. Human timeline and seminar morals
+## 7. Human timeline and morals
 
 | Claim in popular media | Careful reading |
 |------------------------|-----------------|
@@ -259,7 +259,7 @@ Conway C  ── same 0-trace ──►  K'
 ### 8.1. Freedman vs Donaldson (1980s culture)
 
 - **Freedman:** topological 4-manifolds and locally flat disks are surprisingly flexible (disk theorem, topological h-cobordism phenomena).  
-- **Donaldson:** smooth 4-manifolds are rigidly constrained by **gauge theory** (instantons; later Seiberg–Witten)—see course essays on [gauge geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/) and [Donaldson–SW]({{ site.baseurl }}/contents/en/chapter06/06_23_Donaldson_Seiberg_Witten/).
+- **Donaldson:** smooth 4-manifolds are rigidly constrained by **gauge theory** (instantons; later Seiberg–Witten)—see essays in this collection on [gauge geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/) and [Donaldson–SW]({{ site.baseurl }}/contents/en/chapter06/06_23_Donaldson_Seiberg_Witten/).
 
 Together they produce the industry of objects that exist topologically but not smoothly—including **topologically slice, not smoothly slice** knots.
 
@@ -276,7 +276,7 @@ Not 3. Not 5. Not 11. **Four** is the outlier. Knot sliceness is often called a 
 | Donaldson / SW | Moduli of connections / monopoles on closed 4-manifolds |
 | Piccirillo (Conway) | Knot traces + Khovanov–Rasmussen $$s$$ |
 
-Same category (smooth embeddings in dimension 4); different machines. The course places both under “four dimensions are special.”
+Same category (smooth embeddings in dimension 4); different machines. The collection places both under “four dimensions are special.”
 
 ---
 
@@ -293,7 +293,7 @@ Same category (smooth embeddings in dimension 4); different machines. The course
 
 ---
 
-## 10. Course web
+## 10. Related lessons
 
 | Essay / studio | Connection |
 |----------------|------------|
@@ -323,4 +323,4 @@ Use for orientation; claims load-bearing for theorems still rest on the paper.
 5. **Allison N. Miller & Lisa Piccirillo**, “Knot traces and concordance,” *Journal of Topology* **11** (2018) — traces vs concordance invariants.  
 6. **Lisa Piccirillo**, PhD thesis / “Knot traces and the slice genus” materials (UT Austin) — broader program.  
 7. Cha–Livingston tables of knot sliceness (small crossings).  
-8. Course links in §10.  
+8. Related lesson: links in §10.  

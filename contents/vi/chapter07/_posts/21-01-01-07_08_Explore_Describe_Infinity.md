@@ -132,7 +132,7 @@ Bản số đo kích thước. **Số thứ tự** đo kiểu thứ tự: $$\ome
 
 Mỗi trường hợp là một công cụ hình thức khác nhau. Trong nhật ký, hãy gọi đúng tên công cụ.
 
-### 1.7 Vô hạn trong các bài thực hành khác của khóa học
+### 1.7 Vô hạn trong các bài thực hành khác của tuyển tập
 
 - **Collatz:** quỹ đạo kéo dài vô hạn; giả thuyết nói về mọi $$n\in\mathbb{N}$$.  
 - **Số nguyên tố:** có vô hạn số nguyên tố (Euclid, đã chứng minh); có vô hạn cặp số nguyên tố sinh đôi hay không thì còn mở.  
@@ -199,7 +199,7 @@ Chọn hai định lý trong sách giáo khoa (ví dụ định lý giá trị t
 
 **Tiêu chí:** hai định lý có chú thích, một câu viết lại.
 
-### E. Liên hệ với khóa học (20–30 phút)
+### E. Liên hệ trong tuyển tập (20–30 phút)
 
 Chọn Collatz, số nguyên tố, hoặc Kakeya. Viết nửa trang: những lượng từ vô hạn nào xuất hiện ("với mọi $$n$$", "tồn tại vô hạn", "giới hạn khi $$\delta\to 0$$")? Mệnh đề nào là định lý, mệnh đề nào là giả thuyết?
 

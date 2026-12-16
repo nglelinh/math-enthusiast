@@ -146,7 +146,7 @@ Cần nói thật chính xác về phạm vi định lý: nếu ta rời khỏi 
 
 Phép lặp hàm phức trên mặt cầu sinh ra những bức ảnh tập Julia và tập Mandelbrot rực rỡ, thường xuất hiện trên bìa sách hay áp phích toán học đại chúng. Vẻ đẹp thị giác ấy là có thật, nhưng giá trị toán học của định lý Sullivan sâu sắc hơn nhiều: kết quả của ông không phải là một bức họa đẹp, mà là một **định lý phân loại sắc bén** trên vùng trật tự (tập Fatou), giúp dọn sạch hành vi bệnh lý để toàn bộ động lực học hữu tỉ có thể được hiểu trọn vẹn.
 
-Trong khóa học này, ta nối hình ảnh tập Julia với [toán học đẹp]({{ site.baseurl }}/contents/vi/chapter04/), nhưng luôn nhớ tách bạch: bức ảnh fractal là cánh cửa mời gọi sự tò mò, còn lời tuyên dương Giải Abel 2022 vinh danh cả tòa kiến trúc **tôpô và động lực học** phía sau nó.
+Trong tuyển tập này, ta nối hình ảnh tập Julia với [toán học đẹp]({{ site.baseurl }}/contents/vi/chapter04/), nhưng luôn nhớ tách bạch: bức ảnh fractal là cánh cửa mời gọi sự tò mò, còn lời tuyên dương Giải Abel 2022 vinh danh cả tòa kiến trúc **tôpô và động lực học** phía sau nó.
 
 ---
 
@@ -181,7 +181,7 @@ Cả hai đều nối hình học và giải tích với tôpô. Đừng ép ng�
 
 Sự nghiệp của Sullivan lập luận rằng phân loại các không gian và phân loại các chuyển động dài hạn không đối lập nhau. Ánh xạ tựa bảo giác, phẫu thuật và tính cứng động lực cùng chia sẻ một thói quen: kiểm soát độ méo hình học cho đến khi kết luận tôpô tự theo sau. “Broadest sense” trong citation là lời mời bỏ những bức tường nhân tạo giữa động lực học và tôpô thuần túy.
 
-**Gợi ý cho seminar.** Chọn một ảnh tập Julia và viết 150 từ nối sự hỗn độn nhìn thấy được với định nghĩa động lực học chính xác (quỹ đạo, tập Julia, tập Fatou), mà không tuyên bố đã chứng minh định lý không có miền lang thang.
+**Gợi ý.** Chọn một ảnh tập Julia và viết 150 từ nối sự hỗn độn nhìn thấy được với định nghĩa động lực học chính xác (quỹ đạo, tập Julia, tập Fatou), mà không tuyên bố đã chứng minh định lý không có miền lang thang.
 
 ---
 
@@ -238,13 +238,13 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 1. [Abel 2022](https://abelprize.no/abel-prize-laureates/2022).  
 2. Sullivan, *Quasiconformal homeomorphisms and dynamics I…*, Ann. of Math. 1985 (miền lang thang).  
 3. Các bài giới thiệu phổ thông (Quanta, PDF của giải Abel); luôn quay lại phát biểu của định lý.  
-4. Trong khóa: [Perelman]({{ site.baseurl }}/contents/vi/chapter02/02_03_Perelman_Poincare/); chương toán học đẹp (về tập Julia, cần cẩn thận).
+4. Trong tuyển tập: [Perelman]({{ site.baseurl }}/contents/vi/chapter02/02_03_Perelman_Poincare/); chương toán học đẹp (về tập Julia, cần cẩn thận).
 
 ---
 
 ## Hướng đi tiếp
 
-- Seminar về hình ảnh: tập Julia và định lý đi kèm.  
+- Chủ đề hình ảnh: tập Julia và định lý đi kèm.  
 - So tính cứng của Sullivan và của Margulis.  
 - Ghi lại một hướng mở trong động lực phức hoặc tôpô hình học vẫn cuốn hút bạn.  
 - So với [Fields]({{ site.baseurl }}/contents/vi/chapter02/02_00_Tong_quan/).  

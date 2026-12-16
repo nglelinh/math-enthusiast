@@ -315,14 +315,14 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### Research pack
 
-16. Course pack: `research/video-research/Maynard_Primes/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
+16. Related lesson: pack: `research/video-research/Maynard_Primes/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
 
 1. IMU Fields Medal 2022 citation — James Maynard.
 2. Y. Zhang — bounded gaps between primes (*Annals of Mathematics*, 2014).
 3. J. Maynard — small gaps between primes; work on large gaps and restricted digits.
 4. Polymath8 projects — optimizations of Zhang’s bound; expositions of Maynard weights and $$H=246$$.
 5. Goldston–Pintz–Yıldırım — GPY method background; classical sieve texts (Halberstam–Richert; Friedlander–Iwaniec).
-6. Course cross-links: [Twin primes]({{ site.baseurl }}/contents/en/chapter01/01_06_Twin_Prime_Conjecture/), [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/), [Euclid]({{ site.baseurl }}/contents/en/chapter05/05_02_Euclid_Infinite_Primes/).
+6. Related lesson: cross-links: [Twin primes]({{ site.baseurl }}/contents/en/chapter01/01_06_Twin_Prime_Conjecture/), [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/), [Euclid]({{ site.baseurl }}/contents/en/chapter05/05_02_Euclid_Infinite_Primes/).
 
 ---
 

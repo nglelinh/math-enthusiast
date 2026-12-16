@@ -268,13 +268,13 @@ Các video gợi ý nằm ở phần *Video tham khảo* cuối bài. Hãy dùng
 6. Wikipedia — Backpropagation — https://en.wikipedia.org/wiki/Backpropagation  
 7. Wikipedia — Convolutional neural network — https://en.wikipedia.org/wiki/Convolutional_neural_network  
 8. Giải Turing của Valiant (PAC, tiền thân của lý thuyết học) — https://amturing.acm.org/award_winners/valiant_2612174.cfm  
-9. Bài liên quan trong khóa: chương 6, Toán của AI  
+9. Bài liên quan trong tuyển tập: chương 6, Toán của AI  
 
 1. ACM Turing Award — Bengio, Hinton, LeCun (2018).  
 2. Goodfellow, Bengio, Courville — *Deep Learning* (MIT).  
 3. LeCun, Bengio, Hinton — “Deep learning” (*Nature* 2015), bài tổng quan.  
 4. Các công trình lịch sử: LeNet; AlexNet; các bài về DBN, dropout và seq2seq với cơ chế chú ý.  
-5. Trong khóa: [toán học của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/); [lý thuyết học máy]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/); [đại số tuyến tính cho AI]({{ site.baseurl }}/contents/vi/chapter03/03_03_Linear_Algebra_AI/); [Pearl]({{ site.baseurl }}/contents/vi/chapter09/09_11_Pearl_Causality/); [Valiant]({{ site.baseurl }}/contents/vi/chapter09/09_09_Valiant_Learning/).
+5. Trong tuyển tập: [toán học của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/); [lý thuyết học máy]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/); [đại số tuyến tính cho AI]({{ site.baseurl }}/contents/vi/chapter03/03_03_Linear_Algebra_AI/); [Pearl]({{ site.baseurl }}/contents/vi/chapter09/09_11_Pearl_Causality/); [Valiant]({{ site.baseurl }}/contents/vi/chapter09/09_09_Valiant_Learning/).
 
 ---
 

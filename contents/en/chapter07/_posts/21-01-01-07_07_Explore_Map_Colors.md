@@ -232,7 +232,7 @@ Use videos for **orientation and research culture**, not as proof substitutes. F
 
 Complete URL bibliography: `research/video-research/explore-map-colors/references.md`.
 
-## 8. References and course links
+## 8. References and related lessons
 
 
 ### Video research pack (all URLs)
@@ -250,7 +250,7 @@ Complete list: `research/video-research/explore-map-colors/references.md`.
 9. Wikipedia — Graph coloring — https://en.wikipedia.org/wiki/Graph_coloring  
 10. Research pack folder: `research/video-research/explore-map-colors/`.
 
-1. Course: [Four Color Theorem]({{ site.baseurl }}/contents/en/chapter01/01_09_Four_Color_Theorem/).  
+1. Related lesson: [Four Color Theorem]({{ site.baseurl }}/contents/en/chapter01/01_09_Four_Color_Theorem/).  
 2. Wilson, *Four Colors Suffice* (history).  
 3. Standard graph theory texts: Euler’s formula, five-color proof, Heawood.  
 4. Optional contrast: [Kakeya path A]({{ site.baseurl }}/contents/en/chapter01/01_08_Kakeya_Conjecture/) (open analytic culture vs computer proof culture).

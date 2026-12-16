@@ -147,7 +147,7 @@ Cohen’s way out is not to ignore the counterexamples but to **exclude them by 
 
 **Theorem (Cohen, arXiv:2305.05022; *Annals of Mathematics* **202** (2025)).** A fractal set in $$\mathbb{R}^d$$ that is line-porous obeys a fractal uncertainty principle. The main new ingredient is a **higher-dimensional Beurling–Malliavin multiplier theorem**—the damping function, rebuilt in several variables.
 
-That is a theorem, not an announcement. Quanta’s August 2026 article is a narrative of the proof’s history (Bourgain’s notes, the 2016 IAS workshop’s pessimism, Cohen’s thesis). The contract for this course is the statement and the hypothesis, not a replay of the multiplier construction.
+That is a theorem, not an announcement. Quanta’s August 2026 article is a narrative of the proof’s history (Bourgain’s notes, the 2016 IAS workshop’s pessimism, Cohen’s thesis). The contract for this collection is the statement and the hypothesis, not a replay of the multiplier construction.
 
 ---
 
@@ -157,7 +157,7 @@ Once higher-dimensional FUP exists, delocalization arguments that worked on surf
 
 A stronger dream is **quantum unique ergodicity (QUE)**: chaotic eigenfunctions should not only touch every region, they should **equidistribute**—look uniformly random at large scales, like a Monet that is noisy up close and a flat color from across the room. Rudnick–Sarnak (1994) formulated the conjecture for compact negatively curved manifolds; the arithmetic case was proved by Elon Lindenstrauss (2006; Soundararajan 2010), while the general geometric case remains a **major open conjecture**. FUP is an ingredient people hope to use, not a solution.
 
-**Neighbor in this course.** The geometric taste—tubes, porosity, forbidding too much concentration on lines—is cousin to the Kakeya / restriction culture in [Wang’s harmonic analysis]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/). FUP is not Kakeya, and Kakeya is not FUP. They share the instinct that **Fourier concentration is a geometric problem**.
+**Neighbor in this collection.** The geometric taste—tubes, porosity, forbidding too much concentration on lines—is cousin to the Kakeya / restriction culture in [Wang’s harmonic analysis]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/). FUP is not Kakeya, and Kakeya is not FUP. They share the instinct that **Fourier concentration is a geometric problem**.
 
 ---
 

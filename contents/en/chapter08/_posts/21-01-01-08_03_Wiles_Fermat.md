@@ -170,7 +170,7 @@ Later, **Breuil–Conrad–Diamond–Taylor** completed modularity for **all** e
 4. By Wiles (and Taylor–Wiles), every semistable elliptic curve over $$\mathbb{Q}$$ must be modular.  
 5. Contradiction. Hence no such $$(a,b,c)$$ exists.
 
-This is the **idea**. The technical bulk lives in step 4: controlling Galois representations attached to the curve, lifting residual modularity, and verifying hypotheses that make the lifting theorems apply. For seminar work, being able to narrate steps 1–5 cleanly already separates understanding from slogan.
+This is the **idea**. The technical bulk lives in step 4: controlling Galois representations attached to the curve, lifting residual modularity, and verifying hypotheses that make the lifting theorems apply. For our purposes, being able to narrate steps 1–5 cleanly already separates understanding from slogan.
 
 ---
 
@@ -184,7 +184,7 @@ $$
 
 (or residual versions modulo $$\ell$$)—and asks when such representations arise from modular forms. **Modularity lifting** theorems (often summarized as $$R = \mathbb{T}$$, comparing a universal deformation ring $$R$$ to a Hecke algebra $$\mathbb{T}$$) say, roughly: if a representation looks modular modulo a small prime (starting from Langlands–Tunnell at $$\ell = 3$$, plus Wiles’s $$3\text{–}5$$ switch), then under suitable hypotheses every lift to characteristic zero must also be modular.
 
-That philosophy now drives enormous parts of the Langlands program for $$\mathrm{GL}_2$$ and beyond. FLT’s modern proof is a **representation-theoretic machine**, not a clever factorization trick. For this course, keep the takeaway: the Abel citation’s phrase “opening a new era” points at methods, not only at the nonexistence of solutions to $$a^n+b^n=c^n$$.
+That philosophy now drives enormous parts of the Langlands program for $$\mathrm{GL}_2$$ and beyond. FLT’s modern proof is a **representation-theoretic machine**, not a clever factorization trick. For this collection, keep the takeaway: the Abel citation’s phrase “opening a new era” points at methods, not only at the nonexistence of solutions to $$a^n+b^n=c^n$$.
 
 Downstream, full modularity supports the analytic theory of elliptic $$L$$-functions used in the [Birch–Swinnerton-Dyer]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/) landscape: when arithmetic rank meets analytic rank, modularity is part of the dictionary that makes the conjecture speak.
 
@@ -283,13 +283,13 @@ Complete list: `research/video-research/wiles-fermat/references.md`.
 1. Abel Prize 2016 — citation, biography, popular notes: [abelprize.no/abel-prize-laureates/2016](https://abelprize.no/abel-prize-laureates/2016).  
 2. A. Wiles, *Modular elliptic curves and Fermat’s Last Theorem*, Ann. of Math. (1995); R. Taylor–A. Wiles, companion paper.  
 3. Surveys: H. Darmon and others on modularity; popular: Simon Singh, *Fermat’s Enigma*.  
-4. Course: [BSD]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/); [Langlands]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/); [FLT proofs chapter]({{ site.baseurl }}/contents/en/chapter05/05_08_Fermat_Last_Theorem/).
+4. Related lesson: [BSD]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/); [Langlands]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/); [FLT proofs chapter]({{ site.baseurl }}/contents/en/chapter05/05_08_Fermat_Last_Theorem/).
 
 ---
 
 ## Further directions
 
-- Seminar A3 brief: “What was proved about modularity in the 1990s, and what remained for later authors?”  
+- Writing prompt: “What was proved about modularity in the 1990s, and what remained for later authors?”  
 - A4 adjacent: narrate the Frey–Ribet–Wiles skeleton as an idea-of-proof.  
 - Cross-critique popular FLT documentaries for overclaim (methods vs mythology).  
 - Compare with a related [Fields essay]({{ site.baseurl }}/contents/en/chapter02/02_00_Overview/).  

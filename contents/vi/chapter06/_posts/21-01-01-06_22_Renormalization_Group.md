@@ -155,4 +155,4 @@ RG là **một nguyên lý tổ chức và một khung tính toán**. Đôi khi 
 
 1. Wilson & Kogut, về RG và khai triển $$\epsilon$$.  
 2. Cardy, *Scaling and Renormalization in Statistical Physics* (Tỷ lệ và tái chuẩn hóa trong vật lý thống kê).  
-3. Trong khóa học: [Tích phân đường]({{ site.baseurl }}/contents/vi/chapter06/06_20_Path_Integrals_Math_Status/), [Bài toán khe khối lượng Yang–Mills]({{ site.baseurl }}/contents/vi/chapter01/01_10_Yang_Mills_Mass_Gap/), [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).  
+3. Trong tuyển tập: [Tích phân đường]({{ site.baseurl }}/contents/vi/chapter06/06_20_Path_Integrals_Math_Status/), [Bài toán khe khối lượng Yang–Mills]({{ site.baseurl }}/contents/vi/chapter01/01_10_Yang_Mills_Mass_Gap/), [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).  

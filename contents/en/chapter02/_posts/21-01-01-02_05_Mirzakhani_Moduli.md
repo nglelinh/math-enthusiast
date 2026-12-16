@@ -28,7 +28,7 @@ After this lecture you should be able to:
 
 **Prerequisites.** Surfaces of genus $$g$$ (sphere, torus, double torus), basic complex numbers, and asymptotic notation $$f(L) \sim cL^k$$. No prior Teichmüller theory assumed.
 
-**Seminar links.** Geometry cousins: [Perelman / Ricci flow]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/), [Beautiful Mathematics / infinity and shape]({{ site.baseurl }}/contents/en/chapter04/04_02_Infinity/), [Strange geometry]({{ site.baseurl }}/contents/en/chapter04/04_06_Strange_Geometry/). Dynamics cousins in Ch.08: [Furstenberg–Margulis]({{ site.baseurl }}/contents/en/chapter08/08_05_Furstenberg_Margulis/). Flat surfaces touch [tilings]({{ site.baseurl }}/contents/en/chapter04/04_10_Tilings/) and billiard intuition.
+**Related lessons.** Geometry cousins: [Perelman / Ricci flow]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/), [Beautiful Mathematics / infinity and shape]({{ site.baseurl }}/contents/en/chapter04/04_02_Infinity/), [Strange geometry]({{ site.baseurl }}/contents/en/chapter04/04_06_Strange_Geometry/). Dynamics cousins in Ch.08: [Furstenberg–Margulis]({{ site.baseurl }}/contents/en/chapter08/08_05_Furstenberg_Margulis/). Flat surfaces touch [tilings]({{ site.baseurl }}/contents/en/chapter04/04_10_Tilings/) and billiard intuition.
 
 ---
 
@@ -170,7 +170,7 @@ Full ranking: `research/video-research/Mirzakhani_Moduli/`.
 3. **Core** — IAS Morse lecture listing (moduli dynamics): [IAS](https://www.ias.edu/ideas/dynamics-moduli-spaces-curves-i).  
 4. **Frontier reading** — Eskin–Mirzakhani “magic wand”: [arXiv:1302.3320](https://arxiv.org/abs/1302.3320).
 
-**Status reminder:** Major moduli/dynamics theorems **proved**; moduli geometry remains an active field. Biography is culturally important; the syllabus reason is the mathematics.
+**Status reminder:** Major moduli/dynamics theorems **proved**; moduli geometry remains an active field. Biography is culturally important; the reason it is here is the mathematics.
 
 ---
 
@@ -204,21 +204,21 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### Research pack
 
-12. Course pack: `research/video-research/Mirzakhani_Moduli/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
+12. Related lesson: pack: `research/video-research/Mirzakhani_Moduli/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
 
 1. IMU Fields Medal 2014 citation — Maryam Mirzakhani.
 2. M. Mirzakhani — thesis and papers on Weil–Petersson volumes and counting simple closed geodesics.
 3. A. Eskin & M. Mirzakhani — ergodicity of earthquake flow; related dynamics papers.
 4. Surveys on Teichmüller dynamics, strata of abelian differentials, and orbit closures (various authors; lecture notes from graduate summer schools).
 5. W. Thurston — foundations of earthquake deformations and measured laminations (background).
-6. Course cross-links: [Perelman]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/), [Furstenberg–Margulis]({{ site.baseurl }}/contents/en/chapter08/08_05_Furstenberg_Margulis/), [Strange geometry]({{ site.baseurl }}/contents/en/chapter04/04_06_Strange_Geometry/).
+6. Related lesson: cross-links: [Perelman]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/), [Furstenberg–Margulis]({{ site.baseurl }}/contents/en/chapter08/08_05_Furstenberg_Margulis/), [Strange geometry]({{ site.baseurl }}/contents/en/chapter04/04_06_Strange_Geometry/).
 
 ---
 
 ## Further directions
 
 - Read a short survey on WP volume recursions and compute a low-genus volume by hand.
-- Explore flat surfaces and rational billiards as a sister seminar topic; compare counting periodic trajectories with counting simple geodesics.
+- Explore flat surfaces and rational billiards as a related topic; compare counting periodic trajectories with counting simple geodesics.
 - Compare Mirzakhani’s “moduli as a dynamical arena” with homogeneous dynamics in the [Venkatesh]({{ site.baseurl }}/contents/en/chapter02/02_07_Venkatesh_Number_Theory/) essay—different spaces, shared ergodic philosophy.
 
 ## Video tham khảo
