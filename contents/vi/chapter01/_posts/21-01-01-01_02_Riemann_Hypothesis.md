@@ -88,6 +88,15 @@ RH nằm ở **mức chính xác tiếp theo**: sau khi trừ đi số hạng ch
 
 ---
 
+### Video ngắn: Xoắn ốc Ulam
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F2187300728825096&show_text=false&width=360" width="360" height="640" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border:none;border-radius:12px;overflow:hidden;background:#10121a;" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" loading="lazy" title="Xoắn ốc Ulam: các số nguyên tố trên đường chéo (Facebook Reel)"></iframe>
+<p style="margin-top:0.5rem;font-size:0.9rem;"><a href="https://www.facebook.com/reel/2187300728825096" target="_blank" rel="noopener noreferrer">Xem trực tiếp trên Facebook Reel (xoắn ốc Ulam) ↗</a></p>
+</div>
+
+Năm 1963, Stan Ulam viết các số tự nhiên theo hình xoắn ốc rồi khoanh các số nguyên tố, và nhận thấy nhiều số nguyên tố nằm trên các đường chéo. Video cho thấy cách dựng xoắn ốc này và các đường chéo mà đến nay vẫn chưa được giải thích đầy đủ.
+
 ### Video ngắn: Một số, hai cách tính
 
 <div class="reel-video" style="text-align:center;margin:1.5rem 0;">
@@ -526,3 +535,4 @@ Danh sách URL đầy đủ: `research/video-research/Riemann_Hypothesis/referen
 - [Riemann Hypothesis - Numberphile](https://www.youtube.com/watch?v=d6c6uIyieoo) — Numberphile, tiếng Anh. Edward Frenkel giải thích giả thuyết; nên xem sau khi đã nắm ý chính của bài.
 - [The Riemann Hypothesis - Jeff Vaaler (Millennium Prize Problem, Official Introduction) (2001)](https://www.youtube.com/watch?v=Lf3gli_fR2c) — Graduate Mathematics, tiếng Anh. Xem thêm sau hai video trên, để có phần trình bày đầy đủ hơn về nền tảng.
 - [The Riemann Zeta Function: its graph and its roots (Facebook Reel)](https://www.facebook.com/reel/1508125131204586) — MathLive.com, tiếng Anh. Minh họa trực quan đường xoắn ốc $$\zeta(1/2 + it)$$ đi qua gốc tọa độ $$(0,0)$$ khi quét đường tới hạn từ $$t = 0$$ đến $$60$$.
+- [Xoắn ốc Ulam (Facebook Reel)](https://www.facebook.com/reel/2187300728825096) — Facebook, tiếng Anh. Stan Ulam (1963) viết các số tự nhiên theo hình xoắn ốc và khoanh các số nguyên tố; nhiều số nguyên tố nằm trên các đường chéo.
