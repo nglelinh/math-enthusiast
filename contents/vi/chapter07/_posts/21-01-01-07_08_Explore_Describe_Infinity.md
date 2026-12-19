@@ -173,7 +173,7 @@ Vô hạn có mặt, dù không được nói ra, trong gần như mọi bài kh
 
 Làm ít nhất 2 trong các thí nghiệm A–E.
 
-### A. Kịch bản khách sạn (20–40 phút)
+### A. Trường hợp khách sạn (20–40 phút)
 
 Viết một đoạn hội thoại hoặc một vở kịch ngắn: khách sạn kín phòng, có một khách đến, rồi một xe buýt chở $$\mathbb{N}$$ khách, rồi đếm được xe buýt như vậy. Mỗi cảnh cần một quy tắc chuyển phòng tường minh.
 

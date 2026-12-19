@@ -206,7 +206,7 @@ Phép nhân vô hướng $$P \mapsto aP = \underbrace{P + P + \dots + P}_{a\text
 
 <div class="textbook-statement" markdown="1">
 **Ý chính.**  
-*ECC giữ nguyên kịch bản Diffie–Hellman nhưng thay "sân chơi" từ nhóm nhân của trường hữu hạn sang nhóm điểm trên đường cong elliptic; mỗi bit khóa mang lại hiệu suất bảo mật cao vượt trội.*
+*ECC giữ nguyên trường hợp Diffie–Hellman nhưng thay "sân chơi" từ nhóm nhân của trường hữu hạn sang nhóm điểm trên đường cong elliptic; mỗi bit khóa mang lại hiệu suất bảo mật cao vượt trội.*
 </div>
 
 Hình học số học — một lĩnh vực từng được xem là đỉnh cao trừu tượng — đã âm thầm đi vào từng chiếc điện thoại thông minh.
@@ -242,7 +242,7 @@ Mật mã học cần những bài toán thỏa mãn đồng thời ba yêu cầ
 
 Năm 1994, Peter Shor phát hiện ra **thuật toán Shor** chạy trên máy tính lượng tử có thể phân tích thừa số nguyên tố và giải logarit rời rạc (cả trên trường hữu hạn lẫn đường cong elliptic!) trong **thời gian đa thức**. Nếu một ngày máy tính lượng tử chịu lỗi đủ lớn ra đời, cả RSA, Diffie–Hellman lẫn ECC đều sẽ sụp đổ. Trong khi đó, thuật toán Grover chỉ tăng tốc theo căn bậc hai cho tìm kiếm vét cạn — nghĩa là mã hóa đối xứng như AES chỉ cần tăng gấp đôi độ dài khóa (từ 128 lên 256 bit) là vẫn đứng vững.
 
-Để chuẩn bị từ sớm (chống cả kịch bản *"thu thập hôm nay, giải mã tương lai"*), **Mật mã hậu lượng tử (PQC)** chuyển sang các bài toán toán học mà ngay cả máy tính lượng tử cũng chưa biết cách phá nhanh:
+Để chuẩn bị từ sớm (chống cả trường hợp *"thu thập hôm nay, giải mã tương lai"*), **Mật mã hậu lượng tử (PQC)** chuyển sang các bài toán toán học mà ngay cả máy tính lượng tử cũng chưa biết cách phá nhanh:
 
 - **Mật mã dựa trên lưới (Lattice-based — bài toán LWE):** trực giác cực kỳ thú vị! Giải một hệ phương trình tuyến tính $$A\mathbf{s} = \mathbf{b} \pmod q$$ cực dễ bằng khử Gauss. Nhưng chỉ cần cộng thêm một chút **nhiễu ngẫu nhiên nhỏ** $$\mathbf{e}$$ vào vế phải ($$\mathbf{b} = A\mathbf{s} + \mathbf{e} \pmod q$$), phép khử Gauss lập tức khuếch đại nhiễu lên hỗn loạn, biến bài toán thành việc tìm điểm lưới gần nhất trong không gian hàng trăm chiều — bài toán khó với cả máy tính cổ điển lẫn lượng tử!
 - **Mã sửa sai** (kiểu McEliece),  

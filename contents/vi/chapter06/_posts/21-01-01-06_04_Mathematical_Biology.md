@@ -93,7 +93,7 @@ Nhiều người nghĩ hệ phương trình phi tuyến SIR chỉ có thể gi�
    I(t) + S(t) - \frac{1}{R_0}\ln S(t) \;=\; I_0 + S_0 - \frac{1}{R_0}\ln S_0.
    $$
 
-2. **Thay số cụ thể (khớp đúng kịch bản video trên):** Giả sử $$R_0 = 3$$, ban đầu có $$3\%$$ người nhiễm và $$97\%$$ người nhạy cảm ($$S_0 = 0.97,\ I_0 = 0.03,\ S_0 + I_0 = 1$$).
+2. **Thay số cụ thể (khớp đúng trường hợp video trên):** Giả sử $$R_0 = 3$$, ban đầu có $$3\%$$ người nhiễm và $$97\%$$ người nhạy cảm ($$S_0 = 0.97,\ I_0 = 0.03,\ S_0 + I_0 = 1$$).
    - **Lúc nào dịch đạt đỉnh?** Khi $$\dot I = 0 \Leftrightarrow \beta SI = \gamma I \Leftrightarrow S_{\text{đỉnh}} = \frac{1}{R_0} = \frac{1}{3} \approx 0.333$$.
    - **Tỷ lệ người nhiễm ngay tại đỉnh dịch:** Thay $$S_{\text{đỉnh}} = \frac{1}{3}$$ vào bất biến vừa tìm:
      $$
