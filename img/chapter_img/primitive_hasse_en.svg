@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470">
+  <rect width="760" height="470" fill="#fafbfc"/>
+  <text x="380.0" y="30" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="18" fill="#1a1a1a">Divisibility and primitive sets</text>
+  <line x1="90.0" y1="337" x2="65.0" y2="283" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="90.0" y1="337" x2="115.0" y2="283" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="90.0" y1="337" x2="215.0" y2="283" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="190.0" y1="337" x2="115.0" y2="283" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="190.0" y1="337" x2="165.0" y2="283" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="190.0" y1="337" x2="265.0" y2="283" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="290.0" y1="337" x2="215.0" y2="283" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="290.0" y1="337" x2="265.0" y2="283" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="290.0" y1="337" x2="315.0" y2="283" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="65.0" y1="257" x2="58.8" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="65.0" y1="257" x2="96.2" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="65.0" y1="257" x2="171.2" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="115.0" y1="257" x2="96.2" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="115.0" y1="257" x2="133.8" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="115.0" y1="257" x2="246.2" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="165.0" y1="257" x2="133.8" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="165.0" y1="257" x2="208.8" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="215.0" y1="257" x2="171.2" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="215.0" y1="257" x2="246.2" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="215.0" y1="257" x2="283.8" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="265.0" y1="257" x2="246.2" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="265.0" y1="257" x2="321.2" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="315.0" y1="257" x2="283.8" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="315.0" y1="257" x2="321.2" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="58.8" y1="177" x2="115.0" y2="123" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="96.2" y1="177" x2="115.0" y2="123" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="96.2" y1="177" x2="265.0" y2="123" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="133.8" y1="177" x2="265.0" y2="123" stroke="#b8c0c8" stroke-width="1.3"/>
+  <circle cx="90.0" cy="350" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="90.0" y="354.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">2</text>
+  <circle cx="190.0" cy="350" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="190.0" y="354.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">3</text>
+  <circle cx="290.0" cy="350" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="290.0" y="354.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">5</text>
+  <circle cx="65.0" cy="270" r="13" fill="#dbe9f7" stroke="#004586" stroke-width="2.2"/>
+  <text x="65.0" y="274.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#004586">4</text>
+  <circle cx="115.0" cy="270" r="13" fill="#dbe9f7" stroke="#004586" stroke-width="2.2"/>
+  <text x="115.0" y="274.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#004586">6</text>
+  <circle cx="165.0" cy="270" r="13" fill="#dbe9f7" stroke="#004586" stroke-width="2.2"/>
+  <text x="165.0" y="274.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#004586">9</text>
+  <circle cx="215.0" cy="270" r="13" fill="#dbe9f7" stroke="#004586" stroke-width="2.2"/>
+  <text x="215.0" y="274.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#004586">10</text>
+  <circle cx="265.0" cy="270" r="13" fill="#dbe9f7" stroke="#004586" stroke-width="2.2"/>
+  <text x="265.0" y="274.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#004586">15</text>
+  <circle cx="315.0" cy="270" r="13" fill="#dbe9f7" stroke="#004586" stroke-width="2.2"/>
+  <text x="315.0" y="274.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#004586">25</text>
+  <circle cx="58.8" cy="190" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="58.75" y="194.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">8</text>
+  <circle cx="96.2" cy="190" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="96.25" y="194.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">12</text>
+  <circle cx="133.8" cy="190" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="133.75" y="194.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">18</text>
+  <circle cx="171.2" cy="190" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="171.25" y="194.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">20</text>
+  <circle cx="208.8" cy="190" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="208.75" y="194.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">27</text>
+  <circle cx="246.2" cy="190" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="246.25" y="194.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">30</text>
+  <circle cx="283.8" cy="190" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="283.75" y="194.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">50</text>
+  <circle cx="321.2" cy="190" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="321.25" y="194.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">75</text>
+  <circle cx="115.0" cy="110" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="115.0" y="114.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">24</text>
+  <circle cx="265.0" cy="110" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="265.0" y="114.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">36</text>
+  <text x="190" y="62" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#1a1a1a">(a) Primitive set: A = {4, 6, 9, 10, 15, 25}</text>
+  <text x="190" y="400" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#333">No path along edges joins two elements of A</text>
+  <line x1="470.0" y1="337" x2="445.0" y2="283" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="470.0" y1="337" x2="495.0" y2="283" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="470.0" y1="337" x2="595.0" y2="283" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="570.0" y1="337" x2="495.0" y2="283" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="570.0" y1="337" x2="545.0" y2="283" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="570.0" y1="337" x2="645.0" y2="283" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="670.0" y1="337" x2="595.0" y2="283" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="670.0" y1="337" x2="645.0" y2="283" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="670.0" y1="337" x2="695.0" y2="283" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="445.0" y1="257" x2="438.8" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="445.0" y1="257" x2="476.2" y2="203" stroke="#c73e1d" stroke-width="2.4"/>
+  <line x1="445.0" y1="257" x2="551.2" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="495.0" y1="257" x2="476.2" y2="203" stroke="#c73e1d" stroke-width="2.4"/>
+  <line x1="495.0" y1="257" x2="513.8" y2="203" stroke="#c73e1d" stroke-width="2.4"/>
+  <line x1="495.0" y1="257" x2="626.2" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="545.0" y1="257" x2="513.8" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="545.0" y1="257" x2="588.8" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="595.0" y1="257" x2="551.2" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="595.0" y1="257" x2="626.2" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="595.0" y1="257" x2="663.8" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="645.0" y1="257" x2="626.2" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="645.0" y1="257" x2="701.2" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="695.0" y1="257" x2="663.8" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="695.0" y1="257" x2="701.2" y2="203" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="438.8" y1="177" x2="495.0" y2="123" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="476.2" y1="177" x2="495.0" y2="123" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="476.2" y1="177" x2="645.0" y2="123" stroke="#b8c0c8" stroke-width="1.3"/>
+  <line x1="513.8" y1="177" x2="645.0" y2="123" stroke="#b8c0c8" stroke-width="1.3"/>
+  <circle cx="470.0" cy="350" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="470.0" y="354.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">2</text>
+  <circle cx="570.0" cy="350" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="570.0" y="354.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">3</text>
+  <circle cx="670.0" cy="350" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="670.0" y="354.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">5</text>
+  <circle cx="445.0" cy="270" r="13" fill="#dbe9f7" stroke="#004586" stroke-width="2.2"/>
+  <text x="445.0" y="274.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#004586">4</text>
+  <circle cx="495.0" cy="270" r="13" fill="#dbe9f7" stroke="#004586" stroke-width="2.2"/>
+  <text x="495.0" y="274.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#004586">6</text>
+  <circle cx="545.0" cy="270" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="545.0" y="274.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">9</text>
+  <circle cx="595.0" cy="270" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="595.0" y="274.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">10</text>
+  <circle cx="645.0" cy="270" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="645.0" y="274.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">15</text>
+  <circle cx="695.0" cy="270" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="695.0" y="274.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">25</text>
+  <circle cx="438.8" cy="190" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="438.75" y="194.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">8</text>
+  <circle cx="476.2" cy="190" r="13" fill="#dbe9f7" stroke="#004586" stroke-width="2.2"/>
+  <text x="476.25" y="194.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#004586">12</text>
+  <circle cx="513.8" cy="190" r="13" fill="#dbe9f7" stroke="#004586" stroke-width="2.2"/>
+  <text x="513.75" y="194.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#004586">18</text>
+  <circle cx="551.2" cy="190" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="551.25" y="194.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">20</text>
+  <circle cx="588.8" cy="190" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="588.75" y="194.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">27</text>
+  <circle cx="626.2" cy="190" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="626.25" y="194.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">30</text>
+  <circle cx="663.8" cy="190" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="663.75" y="194.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">50</text>
+  <circle cx="701.2" cy="190" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="701.25" y="194.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">75</text>
+  <circle cx="495.0" cy="110" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="495.0" y="114.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">24</text>
+  <circle cx="645.0" cy="110" r="12" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="645.0" y="114.5" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">36</text>
+  <text x="570" y="62" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#1a1a1a">(b) Not primitive: B = {4, 6, 12, 18}</text>
+  <text x="570" y="400" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#333">Paths 4 → 12 and 6 → 12, 6 → 18 exist, so B is not primitive</text>
+  <line x1="380" y1="50" x2="380" y2="410" stroke="#e1e4e8" stroke-width="1"/>
+  <circle cx="120" cy="431" r="9" fill="#dbe9f7" stroke="#004586" stroke-width="2"/>
+  <text x="136" y="435" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#444">selected element</text>
+  <circle cx="300" cy="431" r="9" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.2"/>
+  <text x="316" y="435" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#444">other number</text>
+  <line x1="430" y1="431" x2="470" y2="431" stroke="#c73e1d" stroke-width="2.4"/>
+  <text x="478" y="435" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#444">multiple along edges</text>
+  <text x="380.0" y="460" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">An upward edge joins a number to its multiple by a prime.</text>
+</svg>

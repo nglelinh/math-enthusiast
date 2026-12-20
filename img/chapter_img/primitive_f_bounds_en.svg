@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="405" viewBox="0 0 760 405">
+  <rect width="760" height="405" fill="#fafbfc"/>
+  <text x="380.0" y="30" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="18" fill="#1a1a1a">Values and upper bounds for f(A)</text>
+  <line x1="330.0" y1="62" x2="330.0" y2="336" stroke="#e1e4e8" stroke-width="1"/>
+  <text x="330.0" y="354" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">0.0</text>
+  <line x1="422.5" y1="62" x2="422.5" y2="336" stroke="#e1e4e8" stroke-width="1"/>
+  <text x="422.5" y="354" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">0.5</text>
+  <line x1="515.0" y1="62" x2="515.0" y2="336" stroke="#e1e4e8" stroke-width="1"/>
+  <text x="515.0" y="354" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">1.0</text>
+  <line x1="607.5" y1="62" x2="607.5" y2="336" stroke="#e1e4e8" stroke-width="1"/>
+  <text x="607.5" y="354" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">1.5</text>
+  <line x1="700.0" y1="62" x2="700.0" y2="336" stroke="#e1e4e8" stroke-width="1"/>
+  <text x="700.0" y="354" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#555">2.0</text>
+  <line x1="632.8" y1="62" x2="632.8" y2="336" stroke="#004586" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="515.0" y1="62" x2="515.0" y2="336" stroke="#1f7a4d" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="318" y="92.0" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#1a1a1a">Erdős–Zhang bound (1993)</text>
+  <rect x="330" y="70" width="340.4" height="34" fill="#f3d3c9" stroke="#c73e1d" stroke-width="1.4"/>
+  <text x="678.4000000000001" y="92.0" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="600" fill="#1a1a1a">&lt; 1.84</text>
+  <text x="318" y="148.0" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#1a1a1a">Lichtman–Pomerance bound (2019)</text>
+  <rect x="330" y="126" width="329.5" height="34" fill="#f3d3c9" stroke="#c73e1d" stroke-width="1.4"/>
+  <text x="667.5" y="148.0" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="600" fill="#1a1a1a">&lt; <tspan font-style="italic">e</tspan><tspan font-style="italic" baseline-shift="super" font-size="9">γ</tspan> ≈ 1.781</text>
+  <text x="318" y="204.0" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#1a1a1a">Primes (k = 1)</text>
+  <rect x="330" y="182" width="302.8" height="34" fill="#004586" stroke="#004586" stroke-width="1.4"/>
+  <text x="640.771" y="204.0" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="600" fill="#1a1a1a">≈ 1.6366</text>
+  <text x="318" y="260.0" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#1a1a1a">Primitive sets in [x, ∞), Lichtman</text>
+  <rect x="330" y="238" width="258.8" height="34" fill="#f3d3c9" stroke="#c73e1d" stroke-width="1.4"/>
+  <text x="596.7874361035638" y="260.0" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="600" fill="#1a1a1a">&lt; 1.399 + o(1)</text>
+  <text x="318" y="316.0" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#1a1a1a">Primitive sets in [x, ∞), 2026</text>
+  <rect x="330" y="294" width="185.0" height="34" fill="#d6ecdf" stroke="#1f7a4d" stroke-width="1.4"/>
+  <text x="523.0" y="316.0" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="600" fill="#1a1a1a">≤ 1 + o(1)</text>
+  <line x1="330" y1="62" x2="330" y2="336" stroke="#555" stroke-width="1.2"/>
+  <rect x="200" y="355" width="22" height="13" fill="#004586"/>
+  <text x="228" y="366" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#444">value for the primes, the maximum</text>
+  <rect x="150" y="377" width="22" height="13" fill="#f3d3c9" stroke="#c73e1d"/>
+  <text x="178" y="388" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#444">proved upper bound</text>
+  <rect x="410" y="377" width="22" height="13" fill="#d6ecdf" stroke="#1f7a4d"/>
+  <text x="438" y="388" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#444">asymptotic bound as x → ∞</text>
+</svg>
