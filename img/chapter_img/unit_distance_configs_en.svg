@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330">
+  <rect width="720" height="330" fill="#fafbfc"/>
+  <text x="360" y="30" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#1a1a1a">Number of pairs at distance exactly one</text>
+  <!-- collinear -->
+  <line x1="70" y1="165" x2="190" y2="165" stroke="#c73e1d" stroke-width="2"/>
+  <circle cx="70" cy="165" r="5.5" fill="#1a1a1a"/> <circle cx="130" cy="165" r="5.5" fill="#1a1a1a"/> <circle cx="190" cy="165" r="5.5" fill="#1a1a1a"/>
+  <text x="130" y="250" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#004586">Three collinear points</text>
+  <text x="130" y="270" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#444">2 pairs</text>
+  <!-- triangle -->
+  <polygon points="300,195 390,195 345,117.06" fill="none" stroke="#c73e1d" stroke-width="2"/>
+  <circle cx="300" cy="195" r="5.5" fill="#1a1a1a"/> <circle cx="390" cy="195" r="5.5" fill="#1a1a1a"/> <circle cx="345" cy="117.06" r="5.5" fill="#1a1a1a"/>
+  <text x="345" y="250" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#004586">Equilateral triangle</text>
+  <text x="345" y="270" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#444">3 pairs</text>
+  <!-- grid -->
+  <line x1="530" y1="120" x2="575" y2="120" stroke="#c73e1d" stroke-width="2"/>
+  <line x1="530" y1="120" x2="530" y2="165" stroke="#c73e1d" stroke-width="2"/>
+  <line x1="530" y1="165" x2="575" y2="165" stroke="#c73e1d" stroke-width="2"/>
+  <line x1="530" y1="165" x2="530" y2="210" stroke="#c73e1d" stroke-width="2"/>
+  <line x1="530" y1="210" x2="575" y2="210" stroke="#c73e1d" stroke-width="2"/>
+  <line x1="575" y1="120" x2="620" y2="120" stroke="#c73e1d" stroke-width="2"/>
+  <line x1="575" y1="120" x2="575" y2="165" stroke="#c73e1d" stroke-width="2"/>
+  <line x1="575" y1="165" x2="620" y2="165" stroke="#c73e1d" stroke-width="2"/>
+  <line x1="575" y1="165" x2="575" y2="210" stroke="#c73e1d" stroke-width="2"/>
+  <line x1="575" y1="210" x2="620" y2="210" stroke="#c73e1d" stroke-width="2"/>
+  <line x1="620" y1="120" x2="665" y2="120" stroke="#c73e1d" stroke-width="2"/>
+  <line x1="620" y1="120" x2="620" y2="165" stroke="#c73e1d" stroke-width="2"/>
+  <line x1="620" y1="165" x2="665" y2="165" stroke="#c73e1d" stroke-width="2"/>
+  <line x1="620" y1="165" x2="620" y2="210" stroke="#c73e1d" stroke-width="2"/>
+  <line x1="620" y1="210" x2="665" y2="210" stroke="#c73e1d" stroke-width="2"/>
+  <line x1="665" y1="120" x2="665" y2="165" stroke="#c73e1d" stroke-width="2"/>
+  <line x1="665" y1="165" x2="665" y2="210" stroke="#c73e1d" stroke-width="2"/>
+  <circle cx="530" cy="120" r="5.5" fill="#1a1a1a"/>
+  <circle cx="530" cy="165" r="5.5" fill="#1a1a1a"/>
+  <circle cx="530" cy="210" r="5.5" fill="#1a1a1a"/>
+  <circle cx="575" cy="120" r="5.5" fill="#1a1a1a"/>
+  <circle cx="575" cy="165" r="5.5" fill="#1a1a1a"/>
+  <circle cx="575" cy="210" r="5.5" fill="#1a1a1a"/>
+  <circle cx="620" cy="120" r="5.5" fill="#1a1a1a"/>
+  <circle cx="620" cy="165" r="5.5" fill="#1a1a1a"/>
+  <circle cx="620" cy="210" r="5.5" fill="#1a1a1a"/>
+  <circle cx="665" cy="120" r="5.5" fill="#1a1a1a"/>
+  <circle cx="665" cy="165" r="5.5" fill="#1a1a1a"/>
+  <circle cx="665" cy="210" r="5.5" fill="#1a1a1a"/>
+  <text x="597" y="250" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#004586">Square grid</text>
+  <text x="597" y="270" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#444">more pairs</text>
+  <text x="360" y="300" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#555">n points: a line gives n − 1 pairs; a rescaled square grid gives n^(1 + C/log log n) pairs.</text>
+  <text x="360" y="318" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#555">2026 counterexample: at least n^(1+δ) pairs for a fixed δ > 0 (Sawin: δ = 0.014).</text>
+</svg>

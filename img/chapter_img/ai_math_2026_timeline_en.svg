@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="606" viewBox="0 0 720 606">
+  <rect width="720" height="606" fill="#fafbfc"/>
+  <text x="360" y="32" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#1a1a1a">Mathematics and AI in 2026: main dates</text>
+  <line x1="170" y1="70" x2="170" y2="524" stroke="#9aa5b1" stroke-width="2"/>
+  <circle cx="170" cy="80" r="7" fill="#c73e1d"/>
+  <text x="150" y="85" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1a1a1a">April</text>
+  <text x="192" y="78" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#004586">Erdős problem 1196</text>
+  <text x="192" y="97" font-family="system-ui, sans-serif" font-size="12.5" fill="#444">on primitive sets, solved with GPT-5.4 Pro</text>
+  <circle cx="170" cy="142" r="7" fill="#c73e1d"/>
+  <text x="150" y="147" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1a1a1a">May 20</text>
+  <text x="192" y="140" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#004586">Unit distance conjecture</text>
+  <text x="192" y="159" font-family="system-ui, sans-serif" font-size="12.5" fill="#444">disproved: u(n) ≥ n^(1+δ)</text>
+  <circle cx="170" cy="204" r="7" fill="#c73e1d"/>
+  <text x="150" y="209" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1a1a1a">Sep 7</text>
+  <text x="192" y="202" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#004586">Forced Euler equations</text>
+  <text x="192" y="221" font-family="system-ui, sans-serif" font-size="12.5" fill="#444">finite-time blowup (Alpöge, Buckmaster)</text>
+  <circle cx="170" cy="266" r="7" fill="#c73e1d"/>
+  <text x="150" y="271" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1a1a1a">Sep 8</text>
+  <text x="192" y="264" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#004586">Forced Navier–Stokes</text>
+  <text x="192" y="283" font-family="system-ui, sans-serif" font-size="12.5" fill="#444">finite-time singularity (OpenAI)</text>
+  <circle cx="170" cy="328" r="7" fill="#c73e1d"/>
+  <text x="150" y="333" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1a1a1a">Oct 6</text>
+  <text x="192" y="326" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#004586">722 manuscripts</text>
+  <text x="192" y="345" font-family="system-ui, sans-serif" font-size="12.5" fill="#444">including the quasi-Riemann hypothesis</text>
+  <circle cx="170" cy="390" r="7" fill="#c73e1d"/>
+  <text x="150" y="395" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1a1a1a">Nov 20</text>
+  <text x="192" y="388" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#004586">Riemann hypothesis</text>
+  <text x="192" y="407" font-family="system-ui, sans-serif" font-size="12.5" fill="#444">Lean proof by Alpöge and Claude</text>
+  <circle cx="170" cy="452" r="7" fill="#c73e1d"/>
+  <text x="150" y="457" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1a1a1a">Nov 21</text>
+  <text x="192" y="450" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#004586">Lean FRO and Mathlib Initiative</text>
+  <text x="192" y="469" font-family="system-ui, sans-serif" font-size="12.5" fill="#444">confirm statement and proof</text>
+  <circle cx="170" cy="514" r="7" fill="#c73e1d"/>
+  <text x="150" y="519" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1a1a1a">Dec 4</text>
+  <text x="192" y="512" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#004586">Clay Mathematics Institute</text>
+  <text x="192" y="531" font-family="system-ui, sans-serif" font-size="12.5" fill="#444">following the work of understanding</text>
+  <text x="360" y="592" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#888">Sources: the Quanta Magazine video and the references at the end of the article.</text>
+</svg>

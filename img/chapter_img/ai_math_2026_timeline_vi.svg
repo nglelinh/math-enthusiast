@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="606" viewBox="0 0 720 606">
+  <rect width="720" height="606" fill="#fafbfc"/>
+  <text x="360" y="32" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#1a1a1a">Toán học và AI năm 2026: các mốc chính</text>
+  <line x1="170" y1="70" x2="170" y2="524" stroke="#9aa5b1" stroke-width="2"/>
+  <circle cx="170" cy="80" r="7" fill="#c73e1d"/>
+  <text x="150" y="85" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1a1a1a">Tháng 4</text>
+  <text x="192" y="78" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#004586">Bài toán Erdős 1196</text>
+  <text x="192" y="97" font-family="system-ui, sans-serif" font-size="12.5" fill="#444">về tập nguyên thủy, giải bằng GPT-5.4 Pro</text>
+  <circle cx="170" cy="142" r="7" fill="#c73e1d"/>
+  <text x="150" y="147" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1a1a1a">20/5</text>
+  <text x="192" y="140" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#004586">Giả thuyết khoảng cách đơn vị</text>
+  <text x="192" y="159" font-family="system-ui, sans-serif" font-size="12.5" fill="#444">bị bác bỏ: u(n) ≥ n^(1+δ)</text>
+  <circle cx="170" cy="204" r="7" fill="#c73e1d"/>
+  <text x="150" y="209" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1a1a1a">7/9</text>
+  <text x="192" y="202" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#004586">Euler có ngoại lực trơn</text>
+  <text x="192" y="221" font-family="system-ui, sans-serif" font-size="12.5" fill="#444">bùng nổ trong thời gian hữu hạn (Alpöge, Buckmaster)</text>
+  <circle cx="170" cy="266" r="7" fill="#c73e1d"/>
+  <text x="150" y="271" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1a1a1a">8/9</text>
+  <text x="192" y="264" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#004586">Navier–Stokes có ngoại lực trơn</text>
+  <text x="192" y="283" font-family="system-ui, sans-serif" font-size="12.5" fill="#444">kỳ dị trong thời gian hữu hạn (OpenAI)</text>
+  <circle cx="170" cy="328" r="7" fill="#c73e1d"/>
+  <text x="150" y="333" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1a1a1a">6/10</text>
+  <text x="192" y="326" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#004586">722 bản thảo</text>
+  <text x="192" y="345" font-family="system-ui, sans-serif" font-size="12.5" fill="#444">trong đó có giả thuyết quasi-Riemann</text>
+  <circle cx="170" cy="390" r="7" fill="#c73e1d"/>
+  <text x="150" y="395" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1a1a1a">20/11</text>
+  <text x="192" y="388" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#004586">Giả thuyết Riemann</text>
+  <text x="192" y="407" font-family="system-ui, sans-serif" font-size="12.5" fill="#444">chứng minh Lean của Alpöge và Claude</text>
+  <circle cx="170" cy="452" r="7" fill="#c73e1d"/>
+  <text x="150" y="457" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1a1a1a">21/11</text>
+  <text x="192" y="450" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#004586">Lean FRO và Mathlib Initiative</text>
+  <text x="192" y="469" font-family="system-ui, sans-serif" font-size="12.5" fill="#444">xác nhận phát biểu và chứng minh</text>
+  <circle cx="170" cy="514" r="7" fill="#c73e1d"/>
+  <text x="150" y="519" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1a1a1a">4/12</text>
+  <text x="192" y="512" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#004586">Viện Clay</text>
+  <text x="192" y="531" font-family="system-ui, sans-serif" font-size="12.5" fill="#444">đang theo dõi quá trình hiểu chứng minh</text>
+  <text x="360" y="592" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#888">Nguồn: video của Quanta Magazine và các tài liệu tham khảo ở cuối bài.</text>
+</svg>
