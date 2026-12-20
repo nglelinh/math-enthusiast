@@ -97,7 +97,7 @@ qua đẳng cấu tự nhiên $$G\cong\widehat{\widehat G}$$. Nhóm rời rạc 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/legendre-transform-duality_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 12 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: quét hệ số góc $$p$$ của tiếp tuyến với $$f=\cosh$$ để vẽ $$f^*(p)=\max_x(px-f(x))$$; biến đổi hai lần trả lại $$f^{**}=f$$ khi $$f$$ lồi; bất đẳng thức Fenchel–Young $$f(x)+f^*(p)\ge px$$; với hàm không lồi, $$f^{**}$$ là bao lồi; Lagrangian và Hamiltonian $$H=pv-L$$. Câu đố: tìm $$f^*$$ của $$e^x$$.
+Video dài khoảng 3 phút 12 giây. Nội dung: quét hệ số góc $$p$$ của tiếp tuyến với $$f=\cosh$$ để vẽ $$f^*(p)=\max_x(px-f(x))$$; biến đổi hai lần trả lại $$f^{**}=f$$ khi $$f$$ lồi; bất đẳng thức Fenchel–Young $$f(x)+f^*(p)\ge px$$; với hàm không lồi, $$f^{**}$$ là bao lồi; Lagrangian và Hamiltonian $$H=pv-L$$. Câu đố: tìm $$f^*$$ của $$e^x$$.
 
 ---
 

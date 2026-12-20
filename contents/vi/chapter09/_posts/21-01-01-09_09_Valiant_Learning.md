@@ -110,7 +110,7 @@ Valiant nhấn mạnh điểm (2). Một lớp có thể có chiều VC hữu h�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/pac-learning-threshold_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 9 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: học một ngưỡng bí mật bằng điểm dương nhỏ nhất: $$\mathbb{P}(\text{sai số}>\varepsilon)=(1-\varepsilon)^m\le e^{-\varepsilon m}\le\delta$$ cho $$m\ge \frac{1}{\varepsilon}\ln\frac{1}{\delta}$$ (ví dụ $$60$$ mẫu cho $$\varepsilon=\delta=0{,}05$$); kết quả đúng với mọi phân phối. Câu đố: $$\varepsilon=0{,}1$$, $$\delta=0{,}01$$.
+Video dài khoảng 3 phút 9 giây. Nội dung: học một ngưỡng bí mật bằng điểm dương nhỏ nhất: $$\mathbb{P}(\text{sai số}>\varepsilon)=(1-\varepsilon)^m\le e^{-\varepsilon m}\le\delta$$ cho $$m\ge \frac{1}{\varepsilon}\ln\frac{1}{\delta}$$ (ví dụ $$60$$ mẫu cho $$\varepsilon=\delta=0{,}05$$); kết quả đúng với mọi phân phối. Câu đố: $$\varepsilon=0{,}1$$, $$\delta=0{,}01$$.
 
 ---
 

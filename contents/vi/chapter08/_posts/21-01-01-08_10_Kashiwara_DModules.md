@@ -133,7 +133,7 @@ Riemann–Hilbert hiện đại nối dữ liệu giải tích của PDE với d
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/weyl-algebra-bernstein-sato_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 22 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: trên đơn thức $$x^n$$ ta có $$\partial x-x\partial=1$$; phương trình vi phân là phần tử của đại số Weyl, hàm là $$D$$-module; với $$f=x^2$$: $$\partial^2 f^{s+1}=4(s+1)(s+\tfrac12)f^s$$; với $$f=x^k$$ nghiệm của $$b(s)$$ là $$-j/k$$; định lý Kashiwara: nghiệm luôn là số hữu tỉ âm. Câu đố: $$f=x^4$$.
+Video dài khoảng 3 phút 22 giây. Nội dung: trên đơn thức $$x^n$$ ta có $$\partial x-x\partial=1$$; phương trình vi phân là phần tử của đại số Weyl, hàm là $$D$$-module; với $$f=x^2$$: $$\partial^2 f^{s+1}=4(s+1)(s+\tfrac12)f^s$$; với $$f=x^k$$ nghiệm của $$b(s)$$ là $$-j/k$$; định lý Kashiwara: nghiệm luôn là số hữu tỉ âm. Câu đố: $$f=x^4$$.
 
 ---
 

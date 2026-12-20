@@ -114,7 +114,7 @@ là một phiếm hàm năng lượng cổ điển (tổng quát hóa trực ti�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/sphere-holonomy-curvature_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 11 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: mang một mũi tên quanh tam giác một phần tám mặt cầu mà không xoay, về chỗ cũ nó lệch $$\pi/2$$; quanh vĩ tuyến góc cực $$\theta$$ góc lệch bằng diện tích chỏm $$2\pi(1-\cos\theta)$$; pha Aharonov–Bohm bằng từ thông; phép quay không giao hoán dẫn đến $$F=dA+A\wedge A$$ của Yang–Mills; từ điển liên thông, độ cong, holonomy, vòng Wilson. Câu đố: vĩ tuyến $$60^\circ$$ Bắc.
+Video dài khoảng 3 phút 11 giây. Nội dung: mang một mũi tên quanh tam giác một phần tám mặt cầu mà không xoay, về chỗ cũ nó lệch $$\pi/2$$; quanh vĩ tuyến góc cực $$\theta$$ góc lệch bằng diện tích chỏm $$2\pi(1-\cos\theta)$$; pha Aharonov–Bohm bằng từ thông; phép quay không giao hoán dẫn đến $$F=dA+A\wedge A$$ của Yang–Mills; từ điển liên thông, độ cong, holonomy, vòng Wilson. Câu đố: vĩ tuyến $$60^\circ$$ Bắc.
 
 ---
 

@@ -122,7 +122,7 @@ Vì sao giới tô pô lại vỡ òa? Với phương trình Donaldson, nhóm ga
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/seiberg-witten-u-plane_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 7 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: điểm cổ điển $$u=0$$ tách thành $$u=\pm1$$ nơi monopole và dyon không khối lượng; bốn điểm rẽ nhánh $$\pm\sqrt{u\pm1}$$ và hai điểm chạm nhau khi $$u\to1$$; khối lượng monopole giảm về 0; đơn đạo $$M_1M_{-1}=M_\infty$$; phương trình Seiberg–Witten và giả thuyết Thom: giống tối thiểu $$(d-1)(d-2)/2$$. Câu đố: mặt bậc 8 trong $$\mathbb{CP}^2$$.
+Video dài khoảng 3 phút 7 giây. Nội dung: điểm cổ điển $$u=0$$ tách thành $$u=\pm1$$ nơi monopole và dyon không khối lượng; bốn điểm rẽ nhánh $$\pm\sqrt{u\pm1}$$ và hai điểm chạm nhau khi $$u\to1$$; khối lượng monopole giảm về 0; đơn đạo $$M_1M_{-1}=M_\infty$$; phương trình Seiberg–Witten và giả thuyết Thom: giống tối thiểu $$(d-1)(d-2)/2$$. Câu đố: mặt bậc 8 trong $$\mathbb{CP}^2$$.
 
 ---
 

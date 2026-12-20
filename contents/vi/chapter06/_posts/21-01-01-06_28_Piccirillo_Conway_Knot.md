@@ -118,7 +118,7 @@ Các ví dụ đột biến không slice trước đó (Kirk–Livingston, …) 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/conway-skein-slice_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 11 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: quy tắc skein $$\nabla_{L_+}-\nabla_{L_-}=z\,\nabla_{L_0}$$ tính đa thức Conway; cây skein của nút ba lá cho $$\nabla=1+z^2$$; điều kiện Fox–Milnor $$\Delta(t)=f(t)f(t^{-1})$$; nút Conway có $$\nabla=1$$ như vòng tròn; đột biến từ nút Kinoshita–Terasaka; nút sinh đôi $$K'$$ cùng 0-vết và $$s(K')=2$$. Câu đố: đa thức Alexander của nút hình số tám.
+Video dài khoảng 3 phút 11 giây. Nội dung: quy tắc skein $$\nabla_{L_+}-\nabla_{L_-}=z\,\nabla_{L_0}$$ tính đa thức Conway; cây skein của nút ba lá cho $$\nabla=1+z^2$$; điều kiện Fox–Milnor $$\Delta(t)=f(t)f(t^{-1})$$; nút Conway có $$\nabla=1$$ như vòng tròn; đột biến từ nút Kinoshita–Terasaka; nút sinh đôi $$K'$$ cùng 0-vết và $$s(K')=2$$. Câu đố: đa thức Alexander của nút hình số tám.
 
 ---
 

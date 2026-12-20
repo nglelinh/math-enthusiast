@@ -99,7 +99,7 @@ Beyond theorems, Lovász’s influence includes shaping discrete mathematics as 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/shannon-capacity-c5_vi.mp4"></video>
 </div>
 
-About 3 min 23 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers one use of the channel allows at most $$\alpha(C_5)=2$$ safe codewords, two uses allow $$\alpha(C_5\boxtimes C_5)=5$$ (the set $$\{(i,2i)\}$$), so each use carries $$\sqrt5>2$$; the upper bound $$\vartheta(C_5)=\tfrac{5\cos(\pi/5)}{1+\cos(\pi/5)}=\sqrt5$$ gives $$\Theta(C_5)=\sqrt5$$ (Lovász, 1979). Closing puzzle: $$\vartheta(C_3)$$.
+About 3 min 23 s. It covers one use of the channel allows at most $$\alpha(C_5)=2$$ safe codewords, two uses allow $$\alpha(C_5\boxtimes C_5)=5$$ (the set $$\{(i,2i)\}$$), so each use carries $$\sqrt5>2$$; the upper bound $$\vartheta(C_5)=\tfrac{5\cos(\pi/5)}{1+\cos(\pi/5)}=\sqrt5$$ gives $$\Theta(C_5)=\sqrt5$$ (Lovász, 1979). Closing puzzle: $$\vartheta(C_3)$$.
 
 ---
 

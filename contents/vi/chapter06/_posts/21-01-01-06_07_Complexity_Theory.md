@@ -74,7 +74,7 @@ gồm hàng trăm biến và hàng nghìn mệnh đề. Tìm ra một bộ giá 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/subset-sum-verify_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 15 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: với tám số và mục tiêu $$90$$, kiểm tra đáp án chỉ cần vài phép cộng, còn vét cạn phải thử $$2^n$$ tập con ($$n=60$$ mất khoảng 36 năm ở $$10^9$$ phép mỗi giây); chia đôi giảm còn $$2\cdot 2^{n/2}$$ nhưng vẫn là hàm mũ; quy hoạch động cần bảng cỡ $$n\cdot T$$; đây là hình ảnh của lớp NP và câu hỏi P so với NP. Câu đố: $$n=40$$ mất bao lâu?
+Video dài khoảng 3 phút 15 giây. Nội dung: với tám số và mục tiêu $$90$$, kiểm tra đáp án chỉ cần vài phép cộng, còn vét cạn phải thử $$2^n$$ tập con ($$n=60$$ mất khoảng 36 năm ở $$10^9$$ phép mỗi giây); chia đôi giảm còn $$2\cdot 2^{n/2}$$ nhưng vẫn là hàm mũ; quy hoạch động cần bảng cỡ $$n\cdot T$$; đây là hình ảnh của lớp NP và câu hỏi P so với NP. Câu đố: $$n=40$$ mất bao lâu?
 
 ---
 

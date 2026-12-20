@@ -138,7 +138,7 @@ There is no mystery here: backpropagation simply caches intermediate values ($$h
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/backprop-chain-rule_vi.mp4"></video>
 </div>
 
-About 3 min 54 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers a small network $$a=w_1x+b_1,\ h=a^2,\ y=w_2h,\ L=(y-t)^2$$; the forward pass gives $$L=0.64$$, the backward pass multiplies local derivatives $$1.6\cdot0.8\cdot3\cdot2=7.68=\partial L/\partial w_1$$; it matches finite differences; one backward pass gives every partial derivative; then $$\theta\leftarrow\theta-\eta\nabla L$$. Closing puzzle: change $$w_2=0.5$$.
+About 3 min 54 s. It covers a small network $$a=w_1x+b_1,\ h=a^2,\ y=w_2h,\ L=(y-t)^2$$; the forward pass gives $$L=0.64$$, the backward pass multiplies local derivatives $$1.6\cdot0.8\cdot3\cdot2=7.68=\partial L/\partial w_1$$; it matches finite differences; one backward pass gives every partial derivative; then $$\theta\leftarrow\theta-\eta\nabla L$$. Closing puzzle: change $$w_2=0.5$$.
 
 ## 4. Probability, statistics, and generalization
 

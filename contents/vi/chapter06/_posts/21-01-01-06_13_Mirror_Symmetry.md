@@ -117,7 +117,7 @@ Các đa tạp Calabi–Yau 3 chiều phức (6 chiều thực) quá khó hình 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/t-duality-circle-spectrum_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 15 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: dây trên vòng tròn bán kính $$R$$ có năng lượng $$E=n^2/R^2+w^2R^2$$ (sóng $$n$$, số vòng quấn $$w$$); quét $$R$$ trên thang lôga và thấy phổ tại $$R$$ trùng phổ tại $$1/R$$ khi đổi $$n\leftrightarrow w$$; $$R=1$$ là bán kính tự đối ngẫu; SYZ: đối xứng gương là đối ngẫu T trên các thớ xuyến. Câu đố: mức năng lượng khác 0 thấp nhất khi $$R=2$$.
+Video dài khoảng 3 phút 15 giây. Nội dung: dây trên vòng tròn bán kính $$R$$ có năng lượng $$E=n^2/R^2+w^2R^2$$ (sóng $$n$$, số vòng quấn $$w$$); quét $$R$$ trên thang lôga và thấy phổ tại $$R$$ trùng phổ tại $$1/R$$ khi đổi $$n\leftrightarrow w$$; $$R=1$$ là bán kính tự đối ngẫu; SYZ: đối xứng gương là đối ngẫu T trên các thớ xuyến. Câu đố: mức năng lượng khác 0 thấp nhất khi $$R=2$$.
 
 ## 5. Đối xứng gương đồng điều (Kontsevich)
 

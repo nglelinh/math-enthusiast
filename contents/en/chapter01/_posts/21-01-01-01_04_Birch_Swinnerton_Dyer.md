@@ -76,7 +76,7 @@ If $$\Delta = 0$$, the curve develops a sharp cusp or self-intersection that bre
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/congruent-number-curve_vi.mp4"></video>
 </div>
 
-About 4 min 5 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers a rational right triangle of area $$n$$ corresponds to the point $$(x,y)=\left(\tfrac{n(a+c)}{b},\tfrac{2n^2(a+c)}{b^2}\right)$$ on $$y^2=x^3-n^2x$$; for $$n=5$$ the point $$(25/4,\,75/8)$$ gives the triangle $$(3/2,\,20/3,\,41/6)$$; doubling a point by the tangent produces new triangles with ever larger numerators and denominators.
+About 4 min 5 s. It covers a rational right triangle of area $$n$$ corresponds to the point $$(x,y)=\left(\tfrac{n(a+c)}{b},\tfrac{2n^2(a+c)}{b^2}\right)$$ on $$y^2=x^3-n^2x$$; for $$n=5$$ the point $$(25/4,\,75/8)$$ gives the triangle $$(3/2,\,20/3,\,41/6)$$; doubling a point by the tangent produces new triangles with ever larger numerators and denominators.
 
 ---
 
@@ -107,7 +107,7 @@ Check it directly: $$\left(\frac{129}{100}\right)^3 - 2 = \frac{2\,146\,689 - 2\
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/elliptic-chord-tangent_vi.mp4"></video>
 </div>
 
-About 4 min 0 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers on $$y^2=x^3+17$$, the line through $$(-2,3)$$ and $$(-1,4)$$ meets the curve again at $$(4,9)$$, and reflecting gives $$P+Q=(4,-9)$$; substituting $$y=x+5$$ gives $$x^3-x^2-10x-8=0$$; Vieta gives $$x_3=m^2-x_1-x_2$$ without solving the cubic, checked by $$(x+2)(x+1)(x-4)$$; on $$y^2=x^3-2$$ with $$P=(3,5)$$, the tangent slope $$m=27/10$$ and the double root $$x=3$$ give $$2P=(129/100,\ -383/1000)$$; the denominators of $$nP$$ grow fast; Mordell's theorem (1922) and the rank; counting points mod $$p$$ and the product $$\prod N_p/p$$ for a rank-1 and a rank-0 curve (the idea behind BSD). Closing puzzle: on $$y^2=x^3+17$$, $$(2,5)+(4,9)=\ ?$$
+About 4 min 0 s. It covers on $$y^2=x^3+17$$, the line through $$(-2,3)$$ and $$(-1,4)$$ meets the curve again at $$(4,9)$$, and reflecting gives $$P+Q=(4,-9)$$; substituting $$y=x+5$$ gives $$x^3-x^2-10x-8=0$$; Vieta gives $$x_3=m^2-x_1-x_2$$ without solving the cubic, checked by $$(x+2)(x+1)(x-4)$$; on $$y^2=x^3-2$$ with $$P=(3,5)$$, the tangent slope $$m=27/10$$ and the double root $$x=3$$ give $$2P=(129/100,\ -383/1000)$$; the denominators of $$nP$$ grow fast; Mordell's theorem (1922) and the rank; counting points mod $$p$$ and the product $$\prod N_p/p$$ for a rank-1 and a rank-0 curve (the idea behind BSD). Closing puzzle: on $$y^2=x^3+17$$, $$(2,5)+(4,9)=\ ?$$
 
 ---
 

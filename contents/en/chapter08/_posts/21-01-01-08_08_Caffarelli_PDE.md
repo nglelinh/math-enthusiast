@@ -109,7 +109,7 @@ That exact $$-2 \to 0$$ jump explains why the sharpest possible regularity for t
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/obstacle-free-boundary_vi.mp4"></video>
 </div>
 
-About 3 min 5 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers a string stretched over the obstacle $$\varphi(x)=1-8(x-\tfrac12)^2$$: projected Gauss–Seidel converges to two line segments plus a contact arc; the free boundary is at $$x=\tfrac{1}{2\sqrt2}$$; $$u'$$ is continuous while $$u''$$ jumps, so $$u\in C^{1,1}$$; raising the obstacle moves the boundary to $$x=\sqrt{(2-h)/8}$$; Caffarelli's free-boundary regularity. Puzzle: $$h=1.5$$.
+About 3 min 5 s. It covers a string stretched over the obstacle $$\varphi(x)=1-8(x-\tfrac12)^2$$: projected Gauss–Seidel converges to two line segments plus a contact arc; the free boundary is at $$x=\tfrac{1}{2\sqrt2}$$; $$u'$$ is continuous while $$u''$$ jumps, so $$u\in C^{1,1}$$; raising the obstacle moves the boundary to $$x=\sqrt{(2-h)/8}$$; Caffarelli's free-boundary regularity. Puzzle: $$h=1.5$$.
 
 ---
 

@@ -129,7 +129,7 @@ A deterministic protocol transcript induces a partition of the input space $$\{0
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/equality-fingerprint-yao_vi.mp4"></video>
 </div>
 
-About 3 min 9 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers a deterministic protocol for EQ needs $$n$$ bits since the EQ matrix is the identity; randomized: send $$(p, x \bmod p)$$ with a prime $$p<10^4$$, only 28 bits; an error needs $$p$$ to divide $$x-y$$, probability $$\le 21/1229\approx 1.7\%$$; Yao's minimax principle. Puzzle: $$p<10^6$$.
+About 3 min 9 s. It covers a deterministic protocol for EQ needs $$n$$ bits since the EQ matrix is the identity; randomized: send $$(p, x \bmod p)$$ with a prime $$p<10^4$$, only 28 bits; an error needs $$p$$ to divide $$x-y$$, probability $$\le 21/1229\approx 1.7\%$$; Yao's minimax principle. Puzzle: $$p<10^6$$.
 
 ---
 

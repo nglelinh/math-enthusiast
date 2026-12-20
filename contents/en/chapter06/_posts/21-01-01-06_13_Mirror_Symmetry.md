@@ -113,7 +113,7 @@ Six-real-dimensional Calabi–Yau threefolds are impossible to picture directly.
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/t-duality-circle-spectrum_vi.mp4"></video>
 </div>
 
-About 3 min 15 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers a string on a circle of radius $$R$$ has energy $$E=n^2/R^2+w^2R^2$$ (momentum $$n$$, winding $$w$$); sweeping $$R$$ on a log scale shows the spectrum at $$R$$ equals the spectrum at $$1/R$$ with $$n\leftrightarrow w$$; $$R=1$$ is self-dual; SYZ: mirror symmetry is T-duality on torus fibres. Puzzle: the lowest nonzero level at $$R=2$$.
+About 3 min 15 s. It covers a string on a circle of radius $$R$$ has energy $$E=n^2/R^2+w^2R^2$$ (momentum $$n$$, winding $$w$$); sweeping $$R$$ on a log scale shows the spectrum at $$R$$ equals the spectrum at $$1/R$$ with $$n\leftrightarrow w$$; $$R=1$$ is self-dual; SYZ: mirror symmetry is T-duality on torus fibres. Puzzle: the lowest nonzero level at $$R=2$$.
 
 ## 5. Homological mirror symmetry (Kontsevich)
 

@@ -94,7 +94,7 @@ $$
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/high-dim-concentration_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 28 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: thể tích dồn ra lớp vỏ: phần vỏ dày $$5\%$$ chiếm $$1-0{,}95^n$$ (đủ $$99\%$$ khi $$n\ge 90$$); độ dài $$\|x\|/\sqrt n\to1$$; góc giữa hai vector ngẫu nhiên dồn về $$90^\circ$$ vì $$\operatorname{Var}\cos\theta\approx 1/n$$; khoảng cách giữa các điểm gần như bằng nhau; chiếu ngẫu nhiên giữ khoảng cách (Johnson–Lindenstrauss). Câu đố cuối: $$n=100$$, vỏ dày $$2\%$$.
+Video dài khoảng 3 phút 28 giây. Nội dung: thể tích dồn ra lớp vỏ: phần vỏ dày $$5\%$$ chiếm $$1-0{,}95^n$$ (đủ $$99\%$$ khi $$n\ge 90$$); độ dài $$\|x\|/\sqrt n\to1$$; góc giữa hai vector ngẫu nhiên dồn về $$90^\circ$$ vì $$\operatorname{Var}\cos\theta\approx 1/n$$; khoảng cách giữa các điểm gần như bằng nhau; chiếu ngẫu nhiên giữ khoảng cách (Johnson–Lindenstrauss). Câu đố cuối: $$n=100$$, vỏ dày $$2\%$$.
 
 ---
 

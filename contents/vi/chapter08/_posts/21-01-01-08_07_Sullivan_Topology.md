@@ -85,7 +85,7 @@ Trong động lực phức, việc lặp một ánh xạ hữu tỉ trên mặt 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/rational-betti-rp2_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 8 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: mặt phẳng xạ ảnh: đĩa có biên $$a+a$$ nên $$2a=0$$; tam giác hoá 6 đỉnh, 15 cạnh, 10 mặt, $$\chi=1$$; hạng ma trận biên cho Betti $$(1,0,0)$$ trên $$\mathbb{Q}$$ và $$(1,1,1)$$ trên $$\mathbb{F}_2$$, vì $$H_1=\mathbb{Z}/2$$; đồng luân hữu tỉ của Sullivan bỏ qua phần xoắn. Câu đố: mặt xuyến.
+Video dài khoảng 3 phút 8 giây. Nội dung: mặt phẳng xạ ảnh: đĩa có biên $$a+a$$ nên $$2a=0$$; tam giác hoá 6 đỉnh, 15 cạnh, 10 mặt, $$\chi=1$$; hạng ma trận biên cho Betti $$(1,0,0)$$ trên $$\mathbb{Q}$$ và $$(1,1,1)$$ trên $$\mathbb{F}_2$$, vì $$H_1=\mathbb{Z}/2$$; đồng luân hữu tỉ của Sullivan bỏ qua phần xoắn. Câu đố: mặt xuyến.
 
 ---
 

@@ -89,7 +89,7 @@ These inequalities became universal tools in modern probability.
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/lipschitz-concentration-gauss_vi.mp4"></video>
 </div>
 
-About 3 min 10 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers the length $$\|X\|$$ of a Gaussian vector has standard deviation below $$1$$ in every dimension; Gaussian concentration $$\mathbb{P}(\lvert f(X)-\mathrm{Med}\rvert>t)\le 2e^{-t^2/(2L^2)}$$ for $$L$$-Lipschitz $$f$$, with no $$n$$ on the right; the constant $$L$$ sets the spread. Puzzle: $$L=2$$, $$t=4$$.
+About 3 min 10 s. It covers the length $$\|X\|$$ of a Gaussian vector has standard deviation below $$1$$ in every dimension; Gaussian concentration $$\mathbb{P}(\lvert f(X)-\mathrm{Med}\rvert>t)\le 2e^{-t^2/(2L^2)}$$ for $$L$$-Lipschitz $$f$$, with no $$n$$ on the right; the constant $$L$$ sets the spread. Puzzle: $$L=2$$, $$t=4$$.
 
 ---
 

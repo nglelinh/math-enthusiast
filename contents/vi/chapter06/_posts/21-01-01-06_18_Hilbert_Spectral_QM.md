@@ -140,7 +140,7 @@ Tính tự liên hợp bảo đảm từng đại lượng quan sát riêng lẻ
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/particle-box-spectrum_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 12 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: sóng dừng $$\psi_n(x)=\sqrt2\sin(n\pi x)$$ với trị riêng $$(n\pi)^2$$ của toán tử tự liên hợp $$-d^2/dx^2$$; ma trận sai phân ba đường chéo cho trị riêng hội tụ về $$n^2\pi^2$$; chồng chập $$(\psi_1+\psi_2)/\sqrt2$$ dao động với chu kỳ $$2\pi/(E_2-E_1)$$; tấm thảm lượng tử và hồi sinh của gói sóng khi $$E_n=n^2$$. Câu đố: chu kỳ của $$(\psi_1+\psi_3)/\sqrt2$$.
+Video dài khoảng 3 phút 12 giây. Nội dung: sóng dừng $$\psi_n(x)=\sqrt2\sin(n\pi x)$$ với trị riêng $$(n\pi)^2$$ của toán tử tự liên hợp $$-d^2/dx^2$$; ma trận sai phân ba đường chéo cho trị riêng hội tụ về $$n^2\pi^2$$; chồng chập $$(\psi_1+\psi_2)/\sqrt2$$ dao động với chu kỳ $$2\pi/(E_2-E_1)$$; tấm thảm lượng tử và hồi sinh của gói sóng khi $$E_n=n^2$$. Câu đố: chu kỳ của $$(\psi_1+\psi_3)/\sqrt2$$.
 
 ---
 

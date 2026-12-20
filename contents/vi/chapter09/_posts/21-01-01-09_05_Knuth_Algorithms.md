@@ -116,7 +116,7 @@ BFS/DFS trên đồ thị $$G=(V,E)$$ với biểu diễn danh sách kề: thờ
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/quicksort-average-comparisons_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 59 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: đếm phép so sánh của quicksort trên một hoán vị cụ thể; chọn chốt ngẫu nhiên cho $$C_n=(n-1)+\frac{2}{n}\sum_{k<n}C_k$$; nhân $$n$$, trừ hai đẳng thức liên tiếp, chia $$n(n+1)$$ để được $$C_n=2(n+1)H_n-4n\approx 2n\ln n\approx 1{,}39\,n\log_2 n$$; kiểm tra tay $$C_4=29/6$$ và bằng mô phỏng. Câu đố: $$C_5=7{,}4$$.
+Video dài khoảng 3 phút 59 giây. Nội dung: đếm phép so sánh của quicksort trên một hoán vị cụ thể; chọn chốt ngẫu nhiên cho $$C_n=(n-1)+\frac{2}{n}\sum_{k<n}C_k$$; nhân $$n$$, trừ hai đẳng thức liên tiếp, chia $$n(n+1)$$ để được $$C_n=2(n+1)H_n-4n\approx 2n\ln n\approx 1{,}39\,n\log_2 n$$; kiểm tra tay $$C_4=29/6$$ và bằng mô phỏng. Câu đố: $$C_5=7{,}4$$.
 
 ---
 

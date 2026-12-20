@@ -105,7 +105,7 @@ Gần một điểm bất động $$g_*$$ tổng quát, tuyến tính hóa ánh 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/rg-block-spin-flow_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 10 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: gộp khối $$2\times2$$ theo số đông trên ảnh Ising 2D ở nhiệt độ thấp, tới hạn và cao; decimation một chiều $$K'=\tfrac12\ln\cosh 2K$$ làm mọi $$K$$ trôi về 0; phép gần đúng Migdal–Kadanoff $$K'=\tfrac12\ln\cosh 4K$$ có điểm bất động $$K^*\approx 0{,}305$$; số mũ $$\nu=\ln 2/\ln\lambda\approx 1{,}34$$ (chính xác: 1); tính phổ quát. Câu đố: $$K'$$ khi $$K=1$$.
+Video dài khoảng 3 phút 10 giây. Nội dung: gộp khối $$2\times2$$ theo số đông trên ảnh Ising 2D ở nhiệt độ thấp, tới hạn và cao; decimation một chiều $$K'=\tfrac12\ln\cosh 2K$$ làm mọi $$K$$ trôi về 0; phép gần đúng Migdal–Kadanoff $$K'=\tfrac12\ln\cosh 4K$$ có điểm bất động $$K^*\approx 0{,}305$$; số mũ $$\nu=\ln 2/\ln\lambda\approx 1{,}34$$ (chính xác: 1); tính phổ quát. Câu đố: $$K'$$ khi $$K=1$$.
 
 ---
 

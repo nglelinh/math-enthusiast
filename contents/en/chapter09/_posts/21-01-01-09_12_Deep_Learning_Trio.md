@@ -156,7 +156,7 @@ Classical ML often used hand-crafted features. Deep learning bets that **stacked
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/conv-filter-feature-map_vi.mp4"></video>
 </div>
 
-About 3 min 7 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers a $$10\times 10$$ image of an L; a $$3\times 3$$ filter slides over it and gives an $$8\times 8$$ feature map that lights up on vertical edges, a horizontal filter lights horizontal edges; ReLU and $$2\times 2$$ max pooling; 9 shared weights instead of 6400, and equivariance under shifts; the 2018 Turing Award for LeCun, Hinton and Bengio. Puzzle: a $$28\times 28$$ image and a $$5\times 5$$ filter.
+About 3 min 7 s. It covers a $$10\times 10$$ image of an L; a $$3\times 3$$ filter slides over it and gives an $$8\times 8$$ feature map that lights up on vertical edges, a horizontal filter lights horizontal edges; ReLU and $$2\times 2$$ max pooling; 9 shared weights instead of 6400, and equivariance under shifts; the 2018 Turing Award for LeCun, Hinton and Bengio. Puzzle: a $$28\times 28$$ image and a $$5\times 5$$ filter.
 
 ---
 

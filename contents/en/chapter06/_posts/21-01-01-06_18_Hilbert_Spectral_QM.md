@@ -138,7 +138,7 @@ Self-adjointness makes each observable separately honest. **Pairs** of observabl
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/particle-box-spectrum_vi.mp4"></video>
 </div>
 
-About 3 min 12 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers standing waves $$\psi_n(x)=\sqrt2\sin(n\pi x)$$ with eigenvalues $$(n\pi)^2$$ of the self-adjoint operator $$-d^2/dx^2$$; the tridiagonal difference matrix has eigenvalues converging to $$n^2\pi^2$$; the superposition $$(\psi_1+\psi_2)/\sqrt2$$ oscillates with period $$2\pi/(E_2-E_1)$$; the quantum carpet and the revival of a wave packet when $$E_n=n^2$$. Puzzle: the period of $$(\psi_1+\psi_3)/\sqrt2$$.
+About 3 min 12 s. It covers standing waves $$\psi_n(x)=\sqrt2\sin(n\pi x)$$ with eigenvalues $$(n\pi)^2$$ of the self-adjoint operator $$-d^2/dx^2$$; the tridiagonal difference matrix has eigenvalues converging to $$n^2\pi^2$$; the superposition $$(\psi_1+\psi_2)/\sqrt2$$ oscillates with period $$2\pi/(E_2-E_1)$$; the quantum carpet and the revival of a wave packet when $$E_n=n^2$$. Puzzle: the period of $$(\psi_1+\psi_3)/\sqrt2$$.
 
 ---
 

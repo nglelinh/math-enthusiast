@@ -144,7 +144,7 @@ In 1879, Alfred Kempe tried the exact same trick for **four** colors—and the m
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/five-color-kempe_vi.mp4"></video>
 </div>
 
-About 3 min 27 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers a map becomes a planar graph; lemma: $$\sum\deg=2E\le 2(3V-6)=6V-12$$, so the average degree is below $$6$$ and some vertex has degree $$\le 5$$; induction: remove $$v$$, color the rest, put it back; the hard case: five neighbors using all five colors; if the 1–3 Kempe chain misses the color-3 neighbor, swap colors along it; if it reaches it, the chain and $$v$$ form a cycle separating the color-2 neighbor from the color-4 neighbor, so swap 2–4 on the chain of the color-2 neighbor; why the idea fails for four colors (Kempe 1879, Heawood 1890). Closing puzzle: which planar graph has every vertex of degree exactly $$5$$?
+About 3 min 27 s. It covers a map becomes a planar graph; lemma: $$\sum\deg=2E\le 2(3V-6)=6V-12$$, so the average degree is below $$6$$ and some vertex has degree $$\le 5$$; induction: remove $$v$$, color the rest, put it back; the hard case: five neighbors using all five colors; if the 1–3 Kempe chain misses the color-3 neighbor, swap colors along it; if it reaches it, the chain and $$v$$ form a cycle separating the color-2 neighbor from the color-4 neighbor, so swap 2–4 on the chain of the color-2 neighbor; why the idea fails for four colors (Kempe 1879, Heawood 1890). Closing puzzle: which planar graph has every vertex of degree exactly $$5$$?
 
 ---
 

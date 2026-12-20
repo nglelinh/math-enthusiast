@@ -157,7 +157,7 @@ Cần nói rõ hai điều. Thứ nhất, hình xoắn ốc **không** chứng m
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#000;" src="{{ site.baseurl }}/public/videos/reels/prime-spirals-polar_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 47 giây, có nhạc nền; thuyết minh tiếng Việt sẽ được thêm sau. Video đi từ 12 số nguyên tố đầu tiên, qua 6 cánh (mod 6), 44 cánh và 20 cánh còn số nguyên tố (mod 44), tới 710 tia của mọi số nguyên và 280 tia của số nguyên tố (mod 710), rồi đếm số nguyên tố trong từng cánh.
+Video dài khoảng 3 phút 47 giây, có nhạc nền. Video đi từ 12 số nguyên tố đầu tiên, qua 6 cánh (mod 6), 44 cánh và 20 cánh còn số nguyên tố (mod 44), tới 710 tia của mọi số nguyên và 280 tia của số nguyên tố (mod 710), rồi đếm số nguyên tố trong từng cánh.
 
 <small>Nhạc nền: "Healing" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. <a href="http://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</a></small>
 

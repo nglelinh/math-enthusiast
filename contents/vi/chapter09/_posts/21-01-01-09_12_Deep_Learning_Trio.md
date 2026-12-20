@@ -146,7 +146,7 @@ LeCun nhấn mạnh việc học biểu diễn với rất ít nhãn: học đ�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/conv-filter-feature-map_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 7 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: ảnh $$10\times 10$$ chữ L; bộ lọc $$3\times 3$$ trượt khắp ảnh cho bản đồ đặc trưng $$8\times 8$$ sáng ở cạnh dọc, bộ lọc ngang làm sáng cạnh ngang; ReLU và gộp cực đại $$2\times 2$$; 9 trọng số dùng chung thay vì 6400, và đồng biến với phép dịch; giải Turing 2018 cho LeCun, Hinton, Bengio. Câu đố: ảnh $$28\times 28$$, bộ lọc $$5\times 5$$.
+Video dài khoảng 3 phút 7 giây. Nội dung: ảnh $$10\times 10$$ chữ L; bộ lọc $$3\times 3$$ trượt khắp ảnh cho bản đồ đặc trưng $$8\times 8$$ sáng ở cạnh dọc, bộ lọc ngang làm sáng cạnh ngang; ReLU và gộp cực đại $$2\times 2$$; 9 trọng số dùng chung thay vì 6400, và đồng biến với phép dịch; giải Turing 2018 cho LeCun, Hinton, Bengio. Câu đố: ảnh $$28\times 28$$, bộ lọc $$5\times 5$$.
 
 ---
 

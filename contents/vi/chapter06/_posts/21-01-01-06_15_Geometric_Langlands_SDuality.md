@@ -88,7 +88,7 @@ Với $$\mathcal N=4$$ SYM bốn chiều, đối ngẫu S đặc biệt rõ: h�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/modular-sl2z-s-duality_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 29 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: lưới sinh bởi $$1$$ và $$\tau$$; hai phép $$T:\tau\mapsto\tau+1$$ và $$S:\tau\mapsto-1/\tau$$ sinh ra $$SL(2,\mathbb Z)$$ với $$S^2=(ST)^3=-I$$; thuật toán đưa $$\tau$$ về miền cơ bản $$\lvert\mathrm{Re}\,\tau\rvert\le\tfrac12$$, $$\lvert\tau\rvert\ge 1$$; các bản sao lát kín nửa mặt phẳng; đối ngẫu S đổi $$g\leftrightarrow 4\pi/g$$ và điện ↔ từ; liên kết Kapustin–Witten. Câu đố: đưa $$\tau=0{,}3+0{,}2i$$ về miền cơ bản.
+Video dài khoảng 3 phút 29 giây. Nội dung: lưới sinh bởi $$1$$ và $$\tau$$; hai phép $$T:\tau\mapsto\tau+1$$ và $$S:\tau\mapsto-1/\tau$$ sinh ra $$SL(2,\mathbb Z)$$ với $$S^2=(ST)^3=-I$$; thuật toán đưa $$\tau$$ về miền cơ bản $$\lvert\mathrm{Re}\,\tau\rvert\le\tfrac12$$, $$\lvert\tau\rvert\ge 1$$; các bản sao lát kín nửa mặt phẳng; đối ngẫu S đổi $$g\leftrightarrow 4\pi/g$$ và điện ↔ từ; liên kết Kapustin–Witten. Câu đố: đưa $$\tau=0{,}3+0{,}2i$$ về miền cơ bản.
 
 ---
 

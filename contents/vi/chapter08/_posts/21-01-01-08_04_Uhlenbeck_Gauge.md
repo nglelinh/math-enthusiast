@@ -71,7 +71,7 @@ Thế nhưng để chiết xuất thông tin tôpô từ **không gian moduli** 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/gauge-plaquette-invariance_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 5 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: trường gauge $$U(1)$$ trên lưới $$4\times 4$$: mỗi cạnh mang một góc; góc plaquette là tổng góc quanh một ô; đổi chuẩn $$\theta'=\theta+\lambda_t-\lambda_s$$ làm đổi mọi cạnh nhưng giữ nguyên plaquette; Stokes rời rạc: tổng quanh vòng lớn bằng tổng plaquette bên trong; năng lượng Yang–Mills $$S=\sum(1-\cos F)$$ và định lý Uhlenbeck về chọn chuẩn. Câu đố: bốn cạnh $$50^\circ, 70^\circ, -20^\circ, 30^\circ$$.
+Video dài khoảng 3 phút 5 giây. Nội dung: trường gauge $$U(1)$$ trên lưới $$4\times 4$$: mỗi cạnh mang một góc; góc plaquette là tổng góc quanh một ô; đổi chuẩn $$\theta'=\theta+\lambda_t-\lambda_s$$ làm đổi mọi cạnh nhưng giữ nguyên plaquette; Stokes rời rạc: tổng quanh vòng lớn bằng tổng plaquette bên trong; năng lượng Yang–Mills $$S=\sum(1-\cos F)$$ và định lý Uhlenbeck về chọn chuẩn. Câu đố: bốn cạnh $$50^\circ, 70^\circ, -20^\circ, 30^\circ$$.
 
 ---
 

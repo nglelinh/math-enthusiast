@@ -107,7 +107,7 @@ Chỉ bằng 4 bước đại số $$2\times 2$$, ta thấy hằng số $$m$$ tr
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/hofstadter-butterfly_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 13 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: electron trên lưới với từ thông $$\theta$$ mỗi ô; bước phải $$U$$ và bước lên $$V$$ thoả $$UV=e^{2\pi i\theta}VU$$ (xuyến không giao hoán); phổ Harper có $$q$$ dải khi $$\theta=p/q$$; con bướm Hofstadter tính cho mọi $$q\le 42$$; nhãn khe $$m+n\theta$$ và độ dẫn Hall; công thức khoảng cách Connes. Câu đố: số dải khi $$\theta=1/5$$.
+Video dài khoảng 3 phút 13 giây. Nội dung: electron trên lưới với từ thông $$\theta$$ mỗi ô; bước phải $$U$$ và bước lên $$V$$ thoả $$UV=e^{2\pi i\theta}VU$$ (xuyến không giao hoán); phổ Harper có $$q$$ dải khi $$\theta=p/q$$; con bướm Hofstadter tính cho mọi $$q\le 42$$; nhãn khe $$m+n\theta$$ và độ dẫn Hall; công thức khoảng cách Connes. Câu đố: số dải khi $$\theta=1/5$$.
 
 ---
 

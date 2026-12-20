@@ -126,7 +126,7 @@ $$
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/equality-fingerprint-yao_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 9 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: giao thức tất định cho bài EQ cần $$n$$ bit vì ma trận EQ là ma trận đơn vị; ngẫu nhiên: gửi $$(p, x \bmod p)$$ với $$p<10^4$$ nguyên tố, chỉ 28 bit; sai chỉ khi $$p$$ chia hết $$x-y$$, xác suất $$\le 21/1229\approx 1{,}7\%$$; nguyên lý minimax của Yao. Câu đố: $$p<10^6$$.
+Video dài khoảng 3 phút 9 giây. Nội dung: giao thức tất định cho bài EQ cần $$n$$ bit vì ma trận EQ là ma trận đơn vị; ngẫu nhiên: gửi $$(p, x \bmod p)$$ với $$p<10^4$$ nguyên tố, chỉ 28 bit; sai chỉ khi $$p$$ chia hết $$x-y$$, xác suất $$\le 21/1229\approx 1{,}7\%$$; nguyên lý minimax của Yao. Câu đố: $$p<10^6$$.
 
 ---
 

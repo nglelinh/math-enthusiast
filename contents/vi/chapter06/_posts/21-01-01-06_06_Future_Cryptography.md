@@ -133,7 +133,7 @@ Mật mã hậu lượng tử dựa trên LWE (*Learning With Errors*, nền t�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/lwe-noise-toy_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 44 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: với $$q=17,\ s=(3,5)$$, hệ sạch giải ra $$s$$ ngay, còn hệ có nhiễu cho $$(5,2)$$ sai; mã hoá $$m=1$$ với tập $$\{1,2\}$$: $$u=(6,4),\ v=12$$; giải mã $$d=v-u^{\top}s=8=\sum e_i+8m$$; kẻ nghe lén phải tìm điểm lưới gần nhất. Câu đố cuối: $$m=0$$ với tập $$\{2,3\}$$.
+Video dài khoảng 3 phút 44 giây. Nội dung: với $$q=17,\ s=(3,5)$$, hệ sạch giải ra $$s$$ ngay, còn hệ có nhiễu cho $$(5,2)$$ sai; mã hoá $$m=1$$ với tập $$\{1,2\}$$: $$u=(6,4),\ v=12$$; giải mã $$d=v-u^{\top}s=8=\sum e_i+8m$$; kẻ nghe lén phải tìm điểm lưới gần nhất. Câu đố cuối: $$m=0$$ với tập $$\{2,3\}$$.
 
 ## 5. QKD và PQC
 

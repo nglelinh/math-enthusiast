@@ -103,7 +103,7 @@ Vượt lên từng định lý cụ thể, Lovász đã thiết lập chuẩn m
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/shannon-capacity-c5_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 23 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: một lần dùng kênh có tối đa $$\alpha(C_5)=2$$ từ mã an toàn, hai lần có $$\alpha(C_5\boxtimes C_5)=5$$ (tập $$\{(i,2i)\}$$), nên mỗi lần gửi được $$\sqrt5>2$$; cận trên $$\vartheta(C_5)=\tfrac{5\cos(\pi/5)}{1+\cos(\pi/5)}=\sqrt5$$ nên $$\Theta(C_5)=\sqrt5$$ (Lovász, 1979). Câu đố cuối: $$\vartheta(C_3)$$.
+Video dài khoảng 3 phút 23 giây. Nội dung: một lần dùng kênh có tối đa $$\alpha(C_5)=2$$ từ mã an toàn, hai lần có $$\alpha(C_5\boxtimes C_5)=5$$ (tập $$\{(i,2i)\}$$), nên mỗi lần gửi được $$\sqrt5>2$$; cận trên $$\vartheta(C_5)=\tfrac{5\cos(\pi/5)}{1+\cos(\pi/5)}=\sqrt5$$ nên $$\Theta(C_5)=\sqrt5$$ (Lovász, 1979). Câu đố cuối: $$\vartheta(C_3)$$.
 
 ---
 

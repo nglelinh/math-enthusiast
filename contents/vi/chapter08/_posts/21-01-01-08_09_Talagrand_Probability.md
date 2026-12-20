@@ -93,7 +93,7 @@ Bất đẳng thức Gauss ở trên chỉ áp dụng cho biến liên tục chu
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/lipschitz-concentration-gauss_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 10 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: độ dài $$\|X\|$$ của vector Gauss có độ lệch chuẩn dưới $$1$$ ở mọi số chiều; định lý tập trung Gauss $$\mathbb{P}(\lvert f(X)-\mathrm{Med}\rvert>t)\le 2e^{-t^2/(2L^2)}$$ cho hàm $$L$$-Lipschitz, vế phải không chứa $$n$$; hằng số $$L$$ quyết định độ nhòe. Câu đố: $$L=2$$, $$t=4$$.
+Video dài khoảng 3 phút 10 giây. Nội dung: độ dài $$\|X\|$$ của vector Gauss có độ lệch chuẩn dưới $$1$$ ở mọi số chiều; định lý tập trung Gauss $$\mathbb{P}(\lvert f(X)-\mathrm{Med}\rvert>t)\le 2e^{-t^2/(2L^2)}$$ cho hàm $$L$$-Lipschitz, vế phải không chứa $$n$$; hằng số $$L$$ quyết định độ nhòe. Câu đố: $$L=2$$, $$t=4$$.
 
 ---
 

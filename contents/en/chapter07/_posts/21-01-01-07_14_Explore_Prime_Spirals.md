@@ -89,7 +89,7 @@ Dirichlet's theorem says the classes even out in the long run, but not how fast.
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#000;" src="{{ site.baseurl }}/public/videos/reels/prime-spirals-polar_vi.mp4"></video>
 </div>
 
-About 3 min 47 s, with background music; the narration is in Vietnamese and will be added later (thuyết minh sẽ được thêm sau). It goes from the first 12 primes to 6 arms, 44 arms (20 with primes), 710 rays of all integers and 280 rays of primes, then counts primes per arm.
+About 3 min 47 s, with background music. It goes from the first 12 primes to 6 arms, 44 arms (20 with primes), 710 rays of all integers and 280 rays of primes, then counts primes per arm.
 
 <small>Music: "Healing" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. <a href="http://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</a></small>
 

@@ -88,7 +88,7 @@ $$
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/high-dim-concentration_vi.mp4"></video>
 </div>
 
-About 3 min 28 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers volume moves to the shell: a $$5\%$$ shell holds $$1-0.95^n$$ of the volume ($$99\%$$ once $$n\ge 90$$); $$\|x\|/\sqrt n\to1$$; the angle between two random vectors concentrates at $$90^\circ$$ because $$\operatorname{Var}\cos\theta\approx 1/n$$; distances between points become nearly equal; a random projection keeps distances (Johnson–Lindenstrauss). Closing puzzle: $$n=100$$, a $$2\%$$ shell.
+About 3 min 28 s. It covers volume moves to the shell: a $$5\%$$ shell holds $$1-0.95^n$$ of the volume ($$99\%$$ once $$n\ge 90$$); $$\|x\|/\sqrt n\to1$$; the angle between two random vectors concentrates at $$90^\circ$$ because $$\operatorname{Var}\cos\theta\approx 1/n$$; distances between points become nearly equal; a random projection keeps distances (Johnson–Lindenstrauss). Closing puzzle: $$n=100$$, a $$2\%$$ shell.
 
 ---
 

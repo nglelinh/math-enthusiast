@@ -103,7 +103,7 @@ Chính bước nhảy $$-2 \to 0$$ ấy giải thích vì sao độ trơn cao nh
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/obstacle-free-boundary_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 5 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: dây căng trên vật chướng ngại $$\varphi(x)=1-8(x-\tfrac12)^2$$: lặp Gauss–Seidel có chiếu hội tụ về nghiệm gồm hai đoạn thẳng và một đoạn trùng vật; biên tự do tại $$x=\tfrac{1}{2\sqrt2}$$; $$u'$$ liên tục, $$u''$$ nhảy, nên $$u\in C^{1,1}$$; nâng vật lên thì biên dịch chuyển theo $$x=\sqrt{(2-h)/8}$$; định lý Caffarelli về biên tự do. Câu đố: $$h=1{,}5$$.
+Video dài khoảng 3 phút 5 giây. Nội dung: dây căng trên vật chướng ngại $$\varphi(x)=1-8(x-\tfrac12)^2$$: lặp Gauss–Seidel có chiếu hội tụ về nghiệm gồm hai đoạn thẳng và một đoạn trùng vật; biên tự do tại $$x=\tfrac{1}{2\sqrt2}$$; $$u'$$ liên tục, $$u''$$ nhảy, nên $$u\in C^{1,1}$$; nâng vật lên thì biên dịch chuyển theo $$x=\sqrt{(2-h)/8}$$; định lý Caffarelli về biên tự do. Câu đố: $$h=1{,}5$$.
 
 ---
 

@@ -103,7 +103,7 @@ Notice how the parameter $$m$$ inside $$D$$ acts as the *inverse distance* betwe
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/hofstadter-butterfly_vi.mp4"></video>
 </div>
 
-About 3 min 13 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers an electron on a lattice with flux $$\theta$$ per cell; the right step $$U$$ and the up step $$V$$ satisfy $$UV=e^{2\pi i\theta}VU$$ (the noncommutative torus); the Harper spectrum has $$q$$ bands when $$\theta=p/q$$; the Hofstadter butterfly computed for all $$q\le 42$$; gap labels $$m+n\theta$$ and the Hall conductance; Connes's distance formula. Puzzle: the number of bands when $$\theta=1/5$$.
+About 3 min 13 s. It covers an electron on a lattice with flux $$\theta$$ per cell; the right step $$U$$ and the up step $$V$$ satisfy $$UV=e^{2\pi i\theta}VU$$ (the noncommutative torus); the Harper spectrum has $$q$$ bands when $$\theta=p/q$$; the Hofstadter butterfly computed for all $$q\le 42$$; gap labels $$m+n\theta$$ and the Hall conductance; Connes's distance formula. Puzzle: the number of bands when $$\theta=1/5$$.
 
 ---
 

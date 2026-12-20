@@ -95,7 +95,7 @@ Therefore the list cannot be complete: there are infinitely many primes.
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/euclid-product-plus-one_vi.mp4"></video>
 </div>
 
-About 5 min 17 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers primes lighting up along the number line and the sieve of Eratosthenes up to 100 (25 primes); the steps $$2\cdot 3\cdot 5 \to 30 \to 30+1=31$$ and $$31 = 2\cdot 15+1 = 3\cdot 10+1 = 5\cdot 6+1$$ (dots grouped, always one left over); the general form $$N=p_1p_2\cdots p_n+1 = p_2\cdot K+1$$; why the least divisor greater than 1 is always prime (example $$91 = 7\cdot 13$$); product plus one is not always prime: $$30031 = 59\cdot 509$$; the Euclid–Mullin sequence $$2, 3, 7, 43, 13, 53, 5,\ldots$$; the $$4k+3$$ variant on a remainder clock ($$4\cdot(3\cdot 7\cdot 11)-1 = 923 = 13\cdot 71$$); and the staircase $$\pi(x)$$ up to 1000 against $$x/\ln x$$. Closing puzzle: is $$2\cdot 3\cdot 5\cdot 7\cdot 11\cdot 13\cdot 17+1 = 510511$$ prime?
+About 5 min 17 s. It covers primes lighting up along the number line and the sieve of Eratosthenes up to 100 (25 primes); the steps $$2\cdot 3\cdot 5 \to 30 \to 30+1=31$$ and $$31 = 2\cdot 15+1 = 3\cdot 10+1 = 5\cdot 6+1$$ (dots grouped, always one left over); the general form $$N=p_1p_2\cdots p_n+1 = p_2\cdot K+1$$; why the least divisor greater than 1 is always prime (example $$91 = 7\cdot 13$$); product plus one is not always prime: $$30031 = 59\cdot 509$$; the Euclid–Mullin sequence $$2, 3, 7, 43, 13, 53, 5,\ldots$$; the $$4k+3$$ variant on a remainder clock ($$4\cdot(3\cdot 7\cdot 11)-1 = 923 = 13\cdot 71$$); and the staircase $$\pi(x)$$ up to 1000 against $$x/\ln x$$. Closing puzzle: is $$2\cdot 3\cdot 5\cdot 7\cdot 11\cdot 13\cdot 17+1 = 510511$$ prime?
 
 ### Explanation: Hand-Checking Euclid’s Machine and Primes of Form $$4k+3$$
 
@@ -152,7 +152,7 @@ One common variant uses $$N = p_1\cdots p_k - 1$$ when that is larger than 1; th
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/prime-gaps-factorial_vi.mp4"></video>
 </div>
 
-About 3 min 8 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers pulling out $$k$$ as a common factor: $$n!+k=k\left(\tfrac{n!}{k}+1\right)$$ for $$2\le k\le n$$, so $$n!+2,\dots,n!+n$$ are $$n-1$$ consecutive composites (for example $$7!+k$$ from $$5042$$ to $$5047$$); the real gaps between primes (records $$6$$ after $$23$$, $$8$$ after $$89$$, $$14$$ after $$113$$); using the product of primes $$7\#=210$$ instead of $$7!$$; Bertrand's postulate $$n<p<2n$$. Closing puzzle: four consecutive composites starting at $$5!+2$$.
+About 3 min 8 s. It covers pulling out $$k$$ as a common factor: $$n!+k=k\left(\tfrac{n!}{k}+1\right)$$ for $$2\le k\le n$$, so $$n!+2,\dots,n!+n$$ are $$n-1$$ consecutive composites (for example $$7!+k$$ from $$5042$$ to $$5047$$); the real gaps between primes (records $$6$$ after $$23$$, $$8$$ after $$89$$, $$14$$ after $$113$$); using the product of primes $$7\#=210$$ instead of $$7!$$; Bertrand's postulate $$n<p<2n$$. Closing puzzle: four consecutive composites starting at $$5!+2$$.
 
 ---
 

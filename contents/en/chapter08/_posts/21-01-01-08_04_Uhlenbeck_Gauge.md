@@ -71,7 +71,7 @@ To extract topology from **moduli spaces** of such connections (Donaldson theory
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/gauge-plaquette-invariance_vi.mp4"></video>
 </div>
 
-About 3 min 5 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers a $$U(1)$$ gauge field on a $$4\times 4$$ lattice: each edge carries an angle; the plaquette angle is the sum around a cell; the gauge change $$\theta'=\theta+\lambda_t-\lambda_s$$ alters every edge but no plaquette; discrete Stokes: the big loop equals the sum of the plaquettes inside; Yang–Mills energy $$S=\sum(1-\cos F)$$ and Uhlenbeck's gauge fixing. Puzzle: edges $$50^\circ, 70^\circ, -20^\circ, 30^\circ$$.
+About 3 min 5 s. It covers a $$U(1)$$ gauge field on a $$4\times 4$$ lattice: each edge carries an angle; the plaquette angle is the sum around a cell; the gauge change $$\theta'=\theta+\lambda_t-\lambda_s$$ alters every edge but no plaquette; discrete Stokes: the big loop equals the sum of the plaquettes inside; Yang–Mills energy $$S=\sum(1-\cos F)$$ and Uhlenbeck's gauge fixing. Puzzle: edges $$50^\circ, 70^\circ, -20^\circ, 30^\circ$$.
 
 ---
 

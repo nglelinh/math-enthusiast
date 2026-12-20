@@ -104,7 +104,7 @@ By brute force, trying to push $$\lvert Q\rvert < 10^{-50}$$ makes $$x, y, z$$ e
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/birkhoff-rotation-equidistribution_vi.mp4"></video>
 </div>
 
-About 3 min 12 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers for the rotation $$x\mapsto x+\alpha$$ with $$\alpha$$ irrational, the fraction of time spent in an arc $$A$$ tends to $$\lvert A\rvert$$ (Birkhoff, Weyl) with error at most $$1/N$$ in the count; for $$\alpha=2/5$$ the answer depends on the starting point; the same idea leads to Furstenberg's ergodic proof of Szemerédi's theorem. Puzzle: $$\alpha=1/4$$, $$x_0=0.1$$, $$A=[0,0.3)$$.
+About 3 min 12 s. It covers for the rotation $$x\mapsto x+\alpha$$ with $$\alpha$$ irrational, the fraction of time spent in an arc $$A$$ tends to $$\lvert A\rvert$$ (Birkhoff, Weyl) with error at most $$1/N$$ in the count; for $$\alpha=2/5$$ the answer depends on the starting point; the same idea leads to Furstenberg's ergodic proof of Szemerédi's theorem. Puzzle: $$\alpha=1/4$$, $$x_0=0.1$$, $$A=[0,0.3)$$.
 
 ---
 

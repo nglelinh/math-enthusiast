@@ -91,7 +91,7 @@ Trong tích phân đường, điều tương tự xảy ra khi thay biến $$x$$
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/path-sum-heat-kernel_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 8 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: đường đi ngẫu nhiên $$\pm1$$ và hệ số nhị thức $$\binom{n}{(n+k)/2}$$; giới hạn là nhân nhiệt $$e^{-x^2/4t}/\sqrt{4\pi t}$$; chuyển động Brown liên tục nhưng không khả vi; cộng các pha $$e^{iS/\hbar}$$ và nguyên lý pha dừng; thể tích cầu đơn vị theo số chiều tiến về 0; công thức Feynman–Kac kiểm tra bằng 1500 đường đi. Câu đố: số đường 10 bước từ 0 về 0.
+Video dài khoảng 3 phút 8 giây. Nội dung: đường đi ngẫu nhiên $$\pm1$$ và hệ số nhị thức $$\binom{n}{(n+k)/2}$$; giới hạn là nhân nhiệt $$e^{-x^2/4t}/\sqrt{4\pi t}$$; chuyển động Brown liên tục nhưng không khả vi; cộng các pha $$e^{iS/\hbar}$$ và nguyên lý pha dừng; thể tích cầu đơn vị theo số chiều tiến về 0; công thức Feynman–Kac kiểm tra bằng 1500 đường đi. Câu đố: số đường 10 bước từ 0 về 0.
 
 ---
 

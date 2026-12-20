@@ -127,7 +127,7 @@ Lattice-based post-quantum cryptography (LWE—*Learning With Errors*, the core 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/lwe-noise-toy_vi.mp4"></video>
 </div>
 
-About 3 min 44 s, silent for now (on-screen text is in Vietnamese; Vietnamese narration will be added later). It covers with $$q=17,\ s=(3,5)$$ a clean system reveals $$s$$ at once while the noisy one gives the wrong $$(5,2)$$; encrypting $$m=1$$ with the subset $$\{1,2\}$$ gives $$u=(6,4),\ v=12$$; decrypting gives $$d=v-u^{\top}s=8=\sum e_i+8m$$; an eavesdropper must find the closest lattice point. Closing puzzle: $$m=0$$ with the subset $$\{2,3\}$$.
+About 3 min 44 s. It covers with $$q=17,\ s=(3,5)$$ a clean system reveals $$s$$ at once while the noisy one gives the wrong $$(5,2)$$; encrypting $$m=1$$ with the subset $$\{1,2\}$$ gives $$u=(6,4),\ v=12$$; decrypting gives $$d=v-u^{\top}s=8=\sum e_i+8m$$; an eavesdropper must find the closest lattice point. Closing puzzle: $$m=0$$ with the subset $$\{2,3\}$$.
 
 ## 5. Quantum key distribution vs PQC
 

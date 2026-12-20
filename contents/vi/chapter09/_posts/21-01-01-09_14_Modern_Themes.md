@@ -104,7 +104,7 @@ Tỉ số giữa hai xác suất là $$\dfrac{0{,}75}{0{,}25} = 3 = e^{\ln 3}$$,
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/randomized-response-privacy_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 10 giây, bản đầu chưa có lời (thuyết minh tiếng Việt sẽ được thêm sau). Nội dung: cơ chế hai đồng xu: $$P(\text{Có}\mid\text{thật})=3/4$$, $$P(\text{Có}\mid\text{không})=1/4$$, tỉ số bằng 3 nên $$\varepsilon=\ln 3$$; mô phỏng 400 sinh viên và ước lượng $$\hat p=2\hat y-\tfrac12$$; sai số giảm theo $$1/\sqrt n$$; định nghĩa của Dwork, McSherry, Nissim, Smith (2006). Câu đố: đồng xu thứ nhất nói thật với xác suất $$3/4$$.
+Video dài khoảng 3 phút 10 giây. Nội dung: cơ chế hai đồng xu: $$P(\text{Có}\mid\text{thật})=3/4$$, $$P(\text{Có}\mid\text{không})=1/4$$, tỉ số bằng 3 nên $$\varepsilon=\ln 3$$; mô phỏng 400 sinh viên và ước lượng $$\hat p=2\hat y-\tfrac12$$; sai số giảm theo $$1/\sqrt n$$; định nghĩa của Dwork, McSherry, Nissim, Smith (2006). Câu đố: đồng xu thứ nhất nói thật với xác suất $$3/4$$.
 
 ---
 
