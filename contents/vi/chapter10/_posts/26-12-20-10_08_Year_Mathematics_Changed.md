@@ -7,7 +7,7 @@ lang: vi
 categories: [chapter10]
 ---
 
-Ngày 19/12/2026, Quanta Magazine đăng video *The Year Mathematics Changed Forever*, dài 28 phút, điểm lại chuỗi kết quả mà các hệ thống trí tuệ nhân tạo (AI) tạo ra trong năm 2026. Video bắt đầu từ một bài toán của Paul Erdős về tập nguyên thủy, đi qua việc bác bỏ giả thuyết khoảng cách đơn vị, cuộc chạy đua quanh phương trình Navier–Stokes, đợt công bố hàng trăm bản thảo ngày 6/10, và kết thúc ở chứng minh giả thuyết Riemann công bố ngày 20/11/2026. Bài viết này trình bày phần toán học của từng kết quả, đối chiếu với các nguồn gốc, và ghi lại phản ứng của cộng đồng toán học.
+Ngày 19/12/2026, Quanta Magazine đăng video *The Year Mathematics Changed Forever*, dài 28 phút, điểm lại chuỗi kết quả mà các hệ thống trí tuệ nhân tạo (AI) tạo ra trong năm 2026. Video bắt đầu từ một bài toán của Paul Erdős về tập nguyên thủy, đi qua việc bác bỏ giả thuyết khoảng cách đơn vị, cuộc chạy đua quanh phương trình Navier–Stokes, đợt công bố hàng trăm bản thảo ngày 6/10, và kết thúc ở chứng minh [giả thuyết Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/) công bố ngày 20/11/2026. Bài viết này trình bày phần toán học của từng kết quả, đối chiếu với các nguồn gốc, và ghi lại phản ứng của cộng đồng toán học.
 
 ![Các mốc chính của toán học và AI năm 2026]({{ site.baseurl }}/img/chapter_img/ai_math_2026_timeline_vi.svg)
 
@@ -21,7 +21,7 @@ Ngày 19/12/2026, Quanta Magazine đăng video *The Year Mathematics Changed For
 **Định nghĩa (Tập nguyên thủy).** Một tập $$A$$ các số nguyên dương được gọi là **tập nguyên thủy** nếu không có hai phần tử phân biệt nào của $$A$$ chia hết cho nhau.
 </div>
 
-Mọi tập gồm toàn số nguyên tố đều là tập nguyên thủy, nên khái niệm này mở rộng tính chất "không chia hết cho nhau" từ một số sang một tập hợp. Với một tập nguyên thủy $$A$$, người ta xét tổng
+Mọi tập gồm toàn [số nguyên tố]({{ site.baseurl }}/contents/vi/chapter05/05_02_Euclid_Infinite_Primes/) đều là tập nguyên thủy, nên khái niệm này mở rộng tính chất "không chia hết cho nhau" từ một số sang một tập hợp. Với một tập nguyên thủy $$A$$, người ta xét tổng
 
 $$
 \sum_{a \in A} \frac{1}{a \log a}.
@@ -45,7 +45,7 @@ Theo Terence Tao, những người làm bài toán trước đó đều bắt đ
 
 ## 2. Tháng 5/2026: giả thuyết khoảng cách đơn vị bị bác bỏ
 
-Ngày 20/5/2026, OpenAI công bố một mô hình nội bộ đã bác bỏ giả thuyết khoảng cách đơn vị trên mặt phẳng, bài toán Erdős đặt ra năm 1946.
+Ngày 20/5/2026, OpenAI công bố một mô hình nội bộ đã bác bỏ giả thuyết khoảng cách đơn vị trên mặt phẳng, bài toán Erdős đặt ra năm 1946. Bài toán này thuộc [hình học tổ hợp]({{ site.baseurl }}/contents/vi/chapter02/02_11_Modern_Combinatorics_Geometry/), ngành nghiên cứu các cấu hình rời rạc bằng công cụ hình học và tổ hợp.
 
 <div class="textbook-definition" markdown="1">
 **Bài toán khoảng cách đơn vị.** Gọi $$u(n)$$ là số lớn nhất các cặp điểm cách nhau đúng một đơn vị trong một tập $$n$$ điểm trên mặt phẳng. Bài toán hỏi $$u(n)$$ tăng nhanh đến đâu theo $$n$$.
@@ -83,7 +83,7 @@ Noga Alon nhận xét rằng việc đáp số đúng không phải $$n^{1+o(1)}
 
 ## 3. Tháng 9/2026: phương trình Euler và Navier–Stokes
 
-Phương trình Navier–Stokes mô tả chuyển động của chất lỏng không nén được. Với vận tốc $$u(x,t)$$ và áp suất $$p(x,t)$$,
+[Phương trình Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/) mô tả chuyển động của chất lỏng không nén được. Với vận tốc $$u(x,t)$$ và áp suất $$p(x,t)$$,
 
 $$
 \partial_t u + (u \cdot \nabla) u = -\nabla p + \nu \Delta u + f, \qquad \nabla \cdot u = 0,
@@ -111,13 +111,13 @@ Quanta đưa tin ngày 20/11/2026 rằng Alpöge và Buckmaster còn công bố 
 
 ## 4. Ngày 6/10/2026: 722 bản thảo và giả thuyết quasi-Riemann
 
-Ngày 6/10/2026, OpenAI đăng 722 bản thảo, xếp vào 372 chủ đề, trên GitHub, với các kết quả được cho là giải quyết nhiều bài toán mở trong đại số, lý thuyết số, khoa học máy tính lý thuyết, logic, xác suất và tô pô. Trong vòng một ngày, 3 bài bị rút lại và 14 bài được sửa. Khoảng một nửa số bản thảo đi kèm chứng minh được Lean kiểm tra; việc đối chiếu phát biểu trong mã Lean với phát biểu trong bài vẫn phải làm thủ công.
+Ngày 6/10/2026, OpenAI đăng 722 bản thảo, xếp vào 372 chủ đề, trên GitHub, với các kết quả được cho là giải quyết nhiều bài toán mở trong đại số, lý thuyết số, khoa học máy tính lý thuyết, logic, xác suất và tô pô. Trong vòng một ngày, 3 bài bị rút lại và 14 bài được sửa. Khoảng một nửa số bản thảo đi kèm chứng minh được [Lean]({{ site.baseurl }}/contents/vi/chapter10/10_00_Tong_quan/) kiểm tra; việc đối chiếu phát biểu trong mã Lean với phát biểu trong bài vẫn phải làm thủ công.
 
-Video nhắc tới một nghiên cứu sinh tiến sĩ ở Caltech đã xây dựng luận án quanh giả thuyết $$p_c < p_u$$ trong lý thuyết thấm, và thấy một bản thảo trong đợt công bố này tuyên bố chứng minh chính giả thuyết đó.
+Video nhắc tới một nghiên cứu sinh tiến sĩ ở Caltech đã xây dựng luận án quanh giả thuyết $$p_c < p_u$$ trong [lý thuyết thấm (percolation)]({{ site.baseurl }}/contents/vi/chapter02/02_28_Smirnov_Percolation/), và thấy một bản thảo trong đợt công bố này tuyên bố chứng minh chính giả thuyết đó.
 
 ### Giả thuyết quasi-Riemann
 
-Hàm zeta Riemann $$\zeta(s)$$ có các không điểm không tầm thường nằm trong dải tới hạn $$0 < \operatorname{Re}(s) < 1$$. Giả thuyết Riemann nói rằng tất cả chúng nằm trên đường $$\operatorname{Re}(s) = 1/2$$.
+[Hàm zeta Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_11_Riemann_Euler_Zeta_Lean/) $$\zeta(s)$$ có các không điểm không tầm thường nằm trong dải tới hạn $$0 < \operatorname{Re}(s) < 1$$. Giả thuyết Riemann nói rằng tất cả chúng nằm trên đường $$\operatorname{Re}(s) = 1/2$$.
 
 <div class="textbook-statement" markdown="1">
 **Giả thuyết quasi-Riemann (kết quả được công bố ngày 6/10/2026).** Hàm $$\zeta(s)$$ và mọi hàm $$L$$ Dirichlet không có không điểm trong nửa mặt phẳng $$\operatorname{Re}(s) > 7/8$$. Vì các không điểm không tầm thường đối xứng qua đường $$\operatorname{Re}(s) = 1/2$$, chúng đều nằm trong dải $$1/8 \le \operatorname{Re}(s) \le 7/8$$.
@@ -139,13 +139,13 @@ Sáng 20/11/2026, Levent Alpöge đăng trên trang cá nhân một bài bốn t
 **Giả thuyết Riemann (Riemann, 1859).** Mọi không điểm không tầm thường của $$\zeta(s)$$ đều có phần thực bằng $$1/2$$.
 </div>
 
-**Kiểm chứng.** Ngày 21/11/2026, Lean FRO và Mathlib Initiative tuyên bố có đầy đủ cơ sở tin rằng chứng minh đúng: phát biểu được chứng minh trùng với định nghĩa `RiemannHypothesis` có sẵn trong Mathlib, thư viện biên dịch được, và bản xuất của chứng minh được nhiều bộ kiểm tra độc lập chấp nhận, chỉ dùng ba tiên đề chuẩn của Lean. Andrew Sutherland (MIT) là người đầu tiên biên dịch lại thư viện. Ngày 25/11, Luke Sernau cùng đồng nghiệp công bố một bản ngắn hơn nhiều, khoảng 76.000 dòng ở bản gọn, chứng minh cùng các định lý. Viện Clay viết ngày 4/12/2026 rằng thông báo là "một thời điểm có ý nghĩa lịch sử rất lớn", và rằng con đường tới sự hiểu biết chặt chẽ của con người sẽ gian nan; giải thưởng chưa được trao.
+**Kiểm chứng.** Ngày 21/11/2026, Lean FRO và Mathlib Initiative tuyên bố có đầy đủ cơ sở tin rằng chứng minh đúng: phát biểu được chứng minh trùng với định nghĩa `RiemannHypothesis` có sẵn trong [Mathlib]({{ site.baseurl }}/contents/vi/chapter10/10_05_Mathlib_Ecosystem/), thư viện biên dịch được, và bản xuất của chứng minh được nhiều bộ kiểm tra độc lập chấp nhận, chỉ dùng ba tiên đề chuẩn của Lean (xem [nhân kiểm chứng của Lean 4]({{ site.baseurl }}/contents/vi/chapter10/10_02_Dependent_Types/)). Andrew Sutherland (MIT) là người đầu tiên biên dịch lại thư viện. Ngày 25/11, Luke Sernau cùng đồng nghiệp công bố một bản ngắn hơn nhiều, khoảng 76.000 dòng ở bản gọn, chứng minh cùng các định lý. Viện Clay viết ngày 4/12/2026 rằng thông báo là "một thời điểm có ý nghĩa lịch sử rất lớn", và rằng con đường tới sự hiểu biết chặt chẽ của con người sẽ gian nan; giải thưởng chưa được trao.
 
 Cùng ngày 20/11, Ravi Vakil, chủ tịch Hội Toán học Hoa Kỳ, đăng một bản thảo 940 trang của Alessandro Masullo (Stanford) đề xuất một chứng minh GRH do con người viết, không dùng AI. Bản thảo này vẫn đang được xem xét.
 
 ### Ý tưởng của chứng minh
 
-Theo lời kể trong video, điều gây bất ngờ đầu tiên là hướng đi: thay vì bắt đầu từ các không điểm của $$\zeta(s)$$, chứng minh bắt đầu từ việc đếm số nguyên tố.
+Theo lời kể trong video, điều gây bất ngờ đầu tiên là hướng đi: thay vì bắt đầu từ các không điểm của $$\zeta(s)$$, chứng minh bắt đầu từ việc đếm số nguyên tố (xem thêm [Số nguyên tố có dự đoán được không?]({{ site.baseurl }}/contents/vi/chapter07/07_04_Explore_Prime_Predictability/)).
 
 - **Gauss và Chebyshev.** Trong thập niên 1790, Gauss nhận thấy số số nguyên tố không vượt quá $$x$$ xấp xỉ $$x/\log x$$. Khoảng nửa thế kỷ sau, Chebyshev dùng phân tích ra thừa số nguyên tố để chứng minh $$\pi(x)$$ nằm trong một khoảng quanh ước lượng đó, với sai số tương đối cỡ 10%.
 - **Sai số và không điểm.** Định lý số nguyên tố cho số hạng chính; giả thuyết Riemann tương đương với việc sai số nhỏ tới mức $$\pi(x) = \operatorname{li}(x) + O\!\left(\sqrt{x}\,\log x\right)$$.
@@ -160,7 +160,7 @@ Theo video, ý tưởng của Chebyshev kết hợp với hàm theta và phép n
 
 Video ghi lại cả sự phấn khích lẫn sự mất mát. Nhiều nhà toán học nói họ không ngờ được thấy những bài toán này được giải trong đời mình. Cùng lúc, các bản thảo do AI viết thường khó đọc; một số nhà toán học mô tả chúng giống dữ liệu thực nghiệm hơn là lời chứng minh viết cho người đọc. Maksym Radziwill nhận xét rằng mục đích của toán học là trả lời câu hỏi "vì sao", còn một chứng minh chỉ gồm mã Lean không trả lời câu hỏi đó.
 
-Jacob Tsimerman, một trong bốn người đoạt Huy chương Fields năm 2026, cho biết sau đó ông chuyển hướng sang an toàn AI. Một số nghiên cứu sinh và nhà nghiên cứu trẻ cân nhắc rời ngành. Video kết thúc bằng nhận định rằng toán học đã thay đổi hoàn toàn nhưng vẫn có một tương lai sôi động, và rằng con người cùng máy móc có thể làm được nhiều hơn mỗi bên làm riêng.
+[Jacob Tsimerman]({{ site.baseurl }}/contents/vi/chapter02/02_14_Tsimerman_Arithmetic/), một trong bốn người đoạt Huy chương Fields năm 2026, cho biết sau đó ông chuyển hướng sang an toàn AI. Một số nghiên cứu sinh và nhà nghiên cứu trẻ cân nhắc rời ngành. Video kết thúc bằng nhận định rằng toán học đã thay đổi hoàn toàn nhưng vẫn có một tương lai sôi động, và rằng con người cùng máy móc có thể làm được nhiều hơn mỗi bên làm riêng.
 
 ---
 
@@ -180,9 +180,20 @@ Jacob Tsimerman, một trong bốn người đoạt Huy chương Fields năm 202
 - C. Moskowitz, *The AI Riemann hypothesis proof is true, independent mathematicians confirm*, Scientific American (20/11/2026): [scientificamerican.com](https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/).
 - Clay Mathematics Institute, *Millennium Prize Problems Update* (4/12/2026): [claymath.org](https://www.claymath.org/news/millennium-prize-problems-update/).
 
-### Trong tuyển tập
+### Bài viết liên quan
 
+- [Tổng quan: Những bài toán lớn của toán học]({{ site.baseurl }}/contents/vi/chapter01/01_00_Tong_quan/)
 - [Giả thuyết Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/)
-- [Giả thuyết Riemann: từ tích Euler đến chứng minh bằng Lean]({{ site.baseurl }}/contents/vi/chapter01/01_11_Riemann_Euler_Zeta_Lean/)
+- [Giả thuyết Riemann: từ tích Euler đến chứng minh bằng Lean (11/2026)]({{ site.baseurl }}/contents/vi/chapter01/01_11_Riemann_Euler_Zeta_Lean/)
 - [Bài toán Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/)
+- [Euclid và Cantor: hai ý tưởng chứng minh]({{ site.baseurl }}/contents/vi/chapter05/05_02_Euclid_Infinite_Primes/)
+- [Số nguyên tố có dự đoán được không?]({{ site.baseurl }}/contents/vi/chapter07/07_04_Explore_Prime_Predictability/)
+- [June Huh và tổ hợp–hình học hiện đại (Huy chương Fields 2022)]({{ site.baseurl }}/contents/vi/chapter02/02_11_Modern_Combinatorics_Geometry/)
+- [Percolation và mô hình Ising phẳng của Smirnov (Huy chương Fields 2010)]({{ site.baseurl }}/contents/vi/chapter02/02_28_Smirnov_Percolation/)
+- [Jacob Tsimerman: O-minimality và hình học số học (Huy chương Fields 2026)]({{ site.baseurl }}/contents/vi/chapter02/02_14_Tsimerman_Arithmetic/)
+- [Toán học của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/)
+- [Tổng quan: Lean 4 và kỷ nguyên chứng minh toán học máy kiểm chứng]({{ site.baseurl }}/contents/vi/chapter10/10_00_Tong_quan/)
+- [10-02: Lý thuyết kiểu phụ thuộc và nhân kiểm chứng của Lean 4]({{ site.baseurl }}/contents/vi/chapter10/10_02_Dependent_Types/)
+- [10-05: Mathlib và kiến trúc hệ thống đại số bằng typeclass]({{ site.baseurl }}/contents/vi/chapter10/10_05_Mathlib_Ecosystem/)
+- [10-06: Các công trình hình thức hóa lịch sử trong toán học hiện đại]({{ site.baseurl }}/contents/vi/chapter10/10_06_Landmark_Formalizations/)
 - [10-07: Lean 4, trí tuệ nhân tạo và tương lai của chứng minh toán học]({{ site.baseurl }}/contents/vi/chapter10/10_07_AI_And_Future/)

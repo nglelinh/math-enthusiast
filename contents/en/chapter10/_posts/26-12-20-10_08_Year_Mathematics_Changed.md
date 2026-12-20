@@ -7,7 +7,7 @@ lang: en
 categories: [chapter10]
 ---
 
-On December 19, 2026, Quanta Magazine released the 28-minute video *The Year Mathematics Changed Forever*, a review of the results produced by artificial intelligence (AI) systems during 2026. The video starts with a problem of Paul Erdős on primitive sets, continues through the disproof of the unit distance conjecture, the race around the Navier–Stokes equations and the release of hundreds of manuscripts on October 6, and ends with the proof of the Riemann hypothesis announced on November 20, 2026. This article presents the mathematics of each result, checked against the primary sources, and records the reaction of the mathematical community.
+On December 19, 2026, Quanta Magazine released the 28-minute video *The Year Mathematics Changed Forever*, a review of the results produced by artificial intelligence (AI) systems during 2026. The video starts with a problem of Paul Erdős on primitive sets, continues through the disproof of the unit distance conjecture, the race around the Navier–Stokes equations and the release of hundreds of manuscripts on October 6, and ends with the proof of the [Riemann hypothesis]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/) announced on November 20, 2026. This article presents the mathematics of each result, checked against the primary sources, and records the reaction of the mathematical community.
 
 ![Main dates of mathematics and AI in 2026]({{ site.baseurl }}/img/chapter_img/ai_math_2026_timeline_en.svg)
 
@@ -21,7 +21,7 @@ On December 19, 2026, Quanta Magazine released the 28-minute video *The Year Mat
 **Definition (Primitive set).** A set $$A$$ of positive integers is **primitive** if no two distinct elements of $$A$$ divide one another.
 </div>
 
-Every set consisting only of primes is primitive, so the notion extends the property of "not dividing one another" from a single number to a set. For a primitive set $$A$$ one studies the sum
+Every set consisting only of [primes]({{ site.baseurl }}/contents/en/chapter05/05_02_Euclid_Infinite_Primes/) is primitive, so the notion extends the property of "not dividing one another" from a single number to a set. For a primitive set $$A$$ one studies the sum
 
 $$
 \sum_{a \in A} \frac{1}{a \log a}.
@@ -45,7 +45,7 @@ According to Terence Tao, everyone who had worked on the problem before began wi
 
 ## 2. May 2026: the unit distance conjecture is disproved
 
-On May 20, 2026, OpenAI announced that an internal model had disproved the planar unit distance conjecture, a problem posed by Erdős in 1946.
+On May 20, 2026, OpenAI announced that an internal model had disproved the planar unit distance conjecture, a problem posed by Erdős in 1946. The problem belongs to [combinatorial geometry]({{ site.baseurl }}/contents/en/chapter02/02_11_Modern_Combinatorics_Geometry/), which studies discrete configurations with geometric and combinatorial tools.
 
 <div class="textbook-definition" markdown="1">
 **The unit distance problem.** Let $$u(n)$$ be the largest number of pairs of points at distance exactly one in a set of $$n$$ points in the plane. The problem asks how fast $$u(n)$$ grows with $$n$$.
@@ -83,7 +83,7 @@ Noga Alon remarked that it is surprising that the correct answer is not $$n^{1+o
 
 ## 3. September 2026: the Euler and Navier–Stokes equations
 
-The Navier–Stokes equations describe the motion of an incompressible fluid. With velocity $$u(x,t)$$ and pressure $$p(x,t)$$,
+The [Navier–Stokes equations]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/) describe the motion of an incompressible fluid. With velocity $$u(x,t)$$ and pressure $$p(x,t)$$,
 
 $$
 \partial_t u + (u \cdot \nabla) u = -\nabla p + \nu \Delta u + f, \qquad \nabla \cdot u = 0,
@@ -111,13 +111,13 @@ On November 20, 2026, Quanta reported that Alpöge and Buckmaster had also annou
 
 ## 4. October 6, 2026: 722 manuscripts and the quasi-Riemann hypothesis
 
-On October 6, 2026, OpenAI posted 722 manuscripts, organized into 372 topics, on GitHub, claiming solutions to many open problems in algebra, number theory, theoretical computer science, logic, probability and topology. Within a day, 3 papers were retracted and 14 were revised. About half of the manuscripts came with proofs checked by Lean; checking that the statement in the Lean code matches the statement in the paper still has to be done by hand.
+On October 6, 2026, OpenAI posted 722 manuscripts, organized into 372 topics, on GitHub, claiming solutions to many open problems in algebra, number theory, theoretical computer science, logic, probability and topology. Within a day, 3 papers were retracted and 14 were revised. About half of the manuscripts came with proofs checked by [Lean]({{ site.baseurl }}/contents/en/chapter10/10_00_Overview/); checking that the statement in the Lean code matches the statement in the paper still has to be done by hand.
 
-The video mentions a doctoral student at Caltech who had built her dissertation around the conjecture $$p_c < p_u$$ from percolation theory, and who found among these manuscripts a claimed proof of that conjecture.
+The video mentions a doctoral student at Caltech who had built her dissertation around the conjecture $$p_c < p_u$$ from [percolation theory]({{ site.baseurl }}/contents/en/chapter02/02_28_Smirnov_Percolation/), and who found among these manuscripts a claimed proof of that conjecture.
 
 ### The quasi-Riemann hypothesis
 
-The non-trivial zeros of the Riemann zeta function $$\zeta(s)$$ lie in the critical strip $$0 < \operatorname{Re}(s) < 1$$. The Riemann hypothesis asserts that all of them lie on the line $$\operatorname{Re}(s) = 1/2$$.
+The non-trivial zeros of the [Riemann zeta function]({{ site.baseurl }}/contents/en/chapter01/01_11_Riemann_Euler_Zeta_Lean/) $$\zeta(s)$$ lie in the critical strip $$0 < \operatorname{Re}(s) < 1$$. The Riemann hypothesis asserts that all of them lie on the line $$\operatorname{Re}(s) = 1/2$$.
 
 <div class="textbook-statement" markdown="1">
 **Quasi-Riemann hypothesis (result released on October 6, 2026).** The function $$\zeta(s)$$ and every Dirichlet $$L$$-function have no zeros in the half-plane $$\operatorname{Re}(s) > 7/8$$. Since the non-trivial zeros are symmetric about the line $$\operatorname{Re}(s) = 1/2$$, they all lie in the strip $$1/8 \le \operatorname{Re}(s) \le 7/8$$.
@@ -139,13 +139,13 @@ On the morning of November 20, 2026, Levent Alpöge posted a four-page note on h
 **Riemann hypothesis (Riemann, 1859).** Every non-trivial zero of $$\zeta(s)$$ has real part $$1/2$$.
 </div>
 
-**Verification.** On November 21, 2026, the Lean FRO and the Mathlib Initiative stated that they have full confidence that the proof is correct: the statement proved matches the definition `RiemannHypothesis` already present in Mathlib, the library compiles, and the exported proof is accepted by several independent checkers, using only Lean's three standard axioms. Andrew Sutherland (MIT) was the first to recompile the library. On November 25, Luke Sernau and colleagues released a much shorter version, about 76,000 lines in the compact edition, proving the same theorems. On December 4, 2026, the Clay Mathematics Institute wrote that the announcement is "a moment of enormous historic significance" and that reaching rigorous human understanding will undoubtedly be arduous; the prize has not been awarded.
+**Verification.** On November 21, 2026, the Lean FRO and the Mathlib Initiative stated that they have full confidence that the proof is correct: the statement proved matches the definition `RiemannHypothesis` already present in [Mathlib]({{ site.baseurl }}/contents/en/chapter10/10_05_Mathlib_Ecosystem/), the library compiles, and the exported proof is accepted by several independent checkers, using only Lean's three standard axioms (see [the Lean 4 trusted kernel]({{ site.baseurl }}/contents/en/chapter10/10_02_Dependent_Types/)). Andrew Sutherland (MIT) was the first to recompile the library. On November 25, Luke Sernau and colleagues released a much shorter version, about 76,000 lines in the compact edition, proving the same theorems. On December 4, 2026, the Clay Mathematics Institute wrote that the announcement is "a moment of enormous historic significance" and that reaching rigorous human understanding will undoubtedly be arduous; the prize has not been awarded.
 
 On the same day, November 20, Ravi Vakil, president of the American Mathematical Society, posted a 940-page manuscript by Alessandro Masullo (Stanford) proposing a human-written proof of GRH without AI. That manuscript is still under review.
 
 ### The ideas of the proof
 
-According to the account in the video, the first surprise was the direction: instead of starting from the zeros of $$\zeta(s)$$, the proof starts by counting primes.
+According to the account in the video, the first surprise was the direction: instead of starting from the zeros of $$\zeta(s)$$, the proof starts by counting primes (see also [How predictable are prime numbers?]({{ site.baseurl }}/contents/en/chapter07/07_04_Explore_Prime_Predictability/)).
 
 - **Gauss and Chebyshev.** In the 1790s, Gauss noticed that the number of primes up to $$x$$ is roughly $$x/\log x$$. About half a century later, Chebyshev used prime factorization to prove that $$\pi(x)$$ lies within an interval around that estimate, with a relative error of about 10%.
 - **Error terms and zeros.** The prime number theorem gives the main term; the Riemann hypothesis is equivalent to the error being small enough that $$\pi(x) = \operatorname{li}(x) + O\!\left(\sqrt{x}\,\log x\right)$$.
@@ -160,7 +160,7 @@ According to the video, Chebyshev's idea combined with theta functions and theta
 
 The video records both excitement and loss. Many mathematicians say they did not expect to see these problems solved in their lifetimes. At the same time, AI-written manuscripts are often hard to read; some mathematicians describe them as closer to experimental data than to proofs written for human readers. Maksym Radziwill observed that the object of mathematics is the question "why?", and that a proof consisting only of Lean code does not answer it.
 
-Jacob Tsimerman, one of the four 2026 Fields medalists, said afterwards that he was moving into AI safety. Some doctoral students and young researchers are considering leaving the field. The video ends with the view that mathematics has been utterly transformed but has a very vibrant future, and that humans and machines together can accomplish more than either alone.
+[Jacob Tsimerman]({{ site.baseurl }}/contents/en/chapter02/02_14_Tsimerman_Arithmetic/), one of the four 2026 Fields medalists, said afterwards that he was moving into AI safety. Some doctoral students and young researchers are considering leaving the field. The video ends with the view that mathematics has been utterly transformed but has a very vibrant future, and that humans and machines together can accomplish more than either alone.
 
 ---
 
@@ -180,9 +180,20 @@ Jacob Tsimerman, one of the four 2026 Fields medalists, said afterwards that he 
 - C. Moskowitz, *The AI Riemann hypothesis proof is true, independent mathematicians confirm*, Scientific American (November 20, 2026): [scientificamerican.com](https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/).
 - Clay Mathematics Institute, *Millennium Prize Problems Update* (December 4, 2026): [claymath.org](https://www.claymath.org/news/millennium-prize-problems-update/).
 
-### In this collection
+### Related articles
 
+- [Overview: Great Problems in Mathematics]({{ site.baseurl }}/contents/en/chapter01/01_00_Overview/)
 - [The Riemann Hypothesis]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/)
 - [The Riemann Hypothesis: from Euler's product to a Lean proof (Nov 2026)]({{ site.baseurl }}/contents/en/chapter01/01_11_Riemann_Euler_Zeta_Lean/)
 - [The Navier–Stokes Problem]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/)
+- [Euclid and Cantor: Two Ideas of Proof]({{ site.baseurl }}/contents/en/chapter05/05_02_Euclid_Infinite_Primes/)
+- [How predictable are prime numbers?]({{ site.baseurl }}/contents/en/chapter07/07_04_Explore_Prime_Predictability/)
+- [June Huh and Modern Combinatorics–Geometry (Fields Medal 2022)]({{ site.baseurl }}/contents/en/chapter02/02_11_Modern_Combinatorics_Geometry/)
+- [Smirnov's Percolation and the Planar Ising Model (Fields Medal 2010)]({{ site.baseurl }}/contents/en/chapter02/02_28_Smirnov_Percolation/)
+- [Jacob Tsimerman: O-Minimality and Arithmetic Geometry (Fields Medal 2026)]({{ site.baseurl }}/contents/en/chapter02/02_14_Tsimerman_Arithmetic/)
+- [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/)
+- [Overview: Lean 4 and the Era of Machine-Checked Mathematics]({{ site.baseurl }}/contents/en/chapter10/10_00_Overview/)
+- [10-02 Dependent Type Theory & the Lean 4 Trusted Kernel]({{ site.baseurl }}/contents/en/chapter10/10_02_Dependent_Types/)
+- [10-05: Mathlib and the Typeclass Algebraic Hierarchy]({{ site.baseurl }}/contents/en/chapter10/10_05_Mathlib_Ecosystem/)
+- [10-06: Landmark Formalizations in Modern Mathematics]({{ site.baseurl }}/contents/en/chapter10/10_06_Landmark_Formalizations/)
 - [10-07: Lean 4, Artificial Intelligence, and the Future of Mathematical Proof]({{ site.baseurl }}/contents/en/chapter10/10_07_AI_And_Future/)
