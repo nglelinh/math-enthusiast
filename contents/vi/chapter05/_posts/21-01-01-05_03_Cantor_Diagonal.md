@@ -7,7 +7,6 @@ lang: vi
 categories:
 - chapter05
 ---
-
 Vào cuối thế kỷ XIX, khi nhà toán học Đức **Georg Cantor** tuyên bố rằng có những cái vô hạn *lớn hơn hẳn* những cái vô hạn khác, giới toán học đã nổ ra một cuộc tranh cãi dữ dội. Leopold Kronecker gọi ông là "kẻ làm hư hỏng thanh niên", còn Henri Poincaré ví lý thuyết tập hợp của ông như một "căn bệnh" mà toán học sẽ sớm khỏi. Nhưng David Hilbert lại thốt lên câu nói bất hủ: *"Không ai có thể đuổi chúng ta ra khỏi thiên đường mà Cantor đã tạo nên."*
 
 Điều gì khiến một lập luận chỉ dài chưa đầy nửa trang giấy lại gây chấn động đến thế? Cantor đặt ra một câu hỏi tưởng chừng ngây thơ: trên một đoạn thẳng bé xíu từ $$0$$ đến $$1$$, liệu có nhiều điểm hơn toàn bộ tập hợp các số đếm $$1, 2, 3, \ldots$$ trải dài tới vô cùng hay không? Câu trả lời của ông — **lập luận đường chéo** — chứng minh rằng tập số thực **không đếm được**: mọi nỗ lực xếp các số thực thành một dãy $$r_1, r_2, r_3, \ldots$$ đều chắc chắn bỏ sót.
@@ -15,44 +14,6 @@ Vào cuối thế kỷ XIX, khi nhà toán học Đức **Georg Cantor** tuyên 
 Có thể nhớ toàn bộ tinh thần bài học bằng một câu: *với bất kỳ danh sách số thực nào được cho là đầy đủ, ta dựng một số thực khác phần tử thứ $$n$$ ở đúng vị trí thứ $$n$$.*
 
 **Mạch bài học:** Kiến thức cần nhớ (lý thuyết tập hợp, song ánh, tháp vô hạn) → "Đếm được" và Khách sạn Hilbert → Định lý Cantor và phép dựng đường chéo → Giải thích: tự tay liệt kê $$\mathbb{Q}$$, kiểm tra bẫy thập phân và tập lũy thừa $$X = \{1,2,3\}$$ → Nghịch lý anh thợ cạo Russell → Hệ quả trong logic và khoa học máy tính.
-
----
-
-## Mục tiêu học tập
-
-Sau bài này, bạn có thể:
-
-- Phát biểu "đếm được" và "không đếm được" qua song ánh với $$\mathbb{N}$$.
-- Dựng lại lập luận đường chéo cho $$(0,1)$$ và suy ra kết quả cho $$\mathbb{R}$$.
-- Nêu vấn đề số thập phân có hai cách viết và ít nhất một cách tránh nó.
-- So sánh tính đếm được của $$\mathbb{Q}$$ với tính không đếm được của $$\mathbb{R}$$.
-- Nhận ra phương pháp đường chéo ngoài số thực (tập lũy thừa, tính toán được).
-- Viết một đoạn ngắn trình bày ý tưởng chứng minh.
-
-**Kiến thức cần có.** Số thập phân vô hạn ở mức phổ thông, khái niệm dãy, chứng minh phản chứng. Bài Vô hạn (chương 4) và bài Euclid–Cantor có ích nhưng không bắt buộc.
-
----
-
-## Kiến thức cần nhớ: Lý thuyết tập hợp và Tập vô hạn Cantor là gì?
-
-Để người tốt nghiệp đại học nắm chắc ngữ cảnh mà không bị ngợp bởi ký hiệu, hãy nhìn **Lý thuyết tập hợp (Set Theory)** qua ba phần chính:
-
-### 1. Lý thuyết tập hợp là gì và nghiên cứu những gì?
-Lý thuyết tập hợp đóng vai trò như "hệ điều hành nền" của toán học hiện đại: số tự nhiên, hàm số, không gian vector, đồ thị hay đa tạp tôpô đều có thể được xây dựng từ tập hợp. Ngành này nghiên cứu cách so sánh kích cỡ vô hạn (**lực lượng**), cách sắp thứ tự các tập vô hạn (**số thứ tự**), và hệ tiên đề nào (chuẩn mực ngày nay là **ZFC** — Zermelo–Fraenkel cùng Tiên đề Chọn) đủ vững để tránh các nghịch lý tự quy chiếu.
-
-### 2. Song ánh (Bijection) — thước đo không cần biết đếm
-Một người chăn cừu thời cổ đại không cần biết đếm vẫn kiểm tra được đàn cừu có bị mất con nào không: mỗi con cừu đi qua cổng, ông bỏ một viên sỏi vào túi; chiều về, mỗi con cừu lấy ra một viên sỏi. Nếu vừa khít không thừa không thiếu, số cừu và số sỏi bằng nhau. Toán học gọi phép ghép cặp một-một đó là **song ánh**, và kích cỡ đo bằng song ánh gọi là **lực lượng (cardinality)**.
-- Với tập hữu hạn, một tập con thực sự luôn nhỏ hơn tập mẹ.
-- Với tập vô hạn, quy luật ấy vỡ vụn: tập số chẵn $$\{2, 4, 6, \ldots\}$$ có thể ghép cặp một-một với toàn bộ $$\mathbb{N} = \{1, 2, 3, \ldots\}$$ qua quy tắc $$n \mapsto 2n$$!
-
-### 3. Tháp vô hạn của Cantor và dấu ấn trong khoa học máy tính
-Lập luận đường chéo của Cantor chứng minh $$\lvert\mathbb{R}\rvert = 2^{\aleph_0} > \aleph_0$$, và tổng quát hơn, với *mọi* tập $$X$$, tập lũy thừa $$\mathcal{P}(X)$$ luôn lớn hơn $$X$$ thực sự:
-
-$$
-\aleph_0 \;<\; 2^{\aleph_0} \;<\; 2^{2^{\aleph_0}} \;<\; \cdots
-$$
-
-Điều này không chỉ là triết học về vô hạn: trong khoa học máy tính lý thuyết, số lượng mọi chương trình máy tính viết được là **đếm được** ($$\aleph_0$$), trong khi số lượng mọi bài toán quyết định $$f: \mathbb{N} \to \{0, 1\}$$ lại **không đếm được** ($$2^{\aleph_0}$$). Ngay lập tức ta suy ra: **hầu hết mọi bài toán toán học đều không có thuật toán nào giải được!**
 
 ---
 
@@ -81,7 +42,6 @@ Chỉ cần chứng minh khoảng $$(0,1)$$ không đếm được. Thật vậy
 </div>
 
 Đây là phiên bản thu nhỏ của phép dựng đường chéo: lấy các chữ số trên đường chéo, đổi từng chữ số, và dãy mới sẽ khác mọi dòng trong danh sách.
-
 
 ## 3. Dựng số trên đường chéo
 
@@ -121,7 +81,6 @@ Số mới dựng được bắt đầu bằng $$d = 0.45454\ldots$$. Nó không
 
 ---
 
-
 <div class="interactive-demo" markdown="1">
 <div data-demo="cantor-explainer" data-preset="safeFlip" data-lang="vi"></div>
 </div>
@@ -147,7 +106,7 @@ $$
 \frac{1}{1},\quad \frac{1}{2},\ \frac{2}{1},\quad \frac{3}{1},\ \frac{1}{3},\quad \frac{1}{4},\ \frac{2}{3},\ \frac{3}{2},\ \frac{4}{1},\ \ldots
 $$
 
-Mọi phân số tối giản $$p/q$$ chắc chắn xuất hiện tại đường chéo thứ $$p + q - 1$$. Do đó $$\mathbb{Q}^+$$ **đếm được**! Nếu ta chạy lập luận đường chéo lên danh sách $$\mathbb{Q} \cap (0,1)$$, số $$d$$ dựng ra đơn giản là một **số vô tỷ** ($$d \notin \mathbb{Q}$$), nên không hề gây mâu thuẫn.
+Mọi phân số tối giản $$p/q$$ chắc chắn xuất hiện tại đường chéo thứ $$p + q - 1$$. Do đó $$\mathbb{Q}^+$$ **đếm được**. Nếu ta chạy lập luận đường chéo lên danh sách $$\mathbb{Q} \cap (0,1)$$, số $$d$$ dựng ra đơn giản là một **số vô tỷ** ($$d \notin \mathbb{Q}$$), nên không hề gây mâu thuẫn.
 
 ### Ví dụ cầm tay 2: Vì sao quy tắc đổi chữ số bất cẩn bị sập bẫy?
 Giả sử ai đó chọn quy tắc "cộng 1 modulo 10": $$e_n = (d_{nn} + 1) \bmod 10$$. Hãy thử trên danh sách mở đầu như sau:
@@ -168,7 +127,7 @@ $$
 d = 0.199999\ldots \;=\; 0.200000\ldots!
 $$
 
-Dãy chữ số của $$d$$ khác mọi hàng, nhưng **giá trị số thực** của $$d$$ lại trùng khít với $$0.200000\ldots$$ đã nằm trong danh sách! Ngược lại, khi ta ép $$e_n \in \{4, 5\}$$, số $$d$$ không bao giờ kết thúc bằng đuôi toàn $$0$$ hay toàn $$9$$, nên biểu diễn thập phân của nó là **duy nhất tuyệt đối**.
+Dãy chữ số của $$d$$ khác mọi hàng, nhưng **giá trị số thực** của $$d$$ lại trùng khít với $$0.200000\ldots$$ đã nằm trong danh sách. Ngược lại, khi ta ép $$e_n \in \{4, 5\}$$, số $$d$$ không bao giờ kết thúc bằng đuôi toàn $$0$$ hay toàn $$9$$, nên biểu diễn thập phân của nó là **duy nhất tuyệt đối**.
 
 ### Ví dụ cầm tay 3: Đường chéo tập lũy thừa trên $$X = \{1, 2, 3\}$$
 Tập $$X = \{1, 2, 3\}$$ có $$3$$ phần tử, còn tập lũy thừa $$\mathcal{P}(X)$$ có $$2^3 = 8$$ tập con. Hãy thử bất kỳ ánh xạ $$f: X \to \mathcal{P}(X)$$ nào, chẳng hạn:
@@ -182,7 +141,7 @@ Ta dựng tập đường chéo $$D = \{x \in X : x \notin f(x)\}$$ bằng cách
 - Với $$x = 2$$: $$2 \notin f(2) = \{3\}$$ → **đưa $$2$$ vào $$D$$**.
 - Với $$x = 3$$: $$3 \in f(3) = \{1, 3\}$$ → **không** đưa $$3$$ vào $$D$$.
 
-Kết quả: $$D = \{2\}$$. Kiểm tra ngay: $$D \neq f(1)$$ (khác ở phần tử $$1$$), $$D \neq f(2)$$ (khác ở phần tử $$2$$), $$D \neq f(3)$$ (khác ở phần tử $$3$$). Tập $$D$$ chắc chắn bị bỏ sót — và phép kiểm tra này hoạt động y hệt cho cả tập vô hạn!
+Kết quả: $$D = \{2\}$$. Kiểm tra ngay: $$D \neq f(1)$$ (khác ở phần tử $$1$$), $$D \neq f(2)$$ (khác ở phần tử $$2$$), $$D \neq f(3)$$ (khác ở phần tử $$3$$). Tập $$D$$ chắc chắn bị bỏ sót — và phép kiểm tra này hoạt động y hệt cho cả tập vô hạn.
 
 ---
 
@@ -190,7 +149,7 @@ Kết quả: $$D = \{2\}$$. Kiểm tra ngay: $$D \neq f(1)$$ (khác ở phần t
 
 Số $$d$$ **phụ thuộc vào danh sách**, và đó là điểm mạnh: người hoài nghi đưa ra danh sách nào thì đường chéo trả lời đúng cho danh sách đó. Không có một số thực "vắng mặt" cố định cho mọi danh sách. Điều đúng là: *với mọi danh sách, tồn tại* một số thực không có trong danh sách đó. Thứ tự của các lượng từ ở đây rất quan trọng.
 
-Nếu người hoài nghi phản biện: *"Thế thì tôi nhét thêm số $$d$$ của bạn lên đầu danh sách thành $$r_0$$ là xong chứ gì?"* — thì ta chỉ việc chạy lại đúng thao tác đường chéo trên danh sách mới, và một số $$d'$$ mới tinh lại thoát ra! Cùng tinh thần với Euclid: số $$N=P+1$$ phụ thuộc vào danh sách số nguyên tố ta giả định, và các ước nguyên tố của nó nằm *ngoài* danh sách ấy.
+Nếu người hoài nghi phản biện: *"Thế thì tôi nhét thêm số $$d$$ của bạn lên đầu danh sách thành $$r_0$$ là xong chứ gì?"* — thì ta chỉ việc chạy lại đúng thao tác đường chéo trên danh sách mới, và một số $$d'$$ mới tinh lại thoát ra. Cùng tinh thần với Euclid: số $$N=P+1$$ phụ thuộc vào danh sách số nguyên tố ta giả định, và các ước nguyên tố của nó nằm *ngoài* danh sách ấy.
 
 ---
 
@@ -206,7 +165,7 @@ Nếu người hoài nghi phản biện: *"Thế thì tôi nhét thêm số $$d$
 
 ## 7. Đường chéo thứ hai: tập lũy thừa và Nghịch lý anh thợ cạo Russell
 
-Cantor chứng minh định lý tổng quát: với mọi tập $$X$$, không có toàn ánh từ $$X$$ lên $$\mathcal{P}(X)$$. Để thấy trực giác đời thường của định lý này, hãy nghĩ đến **Nghịch lý anh thợ cạo của Bertrand Russell**: tại một ngôi làng nọ, anh thợ cạo tuyên bố sẽ cạo râu cho *tất cả và chỉ những người không tự cạo râu cho mình*. Câu hỏi: anh thợ cạo có tự cạo râu cho mình không? Nếu có thì anh thuộc nhóm tự cạo nên không được phép cạo cho mình; nếu không thì anh thuộc nhóm không tự cạo nên buộc phải cạo cho mình! Mâu thuẫn ngay lập tức chứng tỏ *anh thợ cạo đó không thể tồn tại*.
+Cantor chứng minh định lý tổng quát: với mọi tập $$X$$, không có toàn ánh từ $$X$$ lên $$\mathcal{P}(X)$$. Để thấy trực giác đời thường của định lý này, hãy nghĩ đến **Nghịch lý anh thợ cạo của Bertrand Russell**: tại một ngôi làng nọ, anh thợ cạo tuyên bố sẽ cạo râu cho *tất cả và chỉ những người không tự cạo râu cho mình*. Câu hỏi: anh thợ cạo có tự cạo râu cho mình không? Nếu có thì anh thuộc nhóm tự cạo nên không được phép cạo cho mình; nếu không thì anh thuộc nhóm không tự cạo nên buộc phải cạo cho mình. Mâu thuẫn ngay lập tức chứng tỏ *anh thợ cạo đó không thể tồn tại*.
 
 Phép chứng minh định lý tập lũy thừa của Cantor dùng đúng logic ấy. Với bất kỳ hàm $$f: X \to \mathcal{P}(X)$$, đặt
 
@@ -253,8 +212,6 @@ Hệ quả sâu sắc: không có "tập lớn nhất", và các lực lượng 
 
 ## Kiến thức rút ra từ phần tìm hiểu video
 
-Tóm tắt dùng khi thảo luận (đối chiếu với nguồn viết; **không bịa nội dung transcript**). Gói: `research/video-research/cantor-diagonal/analysis.md`.
-
 ### Tình trạng
 
 **Đã được chứng minh** (Cantor). Việc $$\mathbb{R}$$ và tập lũy thừa của $$\mathbb{N}$$ không đếm được là định lý chuẩn; lỗi hay gặp nhất của người học là chuyện biểu diễn số thập phân.
@@ -273,33 +230,7 @@ Không có toàn ánh $$\mathbb{N}\to\{0,1\}^{\mathbb{N}}$$ (tương đương, $
 - Áp dụng máy móc phương pháp đường chéo cho $$\mathbb{Q}$$ (trong khi số hữu tỉ *đếm được*).
 - Bỏ qua việc một số có hai cách viết $$0.1999\ldots=0.2000\ldots$$ mà không có quy tắc chữ số để tránh cả hai.
 
-
 ---
-
-## Nguồn video (gói math-video-researcher)
-
-Dùng video để **định hướng và làm quen với cách nghiên cứu**, không thay cho chứng minh hay bài báo gốc khi cần khẳng định quan trọng. Chi tiết xếp hạng: `research/video-research/cantor-diagonal/`.
-
-**Thứ tự gợi ý**
-
-1. **Định hướng** — Numberphile — Infinity is bigger than you think (James Grime / Cantor): [https://www.youtube.com/watch?v=elvOZm0d4H0](https://www.youtube.com/watch?v=elvOZm0d4H0).  
-2. **Trang giới thiệu** — Trang Numberphile của video 1: [https://www.numberphile.com/videos/infinity-is-bigger-than-you-think](https://www.numberphile.com/videos/infinity-is-bigger-than-you-think).  
-3. **Nền tảng** — Cantor's Diagonalization Argument (bài giảng trên lớp): [https://www.youtube.com/watch?v=qGYDQWm49wU](https://www.youtube.com/watch?v=qGYDQWm49wU).  
-
-**Nhắc tình trạng:** **Đã được chứng minh** (Cantor). Việc $$\mathbb{R}$$ và tập lũy thừa của $$\mathbb{N}$$ không đếm được là định lý chuẩn; lỗi hay gặp nhất của người học là chuyện biểu diễn số thập phân.
-
----
-
-### Transcript và khung hình (video chính)
-
-Transcript caption và unit theo thời gian: `research/video-research/cantor-diagonal/transcripts/` · trạng thái: `research/video-research/cantor-diagonal/TRANSCRIPT_STATUS.md` · danh sách master: `research/video-research/FLAGSHIP_TRANSCRIPTS.md`.
-
-Caption tải tự động (yt-dlp), dùng để điều hướng, **không** thay nội dung bài.
-
-
-![Khung hình mẫu từ video chính]({{ site.baseurl }}/img/video_research/flagships/cantor_frame01.jpg)
-
-*Hình. Khung hình mẫu từ video chính (xem gói nghiên cứu để biết mốc thời gian).*
 
 ## Tài liệu
 
@@ -308,9 +239,6 @@ Caption tải tự động (yt-dlp), dùng để điều hướng, **không** th
 3. Trong tuyển tập: [Euclid–Cantor]({{ site.baseurl }}/contents/vi/chapter05/05_02_Euclid_Infinite_Primes/), [Vô hạn]({{ site.baseurl }}/contents/vi/chapter04/04_02_Infinity/), [Gödel]({{ site.baseurl }}/contents/vi/chapter05/05_04_Godel_Incompleteness/).
 
 ---
-
-
-Danh mục URL đầy đủ: `research/video-research/cantor-diagonal/references.md`.
 
 ### Video (lộ trình gợi ý)
 
@@ -327,16 +255,6 @@ Danh mục URL đầy đủ: `research/video-research/cantor-diagonal/references
 - MathStack discussion: what diagonalization proves: https://math.stackexchange.com/questions/2176304/georg-cantors-diagonal-argument-what-exactly-does-it-prove
 
 ### Trong tuyển tập
-
-- Gói: `research/video-research/cantor-diagonal/` (đặc biệt `references.md`, `learning_path.md`).
-
-## Hướng đi tiếp
-
-- So sánh kỹ với Euclid: cả hai đều dựng phần tử nằm ngoài danh sách, nhưng ở hai quy mô khác nhau.
-- Đọc một lần phần trình bày đầy đủ về chi tiết số thập phân và xem thêm chủ đề [mô tả vô hạn]({{ site.baseurl }}/contents/vi/chapter07/07_08_Explore_Describe_Infinity/).
-- Xem trước Gödel và Turing như những hệ quả của phương pháp đường chéo.
-- Ghi lại một câu hỏi chính xác mà bạn vẫn còn thắc mắc.
-
 
 ## Chéo hóa như một khuôn mẫu chứng minh
 

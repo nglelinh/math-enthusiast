@@ -8,57 +8,7 @@ categories:
 - chapter05
 ---
 
-Around 1637, in the narrow margin of his Latin edition of Diophantus’s *Arithmetica*, the French magistrate and amateur mathematician **Pierre de Fermat** scribbled the most famous tease in mathematical history: for every integer $$n \ge 3$$, the equation
-
-$$
-a^n + b^n = c^n
-$$
-
-has no positive integer solutions $$a, b, c$$—and he added: *"I have discovered a truly marvelous proof of this, which this margin is too narrow to contain."*
-
-That marginal note haunted humanity for **358 years**. Thousands of flawed proofs flooded academies; giants like Euler, Sophie Germain, and Kummer invented entire branches of algebra just to chip away at special exponents. Only in the 1990s, after seven years of secret work in his Princeton attic, did **Andrew Wiles**—with a decisive repair alongside **Richard Taylor**—close the case. What stunned mathematicians was not the length of the proof, but its **intercontinental bridge** linking two seemingly unrelated worlds:
-
-**Diophantine equation → Frey elliptic curve → modularity → contradiction.**
-
-**Lesson roadmap:** Key ideas (algebraic number theory, elliptic curves, modular forms & Langlands) → From Pythagorean triples to the cubic wall → Why elementary methods stalled → Explanation: hand-counting points on an elliptic curve modulo $$5$$ and dissecting the Frey–Ribet–Wiles trap → Credit and historical legacy.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- State FLT precisely and check small cases $$n=3,4$$ as historical milestones (idea-level).
-- Explain why infinite descent handled some exponents early while the general case resisted.
-- Describe the Frey curve associated to a hypothetical solution and why it would be “too strange.”
-- Outline the logical chain: Frey → Ribet (ε-conjecture / level lowering) → modularity (Wiles–Taylor) → contradiction.
-- Attribute credit carefully (Wiles; Taylor–Wiles; prior work of Frey, Serre, Ribet, Taniyama–Shimura–Weil).
-- Distinguish the *idea of the proof* from popular myths (elementary margin proof; “just elliptic curves” with no modular forms).
-
-**Prerequisites.** Integer equations; willingness to accept elliptic curves and modular forms as named black boxes with one-sentence jobs. The Chapter 2 essays on modern number theory are optional enrichment.
-
----
-
-## Key ideas: Algebraic Number Theory, Elliptic Curves, and the Langlands Program
-
-Why did a middle-school equation require late-twentieth-century machinery? Three foundational main parts explain the landscape behind Wiles’s proof:
-
-### 1. Diophantine Equations and Algebraic Number Theory
-Equations seeking integer solutions are called **Diophantine equations**. In the nineteenth century, mathematicians tried factoring $$a^p + b^p$$ inside extended complex integer rings (like $$\mathbb{Z}[\zeta_p]$$, with $$\zeta_p = e^{2\pi i/p}$$). They ran headlong into a shock: in many such rings, **unique prime factorization fails!** Check this by hand in $$\mathbb{Z}[\sqrt{-5}]$$:
-
-$$
-6 \;=\; 2 \cdot 3 \;=\; \bigl(1 + \sqrt{-5}\bigr)\bigl(1 - \sqrt{-5}\bigr),
-$$
-
-even though $$2, 3, 1+\sqrt{-5}, 1-\sqrt{-5}$$ are all irreducible! Ernst Kummer’s attempt to restore uniqueness through **ideals** founded **algebraic number theory**, yet "irregular primes" (starting right at $$p = 37$$) still blocked a complete proof.
-
-### 2. What Is an Elliptic Curve?
-Not an ellipse! An **elliptic curve** over $$\mathbb{Q}$$ is the solution set of a smooth cubic $$y^2 = x^3 + Ax + B$$ (nonzero discriminant $$\Delta = -16(4A^3 + 27B^2) \neq 0$$) together with a point at infinity $$\mathcal{O}$$. Its points carry a geometric **addition law** making them an abelian group (the foundation of modern **ECC cryptography**). For FLT, what matters most is that for each prime $$p$$, counting points on the curve over the finite field $$\mathbb{F}_p$$ yields an arithmetic "fingerprint" $$a_p$$.
-
-### 3. Modular Forms and the Langlands Program
-On an entirely different continent—**complex analysis**—live **modular forms**: hyper-symmetric complex functions on the upper half-plane with Fourier expansions $$f(q) = \sum c_n q^n$$. The **Modularity Theorem** (formerly the Taniyama–Shimura–Weil conjecture) asserts an almost mythical dictionary: *every elliptic curve $$E$$ over $$\mathbb{Q}$$ matches a modular form $$f$$ whose Fourier coefficients $$c_p(f)$$ equal the curve’s point-count fingerprints $$a_p(E)$$ at every prime $$p$$!* This is a flagship main part of the **Langlands Program**.
-
----
+The equation $$x^2 + y^2 = z^2$$ has infinitely many positive integer solutions such as $$(3,4,5)$$ and $$(5,12,13)$$, whereas **Fermat's Last Theorem** asserts that $$x^n + y^n = z^n$$ has none for any integer $$n \ge 3$$. The route to the 1994 proof did not attack $$n$$-th powers directly; instead, it attached to a hypothetical counterexample $$(a,b,c)$$ the Frey elliptic curve $$y^2 = x(x - a^p)(x + b^p)$$, an object too degenerate to be modular.
 
 ## 1. From the Carpenter’s Square to the Cubic Wall
 
@@ -68,7 +18,7 @@ $$
 1782^{12} + 1841^{12} \;\approx\; 1922^{12}
 $$
 
-(Check parity by eye: the left side is even $$+$$ odd $$=$$ **odd**, while the right side is **even**—caught in two seconds!)
+(Check parity by eye: the left side is even $$+$$ odd $$=$$ **odd**, while the right side is **even**—caught in two seconds.)
 
 That is the allure of Fermat’s Last Theorem: for $$n = 1$$ and $$n = 2$$, positive integer solutions abound; nudge the exponent from $$2$$ to $$3$$—or any $$n \ge 3$$—and the solution set slams completely empty. Reducing composite exponents to their prime divisors leaves only odd primes $$p$$ and $$n = 4$$. Fermat himself settled $$n = 4$$ by infinite descent, and Euler settled $$n = 3$$, yet the general exponent resisted for three centuries.
 
@@ -132,12 +82,12 @@ $$
 \bigl(a^n - 0\bigr)^2 \bigl(0 - (-b^n)\bigr)^2 \bigl(a^n - (-b^n)\bigr)^2 \;=\; a^{2n} b^{2n} (a^n + b^n)^2 \;=\; (abc)^{2n}!
 $$
 
-Look at that freakish structure: **every prime dividing the discriminant appears to a multiple of $$2n$$**—an absurdly high power!
+Look at that freakish structure: **every prime dividing the discriminant appears to a multiple of $$2n$$**—an absurdly high power.
 
 ### Step 3: The Wiles–Taylor and Ribet Vise Snaps Shut
 1. **Wiles–Taylor (1995):** Because $$a, b, c$$ are coprime, $$E_{\text{Frey}}$$ is *semistable*. Wiles and Taylor proved every semistable elliptic curve over $$\mathbb{Q}$$ is **modular** → so $$E_{\text{Frey}}$$ **must** correspond to a weight-2 cusp form whose level $$N$$ is the product of primes dividing $$abc$$.
-2. **Ribet (1986, proving Serre’s $$\varepsilon$$-conjecture):** Because every odd prime $$p \mid abc$$ appears in the discriminant to an exponent divisible by $$n$$, Ribet’s level-lowering theorem **strips away every odd prime** from the level $$N$$ while preserving compatibility modulo $$n$$—collapsing the level all the way down to **$$N = 2$$**!
-3. **Total contradiction:** The space of weight-2 cusp forms of level 2 has dimension **0** ($$\dim S_2(\Gamma_0(2)) = 0$$—no nonzero form exists!). Therefore $$E_{\text{Frey}}$$ cannot exist, and no solution $$a^n + b^n = c^n$$ can exist!
+2. **Ribet (1986, proving Serre’s $$\varepsilon$$-conjecture):** Because every odd prime $$p \mid abc$$ appears in the discriminant to an exponent divisible by $$n$$, Ribet’s level-lowering theorem **strips away every odd prime** from the level $$N$$ while preserving compatibility modulo $$n$$—collapsing the level all the way down to **$$N = 2$$**.
+3. **Total contradiction:** The space of weight-2 cusp forms of level 2 has dimension **0** ($$\dim S_2(\Gamma_0(2)) = 0$$—no nonzero form exists.). Therefore $$E_{\text{Frey}}$$ cannot exist, and no solution $$a^n + b^n = c^n$$ can exist.
 
 ---
 
@@ -181,8 +131,6 @@ Do **not** narrate FLT as “Wiles did a long calculation.” Narrate it as:
 
 ## Knowledge extracted from video research
 
-Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/fermat-last-theorem/analysis.md`.
-
 ### Status
 
 **Proved** (Wiles 1995, with Taylor; modularity for semistable elliptic curves + Ribet). Status closed; full modularity theorem later completed by others.
@@ -201,31 +149,7 @@ No positive integers $$a,b,c,n$$ with $$n>2$$ satisfy $$a^n+b^n=c^n$$. Modern id
 - Claiming Wiles proved full modularity for all elliptic curves in 1995 (he proved the semistable case needed for FLT).
 - Treating popular documentaries as proofs.
 
-
 ---
-
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as substitutes for primary proofs or papers when a claim is load-bearing. Full ranking and Mode B notes: `research/video-research/fermat-last-theorem/`.
-
-**Recommended order**
-
-1. **Orientation** — Numberphile — Fermat's Last Theorem: [https://www.youtube.com/watch?v=qiNcEguuFSA](https://www.youtube.com/watch?v=qiNcEguuFSA).  
-2. **Core** — Numberphile — Bridges to Fermat's Last Theorem (Ken Ribet): [https://www.youtube.com/watch?v=nUN4NDVIfVI](https://www.youtube.com/watch?v=nUN4NDVIfVI).  
-3. **Secondary** — Numberphile Podcast — FLT with Ken Ribet: [https://www.youtube.com/watch?v=NPOw4iIxN6o](https://www.youtube.com/watch?v=NPOw4iIxN6o).  
-
-**Status reminder:** **Proved** (Wiles 1995, with Taylor; modularity for semistable elliptic curves + Ribet). Status closed; full modularity theorem later completed by others.
-
----
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/fermat-last-theorem/transcripts/` · status: `research/video-research/fermat-last-theorem/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/fermat-last-theorem_qiNcEguuFSA_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
 
 ## References
 
@@ -237,9 +161,6 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 6. Related: modern number theory essays in Chapter 2; proof culture in this chapter’s flagship.
 
 ---
-
-
-Full URL bibliography from video research: `research/video-research/fermat-last-theorem/references.md`.
 
 ### Videos (recommended path)
 
@@ -258,16 +179,7 @@ Full URL bibliography from video research: `research/video-research/fermat-last-
 
 ### In this collection
 
-- Research pack: `research/video-research/fermat-last-theorem/` (especially `references.md`, `learning_path.md`).
-
-## Further directions
-
-- Study elliptic curves’ group law and a first modular form example ($$\Delta$$, Eisenstein series) in a first arithmetic course.  
-- Compare FLT’s bridge proof with the Poincaré conjecture’s PDE bridge (methodology transfer).  
-- Explore what “semistable” means and why Frey’s curves land in Wiles’s theorem.  
-- Note one precise question you still have—good questions are part of mathematical practice.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Fermat's Last Theorem - Numberphile](https://www.youtube.com/watch?v=qiNcEguuFSA) — Numberphile, English. Watch first. “Fermat's Last Theorem - Numberphile” orients the lesson’s aim: State FLT precisely and check small cases n=3,4 as historical milestones (idea-level).
 - [The Bridges to Fermat's Last Theorem - Numberphile](https://www.youtube.com/watch?v=nUN4NDVIfVI) — Numberphile, English. A second pass once the main claim is in view: State FLT precisely and check small cases n=3,4 as historical milestones (idea-level).

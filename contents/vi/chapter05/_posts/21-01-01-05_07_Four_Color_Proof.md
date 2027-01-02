@@ -8,57 +8,15 @@ categories:
 - chapter05
 ---
 
-Năm 1852 tại London, chàng sinh viên trẻ **Francis Guthrie** ngồi tô màu bản đồ các hạt của nước Anh sao cho không hai hạt nào chung biên giới bị trùng màu. Một câu hỏi đơn giản đến mức đứa trẻ mười tuổi cũng hiểu chợt lóe lên: *liệu bốn màu có luôn luôn đủ cho **mọi** bản đồ phẳng vẽ được hay không?*
-
-Chẳng ai ngờ câu đố màu sắc ấy lại hành hạ giới toán học suốt **124 năm**. Năm 1879, luật sư kiêm nhà toán học Alfred Kempe công bố một lời giải thanh lịch và cả thế giới reo mừng — cho đến 11 năm sau, Percy Heawood phát hiện một lỗ hổng tinh vi giấu kín trong lập luận đổi màu chuỗi của Kempe (lập luận đó đủ chứng minh **Năm màu**, nhưng không đủ cho Bốn màu!). Phải đến năm 1976, **Kenneth Appel** và **Wolfgang Haken** mới khép lại bài toán bằng cách nhờ máy tính kiểm tra hàng nghìn cấu hình — tạo ra định lý lớn đầu tiên trong lịch sử mà chứng minh **cần đến máy tính một cách thiết yếu**.
-
-**Mạch bài học:** Kiến thức cần nhớ (đồ thị phẳng, đối ngẫu, công thức Euler, chứng minh hình thức) → Phát biểu và bẫy trực giác $$K_4/K_5$$ → Phản ví dụ tối thiểu và tập không tránh được → Giải thích: tự tay chứng minh $$\sum(6-\deg(v))=12$$, kiểm tra trên tứ diện/bát diện và chuỗi Kempe 5 màu → Discharging và kiểm chứng trong Coq.
-
----
-
-## Mục tiêu học tập
-
-Sau bài này, bạn có thể:
-
-- Phát biểu Định lý Bốn Màu ở dạng bản đồ và dạng đồ thị (tô màu đỉnh của đồ thị phẳng, qua đồ thị đối ngẫu).
-- Giải thích chiến lược chứng minh: phản ví dụ tối thiểu, tập không tránh được, cấu hình rút gọn được, và phương pháp discharging (phân phối lại điện tích).
-- Mô tả sự phân công giữa phần sáng tạo của con người và phần liệt kê của máy.
-- Phân biệt bốn màu (đúng) với "ba màu đủ cho mọi đồ thị phẳng" (sai) và năm màu (định lý cổ điển, dễ chứng minh hơn).
-- Thảo luận ngắn gọn, công bằng về việc chứng minh có máy tính đã thay đổi gì trong tri thức toán học.
-- Tránh nhầm lẫn với bản đồ trên các mặt khác và với việc tô màu bằng thuật toán trong thực tế.
-
-**Kiến thức cần có.** Hiểu không hình thức về đồ thị phẳng, và biết phân tích trường hợp hữu hạn là gì. Không cần chạy lại chương trình năm 1976.
-
----
-
-## Kiến thức cần nhớ: Đồ thị phẳng, Sắc số và Chứng minh có máy tính hỗ trợ là gì?
-
-Để người tốt nghiệp đại học nắm ngay tổng quan trước khi bước vào kỹ thuật *discharging*, hãy xem ba phần chính đứng sau Định lý Bốn Màu:
-
-### 1. Đồ thị phẳng (Planar Graph), Đối ngẫu và Công thức Euler
-Một đồ thị gọi là **phẳng** nếu vẽ được nó trên mặt giấy mà không có hai cạnh nào cắt chéo nhau. Mỗi bản đồ chính trị đều biến thành một đồ thị phẳng bằng phép **đối ngẫu (duality)**: đặt một đỉnh vào thủ đô mỗi nước và vẽ một cạnh nối hai nước có chung một đoạn biên giới. Khi đó, "tô màu bản đồ" trở thành "tô màu đỉnh đồ thị sao cho hai đỉnh kề nhau khác màu". Phần chính của mọi đồ thị phẳng liên thông là **công thức Euler**:
-
-$$
-V - E + F = 2,
-$$
-
-trong đó $$V$$ là số đỉnh, $$E$$ là số cạnh và $$F$$ là số miền (kể cả miền vô hạn bên ngoài). Chỉ từ một dòng đẳng thức này, ta suy ra mọi đồ thị phẳng đơn đều có ít nhất một đỉnh bậc $$\le 5$$.
-
-### 2. Sắc số (Chromatic Number $$\chi(G)$$) và Lý thuyết rút gọn cấu hình
-**Sắc số** $$\chi(G)$$ là số màu ít nhất cần để tô hợp lệ các đỉnh của đồ thị $$G$$. Ngoài toán thuần túy, tô màu đồ thị là mô hình chuẩn cho bài toán **phân bổ thanh ghi trong trình biên dịch (compiler register allocation)**, **xếp lịch thi không trùng môn**, và **phân bổ tần số trạm phát sóng di động** sao cho các trạm gần nhau không nhiễu sóng. Định lý Bốn Màu khẳng định mọi đồ thị phẳng có $$\chi(G) \le 4$$.
-
-### 3. Chứng minh có máy tính hỗ trợ vs. Chứng minh hình thức (Coq)
-Năm 1976, Appel–Haken viết chương trình kiểm tra 1.936 cấu hình, mở ra cuộc tranh luận triết học lớn: *nếu mã nguồn có bug thì sao?* Đến năm 2005, Georges Gonthier hình thức hóa trọn vẹn chứng minh trong trợ lý chứng minh **Coq**, nơi một lõi logic (*kernel*) nhỏ bé kiểm toán từng bước suy diễn từ tiên đề — đưa chứng minh Bốn Màu đạt chuẩn chặt chẽ bậc nhất.
-
----
+Năm 1879, Alfred Kempe dùng kỹ thuật đổi màu dọc hai chuỗi màu đan xen (chuỗi Kempe) để chứng minh mọi bản đồ phẳng tô được bằng bốn màu; mười một năm sau, Percy Heawood chỉ ra một đồ thị 25 đỉnh nơi hai chuỗi Kempe cắt chéo nhau làm gãy lập luận. Bài này phân tích cấu trúc của chứng minh đúng cho **Định lý Bốn Màu**: tại sao ta cần một **tập không thể tránh khỏi** (unavoidable set) các cấu hình **khả giản** (reducible), và vai trò chính xác của máy tính trong bước kiểm tra từng cấu hình.
 
 ## 1. Phát biểu, đồ thị đối ngẫu — và bẫy trực giác đời thường
 
 ### Từ câu đố bản đồ đến bẫy của Kempe
 
-Hãy thử tự tay vẽ một bản đồ cần nhiều màu nhất có thể trên tờ giấy. Bạn đặt 3 nước đôi một tiếp giáp nhau (dễ, cần 3 màu). Bạn bao bọc chúng bằng nước thứ 4 chạm cả 3 nước kia (tạo thành đồ thị đầy đủ $$K_4$$ — cần đúng 4 màu). Bây giờ hãy thử thêm nước thứ 5 sao cho nó chạm *cả 4* nước cũ mà không nhảy qua biên giới hay đục hầm xuyên giấy: bạn sẽ bị nhốt ngay lập tức, vì đồ thị đầy đủ $$K_5$$ **không thể vẽ phẳng** trên tờ giấy!
+Hãy thử tự tay vẽ một bản đồ cần nhiều màu nhất có thể trên tờ giấy. Bạn đặt 3 nước đôi một tiếp giáp nhau (dễ, cần 3 màu). Bạn bao bọc chúng bằng nước thứ 4 chạm cả 3 nước kia (tạo thành đồ thị đầy đủ $$K_4$$ — cần đúng 4 màu). Bây giờ hãy thử thêm nước thứ 5 sao cho nó chạm *cả 4* nước cũ mà không nhảy qua biên giới hay đục hầm xuyên giấy: bạn sẽ bị nhốt ngay lập tức, vì đồ thị đầy đủ $$K_5$$ **không thể vẽ phẳng** trên tờ giấy.
 
-Điều này sinh ra một trực giác rất hấp dẫn nhưng lại **sai**: nhiều người nghĩ *"không có 5 nước đôi một chạm nhau thì chắc chắn 4 màu là đủ"*. Thực tế, trong lý thuyết đồ thị tồn tại những đồ thị thậm chí không có hình tam giác ($$K_3$$) nào mà vẫn cần 4, 5 hay 100 màu! Bản đồ phẳng phức tạp hơn thế nhiều: các ràng buộc màu lan truyền dây chuyền từ đầu này sang đầu kia của bản đồ. Chính vì những chuỗi lan truyền màu (*chuỗi Kempe*) có thể đan chéo và vô hiệu hóa lẫn nhau nên chứng minh nổi tiếng năm 1879 của Kempe đã sụp đổ ở bước tưởng như hiển nhiên nhất.
+Điều này sinh ra một trực giác rất hấp dẫn nhưng lại **sai**: nhiều người nghĩ *"không có 5 nước đôi một chạm nhau thì chắc chắn 4 màu là đủ"*. Thực tế, trong lý thuyết đồ thị tồn tại những đồ thị thậm chí không có hình tam giác ($$K_3$$) nào mà vẫn cần 4, 5 hay 100 màu. Bản đồ phẳng phức tạp hơn thế nhiều: các ràng buộc màu lan truyền dây chuyền từ đầu này sang đầu kia của bản đồ. Chính vì những chuỗi lan truyền màu (*chuỗi Kempe*) có thể đan chéo và vô hiệu hóa lẫn nhau nên chứng minh nổi tiếng năm 1879 của Kempe đã sụp đổ ở bước tưởng như hiển nhiên nhất.
 
 ### Phát biểu chuẩn
 
@@ -85,7 +43,7 @@ Giả sử (để đi đến mâu thuẫn) có một đồ thị phẳng không 
 - **Cấu hình rút gọn được:** Một mảnh cục bộ không thể xuất hiện trong phản ví dụ tối thiểu $$G$$, vì sự có mặt của nó cho phép ta dựng cách tô 4 màu cho $$G$$ từ cách tô 4 màu của đồ thị nhỏ hơn.
 - **Tập không tránh được:** Một danh sách hữu hạn $$\mathcal{U} = \{C_1, \ldots, C_N\}$$ sao cho **mọi** phản ví dụ tối thiểu bắt buộc phải chứa ít nhất một $$C_i \in \mathcal{U}$$.
 
-Nếu chứng minh được **mọi** cấu hình trong tập không tránh được $$\mathcal{U}$$ đều rút gọn được, thì không thể có phản ví dụ tối thiểu nào tồn tại — định lý được chứng minh!
+Nếu chứng minh được **mọi** cấu hình trong tập không tránh được $$\mathcal{U}$$ đều rút gọn được, thì không thể có phản ví dụ tối thiểu nào tồn tại — định lý được chứng minh.
 
 ---
 
@@ -113,17 +71,17 @@ Xét một đồ thị phẳng đã **tam giác hóa** (thêm cạnh đến khi 
 | **Bát diện đều** | $$6$$ | $$12$$ | $$8$$ | $$6 - 12 + 8 = 2$$ | Mọi đỉnh bậc $$4$$ | $$6 \times (6 - 4) = \mathbf{12}$$ |
 | **Nhị thập diện đều** | $$12$$ | $$30$$ | $$20$$ | $$12 - 30 + 20 = 2$$ | Mọi đỉnh bậc $$5$$ | $$12 \times (6 - 5) = \mathbf{12}$$ |
 
-Vì tổng điện tích luôn bằng **$$+12 > 0$$**, nên **chắc chắn phải có ít nhất một đỉnh bậc $$\le 5$$** (nếu mọi đỉnh đều có bậc $$\ge 6$$ thì tổng sẽ $$\le 0$$, mâu thuẫn!).
+Vì tổng điện tích luôn bằng **$$+12 > 0$$**, nên **chắc chắn phải có ít nhất một đỉnh bậc $$\le 5$$** (nếu mọi đỉnh đều có bậc $$\ge 6$$ thì tổng sẽ $$\le 0$$, mâu thuẫn.).
 
 ### Bước 2: Thử rút gọn đỉnh bậc $$\le 3$$ và chuỗi Kempe cho Định lý Năm Màu
-- **Đỉnh bậc $$\le 3$$ (cho 4 màu):** Nếu $$G$$ có đỉnh $$v$$ bậc $$\le 3$$, xóa tạm $$v$$ để được $$G - v$$ (tô được bằng 4 màu). Lắp $$v$$ lại: $$3$$ láng giềng của $$v$$ dùng tối đa $$3$$ màu, nên chắc chắn còn trống ít nhất $$1$$ màu cho $$v$$! Vậy đỉnh bậc $$\le 3$$ rút gọn được ngay.
+- **Đỉnh bậc $$\le 3$$ (cho 4 màu):** Nếu $$G$$ có đỉnh $$v$$ bậc $$\le 3$$, xóa tạm $$v$$ để được $$G - v$$ (tô được bằng 4 màu). Lắp $$v$$ lại: $$3$$ láng giềng của $$v$$ dùng tối đa $$3$$ màu, nên chắc chắn còn trống ít nhất $$1$$ màu cho $$v$$ Vậy đỉnh bậc $$\le 3$$ rút gọn được ngay.
 - **Đỉnh bậc $$5$$ (chứng minh Năm Màu bằng tay):** Giả sử có 5 màu (Đỏ, Xanh dương, Xanh lá, Vàng, Tím) và đỉnh $$v$$ có 5 láng giềng xếp vòng tròn theo chiều kim đồng hồ $$v_1$$ (Đỏ), $$v_2$$ (Xanh dương), $$v_3$$ (Xanh lá), $$v_4$$ (Vàng), $$v_5$$ (Tím).
   - Xét tất cả các đỉnh chỉ mang màu **Đỏ hoặc Xanh lá** nối thành mạng liên thông bắt đầu từ $$v_1$$ (gọi là **chuỗi Kempe Đỏ–Xanh lá**).
-  - *Trường hợp A:* Chuỗi này **không chạm tới $$v_3$$**. Ta chỉ việc đảo toàn bộ màu Đỏ $$\leftrightarrow$$ Xanh lá trên chuỗi đó: $$v_1$$ chuyển thành Xanh lá, các láng giềng còn lại giữ nguyên → màu Đỏ trống ra cho $$v$$!
-  - *Trường hợp B:* Chuỗi này **nối liền $$v_1$$ với $$v_3$$**. Vì đồ thị phẳng, chuỗi Đỏ–Xanh lá cộng với đường $$v_1 - v - v_3$$ tạo thành một **bức tường khép kín** nhốt $$v_2$$ (Xanh dương) ở bên trong và $$v_4$$ (Vàng) ở bên ngoài! Do đó chuỗi Kempe **Xanh dương–Vàng** xuất phát từ $$v_2$$ **không thể nào vượt tường sang tới $$v_4$$** — ta đảo Xanh dương $$\leftrightarrow$$ Vàng quanh $$v_2$$ để giải phóng màu Xanh dương cho $$v$$!
+  - *Trường hợp A:* Chuỗi này **không chạm tới $$v_3$$**. Ta chỉ việc đảo toàn bộ màu Đỏ $$\leftrightarrow$$ Xanh lá trên chuỗi đó: $$v_1$$ chuyển thành Xanh lá, các láng giềng còn lại giữ nguyên → màu Đỏ trống ra cho $$v$$
+  - *Trường hợp B:* Chuỗi này **nối liền $$v_1$$ với $$v_3$$**. Vì đồ thị phẳng, chuỗi Đỏ–Xanh lá cộng với đường $$v_1 - v - v_3$$ tạo thành một **bức tường khép kín** nhốt $$v_2$$ (Xanh dương) ở bên trong và $$v_4$$ (Vàng) ở bên ngoài. Do đó chuỗi Kempe **Xanh dương–Vàng** xuất phát từ $$v_2$$ **không thể nào vượt tường sang tới $$v_4$$** — ta đảo Xanh dương $$\leftrightarrow$$ Vàng quanh $$v_2$$ để giải phóng màu Xanh dương cho $$v$$
 
 ### Bước 3: Vì sao mẹo đó gãy khi chỉ có 4 màu — và Discharging ra đời
-Khi chỉ có 4 màu, 5 láng giềng của $$v$$ phải lặp lại ít nhất một cặp màu (chẳng hạn $$v_1, v_3$$ cùng màu Đỏ, còn $$v_2, v_4, v_5$$ mang 3 màu kia). Nếu ta cần thực hiện *hai* phép đổi chuỗi Kempe đồng thời, chuỗi thứ nhất có thể làm hỏng cấu trúc chặn của chuỗi thứ hai (chính là lỗ hổng 11 năm của Kempe!). Vì đỉnh bậc $$5$$ đơn lẻ không tự rút gọn được cho 4 màu, Appel và Haken phải dùng **discharging** (chia bớt điện tích $$+1$$ của đỉnh bậc $$5$$ sang các đỉnh bậc $$\ge 7$$ đang âm, giữ tổng bằng $$+12$$) để ép đồ thị phải chứa một trong **1.936 cụm cấu hình lớn hơn** (như hai đỉnh bậc 5 kề nhau kèm vòng bao quanh), rồi dùng máy tính chứng minh từng cụm đều rút gọn được!
+Khi chỉ có 4 màu, 5 láng giềng của $$v$$ phải lặp lại ít nhất một cặp màu (chẳng hạn $$v_1, v_3$$ cùng màu Đỏ, còn $$v_2, v_4, v_5$$ mang 3 màu kia). Nếu ta cần thực hiện *hai* phép đổi chuỗi Kempe đồng thời, chuỗi thứ nhất có thể làm hỏng cấu trúc chặn của chuỗi thứ hai (chính là lỗ hổng 11 năm của Kempe.). Vì đỉnh bậc $$5$$ đơn lẻ không tự rút gọn được cho 4 màu, Appel và Haken phải dùng **discharging** (chia bớt điện tích $$+1$$ của đỉnh bậc $$5$$ sang các đỉnh bậc $$\ge 7$$ đang âm, giữ tổng bằng $$+12$$) để ép đồ thị phải chứa một trong **1.936 cụm cấu hình lớn hơn** (như hai đỉnh bậc 5 kề nhau kèm vòng bao quanh), rồi dùng máy tính chứng minh từng cụm đều rút gọn được.
 
 ---
 
@@ -161,7 +119,7 @@ Bài học về phương pháp: *ý tưởng chứng minh có thể bao gồm vi
 
 ## 8. Định lý *không* nói gì
 
-- Nó không khẳng định mọi bản đồ trên mọi mặt đều tô được bằng 4 màu; số màu cần thiết thay đổi theo giống của mặt (công thức Heawood cho giống cao hơn — ví dụ trên bề mặt chiếc bánh donut/hình xuyến, có những bản đồ cần tới **7 màu**!).
+- Nó không khẳng định mọi bản đồ trên mọi mặt đều tô được bằng 4 màu; số màu cần thiết thay đổi theo giống của mặt (công thức Heawood cho giống cao hơn — ví dụ trên bề mặt chiếc bánh donut/hình xuyến, có những bản đồ cần tới **7 màu**.).
 - Nó không cho một thuật toán thực tế nhanh nhất cho mọi trường hợp.
 - Nó không nói mọi bản đồ *cần* bốn màu; chỉ nói bốn màu luôn đủ, còn ba màu thì không phải lúc nào cũng đủ.
 - Nó không đồng nhất với **Định lý Năm Màu**, vốn có một chứng minh cổ điển ngắn.
@@ -179,8 +137,6 @@ Bài học về phương pháp: *ý tưởng chứng minh có thể bao gồm vi
 ---
 
 ## Kiến thức rút ra từ phần tìm hiểu video
-
-Tóm tắt dùng khi thảo luận (đối chiếu với nguồn viết; **không bịa nội dung transcript**). Gói: `research/video-research/four-color-proof/analysis.md`.
 
 ### Tình trạng
 
@@ -200,32 +156,7 @@ Mọi đồ thị phẳng đều tô được bằng 4 màu (tương đương, m
 - Nghĩ rằng *mọi* bản đồ đều cần 4 màu (nhiều bản đồ cần ít hơn; 4 là cận trên cho trường hợp xấu nhất).
 - Đánh đồng "có máy tính hỗ trợ" với "chưa được kiểm chứng" sau khi đã có các kiểm tra hiện đại.
 
-
 ---
-
-## Nguồn video (gói math-video-researcher)
-
-Dùng video để **định hướng và làm quen với cách nghiên cứu**, không thay cho chứng minh hay bài báo gốc khi cần khẳng định quan trọng. Chi tiết xếp hạng: `research/video-research/four-color-proof/`.
-
-**Thứ tự gợi ý**
-
-1. **Định hướng** — Numberphile — Four Color Map Theorem (James Grime): [https://www.youtube.com/watch?v=NgbK43jB4rQ](https://www.youtube.com/watch?v=NgbK43jB4rQ).  
-2. **Ý chính** — Quanta — Math's Map Coloring Problem / first computer-assisted proof: [https://www.youtube.com/watch?v=h7kqlYUV1l8](https://www.youtube.com/watch?v=h7kqlYUV1l8).  
-3. **Làm rõ khái niệm** — Up and Atom — Four Color Theorem: What Counts as a Proof?: [https://www.youtube.com/watch?v=42-ws3bkrKM](https://www.youtube.com/watch?v=42-ws3bkrKM).  
-4. **Phụ** — Numberphile2 — Four Color extra footage: [https://www.youtube.com/watch?v=laMkuPrad3s](https://www.youtube.com/watch?v=laMkuPrad3s).  
-
-**Nhắc tình trạng:** **Đã được chứng minh** (Appel–Haken, 1976; sau đó được đơn giản hóa và kiểm chứng bởi Robertson cùng cộng sự, và bằng các bản hình thức hóa có máy kiểm tra). Cuộc tranh luận triết học về chứng minh có máy tính tách biệt với tình trạng của định lý.
-
----
-
-
-### Transcript và khung hình (trích theo lô)
-
-Transcript caption và unit theo thời gian: `research/video-research/four-color-proof/transcripts/` · trạng thái: `research/video-research/four-color-proof/TRANSCRIPT_STATUS.md` · danh sách master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Frame mẫu video]({{ site.baseurl }}/img/video_research/nonflagships/four-color-proof_NgbK43jB4rQ_thumb.jpg)
-
-*Hình. Khung hình mẫu từ video chính của gói (xem gói nghiên cứu để biết mốc thời gian).*
 
 ## Tài liệu
 
@@ -236,9 +167,6 @@ Transcript caption và unit theo thời gian: `research/video-research/four-colo
 5. Trong tuyển tập: [Euler–Königsberg]({{ site.baseurl }}/contents/vi/chapter05/05_05_Euler_Konigsberg/).
 
 ---
-
-
-Danh mục URL đầy đủ: `research/video-research/four-color-proof/references.md`.
 
 ### Video (lộ trình gợi ý)
 
@@ -257,17 +185,8 @@ Danh mục URL đầy đủ: `research/video-research/four-color-proof/reference
 
 ### Trong tuyển tập
 
-- Gói: `research/video-research/four-color-proof/` (đặc biệt `references.md`, `learning_path.md`).
-
-## Hướng đi tiếp
-
-- Đọc một cách triển khai discharging với tập không tránh được đồ chơi nhỏ.
-- Tìm hiểu số màu trên mặt xuyến (torus) và các mặt khác.
-- Thử xem trình hỗ trợ chứng minh mã hóa việc phân nhánh trường hợp hữu hạn như thế nào.
-- Ghi lại một câu hỏi chính xác mà bạn vẫn còn thắc mắc.
-
 ## Video tham khảo
 
 - **Xem trước** — [The Four Color Map Theorem - Numberphile](https://www.youtube.com/watch?v=NgbK43jB4rQ) — Numberphile, tiếng Anh. Video định hướng cho mục tiêu của bài: phát biểu Định lý Bốn Màu ở dạng bản đồ và dạng đồ thị.
 - [The Map Coloring Puzzle That Changed Mathematics](https://www.youtube.com/watch?v=h7kqlYUV1l8) — Quanta Magazine, tiếng Anh. Xem lượt thứ hai, khi ý chính đã rõ.
-- [The Four Color Theorem - What Counts as a Proof?](https://www.youtube.com/watch?v=42-ws3bkrKM) — Up and Atom, tiếng Anh. Góc nhìn bổ sung sau hai video đầu.
+- [The Four Color Theorem - What Counts as a Proof?](https://www.youtube.com/watch?v=42-ws3bkrKM) — Up and Atom, tiếng Anh. Cách tiếp cận bổ sung sau hai video đầu.

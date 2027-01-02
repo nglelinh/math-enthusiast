@@ -8,43 +8,7 @@ categories:
 - chapter05
 ---
 
-More than two and a half millennia ago, the Pythagoreans of ancient Greece held a near-religious conviction: *"All is number"*—meaning every length, musical harmony, and cosmic proportion could be captured by a **ratio of two whole numbers**. Yet hiding inside the simplest geometric figure imaginable—a square of side $$1$$—lurked a rebel: a diagonal of length $$\sqrt{2}$$ that refused to be measured by any common ruler.
-
-Legend says that when Hippasus of Metapontum exposed this "unspeakable" (*alogon*) secret, it triggered the first foundational crisis in mathematics. Even today, the proof remains one of the finest first arguments in all of mathematics: in just a handful of lines, pure **even-and-odd parity** splits the assumption of rationality wide open.
-
-**Lesson roadmap:** Key ideas (number-system tower, $$p$$-adic valuation, infinite descent) → The common-ruler paradox and Pell’s near-miss fractions → The classical lowest-terms proof → Explanation: hand-checking three perspectives ($$2$$-adic valuation $$v_2$$, geometric two-squares descent, and why $$\sqrt{4}$$ escapes) → Generalizing to $$\sqrt{p}$$ and extending number systems.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- State and prove that $$\sqrt{2}$$ is irrational via the even-even contradiction in lowest terms.
-- Explain why “lowest terms” (or an equivalent minimality) is essential to the argument.
-- Relate the proof to infinite descent and to divisibility by 2.
-- Adapt the idea to $$\sqrt{3}$$ or to $$\sqrt{p}$$ for a prime $$p$$, noting where the same parity trick needs generalization.
-- Avoid confusions such as “$$\sqrt{2}$$ is irrational because its decimal never ends.”
-- Write a clean proof-idea narrative for practice.
-
-**Prerequisites.** Integers, even and odd, fractions in lowest terms, and the statement $$p^2=2q^2$$ as the algebraic form of $$\sqrt{2}=p/q$$. Proof by contradiction.
-
----
-
-## Key ideas: Number Systems, $$p$$-adic Valuation, and Infinite Descent
-
-To see why such a brief proof sits beside Euclid and Gödel, place it on three main parts of **Number Theory** and **Algebra**:
-
-### 1. The Tower of Number Systems ($$\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R} \subset \mathbb{C}$$)
-Whenever a natural operation hits a wall, mathematics expands the universe of numbers: counting $$\mathbb{N}$$ cannot always subtract (inventing $$\mathbb{Z}$$); integers cannot always divide (inventing $$\mathbb{Q}$$); rationals leave "gaps" like the diagonal $$\sqrt{2}$$ (inventing $$\mathbb{R}$$); and $$x^2 + 1 = 0$$ invents $$\mathbb{C}$$. Inside the irrationals, $$\sqrt{2}$$ is an **algebraic number** (root of $$x^2 - 2 = 0$$), unlike **transcendental numbers** such as $$\pi$$ and $$e$$ (roots of no integer polynomial at all).
-
-### 2. Divisibility and $$p$$-adic Valuation ($$v_p$$)
-Modern number theory upgrades "even vs. odd" to counting the **highest power of a prime $$p$$** dividing an integer $$n$$—its **$$p$$-adic valuation** $$v_p(n)$$. For instance, $$v_2(12) = v_2(2^2 \cdot 3) = 2$$ and $$v_2(24) = v_2(2^3 \cdot 3) = 3$$. Because $$v_p(ab) = v_p(a) + v_p(b)$$, the valuation of any square $$v_p(a^2) = 2v_p(a)$$ is **always even**—a one-line weapon that destroys $$p^2 = 2q^2$$ on sight.
-
-### 3. Well-Ordering and Infinite Descent
-The positive integers $$\mathbb{N}^*$$ have a hard floor at $$1$$: **no strictly decreasing sequence of positive integers can go on forever** ($$a_1 > a_2 > a_3 > \cdots > 0$$ is impossible). **Infinite descent** (later perfected by Fermat for $$a^4 + b^4 = c^4$$) turns that floor into a proof engine: if any hypothetical solution forces a strictly smaller positive integer solution, no solution can exist.
-
----
+The fractions $$\frac{3}{2}, \frac{7}{5}, \frac{17}{12}, \frac{41}{29}$$ approximate $$\sqrt{2}$$ ever more closely, with $$p^2 - 2q^2$$ alternating between $$+1$$ and $$-1$$—yet no pair of positive integers $$(p, q)$$ satisfies $$p^2 - 2q^2 = 0$$. Below are three short proofs of the irrationality of $$\sqrt{2}$$ (parity, $$2$$-adic valuation $$v_2$$, and geometric descent), together with the $$\sqrt{4}$$ test showing exactly where the argument breaks when $$2$$ is replaced by a square.
 
 ## 1. From the "Finer Ruler" Paradox to Incommensurability
 
@@ -59,7 +23,7 @@ In engineering and daily life, it feels obvious that if we keep subdividing a ru
 | $$5$$ | $$41/29$$ | $$1.41379$$ | $$1681$$ | $$1682$$ | $$-1$$ |
 | $$6$$ | $$99/70$$ | $$1.41429$$ | $$9801$$ | $$9800$$ | $$+1$$ |
 
-We can get arbitrarily close to $$\sqrt{2} \approx 1.41421356\ldots$$, yet the integer equation $$p^2 = 2q^2$$ **always misses by at least $$1$$**! Two lengths are **commensurable** if a common unit measures both an integer number of times; the theorem below proves the side and diagonal of a square are forever incommensurable.
+We can get arbitrarily close to $$\sqrt{2} \approx 1.41421356\ldots$$, yet the integer equation $$p^2 = 2q^2$$ **always misses by at least $$1$$**. Two lengths are **commensurable** if a common unit measures both an integer number of times; the theorem below proves the side and diagonal of a square are forever incommensurable.
 
 ---
 
@@ -101,7 +65,6 @@ Thus $$q^2$$ is even, so $$q$$ is even. Now $$2$$ divides both $$p$$ and $$q$$, 
 
 A picture of infinite descent: if a squared equals twice b squared, two squares of side b cover the square of side a, and the overlap and the gaps give smaller integer sides.
 
-
 ## 4. Explanation: Three Hand-Verifiable Perspectives
 
 To see past the three lines of algebra and feel the deeper structure, verify three concrete calculations by hand:
@@ -111,7 +74,7 @@ Pick any two positive integers—say $$p = 12 = 2^2 \cdot 3$$ and $$q = 10 = 2^1
 - Left side: $$p^2 = 144 = 2^4 \cdot 9 \implies v_2(p^2) = 4$$ (**even**).
 - Right side: $$2q^2 = 200 = 2^3 \cdot 25 \implies v_2(2q^2) = 1 + 2(1) = 3$$ (**odd**).
 
-In general, for *every* positive integer pair $$(p, q)$$, $$v_2(p^2) = 2v_2(p)$$ is **even** while $$v_2(2q^2) = 1 + 2v_2(q)$$ is **odd**. No integer can have an exponent of $$2$$ that is simultaneously even and odd!
+In general, for *every* positive integer pair $$(p, q)$$, $$v_2(p^2) = 2v_2(p)$$ is **even** while $$v_2(2q^2) = 1 + 2v_2(q)$$ is **odd**. No integer can have an exponent of $$2$$ that is simultaneously even and odd.
 
 ### Perspective 2: Verify the Geometric Two-Squares Descent (Tennenbaum / Apostol)
 Suppose $$(a, b)$$ is the *smallest* positive integer pair satisfying $$a^2 = 2b^2$$ (one $$a \times a$$ square has the exact area of two $$b \times b$$ squares). Since $$1 < \sqrt{2} < 2$$, we have $$b < a < 2b$$.
@@ -125,14 +88,14 @@ Suppose $$(a, b)$$ is the *smallest* positive integer pair satisfying $$a^2 = 2b
 - **Verify the algebra by hand:**
   - Left side: $$(2b - a)^2 = 4b^2 - 4ab + a^2$$.
   - Right side: $$2(a - b)^2 = 2a^2 - 4ab + 2b^2$$.
-  - Cancel $$-4ab$$ from both sides: $$4b^2 + a^2 = 2a^2 + 2b^2 \iff 2b^2 = a^2$$ (exact identity!).
-- Yet $$a' = 2b - a < a$$ and $$b' = a - b < b$$ form a **strictly smaller** positive integer solution—contradicting minimality!
+  - Cancel $$-4ab$$ from both sides: $$4b^2 + a^2 = 2a^2 + 2b^2 \iff 2b^2 = a^2$$ (exact identity.).
+- Yet $$a' = 2b - a < a$$ and $$b' = a - b < b$$ form a **strictly smaller** positive integer solution—contradicting minimality.
 
 ### Perspective 3: Sanity Check — Why Does the Proof Break for $$\sqrt{4}$$?
 Try running the same argument on $$p^2 = 4q^2$$:
 - The right side is divisible by $$4 \implies 4 \mid p^2$$.
-- But "$$4 \mid p^2 \Rightarrow 4 \mid p$$" is **FALSE!** (For $$p = 2, q = 1$$, $$p^2 = 4$$ is divisible by $$4$$ even though $$p = 2$$ is not.)
-- In valuation language: $$v_2(4q^2) = 2 + 2v_2(q)$$ is **even**, matching $$v_2(p^2) = 2v_2(p)$$—so $$\sqrt{4} = 2$$ safely survives!
+- But "$$4 \mid p^2 \Rightarrow 4 \mid p$$" is **FALSE.** (For $$p = 2, q = 1$$, $$p^2 = 4$$ is divisible by $$4$$ even though $$p = 2$$ is not.)
+- In valuation language: $$v_2(4q^2) = 2 + 2v_2(q)$$ is **even**, matching $$v_2(p^2) = 2v_2(p)$$—so $$\sqrt{4} = 2$$ safely survives.
 
 ---
 
@@ -182,8 +145,6 @@ Terence Tao, in a [Big Think conversation](https://www.youtube.com/watch?v=OOMx2
 
 ## Knowledge extracted from video research
 
-Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/irrationality-sqrt2/analysis.md`.
-
 ### Status
 
 **Proved** (classical Pythagorean / Euclidean tradition). Many independent proofs (parity, descent, unique factorization, geometric Apostol).
@@ -202,32 +163,7 @@ $$\sqrt{2}$$ is irrational: if $$a/b$$ in lowest terms with $$a^2=2b^2$$, then $
 - Thinking the proof only works for √2 and not primes $$p\equiv 3\pmod 4$$ etc. without adapting the parity argument.
 - Confusing irrationality with transcendence.
 
-
 ---
-
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as substitutes for primary proofs or papers when a claim is load-bearing. Full ranking and Mode B notes: `research/video-research/irrationality-sqrt2/`.
-
-**Recommended order**
-
-1. **Orientation** — D!NG — A Proof That The Square Root of Two Is Irrational: [https://www.youtube.com/watch?v=LmpLlcNjPj0](https://www.youtube.com/watch?v=LmpLlcNjPj0).  
-2. **Core** — Wrath of Math — Most Beautiful Proof √2 irrational (Apostol geometric): [https://www.youtube.com/watch?v=NegYPgMAua4](https://www.youtube.com/watch?v=NegYPgMAua4).  
-3. **Survey** — Tipping Point Math — 5 Best Proofs √2 irrational: [https://www.youtube.com/watch?v=zEXcsZo4hOQ](https://www.youtube.com/watch?v=zEXcsZo4hOQ).  
-4. **Foundation** — Khan Academy — Proof √2 is irrational: [https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:irrational-numbers/x2f8bb11595b61c86:proofs-concerning-irrational-numbers/v/proof-that-square-root-of-2-is-irrational](https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:irrational-numbers/x2f8bb11595b61c86:proofs-concerning-irrational-numbers/v/proof-that-square-root-of-2-is-irrational).  
-
-**Status reminder:** **Proved** (classical Pythagorean / Euclidean tradition). Many independent proofs (parity, descent, unique factorization, geometric Apostol).
-
----
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/irrationality-sqrt2/transcripts/` · status: `research/video-research/irrationality-sqrt2/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/irrationality-sqrt2_NegYPgMAua4_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
 
 ## References
 
@@ -239,12 +175,9 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 
 ---
 
-
-Full URL bibliography from video research: `research/video-research/irrationality-sqrt2/references.md`.
-
 ### Videos (recommended path)
 
-- D!NG — A Proof That The Square Root of Two Is Irrational (ORIENTATION): https://www.youtube.com/watch?v=LmpLlcNjPj0
+- D.NG — A Proof That The Square Root of Two Is Irrational (ORIENTATION): https://www.youtube.com/watch?v=LmpLlcNjPj0
 - Wrath of Math — Most Beautiful Proof √2 irrational (Apostol geometric) (CORE): https://www.youtube.com/watch?v=NegYPgMAua4
 - Tipping Point Math — 5 Best Proofs √2 irrational (SURVEY): https://www.youtube.com/watch?v=zEXcsZo4hOQ
 - Khan Academy — Proof √2 is irrational (FOUNDATION): https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:irrational-numbers/x2f8bb11595b61c86:proofs-concerning-irrational-numbers/v/proof-that-square-root-of-2-is-irrational
@@ -259,16 +192,7 @@ Full URL bibliography from video research: `research/video-research/irrationalit
 
 ### In this collection
 
-- Research pack: `research/video-research/irrationality-sqrt2/` (especially `references.md`, `learning_path.md`).
-
-## Further directions
-
-- Generalize to $$\sqrt{n}$$ for non-square $$n$$.  
-- Explore continued fractions for $$\sqrt{2}$$ as the constructive twin of irrationality (best rational approximations).  
-- Compare with irrationality of $$e$$ and $$\pi$$ (harder; different toolkits).  
-- Note one precise question you still have—good questions are part of mathematical practice.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [The Most Beautiful Proof sqrt(2) is Irrational](https://www.youtube.com/watch?v=NegYPgMAua4) — Wrath of Math, English. Watch first. “The Most Beautiful Proof sqrt(2) is Irrational” orients the lesson’s aim: State and prove that $$\sqrt{2}$$ is irrational via the even-even contradiction in lowest terms.
 - [The 5 Best Proofs that the Square Root of 2 is Irrational](https://www.youtube.com/watch?v=zEXcsZo4hOQ) — Tipping Point Math, English. A second pass once the main claim is in view: State and prove that $$\sqrt{2}$$ is irrational via the even-even contradiction in lowest terms.

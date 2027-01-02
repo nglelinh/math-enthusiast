@@ -8,50 +8,7 @@ categories:
 - chapter05
 ---
 
-Imagine a confident skeptic dropping two enormous directories onto your desk. The first, they boast, lists **every prime number** in existence—not a single one missing. The second, an endless ledger with pages numbered $$1, 2, 3, \ldots$$, lists **every real number** between $$0$$ and $$1$$.
-
-You do not need to argue for hours, and you certainly do not need to check every page. For each directory, mathematics hands you a single razor-sharp move: use the skeptic’s own book to manufacture an outsider that **cannot possibly appear anywhere inside it**.
-
-That is the story of two masterpieces separated by more than two millennia, placed side by side as this **Section 5 flagship**:
-
-1. **Euclid (c. 300 BCE):** given any finite list of primes, build a number that forces a brand-new prime outside the list.
-2. **Georg Cantor (late 19th century):** given any countable list of reals, build a real number that disagrees with every row on the diagonal.
-
-Both proofs fit on half a page. Both reshaped what humanity knows about numbers and infinity. If you carry away only one sentence from this lecture, make it this: *a proof can be tiny and still world-changing when its construction escapes every allegedly complete inventory.*
-
-**Lesson roadmap:** Key ideas (number theory, set theory, escape constructions) → Part I: Euclid and infinitely many primes → Explanation: hand-checking Euclid’s machine through $$30031 = 59 \times 509$$ and primes of the form $$4k+3$$ → Part II: Cantor and uncountability of the reals → Side-by-side comparison → Writing a proof-idea narrative.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Write Euclid’s argument as assumption → construction → contradiction, with correct modular intuition (remainder 1 when dividing by each listed prime).
-- Explain why Euclid’s proof shows *infinitude*, not a formula for the $$n$$th prime, and why $$N$$ itself need not be prime.
-- Reconstruct Cantor’s diagonal idea and explain why it shows that no complete listing of reals exists.
-- Compare the two proofs as **escape constructions** against a “too small” inventory—finite primes versus countable reals.
-- Distinguish the *idea of a proof* from *full technical hygiene* (unique decimals, base representation, existence of prime factors).
-- Produce a short **proof-idea narrative** for practice.
-
-**Prerequisites.** Comfort with proof by contradiction; familiarity with prime numbers and with writing numbers as infinite decimals (or binary expansions) at a naive level. No measure theory or formal set theory is required.
-
----
-
-## Key ideas: Number Theory, Set Theory, and Escape Constructions
-
-Before walking through the proofs, let us place both theorems on the map of university mathematics so you can see what each field actually studies and why their proof strategies rhyme:
-
-### 1. What Is Number Theory and What Does It Study?
-Just as chemistry studies matter through periodic-table elements, **number theory** studies the integers $$\mathbb{Z}$$ through their multiplicative atoms: the **prime numbers**. By the **Fundamental Theorem of Arithmetic**, every integer greater than $$1$$ factors uniquely into primes. Number theory asks deceptively simple questions about these atoms: Are there infinitely many? How fast do they thin out? Are there infinitely many twin primes $$(p, p+2)$$? Beyond pure mathematics, large primes form the security backbone of **RSA public-key cryptography** protecting modern internet traffic.
-
-### 2. What Is Set Theory and What Does It Study?
-By the late nineteenth century, mathematicians needed a rigorous way to compare the sizes of infinite collections—natural numbers $$\mathbb{N}$$, rationals $$\mathbb{Q}$$, real numbers $$\mathbb{R}$$, spaces of functions. **Set theory** measures size (**cardinality**) through **bijections** (exact one-to-one pairings with nothing left over). That single ruler revealed Cantor’s shock: infinity is not one monolith, but an endless hierarchy of strictly larger sizes.
-
-### 3. Proof by Contradiction and Escape Constructions
-When you want to prove no catalogue can ever be complete, you cannot inspect infinitely many catalogues one by one. Instead, you use **reductio ad absurdum**: grant the skeptic an allegedly complete list, then feed that very list into a deterministic recipe that outputs a **witness** guaranteed to sit outside it. Turning an opponent’s claimed inventory against itself is the exact architectural ancestor of Gödel’s incompleteness theorem and Turing’s halting problem.
-
----
+Multiply the first six primes and add $$1$$: $$2\cdot 3\cdot 5\cdot 7\cdot 11\cdot 13 + 1 = 30{,}031$$. This number is **not** prime—it factors as $$59 \times 509$$—yet both prime factors $$59$$ and $$509$$ lie outside the starting list. That exact mechanism is Euclid's proof that infinitely many primes exist: for any finite list $$p_1,\dots,p_k$$, every prime divisor of $$N = p_1\cdots p_k + 1$$ must be a new prime.
 
 ## Part I — Euclid: infinitely many primes
 
@@ -109,12 +66,12 @@ To see why "remainder 1" destroys every finite list—and why $$N$$ itself **nee
 | $$\{2, 3\}$$ | $$6$$ | $$7$$ | Prime | $$7$$ |
 | $$\{2, 3, 5\}$$ | $$30$$ | $$31$$ | Prime | $$31$$ |
 | $$\{2, 3, 5, 7, 11\}$$ | $$2310$$ | $$2311$$ | Prime | $$2311$$ |
-| $$\{2, 3, 5, 7, 11, 13\}$$ | $$30030$$ | $$30031$$ | $$59 \times 509$$ (composite!) | $$59$$ and $$509$$ |
+| $$\{2, 3, 5, 7, 11, 13\}$$ | $$30030$$ | $$30031$$ | $$59 \times 509$$ (composite.) | $$59$$ and $$509$$ |
 
 2. **Step 2 — Verify the first composite case ($$30031$$) by hand:**
    - Multiply step by step: $$2 \times 3 = 6$$; $$6 \times 5 = 30$$; $$30 \times 7 = 210$$; $$210 \times 11 = 2310$$; $$2310 \times 13 = 30030$$. Add $$1$$ to get $$N = 30031$$.
    - Check remainders: since $$30030$$ is divisible by every prime in $$\{2, 3, 5, 7, 11, 13\}$$, dividing $$30031$$ by any of them leaves remainder $$1$$ ($$30031 \equiv 1 \pmod{p_i}$$).
-   - Check the factorization: $$59 \times 509 = 59 \times 500 + 59 \times 9 = 29500 + 531 = 30031$$. Even though $$N$$ is composite, both prime factors $$59$$ and $$509$$ are **guaranteed outsiders**!
+   - Check the factorization: $$59 \times 509 = 59 \times 500 + 59 \times 9 = 29500 + 531 = 30031$$. Even though $$N$$ is composite, both prime factors $$59$$ and $$509$$ are **guaranteed outsiders**.
 
 3. **Step 3 — Adapt the same machine to prove infinitely many primes of the form $$4k + 3$$:**
    Suppose only finitely many primes of the form $$4k+3$$ exist: $$p_1, p_2, \ldots, p_m$$ (say $$\{3, 7, 11\}$$). Define
@@ -122,7 +79,7 @@ To see why "remainder 1" destroys every finite list—and why $$N$$ itself **nee
    M = 4 p_1 p_2 \cdots p_m - 1.
    $$
    - Hand-check $$\{3, 7\}$$: $$M = 4 \cdot 3 \cdot 7 - 1 = 83$$ (a new prime $$\equiv 3 \pmod 4$$).
-   - Hand-check $$\{3, 7, 11\}$$: $$M = 4 \cdot 3 \cdot 7 \cdot 11 - 1 = 923 = 13 \times 71$$. Notice $$13 \equiv 1 \pmod 4$$, while $$71 \equiv 3 \pmod 4$$! Because any product of numbers $$\equiv 1 \pmod 4$$ stays $$\equiv 1 \pmod 4$$, yet $$M \equiv 3 \pmod 4$$, $$M$$ **must** have at least one prime factor $$q \equiv 3 \pmod 4$$. And since $$M \equiv -1 \pmod{p_i}$$, $$q$$ cannot be on the list! One hand calculation shows that Euclid’s proof is a reusable engine, not a one-off trick.
+   - Hand-check $$\{3, 7, 11\}$$: $$M = 4 \cdot 3 \cdot 7 \cdot 11 - 1 = 923 = 13 \times 71$$. Notice $$13 \equiv 1 \pmod 4$$, while $$71 \equiv 3 \pmod 4$$ Because any product of numbers $$\equiv 1 \pmod 4$$ stays $$\equiv 1 \pmod 4$$, yet $$M \equiv 3 \pmod 4$$, $$M$$ **must** have at least one prime factor $$q \equiv 3 \pmod 4$$. And since $$M \equiv -1 \pmod{p_i}$$, $$q$$ cannot be on the list. One hand calculation shows that Euclid’s proof is a reusable engine, not a one-off trick.
 
 ### What the idea *is*
 
@@ -282,8 +239,6 @@ Grade the *clarity of the skeleton*, not ornamental history. A beautiful paragra
 
 ## Knowledge extracted from video research
 
-Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/euclid-infinite-primes/analysis.md`.
-
 ### Status
 
 **Proved** (classical; Euclid, Elements IX.20). Status closed; pedagogy of the *idea* remains active.
@@ -302,35 +257,7 @@ There are infinitely many primes. Proof idea: from finite list $$p_1,\ldots,p_k$
 - Claiming $$N$$ itself is always prime (false; e.g. $$2\cdot3\cdot5\cdot7\cdot11\cdot13+1=30031=59\cdot509$$).
 - Confusing infinitude with a formula for the $$n$$th prime.
 
-
 ---
-
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as substitutes for primary proofs or papers when a claim is load-bearing. Full ranking and Mode B notes: `research/video-research/euclid-infinite-primes/`.
-
-**Recommended order**
-
-1. **Orientation** — Numberphile — Infinite Primes (James Grime / Euclid): [https://www.youtube.com/watch?v=ctC33JAV4FI](https://www.youtube.com/watch?v=ctC33JAV4FI).  
-2. **Core** — blackpenredpen — Euclid's proof infinitely many primes: [https://www.youtube.com/watch?v=816JCX5tKD8](https://www.youtube.com/watch?v=816JCX5tKD8).  
-3. **Foundation** — Wrath of Math — Proof: infinitely many primes: [https://www.youtube.com/watch?v=ZYkZws-23R8](https://www.youtube.com/watch?v=ZYkZws-23R8).  
-4. **Foundation** — Maths and Stats — Number Theory: Infinitude of Primes (Euclid): [https://www.youtube.com/watch?v=YPb0JC18AC4](https://www.youtube.com/watch?v=YPb0JC18AC4).  
-
-**Status reminder:** **Proved** (classical; Euclid, Elements IX.20). Status closed; pedagogy of the *idea* remains active.
-
----
-
-
-### Transcript & frames (flagship extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/euclid-infinite-primes/transcripts/` · status: `research/video-research/euclid-infinite-primes/TRANSCRIPT_STATUS.md` · master list: `research/video-research/FLAGSHIP_TRANSCRIPTS.md`.
-
-Captions are auto-downloaded (yt-dlp); treat as navigation aids, not as a substitute for the lesson text.
-
-
-![Flagship video sample frame]({{ site.baseurl }}/img/video_research/flagships/euclid_numberphile_frame01.jpg)
-
-*Figure. Sample still from a primary flagship video (see pack for timestamps).*
 
 ## References
 
@@ -340,9 +267,6 @@ Captions are auto-downloaded (yt-dlp); treat as navigation aids, not as a substi
 4. Related lessons: [Infinity]({{ site.baseurl }}/contents/en/chapter04/04_02_Infinity/), [Cantor page]({{ site.baseurl }}/contents/en/chapter05/05_03_Cantor_Diagonal/), [Gödel]({{ site.baseurl }}/contents/en/chapter05/05_04_Godel_Incompleteness/).
 
 ---
-
-
-Full URL bibliography from video research: `research/video-research/euclid-infinite-primes/references.md`.
 
 ### Videos (recommended path)
 
@@ -362,14 +286,8 @@ Full URL bibliography from video research: `research/video-research/euclid-infin
 
 ### In this collection
 
-- Research pack: `research/video-research/euclid-infinite-primes/` (especially `references.md`, `learning_path.md`).
-
-## Further directions
-
-Next proof ideas in this section: irrationality of $$\sqrt{2}$$ (parity and descent), Königsberg (modeling and degrees), the Four Color Theorem (finite case analysis and computers), Fermat’s Last Theorem and the Poincaré conjecture as modern epics where the *idea* spans whole fields. Each reuses the discipline practiced here: isolate the construction, state the obstruction, and know the limits of the claim.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Infinite Primes - Numberphile](https://www.youtube.com/watch?v=ctC33JAV4FI) — Numberphile, English. Watch first. “Infinite Primes - Numberphile” orients the lesson’s aim: Write Euclid’s argument as assumption → construction → contradiction, with correct modular intuition (remainder 1 when dividing by each listed prime).
-- [Euclid's proof that there are infinitely many primes! Classic math proof!](https://www.youtube.com/watch?v=816JCX5tKD8) — blackpenredpen, English. A second pass once the main claim is in view: Write Euclid’s argument as assumption → construction → contradiction, with correct modular intuition (remainder 1 when dividing by each listed prime).
+- [Euclid's proof that there are infinitely many primes. Classic math proof.](https://www.youtube.com/watch?v=816JCX5tKD8) — blackpenredpen, English. A second pass once the main claim is in view: Write Euclid’s argument as assumption → construction → contradiction, with correct modular intuition (remainder 1 when dividing by each listed prime).
 - [Proof: There are Infinitely Many Primes (There is no Largest Prime)](https://www.youtube.com/watch?v=ZYkZws-23R8) — Wrath of Math, English. Further depth after the first two, still tied to this lesson: Write Euclid’s argument as assumption → construction → contradiction, with correct modular intuition (remainder 1 when dividing by each listed prime).

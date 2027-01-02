@@ -7,7 +7,6 @@ lang: vi
 categories:
 - chapter05
 ---
-
 Tháng 9 năm 1930, tại thành phố Königsberg — chính quê hương của bài toán bảy cây cầu — đại kiện tướng toán học **David Hilbert** khép lại bài diễn văn nghỉ hưu bằng lời tuyên ngôn vang vọng khắp thế kỷ: *"Wir müssen wissen, wir werden wissen"* — *"Chúng ta phải biết, chúng ta sẽ biết."* Giấc mơ cả đời ông (Chương trình Hilbert) là xây dựng một bộ tiên đề hoàn chỉnh, chặt chẽ tuyệt đối, không bao giờ tự mâu thuẫn, để từ đó có thể chứng minh hoặc bác bỏ **mọi** mệnh đề toán học.
 
 Điều trớ trêu của lịch sử là: ngay ngày hôm trước, tại một bàn tròn nhỏ trong cùng hội nghị ấy, một nhà logic học 24 tuổi trầm lặng đến từ Vienna tên **Kurt Gödel** đã nhẹ nhàng công bố một kết quả làm sụp đổ vĩnh viễn giấc mơ đó.
@@ -15,41 +14,6 @@ Tháng 9 năm 1930, tại thành phố Königsberg — chính quê hương của
 **Các định lý bất toàn của Gödel** (1931) không nói rằng "toán học bị hỏng" hay "không gì chứng minh được". Điều chúng khẳng định sắc bén hơn nhiều: mọi hệ tiên đề hình thức đủ mạnh để làm số học sơ cấp, có tập tiên đề cho được một cách hiệu quả, và nhất quán thì **luôn bất toàn** (tồn tại những mệnh đề mà hệ không chứng minh cũng không bác bỏ được), và hệ đó cũng **không thể tự chứng minh tính nhất quán của chính mình** bằng các công cụ bên trong nó.
 
 **Mạch bài học:** Kiến thức cần nhớ (logic toán, cú pháp vs. ngữ nghĩa, hệ hình thức PA/ZFC) → Lý thuyết hình thức và phát biểu hai định lý → Giải thích: tự tay mã hóa và giải mã số Gödel ($$270$$ và $$808\,500$$) → Từ Nghịch lý Kẻ Nói Dối đến câu tự quy chiếu $$G$$ → Định lý thứ hai → Họ hàng phương pháp đường chéo (Cantor, Turing, Gödel).
-
----
-
-## Mục tiêu học tập
-
-Sau bài này, bạn có thể:
-
-- Phát biểu định lý bất toàn thứ nhất và thứ hai ở dạng không hình thức nhưng chính xác.
-- Giải thích số Gödel là cách biến cú pháp thành số học.
-- Mô tả câu tự quy chiếu ở mức ý chính ("tôi không chứng minh được") và vì sao, nếu lý thuyết nhất quán, câu đó đúng nhưng không chứng minh được.
-- Phân biệt bất toàn với không nhất quán, và với bất khả quyết định theo nghĩa tính toán (có liên quan nhưng không phải một).
-- Tránh các cách diễn giải sai phổ biến (cho rằng mọi chân lý đều tương đối, hoặc cho rằng trí óc con người vượt máy móc mà không có thêm lập luận).
-- Nối tinh thần đường chéo với Cantor và với các kết quả về tính toán được sau này.
-
-**Kiến thức cần có.** Quen với ý tưởng chứng minh hình thức là một chuỗi ký hiệu hữu hạn theo quy tắc, và số học cơ bản. Không cần học logic trước; ta chỉ làm ở mức ý tưởng.
-
----
-
-## Kiến thức cần nhớ: Logic toán, Chứng minh hình thức và Tính tính toán được là gì?
-
-Nhiều sinh viên tốt nghiệp đại học từng nghe về Định lý Gödel qua các bài viết phổ thông nhưng vẫn thấy mơ hồ vì thiếu ba phần chính của **Logic toán (Mathematical Logic)**:
-
-### 1. Cú pháp (Syntax) so với Ngữ nghĩa (Semantics)
-Logic toán tách bạch rạch ròi hai thế giới tưởng như hòa làm một:
-- **Thế giới cú pháp ($$\vdash$$):** Giống như một trò chơi đẩy ký hiệu hoàn toàn cơ học theo luật định. Từ một danh sách công thức gốc (*tiên đề*), ta áp dụng các quy tắc suy diễn hữu hạn để viết ra công thức mới. Ta viết $$T \vdash \varphi$$ nghĩa là "có tồn tại một chuỗi bước hợp lệ trong hệ $$T$$ kết thúc ở $$\varphi$$" — không cần biết $$\varphi$$ có ý nghĩa gì.
-- **Thế giới ngữ nghĩa ($$\models$$):** Nói về việc mệnh đề $$\varphi$$ có thực sự **đúng** trong thế giới các số tự nhiên $$\mathbb{N} = \{0, 1, 2, \ldots\}$$ hay không (viết $$\mathbb{N} \models \varphi$$).
-
-### 2. Hệ tiên đề hình thức (Formal System) và ba phẩm chất của Chương trình Hilbert
-Một hệ hình thức như **Số học Peano (PA)** hay **Lý thuyết tập hợp ZFC** giống như một trình biên dịch nghiêm ngặt kiểm tra tính hợp lệ của từng dòng chứng minh. Chương trình Hilbert kỳ vọng xây dựng một hệ $$T$$ thỏa mãn đồng thời ba phẩm chất:
-- **Nhất quán (Consistent):** Không bao giờ chứng minh được cả $$\varphi$$ lẫn $$\neg \varphi$$ (không sinh ra mâu thuẫn kiểu $$0 = 1$$).
-- **Đầy đủ (Complete):** Với mọi câu $$\varphi$$ viết được trong ngôn ngữ của $$T$$, hệ phải chứng minh được ít nhất một trong hai: $$T \vdash \varphi$$ hoặc $$T \vdash \neg\varphi$$.
-- **Tiên đề hóa hiệu quả (Effectively axiomatized):** Có thuật toán hữu hạn nhận diện một dòng có phải tiên đề hay không.
-
-### 3. Tính tính toán được (Computability) và ranh giới giữa Chân lý với Chứng minh
-Định lý bất toàn thứ nhất của Gödel khẳng định một giới hạn cấu trúc vĩnh viễn: *chân lý số học ($$\models$$) rộng lớn hơn mọi hệ chứng minh cơ học ($$\vdash$$)*. Nói theo ngôn ngữ khoa học máy tính (Alan Turing, 1936): tập các định lý chứng minh được bởi $$T$$ là đệ quy đếm được (có máy tính liệt kê dần được), còn tập mọi chân lý số học thì không. Gödel không phá hủy toán học — ông mở đường cho toàn bộ lý thuyết tính toán hiện đại và kiểm chứng phần mềm.
 
 ---
 
@@ -100,10 +64,10 @@ $$
   $$
   \ulcorner S0=S0 \urcorner \;=\; 2^2 \cdot 3^1 \cdot 5^3 \cdot 7^2 \cdot 11^1 \;=\; 4 \cdot 3 \cdot 125 \cdot 49 \cdot 11.
   $$
-  Nhân lần lượt bằng tay: $$4 \times 3 = 12$$; $$12 \times 125 = 1\,500$$; $$1\,500 \times 49 = 73\,500$$; $$73\,500 \times 11 = 808\,500$$!
+  Nhân lần lượt bằng tay: $$4 \times 3 = 12$$; $$12 \times 125 = 1\,500$$; $$1\,500 \times 49 = 73\,500$$; $$73\,500 \times 11 = 808\,500$$
 
 ### Bước 2: Giải mã ngược nhờ Định lý Cơ bản của Số học
-Nếu ai đó đưa bạn con số $$270$$ và hỏi đó là công thức nào, bạn chỉ cần phân tích ra thừa số nguyên tố: $$270 = 2^1 \cdot 3^3 \cdot 5^1$$. Đọc ba số mũ $$(1, 3, 1)$$ và tra ngược bảng mã: lập tức khôi phục chính xác chuỗi `0=0`! Vì phân tích thừa số nguyên tố là duy nhất, không bao giờ có hai công thức khác nhau trùng mã.
+Nếu ai đó đưa bạn con số $$270$$ và hỏi đó là công thức nào, bạn chỉ cần phân tích ra thừa số nguyên tố: $$270 = 2^1 \cdot 3^3 \cdot 5^1$$. Đọc ba số mũ $$(1, 3, 1)$$ và tra ngược bảng mã: lập tức khôi phục chính xác chuỗi `0=0`. Vì phân tích thừa số nguyên tố là duy nhất, không bao giờ có hai công thức khác nhau trùng mã.
 
 ### Bước 3: Biến "chứng minh được" thành một phương trình số học
 Một bản chứng minh gồm $$r$$ dòng công thức có mã $$g_1, g_2, \ldots, g_r$$ lại tiếp tục được gói thành một số tự nhiên duy nhất $$m = 2^{g_1} \cdot 3^{g_2} \cdots p_r^{g_r}$$. Vì các quy tắc suy diễn hoàn toàn cơ học (như "dòng $$j$$ thu được bằng cách thay biến trong dòng $$i$$"), quan hệ
@@ -112,7 +76,7 @@ $$
 \mathrm{Proof}_T(m, n) \;\iff\; \text{"số } m \text{ mã hóa một chứng minh hợp lệ trong } T \text{ cho công thức có mã } n\text{"}
 $$
 
-trở thành một quan hệ số học thuần túy kiểm tra được bằng phép cộng, nhân và chia hết! Từ đó, vị từ "chứng minh được trong $$T$$" được viết gọn ngay bên trong ngôn ngữ số học:
+trở thành một quan hệ số học thuần túy kiểm tra được bằng phép cộng, nhân và chia hết. Từ đó, vị từ "chứng minh được trong $$T$$" được viết gọn ngay bên trong ngôn ngữ số học:
 
 $$
 \mathrm{Prov}_T(n) \;:\iff\; \exists m\, \mathrm{Proof}_T(m, n).
@@ -136,15 +100,15 @@ Hãy bắt đầu từ một nghịch lý đời thường có từ thời Hy L�
 
 > *"Câu này là sai."*
 
-Nếu câu này đúng thì nội dung của nó buộc nó phải sai. Nếu nó sai thì điều nó nói lại hóa ra đúng! Trong ngôn ngữ tự nhiên, tự quy chiếu với khái niệm "sai" lập tức nổ tung thành mâu thuẫn.
+Nếu câu này đúng thì nội dung của nó buộc nó phải sai. Nếu nó sai thì điều nó nói lại hóa ra đúng. Trong ngôn ngữ tự nhiên, tự quy chiếu với khái niệm "sai" lập tức nổ tung thành mâu thuẫn.
 
-Cú thiên tài của Gödel là nhận ra: trong số học hình thức, ta **không thể** viết vị từ "sai" (Định lý không định nghĩa được chân lý của Tarski), nhưng ta **có thể** viết vị từ *"không chứng minh được trong $$T$$"* nhờ số hóa Gödel! Khi thay từ "sai" bằng cụm *"không chứng minh được trong $$T$$"*, nghịch lý không còn nổ tung thành mâu thuẫn nữa — nó biến hình thành một định lý chấn động.
+Cú thiên tài của Gödel là nhận ra: trong số học hình thức, ta **không thể** viết vị từ "sai" (Định lý không định nghĩa được chân lý của Tarski), nhưng ta **có thể** viết vị từ *"không chứng minh được trong $$T$$"* nhờ số hóa Gödel. Khi thay từ "sai" bằng cụm *"không chứng minh được trong $$T$$"*, nghịch lý không còn nổ tung thành mâu thuẫn nữa — nó biến hình thành một định lý chấn động.
 
 Nhưng làm sao một câu số học có thể "nhắc tới mã số của chính nó" mà không rơi vào vòng lặp vô hạn? Hãy nhìn một mẹo tự quy chiếu hoàn toàn hợp pháp trong tiếng Việt (theo tinh thần triết gia W. V. O. Quine):
 
 > *"không chứng minh được khi ghép sau dấu ngoặc kép của chính nó" không chứng minh được khi ghép sau dấu ngoặc kép của chính nó.*
 
-Đọc kỹ câu trên: chủ ngữ trong ngoặc kép mô tả một thao tác thế chuỗi, và khi thực hiện thao tác đó lên chính chuỗi ấy, ta thu được **nguyên văn chính câu đó**! Trong số học, **Bổ đề điểm bất động (Diagonal Lemma)** thực hiện đúng thao tác thế số Gödel như vậy: với mọi công thức $$\psi(x)$$ có một biến tự do, tồn tại câu $$\varphi$$ sao cho $$T$$ chứng minh được
+Đọc kỹ câu trên: chủ ngữ trong ngoặc kép mô tả một thao tác thế chuỗi, và khi thực hiện thao tác đó lên chính chuỗi ấy, ta thu được **nguyên văn chính câu đó**. Trong số học, **Bổ đề điểm bất động (Diagonal Lemma)** thực hiện đúng thao tác thế số Gödel như vậy: với mọi công thức $$\psi(x)$$ có một biến tự do, tồn tại câu $$\varphi$$ sao cho $$T$$ chứng minh được
 
 $$
 \varphi \;\leftrightarrow\; \psi(\ulcorner\varphi\urcorner).
@@ -160,8 +124,8 @@ Nói bằng lời: $$G$$ khẳng định rằng *"$$G$$ không chứng minh đư
 
 ### Vì sao nhất quán kéo theo $$G$$ đúng nhưng không chứng minh được
 
-- **Trường hợp 1:** Giả sử $$T \vdash G$$. Khi đó tồn tại một mã chứng minh cụ thể $$m$$ cho $$G$$, nên $$\mathrm{Proof}_T(m, \ulcorner G\urcorner)$$ đúng và chứng minh được trong $$T$$, suy ra $$T \vdash \mathrm{Prov}_T(\ulcorner G\urcorner)$$. Nhưng vì $$T \vdash G \leftrightarrow \neg\mathrm{Prov}_T(\ulcorner G\urcorner)$$, điều này kéo theo $$T \vdash \neg G$$. Vậy $$T$$ chứng minh cả $$G$$ lẫn $$\neg G$$ — **mâu thuẫn với tính nhất quán**!
-- **Trường hợp 2:** Do đó, nếu $$T$$ nhất quán thì **$$T \nvdash G$$**. Nhưng khoan đã: chính câu $$G$$ phát biểu rằng *"$$T \nvdash G$$"*. Vậy điều $$G$$ nói là **hoàn toàn đúng** trong mô hình chuẩn $$\mathbb{N}$$!
+- **Trường hợp 1:** Giả sử $$T \vdash G$$. Khi đó tồn tại một mã chứng minh cụ thể $$m$$ cho $$G$$, nên $$\mathrm{Proof}_T(m, \ulcorner G\urcorner)$$ đúng và chứng minh được trong $$T$$, suy ra $$T \vdash \mathrm{Prov}_T(\ulcorner G\urcorner)$$. Nhưng vì $$T \vdash G \leftrightarrow \neg\mathrm{Prov}_T(\ulcorner G\urcorner)$$, điều này kéo theo $$T \vdash \neg G$$. Vậy $$T$$ chứng minh cả $$G$$ lẫn $$\neg G$$ — **mâu thuẫn với tính nhất quán**.
+- **Trường hợp 2:** Do đó, nếu $$T$$ nhất quán thì **$$T \nvdash G$$**. Nhưng khoan đã: chính câu $$G$$ phát biểu rằng *"$$T \nvdash G$$"*. Vậy điều $$G$$ nói là **hoàn toàn đúng** trong mô hình chuẩn $$\mathbb{N}$$
 
 Kết luận: $$G$$ **đúng nhưng không chứng minh được** trong $$T$$. Do đó $$T$$ không nắm hết chân lý số học và chắc chắn bất toàn. (Gödel ban đầu dùng giả thiết mạnh hơn gọi là $$\omega$$-nhất quán để loại trừ khả năng $$T \vdash \neg G$$; năm 1936, J. Barkley Rosser cải tiến câu tự quy chiếu để chỉ cần đúng giả thiết nhất quán.)
 
@@ -179,7 +143,7 @@ $$
 T \vdash \mathrm{Con}(T) \rightarrow G.
 $$
 
-Nếu $$T$$ chứng minh được $$\mathrm{Con}(T)$$, thì theo luật suy diễn *modus ponens*, $$T$$ lập tức chứng minh được $$G$$ — mâu thuẫn với định lý thứ nhất! Vì vậy, để chứng minh một hệ mạnh là nhất quán, ta buộc phải dùng những nguyên lý **không có sẵn trong hệ đó**, hoặc bước lên một siêu lý thuyết mạnh hơn (ví dụ: ta có thể chứng minh Số học Peano nhất quán bằng cách đứng bên trong ZFC, nhưng ZFC lại không thể tự bảo lãnh cho chính mình).
+Nếu $$T$$ chứng minh được $$\mathrm{Con}(T)$$, thì theo luật suy diễn *modus ponens*, $$T$$ lập tức chứng minh được $$G$$ — mâu thuẫn với định lý thứ nhất. Vì vậy, để chứng minh một hệ mạnh là nhất quán, ta buộc phải dùng những nguyên lý **không có sẵn trong hệ đó**, hoặc bước lên một siêu lý thuyết mạnh hơn (ví dụ: ta có thể chứng minh Số học Peano nhất quán bằng cách đứng bên trong ZFC, nhưng ZFC lại không thể tự bảo lãnh cho chính mình).
 
 Đây là lý do hy vọng của Hilbert — chứng minh tính nhất quán của toàn bộ toán học bằng các phương tiện hữu hạn nằm gọn trong một hệ yếu — không thể thực hiện đối với các hệ đã chứa một lượng số học đáng kể.
 
@@ -230,8 +194,6 @@ Hiểu Cantor rồi thì chiến lược của Gödel bớt giống ảo thuật
 
 ## Kiến thức rút ra từ phần tìm hiểu video
 
-Tóm tắt dùng khi thảo luận (đối chiếu với nguồn viết; **không bịa nội dung transcript**). Gói: `research/video-research/godel-incompleteness/analysis.md`.
-
 ### Tình trạng
 
 **Đã được chứng minh** (Gödel, 1931). Hai định lý bất toàn là định lý của logic toán; các bài phổ biến hay nói quá rằng "toán học bị hỏng".
@@ -250,33 +212,7 @@ Mọi lý thuyết nhất quán, có tiên đề hiệu quả và đủ mạnh �
 - Hiểu bất toàn là "không gì chứng minh được" hoặc "mọi hệ đều không nhất quán".
 - Lẫn bất toàn với bất khả quyết định của những câu hỏi tùy ý trong ngôn ngữ tự nhiên.
 
-
 ---
-
-## Nguồn video (gói math-video-researcher)
-
-Dùng video để **định hướng và làm quen với cách nghiên cứu**, không thay cho chứng minh hay bài báo gốc khi cần khẳng định quan trọng. Chi tiết xếp hạng: `research/video-research/godel-incompleteness/`.
-
-**Thứ tự gợi ý**
-
-1. **Định hướng** — Numberphile — Gödel's Incompleteness Theorem (Marcus du Sautoy): [https://www.youtube.com/watch?v=O4ndIDcDSGc](https://www.youtube.com/watch?v=O4ndIDcDSGc).  
-2. **Định hướng** — TED-Ed — Paradox at the heart of mathematics (du Sautoy): [https://www.youtube.com/watch?v=I4pQbo5MQOs](https://www.youtube.com/watch?v=I4pQbo5MQOs).  
-3. **Ý chính** — Veritasium — Math's Fundamental Flaw (Gödel và mạch bất khả quyết định): [https://www.youtube.com/watch?v=HeQX2HjkcNo](https://www.youtube.com/watch?v=HeQX2HjkcNo).  
-4. **Nền tảng** — Computerphile — Gödel's Incompleteness (Altenkirch / Lean): [https://www.youtube.com/watch?v=IuX8QMgy4qE](https://www.youtube.com/watch?v=IuX8QMgy4qE).  
-5. **Trang giới thiệu** — Trang Numberphile: [https://www.numberphile.com/videos/godels-incompleteness-theorem](https://www.numberphile.com/videos/godels-incompleteness-theorem).  
-
-**Nhắc tình trạng:** **Đã được chứng minh** (Gödel, 1931). Hai định lý bất toàn là định lý của logic toán; các bài phổ biến hay nói quá rằng "toán học bị hỏng".
-
----
-
-
-### Transcript và khung hình (trích theo lô)
-
-Transcript caption và unit theo thời gian: `research/video-research/godel-incompleteness/transcripts/` · trạng thái: `research/video-research/godel-incompleteness/TRANSCRIPT_STATUS.md` · danh sách master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Frame mẫu video]({{ site.baseurl }}/img/video_research/nonflagships/godel-incompleteness_O4ndIDcDSGc_thumb.jpg)
-
-*Hình. Khung hình mẫu từ video chính của gói (xem gói nghiên cứu để biết mốc thời gian).*
 
 ## Tài liệu
 
@@ -286,9 +222,6 @@ Transcript caption và unit theo thời gian: `research/video-research/godel-inc
 4. Trong tuyển tập: [Cantor]({{ site.baseurl }}/contents/vi/chapter05/05_03_Cantor_Diagonal/), [Vô hạn]({{ site.baseurl }}/contents/vi/chapter04/04_02_Infinity/).
 
 ---
-
-
-Danh mục URL đầy đủ: `research/video-research/godel-incompleteness/references.md`.
 
 ### Video (lộ trình gợi ý)
 
@@ -308,17 +241,8 @@ Danh mục URL đầy đủ: `research/video-research/godel-incompleteness/refer
 
 ### Trong tuyển tập
 
-- Gói: `research/video-research/godel-incompleteness/` (đặc biệt `references.md`, `learning_path.md`).
-
-## Hướng đi tiếp
-
-- So sánh với cải tiến của Rosser cho định lý thứ nhất.
-- Nối bất toàn với bài toán thứ mười của Hilbert (định lý khác, cùng chủ đề tính toán).
-- Trong các trình hỗ trợ chứng minh: lõi (kernel) đáng tin cậy liên quan thế nào đến việc "tính nhất quán nằm ở siêu lý thuyết"?
-- Ghi lại một câu hỏi chính xác mà bạn vẫn còn thắc mắc.
-
 ## Video tham khảo
 
 - **Xem trước** — [Gödel's Incompleteness Theorem - Numberphile](https://www.youtube.com/watch?v=O4ndIDcDSGc) — Numberphile, tiếng Anh. Video định hướng cho mục tiêu của bài: phát biểu định lý bất toàn thứ nhất và thứ hai ở dạng không hình thức nhưng chính xác.
 - [The paradox at the heart of mathematics: Gödel's Incompleteness Theorem - Marcus du Sautoy](https://www.youtube.com/watch?v=I4pQbo5MQOs) — TED-Ed, tiếng Anh. Xem lượt thứ hai, khi ý chính đã rõ.
-- [Math's Fundamental Flaw](https://www.youtube.com/watch?v=HeQX2HjkcNo) — Veritasium, tiếng Anh. Góc nhìn bổ sung sau hai video đầu.
+- [Math's Fundamental Flaw](https://www.youtube.com/watch?v=HeQX2HjkcNo) — Veritasium, tiếng Anh. Cách tiếp cận bổ sung sau hai video đầu.

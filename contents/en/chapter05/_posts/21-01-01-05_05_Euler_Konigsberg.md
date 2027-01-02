@@ -7,7 +7,6 @@ lang: en
 categories:
 - chapter05
 ---
-
 On Sunday afternoons in eighteenth-century Königsberg (now Kaliningrad), citizens strolling along the Pregel River entertained themselves with a charming wager: *can you walk through the city crossing all seven bridges exactly once, never retracing a single bridge?* Plenty of locals wore out their shoes trying, scribbling routes on tavern napkins, only to find themselves stranded before the seventh bridge every single time.
 
 When the puzzle reached **Leonhard Euler** in St. Petersburg, he initially brushed it off as a trivial pastime with little to do with mathematics. Then a sudden realization struck him: you do not need to visit Königsberg, measure a single bridge, or trace the curve of the river. By **throwing away all metric geometry** and keeping only dots and connecting lines, Euler not only proved the walk impossible in 1736—he founded **graph theory**.
@@ -16,39 +15,9 @@ When the puzzle reached **Leonhard Euler** in St. Petersburg, he initially brush
 
 ---
 
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Model a bridge (or road) system as a multigraph with vertices for regions and edges for crossings.
-- Define Eulerian paths and Eulerian circuits and state the classical degree criteria.
-- Apply the criteria to Königsberg’s four odd-degree vertices and conclude impossibility.
-- Explain why the proof is a modeling proof: abstraction is the first mathematical act.
-- Construct small examples that *do* admit Eulerian tours and contrast them with Königsberg.
-- Connect the idea to modern network reasoning at slogan level.
-
-**Prerequisites.** Willingness to draw diagrams; parity of integers; the idea of a walk as a sequence of adjacent edges. No prior graph theory course required.
-
----
-
-## Key ideas: Graph Theory, Adjacency Matrices, and Early Topology
-
-Before 1736, "geometry" meant lengths, angles, areas, and coordinates. Euler’s short memoir opened three foundational main parts that every modern science, engineering, and economics graduate encounters:
-
-### 1. What Is Graph Theory and What Does It Study?
-**Graph theory** studies pure **connectivity**. A graph $$G = (V, E)$$ consists solely of objects (**vertices** $$V$$) and connections (**edges** $$E$$). Subway maps, social networks, circuit boards, and supply chains are all graphs: stretching a line or rotating a diagram by $$90^\circ$$ changes nothing about the underlying network. Core questions include shortest paths (Dijkstra), maximum network flow, graph coloring (scheduling), and edge/vertex traversals (Eulerian vs. Hamiltonian).
-
-### 2. Combinatorial Invariants and Linear Algebra on Graphs
-To prove a task is *impossible*, you cannot test every candidate path—their number explodes factorially. Instead, you look for an **invariant**: a property every valid solution *must* satisfy (here, degree parity). Moreover, in linear algebra and computer science, any graph encodes cleanly as an **adjacency matrix** $$M$$ (entry $$M_{ij}$$ counts edges between vertex $$i$$ and vertex $$j$$), turning network questions into matrix powers and eigenvalues (the engine behind Google’s PageRank).
-
-### 3. Early Topology (*Geometria Situs*)
-Euler called his approach *"the geometry of position"*—the direct ancestor of **topology**, which studies properties preserved under continuous stretching and bending without tearing. The seven bridges of Königsberg launch the conceptual thread running straight to the Four Color Theorem and the Poincaré Conjecture later in this chapter.
-
----
-
 ## 1. The historical puzzle — and the childhood one-stroke envelope game
 
-Before looking at Königsberg, recall a classic playground puzzle: **draw a house (a square with an X inside and a triangular roof on top) in one continuous stroke without lifting your pen or retracing any line.** If you have ever tried it, you hit an eerie quirk: start at the roof’s peak and you always get stuck; start at either bottom corner and the whole drawing glides smoothly to completion!
+Before looking at Königsberg, recall a classic playground puzzle: **draw a house (a square with an X inside and a triangular roof on top) in one continuous stroke without lifting your pen or retracing any line.** If you have ever tried it, you hit an eerie quirk: start at the roof’s peak and you always get stuck; start at either bottom corner and the whole drawing glides smoothly to completion.
 
 Why does the starting corner matter so much? Because every time your pen passes *through* an intermediate junction, it uses **one edge going in** and **one edge going out**—consuming edges in pairs (an even count). Only two points are allowed to have an odd number of incident lines: where you put the pen down and where you lift it up. On the envelope/house, the two bottom corners have degree $$3$$ (odd) while every other junction is even—forcing you to start at one bottom corner and end at the other.
 
@@ -81,11 +50,9 @@ This discard-and-keep step *is* the mathematics. Anyone trying to solve Königsb
 
 Turn land into dots and bridges into edges, then count the degree of each dot. Four dots of odd degree rule out a walk that crosses every bridge exactly once.
 
-
 ### Try it yourself: Walk the bridges
 
 <div class="mex-explainer" data-mex="konigsberg" data-lang="en"></div>
-
 
 ## 3. Degrees and the parity obstruction
 
@@ -121,22 +88,22 @@ M \;=\;
 \end{array}
 $$
 
-Sum all four rows: $$5 + 3 + 3 + 3 = 14 = 2 \times 7$$, matching the **Handshaking Lemma** $$\sum \deg(v) = 2\lvert E\rvert$$! With **4 odd vertices**, no Eulerian path exists.
+Sum all four rows: $$5 + 3 + 3 + 3 = 14 = 2 \times 7$$, matching the **Handshaking Lemma** $$\sum \deg(v) = 2\lvert E\rvert$$ With **4 odd vertices**, no Eulerian path exists.
 
 ### Worked Check 2: What If the City Builds Just ONE New Link between $$B$$ and $$C$$?
 Add $$+1$$ to entries $$(B, C)$$ and $$(C, B)$$ of $$M$$. Immediately:
 - $$\deg(A) = 5$$ (odd),
-- $$\deg(B) = 3 + 1 = 4$$ (even!),
-- $$\deg(C) = 3 + 1 = 4$$ (even!),
+- $$\deg(B) = 3 + 1 = 4$$ (even.),
+- $$\deg(C) = 3 + 1 = 4$$ (even.),
 - $$\deg(D) = 3$$ (odd).
 
-Now only **2 odd vertices** remain ($$A$$ and $$D$$), so an open Eulerian path covering all 8 bridges is guaranteed! Verify an explicit 8-bridge route by hand:
+Now only **2 odd vertices** remain ($$A$$ and $$D$$), so an open Eulerian path covering all 8 bridges is guaranteed. Verify an explicit 8-bridge route by hand:
 
 $$
 A \xrightarrow{\text{bridge } 1} B \xrightarrow{\text{bridge } 2} A \xrightarrow{\text{bridge } 3} C \xrightarrow{\text{bridge } 4} A \xrightarrow{\text{bridge } 5} D \xrightarrow{\text{bridge } 6} B \xrightarrow{\text{new bridge}} C \xrightarrow{\text{bridge } 7} D.
 $$
 
-Count the edges: all 8 bridges crossed exactly once! (Remarkably, bombing during World War II destroyed two of the original bridges in Kaliningrad, reducing the odd-degree count to $$2$$—so today an open Eulerian walk really is possible.)
+Count the edges: all 8 bridges crossed exactly once. (Remarkably, bombing during World War II destroyed two of the original bridges in Kaliningrad, reducing the odd-degree count to $$2$$—so today an open Eulerian walk really is possible.)
 
 ### Worked Check 3: Assembling DNA Genomes via de Bruijn Graphs
 Modern DNA sequencers shatter a genome into millions of tiny overlapping reads. Suppose a sequencer hands you four unordered 3-letter fragments (3-mers): `TGC`, `AAT`, `GCT`, `ATG`. How do you reconstruct the original strand?
@@ -146,7 +113,7 @@ Modern DNA sequencers shatter a genome into millions of tiny overlapping reads. 
 - **Step 3:** Follow the unique **directed Eulerian path** from `AA` to `CT`:
   $$AA \to AT \to TG \to GC \to CT \implies \text{reconstructed DNA: } \mathbf{AATGCT}.$$
 
-Billion-base-pair genome assembly runs directly on Euler’s 1736 insight!
+Billion-base-pair genome assembly runs directly on Euler’s 1736 insight.
 
 ---
 
@@ -210,8 +177,6 @@ If all degrees are even, an Eulerian circuit is a perfect postal tour. If odd de
 
 ## Knowledge extracted from video research
 
-Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/euler-konigsberg/analysis.md`.
-
 ### Status
 
 **Proved** (Euler 1736 necessity; full sufficiency of Eulerian criteria completed later, Hierholzer). Founding theorem of graph theory.
@@ -230,32 +195,7 @@ A connected graph has an Eulerian circuit iff every vertex has even degree; an E
 - Thinking the answer depends on bridge lengths or geometry (only incidence matters).
 - Mixing Hamiltonian (vertices once) with Eulerian (edges once).
 
-
 ---
-
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as substitutes for primary proofs or papers when a claim is load-bearing. Full ranking and Mode B notes: `research/video-research/euler-konigsberg/`.
-
-**Recommended order**
-
-1. **Orientation** — Numberphile — Seven Bridges of Königsberg (Cliff Stoll): [https://www.youtube.com/watch?v=W18FDEA1jRQ](https://www.youtube.com/watch?v=W18FDEA1jRQ).  
-2. **Orientation** — TED-Ed — How the Königsberg bridge problem changed mathematics: [https://www.youtube.com/watch?v=nZwSo4vfw6c](https://www.youtube.com/watch?v=nZwSo4vfw6c).  
-3. **Foundation** — Sarada Herke — Graph Theory: Seven Bridges of Konigsberg: [https://www.youtube.com/watch?v=eIb1cz06UwI](https://www.youtube.com/watch?v=eIb1cz06UwI).  
-4. **Core** — Dr. Trefor Bazett — Euler Paths & 7 Bridges: [https://www.youtube.com/watch?v=dSK5jTEe-AM](https://www.youtube.com/watch?v=dSK5jTEe-AM).  
-
-**Status reminder:** **Proved** (Euler 1736 necessity; full sufficiency of Eulerian criteria completed later, Hierholzer). Founding theorem of graph theory.
-
----
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/euler-konigsberg/transcripts/` · status: `research/video-research/euler-konigsberg/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/euler-konigsberg_W18FDEA1jRQ_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
 
 ## References
 
@@ -265,9 +205,6 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 4. Related lesson: context: modeling proofs alongside [Four Color]({{ site.baseurl }}/contents/en/chapter05/05_07_Four_Color_Proof/) (planar graphs) in this chapter.
 
 ---
-
-
-Full URL bibliography from video research: `research/video-research/euler-konigsberg/references.md`.
 
 ### Videos (recommended path)
 
@@ -286,16 +223,7 @@ Full URL bibliography from video research: `research/video-research/euler-konigs
 
 ### In this collection
 
-- Research pack: `research/video-research/euler-konigsberg/` (especially `references.md`, `learning_path.md`).
-
-## Further directions
-
-- Read Hierholzer’s algorithm and implement it on a small multigraph.  
-- Explore the Chinese Postman Problem as the natural optimization sequel.  
-- Contrast edge-cover tours with vertex-cover tours (Hamilton) to feel complexity’s jump.  
-- Note one precise question you still have—good questions are part of mathematical practice.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [The Seven Bridges of Königsberg - Numberphile](https://www.youtube.com/watch?v=W18FDEA1jRQ) — Numberphile, English. Watch first. “The Seven Bridges of Königsberg - Numberphile” orients the lesson’s aim: Model a bridge (or road) system as a multigraph with vertices for regions and edges for crossings.
 - [How the Königsberg bridge problem changed mathematics - Dan Van der Vieren](https://www.youtube.com/watch?v=nZwSo4vfw6c) — TED-Ed, English. A second pass once the main claim is in view: Model a bridge (or road) system as a multigraph with vertices for regions and edges for crossings.

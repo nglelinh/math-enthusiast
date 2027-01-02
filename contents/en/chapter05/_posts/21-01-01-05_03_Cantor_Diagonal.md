@@ -7,7 +7,6 @@ lang: en
 categories:
 - chapter05
 ---
-
 In the late nineteenth century, when the German mathematician **Georg Cantor** announced that some infinities are *strictly larger* than others, the mathematical world erupted. Leopold Kronecker called him a "corrupter of youth," and Henri Poincaré dismissed set theory as a "disease" from which mathematics would someday recover. Yet David Hilbert delivered the line that history kept: *"No one shall expel us from the paradise that Cantor has created."*
 
 How could an argument shorter than half a page provoke such a storm? Cantor asked an innocent-sounding question: on a tiny line segment from $$0$$ to $$1$$, are there strictly more points than all the counting numbers $$1, 2, 3, \ldots$$ combined? His answer—the **diagonal argument**—proves that the real numbers are **uncountable**: no sequence $$r_1, r_2, r_3, \ldots$$ can ever capture them all.
@@ -15,44 +14,6 @@ How could an argument shorter than half a page provoke such a storm? Cantor aske
 If you remember one sentence from this lecture, let it be: *against any proposed complete list of reals, build a real that disagrees with the $$n$$th entry in the $$n$$th place.*
 
 **Lesson roadmap:** Key ideas (set theory, bijections, Cantor’s tower of infinities) → Countability and Hilbert’s Hotel → Cantor’s theorem and the diagonal construction → Explanation: hand-enumerating $$\mathbb{Q}^+$$, springing the $$0.1999\ldots$$ trap, and testing power sets on $$X = \{1,2,3\}$$ → Russell’s Barber Paradox → Descendants in logic and computer science.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- State what “countable” and “uncountable” mean in terms of bijections with $$\mathbb{N}$$.
-- Reconstruct Cantor’s diagonal argument for $$(0,1)$$ at idea level and explain why that implies uncountability of $$\mathbb{R}$$.
-- Describe the non-unique decimal problem and at least one way careful proofs avoid it.
-- Contrast the countability of $$\mathbb{Q}$$ with the uncountability of $$\mathbb{R}$$.
-- Recognize diagonalization as a pattern beyond reals (power sets, computability slogans).
-- Write a short proof-idea narrative suitable for practice.
-
-**Prerequisites.** Infinite decimal expansions at a school level; the idea of a sequence; comfort with proof by contradiction. The Chapter 4 infinity essay and the Euclid–Cantor flagship are helpful but not mandatory.
-
----
-
-## Key ideas: Set Theory and Cantor’s Infinite Sets
-
-To anchor Cantor’s revolution in university-level intuition without drowning in axiomatic jargon, view **Set Theory** through three main parts:
-
-### 1. What Is Set Theory and What Does It Study?
-Set theory serves as the "operating system" of modern mathematics: numbers, functions, vector spaces, graphs, and topological manifolds can all be built from sets. The field studies how to compare infinite sizes (**cardinalities**), how to order infinite collections (**ordinals**), and which axioms—today standardized as **ZFC** (Zermelo–Fraenkel with the Axiom of Choice)—keep the system free of self-referential paradoxes.
-
-### 2. Bijections — Measuring Size Without Knowing How to Count
-An ancient shepherd who never learned arithmetic can still tell whether a sheep went missing: drop one pebble into a pouch for every sheep leaving the pen, and pull one pebble out for every sheep returning. If the pebbles match the sheep with none left over, the two sets have the same size. Mathematics calls this exact one-to-one pairing a **bijection**, and the size it measures is **cardinality**.
-- For finite sets, a proper subset is always strictly smaller than the whole.
-- For infinite sets, that rule shatters: the even numbers $$\{2, 4, 6, \ldots\}$$ pair one-to-one with *all* of $$\mathbb{N} = \{1, 2, 3, \ldots\}$$ via $$n \mapsto 2n$$!
-
-### 3. Cantor’s Tower of Infinities and Why Computer Science Cares
-Cantor’s diagonal argument proves $$\lvert\mathbb{R}\rvert = 2^{\aleph_0} > \aleph_0$$—and more generally, for *any* set $$X$$, its power set $$\mathcal{P}(X)$$ is strictly larger than $$X$$, generating an endless ladder of infinities:
-
-$$
-\aleph_0 \;<\; 2^{\aleph_0} \;<\; 2^{2^{\aleph_0}} \;<\; \cdots
-$$
-
-This has an immediate shockwave in theoretical computer science: the set of all possible computer programs (finite strings of code) is **countable** ($$\aleph_0$$), whereas the set of all decision problems $$f: \mathbb{N} \to \{0, 1\}$$ is **uncountable** ($$2^{\aleph_0}$$). Before you even write a line of code, Cantor proves that **almost all mathematical problems have no algorithm to solve them.**
 
 ---
 
@@ -81,7 +42,6 @@ It is enough to prove that the open unit interval $$(0,1)$$ is uncountable: if $
 </div>
 
 A small version of the diagonal construction: take the diagonal digits, flip each one, and the new sequence differs from every row of the list.
-
 
 ## 3. The diagonal construction
 
@@ -129,7 +89,6 @@ The list was assumed to contain every element of $$(0,1)$$, yet $$d$$ is missing
 
 ---
 
-
 <div class="interactive-demo" markdown="1">
 <div data-demo="cantor-explainer" data-preset="safeFlip" data-lang="en"></div>
 </div>
@@ -155,7 +114,7 @@ $$
 \frac{1}{1},\quad \frac{1}{2},\ \frac{2}{1},\quad \frac{3}{1},\ \frac{1}{3},\quad \frac{1}{4},\ \frac{2}{3},\ \frac{3}{2},\ \frac{4}{1},\ \ldots
 $$
 
-Every reduced fraction $$p/q$$ shows up on diagonal $$p+q-1$$. If you run the diagonal flip on a list of all rationals in $$(0,1)$$, the escaped number $$d$$ is simply **irrational** ($$d \notin \mathbb{Q}$$), so no contradiction occurs!
+Every reduced fraction $$p/q$$ shows up on diagonal $$p+q-1$$. If you run the diagonal flip on a list of all rationals in $$(0,1)$$, the escaped number $$d$$ is simply **irrational** ($$d \notin \mathbb{Q}$$), so no contradiction occurs.
 
 ### Worked Check 2: How a Careless Flip Rule Falls Into the $$0.1999\ldots$$ Trap
 Suppose someone uses the rule "add 1 modulo 10": $$e_n = (d_{nn} + 1) \bmod 10$$. Suppose $$0.200000\ldots$$ already sits in the list (say at row 1), while the diagonal digits from row 1 onward happen to be $$d_{11} = 0$$ (for a different ordering) and $$d_{nn} = 8$$ for all $$n \ge 2$$:
@@ -176,7 +135,7 @@ $$
 d = 0.199999\ldots \;=\; 0.200000\ldots!
 $$
 
-The string $$d$$ differs digitwise from every row, yet represents the **exact same real number** as $$0.200000\ldots$$ if that number is already on the list! By restricting $$e_n \in \{4, 5\}$$, $$d$$ has neither an infinite tail of $$0$$s nor of $$9$$s, so its decimal representation is **strictly unique**.
+The string $$d$$ differs digitwise from every row, yet represents the **exact same real number** as $$0.200000\ldots$$ if that number is already on the list. By restricting $$e_n \in \{4, 5\}$$, $$d$$ has neither an infinite tail of $$0$$s nor of $$9$$s, so its decimal representation is **strictly unique**.
 
 ### Worked Check 3: Power-Set Diagonalization on $$X = \{1, 2, 3\}$$
 Here $$\lvert X\rvert = 3$$ and $$\lvert \mathcal{P}(X)\rvert = 2^3 = 8$$. Pick any map $$f: X \to \mathcal{P}(X)$$, for instance:
@@ -190,7 +149,7 @@ Build the diagonal subset $$D = \{x \in X : x \notin f(x)\}$$ element by element
 - $$x = 2$$: $$2 \notin f(2)$$ → **include** $$2$$.
 - $$x = 3$$: $$3 \in f(3)$$ → **exclude** $$3$$.
 
-Result: $$D = \{2\}$$. Check by hand: $$D \neq f(1)$$ (differs at $$1$$), $$D \neq f(2)$$ (differs at $$2$$), $$D \neq f(3)$$ (differs at $$3$$). That exact membership test works even when $$X$$ is infinite!
+Result: $$D = \{2\}$$. Check by hand: $$D \neq f(1)$$ (differs at $$1$$), $$D \neq f(2)$$ (differs at $$2$$), $$D \neq f(3)$$ (differs at $$3$$). That exact membership test works even when $$X$$ is infinite.
 
 ---
 
@@ -212,7 +171,7 @@ The construction does not need a “natural” formula for $$d$$ independent of 
 
 ## 7. A second diagonal: power sets and Russell’s Barber Paradox
 
-Cantor proved that for any set $$X$$, there is no surjection $$f: X \to \mathcal{P}(X)$$. To feel the everyday logic behind it, recall **Bertrand Russell’s Barber Paradox**: a village barber boasts that he shaves *all and only those villagers who do not shave themselves*. Does the barber shave himself? If yes, he belongs to the self-shavers, so he must not shave himself; if no, he belongs to the non-self-shavers, so he must shave himself! That instant contradiction proves *no such barber can exist*.
+Cantor proved that for any set $$X$$, there is no surjection $$f: X \to \mathcal{P}(X)$$. To feel the everyday logic behind it, recall **Bertrand Russell’s Barber Paradox**: a village barber boasts that he shaves *all and only those villagers who do not shave themselves*. Does the barber shave himself? If yes, he belongs to the self-shavers, so he must not shave himself; if no, he belongs to the non-self-shavers, so he must shave himself. That instant contradiction proves *no such barber can exist*.
 
 Cantor’s proof runs the exact same engine. For any function $$f: X \to \mathcal{P}(X)$$, define the set of "elements not in their own assigned group":
 
@@ -258,8 +217,6 @@ Once the real-number case is clear, these later theorems feel less like magic an
 
 ## Knowledge extracted from video research
 
-Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/cantor-diagonal/analysis.md`.
-
 ### Status
 
 **Proved** (Cantor). Uncountability of $$\mathbb{R}$$ / power set of $$\mathbb{N}$$ is standard theorem; representation hygiene is the main student pitfall.
@@ -278,34 +235,7 @@ No surjection $$\mathbb{N}\to\{0,1\}^{\mathbb{N}}$$ (equivalently $$\mathbb{R}$$
 - Applying diagonalization naively to $$\mathbb{Q}$$ (rationals *are* countable).
 - Ignoring dual expansions $$0.1999\ldots=0.2000\ldots$$ without a digit rule that avoids both.
 
-
 ---
-
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as substitutes for primary proofs or papers when a claim is load-bearing. Full ranking and Mode B notes: `research/video-research/cantor-diagonal/`.
-
-**Recommended order**
-
-1. **Orientation** — Numberphile — Infinity is bigger than you think (James Grime / Cantor): [https://www.youtube.com/watch?v=elvOZm0d4H0](https://www.youtube.com/watch?v=elvOZm0d4H0).  
-2. **Meta** — Numberphile page for V1: [https://www.numberphile.com/videos/infinity-is-bigger-than-you-think](https://www.numberphile.com/videos/infinity-is-bigger-than-you-think).  
-3. **Foundation** — Cantor's Diagonalization Argument (classic classroom upload): [https://www.youtube.com/watch?v=qGYDQWm49wU](https://www.youtube.com/watch?v=qGYDQWm49wU).  
-
-**Status reminder:** **Proved** (Cantor). Uncountability of $$\mathbb{R}$$ / power set of $$\mathbb{N}$$ is standard theorem; representation hygiene is the main student pitfall.
-
----
-
-
-### Transcript & frames (flagship extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/cantor-diagonal/transcripts/` · status: `research/video-research/cantor-diagonal/TRANSCRIPT_STATUS.md` · master list: `research/video-research/FLAGSHIP_TRANSCRIPTS.md`.
-
-Captions are auto-downloaded (yt-dlp); treat as navigation aids, not as a substitute for the lesson text.
-
-
-![Flagship video sample frame]({{ site.baseurl }}/img/video_research/flagships/cantor_frame01.jpg)
-
-*Figure. Sample still from a primary flagship video (see pack for timestamps).*
 
 ## References
 
@@ -314,9 +244,6 @@ Captions are auto-downloaded (yt-dlp); treat as navigation aids, not as a substi
 3. Related lesson: [Euclid–Cantor flagship]({{ site.baseurl }}/contents/en/chapter05/05_02_Euclid_Infinite_Primes/), [Infinity]({{ site.baseurl }}/contents/en/chapter04/04_02_Infinity/), [Gödel]({{ site.baseurl }}/contents/en/chapter05/05_04_Godel_Incompleteness/).
 
 ---
-
-
-Full URL bibliography from video research: `research/video-research/cantor-diagonal/references.md`.
 
 ### Videos (recommended path)
 
@@ -334,16 +261,7 @@ Full URL bibliography from video research: `research/video-research/cantor-diago
 
 ### In this collection
 
-- Research pack: `research/video-research/cantor-diagonal/` (especially `references.md`, `learning_path.md`).
-
-## Further directions
-
-- Compare this argument carefully with Euclid’s infinitude of primes: both escape inventories, at different scales.  
-- Read a careful treatment of decimal representations and complete a fully hygienic writeup once.  
-- Preview Gödel and Turing as diagonal descendants.  
-- Note one precise question you still have—good questions are part of mathematical practice.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Infinity is bigger than you think - Numberphile](https://www.youtube.com/watch?v=elvOZm0d4H0) — Numberphile, English. Watch first. “Infinity is bigger than you think - Numberphile” orients the lesson’s aim: State what “countable” and “uncountable” mean in terms of bijections with $$\mathbb{N}$$.
 - [Cantor's Diagonalization Argument](https://www.youtube.com/watch?v=qGYDQWm49wU) — IF, English. A second pass once the main claim is in view: State what “countable” and “uncountable” mean in terms of bijections with $$\mathbb{N}$$.

@@ -7,7 +7,6 @@ lang: en
 categories:
 - chapter05
 ---
-
 In September 1930, in the Prussian city of Königsberg—the very birthplace of Euler’s seven bridges—the titan of mathematics **David Hilbert** closed his retirement address with a rallying cry echoed across the century: *"Wir müssen wissen, wir werden wissen"* — *"We must know, we will know."* His lifelong vision (Hilbert’s Program) aimed to build a complete, airtight system of axioms that would never contradict itself and could prove or refute **every** mathematical claim.
 
 The irony of history was instantaneous: the very day before, at a quiet roundtable at the same conference, a soft-spoken 24-year-old Viennese logician named **Kurt Gödel** had calmly announced a result that shattered that dream forever.
@@ -15,41 +14,6 @@ The irony of history was instantaneous: the very day before, at a quiet roundtab
 **Gödel’s incompleteness theorems** (1931) do not say "mathematics is broken" or "nothing can be proved." They state something far sharper: any consistent, effectively axiomatized formal system strong enough to express elementary arithmetic is **necessarily incomplete** (some true arithmetic statements can neither be proved nor refuted inside it), and such a system **cannot prove its own consistency** from within.
 
 **Lesson roadmap:** Key ideas (syntax vs. semantics, formal systems PA/ZFC, computability) → Formal theories and the two theorems → Explanation: hand-encoding and decoding Gödel numbers ($$270$$ and $$808\,500$$) → From the Liar Paradox to the self-referential Gödel sentence $$G$$ → The second theorem → Diagonal kinship with Cantor and Turing.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- State informal but accurate versions of Gödel’s first and second incompleteness theorems.
-- Explain Gödel numbering as “syntax becomes arithmetic.”
-- Describe the self-referential sentence at slogan level (“I am not provable”) and why consistency makes it true yet unprovable.
-- Distinguish incompleteness from inconsistency, and from undecidability in the computability sense (related but not identical).
-- Avoid popular misreadings (relativism about all truth; claims that human minds transcend machines without further argument).
-- Connect the argument’s diagonal flavor to Cantor and to later computability results.
-
-**Prerequisites.** Comfort with the idea of formal proof as a finite string of symbols following rules; basic arithmetic. No prior logic course is assumed; we stay at idea level.
-
----
-
-## Key ideas: Mathematical Logic, Formal Proofs, and Computability
-
-Many university graduates hear about Gödel’s theorems in philosophy essays yet feel hazy on the mechanics because three main parts of **Mathematical Logic** are rarely laid out side by side:
-
-### 1. Syntax ($$\vdash$$) vs. Semantics ($$\models$$)
-Mathematical logic draws a razor-sharp wall between two worlds:
-- **Syntax ($$\vdash$$):** A purely mechanical symbol game. Starting from a fixed list of starting strings (*axioms*), you apply finite mechanical inference rules to produce new strings. Writing $$T \vdash \varphi$$ means *"there exists a valid step-by-step derivation of $$\varphi$$ inside system $$T$$"*—with no appeal to what the symbols "mean."
-- **Semantics ($$\models$$):** Whether the statement $$\varphi$$ is actually **true** in the real world of natural numbers $$\mathbb{N} = \{0, 1, 2, \ldots\}$$ (written $$\mathbb{N} \models \varphi$$).
-
-### 2. Formal Axiom Systems and Hilbert’s Three Wishes
-A formal system like **Peano Arithmetic (PA)** or **ZFC Set Theory** acts like a strict compiler checking every line of a proof. Hilbert hoped to build one system $$T$$ possessing three properties simultaneously:
-- **Consistency:** Never proves both $$\varphi$$ and $$\neg \varphi$$ (never derives $$0 = 1$$).
-- **Completeness:** For every sentence $$\varphi$$ in the language, proves either $$T \vdash \varphi$$ or $$T \vdash \neg\varphi$$.
-- **Effective axiomatization:** A finite algorithm can tell whether any given string is an axiom.
-
-### 3. Computability and the Permanent Gap Between Truth and Provability
-Gödel’s first theorem proves that *arithmetic truth ($$\models$$) permanently outruns mechanical provability ($$\vdash$$)*. Translated into computer science (Alan Turing, 1936): the set of theorems provable in $$T$$ is recursively enumerable (a computer can print them out one by one), whereas the set of all true arithmetic sentences is not. Far from breaking mathematics, Gödel’s architecture laid the groundwork for theoretical computer science and formal verification.
 
 ---
 
@@ -98,10 +62,10 @@ $$
   $$
   \ulcorner S0=S0 \urcorner \;=\; 2^2 \cdot 3^1 \cdot 5^3 \cdot 7^2 \cdot 11^1 \;=\; 4 \cdot 3 \cdot 125 \cdot 49 \cdot 11.
   $$
-  Multiply step by step: $$4 \times 3 = 12$$; $$12 \times 125 = 1\,500$$; $$1\,500 \times 49 = 73\,500$$; $$73\,500 \times 11 = 808\,500$$!
+  Multiply step by step: $$4 \times 3 = 12$$; $$12 \times 125 = 1\,500$$; $$1\,500 \times 49 = 73\,500$$; $$73\,500 \times 11 = 808\,500$$
 
 ### Step 2: Decode Back via Unique Prime Factorization
-Hand someone the integer $$270$$ and ask which formula it encodes: factoring gives $$270 = 2^1 \cdot 3^3 \cdot 5^1$$, reading off the exponents $$(1, 3, 1)$$ immediately recovers `0=0`! By the Fundamental Theorem of Arithmetic, no two distinct formulas can ever collide.
+Hand someone the integer $$270$$ and ask which formula it encodes: factoring gives $$270 = 2^1 \cdot 3^3 \cdot 5^1$$, reading off the exponents $$(1, 3, 1)$$ immediately recovers `0=0`. By the Fundamental Theorem of Arithmetic, no two distinct formulas can ever collide.
 
 ### Step 3: Turn "Provable" Into Pure Arithmetic
 A full proof of $$r$$ lines with Gödel numbers $$g_1, g_2, \ldots, g_r$$ packs into one integer $$m = 2^{g_1} \cdot 3^{g_2} \cdots p_r^{g_r}$$. Because checking each inference rule is purely mechanical, the relation
@@ -110,7 +74,7 @@ $$
 \mathrm{Proof}_T(m, n) \;\iff\; \text{"integer } m \text{ encodes a valid } T\text{-proof of the formula coded by } n\text{"}
 $$
 
-becomes a purely arithmetic property expressible using addition, multiplication, and divisibility! Provability inside $$T$$ is then simply:
+becomes a purely arithmetic property expressible using addition, multiplication, and divisibility. Provability inside $$T$$ is then simply:
 
 $$
 \mathrm{Prov}_T(n) \;:\iff\; \exists m\, \mathrm{Proof}_T(m, n).
@@ -134,7 +98,7 @@ Start with an ancient everyday paradox—the **Liar Paradox**:
 
 > *"This sentence is false."*
 
-If it is true, it must be false; if it is false, it must be true! In English, self-reference plus "false" explodes into contradiction.
+If it is true, it must be false; if it is false, it must be true. In English, self-reference plus "false" explodes into contradiction.
 
 Gödel’s stroke of genius was realizing that while arithmetic *cannot* define its own truth predicate (Tarski’s undefinability theorem), it **can** define *"unprovable in $$T$$"* via Gödel numbering. Swapping "false" for *"unprovable in $$T$$"* turns a logical explosion into a razor-sharp theorem.
 
@@ -142,7 +106,7 @@ How does a formula talk about its own Gödel number without circularity? Philoso
 
 > *"yields falsehood when preceded by its quotation" yields falsehood when preceded by its quotation.*
 
-Read that carefully: the quoted phrase names a substitution operation, and applying that operation to the phrase itself produces **the exact sentence you just read**! In arithmetic, the **Diagonal (Fixed-Point) Lemma** performs the exact numerical substitution: for any formula $$\psi(x)$$ with one free variable, there exists a sentence $$\varphi$$ such that
+Read that carefully: the quoted phrase names a substitution operation, and applying that operation to the phrase itself produces **the exact sentence you just read**. In arithmetic, the **Diagonal (Fixed-Point) Lemma** performs the exact numerical substitution: for any formula $$\psi(x)$$ with one free variable, there exists a sentence $$\varphi$$ such that
 
 $$
 T \vdash \varphi \;\leftrightarrow\; \psi(\ulcorner\varphi\urcorner).
@@ -158,8 +122,8 @@ In words: $$G$$ asserts *"$$G$$ is not provable in $$T$$."*
 
 ### Why Consistency Forces $$G$$ to Be True Yet Unprovable
 
-- **Case 1:** Suppose $$T \vdash G$$. Then a concrete proof code $$m$$ exists, so $$T \vdash \mathrm{Prov}_T(\ulcorner G\urcorner)$$. Combined with $$T \vdash G \leftrightarrow \neg\mathrm{Prov}_T(\ulcorner G\urcorner)$$, we get $$T \vdash \neg G$$. Thus $$T$$ proves both $$G$$ and $$\neg G$$—**contradicting consistency**!
-- **Case 2:** Therefore, if $$T$$ is consistent, **$$T \nvdash G$$**. Wait—that is literally what $$G$$ says! So $$G$$ is **true** in the standard natural numbers $$\mathbb{N}$$, yet **unprovable** in $$T$$! (Gödel originally used $$\omega$$-consistency to rule out $$T \vdash \neg G$$; in 1936, J. Barkley Rosser refined the sentence so plain consistency suffices.)
+- **Case 1:** Suppose $$T \vdash G$$. Then a concrete proof code $$m$$ exists, so $$T \vdash \mathrm{Prov}_T(\ulcorner G\urcorner)$$. Combined with $$T \vdash G \leftrightarrow \neg\mathrm{Prov}_T(\ulcorner G\urcorner)$$, we get $$T \vdash \neg G$$. Thus $$T$$ proves both $$G$$ and $$\neg G$$—**contradicting consistency**.
+- **Case 2:** Therefore, if $$T$$ is consistent, **$$T \nvdash G$$**. Wait—that is literally what $$G$$ says. So $$G$$ is **true** in the standard natural numbers $$\mathbb{N}$$, yet **unprovable** in $$T$$ (Gödel originally used $$\omega$$-consistency to rule out $$T \vdash \neg G$$; in 1936, J. Barkley Rosser refined the sentence so plain consistency suffices.)
 
 The entire proof architecture fits on one line:
 
@@ -175,7 +139,7 @@ $$
 T \vdash \mathrm{Con}(T) \rightarrow G.
 $$
 
-If $$T$$ also proved $$\mathrm{Con}(T)$$, then by *modus ponens* $$T$$ would prove $$G$$, contradicting the first theorem! Hence proving a strong system consistent always requires principles **outside** that system (e.g. ZFC can prove Peano Arithmetic consistent, but ZFC cannot certify itself).
+If $$T$$ also proved $$\mathrm{Con}(T)$$, then by *modus ponens* $$T$$ would prove $$G$$, contradicting the first theorem. Hence proving a strong system consistent always requires principles **outside** that system (e.g. ZFC can prove Peano Arithmetic consistent, but ZFC cannot certify itself).
 
 ---
 
@@ -224,8 +188,6 @@ Understanding Cantor makes Gödel’s strategy feel less like a magic trick and 
 
 ## Knowledge extracted from video research
 
-Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/godel-incompleteness/analysis.md`.
-
 ### Status
 
 **Proved** (Gödel 1931). First and second incompleteness theorems are theorems of mathematical logic; popularizations often overclaim 'math is broken'.
@@ -244,33 +206,7 @@ Any consistent, effectively axiomatized theory capable of arithmetic is incomple
 - Interpreting incompleteness as 'nothing can be proved' or 'all systems are inconsistent'.
 - Conflating incompleteness with undecidability of arbitrary natural-language questions.
 
-
 ---
-
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as substitutes for primary proofs or papers when a claim is load-bearing. Full ranking and Mode B notes: `research/video-research/godel-incompleteness/`.
-
-**Recommended order**
-
-1. **Orientation** — Numberphile — Gödel's Incompleteness Theorem (Marcus du Sautoy): [https://www.youtube.com/watch?v=O4ndIDcDSGc](https://www.youtube.com/watch?v=O4ndIDcDSGc).  
-2. **Orientation** — TED-Ed — Paradox at the heart of mathematics (du Sautoy): [https://www.youtube.com/watch?v=I4pQbo5MQOs](https://www.youtube.com/watch?v=I4pQbo5MQOs).  
-3. **Core** — Veritasium — Math's Fundamental Flaw (Gödel + undecidability arc): [https://www.youtube.com/watch?v=HeQX2HjkcNo](https://www.youtube.com/watch?v=HeQX2HjkcNo).  
-4. **Foundation** — Computerphile — Gödel's Incompleteness (Altenkirch / Lean): [https://www.youtube.com/watch?v=IuX8QMgy4qE](https://www.youtube.com/watch?v=IuX8QMgy4qE).  
-5. **Meta** — Numberphile page: [https://www.numberphile.com/videos/godels-incompleteness-theorem](https://www.numberphile.com/videos/godels-incompleteness-theorem).  
-
-**Status reminder:** **Proved** (Gödel 1931). First and second incompleteness theorems are theorems of mathematical logic; popularizations often overclaim 'math is broken'.
-
----
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/godel-incompleteness/transcripts/` · status: `research/video-research/godel-incompleteness/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/godel-incompleteness_O4ndIDcDSGc_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
 
 ## References
 
@@ -280,9 +216,6 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 4. Related lesson: [Cantor diagonal]({{ site.baseurl }}/contents/en/chapter05/05_03_Cantor_Diagonal/), [Infinity]({{ site.baseurl }}/contents/en/chapter04/04_02_Infinity/).
 
 ---
-
-
-Full URL bibliography from video research: `research/video-research/godel-incompleteness/references.md`.
 
 ### Videos (recommended path)
 
@@ -302,16 +235,7 @@ Full URL bibliography from video research: `research/video-research/godel-incomp
 
 ### In this collection
 
-- Research pack: `research/video-research/godel-incompleteness/` (especially `references.md`, `learning_path.md`).
-
-## Further directions
-
-- Compare Rosser’s improvement of the first theorem (weaker consistency-like hypotheses).  
-- Explore the connection between incompleteness and the undecidability of Hilbert’s tenth problem (different theorem, shared computability themes).  
-- In proof assistants, ask: what is the trusted kernel, and how does that relate to “consistency lives in a meta-theory”?  
-- Note one precise question you still have—good questions are part of mathematical practice.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Gödel's Incompleteness Theorem - Numberphile](https://www.youtube.com/watch?v=O4ndIDcDSGc) — Numberphile, English. Watch first. “Gödel's Incompleteness Theorem - Numberphile” orients the lesson’s aim: State informal but accurate versions of Gödel’s first and second incompleteness theorems.
 - [The paradox at the heart of mathematics: Gödel's Incompleteness Theorem - Marcus du Sautoy](https://www.youtube.com/watch?v=I4pQbo5MQOs) — TED-Ed, English. A second pass once the main claim is in view: State informal but accurate versions of Gödel’s first and second incompleteness theorems.

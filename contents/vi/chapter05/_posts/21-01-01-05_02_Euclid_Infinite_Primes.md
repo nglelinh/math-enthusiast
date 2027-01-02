@@ -8,50 +8,7 @@ categories:
 - chapter05
 ---
 
-Hãy hình dung một người tự tin đặt lên bàn hai cuốn danh bạ khổng lồ. Cuốn thứ nhất, họ tuyên bố, liệt kê **tất cả các số nguyên tố** trong vũ trụ — không thiếu một số nào. Cuốn thứ hai, dày vô tận với các trang đánh số $$1, 2, 3, \ldots$$, liệt kê **tất cả các số thực** nằm giữa $$0$$ và $$1$$.
-
-Bạn không cần tranh cãi dài dòng, cũng không cần lật hết từng trang để kiểm tra. Với mỗi cuốn danh bạ, toán học trao cho bạn đúng một "chiêu thoát ra" gọn gàng đến lạnh người: dùng chính cuốn danh bạ đó để chế tạo ra một đối tượng **chắc chắn không có mặt trong sách**.
-
-Đó là câu chuyện của hai kiệt tác cách nhau hơn hai nghìn năm, được đặt cạnh nhau làm bài trọng tâm của Chương 5:
-
-1. **Euclid (khoảng 300 TCN):** từ bất kỳ danh sách hữu hạn nào các số nguyên tố, ta luôn tìm ra một số nguyên tố mới nằm ngoài danh sách.
-2. **Georg Cantor (cuối thế kỷ XIX):** từ bất kỳ danh sách đếm được nào các số thực, ta luôn dựng được một số thực nằm ngoài danh sách.
-
-Cả hai chứng minh đều chỉ dài vài dòng, nhưng cả hai đều làm thay đổi tận gốc hiểu biết của nhân loại về số học và sự vô hạn. Nếu chỉ giữ lại một câu duy nhất từ bài này, hãy nhớ: *một chứng minh có thể rất ngắn mà vẫn xoay chuyển cả thế giới, khi phép dựng của nó thoát ra khỏi mọi danh sách được cho là đầy đủ.*
-
-**Mạch bài học:** Kiến thức cần nhớ (lý thuyết số, lý thuyết tập hợp, phản chứng) → Phần I: Euclid và vô hạn số nguyên tố → Giải thích: kiểm tra bằng tay cỗ máy Euclid và biến thể $$4k+3$$ → Phần II: Cantor và tập số thực không đếm được → So sánh hai phép dựng thoát ra → Viết một đoạn trình bày ý tưởng chứng minh.
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Viết lập luận của Euclid theo trình tự giả sử → xây dựng → mâu thuẫn, với trực giác "chia cho mỗi số nguyên tố trong danh sách đều dư 1".
-- Giải thích vì sao Euclid chứng minh có *vô hạn* số nguyên tố chứ không cho công thức số nguyên tố thứ $$n$$, và vì sao $$N$$ không cần là số nguyên tố.
-- Dựng lại ý tưởng đường chéo của Cantor và giải thích vì sao không thể liệt kê hết các số thực.
-- So sánh hai chứng minh như những **phép dựng thoát ra** khỏi một "danh sách quá nhỏ": hữu hạn số nguyên tố, so với đếm được số thực.
-- Phân biệt *ý tưởng chứng minh* với *chi tiết kỹ thuật* (biểu diễn thập phân không duy nhất, sự tồn tại của ước nguyên tố).
-- Viết một đoạn trình bày ngắn về ý tưởng chứng minh (luyện cho bài A4).
-
-**Kiến thức cần có.** Quen với chứng minh phản chứng; biết số nguyên tố và cách viết số dưới dạng thập phân vô hạn ở mức phổ thông. Không cần lý thuyết độ đo hay lý thuyết tập hợp hình thức.
-
----
-
-## Kiến thức cần nhớ: Lý thuyết số, Lý thuyết tập hợp và Nghệ thuật phản chứng là gì?
-
-Trước khi đi vào từng dòng lập luận, hãy đặt hai định lý này lên bản đồ toán học đại học để thấy rõ mỗi định lý đại diện cho nhánh nào và chúng chia sẻ cùng vũ khí tư duy ra sao:
-
-### 1. Lý thuyết số (Number Theory) là gì và nghiên cứu những gì?
-Nếu hóa học tìm các nguyên tố cơ bản cấu tạo nên vật chất, thì **lý thuyết số** nghiên cứu cấu trúc của tập số nguyên $$\mathbb{Z}$$ thông qua các "nguyên tử" của phép nhân là **số nguyên tố**. Nhờ **Định lý Cơ bản của Số học**, mọi số nguyên lớn hơn $$1$$ đều phân tích duy nhất thành tích các số nguyên tố. Ngành này đặt ra những câu hỏi sâu sắc: có bao nhiêu số nguyên tố? Chúng phân bố thưa dần theo quy luật nào? Có vô hạn cặp nguyên tố sinh đôi $$(p, p+2)$$ không? Ngoài toán thuần túy, số nguyên tố lớn là phần chính của **mật mã khóa công khai RSA** bảo vệ thương mại điện tử và truyền thông bảo mật.
-
-### 2. Lý thuyết tập hợp (Set Theory) là gì và nghiên cứu những gì?
-Cuối thế kỷ XIX, toán học không chỉ đếm các tập hữu hạn mà phải so sánh kích cỡ của những tập vô hạn (số tự nhiên $$\mathbb{N}$$, số hữu tỷ $$\mathbb{Q}$$, trục số thực $$\mathbb{R}$$, không gian hàm số). **Lý thuyết tập hợp** cung cấp thước đo chuẩn cho kích cỡ vô hạn — gọi là **lực lượng (cardinality)** — thông qua khái niệm **song ánh** (ghép cặp một-một không thừa, không thiếu). Nhờ thước đo này, Cantor phát hiện rằng "vô hạn" không phải một khái niệm đồng nhất mà là cả một thang bậc nhiều tầng.
-
-### 3. Chứng minh phản chứng và Phép dựng thoát ra (Escape Construction)
-Khi muốn chứng minh một danh sách không bao giờ đầy đủ, ta không thể thử vô hạn danh sách. Thay vào đó, ta dùng **phản chứng**: tạm chấp nhận đối thủ có một danh sách "đầy đủ", rồi lấy chính danh sách đó làm nguyên liệu để chế tạo một **đối tượng làm chứng** chắc chắn nằm ngoài danh sách. Chính khuôn mẫu "biến lời khẳng định của đối thủ thành vũ khí chống lại nó" này sẽ tái sinh trong Định lý bất toàn của Gödel và Bài toán dừng của Turing.
-
----
+Lấy sáu số nguyên tố đầu tiên nhân lại rồi cộng $$1$$: $$2\cdot 3\cdot 5\cdot 7\cdot 11\cdot 13 + 1 = 30\,031$$. Số $$30\,031$$ **không** phải số nguyên tố — nó phân tích thành $$59 \times 509$$ — nhưng cả hai ước nguyên tố $$59$$ và $$509$$ đều nằm ngoài danh sách ban đầu. Đúng phép dựng đó là chứng minh của Euclid rằng tập số nguyên tố là vô hạn: với mọi danh sách hữu hạn $$p_1,\dots,p_k$$, mọi ước nguyên tố của $$N = p_1\cdots p_k + 1$$ đều buộc phải là một số nguyên tố mới.
 
 ## Phần I. Euclid: có vô hạn số nguyên tố
 
@@ -59,7 +16,7 @@ Khi muốn chứng minh một danh sách không bao giờ đầy đủ, ta khôn
 
 Trong đời thường, mọi bảng liệt kê đều có cảm giác hữu hạn: bảng tuần hoàn có hơn một trăm nguyên tố hóa học, bảng chữ cái có vài chục ký tự. Khi quan sát dãy số nguyên tố $$2, 3, 5, 7, 11, 13, \ldots$$ ngày càng thưa dần khi đi lên các số rất lớn, một người hoài nghi hoàn toàn có lý khi đặt câu hỏi: *"Biết đâu đến một ngưỡng khổng lồ nào đó, mọi số nguyên lớn hơn đều chỉ là tổ hợp nhân của các số nguyên tố đã xuất hiện trước đó?"*
 
-Ta không thể bác bỏ người hoài nghi chỉ bằng cách chạy máy tính tìm thêm vài triệu số nguyên tố mới — vì họ luôn có thể đáp: *"Thế thì danh sách dừng lại ngay sau số bạn vừa tìm!"* Muốn dập tắt nghi ngờ mãi mãi, ta cần một cỗ máy biến **bất kỳ** danh sách hữu hạn nào thành bằng chứng cho thấy nó còn thiếu.
+Ta không thể bác bỏ người hoài nghi chỉ bằng cách chạy máy tính tìm thêm vài triệu số nguyên tố mới — vì họ luôn có thể đáp: *"Thế thì danh sách dừng lại ngay sau số bạn vừa tìm."* Muốn dập tắt nghi ngờ mãi mãi, ta cần một cỗ máy biến **bất kỳ** danh sách hữu hạn nào thành bằng chứng cho thấy nó còn thiếu.
 
 ### Định lý
 
@@ -107,12 +64,12 @@ Video dài khoảng 5 phút 17 giây. Nội dung: số nguyên tố sáng lên d
 | $$\{2, 3\}$$ | $$6$$ | $$7$$ | Nguyên tố | $$7$$ |
 | $$\{2, 3, 5\}$$ | $$30$$ | $$31$$ | Nguyên tố | $$31$$ |
 | $$\{2, 3, 5, 7, 11\}$$ | $$2310$$ | $$2311$$ | Nguyên tố | $$2311$$ |
-| $$\{2, 3, 5, 7, 11, 13\}$$ | $$30030$$ | $$30031$$ | $$59 \times 509$$ (hợp số!) | $$59$$ và $$509$$ |
+| $$\{2, 3, 5, 7, 11, 13\}$$ | $$30030$$ | $$30031$$ | $$59 \times 509$$ (hợp số.) | $$59$$ và $$509$$ |
 
 2. **Bước 2 — Kiểm tra bằng tay trường hợp hợp số đầu tiên ($$30031$$):**
    - Nhân thử: $$2 \times 3 = 6$$; $$6 \times 5 = 30$$; $$30 \times 7 = 210$$; $$210 \times 11 = 2310$$; $$2310 \times 13 = 30030$$. Cộng $$1$$ ra $$N = 30031$$.
    - Kiểm tra chia hết: vì $$30030$$ chia hết cho mọi số trong $$\{2, 3, 5, 7, 11, 13\}$$, nên $$30031$$ chia cho mỗi số ấy đều dư đúng $$1$$ ($$30031 \equiv 1 \pmod{p_i}$$).
-   - Kiểm tra phân tích: $$59 \times 509 = 59 \times 500 + 59 \times 9 = 29500 + 531 = 30031$$. Dù $$N$$ là hợp số, cả hai ước nguyên tố $$59$$ và $$509$$ đều **chắc chắn nằm ngoài danh sách ban đầu**!
+   - Kiểm tra phân tích: $$59 \times 509 = 59 \times 500 + 59 \times 9 = 29500 + 531 = 30031$$. Dù $$N$$ là hợp số, cả hai ước nguyên tố $$59$$ và $$509$$ đều **chắc chắn nằm ngoài danh sách ban đầu**.
 
 3. **Bước 3 — Kiểm tra sức mạnh tổng quát (vô hạn số nguyên tố dạng $$4k + 3$$):**
    Cùng một chiêu Euclid nhưng chỉ đổi nhẹ công thức: giả sử chỉ có hữu hạn số nguyên tố dạng $$4k+3$$ là $$p_1, p_2, \ldots, p_m$$ (chẳng hạn $$\{3, 7, 11\}$$). Đặt
@@ -120,7 +77,7 @@ Video dài khoảng 5 phút 17 giây. Nội dung: số nguyên tố sáng lên d
    M = 4 p_1 p_2 \cdots p_m - 1.
    $$
    - Thử bằng tay với $$\{3, 7\}$$: $$M = 4 \cdot 3 \cdot 7 - 1 = 83$$ (nguyên tố dạng $$4k+3$$).
-   - Thử bằng tay với $$\{3, 7, 11\}$$: $$M = 4 \cdot 3 \cdot 7 \cdot 11 - 1 = 923 = 13 \times 71$$. Lưu ý $$13 \equiv 1 \pmod 4$$ nhưng $$71 \equiv 3 \pmod 4$$! Vì tích các số dạng $$4k+1$$ luôn có dạng $$4k+1$$, mà $$M \equiv 3 \pmod 4$$, nên $$M$$ **bắt buộc** phải có ít nhất một ước nguyên tố $$q \equiv 3 \pmod 4$$. Hơn nữa $$M \equiv -1 \pmod{p_i}$$, nên $$q$$ nằm ngoài danh sách! Chỉ một phép kiểm tra tay đã cho thấy kỹ thuật Euclid là cả một phương pháp chứ không phải mẹo dùng một lần.
+   - Thử bằng tay với $$\{3, 7, 11\}$$: $$M = 4 \cdot 3 \cdot 7 \cdot 11 - 1 = 923 = 13 \times 71$$. Lưu ý $$13 \equiv 1 \pmod 4$$ nhưng $$71 \equiv 3 \pmod 4$$ Vì tích các số dạng $$4k+1$$ luôn có dạng $$4k+1$$, mà $$M \equiv 3 \pmod 4$$, nên $$M$$ **bắt buộc** phải có ít nhất một ước nguyên tố $$q \equiv 3 \pmod 4$$. Hơn nữa $$M \equiv -1 \pmod{p_i}$$, nên $$q$$ nằm ngoài danh sách. Chỉ một phép kiểm tra tay đã cho thấy kỹ thuật Euclid là cả một phương pháp chứ không phải mẹo dùng một lần.
 
 ### Ý tưởng chứng minh *là* gì
 
@@ -273,8 +230,6 @@ Chấm điểm dựa trên *độ rõ ràng của bộ khung*, không dựa trê
 
 ## Kiến thức rút ra từ phần tìm hiểu video
 
-Tóm tắt dùng khi thảo luận (đối chiếu với nguồn viết; **không bịa nội dung transcript**). Gói: `research/video-research/euclid-infinite-primes/analysis.md`.
-
 ### Tình trạng
 
 **Đã được chứng minh** (kết quả cổ điển; Euclid, *Cơ sở* IX.20). Vấn đề đã khép lại; việc dạy *ý tưởng* chứng minh thì vẫn còn nhiều điều để bàn.
@@ -293,36 +248,7 @@ Có vô hạn số nguyên tố. Ý tưởng chứng minh: từ danh sách hữu
 - Cho rằng bản thân $$N$$ luôn là số nguyên tố (sai; ví dụ $$2\cdot3\cdot5\cdot7\cdot11\cdot13+1=30031=59\cdot509$$).
 - Nhầm việc có vô hạn số nguyên tố với việc có công thức cho số nguyên tố thứ $$n$$.
 
-
 ---
-
-## Nguồn video (gói math-video-researcher)
-
-Dùng video để **định hướng và văn hóa nghiên cứu**, không thay chứng minh/bài báo gốc khi tuyên bố mang tính quan trọng. Chi tiết xếp hạng: `research/video-research/euclid-infinite-primes/`.
-
-**Thứ tự gợi ý**
-
-1. **Định hướng** — Numberphile — Infinite Primes (James Grime / Euclid): [https://www.youtube.com/watch?v=ctC33JAV4FI](https://www.youtube.com/watch?v=ctC33JAV4FI).  
-2. **Ý chính** — blackpenredpen — Euclid's proof infinitely many primes: [https://www.youtube.com/watch?v=816JCX5tKD8](https://www.youtube.com/watch?v=816JCX5tKD8).  
-3. **Nền tảng** — Wrath of Math — Proof: infinitely many primes: [https://www.youtube.com/watch?v=ZYkZws-23R8](https://www.youtube.com/watch?v=ZYkZws-23R8).  
-4. **Nền tảng** — Maths and Stats — Number Theory: Infinitude of Primes (Euclid): [https://www.youtube.com/watch?v=YPb0JC18AC4](https://www.youtube.com/watch?v=YPb0JC18AC4).  
-
-**Nhắc trạng thái:** **Proved** (classical; Euclid, Elements IX.20). Status closed; pedagogy of the *idea* remains active.
-
----
-
-
-
-### Transcript và khung hình (video chính)
-
-Transcript caption và unit theo thời gian: `research/video-research/euclid-infinite-primes/transcripts/` · trạng thái: `research/video-research/euclid-infinite-primes/TRANSCRIPT_STATUS.md` · danh sách master: `research/video-research/FLAGSHIP_TRANSCRIPTS.md`.
-
-Caption tải tự động (yt-dlp)—dùng để điều hướng, **không** thay nội dung bài.
-
-
-![Khung hình mẫu từ video chính]({{ site.baseurl }}/img/video_research/flagships/euclid_numberphile_frame01.jpg)
-
-*Hình. Khung hình mẫu từ video chính (xem gói nghiên cứu để biết mốc thời gian).*
 
 ## Tài liệu
 
@@ -331,9 +257,6 @@ Caption tải tự động (yt-dlp)—dùng để điều hướng, **không** t
 3. Bài liên quan: [Vô hạn]({{ site.baseurl }}/contents/vi/chapter04/04_02_Infinity/), [Cantor]({{ site.baseurl }}/contents/vi/chapter05/05_03_Cantor_Diagonal/), [Gödel]({{ site.baseurl }}/contents/vi/chapter05/05_04_Godel_Incompleteness/).
 
 ---
-
-
-Danh mục URL đầy đủ: `research/video-research/euclid-infinite-primes/references.md`.
 
 ### Video (lộ trình gợi ý)
 
@@ -353,14 +276,8 @@ Danh mục URL đầy đủ: `research/video-research/euclid-infinite-primes/ref
 
 ### Trong tuyển tập
 
-- Gói: `research/video-research/euclid-infinite-primes/` (đặc biệt `references.md`, `learning_path.md`).
-
-## Hướng đi tiếp
-
-Các bài tiếp theo trong phần này: $$\sqrt{2}$$ là số vô tỉ (tính chẵn lẻ, phương pháp xuống thang), bài toán Königsberg (mô hình hóa), định lý Bốn màu, định lý Fermat lớn và giả thuyết Poincaré, những thiên sử thi hiện đại nơi *ý tưởng* bắc cầu giữa các lĩnh vực.
-
 ## Video tham khảo
 
 - **Xem trước**: [👉 Chứng minh số nguyên tố là vô hạn – Ý tưởng thiên tài của Euclid](https://www.youtube.com/watch?v=chbe-Mdc-Ds) (Toán Tám Chín, tiếng Việt). Trình bày ngắn gọn bằng tiếng Việt ý tưởng của Euclid: một danh sách hữu hạn số nguyên tố không bao giờ đủ. Khớp với Phần I.
 - [Infinite Primes - Numberphile](https://www.youtube.com/watch?v=ctC33JAV4FI) (Numberphile, tiếng Anh). Chứng minh có vô hạn số nguyên tố. Xem sau khi đã đọc Phần I.
-- [Euclid's proof that there are infinitely many primes! Classic math proof!](https://www.youtube.com/watch?v=816JCX5tKD8) (blackpenredpen, tiếng Anh). Viết lại chứng minh Euclid từng bước trên bảng. Hữu ích khi luyện viết bài A4.
+- [Euclid's proof that there are infinitely many primes. Classic math proof.](https://www.youtube.com/watch?v=816JCX5tKD8) (blackpenredpen, tiếng Anh). Viết lại chứng minh Euclid từng bước trên bảng. Hữu ích khi luyện viết bài A4.
