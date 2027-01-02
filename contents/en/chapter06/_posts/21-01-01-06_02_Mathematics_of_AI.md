@@ -7,41 +7,11 @@ lang: en
 categories:
 - chapter06
 ---
-
 Type a question into a chat box, and in less than a second a large language model replies in fluent prose. Behind that effortless moment runs an astonishing mathematical machine: words become vectors in thousands of dimensions, pass through dozens of matrix layers carrying billions of parameters, and the model’s entire “memory” was sculpted by sliding downhill across a nonconvex loss surface nobody can visualize.
 
 The delicious irony of modern AI is that **engineering is sprinting ahead of theory**. Just as the Wright brothers flew before humanity mastered nonlinear aerodynamics, deep learning works remarkably well while its deepest mathematical questions—why stochastic gradient descent avoids bad local minima, and why overparameterized networks generalize instead of memorizing—remain only partly understood. Modern AI systems are simultaneously engineering products and **fascinating mathematical objects**.
 
 This flagship lecture maps the mathematics under the hood of deep learning and the genuine open questions around it, without pretending the subject is settled. The skill to practice is **frontier literacy**: separating theorems, empirical regularities, heuristics, and marketing claims.
-
----
-
-## Key ideas: What Is the Mathematics of AI and What Does It Study?
-
-If you took linear algebra, multivariable calculus, and probability at university, you already hold the three main keys to the mathematics of AI. Rather than a single isolated branch, **Mathematics of AI** sits at the intersection of four core questions:
-
-1. **Representation (Linear Algebra & Approximation Theory):** How do we turn images, audio, and text into vectors in $$\mathbb{R}^d$$, and which complex functions can deep compositions of simple layers represent efficiently?
-2. **Optimization (Calculus & Dynamical Systems):** Deep loss landscapes have billions of variables and countless valleys and saddle points. Why does a simple noisy descent rule like SGD reliably land in useful basins?
-3. **Generalization (Probability & High-Dimensional Statistics):** A network with more parameters than training examples can memorize random noise—yet still predicts accurately on unseen structured data. What geometric and probabilistic mechanisms prevent catastrophic overfitting?
-4. **Reliability & Structure (Geometry, Information Theory, Causality):** Why are decision boundaries fragile to tiny adversarial perturbations, and when does a model capture causal structure rather than surface correlation?
-
-Put simply: linear algebra is the **language** of models, calculus and optimization are the **engine** of training, and probability plus high-dimensional geometry are the **microscope** explaining generalization.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Describe a basic neural net as **composition of linear maps and nonlinearities** on vector spaces, and write a single layer as $$x \mapsto \sigma(Wx+b)$$.
-- Explain **training** as numerical minimization of a loss over parameters, including the role of gradients and backpropagation as organized chain rule.
-- Distinguish **empirical risk** (fit on training data) from **true risk** (expected loss on new data), and name why that gap is the heart of learning theory.
-- Name at least four mathematical areas feeding ML (linear algebra, probability/statistics, optimization, high-dimensional geometry or approximation theory)—with one sentence each on *how*.
-- List three **open mathematical questions** about deep learning that are not product features.
-- Critique a popular AI claim using a precision-vs-hype restatement (theorem vs measurement vs speculation).
-- Paraphrase Tao’s Big Think cautions: successive **modes of science**, helicopter-vs-hike pedagogy, human **depth** versus model **breadth**, and **proof indigestion**—without treating them as theorems.
-
-**Prerequisites.** Vectors and matrices at a conceptual level; derivatives as local rates of change; basic probability language (expectation, sampling). No production ML engineering experience is required.
 
 ---
 
@@ -128,7 +98,7 @@ $$
 
 3. **One Gradient Descent step (updating $$w_2$$ with learning rate $$\eta = 0.1$$):**
    - Updated weights: $$w_2^{\text{new}} = w_2 - 0.1\begin{pmatrix}-6 & -2\end{pmatrix} = \begin{pmatrix}1.6 & -0.8\end{pmatrix}$$.
-   - New prediction: $$\hat y^{\text{new}} = 1.6(3) + (-0.8)(1) = 4.0$$—**the loss drops from $$2$$ all the way to $$0$$ in a single step!**
+   - New prediction: $$\hat y^{\text{new}} = 1.6(3) + (-0.8)(1) = 4.0$$—**the loss drops from $$2$$ all the way to $$0$$ in a single step.**
 
 There is no mystery here: backpropagation simply caches intermediate values ($$h, z_1$$) during the forward pass so that computing gradients for a billion weights costs roughly the same as two forward passes instead of a billion separate perturbations.
 
@@ -252,8 +222,6 @@ Accuracy on a test set is an **empirical estimate**, not a PAC bound. Calibratio
 
 ## Knowledge extracted from video research
 
-Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/mathematics-of-ai/analysis.md`.
-
 ### Status
 
 **Active research field.** Core engineering practice is mature; mathematical understanding of deep learning (generalization, optimization landscapes, feature learning) remains partial as of 2026.
@@ -272,36 +240,7 @@ Universal approximation (classical) is a *representation* theorem, not a trainin
 - Universal approximation ⇒ training finds the approximator.
 - Equating product demos with mathematical theorems.
 
-
 ---
-
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as substitutes for primary proofs or papers when a claim is load-bearing. Full ranking and Mode B notes: `research/video-research/mathematics-of-ai/`.
-
-**Recommended order**
-
-1. **Orientation** — 3Blue1Brown — But what is a neural network?: [https://www.youtube.com/watch?v=aircAruvnKk](https://www.youtube.com/watch?v=aircAruvnKk).  
-2. **Core** — 3Blue1Brown — Gradient descent, how neural networks learn: [https://www.youtube.com/watch?v=IHZwWFHWa-w](https://www.youtube.com/watch?v=IHZwWFHWa-w).  
-3. **Core** — 3Blue1Brown — What is backpropagation really doing?: [https://www.youtube.com/watch?v=Ilg3gGewQ5U](https://www.youtube.com/watch?v=Ilg3gGewQ5U).  
-4. **Foundation** — 3Blue1Brown — Backpropagation calculus: [https://www.youtube.com/watch?v=tIeHLnjs5U8](https://www.youtube.com/watch?v=tIeHLnjs5U8).  
-5. **Meta** — 3Blue1Brown Neural Networks playlist: [https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi).  
-
-**Status reminder:** **Active research field.** Core engineering practice is mature; mathematical understanding of deep learning (generalization, optimization landscapes, feature learning) remains partial as of 2026.
-
----
-
-
-### Transcript & frames (flagship extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/mathematics-of-ai/transcripts/` · status: `research/video-research/mathematics-of-ai/TRANSCRIPT_STATUS.md` · master list: `research/video-research/FLAGSHIP_TRANSCRIPTS.md`.
-
-Captions are auto-downloaded (yt-dlp); treat as navigation aids, not as a substitute for the lesson text.
-
-
-![Flagship video sample frame]({{ site.baseurl }}/img/video_research/flagships/ai_3b1b_nn_frame01.jpg)
-
-*Figure. Sample still from a primary flagship video (see pack for timestamps).*
 
 ## References and further reading
 
@@ -314,9 +253,6 @@ Captions are auto-downloaded (yt-dlp); treat as navigation aids, not as a substi
 *Literacy note.* Product demos and press releases are not theorems. Prefer primary papers and careful surveys when a claim is load-bearing for your argument.
 
 ---
-
-
-Full URL bibliography from video research: `research/video-research/mathematics-of-ai/references.md`.
 
 ### Videos (recommended path)
 
@@ -336,19 +272,10 @@ Full URL bibliography from video research: `research/video-research/mathematics-
 
 ### In this collection
 
-- Research pack: `research/video-research/mathematics-of-ai/` (especially `references.md`, `learning_path.md`).
 - Terence Tao — Big Think OOMx2BHHWtE (science modes, helicopter/hike, proof indigestion): https://www.youtube.com/watch?v=OOMx2BHHWtE
 - Hub page: [Six Math Essentials]({{ site.baseurl }}/contents/en/chapter04/04_01_Six_Math_Essentials/).
 
-## Further directions
-
-- **Next in this chapter:** [Quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/) for a different model of information and computation; [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/) for PAC-style and modern generalization formalisms.
-- **Depth on geometry and distributions:** [High-dimensional geometry]({{ site.baseurl }}/contents/en/chapter06/06_08_High_Dimensional_Geometry/) and [Optimal transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/).
-- **Applications backbone:** [Linear algebra → AI]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/) if you want the matrix toolkit emphasized.
-- **Practice:** train a tiny model (even logistic regression or a two-layer net) and log train vs test curves; annotate where the mathematical story of Section 4 becomes visible.
-- **Stance:** keep a running table of claims labeled *theorem / bound / empirical law / hype*.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [But what is a neural network? &#124; Deep learning chapter 1](https://www.youtube.com/watch?v=aircAruvnKk) — 3Blue1Brown, English. Watch first. “But what is a neural network? &#124; Deep learning chapter 1” orients the lesson’s aim: Describe a basic neural net as composition of linear maps and nonlinearities on vector spaces, and write a single layer as $$x \mapsto \sigma(Wx+b)$$.
 - [Gradient descent, how neural networks learn &#124; Deep Learning Chapter 2](https://www.youtube.com/watch?v=IHZwWFHWa-w) — 3Blue1Brown, English. A second pass once the main claim is in view: Describe a basic neural net as composition of linear maps and nonlinearities on vector spaces, and write a single layer as $$x \mapsto \sigma(Wx+b)$$.

@@ -8,39 +8,7 @@ categories:
 - chapter06
 ---
 
-Every day, aerospace engineers and meteorologists simulate the 3D Navier–Stokes equations on supercomputers to design wings and forecast storms. The equations run smoothly and match experiments brilliantly. Yet the Clay Mathematics Institute still offers a **one-million-dollar prize** for a deceptively basic question: *do smooth finite-energy initial flows in 3D always remain smooth forever, or can an ordinary fluid spontaneously blow up to infinite velocity in finite time?*
-
-That tension captures the spirit of **Mathematical Physics**. Theoretical physics excels at writing prophetic equations and computing numbers matching experiments to ten decimal places; mathematical physics pauses to inspect the score and asks: *which equations are rigorously well-defined, what hidden geometric or analytic structures govern them, and which predictions stand as genuine theorems?* From Newton’s ODEs and Maxwell’s differential forms to self-adjoint quantum operators, statistical phase transitions, and gauge geometry, it is a centuries-long dialogue where physical intuition continuously births new branches of pure mathematics.
-
-This lecture maps the main territories of mathematical physics—continuum PDEs and exterior calculus, operator-theoretic quantum mechanics, statistical probability, gauge geometry, and open Millennium-scale challenges—always separating proved theorems, physics standards, and open goals.
-
----
-
-## Key ideas: What Is Mathematical Physics and What Does It Study?
-
-Mathematical physics is **not** simply “theoretical physics with extra equations” or “applied PDE solving.” It is **pure mathematics driven by physical models**, held to full mathematical proof standards, standing on **four main parts**:
-
-1. **Analysis & PDEs (Continuum Mechanics):** Establishing well-posedness (existence, uniqueness, smoothness, or blow-up) for fluids (Euler, Navier–Stokes), waves, electromagnetism (Maxwell), and gravity (Einstein).
-2. **Functional Analysis & Operator Theory (Quantum Mechanics):** Putting infinite-dimensional quantum observables and energies on rigorous footing via Hilbert spaces, self-adjoint domains, and the spectral theorem.
-3. **Probability & Statistical Mechanics:** Explaining how razor-sharp macroscopic laws (such as water freezing at exactly $$0^\circ\mathrm{C}$$) emerge from $$10^{23}$$ random microscopic particles via partition functions and thermodynamic limits.
-4. **Differential Geometry & Topology (Gauge Theory & QFT):** Discovering that fundamental forces are *connections* and *curvature* on geometric bundles—a bridge that returned brand-new smooth 4-manifold invariants (Donaldson, Seiberg–Witten).
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Give examples of mathematical physics problems that are **existence/uniqueness/regularity** questions for PDE or dynamical systems.
-- Explain why quantum mechanics uses **self-adjoint operators** and spectral measures, at slogan level, and what “rigorous QM” adds to textbook calculations.
-- Describe the ideal gas / thermodynamic limit intuition: macroscopic laws from microscopic probability.
-- State what a **gauge field** is trying to capture geometrically (connections, curvature) without claiming full QFT mastery.
-- Distinguish effective physical theories, mathematical conjectures, and popular “theory of everything” rhetoric.
-- Name at least two open mathematical problems motivated by physics (e.g., regularity questions, constructive QFT, turbulence).
-
-**Prerequisites.** Multivariable calculus and basic linear algebra; ODEs. Physics background helps but is not required for the structural map.
-
----
+Noether's theorem pairs every continuous symmetry of an action functional $$S = \int L(q, \dot{q})\,dt$$ with a conservation law: time translation yields energy, space translation yields momentum, and rotation yields angular momentum. Mathematical physics places such principles on a rigorous foundation across PDEs, spectral theory, differential geometry, and probability.
 
 ## 1. What counts as mathematical physics?
 
@@ -141,10 +109,10 @@ Rather than getting lost in grand names (Navier–Stokes, Hilbert spaces, partit
    $$
    u(x, 0) = \sin(x) + \sin(10x).
    $$
-   Check by direct differentiation that $$u(x, t) = e^{-t}\sin(x) + e^{-100t}\sin(10x)$$ solves $$\partial_t u = -e^{-t}\sin(x) - 100e^{-100t}\sin(10x) = \partial_{xx} u$$!
+   Check by direct differentiation that $$u(x, t) = e^{-t}\sin(x) + e^{-100t}\sin(10x)$$ solves $$\partial_t u = -e^{-t}\sin(x) - 100e^{-100t}\sin(10x) = \partial_{xx} u$$
    Plug in $$t = 0.1$$:
    - Slow fundamental wave: $$e^{-0.1} \approx 0.905$$ (over 90% amplitude remains).
-   - High-frequency ripple ($$k=10$$): $$e^{-100(0.1)} = e^{-10} \approx 0.000045$$ (**virtually erased** in a tenth of a second!).
+   - High-frequency ripple ($$k=10$$): $$e^{-100(0.1)} = e^{-10} \approx 0.000045$$ (**virtually erased** in a tenth of a second.).
    The Laplacian $$\Delta$$ crushes high wavenumbers $$k$$ by $$e^{-k^2 t}$$. In 3D **Navier–Stokes**, the nonlinear term $$(u\cdot\nabla)u$$ constantly pumps energy *back up* into high frequencies—the million-dollar Clay problem asks whether viscous damping $$e^{-k^2 t}$$ always wins that tug-of-war.
 
 2. **Statistical Mechanics — Exact 2-level partition function:**
@@ -159,7 +127,7 @@ Rather than getting lost in grand names (Navier–Stokes, Hilbert spaces, partit
    Check both physical limits by hand:
    - Low temperature ($$T \to 0 \Rightarrow \beta \to +\infty$$): $$e^{\beta\Delta} \to \infty \Rightarrow \langle E\rangle \to 0$$ (frozen in the ground state).
    - High temperature ($$T \to \infty \Rightarrow \beta \to 0$$): $$e^{\beta\Delta} \to 1 \Rightarrow \langle E\rangle \to \frac{\Delta}{2}$$ (equal 50/50 occupancy).
-   Notice that $$\frac{\Delta}{e^{\beta\Delta}+1}$$ is **infinitely smooth for every $$\beta > 0$$**—no kink, no jump! That is why rigorous mathematical physics defines a **phase transition** strictly in the thermodynamic limit $$N \to \infty$$.
+   Notice that $$\frac{\Delta}{e^{\beta\Delta}+1}$$ is **infinitely smooth for every $$\beta > 0$$**—no kink, no jump. That is why rigorous mathematical physics defines a **phase transition** strictly in the thermodynamic limit $$N \to \infty$$.
 
 ## 5. Geometry, topology, and gauge theory
 
@@ -234,8 +202,6 @@ Textbook calculations often diagonalize finite matrices or ignore domains of unb
 
 ## Knowledge extracted from video research
 
-Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/mathematical-physics/analysis.md`.
-
 ### Status
 
 **Broad interface.** Many physical PDEs have incomplete global theories; Navier–Stokes regularity is a Clay Millennium Problem (**open** as of 2026). QFT axiomatization partial.
@@ -256,32 +222,7 @@ Navier–Stokes (Clay): global existence and smoothness of smooth finite-energy 
 - Thinking physicists' successful numerical NS simulations close the Clay problem.
 - Conflating effective field theory practice with complete constructive QFT.
 
-
 ---
-
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as substitutes for primary proofs or papers when a claim is load-bearing. Full ranking and Mode B notes: `research/video-research/mathematical-physics/`.
-
-**Recommended order**
-
-1. **Core** — Clay — Luis Caffarelli, Navier–Stokes existence and smoothness: [https://www.youtube.com/watch?v=ta6Q70y6YVU](https://www.youtube.com/watch?v=ta6Q70y6YVU).  
-2. **Frontier** — Clay — Vladimir Šverak, report on Navier–Stokes: [https://www.youtube.com/watch?v=BaDxv5Z4LkU](https://www.youtube.com/watch?v=BaDxv5Z4LkU).  
-3. **Secondary** — Clay — Peter Constantin on NS: [https://www.youtube.com/watch?v=vw77s3yRlu0](https://www.youtube.com/watch?v=vw77s3yRlu0).  
-4. **Meta** — Millennium series playlist: [https://www.youtube.com/playlist?list=PL0NRmB0fnLJQMoxt798STT8ztdHHHa1TV](https://www.youtube.com/playlist?list=PL0NRmB0fnLJQMoxt798STT8ztdHHHa1TV).  
-
-**Status reminder:** **Broad interface.** Many physical PDEs have incomplete global theories; Navier–Stokes regularity is a Clay Millennium Problem (**open** as of 2026). QFT axiomatization partial.
-
----
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/mathematical-physics/transcripts/` · status: `research/video-research/mathematical-physics/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/mathematical-physics_ta6Q70y6YVU_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
 
 ## References and further reading
 
@@ -293,9 +234,6 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 6. Related lessons: [Quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/), [Complexity theory]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/), [Optimal transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/), [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/).
 
 ---
-
-
-Full URL bibliography from video research: `research/video-research/mathematical-physics/references.md`.
 
 ### Videos (recommended path)
 
@@ -315,19 +253,7 @@ Full URL bibliography from video research: `research/video-research/mathematical
 
 ### In this collection
 
-- Research pack: `research/video-research/mathematical-physics/` (especially `references.md`, `learning_path.md`).
-
-## Further directions
-
-- **Duality map (math + physics under one roof):** [Duality as a principle]({{ site.baseurl }}/contents/en/chapter06/06_12_Duality_Principle/).
-- **Quantum side:** [Quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/).
-- **Hardness and models of computation:** [Complexity theory]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/).
-- **Gradient flows and continuum limits:** [Optimal transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/).
-- **Practice:** nondimensionalize Navier–Stokes or heat equation; identify Reynolds or Fourier numbers; discuss what “rigorous existence” would add to a simulation.
-- **Reading path:** one PDE well-posedness chapter → one QM operator chapter → Clay problem statements → duality map.
-- Maintain a three-column journal: *physical model / mathematical theorem / open gap*.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Luis Caffarelli, Navier-Stokes existence and smoothness](https://www.youtube.com/watch?v=ta6Q70y6YVU) — Clay Mathematics Institute, English. Watch first. “Luis Caffarelli, Navier-Stokes existence and smoothness” orients the lesson’s aim: Give examples of mathematical physics problems that are existence/uniqueness/regularity questions for PDE or dynamical systems.
 - [Vladimir Šverak, A report on the Navier-Stokes Problem](https://www.youtube.com/watch?v=BaDxv5Z4LkU) — Clay Mathematics Institute, English. A second pass once the main claim is in view: Give examples of mathematical physics problems that are existence/uniqueness/regularity questions for PDE or dynamical systems.

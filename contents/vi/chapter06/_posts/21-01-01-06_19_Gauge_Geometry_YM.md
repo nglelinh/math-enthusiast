@@ -8,42 +8,9 @@ categories:
 - chapter06
 lesson_type: bridge_flagship
 ---
-
 Trong điện từ học cổ điển, các nhà vật lý sớm nhận ra một "sự dư thừa kỳ lạ": cùng một điện trường và từ trường vật lý đo được, nhưng thế vector $$A$$ lại không duy nhất — bạn có thể cộng thêm gradient của một hàm tùy ý ($$A \mapsto A + d\lambda$$) mà cường độ trường $$F = dA$$ vẫn y nguyên. Thoạt nhìn, người ta tưởng đó chỉ là chuyện tiện lợi về ký hiệu toán học. Nhưng năm 1954, Dương Chấn Ninh (Chen-Ning Yang) và Robert Mills đặt một câu hỏi táo bạo: điều gì xảy ra nếu ta mở rộng sự tự do đổi hệ quy chiếu nội tại ấy từ nhóm đường tròn giao hoán $$U(1)$$ sang các nhóm quay không giao hoán như $$SU(2)$$ hay $$SU(3)$$? Hai mươi năm sau, cộng đồng toán học và vật lý sửng sốt nhận ra hai bên đang nói về cùng một đối tượng: **trường gauge chính là một liên thông (connection) trên phân thớ chính, còn cường độ trường chính là độ cong (curvature) của liên thông đó.**
 
 Đây là **bài liên kết chính** của nhánh Vật lý–Toán: một cơ chế hình học duy nhất làm khung xương cho Mô hình chuẩn của vật lý hạt, cho giải tích hình học cổ điển (Uhlenbeck, Donaldson), và cho bài toán Thiên niên kỷ còn mở [khe khối lượng Yang–Mills]({{ site.baseurl }}/contents/vi/chapter01/01_10_Yang_Mills_Mass_Gap/). Nên đọc sau bài [nhóm Lie]({{ site.baseurl }}/contents/vi/chapter03/03_11_Lie_Groups_Particle_Physics/) và đọc song song với bài [vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).
-
----
-
-## Kiến thức cần nhớ: Hình học vi phân, Phân thớ chính và Lý thuyết trường chuẩn nghiên cứu những gì?
-
-Với hành trang giải tích nhiều biến và ma trận đại học, bạn có thể nắm trọn ba phần chính của **hình học trường chuẩn (gauge geometry)** qua ẩn dụ tỉ giá hối đoái và vận chuyển song song:
-
-### 1. Phân thớ chính (Principal Bundle) — "hệ quy chiếu nội tại ở từng điểm"
-Hãy tưởng tượng mỗi điểm $$x$$ trên bản đồ không–thời gian $$M$$ có một "đồng tiền nội tệ" hay một "hệ trục quay nội tại" riêng, được mô tả bởi một nhóm Lie $$G$$ (chẳng hạn $$U(1)$$ là vòng tròn pha, $$SU(2)$$ là nhóm quay spin/isospin, $$SU(3)$$ là đối xứng màu). Toàn bộ các bản sao của $$G$$ dính mượt mà lên từng điểm của $$M$$ tạo thành một **phân thớ chính**. Điểm tinh tế của tô pô là ở cấp toàn cục, phân thớ có thể bị "xoắn" (giống dải Möbius khác hình trụ) nên không phải lúc nào cũng chọn được một hệ quy chiếu chung cho cả không gian.
-
-### 2. Liên thông (Connection) và Độ cong (Curvature)
-Nếu muốn so sánh trạng thái tại điểm $$x$$ với điểm lân cận $$y$$, bạn cần một quy tắc "quy đổi" dọc theo từng bước đi vô cùng nhỏ — đó chính là **liên thông $$A$$** (thế gauge, giống bảng tỉ giá giữa hai thành phố kề nhau). Nếu bạn đi một vòng kín (Hà Nội → Tokyo → New York → Hà Nội) và đổi tiền liên tục dọc đường mà lúc quay về số tiền bị lệch so với ban đầu, độ lệch trên mỗi đơn vị diện tích vòng kín chính là **độ cong $$F$$** (cường độ trường)! Trên mặt cầu Trái Đất, cầm một cây giáo đi từ Bắc Cực xuống Xích Đạo, rẽ ngang $$90^\circ$$ rồi quay lại Bắc Cực mà luôn giữ giáo song song với chính nó, cây giáo sẽ xoay mất $$90^\circ$$ — đó chính là holonomy đo độ cong.
-
-### 3. Lý thuyết Yang–Mills cổ điển vs. lượng tử
-- **Phía hình học cổ điển (toán thuần túy đã chín muồi):** Tìm các liên thông $$A$$ cực tiểu hóa năng lượng độ cong $$\int \operatorname{tr}(F\wedge\star F)$$, giải phương trình đạo hàm riêng phi tuyến, khảo sát không gian nghiệm (moduli) để phân biệt các đa tạp 4 chiều (Uhlenbeck, Donaldson).
-- **Phía vật lý lượng tử (Mô hình chuẩn & bài toán Clay):** Lượng tử hóa toàn bộ không gian các liên thông. Trong vật lý hạt, đây là bộ công cụ dự đoán chuẩn xác nhất lịch sử; nhưng chứng minh chặt chẽ sự tồn tại và khe khối lượng ở 4 chiều vẫn là bài toán Thiên niên kỷ còn mở.
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Giải thích **sự dư thừa gauge** trong điện từ học: với $$A\mapsto A+d\lambda$$ thì $$F=dA$$ không đổi.
-- Viết công thức độ cong không giao hoán $$F=dA+A\wedge A$$ và giải thích vì sao số hạng thêm vào là quan trọng.
-- Nêu ý chính **liên thông ↔ vận chuyển song song; độ cong ↔ holonomy phụ thuộc vào đường đi**.
-- Liên hệ các lực trong Mô hình chuẩn với các **nhóm gauge** $$U(1),SU(2),SU(3)$$ ở mức tổng quan.
-- Phân biệt **hình học gauge cổ điển** (phương trình đạo hàm riêng, không gian moduli, tô pô) với **Yang–Mills lượng tử** (bài toán Clay về sự tồn tại và khe khối lượng).
-- Kể được toán học thuần túy đã tiếp nhận lý thuyết gauge như thế nào: định lý compact của Uhlenbeck, bất biến Donaldson, lý thuyết chỉ số.
-- Tập nói chính xác: "lý thuyết gauge" không tự động là một Lý thuyết của vạn vật đã hoàn chỉnh.
-
-**Kiến thức nền.** Giải tích nhiều biến; ma trận; nên đọc trước bài [nhóm Lie]({{ site.baseurl }}/contents/vi/chapter03/03_11_Lie_Groups_Particle_Physics/). Bài [hình học không–thời gian]({{ site.baseurl }}/contents/vi/chapter03/03_10_Geometry_Spacetime_GR/) giúp có trực giác về độ cong.
 
 ---
 
@@ -79,7 +46,7 @@ Khi $$G=U(1)$$, các thành phần của $$A$$ là số thực/phức giao hoán
 
 ### Giải thích: vì sao thế gauge hằng số vẫn sinh ra trường khác không?
 
-Trong điện từ học giao hoán $$U(1)$$, nếu thế vector $$\mathbf{A}$$ là hằng số khắp không gian thì mọi đạo hàm đều bằng $$0$$, suy ra cường độ trường $$\mathbf{B} = \nabla \times \mathbf{A} = 0$$. Nhưng trong lý thuyết **Yang–Mills $$SU(2)$$**, điều kỳ diệu xảy ra ngay cả khi thế gauge không hề thay đổi theo tọa độ! Hãy tự tay kiểm tra bằng ma trận $$2 \times 2$$:
+Trong điện từ học giao hoán $$U(1)$$, nếu thế vector $$\mathbf{A}$$ là hằng số khắp không gian thì mọi đạo hàm đều bằng $$0$$, suy ra cường độ trường $$\mathbf{B} = \nabla \times \mathbf{A} = 0$$. Nhưng trong lý thuyết **Yang–Mills $$SU(2)$$**, điều đáng chú ý xảy ra ngay cả khi thế gauge không hề thay đổi theo tọa độ. Hãy tự tay kiểm tra bằng ma trận $$2 \times 2$$:
 
 1. **Chọn hai thành phần liên thông hằng số** nằm trong đại số Lie $$\mathfrak{su}(2)$$ (các ma trận $$2\times 2$$ phản Hermite có vết bằng 0):
    $$
@@ -98,7 +65,7 @@ Trong điện từ học giao hoán $$U(1)$$, nếu thế vector $$\mathbf{A}$$ 
    F_{xy} = \partial_x A_y - \partial_y A_x + [A_x, A_y] = \begin{pmatrix} -i/2 & 0 \\ 0 & i/2 \end{pmatrix} = -\frac{i}{2}\sigma_3 \neq 0!
    $$
 
-Chỉ bằng 3 dòng nhân ma trận $$2\times 2$$, bạn vừa thấy tận mắt lý do số hạng $$A \wedge A$$ thay đổi toàn bộ vật lý: hai phép vận chuyển song song theo hướng $$x$$ rồi $$y$$ không khớp với đi theo $$y$$ rồi $$x$$, tạo ra độ cong ngay từ sự tự tương tác của bản thân trường gauge!
+Chỉ bằng 3 dòng nhân ma trận $$2\times 2$$, bạn vừa thấy tận mắt lý do số hạng $$A \wedge A$$ thay đổi toàn bộ vật lý: hai phép vận chuyển song song theo hướng $$x$$ rồi $$y$$ không khớp với đi theo $$y$$ rồi $$x$$, tạo ra độ cong ngay từ sự tự tương tác của bản thân trường gauge.
 
 Tác dụng Yang–Mills
 
@@ -155,7 +122,7 @@ $$
 k = \frac{1}{8\pi^2}\int \operatorname{tr}(F\wedge F)
 $$
 
-là một bất biến tô pô nhận giá trị nguyên (số Chern thứ hai, hay số instanton, tùy quy ước chuẩn hóa). Nó giống như công thức Gauss–Bonnet quen thuộc trên mặt 2 chiều ($$\frac{1}{2\pi}\int K\,dA = 2 - 2g$$): dù bạn bóp méo hình học cục bộ ra sao, tổng độ cong vẫn khóa cứng ở một số nguyên tô pô! Một liên thông tự đối ngẫu với $$k\neq 0$$ là một **instanton**: một nghiệm có tác dụng hữu hạn, không thể biến dạng liên tục về liên thông tầm thường ($$F=0$$) trong lớp tô pô của nó.
+là một bất biến tô pô nhận giá trị nguyên (số Chern thứ hai, hay số instanton, tùy quy ước chuẩn hóa). Nó giống như công thức Gauss–Bonnet quen thuộc trên mặt 2 chiều ($$\frac{1}{2\pi}\int K\,dA = 2 - 2g$$): dù bạn bóp méo hình học cục bộ ra sao, tổng độ cong vẫn khóa cứng ở một số nguyên tô pô. Một liên thông tự đối ngẫu với $$k\neq 0$$ là một **instanton**: một nghiệm có tác dụng hữu hạn, không thể biến dạng liên tục về liên thông tầm thường ($$F=0$$) trong lớp tô pô của nó.
 
 **Về vật lý.** Instanton mô tả hiệu ứng đường hầm lượng tử giữa các chân không khác nhau, tạo nên cấu trúc chân không $$\theta$$, và tham gia vào các quy tắc chọn liên quan đến dị thường. **Về toán học.** Cũng số nguyên đó đánh dấu các thành phần liên thông của không gian moduli và là nền tảng cho các phép dựng kiểu Donaldson.
 
@@ -226,7 +193,7 @@ Lượng tử hóa bức tranh hình học nghĩa là định nghĩa một lý t
 
 ## 11. Ví dụ nhỏ: pha thu được sau một vòng (trường hợp giao hoán)
 
-Giả sử $$A$$ là một liên thông $$U(1)$$ trên mặt phẳng bỏ gốc tọa độ $$\mathbb{R}^2 \setminus \{0\}$$ (ví dụ bên ngoài một ống dây từ mảnh đặt tại gốc tọa độ), với $$\int_{S^1}A=2\pi\alpha$$. Vận chuyển song song pha của một hạt điện tích $$q$$ quanh đường tròn đơn vị nhân hàm sóng với thừa số pha $$e^{iq\oint A} = e^{2\pi i q\alpha}$$. Dù độ cong $$F=0$$ tại mọi điểm hạt đi qua (từ trường bằng không ngoài ống dây), holonomy vẫn khác $$1$$ nếu $$q\alpha \notin \mathbb{Z}$$ và làm dịch chuyển vân giao thoa đo được! Đó là ý chính của hiệu ứng **Aharonov–Bohm**: thế gauge và tô pô của miền (lỗ thủng ở gốc tọa độ) có tác động vật lý thực sự ngay cả ở nơi $$F$$ triệt tiêu cục bộ.
+Giả sử $$A$$ là một liên thông $$U(1)$$ trên mặt phẳng bỏ gốc tọa độ $$\mathbb{R}^2 \setminus \{0\}$$ (ví dụ bên ngoài một ống dây từ mảnh đặt tại gốc tọa độ), với $$\int_{S^1}A=2\pi\alpha$$. Vận chuyển song song pha của một hạt điện tích $$q$$ quanh đường tròn đơn vị nhân hàm sóng với thừa số pha $$e^{iq\oint A} = e^{2\pi i q\alpha}$$. Dù độ cong $$F=0$$ tại mọi điểm hạt đi qua (từ trường bằng không ngoài ống dây), holonomy vẫn khác $$1$$ nếu $$q\alpha \notin \mathbb{Z}$$ và làm dịch chuyển vân giao thoa đo được. Đó là ý chính của hiệu ứng **Aharonov–Bohm**: thế gauge và tô pô của miền (lỗ thủng ở gốc tọa độ) có tác động vật lý thực sự ngay cả ở nơi $$F$$ triệt tiêu cục bộ.
 
 Với holonomy không giao hoán, thừa số pha vô hướng được thay bằng một ma trận trong $$G$$; mũ sắp thứ tự theo đường đi không giao hoán phản ánh chính cấu trúc $$A\wedge A$$.
 
@@ -238,4 +205,4 @@ Với holonomy không giao hoán, thừa số pha vô hướng được thay b�
 2. Nakahara, *Geometry, Topology and Physics* (Hình học, tô pô và vật lý).  
 3. David Tong, bài giảng về lý thuyết gauge.  
 4. Viện Clay, bài phát biểu bài toán của Jaffe & Witten.  
-5. Trong tuyển tập: [Bài toán khe khối lượng Yang–Mills]({{ site.baseurl }}/contents/vi/chapter01/01_10_Yang_Mills_Mass_Gap/), [Nhóm Lie]({{ site.baseurl }}/contents/vi/chapter03/03_11_Lie_Groups_Particle_Physics/), [Không gian Hilbert và cơ học lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/), [Nguyên lý đối ngẫu]({{ site.baseurl }}/contents/vi/chapter06/06_12_Duality_Principle/), [Uhlenbeck]({{ site.baseurl }}/contents/vi/chapter08/08_04_Uhlenbeck_Gauge/), [Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/).  
+5. Trong tuyển tập: [Bài toán khe khối lượng Yang–Mills]({{ site.baseurl }}/contents/vi/chapter01/01_10_Yang_Mills_Mass_Gap/), [Nhóm Lie]({{ site.baseurl }}/contents/vi/chapter03/03_11_Lie_Groups_Particle_Physics/), [Không gian Hilbert và cơ học lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/), [Nguyên lý đối ngẫu]({{ site.baseurl }}/contents/vi/chapter06/06_12_Duality_Principle/), [Uhlenbeck]({{ site.baseurl }}/contents/vi/chapter08/08_04_Uhlenbeck_Gauge/), [Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/).

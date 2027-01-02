@@ -7,38 +7,11 @@ lang: vi
 categories:
 - chapter06
 ---
-
 Suốt bảy thập niên qua, mọi bức ảnh bạn chụp, mọi dòng tin nhắn bạn gửi đi, và cả mô hình AI phức tạp nhất đều được dựng nên từ một đơn vị duy nhất: **bit cổ điển** — hoặc $$0$$, hoặc $$1$$, giống như một công tắc đèn chỉ có hai trạng thái bật và tắt. Nhưng vào những năm 1980, Richard Feynman đặt ra một câu hỏi ngược đời: nếu tự nhiên ở tầng vi mô vận hành theo cơ học lượng tử chứ không phải cơ học cổ điển, thì điều gì xảy ra khi ta dùng chính một hệ lượng tử làm đơn vị mang thông tin?
 
 Câu trả lời mở ra cả một thế giới mới: **qubit**. Không còn là một công tắc hai nấc, qubit là một vector đơn vị trong không gian phức hai chiều $$\mathbb{C}^2$$, nơi hai trạng thái $$0$$ và $$1$$ có thể chồng chập với biên độ là *số phức*, có thể cộng hưởng tăng cường hoặc triệt tiêu lẫn nhau như sóng nước. Và khi ghép nhiều qubit lại, không gian trạng thái không cộng lại mà nhân lên theo **tích tensor**, mở đường cho hiện tượng kỳ lạ nhất của tự nhiên: **vướng víu lượng tử** (entanglement).
 
 Chồng chập, vướng víu và phép đo hoàn toàn không phải phép thuật khoa học viễn tưởng. Chúng là những cấu trúc trong sáng của đại số tuyến tính và xác suất, đi kèm những định lý rõ ràng, các kết quả cấm bất khả xâm phạm và những hệ quả thuật toán chấn động. Bài này giúp bạn **đọc tỉnh táo vùng biên** của khoa học thông tin lượng tử: đâu là toán học vững chắc, đâu là lộ trình kỹ thuật đầy thách thức, và đâu chỉ là lời thổi phồng kiểu “thượng đẳng lượng tử” hay “AI lượng tử”.
-
----
-
-## Kiến thức cần nhớ: Thông tin lượng tử là gì và nghiên cứu những gì?
-
-Nếu lý thuyết thông tin cổ điển của Shannon nghiên cứu cách nén, truyền và bảo vệ các chuỗi bit $$0/1$$ qua kênh nhiễu, thì **Khoa học Thông tin Lượng tử** (Quantum Information Science) đặt lại đúng những câu hỏi đó khi vật mang tin tuân theo định luật lượng tử. Bạn không cần học trước cơ học lượng tử vật lý để nắm phần toán học của ngành này — nó dựa trên **bốn phần chính**:
-
-1. **Hình học trạng thái & tiến hóa (Đại số tuyến tính trên $$\mathbb{C}$$):** Một qubit là vector đơn vị trong $$\mathbb{C}^2$$; $$n$$ qubit sống trong không gian khổng lồ $$\mathbb{C}^{2^n}$$. Các phép biến đổi (cổng lượng tử) là ma trận unitary bảo toàn độ dài, giống như phép xoay trong không gian phức.
-2. **Thuật toán lượng tử (Giao thoa biên độ & Độ phức tạp):** Điểm mạnh của máy tính lượng tử không phải là "thử mọi đáp án cùng lúc", mà là thiết kế phép xoay sao cho các nhánh sai **giao thoa triệt tiêu** (như hai con sóng ngược pha gặp nhau thành phẳng lặng), còn nhánh đúng **giao thoa cộng hưởng** để khi đo ta trúng đáp án với xác suất cao.
-3. **Sửa sai lượng tử (Mã hóa trên không gian Hilbert):** Qubit ngoài đời rất mong manh — chỉ một rung động nhiệt nhỏ cũng làm mất pha (decoherence). Khác với bit cổ điển có thể chép thành 3 bản để bỏ phiếu đa số, định lý không nhân bản cấm ta sao chép qubit. Ngành sửa sai lượng tử tìm cách "trải" một qubit logic vào trạng thái vướng víu của nhiều qubit vật lý để phát hiện lỗi mà không cần đọc trực tiếp trạng thái.
-4. **Truyền thông & mật mã lượng tử:** Dùng vướng víu và phép đo để phân phối khóa bí mật (QKD) sao cho mọi nỗ lực nghe lén đều để lại dấu vết thống kê không thể che giấu.
-
----
-
-## Mục tiêu học tập
-
-Sau bài này, bạn có thể:
-
-- Biểu diễn qubit như một vector đơn vị trong $$\mathbb{C}^2$$; đo trong một cơ sở trực chuẩn để ra xác suất.
-- Giải thích cấu trúc **tích tensor**, và vì sao vướng víu không đơn thuần là tương quan giữa các bit đã được định sẵn như trong cổ điển.
-- Nêu được, ở mức khẩu hiệu kèm công thức, Shor và Grover làm được gì và *không* khẳng định điều gì.
-- Mô tả vì sao cần **sửa sai lượng tử**, và rào cản decoherence; không coi máy NISQ là máy giải được mọi bài toán.
-- Phân biệt **QKD** với mật mã hậu lượng tử cổ điển (PQC).
-- Nhận xét một tuyên bố phổ thông theo ba loại: định lý, thí nghiệm hay lộ trình. Đừng để lời quảng cáo lẫn vào định lý.
-
-**Kiến thức nền.** Số phức, tích vô hướng, xác suất cơ bản. Biết đại số tuyến tính thì càng tốt; không cần học cơ học lượng tử trước.
 
 ---
 
@@ -66,7 +39,7 @@ H\Bigl(\frac{\lvert 0\rangle + \lvert 1\rangle}{\sqrt{2}}\Bigr)
 = \lvert 0\rangle.
 $$
 
-Hai nhánh dẫn tới $$\lvert 1\rangle$$ mang dấu trái ngược nhau ($$+1/2$$ và $$-1/2$$) nên **tự triệt tiêu hoàn toàn**, đẩy xác suất ra $$\lvert 0\rangle$$ về 100%! Một đồng xu xác suất cổ điển tung hai lần chỉ cho ra 50/50 mãi mãi; chỉ nhờ biên độ mang dấu âm (và số phức) mà phép tính lượng tử làm được điều không tưởng đó.
+Hai nhánh dẫn tới $$\lvert 1\rangle$$ mang dấu trái ngược nhau ($$+1/2$$ và $$-1/2$$) nên **tự triệt tiêu hoàn toàn**, đẩy xác suất ra $$\lvert 0\rangle$$ về 100%. Một đồng xu xác suất cổ điển tung hai lần chỉ cho ra 50/50 mãi mãi; chỉ nhờ biên độ mang dấu âm (và số phức) mà phép tính lượng tử làm được điều không tưởng đó.
 
 ---
 
@@ -78,11 +51,9 @@ Hai nhánh dẫn tới $$\lvert 1\rangle$$ mang dấu trái ngược nhau ($$+1/
 
 Mọi chiến lược cổ điển cố định đều cho $$\vert S\vert  = 2$$, nên không hỗn hợp nào vượt 2. Với một cặp vướng víu đo ở 0°, 90°, 45° và −45°, lý thuyết lượng tử dự đoán $$S = 2\sqrt{2} \approx 2.83$$, và các thí nghiệm Bell quan sát thấy vi phạm giới hạn 2.
 
-
 ### Tự tay thử: Chơi với các góc CHSH
 
 <div class="mex-explainer" data-mex="chsh" data-lang="vi"></div>
-
 
 ## 2. Nhiều qubit: vướng víu
 
@@ -92,7 +63,7 @@ $$
 \lvert\Phi^+\rangle=\frac{1}{\sqrt{2}}(\lvert 00\rangle+\lvert 11\rangle)
 $$
 
-là ví dụ chuẩn. Thử kiểm tra nhanh bằng đại số: nếu $$\lvert\Phi^+\rangle = (\alpha_1\lvert 0\rangle + \beta_1\lvert 1\rangle)\otimes(\alpha_2\lvert 0\rangle + \beta_2\lvert 1\rangle)$$, thì hệ số của $$\lvert 01\rangle$$ và $$\lvert 10\rangle$$ buộc $$\alpha_1\beta_2 = 0$$ và $$\beta_1\alpha_2 = 0$$, suy ra tích $$(\alpha_1\alpha_2)(\beta_1\beta_2) = 0$$ — mâu thuẫn vì cả hệ số của $$\lvert 00\rangle$$ lẫn $$\lvert 11\rangle$$ đều bằng $$1/\sqrt{2}\neq 0$$! Về vật lý, kết quả đo ở hai phía tương quan theo cách mà không thể mô phỏng chỉ bằng ngẫu nhiên cổ điển dùng chung (như hai chiếc găng tay trái–phải bỏ vào hai hộp kín), nếu giữ ràng buộc về tính địa phương (định lý Bell và các thí nghiệm vi phạm bất đẳng thức Bell).
+là ví dụ chuẩn. Thử kiểm tra nhanh bằng đại số: nếu $$\lvert\Phi^+\rangle = (\alpha_1\lvert 0\rangle + \beta_1\lvert 1\rangle)\otimes(\alpha_2\lvert 0\rangle + \beta_2\lvert 1\rangle)$$, thì hệ số của $$\lvert 01\rangle$$ và $$\lvert 10\rangle$$ buộc $$\alpha_1\beta_2 = 0$$ và $$\beta_1\alpha_2 = 0$$, suy ra tích $$(\alpha_1\alpha_2)(\beta_1\beta_2) = 0$$ — mâu thuẫn vì cả hệ số của $$\lvert 00\rangle$$ lẫn $$\lvert 11\rangle$$ đều bằng $$1/\sqrt{2}\neq 0$$ Về vật lý, kết quả đo ở hai phía tương quan theo cách mà không thể mô phỏng chỉ bằng ngẫu nhiên cổ điển dùng chung (như hai chiếc găng tay trái–phải bỏ vào hai hộp kín), nếu giữ ràng buộc về tính địa phương (định lý Bell và các thí nghiệm vi phạm bất đẳng thức Bell).
 
 **Cần hiểu đúng.** Vướng víu là một tài nguyên có thể đo lường, có tỷ lệ chuyển đổi và tính “monogamy”; nó không phải “băng thông vô hạn”. Định lý không-giao-tiếp cấm dùng riêng vướng víu để gửi tin nhanh hơn ánh sáng; teleportation vẫn cần một kênh cổ điển.
 
@@ -200,19 +171,6 @@ Trong 20 phút: (1) mỗi nhóm viết một tuyên bố báo chí về “AI l�
 
 ---
 
-## Những nhầm lẫn thường gặp
-
-| Tuyên bố | Chỉnh lại |
-|----------|-----------|
-| “Chồng chập là thử mọi đáp án cùng một lúc.” | Các biên độ giao thoa với nhau; ta không đọc được “miễn phí” kết quả của mọi nhánh. |
-| “Vướng víu là nhắn tin nhanh hơn ánh sáng.” | Sai; teleportation cần thêm kênh cổ điển. |
-| “Grover giải bài toán NP-đầy đủ một cách hiệu quả.” | Không, với những gì ta biết hiện nay. |
-| “Shor đã phá RSA trên internet.” | Chưa có máy đủ mạnh để phá mật mã được công bố. |
-| “Thuật toán biến phân trên NISQ đã chứng minh tối ưu hóa hóa học.” | Đó là nghiên cứu thực nghiệm; thuật toán cổ điển cạnh tranh rất mạnh. |
-| “AI lượng tử ⇒ AGI.” | Chỉ là lời quảng cáo; không có định lý nào như vậy. |
-
----
-
 ## Tóm tắt từ phần nghiên cứu video
 
 Phần này là bản tóm lược; hãy đối chiếu với nguồn gốc và không coi là bản chép lời.
@@ -236,25 +194,6 @@ Trạng thái qubit $$\vert \psi\rangle=\alpha\vert 0\rangle+\beta\vert 1\rangle
 - Nhầm QKD với mật mã cổ điển hậu lượng tử.
 
 ---
-
-## Nguồn video
-
-Hãy dùng video để **định hướng và làm quen với văn hóa nghiên cứu**, đừng dùng thay cho chứng minh hay bài báo gốc khi cần khẳng định điều quan trọng.
-
-**Thứ tự gợi ý**
-
-1. **Ý chính**: Michael Nielsen, Quantum computing for the determined (danh sách phát): [https://www.youtube.com/playlist?list=PL1826E60FD05B44E4](https://www.youtube.com/playlist?list=PL1826E60FD05B44E4).  
-2. **Định hướng**: Veritasium, How does a quantum computer work?: [https://www.youtube.com/watch?v=g_IaVepNDT4](https://www.youtube.com/watch?v=g_IaVepNDT4).  
-3. **Định hướng**: Veritasium, How to make a quantum bit: [https://www.youtube.com/watch?v=zNzzGgr2mhk](https://www.youtube.com/watch?v=zNzzGgr2mhk).  
-4. **Nền tảng**: Ronald de Wolf, Intro to Quantum Computing (bài 1): [https://www.youtube.com/watch?v=MvSYyxZcAr8](https://www.youtube.com/watch?v=MvSYyxZcAr8).  
-
-**Lưu ý về hiện trạng:** khung toán học về trạng thái, kênh và vướng víu đã chín muồi; phần kỹ thuật (chịu lỗi, thuật toán NISQ) vẫn là biên giới nghiên cứu. Shor và Grover là định lý trong mô hình mạch, còn khả năng mở rộng quy mô vật lý mới ở mức thực nghiệm.
-
----
-
-![Frame mẫu video]({{ site.baseurl }}/img/video_research/nonflagships/quantum-information_g_IaVepNDT4_thumb.jpg)
-
-*Hình. Khung hình mẫu từ video chính.*
 
 ## Tài liệu tham khảo
 
@@ -280,14 +219,6 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 - Wikipedia — Shor's algorithm: https://en.wikipedia.org/wiki/Shor%27s_algorithm
 - OSU QIS prep resources (video list): https://u.osu.edu/quantinfo/research/researchprep/
 - Wikipedia — Qubit: https://en.wikipedia.org/wiki/Qubit
-
-## Hướng đi tiếp
-
-- Cặp bài về bảo mật: bài này và [Mật mã biên giới]({{ site.baseurl }}/contents/vi/chapter06/06_06_Future_Cryptography/).
-- [Độ phức tạp]({{ site.baseurl }}/contents/vi/chapter06/06_07_Complexity_Theory/) cho bản đồ về BQP.
-- Thực hành: mô phỏng mạch Bell hai qubit (statevector) và đo tương quan.
-- Đọc: phần trạng thái và phép đo trong Nielsen–Chuang, rồi Shor ở mức tổng quan, rồi một bài khảo sát hiện đại về sửa sai.
-- Từ vựng của riêng bạn: *trạng thái, unitary, vướng víu, hỗn hợp, chịu lỗi, tách biệt oracle*.
 
 ## Video tham khảo
 

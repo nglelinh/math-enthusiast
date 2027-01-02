@@ -7,41 +7,11 @@ lang: vi
 categories:
 - chapter06
 ---
-
 Bạn gõ một câu hỏi bất kỳ vào khung trò chuyện, và chưa đầy một giây sau, một mô hình ngôn ngữ lớn trả về câu trả lời mạch lạc. Đằng sau khoảnh khắc tưởng chừng nhẹ tênh đó là một cỗ máy toán học khổng lồ đang vận hành: từng chữ được biến thành vector hàng nghìn chiều, đi qua hàng chục lớp ma trận với hàng tỷ tham số, và toàn bộ "trí nhớ" của mô hình được khắc vào các con số ấy thông qua một cuộc leo dốc ngược khổng lồ trên mặt mất mát không ai vẽ nổi.
 
 Điều trớ trêu thú vị của trí tuệ nhân tạo hiện đại là **kỹ thuật đang chạy nhanh hơn lý thuyết**. Giống như anh em nhà Wright đã cho máy bay cất cánh trước khi con người giải quyết trọn vẹn khí động lực học phi tuyến, học sâu (deep learning) đang hoạt động cực kỳ ấn tượng trong khi nhiều câu hỏi toán học chính — vì sao nó học được, vì sao nó không học vẹt dù thừa mứa tham số — vẫn đang bỏ ngỏ. Hệ thống AI ngày nay vừa là một sản phẩm kỹ thuật, vừa là một **đối tượng toán học** đầy bí ẩn.
 
 Bài này không giả vờ rằng lĩnh vực đã "đóng sổ". Thay vào đó, ta sẽ mở nắp ca-pô để nhìn thấy bản đồ toán học nằm dưới học sâu, đồng thời rèn kỹ năng **đọc ở vùng biên**: biết tách bạch đâu là định lý, đâu là quy luật thực nghiệm, đâu là kinh nghiệm gần đúng (*heuristic*) và đâu chỉ là lời quảng cáo.
-
----
-
-## Kiến thức cần nhớ: Toán học của AI là gì và nghiên cứu những gì?
-
-Nếu bạn từng học đại số tuyến tính, giải tích nhiều biến và xác suất thống kê ở đại học, bạn đã nắm trong tay đúng ba thành phần cơ bản của toán học AI. Ngành **Toán học của AI** (Mathematics of AI / Mathematical Foundations of Deep Learning) không phải một nhánh toán tách biệt, mà là nơi bốn câu hỏi lớn giao nhau:
-
-1. **Biểu diễn (Representation — Đại số tuyến tính & Lý thuyết xấp xỉ):** Làm thế nào biểu diễn ảnh, âm thanh, văn bản thành vector trong $$\mathbb{R}^d$$, và một mạng nơ-ron nhiều lớp có thể biểu diễn được những hàm số phức tạp đến mức nào?
-2. **Tối ưu hóa (Optimization — Giải tích & Hệ động lực):** Hàm mất mát của mạng sâu có hàng tỷ biến và vô số thung lũng lồi lõm (không lồi). Tại sao một thuật toán tưởng chừng đơn giản như trượt theo độ dốc ngẫu nhiên (SGD) lại không bị mắc kẹt ở những điểm cực tiểu vô dụng?
-3. **Tổng quát hóa (Generalization — Xác suất & Thống kê chiều cao):** Một mô hình có nhiều tham số hơn cả số mẫu dữ liệu vẫn dự đoán tốt trên dữ liệu chưa từng thấy. Quy luật xác suất và hình học nào đang âm thầm ngăn nó "học thuộc lòng"?
-4. **Độ tin cậy và cấu trúc (Reliability & Structure — Hình học, Thông tin, Nhân quả):** Điều gì làm nên biên quyết định mong manh trước nhiễu đối kháng, và mô hình học được mối liên hệ nhân quả hay chỉ là tương quan thống kê?
-
-Nói một cách hình ảnh: đại số tuyến tính là **ngôn ngữ** để viết ra mô hình, giải tích và tối ưu là **động cơ** giúp mô hình học, còn xác suất và hình học chiều cao là **kính hiển vi** giúp ta hiểu vì sao mô hình hoạt động được ngoài thế giới thật.
-
----
-
-## Mục tiêu học tập
-
-Sau bài này, bạn có thể:
-
-- Mô tả mạng nơ-ron cơ bản như một chuỗi ghép các ánh xạ tuyến tính và phi tuyến, và viết được một lớp $$x\mapsto\sigma(Wx+b)$$.
-- Giải thích huấn luyện là việc cực tiểu hóa hàm mất mát bằng phương pháp số; gradient và backpropagation chính là quy tắc chuỗi được tổ chức lại cho gọn.
-- Phân biệt **rủi ro thực nghiệm** (mức khớp trên tập huấn luyện) với **rủi ro thật** (kỳ vọng trên dữ liệu mới).
-- Kể ít nhất bốn lĩnh vực toán học đứng sau ML, mỗi lĩnh vực kèm một câu nói nó tham gia *như thế nào*.
-- Nêu ba **câu hỏi toán còn mở** về học sâu (không phải tính năng sản phẩm).
-- Nhận xét một tuyên bố phổ thông về AI theo tiêu chí chính xác hay thổi phồng.
-- Hiểu các lưu ý của Tao trong buổi nói chuyện Big Think: các “mode” khoa học kế tiếp nhau, ẩn dụ trực thăng và đi bộ, **chiều sâu** của con người so với **chiều rộng** của mô hình, và vấn đề **tiêu hóa chứng minh**. Chúng chỉ là lời bàn, không phải định lý.
-
-**Kiến thức nền.** Vector và ma trận; đạo hàm như tốc độ biến thiên cục bộ; ngôn ngữ xác suất cơ bản.
 
 ---
 
@@ -97,7 +67,7 @@ Backpropagation là quy tắc chuỗi được tổ chức theo đồ thị tín
 
 *Hình. Cảnh quan không lồi: nhiều chậu; thực hành vẫn tìm được chậu hữu ích.*
 
-**Toán học đặt ra câu hỏi gì?** Khi nào phương pháp hội tụ? Bước học, momentum và các phương pháp thích nghi (Adam và họ hàng) hoạt động ra sao? Kích thước batch và nhiễu đóng vai trò gì? Trong học sâu, cảnh quan mất mát không lồi và rất lớn, nên các bảo đảm cổ điển cho bài toán **lồi** hiếm khi áp dụng trực tiếp. Một trực giác hữu ích từ hình học chiều cao: ở không gian hàng triệu chiều, một điểm dừng có gradient bằng không gần như luôn là **điểm yên ngựa** (lõm theo vài hướng, lồi theo các hướng khác) hơn là cực tiểu cục bộ tệ — vì để là cực tiểu cục bộ, mọi trong số hàng triệu hướng đều phải uốn lên cùng lúc! Nhiễu từ mini-batch giúp SGD trượt khỏi các điểm yên ngựa ấy và tìm thấy những "chậu" phẳng, rộng.
+**Toán học đặt ra câu hỏi gì?** Khi nào phương pháp hội tụ? Bước học, momentum và các phương pháp thích nghi (Adam và họ hàng) hoạt động ra sao? Kích thước batch và nhiễu đóng vai trò gì? Trong học sâu, cảnh quan mất mát không lồi và rất lớn, nên các bảo đảm cổ điển cho bài toán **lồi** hiếm khi áp dụng trực tiếp. Một trực giác hữu ích từ hình học chiều cao: ở không gian hàng triệu chiều, một điểm dừng có gradient bằng không gần như luôn là **điểm yên ngựa** (lõm theo vài hướng, lồi theo các hướng khác) hơn là cực tiểu cục bộ tệ — vì để là cực tiểu cục bộ, mọi trong số hàng triệu hướng đều phải uốn lên cùng lúc. Nhiễu từ mini-batch giúp SGD trượt khỏi các điểm yên ngựa ấy và tìm thấy những "chậu" phẳng, rộng.
 
 Giải thích chặt chẽ khoảng cách giữa lý thuyết lồi cổ điển và thành công thực nghiệm của SGD là một **chương trình nghiên cứu** thực sự chứ không phải khẩu hiệu. Giới hạn thời gian liên tục (gradient flow), chế độ mean-field/NTK và hình học của cảnh quan (điểm yên ngựa, các “chậu”, implicit bias) là những chỗ giải tích, xác suất và thực hành đang gặp nhau.
 
@@ -132,7 +102,7 @@ $$
 
 3. **Một bước cập nhật Gradient Descent (chỉ cập nhật $$w_2$$ với bước học $$\eta = 0.1$$ để dễ kiểm tra):**
    - Trọng số mới: $$w_2^{\text{mới}} = w_2 - 0.1\begin{pmatrix}-6 & -2\end{pmatrix} = \begin{pmatrix}1.6 & -0.8\end{pmatrix}$$.
-   - Dự đoán mới: $$\hat y^{\text{mới}} = 1.6(3) + (-0.8)(1) = 4.0$$ — **mất mát sụp từ $$2$$ xuống đúng $$0$$ chỉ sau một bước!**
+   - Dự đoán mới: $$\hat y^{\text{mới}} = 1.6(3) + (-0.8)(1) = 4.0$$ — **mất mát sụp từ $$2$$ xuống đúng $$0$$ chỉ sau một bước.**
 
 Nhìn vào phép tính trên, bạn thấy ngay: backpropagation không hề có phép màu nào, nó chỉ lưu sẵn $$h$$ và $$z_1$$ từ lượt tiến để tránh tính đi tính lại đạo hàm khi mạng có hàng tỷ tham số.
 
@@ -235,19 +205,6 @@ với mất mát cross-entropy; gradient descent cập nhật $$(w,b)$$ trên t�
 
 ---
 
-## Những nhầm lẫn thường gặp
-
-| Tuyên bố | Đánh giá | Chỉnh lại |
-|----------|----------|-----------|
-| “AI chỉ là thống kê.” | Thiếu | Còn có tối ưu, đại số tuyến tính, lý thuyết xấp xỉ. |
-| “Gradient descent luôn tìm được cực tiểu toàn cục.” | Sai nói chung | Bài toán không lồi; trên thực tế chỉ tìm được điểm dùng tốt. |
-| “Thêm tham số thì luôn overfit.” | Quan niệm dân gian | Chế độ quá tham số tinh tế hơn nhiều. |
-| “Xấp xỉ phổ quát giải thích thành công của học sâu.” | Thổi phồng | Tồn tại không có nghĩa là tìm được hiệu quả. |
-| “Scaling law là định lý.” | Thường không | Là đường khớp thực nghiệm; lý thuyết mới có từng phần. |
-| “Phải có lý thuyết xong thì kỹ thuật mới chính đáng.” | Sai về lịch sử | Máy bay đã bay trước khi người ta kiểm soát được đầy đủ phương trình Navier–Stokes; lý thuyết vẫn giúp giảm rủi ro và định hướng thiết kế. |
-
----
-
 ## Tóm tắt từ phần nghiên cứu video
 
 Phần này là bản tóm lược; hãy đối chiếu với nguồn gốc và không coi là bản chép lời.
@@ -271,30 +228,6 @@ Xấp xỉ phổ quát cổ điển là định lý về *biểu diễn*, không
 - Một bản demo sản phẩm **không** phải là một định lý toán học.
 
 ---
-
-## Nguồn video
-
-Hãy dùng video để **định hướng và làm quen với văn hóa nghiên cứu**, đừng dùng thay cho chứng minh hay bài báo gốc khi cần khẳng định điều quan trọng.
-
-**Thứ tự gợi ý**
-
-1. **Định hướng**: 3Blue1Brown, But what is a neural network?: [https://www.youtube.com/watch?v=aircAruvnKk](https://www.youtube.com/watch?v=aircAruvnKk).  
-2. **Ý chính**: 3Blue1Brown, Gradient descent, how neural networks learn: [https://www.youtube.com/watch?v=IHZwWFHWa-w](https://www.youtube.com/watch?v=IHZwWFHWa-w).  
-3. **Ý chính**: 3Blue1Brown, What is backpropagation really doing?: [https://www.youtube.com/watch?v=Ilg3gGewQ5U](https://www.youtube.com/watch?v=Ilg3gGewQ5U).  
-4. **Nền tảng**: 3Blue1Brown, Backpropagation calculus: [https://www.youtube.com/watch?v=tIeHLnjs5U8](https://www.youtube.com/watch?v=tIeHLnjs5U8).  
-5. **Tổng hợp**: danh sách phát Neural Networks của 3Blue1Brown: [https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi).  
-
-**Lưu ý về hiện trạng:** đây là lĩnh vực nghiên cứu đang hoạt động. Thực hành kỹ thuật chính đã chín muồi; hiểu biết toán học về học sâu (tổng quát hóa, cảnh quan tối ưu, học đặc trưng) vẫn còn từng phần tính đến năm 2026.
-
----
-
-### Ảnh khung hình
-
-Chú thích tự động của video được tải về chỉ để điều hướng, **không** thay thế nội dung bài.
-
-![Frame mẫu video flagship]({{ site.baseurl }}/img/video_research/flagships/ai_3b1b_nn_frame01.jpg)
-
-*Hình. Khung hình mẫu từ video chính.*
 
 ## Tài liệu tham khảo
 
@@ -324,20 +257,12 @@ Chú thích tự động của video được tải về chỉ để điều hư
 
 ### Trong tuyển tập
 
-- Gói: `research/video-research/mathematics-of-ai/` (đặc biệt `references.md`, `learning_path.md`).
 - Terence Tao — Big Think OOMx2BHHWtE (mode khoa học, trực thăng/đi bộ, khó tiêu chứng minh): https://www.youtube.com/watch?v=OOMx2BHHWtE
 - Trang tổng hợp: [Sáu Điều Cốt Yếu]({{ site.baseurl }}/contents/vi/chapter04/04_01_Six_Math_Essentials/).
 - Terence Tao — Big Think OOMx2BHHWtE (các mode khoa học, trực thăng và đi bộ, tiêu hóa chứng minh): https://www.youtube.com/watch?v=OOMx2BHHWtE
-
-## Hướng đi tiếp
-
-- [Thông tin lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_03_Quantum_Information/); [ML theory]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/).
-- [Hình học cao chiều]({{ site.baseurl }}/contents/vi/chapter06/06_08_High_Dimensional_Geometry/); [Vận chuyển tối ưu]({{ site.baseurl }}/contents/vi/chapter06/06_09_Optimal_Transport/).
-- Thực hành: huấn luyện một mô hình nhỏ; ghi lại kết quả train và test; đối chiếu với Mục 4.
-- Giữ một bảng ghi các tuyên bố: *định lý / chặn / quy luật thực nghiệm / quảng cáo*.
 
 ## Video tham khảo
 
 - **Xem trước** — [But what is a neural network? &#124; Deep learning chapter 1](https://www.youtube.com/watch?v=aircAruvnKk) — 3Blue1Brown, tiếng Anh. Xem trước để nắm hình dung ban đầu về mạng nơ-ron như chuỗi các lớp tuyến tính xen phi tuyến.
 - [Gradient descent, how neural networks learn &#124; Deep Learning Chapter 2](https://www.youtube.com/watch?v=IHZwWFHWa-w) — 3Blue1Brown, tiếng Anh. Xem lượt thứ hai, khi ý chính đã rõ, để hiểu mạng học bằng cách nào.
-- [One of the world's greatest mathematicians explains 6 essential concepts of math &#124; Terence Tao](https://www.youtube.com/watch?v=OOMx2BHHWtE) — Big Think, tiếng Anh. Góc nhìn bổ sung sau hai video đầu, về cách một nhà toán học nhìn khoa học và vai trò của AI.
+- [One of the world's greatest mathematicians explains 6 essential concepts of math &#124; Terence Tao](https://www.youtube.com/watch?v=OOMx2BHHWtE) — Big Think, tiếng Anh. Cách tiếp cận bổ sung sau hai video đầu, về cách một nhà toán học nhìn khoa học và vai trò của AI.

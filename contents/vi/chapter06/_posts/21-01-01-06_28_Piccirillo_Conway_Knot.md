@@ -8,46 +8,7 @@ categories:
 - chapter06
 ---
 
-Mùa hè năm 2018, tại một hội nghị về tôpô chiều thấp ở Texas, nghiên cứu sinh **Lisa Piccirillo** (Đại học Texas tại Austin) tình cờ nghe nhắc đến một "bài toán nhỏ dễ thương" quanh **nút Conway** — một vòng dây có 11 điểm giao nổi tiếng đến mức sơ đồ của nó được đúc sắt gắn ngay trên cổng Viện Isaac Newton ở Cambridge. Câu hỏi nghe đơn giản đến bất ngờ: liệu nút Conway có phải là một *nút slice trơn* hay không? Thấy thú vị, cô mang về làm vào **buổi tối** sau giờ nghiên cứu chính, coi như một bài tập rèn tay chứ không nghĩ đó là "toán lớn".
-
-Vậy mà trong **chưa đầy một tuần**, cô đặt bút xuống với một chứng minh trọn vẹn: nút Conway **không slice trơn**. Điều cô không ngờ là câu hỏi ấy đã làm đau đầu các nhà tôpô hàng đầu suốt **năm mươi năm**: trong toàn bộ danh sách các nút có **không quá 12 điểm giao** (gần ba nghìn nút!), mọi trường hợp khác đều đã có đáp án, duy nhất nút Conway còn là ô trống cuối cùng. Vài ngày sau, khi cô kể bâng quơ với nhà tôpô kỳ cựu **Cameron Gordon**, ông tròn mắt hỏi vì sao cô không nhảy cẫng lên vui sướng — và khẳng định ngay bài này phải gửi *Annals of Mathematics*. Bài báo được đăng năm 2020; chỉ khoảng **mười bốn tháng** sau khi bảo vệ tiến sĩ, Piccirillo trở thành giáo sư chính thức tại MIT.
-
-Bài này bóc tách câu chuyện truyền cảm hứng ấy thành đúng cấu trúc toán học của một buổi thảo luận chuyên sâu: tính slice là gì, vì sao nút Conway "lọt qua mọi lưới lọc" suốt nửa thế kỷ, nước cờ thiên tài **chuyển qua 0-vết** (0-trace) kết hợp **bất biến $$s$$ của Rasmussen**, và cách nó soi rọi bí ẩn lớn nhất của không gian 4 chiều. Nên đọc kèm [Donaldson–Seiberg–Witten]({{ site.baseurl }}/contents/vi/chapter06/06_23_Donaldson_Seiberg_Witten/) và [bài thực hành về chiều thứ tư]({{ site.baseurl }}/contents/vi/chapter07/07_06_Explore_Fourth_Dimension/).
-
-**Nguồn gốc.** Lisa Piccirillo, "The Conway knot is not slice," *Annals of Mathematics* **191** (2020), 581–591; [arXiv:1808.02923](https://arxiv.org/abs/1808.02923) (gửi ngày 8 tháng 8 năm 2018).
-
----
-
-## Kiến thức cần nhớ: Lý thuyết nút, Tính slice và Tô pô 4 chiều đứng trên ba phần chính nào?
-
-Nếu bạn tốt nghiệp đại học và từng buộc dây giày, bạn có thể nắm ngay ba phần chính toán học đằng sau định lý của Lisa Piccirillo:
-
-### 1. Lý thuyết nút 3 chiều và Bất biến nút
-Một **nút** là một vòng dây kín nhúng trong không gian 3 chiều (hay mặt cầu $$S^3$$). Câu hỏi kinh điển của ngành là: *cho hai sơ đồ nút rối rắm, làm sao biết chúng có gỡ thành nhau được không?* Các nhà toán học phát minh ra **bất biến nút** — những đa thức (như đa thức Alexander–Conway, đa thức Jones) hay cấu trúc đồng điều (như đồng điều Khovanov) không đổi khi ta uốn nắn sợi dây. Ngoài toán thuần túy, lý thuyết nút còn ứng dụng trong sinh học phân tử (nghiên cứu cách enzyme topoisomerase gỡ rối chuỗi DNA xoắn kép) và hóa học polyme.
-
-### 2. Nút slice và Khe nứt Trơn vs. Tô pô ở chiều 4
-Hãy hình dung một quả bóng 3D cắt ngang mặt phẳng 2D tạo ra vết cắt là một đường tròn. Nâng lên thêm một chiều: đặt nút $$K$$ trên biên $$S^3$$ của **quả cầu 4 chiều đặc** $$B^4$$ và hỏi liệu $$K$$ có phải là biên của một **đĩa 2 chiều** $$\Delta \subset B^4$$ không tự cắt hay không? Nếu đĩa đó *khả vi trơn*, ta gọi $$K$$ là **slice trơn**; nếu chỉ đòi hỏi đĩa *liên tục phẳng địa phương*, ta gọi $$K$$ là **slice tô pô**. Vì chiều 4 là chiều duy nhất mà thế giới trơn và thế giới tô pô tách biệt sâu sắc, tồn tại những nút slice tô pô nhưng không slice trơn — và nút Conway chính là bài kiểm tra tinh tế nhất cho khe nứt đó.
-
-### 3. 0-vết (Knot Trace) và Chiến lược nút sinh đôi
-Thay vì nghiên cứu trực tiếp nút $$K$$ trong 3 chiều, các nhà tô pô gắn thêm một "quai cầm" 4 chiều (2-handle) dọc theo $$K$$ lên biên quả cầu $$B^4$$ để tạo ra đa tạp 4 chiều $$X(K)$$ gọi là **0-vết**. Hai nút khác nhau $$K$$ và $$K'$$ vẫn có thể đúc ra cùng một đa tạp 4 chiều $$X(K) \cong X(K')$$ — khi đó chúng **bắt buộc phải cùng slice hoặc cùng không slice**, mở đường chuyển sang nút dễ đo hơn!
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Định nghĩa **nút** trong $$S^3$$, và phân biệt **slice trơn** với **slice tôpô**.
-- Phát biểu định lý Piccirillo và hai hệ quả của nó (hoàn tất phân loại nút có ít điểm giao; ví dụ đầu tiên về một nút slice tôpô, là đột biến dương của một nút slice, nhưng không slice trơn).
-- Giải thích vì sao nút Conway vượt qua được nhiều **vật cản slice** (đa thức Alexander bằng $$1$$; là đột biến dương của nút Kinoshita–Terasaka, vốn slice).
-- Trình bày lại **ý tưởng chứng minh**: cùng **0-vết** $$X(K)\cong X(K')$$ ⇒ cùng tính slice; chỉ ra $$s(K')=2\neq 0$$ ⇒ $$K'$$ không slice ⇒ nút Conway không slice.
-- Phát biểu **bổ đề nhúng vết** ở mức ý chính: $$K$$ slice ⇔ $$X(K)$$ nhúng trơn được vào $$S^4$$.
-- Đặt kết quả vào khoảng cách giữa thế giới trơn và thế giới tôpô ở **chiều bốn** (các cấu trúc trơn lạ trên $$\mathbb{R}^4$$).
-- Nói chính xác: thời gian giải ngắn không có nghĩa là bài dễ; bài báo phổ biến khoa học không phải là toàn bộ định lý.
-
-**Kiến thức nền.** Hình dung được "đường tròn, đĩa, quả cầu 4 chiều được nhúng". Không cần giáo trình lý thuyết nút. Phép tính handle được nhắc tên nhưng không cần để theo dõi khung chứng minh.
-
----
+Một nút $$K \subset S^3$$ được gọi là **nút lát trơn** (smoothly slice) nếu nó là biên của một đĩa 2 chiều nhúng trơn trong quả cầu 4 chiều $$B^4$$. Nút Conway (11 giao điểm) có mọi bất biến cổ điển — kể cả đa thức Alexander $$\Delta_K(t) = 1$$ — đều khớp với nút lát; thực tế nó *là* nút lát tôpô (Freedman). Năm 2018, **Lisa Piccirillo** dựng một nút đồng hành có cùng vết 4 chiều (knot trace) rồi dùng bất biến $$s$$ của Rasmussen để chứng minh nút Conway **không** là nút lát trơn, khép lại bài toán mở hơn 50 năm.
 
 ## 1. Nút, quan hệ concordance, và hai loại đĩa
 
@@ -80,13 +41,13 @@ Có nhiều nút slice khác nút tầm thường (chẳng hạn nối nút ba l
 | KT, slice trơn | Dễ chỉ ra là **slice trơn** |
 | Conway, slice trơn | **Còn mở cho đến Piccirillo (2018)** |
 
-**Đột biến dương.** Hãy hình dung bạn khoanh một hình cầu nhỏ (gọi là *mặt cầu Conway*) cắt sợi dây nút tại đúng bốn điểm, chia nút thành phần bên trong và phần bên ngoài ("tangle"). Cắt phần bên trong ra, xoay $$180^\circ$$ như lật mặt một đồng xu rồi dán bốn đầu dây trở lại — nút mới thu được gọi là một **đột biến** (mutant). Đột biến dương là đột biến giữ được hướng của sợi dây một cách nhất quán. Điều oái oăm là phép đột biến bảo toàn gần như toàn bộ các bất biến 3 chiều kinh điển (đa thức Alexander, Jones, HOMFLY, Kauffman; thể tích hyperbolic; phủ rẽ nhánh hai lá; …). Thậm chí nhiều bất biến hiện đại còn được *giả thuyết* là không đổi dưới phép đột biến. Vì vậy, xác định tính slice của **một đột biến dương của nút đã slice** (như KT) cực kỳ hóc búa: gần như mọi máy dò đều báo kết quả giống hệt nút slice!
+**Đột biến dương.** Hãy hình dung bạn khoanh một hình cầu nhỏ (gọi là *mặt cầu Conway*) cắt sợi dây nút tại đúng bốn điểm, chia nút thành phần bên trong và phần bên ngoài ("tangle"). Cắt phần bên trong ra, xoay $$180^\circ$$ như lật mặt một đồng xu rồi dán bốn đầu dây trở lại — nút mới thu được gọi là một **đột biến** (mutant). Đột biến dương là đột biến giữ được hướng của sợi dây một cách nhất quán. Điều oái oăm là phép đột biến bảo toàn gần như toàn bộ các bất biến 3 chiều kinh điển (đa thức Alexander, Jones, HOMFLY, Kauffman; thể tích hyperbolic; phủ rẽ nhánh hai lá; …). Thậm chí nhiều bất biến hiện đại còn được *giả thuyết* là không đổi dưới phép đột biến. Vì vậy, xác định tính slice của **một đột biến dương của nút đã slice** (như KT) cực kỳ hóc búa: gần như mọi máy dò đều báo kết quả giống hệt nút slice.
 
 **Vì sao $$\Delta=1$$ gây khó.** Các vật cản abel và hầu hết vật cản metabel đều triệt tiêu. Về tính slice tôpô, định lý đĩa của Freedman đã cho câu trả lời khẳng định cho mọi nút có $$\Delta = 1$$; câu hỏi duy nhất còn lại là về tính **trơn**.
 
 ### Giải thích: tự tay tính đa thức Alexander–Conway và hiểu điểm mù $$\Delta = 1$$
 
-Để tự tay chạm vào cách một bất biến nút phát hiện (hoặc bỏ sót!) nút không slice, hãy tính **đa thức Conway $$\nabla_K(z)$$** — phiên bản gọn gàng do chính John Conway tìm ra cho đa thức Alexander (với $$\Delta_K(t) = \nabla_K(t^{1/2} - t^{-1/2})$$). Đa thức này xác định hoàn toàn bằng đúng 3 quy tắc sơ cấp:
+Để tự tay chạm vào cách một bất biến nút phát hiện (hoặc bỏ sót.) nút không slice, hãy tính **đa thức Conway $$\nabla_K(z)$$** — phiên bản gọn gàng do chính John Conway tìm ra cho đa thức Alexander (với $$\Delta_K(t) = \nabla_K(t^{1/2} - t^{-1/2})$$). Đa thức này xác định hoàn toàn bằng đúng 3 quy tắc sơ cấp:
 - $$\nabla_{\text{vòng tròn}}(z) = 1$$;
 - $$\nabla_{\text{2 vòng rời nhau}}(z) = 0$$;
 - **Quan hệ skein tại một điểm giao:** $$\nabla_{L_+}(z) - \nabla_{L_-}(z) = z\,\nabla_{L_0}(z)$$ (trong đó $$L_+$$ là điểm giao dương, $$L_-$$ là đổi chiều trên–dưới tại điểm giao đó, còn $$L_0$$ là tách mượt không cắt nhau).
@@ -95,12 +56,12 @@ Có nhiều nút slice khác nút tầm thường (chẳng hạn nối nút ba l
    $$
    \nabla_{H_+}(z) - 0 = z \cdot 1 \implies \nabla_{H_+}(z) = z.
    $$
-2. **Bước 2 — Tính cho nút ba lá phải (trefoil $$3_1$$):** Đổi chiều 1 điểm giao của nút ba lá khiến nó bung thành vòng tròn tầm thường ($$\nabla = 1$$); còn tách mượt tại điểm giao đó biến nó thành chính liên kết Hopf $$H_+$$ ($$\nabla = z$$)! Thay vào quan hệ skein:
+2. **Bước 2 — Tính cho nút ba lá phải (trefoil $$3_1$$):** Đổi chiều 1 điểm giao của nút ba lá khiến nó bung thành vòng tròn tầm thường ($$\nabla = 1$$); còn tách mượt tại điểm giao đó biến nó thành chính liên kết Hopf $$H_+$$ ($$\nabla = z$$). Thay vào quan hệ skein:
    $$
    \nabla_{3_1}(z) - 1 = z \cdot z \implies \nabla_{3_1}(z) = 1 + z^2 \quad \bigl(\text{tức } \Delta_{3_1}(t) = t - 1 + t^{-1}\bigr).
    $$
-3. **Kiểm tra điều kiện slice cổ điển (Fox–Milnor):** Một định lý kinh điển khẳng định nếu nút $$K$$ slice thì đa thức Alexander của nó phải phân tích được thành $$\Delta_K(t) = f(t)f(t^{-1})$$. Với nút ba lá, $$t - 1 + t^{-1}$$ bất khả quy trên $$\mathbb{Z}[t^{\pm 1}]$$ nên **không** viết được dạng $$f(t)f(t^{-1})$$ — ta chứng minh ngay nút ba lá *không slice*!
-4. **Cái bẫy của nút Conway:** Trái ngược hoàn toàn, nút Conway có $$\nabla_C(z) = 1$$ (tức $$\Delta_C(t) = 1 = 1 \cdot 1$$) — giống hệt vòng tròn tầm thường! Cả điều kiện Fox–Milnor lẫn mọi vật cản đại số cổ điển đều hoàn toàn "mù", mở màn cho nước cờ 0-vết của Piccirillo ở Mục 4–6 bên dưới.
+3. **Kiểm tra điều kiện slice cổ điển (Fox–Milnor):** Một định lý kinh điển khẳng định nếu nút $$K$$ slice thì đa thức Alexander của nó phải phân tích được thành $$\Delta_K(t) = f(t)f(t^{-1})$$. Với nút ba lá, $$t - 1 + t^{-1}$$ bất khả quy trên $$\mathbb{Z}[t^{\pm 1}]$$ nên **không** viết được dạng $$f(t)f(t^{-1})$$ — ta chứng minh ngay nút ba lá *không slice*.
+4. **Cái bẫy của nút Conway:** Trái ngược hoàn toàn, nút Conway có $$\nabla_C(z) = 1$$ (tức $$\Delta_C(t) = 1 = 1 \cdot 1$$) — giống hệt vòng tròn tầm thường. Cả điều kiện Fox–Milnor lẫn mọi vật cản đại số cổ điển đều hoàn toàn "mù", mở màn cho nước cờ 0-vết của Piccirillo ở Mục 4–6 bên dưới.
 
 **Phát biểu phân loại (trong bài báo).** Giải quyết nút Conway là hoàn tất phân loại **nút slice dưới 13 điểm giao** (bảng Cha–Livingston). Các bài phổ biến khoa học nói: trong các nút có **không quá 12 điểm giao**, chỉ còn tính slice trơn của nút Conway là chưa biết. Hai cách nói cho cùng một bức tranh.
 
@@ -170,7 +131,7 @@ K \text{ smoothly slice} \quad\Longleftrightarrow\quad K' \text{ smoothly slice}
 $$
 </div>
 
-**Điểm tinh tế quan trọng (trong bài báo).** Nút $$K'$$ như vậy **không cần** *concordant* với $$K$$. Hai nút có cùng vết chỉ chung nhau **tính slice**, không nhất thiết chung lớp concordance. Nhưng thế là quá đủ để chứng minh một nút không slice!
+**Điểm tinh tế quan trọng (trong bài báo).** Nút $$K'$$ như vậy **không cần** *concordant* với $$K$$. Hai nút có cùng vết chỉ chung nhau **tính slice**, không nhất thiết chung lớp concordance. Nhưng thế là quá đủ để chứng minh một nút không slice.
 
 ---
 
@@ -184,7 +145,7 @@ $$
 
 Dựng các nút khác nhau có vết vi phôi là một kỹ thuật cổ điển nhưng ít được dùng: **mẫu đối ngẫu được** (dualizable patterns; Akbulut; Lickorish; Gompf–Miyazaki; Piccirillo hệ thống hóa lại trong các công trình của cô về vết và shake genus). Một trường hợp đặc biệt thuận tiện: với nút có **số tháo nút bằng một** (tức chỉ cần đổi chiều trên–dưới tại đúng *một* điểm giao là nút lập tức bung thành vòng tròn tầm thường), có một công thức dựng tường minh bằng handle và link để sinh ra nút "sinh đôi cùng vết" $$K'$$.
 
-Nút Conway may mắn có số tháo nút bằng đúng một! Piccirillo áp dụng cách dựng này (khéo léo đơn giản hóa phép tính handle để sơ đồ không quá cồng kềnh) và chỉ ra tường minh một nút sinh đôi $$K'$$ sao cho:
+Nút Conway may mắn có số tháo nút bằng đúng một. Piccirillo áp dụng cách dựng này (khéo léo đơn giản hóa phép tính handle để sơ đồ không quá cồng kềnh) và chỉ ra tường minh một nút sinh đôi $$K'$$ sao cho:
 
 $$
 X(C) \;\cong\; X(K').
@@ -309,15 +270,6 @@ Cùng loại câu hỏi (nhúng trơn trong chiều 4), nhưng công cụ khác 
 
 ---
 
-## Nguồn video
-
-Dùng để định hướng; các khẳng định mang tính định lý vẫn dựa vào bài báo.
-
-1. **Richard E. Borcherds**, "Is the Conway knot slice? (After Lisa Piccirillo)": [YouTube](https://www.youtube.com/watch?v=XewXN4i5Or4) (khoảng 24 phút).  
-2. **Quanta / phổ biến khoa học:** bài tường thuật của Klarreich (không bắt buộc).
-
----
-
 ## Tài liệu tham khảo
 
 1. **Lisa Piccirillo**, “The Conway knot is not slice,” *Ann. of Math.* **191** (2) (2020), 581–591. DOI [10.4007/annals.2020.191.2.5](https://doi.org/10.4007/annals.2020.191.2.5). PDF [Annals](https://annals.math.princeton.edu/2020/191-2/p05).  
@@ -327,4 +279,4 @@ Dùng để định hướng; các khẳng định mang tính định lý vẫn 
 5. **Allison N. Miller & Lisa Piccirillo**, “Knot traces and concordance,” *Journal of Topology* **11** (2018).  
 6. **Lisa Piccirillo**, luận án / tài liệu “Knot traces and the slice genus” (UT Austin).  
 7. Bảng sliceness Cha–Livingston (crossings nhỏ).  
-8. Liên kết khóa ở §10.  
+8. Liên kết khóa ở §10.

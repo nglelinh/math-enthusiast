@@ -8,38 +8,9 @@ categories:
 - chapter06
 lesson_type: deep-dive
 ---
-
-In 1991, four string theorists (Candelas, de la Ossa, Green, and Parkes) published a table of numbers that stunned algebraic geometers. For decades, mathematicians had struggled to count rational curves of degree $$d$$ lying on a quintic Calabi–Yau threefold: $$2{,}875$$ lines in degree 1, $$609{,}250$$ conics in degree 2, and a grueling computer calculation in degree 3 (which even had a bug before being corrected to $$317{,}206{,}375$$). The four physicists never counted a single curve—they solved a classical differential equation on a *completely different* manifold and read off the entire infinite sequence for every degree $$d = 1, 2, 3, 4, \dots$$ at once!
+In 1991, four string theorists (Candelas, de la Ossa, Green, and Parkes) published a table of numbers that stunned algebraic geometers. For decades, mathematicians had struggled to count rational curves of degree $$d$$ lying on a quintic Calabi–Yau threefold: $$2{,}875$$ lines in degree 1, $$609{,}250$$ conics in degree 2, and a grueling computer calculation in degree 3 (which even had a bug before being corrected to $$317{,}206{,}375$$). The four physicists never counted a single curve—they solved a classical differential equation on a *completely different* manifold and read off the entire infinite sequence for every degree $$d = 1, 2, 3, 4, \dots$$ at once.
 
 That shockwave launched **Mirror Symmetry**. Born as a string-theory surprise—two topologically different Calabi–Yau spaces yielding the exact same physical theory—it blossomed into two landmark mathematical programs: Kontsevich’s **Homological Mirror Symmetry (HMS)** and the **Strominger–Yau–Zaslow (SYZ)** geometric picture. This deep dive expands [Duality as a principle]({{ site.baseurl }}/contents/en/chapter06/06_12_Duality_Principle/), giving you the conceptual machinery without requiring you to prove HMS or build mirrors by hand.
-
-Pack: `research/video-research/mirror-symmetry/`.
-
----
-
-## Key ideas: What Is Mirror Symmetry and What Does It Study?
-
-To grasp what mirror symmetry actually links, separate two kinds of geometry usually taught in different rooms:
-
-1. **Symplectic Geometry (A-Model — measuring *areas* and trajectories):** Born in Hamiltonian mechanics (position–momentum phase space), it carries an oriented area form $$\omega$$ rather than rigid lengths. Its signature questions—counting pseudoholomorphic curves (Gromov–Witten invariants) and Lagrangian intersections (Fukaya categories)—are notoriously hard to compute directly.
-2. **Complex / Algebraic Geometry (B-Model — measuring *shapes* and polynomial equations):** Studies manifolds cut out by holomorphic or polynomial equations, where we vary *complex shape* continuously and compute classical period integrals via differential equations.
-
-**Mirror symmetry** states that many Calabi–Yau manifolds come in pairs $$(X, \check X)$$ whose **symplectic geometry (A-side) on $$X$$ matches the complex geometry (B-side) on $$\check X$$**, and vice versa—turning brutal curve-counting problems into classical integrals.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- State the **physics slogan** of mirror symmetry and the **mathematical** A-model / B-model split.
-- Explain the **Hodge diamond** intuition (numbers of complex structure vs Kähler moduli swap roles).
-- Distinguish **SYZ** (geometric T-duality of torus fibrations) from **HMS** (categorical equivalence).
-- Label status honestly: theorem islands vs open programs (**as of 2026**).
-- Connect mirror symmetry to T-duality and to geometric Langlands / Hitchin duals at slogan level.
-- Avoid claiming “string theory proved all of algebraic geometry.”
-
-**Prerequisites.** Duality principle lesson; comfort with “complex manifold” and “symplectic form” as names. Derived categories and Floer theory appear as slogans only.
 
 ---
 
@@ -94,11 +65,11 @@ Six-real-dimensional Calabi–Yau threefolds are impossible to picture directly.
    - **Symplectic / Kähler parameter** (measuring *area*): $$\rho = i\,A = i\,L_1 L_2$$.
    - **Complex structure parameter** (measuring *aspect ratio / shape*): $$\tau = i\,\frac{L_2}{L_1}$$.
 
-   Now apply **T-duality (the SYZ mechanism)** to the first circle: keep $$L_2$$ fixed and invert $$L_1 \mapsto \check L_1 = \frac{1}{L_1}$$! Compute both parameters of the mirror torus $$\check E$$ by hand:
+   Now apply **T-duality (the SYZ mechanism)** to the first circle: keep $$L_2$$ fixed and invert $$L_1 \mapsto \check L_1 = \frac{1}{L_1}$$ Compute both parameters of the mirror torus $$\check E$$ by hand:
    - New area parameter: $$\check\rho = i\,\check L_1 L_2 = i\,\frac{L_2}{L_1} = \tau$$.
    - New shape parameter: $$\check\tau = i\,\frac{L_2}{\check L_1} = i\,L_1 L_2 = \rho$$.
 
-   **Concrete numerical check:** Take a $$2 \times 6$$ rectangle: area $$A = 12$$, aspect ratio $$6/2 = 3$$. Invert $$2 \mapsto 1/2$$ to get a $$\tfrac{1}{2} \times 6$$ mirror rectangle: its new area is $$\tfrac{1}{2}\cdot 6 = 3$$, and its new aspect ratio is $$6/(1/2) = 12$$! A single reciprocal **swaps area and shape cleanly ($$\rho \leftrightarrow \tau$$)**.
+   **Concrete numerical check:** Take a $$2 \times 6$$ rectangle: area $$A = 12$$, aspect ratio $$6/2 = 3$$. Invert $$2 \mapsto 1/2$$ to get a $$\tfrac{1}{2} \times 6$$ mirror rectangle: its new area is $$\tfrac{1}{2}\cdot 6 = 3$$, and its new aspect ratio is $$6/(1/2) = 12$$ A single reciprocal **swaps area and shape cleanly ($$\rho \leftrightarrow \tau$$)**.
 
 2. **Checking the Euler characteristic flip on a Calabi–Yau threefold:**
    For any Calabi–Yau threefold, the topological Euler characteristic is determined by its two unfixed Hodge numbers:
@@ -167,8 +138,6 @@ $$
 
 ## Mode C — reconstructed notes from flagship video
 
-*Reconstructed from auto-captions of Witten (Fields Medal Symposium 2012). Captions: `research/video-research/mirror-symmetry/transcripts/`. Units: `knowledge_units_mode_c.json`. Reconstruct; do not paste ASR.*
-
 ### C1. Why geometric Langlands “wants” four dimensions
 
 Witten’s orientation bridges **mirror symmetry** language with **geometric Langlands**. A QFT in dimension $$d$$ naturally assigns a **category of boundary conditions** to a closed $$(d-2)$$-manifold. Geometric Langlands assigns categories to a **Riemann surface** (2-manifold), so the matching dimension is $$d=4$$: start from a four-dimensional theory.
@@ -188,20 +157,6 @@ The talk mixes **mirror symmetry** (branes, dual geometries) with **Hitchin / mo
 
 ---
 
-## Video sources (research pack)
-
-Use for **orientation**, not as substitute for surveys. Pack: `research/video-research/mirror-symmetry/`.
-
-1. **Orientation / Mode C** — Witten, Mirror Symmetry & Geometric Langlands: [https://www.youtube.com/watch?v=S02ghGCdNDo](https://www.youtube.com/watch?v=S02ghGCdNDo) · captions in pack  
-2. **Core research talk (no captions)** — Chan, HMS via SYZ: [https://www.youtube.com/watch?v=Kz6Dj8KSFjM](https://www.youtube.com/watch?v=Kz6Dj8KSFjM)  
-3. **Research** — Zaslow, Lagrangian fillings: [https://www.youtube.com/watch?v=Y3-sw3tjZiU](https://www.youtube.com/watch?v=Y3-sw3tjZiU)  
-4. **Notes** — MIT OCW Mirror Symmetry: [https://ocw.mit.edu/courses/18-969-topics-in-geometry-mirror-symmetry-spring-2009/](https://ocw.mit.edu/courses/18-969-topics-in-geometry-mirror-symmetry-spring-2009/)  
-
-Full URL list: `research/video-research/mirror-symmetry/references.md`.  
-Transcript status: `research/video-research/mirror-symmetry/TRANSCRIPT_STATUS.md`.
-
----
-
 ## References
 
 1. Kontsevich — Homological algebra of mirror symmetry — https://arxiv.org/abs/alg-geom/9411018  
@@ -210,9 +165,8 @@ Transcript status: `research/video-research/mirror-symmetry/TRANSCRIPT_STATUS.md
 4. Auroux — Beginner’s Fukaya categories — https://arxiv.org/abs/1301.7056  
 5. Hori et al. — *Mirror Symmetry* (Clay monograph)  
 6. Wikipedia — Homological mirror symmetry; SYZ conjecture  
-7. Pack folder: `research/video-research/mirror-symmetry/`  
 
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Edward Witten: Mirror Symmetry & Geometric Langlands (2012)](https://www.youtube.com/watch?v=S02ghGCdNDo) — Graduate Mathematics, English. Watch first. “Edward Witten: Mirror Symmetry & Geometric Langlands (2012)” orients the lesson’s aim: State the physics slogan of mirror symmetry and the mathematical A-model / B-model split.
 - [HMS for local CY manifolds via SYZ &#124; Kwokwai Chan](https://www.youtube.com/watch?v=Kz6Dj8KSFjM) — Harvard CMSA, English. A second pass once the main claim is in view: State the physics slogan of mirror symmetry and the mathematical A-model / B-model split.

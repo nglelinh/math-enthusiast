@@ -7,38 +7,11 @@ lang: en
 categories:
 - chapter06
 ---
-
 Picture a giant $$100 \times 100$$ Sudoku grid. If someone hands you a completed board, you can verify in minutes that every row, column, and block contains the numbers 1 through 100. Hand you an empty grid with a few clues and say “solve it,” however, and finding a valid solution can blow up beyond the age of the universe. Is the gap between **checking a solution** and **finding a solution** an unbreakable law of mathematics, or have we simply missed a clever shortcut?
 
 Some problems feel hard because we chose a clumsy algorithm. Others seem hard because **every possible algorithm** must pay an exponential price. **Computational complexity theory** classifies problems by the intrinsic resources they demand—time, memory, randomness, interaction, quantum gates—and links them via reductions. It is the mathematics of *intrinsic difficulty*, underwriting modern cryptography, algorithm design, and sober reality checks on “magical” AI or quantum claims.
 
 This lecture maps the landscape of **P**, **NP**, NP-completeness, randomness, interactive proofs, proof barriers, and quantum classes—built for frontier literacy rather than a full encyclopedia.
-
----
-
-## Key ideas: What Is Complexity Theory and What Does It Study?
-
-Whereas practical computer science asks *“how do I write a faster program?”*, **Computational Complexity Theory** asks the far harder converse: *“how do we prove that NO program can solve this problem faster than a given bound?”* It stands on **four main parts**:
-
-1. **Resource Classes:** Grouping problems into complexity worlds—**P** (fast to solve), **NP** (fast to verify), **PSPACE** (polynomial memory), **BPP** (randomized), and **BQP** (quantum).
-2. **Reductions & Completeness:** Because proving direct lower bounds is notoriously hard, complexity builds a web of polynomial-time translations showing that solving one **NP-complete** problem fast would immediately solve thousands of others.
-3. **Meta-Mathematical Barriers:** Why has $$\mathbf{P} \stackrel{?}{=} \mathbf{NP}$$ resisted proof for over fifty years? Complexity theory proves *barriers* (relativization, natural proofs, algebrization) explaining why entire families of proof techniques cannot separate P from NP.
-4. **Hardness as a Resource:** Difficulty is not only bad news—cryptography and derandomization harness computational hardness as raw fuel to lock secrets and manufacture pseudorandomness.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Define decision problems and the classes **P** and **NP** in plain language and with the “deterministic poly-time” / “poly-time verifiable witness” slogans.
-- Explain **polynomial-time reductions** and what **NP-complete** means (and does not mean).
-- State the **P vs NP** problem as an open mathematical question, not a slogan about workplace productivity.
-- Describe at a high level how **randomness** (BPP), **interaction** (IP), and **quantum** (BQP) enlarge the model of computation.
-- Connect one-way functions and average-case hardness intuitions to cryptography without claiming unproven separations.
-- Critique common confusions (“NP means not polynomial,” “quantum computers solve NP-complete problems”).
-
-**Prerequisites.** Algorithms at the level of “runtime grows like $$n$$, $$n\log n$$, $$n^2$$, $$2^n$$”; basic discrete math. Formal Turing machines help but are not required for the literacy goals.
 
 ---
 
@@ -95,11 +68,11 @@ $$
 
 2. **Build the reduction graph $$G = f(\varphi)$$ (6 vertices):**
    - **One triangle per clause:** Clause $$C_1$$ becomes a 3-vertex triangle labeled $$(x_1^{(1)},\, \neg x_2^{(1)},\, x_3^{(1)})$$; clause $$C_2$$ becomes a triangle $$(\neg x_1^{(2)},\, x_2^{(2)},\, \neg x_3^{(2)})$$. Because every triangle is fully connected, any independent set can pick **at most 1 vertex** per triangle.
-   - **Add edges between contradictory literals:** Connect $$x_1^{(1)}$$ to $$\neg x_1^{(2)}$$, $$\neg x_2^{(1)}$$ to $$x_2^{(2)}$$, and $$x_3^{(1)}$$ to $$\neg x_3^{(2)}$$. These edges forbid setting the same variable both True and False!
+   - **Add edges between contradictory literals:** Connect $$x_1^{(1)}$$ to $$\neg x_1^{(2)}$$, $$\neg x_2^{(1)}$$ to $$x_2^{(2)}$$, and $$x_3^{(1)}$$ to $$\neg x_3^{(2)}$$. These edges forbid setting the same variable both True and False.
 
 3. **Verify the two-way equivalence by hand:**
-   - **Forward:** From our satisfying assignment $$(1, 1, 0)$$, pick one True literal from each clause: $$x_1^{(1)}$$ from triangle 1 and $$x_2^{(2)}$$ from triangle 2. Check the graph: there is **no edge** between $$x_1^{(1)}$$ and $$x_2^{(2)}$$, so $$\{x_1^{(1)},\, x_2^{(2)}\}$$ is an independent set of size $$k = 2$$!
-   - **Backward:** Any independent set of size $$2$$ must pick 1 vertex from each triangle, and the two chosen literals cannot contradict each other (no edge between them). Setting those two literals True satisfies both clauses automatically!
+   - **Forward:** From our satisfying assignment $$(1, 1, 0)$$, pick one True literal from each clause: $$x_1^{(1)}$$ from triangle 1 and $$x_2^{(2)}$$ from triangle 2. Check the graph: there is **no edge** between $$x_1^{(1)}$$ and $$x_2^{(2)}$$, so $$\{x_1^{(1)},\, x_2^{(2)}\}$$ is an independent set of size $$k = 2$$
+   - **Backward:** Any independent set of size $$2$$ must pick 1 vertex from each triangle, and the two chosen literals cannot contradict each other (no edge between them). Setting those two literals True satisfies both clauses automatically.
 
 Translating $$\varphi \mapsto G$$ runs in linear time. Therefore, if anyone ever discovers a polynomial-time algorithm for Independent Set, we immediately get a polynomial-time solver for 3-SAT—collapsing all of **NP** into **P**.
 
@@ -180,8 +153,6 @@ Complexity theory is asymptotic and model-relative. It does not tell you the con
 
 ## Knowledge extracted from video research
 
-Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/complexity-theory/analysis.md`.
-
 ### Status
 
 **P vs NP remains open** (as of 2026). NP-completeness theory is mature; circuit lower bounds and derandomization are major frontiers.
@@ -200,31 +171,7 @@ Cook–Levin: SAT is NP-complete. Thousands of natural problems are NP-complete 
 - Thinking NP means 'not polynomial' (it means nondeterministic poly / verifiable).
 - Claiming AI solves NP-complete problems 'in general' in poly time.
 
-
 ---
-
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as substitutes for primary proofs or papers when a claim is load-bearing. Full ranking and Mode B notes: `research/video-research/complexity-theory/`.
-
-**Recommended order**
-
-1. **Core** — Michael Sipser — Beyond Computation: P vs NP (Harvard): [https://www.youtube.com/watch?v=msp2y_Y5MLE](https://www.youtube.com/watch?v=msp2y_Y5MLE).  
-2. **Foundation** — MIT OCW Sipser — NP-Completeness lecture: [https://www.youtube.com/watch?v=iZPzBHGDsWI](https://www.youtube.com/watch?v=iZPzBHGDsWI).  
-3. **Orientation** — Quanta — Biggest Puzzle in CS: P vs NP: [https://www.youtube.com/watch?v=pQsdygaYcE4](https://www.youtube.com/watch?v=pQsdygaYcE4).  
-
-**Status reminder:** **P vs NP remains open** (as of 2026). NP-completeness theory is mature; circuit lower bounds and derandomization are major frontiers.
-
----
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/complexity-theory/transcripts/` · status: `research/video-research/complexity-theory/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/complexity-theory_msp2y_Y5MLE_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
 
 ## References and further reading
 
@@ -236,9 +183,6 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 6. Related lessons: [Future cryptography]({{ site.baseurl }}/contents/en/chapter06/06_06_Future_Cryptography/), [Quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/), [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/).
 
 ---
-
-
-Full URL bibliography from video research: `research/video-research/complexity-theory/references.md`.
 
 ### Videos (recommended path)
 
@@ -257,17 +201,7 @@ Full URL bibliography from video research: `research/video-research/complexity-t
 
 ### In this collection
 
-- Research pack: `research/video-research/complexity-theory/` (especially `references.md`, `learning_path.md`).
-
-## Further directions
-
-- **Apply hardness:** [Cryptography frontiers]({{ site.baseurl }}/contents/en/chapter06/06_06_Future_Cryptography/).
-- **Quantum classes:** [Quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/).
-- **Practice:** implement exponential vs poly algorithms for a small NP-complete problem (e.g., brute-force SAT on $$n\le 20$$) and plot wall-clock scaling.
-- **Reading path:** Sipser NP chapter → one reduction diagram a day → Arora–Barak sampling.
-- Keep a class inclusion postcard and annotate what is theorem vs conjecture.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Beyond Computation: The P vs NP Problem - Michael Sipser](https://www.youtube.com/watch?v=msp2y_Y5MLE) — PoincareDuality, English. Watch first. “Beyond Computation: The P vs NP Problem - Michael Sipser” orients the lesson’s aim: Define decision problems and the classes P and NP in plain language and with the “deterministic poly-time” / “poly-time verifiable witness” slogans.
 - [15. NP-Completeness](https://www.youtube.com/watch?v=iZPzBHGDsWI) — MIT OpenCourseWare, English. A second pass once the main claim is in view: Define decision problems and the classes P and NP in plain language and with the “deterministic poly-time” / “poly-time verifiable witness” slogans.

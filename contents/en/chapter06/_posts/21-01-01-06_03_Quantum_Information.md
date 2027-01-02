@@ -7,38 +7,11 @@ lang: en
 categories:
 - chapter06
 ---
-
 For seven decades, every photograph you took, every message you sent, and even the largest AI model has been built from a single elementary brick: the **classical bit**—either $$0$$ or $$1$$, like a light switch with two positions. In the 1980s, Richard Feynman asked a disarmingly simple question: if nature at the microscopic scale obeys quantum mechanics rather than classical physics, what happens when we let a quantum system itself carry information?
 
 The answer opened an entire discipline built around the **qubit**: a unit vector in a two-dimensional complex Hilbert space $$\mathbb{C}^2$$ whose complex amplitudes can interfere constructively or cancel each other out like waves on water. Join multiple qubits together, and the state space multiplies via the **tensor product**, unlocking nature’s strangest resource: **entanglement**.
 
 Superposition, entanglement, and measurement are not science-fiction metaphors. They are crisp structures of complex linear algebra and probability, complete with theorems, no-go results, and dramatic algorithmic consequences. This lecture builds **frontier literacy** for quantum information science: what is solid mathematics, what is an ambitious engineering roadmap, and what is hype about “quantum supremacy” or “quantum AI.”
-
----
-
-## Key ideas: What Is Quantum Information Science and What Does It Study?
-
-Where Shannon’s classical information theory asks how to compress, transmit, and protect strings of $$0/1$$ bits over noisy channels, **Quantum Information Science (QIS)** asks the exact same questions when the information carrier obeys quantum laws. You do not need a prior physics course in quantum mechanics to grasp its mathematical backbone—it stands on **four main parts**:
-
-1. **State Geometry & Unitary Dynamics (Complex Linear Algebra):** One qubit lives in $$\mathbb{C}^2$$; $$n$$ qubits live in the exponentially huge space $$\mathbb{C}^{2^n}$$. Quantum gates are unitary matrices (length-preserving complex rotations).
-2. **Quantum Algorithms (Amplitude Interference & Complexity):** Quantum computers do *not* simply “try every answer at once.” Their power comes from choreographing rotations so wrong branches **interfere destructively** (cancelling out like opposite waves) while the right branch **interferes constructively** so measurement hits the answer with high probability.
-3. **Quantum Error Correction (Codes in Hilbert Space):** Physical qubits are fragile—stray heat or electromagnetic noise causes *decoherence*. Because the no-cloning theorem forbids copying an unknown qubit like a classical bit, quantum error correction spreads one logical qubit across an entangled state of many physical qubits to detect errors without reading the secret state.
-4. **Quantum Communication & Cryptography:** Using entanglement and measurement disturbance to distribute secret keys (QKD) where eavesdropping leaves an unavoidable statistical footprint.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Represent a single qubit as a unit vector in $$\mathbb{C}^2$$ (up to phase) and a measurement in an orthonormal basis as a probabilistic collapse rule.
-- Explain the **tensor-product** structure of multi-qubit states and why entanglement is not a classical correlation of predetermined bit values.
-- State, at slogan-plus-formula level, what **Shor’s** and **Grover’s** algorithms achieve, and what they do *not* claim.
-- Describe why **quantum error correction** is necessary and name the obstacle of decoherence without treating NISQ devices as universal solvers.
-- Distinguish quantum **key distribution** (information-theoretic / physical security assumptions) from post-quantum **classical** cryptography (hardness assumptions)—see also the cryptography lecture.
-- Critique one popular claim using theorem vs experiment vs roadmap language.
-
-**Prerequisites.** Complex numbers, vectors and inner products, basic probability. Linear algebra comfort helps; no prior quantum course is assumed.
 
 ---
 
@@ -68,11 +41,9 @@ Measurement in the computational basis yields $$0$$ or $$1$$ with probabilities 
 
 Any fixed classical strategy gives $$\vert S\vert  = 2$$, so no mixture of strategies exceeds 2. For an entangled pair measured at 0°, 90°, 45° and −45°, quantum theory predicts $$S = 2\sqrt{2} \approx 2.83$$, and Bell experiments observe violations of the bound 2.
 
-
 ### Try it yourself: Play with the CHSH angles
 
 <div class="mex-explainer" data-mex="chsh" data-lang="en"></div>
-
 
 ## 2. Many qubits: tensor products and entanglement
 
@@ -201,8 +172,6 @@ Deutsch’s (and Deutsch–Jozsa) problem is a teaching classic: determine wheth
 
 ## Knowledge extracted from video research
 
-Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/quantum-information/analysis.md`.
-
 ### Status
 
 **Mature mathematical framework** (states, channels, entanglement) with **engineering frontiers** (fault tolerance, NISQ algorithms). Shor/Grover are theorems in the circuit model; physical scalability is experimental.
@@ -221,32 +190,7 @@ Qubit state $$\vert \psi\rangle=\alpha\vert 0\rangle+\beta\vert 1\rangle$$ in $$
 - Thinking measurement 'computes all answers at once' without readout/post-processing structure.
 - Conflating QKD with post-quantum classical crypto.
 
-
 ---
-
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as substitutes for primary proofs or papers when a claim is load-bearing. Full ranking and Mode B notes: `research/video-research/quantum-information/`.
-
-**Recommended order**
-
-1. **Core** — Michael Nielsen — Quantum computing for the determined (playlist): [https://www.youtube.com/playlist?list=PL1826E60FD05B44E4](https://www.youtube.com/playlist?list=PL1826E60FD05B44E4).  
-2. **Orientation** — Veritasium — How does a quantum computer work?: [https://www.youtube.com/watch?v=g_IaVepNDT4](https://www.youtube.com/watch?v=g_IaVepNDT4).  
-3. **Orientation** — Veritasium — How to make a quantum bit: [https://www.youtube.com/watch?v=zNzzGgr2mhk](https://www.youtube.com/watch?v=zNzzGgr2mhk).  
-4. **Foundation** — Ronald de Wolf — Intro to Quantum Computing (lecture 1): [https://www.youtube.com/watch?v=MvSYyxZcAr8](https://www.youtube.com/watch?v=MvSYyxZcAr8).  
-
-**Status reminder:** **Mature mathematical framework** (states, channels, entanglement) with **engineering frontiers** (fault tolerance, NISQ algorithms). Shor/Grover are theorems in the circuit model; physical scalability is experimental.
-
----
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/quantum-information/transcripts/` · status: `research/video-research/quantum-information/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/quantum-information_g_IaVepNDT4_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
 
 ## References and further reading
 
@@ -258,9 +202,6 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 6. Related lessons: [Future cryptography]({{ site.baseurl }}/contents/en/chapter06/06_06_Future_Cryptography/), [Complexity theory]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/), [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/) (for contrast on classical ML hype patterns).
 
 ---
-
-
-Full URL bibliography from video research: `research/video-research/quantum-information/references.md`.
 
 ### Videos (recommended path)
 
@@ -279,17 +220,7 @@ Full URL bibliography from video research: `research/video-research/quantum-info
 
 ### In this collection
 
-- Research pack: `research/video-research/quantum-information/` (especially `references.md`, `learning_path.md`).
-
-## Further directions
-
-- **Security double feature:** this page + [Cryptography frontiers]({{ site.baseurl }}/contents/en/chapter06/06_06_Future_Cryptography/) — quantum algorithms as threat model; PQC and QKD as responses.
-- **Complexity:** [Complexity theory]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/) for BQP in the wider map of hardness.
-- **Practice:** simulate a two-qubit Bell circuit in a small notebook (statevector simulator); measure correlations.
-- **Reading plan:** Nielsen–Chuang chapters on states/measurement, then Shor at high level, then one modern survey on error correction.
-- Keep a personal glossary: *state, unitary, entanglement, mixed state, fault tolerance, oracle separation*.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [How Does a Quantum Computer Work?](https://www.youtube.com/watch?v=g_IaVepNDT4) — Veritasium, English. Watch first. “How Does a Quantum Computer Work?” orients the lesson’s aim: Represent a single qubit as a unit vector in $$\mathbb{C}^2$$ (up to phase) and a measurement in an orthonormal basis as a probabilistic collapse rule.
 - [How To Make a Quantum Bit](https://www.youtube.com/watch?v=zNzzGgr2mhk) — Veritasium, English. A second pass once the main claim is in view: Represent a single qubit as a unit vector in $$\mathbb{C}^2$$ (up to phase) and a measurement in an orthonormal basis as a probabilistic collapse rule.

@@ -8,38 +8,9 @@ categories:
 - chapter06
 lesson_type: deep-dive
 ---
-
-Năm 1991, một nhóm bốn nhà vật lý lý thuyết (Candelas, de la Ossa, Green và Parkes) công bố một bảng số khiến giới hình học đại số sững sờ. Suốt nhiều thập kỷ, các nhà toán học đã vật lộn với bài toán đếm số đường cong hữu tỉ bậc $$d$$ nằm trên một đa tạp Calabi–Yau bậc năm (*quintic threefold*): ở bậc 1 có 2.875 đường thẳng, ở bậc 2 có 609.250 đường bậc hai, còn ở bậc 3 họ vừa mới tính vất vả bằng máy tính (và ban đầu còn sai một chút trước khi sửa lại thành 317.206.375). Thế mà bốn nhà vật lý ấy không hề đếm một đường cong nào — họ chỉ giải một phương trình vi phân cổ điển trên một đa tạp *khác hẳn*, rồi đọc ra gọn ghẽ toàn bộ dãy số cho bậc 1, 2, 3, 4, … cho tới vô hạn!
+Năm 1991, một nhóm bốn nhà vật lý lý thuyết (Candelas, de la Ossa, Green và Parkes) công bố một bảng số khiến giới hình học đại số sững sờ. Suốt nhiều thập kỷ, các nhà toán học đã vật lộn với bài toán đếm số đường cong hữu tỉ bậc $$d$$ nằm trên một đa tạp Calabi–Yau bậc năm (*quintic threefold*): ở bậc 1 có 2.875 đường thẳng, ở bậc 2 có 609.250 đường bậc hai, còn ở bậc 3 họ vừa mới tính vất vả bằng máy tính (và ban đầu còn sai một chút trước khi sửa lại thành 317.206.375). Thế mà bốn nhà vật lý ấy không hề đếm một đường cong nào — họ chỉ giải một phương trình vi phân cổ điển trên một đa tạp *khác hẳn*, rồi đọc ra gọn ghẽ toàn bộ dãy số cho bậc 1, 2, 3, 4, … cho tới vô hạn.
 
 Phép màu gây chấn động ấy chính là **Đối xứng gương** (mirror symmetry). Nó bắt nguồn từ một phát hiện bất ngờ trong lý thuyết dây: hai không gian Calabi–Yau có hình dạng và tôpô hoàn toàn khác nhau lại có thể tạo ra **cùng một lý thuyết vật lý**. Toán học lập tức tiếp nhận manh mối này và dựng nên hai chương trình nghiên cứu vĩ đại — **đối xứng gương đồng điều (HMS)** của Kontsevich và bức tranh hình học **Strominger–Yau–Zaslow (SYZ)** — biến một trực giác vật lý thành cả một ngành toán học mới. Bài đọc sâu này mở rộng ý chính từ [Đối ngẫu như một nguyên lý]({{ site.baseurl }}/contents/vi/chapter06/06_12_Duality_Principle/), giúp bạn nắm trọn bức tranh khái niệm mà không cần chứng minh HMS hay dựng cặp gương bằng tay.
-
-Gói nghiên cứu: `research/video-research/mirror-symmetry/`.
-
----
-
-## Kiến thức cần nhớ: Đối xứng gương là gì và nghiên cứu những gì?
-
-Để một người tốt nghiệp đại học hiểu rõ "đối xứng gương" đang ghép hai thế giới nào với nhau, hãy phân biệt hai loại hình học thường được dạy tách rời nhau:
-
-1. **Hình học Symplectic (Phía Mô hình A — đo *diện tích* và quỹ đạo):** Xuất phát từ cơ học Hamilton (không gian pha vị trí–động lượng). Ở đây không có khái niệm độ dài hay góc cứng nhắc, mà có một dạng diện tích có hướng $$\omega$$. Câu hỏi đặc trưng của phía A là *đếm các đường cong giả chỉnh hình* (bất biến Gromov–Witten) và nghiên cứu cách các đa tạp con đặc biệt (Lagrange) cắt nhau — những bài toán nổi tiếng là cực kỳ khó tính trực tiếp.
-2. **Hình học Phức / Đại số (Phía Mô hình B — đo *hình dạng* và phương trình đa thức):** Nghiên cứu các đa tạp xác định bởi phương trình chỉnh hình/đa thức, nơi ta có thể biến đổi liên tục *hình dạng* (cấu trúc phức) và tính các tích phân cổ điển (tích phân chu kỳ — *periods*) thông qua phương trình vi phân.
-
-**Đối xứng gương** khẳng định rằng nhiều đa tạp Calabi–Yau đi theo từng cặp $$(X, \check X)$$ sao cho **hình học symplectic (phía A) của $$X$$ tương đương hoàn toàn với hình học phức (phía B) của $$\check X$$**, và ngược lại. Nhờ cây cầu đó, một bài toán đếm đường cong cực khó ở bên $$X$$ được dịch sang một phép tính tích phân cổ điển ở bên $$\check X$$.
-
----
-
-## Mục tiêu học tập
-
-Sau bài này bạn có thể:
-
-- Phát biểu **ý chính về mặt vật lý** của đối xứng gương và phân biệt **mô hình A / mô hình B** trong toán học.
-- Giải thích trực giác về **kim cương Hodge** (số moduli phức và số moduli Kähler đổi vai cho nhau).
-- Phân biệt **SYZ** (đối ngẫu T hình học của một phân thớ xuyến) với **HMS** (tương đương giữa các phạm trù).
-- Ghi trạng thái trung thực: đâu là các định lý đã chứng minh cho từng trường hợp, đâu là chương trình còn mở (**tính đến 2026**).
-- Liên hệ đối xứng gương với đối ngẫu T và với Langlands hình học / đối ngẫu Hitchin ở mức ý tưởng.
-- Tránh khẳng định "lý thuyết dây đã chứng minh hết hình học đại số".
-
-**Kiến thức cần có.** Bài nguyên lý đối ngẫu; biết tên các khái niệm "đa tạp phức" và "dạng symplectic". Phạm trù dẫn xuất và đồng điều Floer chỉ cần ở mức ý tưởng.
 
 ---
 
@@ -47,7 +18,7 @@ Sau bài này bạn có thể:
 
 Cuối thập niên 1980 và đầu 1990, việc compact hóa lý thuyết dây trên các đa tạp Calabi–Yau ba chiều cho thấy những lý thuyết trên mặt quét (worldsheet) gắn với các hình học khác nhau lại cho cùng các hàm tương quan. Sự trùng khớp đó gợi ý một **ánh xạ gương**: không gian moduli cấu trúc phức của $$X$$ ghép cặp với không gian moduli Kähler (diện tích/kích thước) của đa tạp đối ngẫu $$\check X$$, và ngược lại.
 
-Hãy hình dung trên ví dụ đơn giản nhất — **hình xuyến hai chiều** (đường cong elliptic, chính là Calabi–Yau 1 chiều phức): một hình xuyến có hai tham số độc lập là **kích thước/diện tích** (cấu trúc symplectic) và **tỷ lệ chiều dài–rộng / độ nghiêng** (cấu trúc phức $$\tau$$). Khi soi qua gương, hai tham số đó **đổi chỗ cho nhau**: một hình xuyến rất to nhưng hơi dẹt sẽ soi gương thành một hình xuyến rất dài và mảnh! Ở chiều cao hơn (Calabi–Yau 3 chiều), phép đổi vai này khiến việc đếm các đường cong chỉnh hình ở một phía khớp với các tích phân chu kỳ (period) và biến thiên cấu trúc Hodge ở phía kia. Đây là một công cụ tính toán mạnh đáng kinh ngạc.
+Hãy hình dung trên ví dụ đơn giản nhất — **hình xuyến hai chiều** (đường cong elliptic, chính là Calabi–Yau 1 chiều phức): một hình xuyến có hai tham số độc lập là **kích thước/diện tích** (cấu trúc symplectic) và **tỷ lệ chiều dài–rộng / độ nghiêng** (cấu trúc phức $$\tau$$). Khi soi qua gương, hai tham số đó **đổi chỗ cho nhau**: một hình xuyến rất to nhưng hơi dẹt sẽ soi gương thành một hình xuyến rất dài và mảnh. Ở chiều cao hơn (Calabi–Yau 3 chiều), phép đổi vai này khiến việc đếm các đường cong chỉnh hình ở một phía khớp với các tích phân chu kỳ (period) và biến thiên cấu trúc Hodge ở phía kia. Đây là một công cụ tính toán mạnh đáng kinh ngạc.
 
 Câu hỏi của toán học là: *định lý nào nằm bên dưới từ điển vật lý này?* Có hai câu trả lời chính trong nghiên cứu hiện đại.
 
@@ -68,7 +39,7 @@ Câu hỏi của toán học là: *định lý nào nằm bên dưới từ đi�
 
 ## 3. Số Hodge và công cụ cho hình học đếm
 
-Với Calabi–Yau ba chiều, đối xứng gương cổ điển hoán đổi các số Hodge theo một quy luật đặc trưng: $$h^{1,1}(X) = h^{2,1}(\check X)$$ và $$h^{2,1}(X) = h^{1,1}(\check X)$$, gọi là **lật kim cương Hodge** (xoay kim cương Hodge $$90^\circ$$). Chẳng hạn, với đa tạp bậc năm quintic $$X$$, ta có $$h^{1,1}(X)=1$$ và $$h^{2,1}(X)=101$$ (chỉ 1 cách chỉnh kích thước, nhưng tới 101 cách uốn hình dạng phức); đa tạp gương $$\check X$$ của nó lại có $$h^{1,1}(\check X)=101$$ và $$h^{2,1}(\check X)=1$$ (tôpô hoàn toàn khác — đặc trưng Euler đổi dấu từ $$-200$$ thành $$+200$$!).
+Với Calabi–Yau ba chiều, đối xứng gương cổ điển hoán đổi các số Hodge theo một quy luật đặc trưng: $$h^{1,1}(X) = h^{2,1}(\check X)$$ và $$h^{2,1}(X) = h^{1,1}(\check X)$$, gọi là **lật kim cương Hodge** (xoay kim cương Hodge $$90^\circ$$). Chẳng hạn, với đa tạp bậc năm quintic $$X$$, ta có $$h^{1,1}(X)=1$$ và $$h^{2,1}(X)=101$$ (chỉ 1 cách chỉnh kích thước, nhưng tới 101 cách uốn hình dạng phức); đa tạp gương $$\check X$$ của nó lại có $$h^{1,1}(\check X)=101$$ và $$h^{2,1}(\check X)=1$$ (tôpô hoàn toàn khác — đặc trưng Euler đổi dấu từ $$-200$$ thành $$+200$$).
 
 Sâu hơn, hàm sinh các bất biến Gromov–Witten giống 0 ở một phía khớp với các tích phân chu kỳ (hệ số Yukawa) ở phía kia, sau khi đổi tọa độ bằng ánh xạ gương.
 
@@ -98,11 +69,11 @@ Các đa tạp Calabi–Yau 3 chiều phức (6 chiều thực) quá khó hình 
    - **Tham số symplectic / Kähler** (đo *diện tích*): $$\rho = i\,A = i\,L_1 L_2$$.
    - **Tham số cấu trúc phức** (đo *hình dạng / tỷ số cạnh*): $$\tau = i\,\frac{L_2}{L_1}$$.
 
-   Bây giờ áp dụng **đối ngẫu T (cơ chế SYZ)** lên đúng vòng tròn thứ nhất: giữ nguyên cạnh $$L_2$$ và nghịch đảo cạnh $$L_1 \mapsto \check L_1 = \frac{1}{L_1}$$! Tính lại hai tham số của hình xuyến gương $$\check E$$ bằng tay:
+   Bây giờ áp dụng **đối ngẫu T (cơ chế SYZ)** lên đúng vòng tròn thứ nhất: giữ nguyên cạnh $$L_2$$ và nghịch đảo cạnh $$L_1 \mapsto \check L_1 = \frac{1}{L_1}$$ Tính lại hai tham số của hình xuyến gương $$\check E$$ bằng tay:
    - Diện tích mới: $$\check\rho = i\,\check L_1 L_2 = i\,\frac{L_2}{L_1} = \tau$$.
    - Hình dạng mới: $$\check\tau = i\,\frac{L_2}{\check L_1} = i\,L_1 L_2 = \rho$$.
 
-   **Thử bằng số cụ thể:** Lấy hình chữ nhật kích thước $$L_1 = 2,\ L_2 = 6$$: diện tích là $$A = 12$$, tỷ số cạnh là $$6/2 = 3$$. Sau khi lật $$L_1 \mapsto 1/2$$ thành hình chữ nhật $$\tfrac{1}{2} \times 6$$: diện tích mới là $$\tfrac{1}{2}\cdot 6 = 3$$, còn tỷ số cạnh mới là $$6/(1/2) = 12$$! Chỉ bằng một phép chia, **diện tích và hình dạng đã đổi chỗ hoàn toàn cho nhau ($$\rho \leftrightarrow \tau$$)**.
+   **Thử bằng số cụ thể:** Lấy hình chữ nhật kích thước $$L_1 = 2,\ L_2 = 6$$: diện tích là $$A = 12$$, tỷ số cạnh là $$6/2 = 3$$. Sau khi lật $$L_1 \mapsto 1/2$$ thành hình chữ nhật $$\tfrac{1}{2} \times 6$$: diện tích mới là $$\tfrac{1}{2}\cdot 6 = 3$$, còn tỷ số cạnh mới là $$6/(1/2) = 12$$ Chỉ bằng một phép chia, **diện tích và hình dạng đã đổi chỗ hoàn toàn cho nhau ($$\rho \leftrightarrow \tau$$)**.
 
 2. **Kiểm tra phép lật kim cương Hodge trên Calabi–Yau 3 chiều:**
    Với mọi Calabi–Yau 3 chiều, đặc trưng Euler tôpô được tính gọn từ hai số Hodge duy nhất chưa cố định:
@@ -157,21 +128,7 @@ $$
 
 ---
 
-## 8. Những nhầm lẫn thường gặp
-
-| Khẳng định | Chỉnh lại |
-|------------|-----------|
-| "Cặp gương là cùng một đa tạp viết hai lần." | Hai đa tạp có thể khác nhau về tô pô; chỉ có *dữ liệu* đối ngẫu là khớp nhau. |
-| "HMS chỉ là chuyện số Hodge." | Số Hodge chỉ là cái bóng cổ điển; HMS là phát biểu ở mức phạm trù. |
-| "SYZ đã được chứng minh đầy đủ." | Đó là một chương trình với các kết quả bộ phận. |
-| "Đối ngẫu T luôn luôn là đối xứng gương." | SYZ đề xuất đối ngẫu T như cơ chế; nhưng không phải phép đối ngẫu nào cũng là đối ngẫu theo vòng tròn compact. |
-| "Vật lý đã làm xong phần toán." | Vật lý cung cấp từ điển; chứng minh là việc của toán học. |
-
----
-
 ## Ghi chú viết lại từ video chính
-
-*Viết lại từ phụ đề tự động của bài nói của Witten (Fields Medal Symposium 2012). Phụ đề: `research/video-research/mirror-symmetry/transcripts/`. Các đơn vị kiến thức: `knowledge_units_mode_c.json`. Đây là phần viết lại, không chép nguyên văn phụ đề.*
 
 ### C1. Vì sao Langlands hình học "cần" bốn chiều
 
@@ -192,20 +149,6 @@ Bài nói kết hợp **đối xứng gương** (brane, hình học đối ngẫ
 
 ---
 
-## Nguồn video (gói nghiên cứu)
-
-Dùng để định hướng, không thay cho các bài tổng quan khoa học. Gói: `research/video-research/mirror-symmetry/`.
-
-1. **Định hướng / ghi chú ở trên:** Witten: [https://www.youtube.com/watch?v=S02ghGCdNDo](https://www.youtube.com/watch?v=S02ghGCdNDo) · phụ đề có trong gói  
-2. **Nội dung chính (không có phụ đề):** Chan, HMS qua SYZ: [https://www.youtube.com/watch?v=Kz6Dj8KSFjM](https://www.youtube.com/watch?v=Kz6Dj8KSFjM)  
-3. **Nghiên cứu:** Zaslow: [https://www.youtube.com/watch?v=Y3-sw3tjZiU](https://www.youtube.com/watch?v=Y3-sw3tjZiU)  
-4. **Bài giảng:** MIT OCW, Mirror Symmetry: [https://ocw.mit.edu/courses/18-969-topics-in-geometry-mirror-symmetry-spring-2009/](https://ocw.mit.edu/courses/18-969-topics-in-geometry-mirror-symmetry-spring-2009/)  
-
-Danh sách URL đầy đủ: `research/video-research/mirror-symmetry/references.md`.  
-Trạng thái phụ đề: `research/video-research/mirror-symmetry/TRANSCRIPT_STATUS.md`.
-
----
-
 ## Tài liệu tham khảo
 
 1. Kontsevich — https://arxiv.org/abs/alg-geom/9411018  
@@ -214,7 +157,6 @@ Trạng thái phụ đề: `research/video-research/mirror-symmetry/TRANSCRIPT_S
 4. Auroux — Fukaya — https://arxiv.org/abs/1301.7056  
 5. Hori et al. — *Mirror Symmetry* (Clay)  
 6. Wikipedia — Homological mirror symmetry; SYZ  
-7. Gói: `research/video-research/mirror-symmetry/`  
 
 ## Video tham khảo
 

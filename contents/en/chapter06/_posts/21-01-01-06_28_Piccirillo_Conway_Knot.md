@@ -8,46 +8,7 @@ categories:
 - chapter06
 ---
 
-In summer 2018, at a low-dimensional topology conference in Texas, graduate student **Lisa Piccirillo** (University of Texas at Austin) heard a “nice little problem” about the **Conway knot**—an eleven-crossing tangle famous enough that its diagram is cast in iron on a gate of the Isaac Newton Institute in Cambridge. The question sounded disarmingly simple: is the Conway knot *smoothly slice*? Intrigued, she worked on it only in the **evenings** after her daytime research, treating it like a fun homework exercise rather than "serious math."
-
-Within **less than a week** she had a complete proof: the Conway knot is **not smoothly slice**. What she did not initially realize was that this single knot had defeated experts for roughly **fifty years**: among all knots with **twelve or fewer crossings** (nearly three thousand knots!), every other case had already been settled, leaving Conway as the lone stubborn holdout. When she casually mentioned the proof to senior topologist **Cameron Gordon**, he stared in disbelief, asked why she was not more excited, and told her it belonged in the *Annals of Mathematics*. It appeared there in 2020; about **fourteen months** after her PhD, she joined the faculty at MIT.
-
-This lecture turns that inspiring story into sharp mathematics: what sliceness means, why Conway slipped past every classical detector for half a century, the **0-trace transfer** and **Rasmussen $$s$$-invariant**, and what it reveals about exotic four-dimensional space. Pair with [Donaldson–Seiberg–Witten]({{ site.baseurl }}/contents/en/chapter06/06_23_Donaldson_Seiberg_Witten/) and the [fourth-dimension studio]({{ site.baseurl }}/contents/en/chapter07/07_06_Explore_Fourth_Dimension/).
-
-**Primary source.** Lisa Piccirillo, “The Conway knot is not slice,” *Annals of Mathematics* **191** (2020), 581–591; [arXiv:1808.02923](https://arxiv.org/abs/1808.02923) (submitted 8 August 2018).
-
----
-
-## Key ideas: What Three Main parts Connect Knot Theory, Sliceness, and 4D Topology?
-
-If you have ever tied a shoelace, you can grasp all three main parts behind Piccirillo's theorem:
-
-### 1. 3D Knot Theory and Knot Invariants
-A **knot** is a closed loop embedded in 3D space (or $$S^3$$). The classical problem is deciding whether two tangled diagrams can be deformed into each other without cutting the string. Mathematicians build **knot invariants**—polynomials (Alexander–Conway, Jones) or homology groups (Khovanov homology)—that stay unchanged under every tangle move. Beyond pure math, knot theory models how topoisomerase enzymes untangle supercoiled DNA strands and how polymer chains knot.
-
-### 2. Sliceness and the Smooth-vs.-Topological Rift in Dimension 4
-Slice a 3D ball with a 2D plane and the cross-section is a circle. Step up one dimension: place a knot $$K$$ on the boundary $$S^3$$ of the **4-dimensional ball** $$B^4$$ and ask whether $$K$$ is the boundary (the "slice") of a non-self-intersecting **2D disk** $$\Delta \subset B^4$$. If $$\Delta$$ is *smoothly differentiable*, $$K$$ is **smoothly slice**; if only *locally flat continuous*, $$K$$ is **topologically slice**. Because dimension 4 is the unique dimension where smooth and continuous topology diverge wildly, knots can be topologically slice yet not smoothly slice—and the Conway knot was the sharpest test case of that rift.
-
-### 3. The 0-Trace and the Twin-Knot Strategy
-Instead of attacking $$K$$ directly in 3D, topologists glue a 4D "handle" (a 2-handle $$D^2 \times D^2$$) along $$K$$ onto $$B^4$$ to form a smooth 4-manifold $$X(K)$$ called the **0-trace**. Two *different* knots $$K$$ and $$K'$$ can produce diffeomorphic 4-manifolds $$X(K) \cong X(K')$$—forcing them to share smooth sliceness, and letting us switch to a twin $$K'$$ whose non-sliceness is actually detectable!
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Define a **knot** in $$S^3$$ and what it means for a knot to be **smoothly slice** vs **topologically slice**.
-- State Piccirillo’s theorem and two structural consequences (small-crossing classification; first topologically slice positive mutant of a slice knot that fails to be smoothly slice).
-- Explain why the Conway knot defeated classical and many modern **slice obstructions** (Alexander polynomial $$1$$; positive mutant of the slice Kinoshita–Terasaka knot).
-- Reconstruct the **proof idea**: same **0-trace** $$X(K)\cong X(K')$$ ⇒ shared sliceness; show $$s(K')=2\neq 0$$ ⇒ $$K'$$ not slice ⇒ Conway not slice.
-- State the **trace embedding lemma** at slogan level: $$K$$ slice ⇔ $$X(K)$$ smoothly embeds in $$S^4$$.
-- Locate the result in the smooth-vs-topological gap of **dimension four** (exotic $$\mathbb{R}^4$$ culture).
-- Distinguish hype from reality: short solution time ≠ easy problem; popular narrative ≠ full theorem statement.
-
-**Prerequisites.** Willingness to treat “embedded circle / disk / 4-ball” as geometric slogans. No prior knot-theory course. Handle calculus is named but not required for the idea-level proof.
-
----
+A knot $$K \subset S^3$$ is **smoothly slice** if it bounds a smoothly embedded 2-disk in the 4-ball $$B^4$$. The 11-crossing Conway knot matches every classical slice obstruction—including trivial Alexander polynomial $$\Delta_K(t) = 1$$—and is indeed topologically slice by Freedman's theorem. In 2018, **Lisa Piccirillo** constructed a companion knot with the same 4-dimensional knot trace and used Rasmussen's $$s$$-invariant to prove the Conway knot is **not** smoothly slice, settling a 50-year problem.
 
 ## 1. Knots, concordance, and two kinds of disk
 
@@ -84,7 +45,7 @@ There are many slice knots that are not the unknot (for instance, connecting a t
 
 ### Explanation: Computing the Alexander–Conway Polynomial by Hand and Seeing the $$\Delta = 1$$ Blind Spot
 
-To feel firsthand how a knot invariant catches (or misses!) non-slice knots, compute the **Conway polynomial $$\nabla_K(z)$$**—John Conway's streamlined normalization of the Alexander polynomial ($$\Delta_K(t) = \nabla_K(t^{1/2} - t^{-1/2})$$). Three elementary rules determine it completely:
+To feel firsthand how a knot invariant catches (or misses.) non-slice knots, compute the **Conway polynomial $$\nabla_K(z)$$**—John Conway's streamlined normalization of the Alexander polynomial ($$\Delta_K(t) = \nabla_K(t^{1/2} - t^{-1/2})$$). Three elementary rules determine it completely:
 - $$\nabla_{\text{unknot}}(z) = 1$$;
 - $$\nabla_{\text{2-component unlink}}(z) = 0$$;
 - **Skein relation at a crossing:** $$\nabla_{L_+}(z) - \nabla_{L_-}(z) = z\,\nabla_{L_0}(z)$$ (where $$L_+$$ is a positive crossing, $$L_-$$ flips over/under, and $$L_0$$ smooths the crossing without intersecting).
@@ -93,12 +54,12 @@ To feel firsthand how a knot invariant catches (or misses!) non-slice knots, com
    $$
    \nabla_{H_+}(z) - 0 = z \cdot 1 \implies \nabla_{H_+}(z) = z.
    $$
-2. **Step 2 — Compute the right-handed trefoil $$3_1$$:** Flipping one crossing unties it into the unknot ($$\nabla = 1$$); smoothing turns it into the Hopf link $$H_+$$ ($$\nabla = z$$)! Plug into the skein rule:
+2. **Step 2 — Compute the right-handed trefoil $$3_1$$:** Flipping one crossing unties it into the unknot ($$\nabla = 1$$); smoothing turns it into the Hopf link $$H_+$$ ($$\nabla = z$$). Plug into the skein rule:
    $$
    \nabla_{3_1}(z) - 1 = z \cdot z \implies \nabla_{3_1}(z) = 1 + z^2 \quad \bigl(\text{i.e., } \Delta_{3_1}(t) = t - 1 + t^{-1}\bigr).
    $$
-3. **Apply the classical Fox–Milnor slice test:** If $$K$$ is slice, its Alexander polynomial must factor as $$\Delta_K(t) = f(t)f(t^{-1})$$. Since $$t - 1 + t^{-1}$$ is irreducible over $$\mathbb{Z}[t^{\pm 1}]$$, the trefoil is **instantly proved not slice**!
-4. **The Conway knot's trap:** By contrast, the Conway knot has $$\nabla_C(z) = 1$$ ($$\Delta_C(t) = 1 = 1\cdot 1$$)—indistinguishable from the unknot! Every classical algebraic test goes blind, setting the stage for Piccirillo's 0-trace gambit below.
+3. **Apply the classical Fox–Milnor slice test:** If $$K$$ is slice, its Alexander polynomial must factor as $$\Delta_K(t) = f(t)f(t^{-1})$$. Since $$t - 1 + t^{-1}$$ is irreducible over $$\mathbb{Z}[t^{\pm 1}]$$, the trefoil is **instantly proved not slice**.
+4. **The Conway knot's trap:** By contrast, the Conway knot has $$\nabla_C(z) = 1$$ ($$\Delta_C(t) = 1 = 1\cdot 1$$)—indistinguishable from the unknot. Every classical algebraic test goes blind, setting the stage for Piccirillo's 0-trace gambit below.
 
 **Historical classification statement (paper).** Completing Conway settles **slice knots under 13 crossings** (cf. Cha–Livingston tables). Popular accounts often say: among knots with **≤12 crossings**, only Conway’s smooth sliceness was unknown—same practical picture.
 
@@ -305,15 +266,6 @@ Same category (smooth embeddings in dimension 4); different machines. The collec
 
 ---
 
-## Video sources
-
-Use for orientation; claims load-bearing for theorems still rest on the paper.
-
-1. **Richard E. Borcherds** — “Is the Conway knot slice? (After Lisa Piccirillo)” — [YouTube](https://www.youtube.com/watch?v=XewXN4i5Or4) (~24 min).  
-2. **Quanta / popular** — narrative companion to Klarreich’s article (optional).
-
----
-
 ## References and further reading
 
 1. **Lisa Piccirillo**, “The Conway knot is not slice,” *Ann. of Math.* **191** (2) (2020), 581–591. DOI [10.4007/annals.2020.191.2.5](https://doi.org/10.4007/annals.2020.191.2.5). PDF via [Annals](https://annals.math.princeton.edu/2020/191-2/p05).  
@@ -323,4 +275,4 @@ Use for orientation; claims load-bearing for theorems still rest on the paper.
 5. **Allison N. Miller & Lisa Piccirillo**, “Knot traces and concordance,” *Journal of Topology* **11** (2018) — traces vs concordance invariants.  
 6. **Lisa Piccirillo**, PhD thesis / “Knot traces and the slice genus” materials (UT Austin) — broader program.  
 7. Cha–Livingston tables of knot sliceness (small crossings).  
-8. Related lesson: links in §10.  
+8. Related lesson: links in §10.

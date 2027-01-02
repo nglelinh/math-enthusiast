@@ -7,40 +7,11 @@ lang: vi
 categories:
 - chapter06
 ---
-
 Hãy nghĩ về một bảng Sudoku cỡ lớn $$100\times 100$$. Nếu ai đó đưa cho bạn một bảng đã điền kín số, bạn chỉ mất vài phút để kiểm tra xem mỗi hàng, mỗi cột và mỗi ô vuông con có đủ các số từ 1 đến 100 không. Nhưng nếu người ta đưa bạn một bảng trống với vài chục gợi ý và bảo "giải đi", thời gian tìm ra lời giải có thể phình to đến mức vượt cả tuổi của vũ trụ. Liệu sự chênh lệch giữa **kiểm tra một lời giải** và **tự tìm ra lời giải** có phải là một quy luật bất biến của tự nhiên, hay chỉ vì ta chưa đủ thông minh để tìm ra đường tắt?
 
 Có những bài toán khó vì ta kém may mắn chọn nhầm thuật toán. Nhưng có những bài toán dường như khó vì **mọi thuật toán có thể tồn tại** đều buộc phải trả giá theo hàm mũ. **Lý thuyết độ phức tạp tính toán** không nghiên cứu một thuật toán cụ thể, mà nghiên cứu *bản thân bài toán*: phân loại chúng theo tài nguyên tối thiểu cần thiết (thời gian, bộ nhớ, tính ngẫu nhiên, tương tác, cổng lượng tử) và nối chúng lại bằng các phép quy dẫn. Đó là toán học của **độ khó nội tại** — nền tảng của mật mã hiện đại, thiết kế thuật toán, và là chiếc thước đo tỉnh táo để soi những tuyên bố “thần kỳ” về AI hay máy tính lượng tử.
 
 Bài này phác họa bản đồ các lớp độ phức tạp và ý chính: **P**, **NP**, NP-đầy đủ, tính ngẫu nhiên, chứng minh tương tác, các rào cản chứng minh và độ phức tạp lượng tử. Mục tiêu là giúp bạn đọc vững vàng ở vùng biên, chứ không thay cho giáo trình chuyên sâu như Garey–Johnson.
-
----
-
-## Kiến thức cần nhớ: Lý thuyết độ phức tạp là gì và nghiên cứu những gì?
-
-Nếu khoa học máy tính ứng dụng hỏi *"làm sao viết chương trình chạy nhanh hơn?"*, thì **Lý thuyết Độ phức tạp Tính toán** (Computational Complexity Theory) hỏi câu hỏi ngược lại — và khó hơn nhiều: *"làm sao chứng minh rằng KHÔNG CÓ chương trình nào trên đời chạy nhanh hơn một ngưỡng nhất định?"*
-
-Ngành này xoay quanh **bốn phần chính tư duy**:
-
-1. **Phân loại theo tài nguyên (Complexity Classes):** Gom các bài toán vào những "vùng đất" như **P** (giải nhanh), **NP** (kiểm chứng nhanh), **PSPACE** (tốn ít bộ nhớ), **BPP** (dùng tung xúc xắc ngẫu nhiên), **BQP** (dùng máy lượng tử).
-2. **Phép quy dẫn và tính đầy đủ (Reductions & Completeness):** Vì chứng minh trực tiếp một bài toán là "không thể giải nhanh" quá khó, các nhà khoa học xây dựng một mạng lưới quy đổi: chứng minh rằng nếu bạn giải nhanh được bài toán $$B$$, bạn lập tức giải nhanh được cả nghìn bài toán khác. Đỉnh cao của tư duy này là lớp **NP-đầy đủ** — những bài toán "khó ngang nhau" và khó nhất trong NP.
-3. **Các rào cản siêu toán học (Barriers):** Tại sao câu hỏi $$\mathbf{P} \stackrel{?}{=} \mathbf{NP}$$ đã đứng vững hơn nửa thế kỷ với giải thưởng 1 triệu USD? Lý thuyết độ phức tạp thậm chí còn chứng minh được *những giới hạn của chính các kỹ thuật chứng minh* (relativization, natural proofs, algebrization).
-4. **Độ khó như một tài nguyên (Hardness as a Resource):** Độ khó không chỉ là tin xấu! Trong mật mã học và khử ngẫu nhiên, độ khó tính toán lại chính là *nguyên liệu quý* để khóa bí mật và tạo ra tính giả ngẫu nhiên.
-
----
-
-## Mục tiêu học tập
-
-Sau bài này, bạn có thể:
-
-- Định nghĩa bài toán quyết định và các lớp **P**, **NP** (thời gian đa thức; có chứng cứ kiểm tra được trong thời gian đa thức).
-- Giải thích phép quy dẫn thời gian đa thức và **NP-đầy đủ** nghĩa là gì (và không có nghĩa là gì).
-- Phát biểu **P vs NP** như một câu hỏi toán học còn mở, không phải khẩu hiệu về năng suất.
-- Mô tả tính ngẫu nhiên (BPP), tương tác (IP) và tính toán lượng tử (BQP) mở rộng mô hình tính toán như thế nào.
-- Nối hàm một chiều và độ khó trung bình với mật mã, mà không tuyên bố những tách biệt giữa các lớp mà chưa ai chứng minh.
-- Nhận ra các nhầm lẫn phổ biến (“NP nghĩa là không đa thức”, “máy lượng tử giải được bài toán NP-đầy đủ”).
-
-**Kiến thức nền.** Thời gian chạy $$n,n\log n,n^2,2^n$$; toán rời rạc cơ bản. Biết máy Turing hình thức thì tốt, nhưng không bắt buộc cho mục tiêu đọc hiểu ở đây.
 
 ---
 
@@ -64,7 +35,7 @@ $$
 (x_1 \lor \neg x_2 \lor x_3) \land (\neg x_1 \lor x_2 \lor x_4) \land \cdots
 $$
 
-gồm hàng trăm biến và hàng nghìn mệnh đề. Tìm ra một bộ giá trị Đúng/Sai cho các biến sao cho toàn bộ công thức đúng có vẻ như mò kim đáy bể trong $$2^n$$ khả năng. Nhưng nếu ai đó đưa cho bạn một bộ gán cụ thể (chứng cứ $$w$$), bạn chỉ cần thay từng biến vào rồi kiểm tra từng mệnh đề — mất thời gian tuyến tính!
+gồm hàng trăm biến và hàng nghìn mệnh đề. Tìm ra một bộ giá trị Đúng/Sai cho các biến sao cho toàn bộ công thức đúng có vẻ như mò kim đáy bể trong $$2^n$$ khả năng. Nhưng nếu ai đó đưa cho bạn một bộ gán cụ thể (chứng cứ $$w$$), bạn chỉ cần thay từng biến vào rồi kiểm tra từng mệnh đề — mất thời gian tuyến tính.
 
 **Lưu ý quan trọng:** NP *không* có nghĩa là “non-polynomial” như cách hiểu thông thường trong tiếng Anh (chữ viết tắt đúng là *Nondeterministic Polynomial time*). Mọi ngôn ngữ trong P đều nằm trong NP (chỉ cần bỏ qua chứng cứ và tự giải). Câu hỏi $$\mathbf{P}=\mathbf{NP}?$$ vẫn còn mở.
 
@@ -105,11 +76,11 @@ $$
 
 2. **Dựng đồ thị quy dẫn $$G = f(\varphi)$$ (gồm 6 đỉnh):**
    - **Mỗi mệnh đề thành một tam giác 3 đỉnh:** Mệnh đề $$C_1$$ tạo tam giác có 3 đỉnh gắn nhãn $$(x_1^{(1)},\, \neg x_2^{(1)},\, x_3^{(1)})$$; mệnh đề $$C_2$$ tạo tam giác $$(\neg x_1^{(2)},\, x_2^{(2)},\, \neg x_3^{(2)})$$. Vì 3 đỉnh trong cùng tam giác nối kín với nhau, bất kỳ tập độc lập nào cũng chọn được **tối đa 1 đỉnh** từ mỗi tam giác.
-   - **Nối cạnh giữa mọi cặp mâu thuẫn:** Nối $$x_1^{(1)}$$ với $$\neg x_1^{(2)}$$, nối $$\neg x_2^{(1)}$$ với $$x_2^{(2)}$$, và nối $$x_3^{(1)}$$ với $$\neg x_3^{(2)}$$. Cạnh này cấm ta chọn đồng thời một biến vừa Đúng vừa Sai!
+   - **Nối cạnh giữa mọi cặp mâu thuẫn:** Nối $$x_1^{(1)}$$ với $$\neg x_1^{(2)}$$, nối $$\neg x_2^{(1)}$$ với $$x_2^{(2)}$$, và nối $$x_3^{(1)}$$ với $$\neg x_3^{(2)}$$. Cạnh này cấm ta chọn đồng thời một biến vừa Đúng vừa Sai.
 
 3. **Kiểm tra sự tương đương hai chiều bằng tay:**
-   - **Chiều thuận:** Từ nghiệm $$(1, 1, 0)$$, chọn một chữ Đúng trong mỗi mệnh đề: đỉnh $$x_1^{(1)}$$ ở tam giác 1 và đỉnh $$x_2^{(2)}$$ ở tam giác 2. Kiểm tra trên đồ thị: giữa $$x_1^{(1)}$$ và $$x_2^{(2)}$$ **không có cạnh nối**, nên $$\{x_1^{(1)},\, x_2^{(2)}\}$$ là tập độc lập kích thước $$k = 2$$!
-   - **Chiều ngược:** Nếu đồ thị có tập độc lập cỡ $$2$$, nó buộc phải lấy đúng 1 đỉnh ở tam giác 1 và 1 đỉnh ở tam giác 2, và hai đỉnh đó không được mâu thuẫn nhau (vì không có cạnh nối). Gán hai chữ được chọn bằng Đúng (các biến chưa dùng gán tùy ý), cả hai mệnh đề lập tức Đúng!
+   - **Chiều thuận:** Từ nghiệm $$(1, 1, 0)$$, chọn một chữ Đúng trong mỗi mệnh đề: đỉnh $$x_1^{(1)}$$ ở tam giác 1 và đỉnh $$x_2^{(2)}$$ ở tam giác 2. Kiểm tra trên đồ thị: giữa $$x_1^{(1)}$$ và $$x_2^{(2)}$$ **không có cạnh nối**, nên $$\{x_1^{(1)},\, x_2^{(2)}\}$$ là tập độc lập kích thước $$k = 2$$
+   - **Chiều ngược:** Nếu đồ thị có tập độc lập cỡ $$2$$, nó buộc phải lấy đúng 1 đỉnh ở tam giác 1 và 1 đỉnh ở tam giác 2, và hai đỉnh đó không được mâu thuẫn nhau (vì không có cạnh nối). Gán hai chữ được chọn bằng Đúng (các biến chưa dùng gán tùy ý), cả hai mệnh đề lập tức Đúng.
 
 Phép biến đổi từ $$\varphi$$ sang đồ thị $$G$$ chỉ tốn thời gian tuyến tính theo số mệnh đề. Vì vậy, nếu ngày mai có ai tìm ra thuật toán chạy nhanh (thời gian đa thức) cho bài toán Tập độc lập trên đồ thị, ta lập tức giải nhanh được 3-SAT — và kéo theo toàn bộ lớp NP sụp đổ về P.
 
@@ -171,24 +142,11 @@ Nếu có một thuật toán thời gian đa thức thật sự cho một bài 
 
 ### Những điều độ phức tạp *không* nói
 
-Lý thuyết này mang tính tiệm cận và phụ thuộc vào mô hình. Nó không cho ta các hằng số trên máy tính xách tay, hay ngưỡng của một bộ giải MIP công nghiệp với 200 biến. Nó *cho biết* hy vọng nào cần một đột phá về khái niệm (SAT thời gian đa thức) và hy vọng nào chỉ cần kỹ thuật (heuristic, trường hợp trung bình, xấp xỉ, độ phức tạp tham số hóa / FPT). Một số bài toán NP-khó là khả giải với tham số cố định theo tham số $$k$$ (độ rộng cây, kích thước nghiệm, …), một lối thoát có định lý cho thực hành.
+Lý thuyết này mang tính tiệm cận và phụ thuộc vào mô hình. Nó không cho ta các hằng số trên máy tính xách tay, hay ngưỡng của một bộ giải MIP công nghiệp với 200 biến. Nó *cho biết* hy vọng nào cần một bước tiến lớn về khái niệm (SAT thời gian đa thức) và hy vọng nào chỉ cần kỹ thuật (heuristic, trường hợp trung bình, xấp xỉ, độ phức tạp tham số hóa / FPT). Một số bài toán NP-khó là khả giải với tham số cố định theo tham số $$k$$ (độ rộng cây, kích thước nghiệm, …), một lối thoát có định lý cho thực hành.
 
 ### Hoạt động nhóm
 
 Chọn một tít báo kiểu “AI giải bài toán NP-khó”. Phân tích: (1) đó là phiên bản quyết định hay tối ưu? (2) kích thước $$n$$ bao nhiêu? (3) xấp xỉ, heuristic hay chính xác? (4) có phải một họ thể hiện đặc biệt không? Viết kết luận một đoạn: *không làm sụp P vs NP vì…* hoặc *cần kiểm tra lại nguồn vì…*.
-
----
-
-## Những nhầm lẫn thường gặp
-
-| Tuyên bố | Chỉnh lại |
-|----------|-----------|
-| “NP nghĩa là không đa thức.” | NP là không tất định thời gian đa thức, tức là kiểm chứng được trong thời gian đa thức. |
-| “P vs NP là chuyện làm việc có đáng hay không.” | Sai phạm trù; đây là câu hỏi tiệm cận về thuật toán. |
-| “NP-đầy đủ thì không giải được.” | Hằng ngày vẫn giải được ở cỡ vừa; độ khó chỉ là trong trường hợp xấu nhất và có điều kiện. |
-| “Máy lượng tử giải được bài toán NP-đầy đủ.” | Chưa có thuật toán thời gian đa thức nào được biết. |
-| “P=NP thì mật mã chết hoàn toàn.” | Quá thô; mật mã khóa công khai bị ảnh hưởng mạnh, còn mật mã đối xứng và các bối cảnh an toàn thông tin lý thuyết thì khác. |
-| “Mạng nơ-ron giải đúng 99% câu đố nên P=NP.” | Hiệu năng thực nghiệm không phải thủ tục quyết định tổng quát. |
 
 ---
 
@@ -216,24 +174,6 @@ Cook–Levin: SAT là NP-đầy đủ. Hàng nghìn bài toán tự nhiên là N
 
 ---
 
-## Nguồn video
-
-Hãy dùng video để **định hướng và làm quen với văn hóa nghiên cứu**, đừng dùng thay cho chứng minh hay bài báo gốc khi cần khẳng định điều quan trọng.
-
-**Thứ tự gợi ý**
-
-1. **Ý chính**: Michael Sipser, Beyond Computation: P vs NP (Harvard): [https://www.youtube.com/watch?v=msp2y_Y5MLE](https://www.youtube.com/watch?v=msp2y_Y5MLE).  
-2. **Nền tảng**: MIT OCW, Sipser, bài giảng về NP-đầy đủ: [https://www.youtube.com/watch?v=iZPzBHGDsWI](https://www.youtube.com/watch?v=iZPzBHGDsWI).  
-3. **Định hướng**: Quanta, Biggest Puzzle in CS: P vs NP: [https://www.youtube.com/watch?v=pQsdygaYcE4](https://www.youtube.com/watch?v=pQsdygaYcE4).  
-
-**Lưu ý về hiện trạng:** P vs NP vẫn còn mở (tính đến năm 2026). Lý thuyết NP-đầy đủ đã chín muồi; các chặn dưới cho mạch và khử ngẫu nhiên là những biên giới lớn.
-
----
-
-![Frame mẫu video]({{ site.baseurl }}/img/video_research/nonflagships/complexity-theory_msp2y_Y5MLE_thumb.jpg)
-
-*Hình. Khung hình mẫu từ video chính.*
-
 ## Tài liệu tham khảo
 
 1. Arora & Barak — *Computational Complexity: A Modern Approach*.
@@ -259,16 +199,8 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 - Wikipedia — Complexity class: https://en.wikipedia.org/wiki/Complexity_class
 - Wikipedia — Cook–Levin theorem: https://en.wikipedia.org/wiki/Cook%E2%80%93Levin_theorem
 
-## Hướng đi tiếp
-
-- Ứng dụng của độ khó: [Mật mã biên giới]({{ site.baseurl }}/contents/vi/chapter06/06_06_Future_Cryptography/).
-- Các lớp lượng tử: [Thông tin lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_03_Quantum_Information/).
-- Thực hành: giải SAT bằng vét cạn với $$n\le 20$$ và so với heuristic; vẽ biểu đồ thời gian chạy theo kích thước.
-- Đọc: phần về NP của Sipser, mỗi ngày một sơ đồ quy dẫn, rồi đọc thử một chương của Arora–Barak.
-- Nhớ phân biệt các quan hệ bao hàm: cái nào là định lý, cái nào là giả thuyết.
-
 ## Video tham khảo
 
 - **Xem trước** — [Beyond Computation: The P vs NP Problem - Michael Sipser](https://www.youtube.com/watch?v=msp2y_Y5MLE) — PoincareDuality, tiếng Anh. Xem trước để nắm khái niệm bài toán quyết định, lớp P và NP.
 - [15. NP-Completeness](https://www.youtube.com/watch?v=iZPzBHGDsWI) — MIT OpenCourseWare, tiếng Anh. Xem lượt thứ hai, khi ý chính đã rõ, để theo dõi phép quy dẫn và NP-đầy đủ một cách chặt chẽ.
-- [P vs NP Explained: Computer Science's Biggest Puzzle](https://www.youtube.com/watch?v=pQsdygaYcE4) — Quanta Magazine, tiếng Anh. Góc nhìn bổ sung sau hai video đầu, giải thích bài toán dưới dạng dễ tiếp cận.
+- [P vs NP Explained: Computer Science's Biggest Puzzle](https://www.youtube.com/watch?v=pQsdygaYcE4) — Quanta Magazine, tiếng Anh. Cách tiếp cận bổ sung sau hai video đầu, giải thích bài toán dưới dạng dễ tiếp cận.

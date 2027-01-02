@@ -8,39 +8,7 @@ categories:
 - chapter06
 ---
 
-In 1736, the citizens of Königsberg amused themselves with a walking puzzle: could you stroll across all seven bridges over the Pregel River, crossing each bridge exactly once? Leonhard Euler never took a step outside. He stripped away the city map, collapsed each riverbank and island into a dot, turned each bridge into a line, and proved in a few lines of counting that no such walk exists. Network science was born in that act of abstraction.
-
-Nearly three centuries later, the puzzle has grown far beyond seven bridges. A city is not only buildings; it is roads. A brain is not only neurons; it is trillions of synapses. An epidemic is not only a virus; it is who meets whom. **Network science** studies the structure and dynamics of massive graphs across society, infrastructure, biology, and information. Its achievements are genuine—from PageRank organizing the web to epidemic thresholds on contact graphs—and its overclaims are just as real (“everything is scale-free,” “one centrality score identifies the most important person”).
-
-This lecture builds a clear ladder: graphs and matrices → random baselines → heavy tails and small worlds → dynamics on networks → inference from noisy data → limitations of the network lens.
-
----
-
-## Key ideas: What Is Network Science and What Does It Study?
-
-Classical graph theory often focuses on small or tightly structured graphs; **Network Science** sits at the crossroads of **graph theory, probability, linear algebra, and statistical physics** to study graphs with thousands to billions of nodes. It revolves around four central questions:
-
-1. **Static Structure (Topology & Matrices):** How do we describe a network we cannot draw on paper? We read it through its adjacency matrix $$A$$, degree distribution $$P(k)$$, path lengths, clustering, and centrality metrics.
-2. **Generative Random Models:** What mechanisms produce real-world network shapes? We compare data against baselines like Erdős–Rényi (independent random edges), Watts–Strogatz (small-world shortcuts), and Barabási–Albert (preferential attachment creating hubs).
-3. **Dynamics on Networks:** How does wiring alter processes running on top—epidemics (SIS/SIR), heat diffusion and consensus via the Laplacian spectrum $$L = D - A$$, and random walks powering PageRank?
-4. **Statistical Inference from Data:** Real-world network data are noisy, incomplete, and biased by sampling. How do we detect communities or reconstruct networks without mistaking sampling artifacts for law?
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Define a simple undirected graph $$G=(V,E)$$ and basic statistics (degree, path length, clustering).
-- Contrast **Erdős–Rényi**, **configuration-model / heavy-tailed**, and **small-world** generative models at the level of mechanisms.
-- Explain an epidemic or diffusion process on a network and why mean-field thresholds can depend on degree structure.
-- Interpret degree, betweenness, and eigenvector-style centralities as different mathematical questions—not interchangeable “importance.”
-- State what can and cannot be concluded from a single empirical degree distribution plot.
-- Critique scale-free and “six degrees” popularizations with precise language.
-
-**Prerequisites.** Basic probability and combinatorics; comfort with “average” and “distribution.” Linear algebra helps for spectral methods.
-
----
+In an Erdős–Rényi random graph $$G(n, p)$$ on $$n$$ vertices, crossing the threshold $$p = \frac{1}{n}$$ abruptly creates a giant connected component containing a positive fraction of all vertices—a combinatorial phase transition. Real networks (the web, citation graphs, social graphs), however, exhibit heavy-tailed degree distributions $$P(k) \sim k^{-\gamma}$$ rather than Poisson tails. Network science combines random-graph theory, branching processes, and graph Laplacians to analyze epidemics, robustness, and dynamics on large graphs.
 
 ## 1. The mathematical object: graphs and matrices
 
@@ -88,7 +56,6 @@ Once a graph is fixed, one studies processes *on* it.
 
 2 min 07 sec video: link-based ranking intuition, raw transition matrix P₀ and the dead-end trap at D, teleportation α = 0.85, hand-computed step k = 1, power iteration converging to π, and comparing α = 0.85 vs. α = 0.50.
 
-
 <div class="interactive-demo" markdown="1">
 <div data-demo="pagerank-explainer" data-preset="dangling" data-alpha="0.85" data-lang="en"></div>
 </div>
@@ -117,8 +84,8 @@ Multiply $$L$$ by the following four integer vectors to check the entire spectru
    Lv_2 = \begin{pmatrix}2(1)-1(1)-1(0)+0\\-1(1)+2(1)-1(0)+0\\-1(1)-1(1)+3(0)-1(-2)\\0+0-1(0)+1(-2)\end{pmatrix}
    = \begin{pmatrix}1\\1\\0\\-2\end{pmatrix} = 1 \cdot v_2.
    $$
-   **Look at the signs of $$v_2 = (+1, +1, 0, -2)^\top$$:** the triangle nodes $$\{1, 2\}$$ are **positive**, the tail node $$4$$ is **negative**, and the bridge node $$3$$ sits right at $$0$$! Spectral clustering slices cleanly across the bottleneck $$\{3,4\}$$ without ever “seeing” a drawing.
-3. **The remaining two eigenvalues:** You can check just as quickly that $$v_3 = (1, -1, 0, 0)^\top$$ satisfies $$Lv_3 = 3v_3$$ ($$\lambda_3 = 3$$), and $$v_4 = (1, 1, -3, 1)^\top$$ satisfies $$Lv_4 = 4v_4$$ ($$\lambda_4 = 4$$). Quick trace sanity check: $$\operatorname{tr}(L) = 2+2+3+1 = 8 = 0+1+3+4$$!
+   **Look at the signs of $$v_2 = (+1, +1, 0, -2)^\top$$:** the triangle nodes $$\{1, 2\}$$ are **positive**, the tail node $$4$$ is **negative**, and the bridge node $$3$$ sits right at $$0$$ Spectral clustering slices cleanly across the bottleneck $$\{3,4\}$$ without ever “seeing” a drawing.
+3. **The remaining two eigenvalues:** You can check just as quickly that $$v_3 = (1, -1, 0, 0)^\top$$ satisfies $$Lv_3 = 3v_3$$ ($$\lambda_3 = 3$$), and $$v_4 = (1, 1, -3, 1)^\top$$ satisfies $$Lv_4 = 4v_4$$ ($$\lambda_4 = 4$$). Quick trace sanity check: $$\operatorname{tr}(L) = 2+2+3+1 = 8 = 0+1+3+4$$
 
 In diffusion dynamics $$\dot x = -Lx$$, disagreement along $$v_2$$ decays as $$e^{-\lambda_2 t} = e^{-t}$$—so smaller $$\lambda_2$$ means a tighter bottleneck and slower mixing.
 
@@ -194,8 +161,6 @@ The Laplacian eigenvalues $$0=\lambda_1\le\lambda_2\le\cdots\le\lambda_n$$ encod
 
 ## Knowledge extracted from video research
 
-Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/network-science/analysis.md`.
-
 ### Status
 
 **Active interdisciplinary field.** Erdős–Rényi, small-world, scale-free models are classical baselines; inference and dynamics on networks remain research-active.
@@ -214,31 +179,7 @@ ER random graphs $$G(n,p)$$ have giant component threshold $$p\sim 1/n$$. Prefer
 - Assuming all real networks are scale-free without statistical tests.
 - Confusing correlation with causal influence on graphs.
 
-
 ---
-
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as substitutes for primary proofs or papers when a claim is load-bearing. Full ranking and Mode B notes: `research/video-research/network-science/`.
-
-**Recommended order**
-
-1. **Core** — Barabási — Network Science: From Abstract to Physical (UiO): [https://www.youtube.com/watch?v=oqOyTdLsq3o](https://www.youtube.com/watch?v=oqOyTdLsq3o).  
-2. **Core** — Barabási — DTU Ørsted Lecture: Architecture of Complexity: [https://www.youtube.com/watch?v=ZmJ9c-daNDY](https://www.youtube.com/watch?v=ZmJ9c-daNDY).  
-3. **Orientation** — Systems Innovation — Centralized & Scale Free Networks: [https://www.youtube.com/watch?v=qmCrtuS9vtU](https://www.youtube.com/watch?v=qmCrtuS9vtU).  
-
-**Status reminder:** **Active interdisciplinary field.** Erdős–Rényi, small-world, scale-free models are classical baselines; inference and dynamics on networks remain research-active.
-
----
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/network-science/transcripts/` · status: `research/video-research/network-science/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/network-science_oqOyTdLsq3o_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
 
 ## References and further reading
 
@@ -250,9 +191,6 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 6. Related lessons: [Mathematical biology]({{ site.baseurl }}/contents/en/chapter06/06_04_Mathematical_Biology/), [Complexity theory]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/), [High-dimensional geometry]({{ site.baseurl }}/contents/en/chapter06/06_08_High_Dimensional_Geometry/).
 
 ---
-
-
-Full URL bibliography from video research: `research/video-research/network-science/references.md`.
 
 ### Videos (recommended path)
 
@@ -271,17 +209,7 @@ Full URL bibliography from video research: `research/video-research/network-scie
 
 ### In this collection
 
-- Research pack: `research/video-research/network-science/` (especially `references.md`, `learning_path.md`).
-
-## Further directions
-
-- **Biological wiring:** [Mathematical biology]({{ site.baseurl }}/contents/en/chapter06/06_04_Mathematical_Biology/) for kinetics behind interaction edges.
-- **Hardness of graph problems:** [Complexity theory]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/).
-- **Practice:** download a small empirical network; compare degree distribution, clustering, and mean path length to an ER graph with the same $$n$$ and mean degree.
-- **Reading path:** Newman introductory chapters → one epidemic-on-networks review → one critical paper on scale-free statistics.
-- Always ask: *What does an edge mean, and who is missing from the vertex set?*
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Albert-László Barabási – Network Science: From Abstract to Physical Networks](https://www.youtube.com/watch?v=oqOyTdLsq3o) — UiO Realfagsbiblioteket, English. Watch first. “Albert-László Barabási – Network Science: From Abstract to Physical Networks” orients the lesson’s aim: Define a simple undirected graph G=(V,E) and basic statistics (degree, path length, clustering).
 - [DTU Ørsted Lecture, Albert-László Barabási, Network Science: Decoding the Architecture of Complexity](https://www.youtube.com/watch?v=ZmJ9c-daNDY) — DTUdk, English. A second pass once the main claim is in view: Define a simple undirected graph G=(V,E) and basic statistics (degree, path length, clustering).

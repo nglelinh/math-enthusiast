@@ -7,40 +7,9 @@ lang: vi
 categories:
 - chapter06
 ---
-
-Hãy thử một thí nghiệm tưởng tượng quen thuộc: đặt một cốc nước sôi và một thanh nam châm sắt cạnh nhau, rồi đun cả hai tới đúng điểm tới hạn chuyển pha của chúng (điểm tới hạn lỏng–khí của nước ở $$374^\circ\text{C}$$, và nhiệt độ Curie của sắt ở $$770^\circ\text{C}$$). Ở cấp độ vi mô, nước và sắt chẳng có gì giống nhau — một bên là các phân tử $$\text{H}_2\text{O}$$ va chạm hỗn loạn, bên kia là mạng tinh thể nguyên tử sắt với các spin lượng tử. Thế nhưng khi đo cách các đại lượng vật lý biến đổi gần điểm tới hạn, ta lại thu được **chính xác cùng những con số mũ tới hạn giống hệt nhau**! Tại sao tự nhiên lại "quên sạch" toàn bộ chi tiết vi mô để chỉ giữ lại vài con số phổ quát như vậy?
+Hãy thử một thí nghiệm tưởng tượng quen thuộc: đặt một cốc nước sôi và một thanh nam châm sắt cạnh nhau, rồi đun cả hai tới đúng điểm tới hạn chuyển pha của chúng (điểm tới hạn lỏng–khí của nước ở $$374^\circ\text{C}$$, và nhiệt độ Curie của sắt ở $$770^\circ\text{C}$$). Ở cấp độ vi mô, nước và sắt chẳng có gì giống nhau — một bên là các phân tử $$\text{H}_2\text{O}$$ va chạm hỗn loạn, bên kia là mạng tinh thể nguyên tử sắt với các spin lượng tử. Thế nhưng khi đo cách các đại lượng vật lý biến đổi gần điểm tới hạn, ta lại thu được **chính xác cùng những con số mũ tới hạn giống hệt nhau**. Tại sao tự nhiên lại "quên sạch" toàn bộ chi tiết vi mô để chỉ giữ lại vài con số phổ quát như vậy?
 
 Câu trả lời nằm ở một trong những ý tưởng sâu sắc nhất của vật lý toán thế kỷ XX: **nhóm tái chuẩn hóa (renormalization group — RG)**. Thay vì cố mô tả thế giới ở một độ phóng đại duy nhất, RG biến **tỷ lệ (scale)** thành một phép biến đổi động lực: khi ta lùi ra xa dần và "làm mờ" các chi tiết nhỏ, mô tả hiệu dụng của hệ chảy đi trong không gian các lý thuyết như thế nào? Ra đời từ cuộc vật lộn với các tích phân vô hạn trong lý thuyết trường lượng tử và trưởng thành qua lý thuyết hiện tượng tới hạn của Kenneth Wilson (giải Nobel 1982), RG ngày nay là ngôn ngữ chung của lý thuyết trường lượng tử, cơ học thống kê, xác suất và hình học. Bài liên quan: [tích phân đường]({{ site.baseurl }}/contents/vi/chapter06/06_20_Path_Integrals_Math_Status/), [bài toán khe khối lượng Yang–Mills]({{ site.baseurl }}/contents/vi/chapter01/01_10_Yang_Mills_Mass_Gap/), [vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).
-
----
-
-## Kiến thức cần nhớ: Lý thuyết Nhóm tái chuẩn hóa (RG) đứng trên ba phần chính nào?
-
-Nếu bạn đã học giải tích hệ động lực và xác suất ở đại học, bạn thực ra đã gặp tinh thần của RG từ trước:
-
-### 1. Xác suất và Định lý giới hạn trung tâm tổng quát
-Hãy nhớ lại **định lý giới hạn trung tâm (CLT)**: lấy hàng nghìn biến ngẫu nhiên độc lập $$X_1, X_2, \dots$$ có phân phối bất kỳ (miễn phương sai hữu hạn), gộp thành từng khối rồi chia cho $$\sqrt{N}$$ để giữ nguyên độ rộng. Lặp lại phép "gộp khối + co giãn" đó, mọi phân phối ban đầu đều chảy về **một điểm bất động duy nhất** là phân phối chuẩn Gauss — mọi chi tiết hình dạng ban đầu (mômen bậc 3, 4, 5...) đều tắt dần. **RG** là sự mở rộng vĩ đại của CLT sang các hệ có **tương tác mạnh**, nơi điểm bất động không còn là Gauss mà là các lý thuyết tới hạn phi tầm thường!
-
-### 2. Hệ động lực trên không gian các lý thuyết
-Trong RG, "không gian trạng thái" là **không gian các bộ tham số/hằng số tương tác** $$g = (g_1, g_2, \dots)$$. Phép biến đổi RG $$g \mapsto R(g)$$ gồm hai nhịp: *làm thô* (tích phân/gộp các bậc tự do ở khoảng cách nhỏ) rồi *co giãn lại thước đo*. (Gọi là "nhóm" vì lý do lịch sử, nhưng vì làm thô làm mất thông tin chi tiết nên thực chất là một *nửa nhóm*.) Quanh mỗi **điểm bất động** $$R(g_*) = g_*$$, ta tuyến tính hóa $$R$$ (như ma trận Jacobian trong phương trình vi phân) để phân loại hướng nào phình to (liên quan — quyết định pha) và hướng nào co tắt (không liên quan — sinh ra **tính phổ quát**).
-
-### 3. Lý thuyết trường hiệu dụng và Hàm beta
-Ở vật lý năng lượng cao, RG giải thích vì sao ta không cần biết vật lý ở thang Planck $$10^{-35}\text{ m}$$ mới tính được quỹ đạo electron hay phản ứng hóa học: các chi tiết siêu nhỏ tự gộp vào một vài hằng số hiệu dụng "chạy" theo thang năng lượng $$\mu$$ dưới sự điều khiển của **hàm beta** $$\beta(g) = \mu \frac{\partial g}{\partial \mu}$$.
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Giải thích khái niệm **lý thuyết hiệu dụng**: một mô hình đúng ở dưới một mức cắt (cutoff) $$\Lambda$$, chỉ với hữu hạn hằng số quan trọng.
-- Phát biểu ý chính của RG: lấy tích phân hết các bậc tự do ở khoảng cách ngắn → các hằng số $$g(\mu)$$ thay đổi ("chạy") theo thang đo $$\mu$$.
-- Định nghĩa ở mức ý tưởng các toán tử **liên quan / không liên quan / biên** (relevant / irrelevant / marginal) gần một điểm bất động.
-- Liên hệ hiện tượng tới hạn (độ dài tương quan $$\to\infty$$) với điểm bất động của RG và tính phổ quát.
-- Liên hệ tính tự do tiệm cận của lý thuyết gauge không giao hoán với dòng RG của hằng số tương tác (ở mức tổng quan).
-- Tránh các cách hiểu sai: "tái chuẩn hóa chỉ là giấu vô hạn xuống dưới thảm", "RG chứng minh được bài toán khe khối lượng của Clay".
-
-**Kiến thức nền.** Quen với việc mô hình có tham số; bài [phân bố]({{ site.baseurl }}/contents/vi/chapter03/03_12_Distributions_Dirac/) (không bắt buộc) giúp hiểu ngôn ngữ về mức cắt.
 
 ---
 
@@ -77,17 +46,17 @@ Thay vì chỉ nghe nói về "gộp khối spin", hãy tự tay tính **chính 
    $$
    \sum_{\sigma_2 = \pm 1} e^{K\sigma_2(\sigma_1 + \sigma_3)} = e^{K(\sigma_1 + \sigma_3)} + e^{-K(\sigma_1 + \sigma_3)} = 2\cosh\bigl(K(\sigma_1 + \sigma_3)\bigr).
    $$
-2. **Tìm hằng số tương tác hiệu dụng mới $$K'$$ giữa $$\sigma_1$$ và $$\sigma_3$$:** Ta muốn viết biểu thức trên thành $$C\,e^{K'\sigma_1\sigma_3}$$ (một mô hình Ising giống hệt ban đầu nhưng khoảng cách lưới đã gấp đôi!). Kiểm tra hai trường hợp:
+2. **Tìm hằng số tương tác hiệu dụng mới $$K'$$ giữa $$\sigma_1$$ và $$\sigma_3$$:** Ta muốn viết biểu thức trên thành $$C\,e^{K'\sigma_1\sigma_3}$$ (một mô hình Ising giống hệt ban đầu nhưng khoảng cách lưới đã gấp đôi.). Kiểm tra hai trường hợp:
    - Nếu $$\sigma_1 = \sigma_3$$ (cùng dấu): $$C\,e^{K'} = 2\cosh(2K)$$.
    - Nếu $$\sigma_1 = -\sigma_3$$ (ngược dấu): $$C\,e^{-K'} = 2\cosh(0) = 2$$.
    Chia hai phương trình cho nhau ta được $$e^{2K'} = \cosh(2K)$$, và dùng đồng nhất thức hyperbolic $$\tanh(K') = \frac{e^{2K'}-1}{e^{2K'}+1} = \frac{\cosh(2K)-1}{\cosh(2K)+1}$$, ta thu được **quy tắc RG tuyệt đẹp**:
    $$
    \tanh(K') = \tanh^2(K)!
    $$
-3. **Chạy dòng chảy bằng số cụ thể:** Đặt $$x = \tanh(K) \in [0, 1]$$. Khi đó ánh xạ RG chỉ là $$x \mapsto x^2$$!
+3. **Chạy dòng chảy bằng số cụ thể:** Đặt $$x = \tanh(K) \in [0, 1]$$. Khi đó ánh xạ RG chỉ là $$x \mapsto x^2$$
    - Hai điểm bất động giải từ $$x = x^2$$ là $$x_* = 0$$ (nhiệt độ $$T = \infty$$, hỗn loạn hoàn toàn) và $$x_* = 1$$ (nhiệt độ $$T = 0$$, trật tự tuyệt đối).
-   - Bắt đầu ở nhiệt độ rất lạnh với $$x_0 = 0.9$$: sau 1 bước $$x_1 = 0.81$$, bước 2 là $$x_2 = 0.6561$$, bước 3 là $$x_3 = 0.4305$$, bước 4 là $$x_4 = 0.1853$$, rồi nhanh chóng rơi tọt về $$x_* = 0$$!
-4. **Kết luận toán học rút ra ngay lập tức:** Mọi nhiệt độ dương ($$x_0 < 1$$) khi lùi ra xa đều chảy về pha hỗn loạn $$x_* = 0$$! Chỉ bằng 4 dòng đại số, RG vừa **chứng minh chặt chẽ** rằng mô hình Ising 1 chiều không có chuyển pha ở bất kỳ nhiệt độ dương nào — còn ở 2 chiều và 3 chiều, tồn tại thêm một điểm bất động *không tầm thường* $$0 < x_* < 1$$ nằm giữa $$0$$ và $$1$$, và đó chính là điểm tới hạn!
+   - Bắt đầu ở nhiệt độ rất lạnh với $$x_0 = 0.9$$: sau 1 bước $$x_1 = 0.81$$, bước 2 là $$x_2 = 0.6561$$, bước 3 là $$x_3 = 0.4305$$, bước 4 là $$x_4 = 0.1853$$, rồi nhanh chóng rơi tọt về $$x_* = 0$$
+4. **Kết luận toán học rút ra ngay lập tức:** Mọi nhiệt độ dương ($$x_0 < 1$$) khi lùi ra xa đều chảy về pha hỗn loạn $$x_* = 0$$ Chỉ bằng 4 dòng đại số, RG vừa **chứng minh chặt chẽ** rằng mô hình Ising 1 chiều không có chuyển pha ở bất kỳ nhiệt độ dương nào — còn ở 2 chiều và 3 chiều, tồn tại thêm một điểm bất động *không tầm thường* $$0 < x_* < 1$$ nằm giữa $$0$$ và $$1$$, và đó chính là điểm tới hạn.
 
 Gần một điểm bất động $$g_*$$ tổng quát, tuyến tính hóa ánh xạ $$R$$ cho ta các trị riêng phân loại mọi nhiễu loạn thành ba nhóm:
 
@@ -121,7 +90,7 @@ cho biết hằng số tương tác hiệu dụng $$g(\mu)$$ tăng hay giảm kh
 
 Hãy so sánh hai lực cơ bản nổi tiếng nhất để thấy sức mạnh của dấu hàm beta:
 - Trong **QED (điện từ học)**, $$\beta(e) > 0$$: các cặp electron–positron ảo trong chân không che chắn điện tích gốc, nên nhìn càng xa thì điện tích hiệu dụng càng nhỏ, còn càng lại gần ($$\mu$$ lớn) thì lực điện càng mạnh.
-- Trong **QCD (lý thuyết gauge không giao hoán $$SU(3)$$)**, David Gross, Frank Wilczek và David Politzer (giải Nobel 2004) phát hiện $$\beta(g) < 0$$ khi $$g$$ nhỏ: gluon tự tương tác gây hiệu ứng *phản che chắn*, khiến tương tác mạnh lại **càng yếu đi ở khoảng cách cực ngắn**! Hiện tượng **tính tự do tiệm cận (asymptotic freedom)** này giải thích vì sao các thí nghiệm bắn phá proton ở năng lượng cao lại thấy các quark bên trong gần như bay tự do. Cùng ý tưởng đó giải thích vì sao ta có cơ sở hy vọng xây dựng giới hạn liên tục từ mạng lưới cho Yang–Mills, nhưng nó không tự chứng minh được định lý khe khối lượng của Clay.
+- Trong **QCD (lý thuyết gauge không giao hoán $$SU(3)$$)**, David Gross, Frank Wilczek và David Politzer (giải Nobel 2004) phát hiện $$\beta(g) < 0$$ khi $$g$$ nhỏ: gluon tự tương tác gây hiệu ứng *phản che chắn*, khiến tương tác mạnh lại **càng yếu đi ở khoảng cách cực ngắn**. Hiện tượng **tính tự do tiệm cận (asymptotic freedom)** này giải thích vì sao các thí nghiệm bắn phá proton ở năng lượng cao lại thấy các quark bên trong gần như bay tự do. Cùng ý tưởng đó giải thích vì sao ta có cơ sở hy vọng xây dựng giới hạn liên tục từ mạng lưới cho Yang–Mills, nhưng nó không tự chứng minh được định lý khe khối lượng của Clay.
 
 ---
 
@@ -155,4 +124,4 @@ RG là **một nguyên lý tổ chức và một khung tính toán**. Đôi khi 
 
 1. Wilson & Kogut, về RG và khai triển $$\epsilon$$.  
 2. Cardy, *Scaling and Renormalization in Statistical Physics* (Tỷ lệ và tái chuẩn hóa trong vật lý thống kê).  
-3. Trong tuyển tập: [Tích phân đường]({{ site.baseurl }}/contents/vi/chapter06/06_20_Path_Integrals_Math_Status/), [Bài toán khe khối lượng Yang–Mills]({{ site.baseurl }}/contents/vi/chapter01/01_10_Yang_Mills_Mass_Gap/), [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).  
+3. Trong tuyển tập: [Tích phân đường]({{ site.baseurl }}/contents/vi/chapter06/06_20_Path_Integrals_Math_Status/), [Bài toán khe khối lượng Yang–Mills]({{ site.baseurl }}/contents/vi/chapter01/01_10_Yang_Mills_Mass_Gap/), [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).

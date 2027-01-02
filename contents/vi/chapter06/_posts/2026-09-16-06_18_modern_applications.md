@@ -8,34 +8,9 @@ categories:
 - chapter06
 lesson_type: optional
 ---
-
 Nếu bước vào một phòng thí nghiệm AI, một viện sinh học cấu trúc hay một cuộc họp hạ tầng an ninh mạng vào giữa thập niên 2020, bạn sẽ thấy những ý tưởng tưởng chừng rất trừu tượng của toán học hiện đại đang chạy ầm ầm trên các cụm máy chủ thật. Chỉ trong bốn năm 2022–2026, bốn cột mốc nối tiếp nhau đã làm đổi hẳn thói quen làm việc của giới kỹ sư và nhà khoa học: một đường cong thực nghiệm buộc các phòng thí nghiệm AI phải phân bổ lại hàng triệu đô la ngân sách tính toán; một mô hình khuếch tán dựng được hình khối nguyên tử của cả phức hợp protein–DNA–thuốc; một thế hệ mạng nơ-ron học trực tiếp ánh xạ giữa các không gian hàm để mô phỏng dòng chảy chất lỏng; và Viện Tiêu chuẩn Quốc gia Hoa Kỳ (NIST) chính thức khóa chuẩn ba thuật toán mật mã hậu lượng tử dựa trên lưới và hàm băm.
 
 Nhưng càng đứng gần vùng biên giới, ranh giới giữa **định lý đã chứng minh**, **quy luật thực nghiệm đo được**, và **tiêu chuẩn kỹ thuật dựa trên giả thiết độ khó** càng dễ bị truyền thông trộn lẫn. Bài đọc cập nhật không bắt buộc này giúp bạn đặt bốn cột mốc ấy đúng chỗ trên bản đồ của Chương 6 — không viết lại nội dung của các bài [Toán học của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/) hay [lý thuyết học máy]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/), mà rèn thói quen đọc tin khoa học với nhãn nhận thức rõ ràng.
-
----
-
-## Kiến thức cần nhớ: Toán ứng dụng biên giới 2022–2026 nằm ở đâu?
-
-Với một người tốt nghiệp đại học quen với tối ưu hóa cổ điển, xác suất thống kê và phương trình vi phân, câu hỏi tự nhiên nhất là: *điều gì nối bốn mảng tưởng chừng rời rạc này — mô hình ngôn ngữ, gấp cuộn protein, mô phỏng chất lỏng, và mật mã học — lại với nhau trong cùng một bài học?*
-
-Điểm chung nằm ở **cách toán học hiện đại làm việc với đối tượng nhiều chiều và bất định**, nhưng theo ba kiểu cam kết hoàn toàn khác nhau:
-
-- **Tối ưu hóa thực nghiệm và định luật tỷ lệ (scaling laws):** Thay vì chứng minh bề mặt hàm mất mát lồi (điều không đúng với mạng sâu), người ta đo thực nghiệm cách sai số suy giảm theo hàm lũy thừa của số tham số $$N$$ và lượng dữ liệu $$D$$, rồi giải một bài toán tối ưu có ràng buộc ngân sách tính toán $$C$$.
-- **Mô hình sinh trên không gian hình học và không gian hàm:** Ở sinh học cấu trúc, mô hình khuếch tán (diffusion) học cách khử nhiễu ngược dần từ đám mây ngẫu nhiên về tọa độ 3D của hàng nghìn nguyên tử — bản chất là một phương trình vi phân ngẫu nhiên đảo ngược thời gian. Ở mô phỏng vật lý, **toán tử nơ-ron** nâng cấp mạng nơ-ron từ hàm $$\mathbb{R}^d \to \mathbb{R}^k$$ lên ánh xạ giữa hai không gian hàm (ví dụ từ trường điều kiện ban đầu sang trường vận tốc ở thời điểm $$t$$), biến bài toán giải phương trình đạo hàm riêng thành bài toán học toán tử.
-- **Độ phức tạp tính toán trong mật mã hậu lượng tử:** Khi máy tính lượng tử tiềm năng đe dọa phá vỡ bài toán phân tích thừa số nguyên tố (RSA) nhờ thuật toán Shor, cộng đồng mật mã chuyển sang những bài toán hình học rời rạc trên **mạng lưới nhiều chiều** (lattice) — chẳng hạn tìm vector ngắn nhất hoặc giải hệ tuyến tính có nhiễu (Learning With Errors) — vốn hiện chưa có thuật toán lượng tử nào giải nhanh.
-
-Hiểu ba phần chính này, bạn sẽ lập tức phân biệt được: đâu là công cụ kỹ thuật cực mạnh có thể hỏng ngoài miền huấn luyện, và đâu là phát biểu toán học mang tính bảo chứng.
-
----
-
-## Mục tiêu học tập
-
-Sau bài cập nhật không bắt buộc này, bạn có thể đặt bốn kết quả của giai đoạn 2022–2026 vào bức tranh chung của chương: cách huấn luyện mô hình ngôn ngữ lớn tối ưu theo chi phí tính toán, AlphaFold 3, toán tử nơ-ron để giải phương trình đạo hàm riêng, và cơ chế trao đổi khóa (KEM) dựa trên lưới đã được chuẩn hóa. Với mỗi khẳng định, bạn ghi rõ nó là định lý, quy luật thực nghiệm, hay tiêu chuẩn kỹ thuật.
-
-## Kiến thức cần có
-
-Bài chính về AI và các bài về [thông tin lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_03_Quantum_Information/), [mật mã tương lai]({{ site.baseurl }}/contents/vi/chapter06/06_06_Future_Cryptography/), [khoa học mạng]({{ site.baseurl }}/contents/vi/chapter06/06_05_Network_Science/), và [sinh học toán]({{ site.baseurl }}/contents/vi/chapter06/06_04_Mathematical_Biology/).
 
 ---
 
@@ -92,7 +67,7 @@ với ngân sách tính toán cố định $$C = 6ND$$ (mỗi token đi qua $$N$
 
 Trước năm 2022, nhiều nhóm nghiên cứu chạy đua tăng kích thước mô hình lên hàng trăm tỉ tham số trong khi giữ lượng dữ liệu huấn luyện tương đối cố định. Hoffmann, Borgeaud, Mensch và cộng sự (2022) huấn luyện hơn 400 mô hình ngôn ngữ và phát hiện các mô hình khổng lồ trước đó bị "đói dữ liệu". Khi giữ nguyên ngân sách tính toán của Gopher (280 tỉ tham số, 300 tỉ token) nhưng chia lại ngân sách để tạo ra **Chinchilla** (70 tỉ tham số, 1,4 nghìn tỉ token — nhỏ hơn 4 lần nhưng học trên lượng văn bản gấp gần 5 lần), Chinchilla vượt trội hơn hẳn trên MMLU và nhiều bộ kiểm tra chuẩn khác.
 
-Hãy hiểu điều này đúng tinh thần của bài AI: đây là một *quy luật thực nghiệm* về chi phí tính toán — một kim chỉ nam cực kỳ giá trị cho kỹ sư huấn luyện — chứ không phải chứng minh rằng mặt mất mát là lồi, hay rằng mất mát trên tập kiểm tra trùng khớp với rủi ro thật ngoài đời. (Hơn nữa, nếu xét cả chi phí *suy luận* lâu dài sau khi triển khai, nhiều nhóm sau này còn cố tình huấn luyện mô hình nhỏ hơn nữa trên nhiều token hơn hẳn tỷ lệ Chinchilla!)
+Hãy hiểu điều này đúng tinh thần của bài AI: đây là một *quy luật thực nghiệm* về chi phí tính toán — một kim chỉ nam cực kỳ giá trị cho kỹ sư huấn luyện — chứ không phải chứng minh rằng mặt mất mát là lồi, hay rằng mất mát trên tập kiểm tra trùng khớp với rủi ro thật ngoài đời. (Hơn nữa, nếu xét cả chi phí *suy luận* lâu dài sau khi triển khai, nhiều nhóm sau này còn cố tình huấn luyện mô hình nhỏ hơn nữa trên nhiều token hơn hẳn tỷ lệ Chinchilla.)
 
 ### 2. AlphaFold 3 và sinh học toán
 

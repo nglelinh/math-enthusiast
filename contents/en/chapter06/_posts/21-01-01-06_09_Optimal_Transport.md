@@ -8,55 +8,7 @@ categories:
 - chapter06
 ---
 
-In 1781, the French military engineer and mathematician Gaspard Monge faced a down-to-earth problem: how to shovel a mound of soil into a set of fortification trenches using the least total hauling work. More than a century and a half later, Soviet mathematician Leonid Kantorovich met the same problem while optimizing freight logistics across factories—and his linear-programming solution eventually won the 1975 Nobel Prize in Economics.
-
-Few would have guessed that “moving dirt cheaply” would become one of the central languages of modern mathematics and AI. Replace mounds of soil with **probability distributions**, and Monge–Kantorovich transport becomes a geometrically faithful way to compare datasets, morph shapes smoothly, interpret the heat equation as a gradient flow, and train generative models. **Optimal transport (OT)** sits squarely at the crossroads of analysis, probability, convex optimization, and data science.
-
-This lecture traces the arc from Monge’s maps to Kantorovich’s couplings, Wasserstein distances, Kantorovich–Rubinstein duality, and entropic Sinkhorn solvers—while marking theorems, numerical approximations, and hype about “Wasserstein GANs solving generative modeling.”
-
----
-
-## Key ideas: What Is Optimal Transport and What Does It Study?
-
-If you learned statistics or information theory at university, you probably compared probability distributions using KL divergence or total variation. Yet those classical divergences compare densities only *point-by-point at the same coordinate*—making them blind to geometry: two identical hills sitting 1 cm apart or 100 km apart both yield KL $$= +\infty$$ as soon as their supports stop overlapping!
-
-**Optimal Transport Theory** fixes this blind spot by asking: *what is the minimum physical work needed to reshape distribution $$\mu$$ into distribution $$\nu$$?* It stands on **four main parts**:
-
-1. **Monge Maps vs. Kantorovich Couplings:** Relaxing deterministic transport maps $$T(x)$$ (which fail whenever mass must split) to joint plans $$\pi(x,y)$$ converts a hard nonlinear problem into a convex linear program.
-2. **Wasserstein Geometry ($$W_p$$):** Endowing the space of probability measures with a true geometric metric—enabling smooth geodesics and Wasserstein barycenters between shapes or datasets.
-3. **Kantorovich–Rubinstein Duality:** Flipping from the shipper’s view (minimizing hauling cost) to the economist’s view (maximizing profit over 1-Lipschitz price tables).
-4. **Computational OT (Sinkhorn Regularization):** Adding an entropy penalty turns an expensive linear program into fast GPU-friendly matrix scaling iterations.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- State Monge’s problem of transporting mass via a map $$T$$ minimizing cost, and explain why maps may fail to exist.
-- Write the **Kantorovich** formulation as optimization over couplings $$\pi$$ with fixed marginals.
-- Define the **$$p$$-Wasserstein distance** $$W_p$$ between probability measures with finite $$p$$-moments and interpret $$W_1$$ as a notion of distance sensitive to geometry.
-- Explain, at slogan level, Kantorovich–Rubinstein duality for $$W_1$$ (Lipschitz dual).
-- Describe why entropic regularization yields Sinkhorn iterations and what is gained/lost versus exact OT.
-- Critique one popular ML claim that uses “Wasserstein” as a buzzword without specifying ground cost or estimator.
-
-**Prerequisites.** Probability distributions as measures (integrals of test functions); basic optimization; Euclidean distance. Convex analysis helps but is not assumed in full.
-
----
-
-### Short video: Sorting is optimal on a line
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/optimal-transport-1d_en.mp4"></video>
-</div>
-
-Six sand piles must fill six holes with cost = $$(\text{distance})^2$$. Each time two paths cross, swapping their holes lowers the total cost; when no paths cross, the matching is in sorted order and is the cheapest of all 720 matchings.
-
-
-### Try it yourself: Match piles to holes
-
-<div class="mex-explainer" data-mex="ot" data-lang="en"></div>
-
+Given two discrete probability distributions $$p = (p_1,\dots,p_m)$$ and $$q = (q_1,\dots,q_n)$$ with transport cost matrix $$C_{ij}$$, Kantorovich's formulation minimizes $$\sum_{i,j} C_{ij}\pi_{ij}$$ over coupling matrices $$\pi_{ij} \ge 0$$ with row sums $$p_i$$ and column sums $$q_j$$. This linear program defines the **Wasserstein distance** $$W_p(\mu, \nu)$$ between probability measures, now central to analysis, geometry, and generative modeling.
 
 ## 1. Monge’s problem
 
@@ -69,6 +21,18 @@ $$
 Intuition: every grain at $$x$$ moves to a single location $$T(x)$$. Maps need not exist (e.g., splitting mass from one atom to two). Even when they exist, characterizing them is nontrivial. For cost $$c(x,y)=\|x-y\|^2$$ on $$\mathbb{R}^d$$, under regularity assumptions, Brenier’s theorem relates optimal maps to gradients of convex potentials: $$T=\nabla\phi$$.
 
 ---
+
+### Short video: Sorting is optimal on a line
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/optimal-transport-1d_en.mp4"></video>
+</div>
+
+Six sand piles must fill six holes with cost = $$(\text{distance})^2$$. Each time two paths cross, swapping their holes lowers the total cost; when no paths cross, the matching is in sorted order and is the cheapest of all 720 matchings.
+
+### Try it yourself: Match piles to holes
+
+<div class="mex-explainer" data-mex="ot" data-lang="en"></div>
 
 ## 2. Kantorovich’s relaxation: couplings
 
@@ -83,7 +47,6 @@ where $$\Pi(\mu,\nu)$$ is the set of couplings. This is an infinite-dimensional 
 This formulation unlocked convex duality and a mature existence theory. It is the default mathematical starting point in modern OT.
 
 ---
-
 
 <div class="interactive-demo" markdown="1">
 <div data-demo="ot-explainer" data-preset="threeBars" data-lang="en"></div>
@@ -155,7 +118,7 @@ $$
    = (-1) - (-2.5) = 1.5.
    $$
 
-**Exact match:** Primal minimum hauling cost ($$1.5$$) equals dual maximum 1-Lipschitz price profit ($$1.5$$)! Every symbol in the Kantorovich–Rubinstein theorem is now concrete and verifiable.
+**Exact match:** Primal minimum hauling cost ($$1.5$$) equals dual maximum 1-Lipschitz price profit ($$1.5$$). Every symbol in the Kantorovich–Rubinstein theorem is now concrete and verifiable.
 
 ## 5. Computation: from LP to Sinkhorn
 
@@ -224,8 +187,6 @@ Training a generative model is, abstractly, making a pushforward measure $$G_\#\
 
 ## Knowledge extracted from video research
 
-Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/optimal-transport/analysis.md`.
-
 ### Status
 
 **Mature theory, booming applications.** Monge–Kantorovich theory classical; Sinkhorn/entropic OT and gradient flows are modern computational engines.
@@ -244,32 +205,7 @@ Kantorovich problem: $$\inf_{\pi\in\Pi(\mu,\nu)}\int c\\,d\pi$$. Wasserstein-$$p
 - Thinking OT always yields a deterministic Monge map in discrete equal-mass unbalanced settings without hypotheses.
 - Ignoring sample complexity blow-up of empirical W_p in high dimension.
 
-
 ---
-
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as substitutes for primary proofs or papers when a claim is load-bearing. Full ranking and Mode B notes: `research/video-research/optimal-transport/`.
-
-**Recommended order**
-
-1. **Core** — Villani — Optimal Transport Theory (Imperial College): [https://www.youtube.com/watch?v=6DZjBcDfPHs](https://www.youtube.com/watch?v=6DZjBcDfPHs).  
-2. **Foundation** — Fields Institute — Optimal Transportation Lecture 01: [https://www.youtube.com/watch?v=TAnoqeYfO1Y](https://www.youtube.com/watch?v=TAnoqeYfO1Y).  
-3. **Orientation** — Simons — Crash Course on Optimal Transport: [https://www.youtube.com/watch?v=GMC7uOPAa_Y](https://www.youtube.com/watch?v=GMC7uOPAa_Y).  
-4. **Computation** — UniHeidelberg — Sinkhorn iterations (discrete OT): [https://www.youtube.com/watch?v=BfOjrQAhG4M](https://www.youtube.com/watch?v=BfOjrQAhG4M).  
-
-**Status reminder:** **Mature theory, booming applications.** Monge–Kantorovich theory classical; Sinkhorn/entropic OT and gradient flows are modern computational engines.
-
----
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/optimal-transport/transcripts/` · status: `research/video-research/optimal-transport/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/optimal-transport_6DZjBcDfPHs_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
 
 ## References and further reading
 
@@ -280,9 +216,6 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 5. Related lessons: [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/), [High-dimensional geometry]({{ site.baseurl }}/contents/en/chapter06/06_08_High_Dimensional_Geometry/), [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/).
 
 ---
-
-
-Full URL bibliography from video research: `research/video-research/optimal-transport/references.md`.
 
 ### Videos (recommended path)
 
@@ -301,17 +234,7 @@ Full URL bibliography from video research: `research/video-research/optimal-tran
 
 ### In this collection
 
-- Research pack: `research/video-research/optimal-transport/` (especially `references.md`, `learning_path.md`).
-
-## Further directions
-
-- **Geometry of high-d samples:** [High-dimensional geometry]({{ site.baseurl }}/contents/en/chapter06/06_08_High_Dimensional_Geometry/).
-- **Learning distributions:** [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/) and [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/).
-- **Practice:** solve a tiny discrete OT LP by hand ($$2\times 2$$ or $$3\times 3$$ supplies/demands); then try Sinkhorn on the same costs.
-- **Reading path:** Peyré–Cuturi computational chapters → Villani intuition sections → one statistical rates paper abstract.
-- Always specify: *ground cost, marginals, exact vs regularized, estimator*.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [New Frontiers in Mathematics: Professor Cédric Villani, “Optimal Transport Theory”](https://www.youtube.com/watch?v=6DZjBcDfPHs) — Imperial College London, English. Watch first. “New Frontiers in Mathematics: Professor Cédric Villani, “Optimal Transport Theory”” orients the lesson’s aim: State Monge’s problem of transporting mass via a map T minimizing cost, and explain why maps may fail to exist.
 - [Lecture 01 &#124; Optimal Transportation, Geometry and Dynamics](https://www.youtube.com/watch?v=TAnoqeYfO1Y) — Fields Institute, English. A second pass once the main claim is in view: State Monge’s problem of transporting mass via a map T minimizing cost, and explain why maps may fail to exist.

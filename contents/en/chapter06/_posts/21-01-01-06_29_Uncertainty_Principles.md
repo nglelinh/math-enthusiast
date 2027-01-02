@@ -7,42 +7,11 @@ lang: en
 categories:
 - chapter06
 ---
-
-Listen to two everyday sounds: a crisp handclap lasting a few milliseconds, and a long, steady flute note. With the handclap, you know *precisely* when it happened, yet nobody can sing its musical pitch—it has no definite frequency! With the sustained flute note, you immediately hear its pitch ($$440\text{ Hz}$$, concert A), yet asking "at which exact millisecond did that note occur?" makes no sense. Those two musical facts **are already an uncertainty principle**, and not a single atom has entered the room.
+Listen to two everyday sounds: a crisp handclap lasting a few milliseconds, and a long, steady flute note. With the handclap, you know *precisely* when it happened, yet nobody can sing its musical pitch—it has no definite frequency. With the sustained flute note, you immediately hear its pitch ($$440\text{ Hz}$$, concert A), yet asking "at which exact millisecond did that note occur?" makes no sense. Those two musical facts **are already an uncertainty principle**, and not a single atom has entered the room.
 
 When Werner Heisenberg introduced his famous principle in 1927, popular accounts blamed a clumsy microscope kicking an electron during measurement. The mathematical truth runs deeper: quantum mechanics inherits this exact wave limit directly from **Fourier analysis**, because a particle's position wavefunction and momentum wavefunction are a **Fourier pair**. Planck's constant $$\hbar$$ merely converts units; the inequality itself is pure analysis.
 
 This lecture maps four faces of the same law—the **Fourier form**, the **Heisenberg–Kennard form**, the general **Robertson commutator bound**, and the **entropic information-theoretic upgrade**—sitting after [Hilbert space QM]({{ site.baseurl }}/contents/en/chapter06/06_18_Hilbert_Spectral_QM/) and alongside [Fourier in the world]({{ site.baseurl }}/contents/en/chapter03/03_08_Fourier_Signal_Processing/). The 2025 fractal upgrade lives in the companion essay.
-
----
-
-## Key ideas: What Three Main parts Unify Uncertainty Principles?
-
-With undergraduate Fourier transforms and the Cauchy–Schwarz inequality, three main parts reveal the entire landscape of uncertainty theorems:
-
-### 1. Harmonic Analysis: Time–Frequency Trade-Offs
-Every signal $$f(x)$$ wears two dual faces: its spatial/time profile ($$|f(x)|^2$$) and its frequency/momentum spectrum ($$|\hat f(\xi)|^2$$). Measuring spread by variance yields the **Heisenberg–Pauli–Weyl** (and **Kennard** $$\sigma_x\sigma_p \ge \hbar/2$$) bound, saturated uniquely by **Gaussian** bell curves—governing radar resolution, audio spectrograms, and sparse signal recovery (Donoho–Stark / compressed sensing).
-
-### 2. Noncommutative Algebra: Commutators and the Robertson Bound
-In Hilbert space, *any* pair of noncommuting self-adjoint observables ($$[A, B] \neq 0$$, such as Pauli spin operators $$X, Z$$ or $$[X,P] = i\hbar$$) obeys a universal lower bound from Cauchy–Schwarz: **Robertson's inequality**. Handling the domains of unbounded operators leads to the **Weyl relations** and the **Stone–von Neumann uniqueness theorem**.
-
-### 3. Information Theory: Entropic Uncertainty
-Variance has a blind spot: two razor-thin spikes placed far apart have huge variance despite being tightly localized! **Entropic uncertainty** (Hirschman, Beckner, Maassen–Uffink) fixes that blind spot and underwrites security proofs in **quantum cryptography** (such as BB84).
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- State a **Fourier uncertainty inequality** (Pauli–Weyl) and name Gaussians as minimizers.
-- Write the **Kennard** bound $$\sigma_x\sigma_p\ge\hbar/2$$ and say which convention on $$\hbar$$ you are using.
-- Derive the **Robertson** slogan $$\sigma_A\sigma_B\ge\tfrac12\bigl\vert \langle[A,B]\rangle\bigr\vert $$ from Cauchy–Schwarz (centered observables).
-- Distinguish **canonical commutation relations** from the **Weyl** form and quote **Stone–von Neumann** as a uniqueness slogan, not a calculation you must finish.
-- Refuse three mixups: observer-effect microscope as the theorem; energy–time as the same CCR; uncertainty as chaos or as thermodynamic entropy.
-- State one **entropic** complementarity slogan that links to [quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/).
-
-**Prerequisites.** Inner products; the idea of a Fourier transform ([Ch.3]({{ site.baseurl }}/contents/en/chapter03/03_08_Fourier_Signal_Processing/)); self-adjoint operators as observables ([Hilbert / QM]({{ site.baseurl }}/contents/en/chapter06/06_18_Hilbert_Spectral_QM/)). No distribution theory required.
 
 ---
 
@@ -148,7 +117,7 @@ $$
 [X,P]=i\hbar I
 $$
 
-cannot hold for bounded operators on a Hilbert space (in finite dimensions, taking traces immediately gives $$0 = i\hbar n$$, a contradiction!). So $$X$$ and $$P$$ are **unbounded**, and the identity is an equality of operators on a specified domain. The safer package is the **Weyl form**: the one-parameter unitary groups $$U(a)=e^{-iaP/\hbar}$$ (translations) and $$V(b)=e^{-ibX/\hbar}$$ (modulations) satisfy
+cannot hold for bounded operators on a Hilbert space (in finite dimensions, taking traces immediately gives $$0 = i\hbar n$$, a contradiction.). So $$X$$ and $$P$$ are **unbounded**, and the identity is an equality of operators on a specified domain. The safer package is the **Weyl form**: the one-parameter unitary groups $$U(a)=e^{-iaP/\hbar}$$ (translations) and $$V(b)=e^{-ibX/\hbar}$$ (modulations) satisfy
 
 $$
 U(a)V(b)=e^{-iab/\hbar}\,V(b)U(a).
@@ -190,7 +159,7 @@ Pick a concrete qubit state $$\psi = \begin{pmatrix} \sqrt{3}/2 \\ 1/2 \end{pmat
    - For $$Z$$: $$\langle Z \rangle = \frac{3}{4} - \frac{1}{4} = \frac{1}{2}$$; since $$Z^2 = I$$, $$\sigma_Z = \sqrt{1 - (1/2)^2} = \frac{\sqrt{3}}{2} \approx 0.866$$.
    - For $$X$$: $$\langle X \rangle = 2\cdot\frac{\sqrt{3}}{2}\cdot\frac{1}{2} = \frac{\sqrt{3}}{2}$$; since $$X^2 = I$$, $$\sigma_X = \sqrt{1 - 3/4} = \frac{1}{2} = 0.5$$.
    - Product: $$\sigma_X\sigma_Z = \frac{\sqrt{3}}{4} \approx 0.433$$.
-2. **Check Robertson's right-hand side $$\frac{1}{2}\vert \langle[X,Z]\rangle\vert  = \vert \langle Y\rangle\vert $$:** Because $$\psi$$ is purely real while $$Y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}$$ is purely imaginary and skew-symmetric, $$\langle \psi\vert Y\psi\rangle = 0$$! So at this state, Robertson collapses to the trivial statement $$0.433 \ge 0$$!
+2. **Check Robertson's right-hand side $$\frac{1}{2}\vert \langle[X,Z]\rangle\vert  = \vert \langle Y\rangle\vert $$:** Because $$\psi$$ is purely real while $$Y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}$$ is purely imaginary and skew-symmetric, $$\langle \psi\vert Y\psi\rangle = 0$$ So at this state, Robertson collapses to the trivial statement $$0.433 \ge 0$$
 3. **Now compute base-2 Shannon entropies for the exact same state:**
    - Measuring $$Z$$ gives outcome probabilities $$(3/4,\ 1/4)$$:
      $$
@@ -200,7 +169,7 @@ Pick a concrete qubit state $$\psi = \begin{pmatrix} \sqrt{3}/2 \\ 1/2 \end{pmat
      $$
      H(X) \approx -0.933\log_2(0.933) - 0.067\log_2(0.067) \approx 0.355\text{ bit}.
      $$
-   - Total: $$H(Z) + H(X) \approx 1.166\text{ bit} \ge 1\text{ bit}$$!
+   - Total: $$H(Z) + H(X) \approx 1.166\text{ bit} \ge 1\text{ bit}$$
 4. **The takeaway:** Right where Robertson's lower bound drops to zero, **Maassen–Uffink** still enforces a rock-solid, state-independent $$1\text{ bit}$$ floor—which is why [quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/) and quantum cryptography build their security proofs on entropic uncertainty.
 
 ---
@@ -239,4 +208,3 @@ Pontryagin duality’s smoothness-versus-decay row in the [Fourier/Pontryagin br
 - Donoho–Stark — [Uncertainty principles and signal recovery](https://epubs.siam.org/doi/10.1137/0149053), *SIAM J. Appl. Math.* 1989.
 - Maassen–Uffink, *Phys. Rev. Lett.* **60** (1988).
 - Related: [Fourier]({{ site.baseurl }}/contents/en/chapter03/03_08_Fourier_Signal_Processing/), [Hilbert / QM]({{ site.baseurl }}/contents/en/chapter06/06_18_Hilbert_Spectral_QM/), [QI]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/), [Fractal UP]({{ site.baseurl }}/contents/en/chapter06/06_30_Fractal_Uncertainty/), [studio]({{ site.baseurl }}/contents/en/chapter07/07_13_Explore_Uncertainty_Spectrogram/).
-- Pack: `research/video-research/uncertainty-principles/`.

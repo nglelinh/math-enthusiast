@@ -7,7 +7,6 @@ lang: en
 categories:
 - chapter06
 ---
-
 Picture two explorers stepping into the same darkened room through different doors and writing field notes in completely unrelated languages. One draws curves and measures angles; the other writes only algebraic equations. Yet once someone hands them a translation dictionary, every hopelessly tangled puzzle in the first notebook becomes a two-line calculation in the second.
 
 In modern mathematics and theoretical physics, this “two-world dictionary” is not a rare coincidence—it recurs so relentlessly that Michael Atiyah famously observed:
@@ -17,31 +16,6 @@ In modern mathematics and theoretical physics, this “two-world dictionary” i
 In physics the word carries equal weight: two theories with different fields, coupling constants, or even different spacetime dimensions can describe the exact same physical reality, turning a brutally strong-coupling regime on one side into an effortless weak-coupling calculation on the other. This lecture puts the whole **principle of duality** under one roof—from dual vector spaces and Fourier analysis to Poincaré duality, Gelfand/Spec, Langlands dual groups, mirror symmetry, S/T-duality, and AdS/CFT—always marking what is proved theorem, what is deep conjecture, and what is a slogan.
 
 Read it after [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/). Cross-links run to the [Langlands program]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/), [Atiyah–Singer]({{ site.baseurl }}/contents/en/chapter08/08_11_Atiyah_Singer_Index/), and gauge analysis ([Uhlenbeck]({{ site.baseurl }}/contents/en/chapter08/08_04_Uhlenbeck_Gauge/)).
-
----
-
-## Key ideas: What Is the Principle of Duality and What Does It Study?
-
-Unlike analysis or linear algebra, the **Principle of Duality** is not a single subfield—it is a **cross-disciplinary architecture of thought** spanning mathematics and physics. To keep dozens of famous names organized, group them into **three ascending layers**:
-
-1. **Linear & Analytic Dualities (Everyday Tools):** Dual vector spaces $$V^*$$ (vectors ↔ linear measurements), primal–dual linear programming (allocations ↔ shadow prices), and Fourier / Pontryagin duality (position/time ↔ frequency).
-2. **Structural Pure-Math Dualities (Geometry ↔ Algebra):** Poincaré duality pairing complementary degrees on manifolds; Gelfand duality and $$\mathrm{Spec}$$ translating *geometric spaces* into *algebras of functions*; Galois theory reversing the lattice of fields and symmetry subgroups.
-3. **Theory-Level Dualities (Math–Physics Frontiers):** Mirror symmetry (symplectic ↔ complex geometry), the Langlands program (automorphic ↔ Galois), S- and T-duality (strong ↔ weak, large ↔ small), and AdS/CFT (bulk gravity ↔ boundary QFT).
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- State, in one careful sentence, what mathematicians usually mean by a **duality** (pairing, involution, or equivalence that reverses arrows / complements dimensions).
-- Give three mathematical examples from different layers (e.g. dual space, Poincaré duality, Gelfand / Spec-type space–algebra duality).
-- Give three physics examples (e.g. electric–magnetic duality, T-duality or S-duality at slogan level, AdS/CFT as holography).
-- Explain why dualities are **useful**: computational leverage, classification, and conceptual identification of “two theories.”
-- Avoid treating every duality as a proved theorem, and avoid confusing ordinary symmetry of one Lagrangian with equivalence of two theories.
-- Point to at least two places in this collection where dualities already appear (Langlands dual group; index / characteristic-class culture).
-
-**Prerequisites.** Linear algebra (dual spaces help); multivariable calculus. Topology and QFT are **not** assumed—slogans and pairings are enough. Pair with the mathematical-physics map for physical PDE/QFT context.
 
 ---
 
@@ -183,14 +157,14 @@ To feel duality as a working engine rather than a philosophy, work two short han
    - Euler’s characteristic is invariant: $$V - E + F = 8 - 12 + 6 = 2 = 6 - 12 + 8 = V' - E' + F'$$.
    - Dualizing a second time returns the original cube ($$D^2 = \mathrm{id}$$).
 
-2. **Kramers–Wannier duality: finding the exact 2D Ising critical temperature without solving the model!**
+2. **Kramers–Wannier duality: finding the exact 2D Ising critical temperature without solving the model.**
    On a 2D square lattice, the Ising magnet has dimensionless coupling $$K = \frac{J}{k_B T}$$ (small $$K$$ = high temperature, large $$K$$ = low temperature). In 1941, Kramers and Wannier proved that the low-temperature partition function at $$K$$ is proportional to the high-temperature partition function at $$K^*$$, linked by the involution:
 
    $$
    \sinh(2K)\,\sinh(2K^*) = 1.
    $$
 
-   Assuming the model has a **unique phase transition** at $$K_c$$, its dual image must also be a phase transition, forcing $$K_c$$ to be the **self-dual fixed point** $$K_c = K_c^*$$! Solve it by hand in two lines:
+   Assuming the model has a **unique phase transition** at $$K_c$$, its dual image must also be a phase transition, forcing $$K_c$$ to be the **self-dual fixed point** $$K_c = K_c^*$$ Solve it by hand in two lines:
 
    $$
    \sinh(2K_c) = 1
@@ -208,7 +182,7 @@ To feel duality as a working engine rather than a philosophy, work two short han
    \frac{k_B T_c}{J} = \frac{2}{\ln(1 + \sqrt{2})} \approx 2.269.
    $$
 
-Three years later, Lars Onsager completed his monumental exact solution of the 2D Ising model—matching this three-line duality prediction to every single digit!
+Three years later, Lars Onsager completed his monumental exact solution of the 2D Ising model—matching this three-line duality prediction to every single digit.
 
 ## 7. Why dualities change how we work
 
@@ -280,19 +254,7 @@ AdS/CFT                 bulk gravity ↔ boundary QFT
 
 ---
 
-## Further directions
-
-- **Deep dives:**  
-  - [Mirror Symmetry]({{ site.baseurl }}/contents/en/chapter06/06_13_Mirror_Symmetry/) — A/B models, SYZ, HMS  
-  - [AdS/CFT & holography]({{ site.baseurl }}/contents/en/chapter06/06_14_AdS_CFT/) — bulk ↔ boundary dictionary  
-  - [Geometric Langlands & S-duality]({{ site.baseurl }}/contents/en/chapter06/06_15_Geometric_Langlands_SDuality/) — Kapustin–Witten bridge  
-- **Bridges / culture:** [Pontryagin & Fourier]({{ site.baseurl }}/contents/en/chapter06/06_16_Pontryagin_Fourier_Duality/), [Witten mini]({{ site.baseurl }}/contents/en/chapter06/06_17_Witten_Physics_Math/)  
-- **Studio:** [Draw a duality dictionary]({{ site.baseurl }}/contents/en/chapter07/07_10_Explore_Duality_Dictionary/)  
-- **Research packs:** `research/video-research/mirror-symmetry/`, `ads-cft/`, `geometric-langlands-sduality/`.  
-- **Practice habit:** keep a three-column note—*dual pair / what is swapped / theorem vs conjecture*.  
-- **Question:** Is index theory a duality? (Analytic index ↔ topological index is an *equality of invariants*, dual-adjacent but not the same as theory equivalence.)
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Edward Witten: Mirror Symmetry & Geometric Langlands (2012)](https://www.youtube.com/watch?v=S02ghGCdNDo) — Graduate Mathematics, English. Watch first. “Edward Witten: Mirror Symmetry & Geometric Langlands (2012)” orients the lesson’s aim: State, in one careful sentence, what mathematicians usually mean by a duality (pairing, involution, or equivalence that reverses arrows / complements dimensions).
 - [HMS for local CY manifolds via SYZ &#124; Kwokwai Chan](https://www.youtube.com/watch?v=Kz6Dj8KSFjM) — Harvard CMSA, English. A second pass once the main claim is in view: State, in one careful sentence, what mathematicians usually mean by a duality (pairing, involution, or equivalence that reverses arrows / complements dimensions).

@@ -7,38 +7,11 @@ lang: en
 categories:
 - chapter06
 ---
-
 Every time you see the tiny padlock next to your bank’s URL, that entire session rests on a beautiful mathematical asymmetry: multiplying two huge prime numbers takes microseconds, whereas reversing the product—factoring it back into primes—is believed to take classical supercomputers millions of years. For nearly half a century, public-key cryptography (RSA, Diffie–Hellman, ECC) has protected the internet with that asymmetry.
 
 In 1994, Peter Shor revealed a crack in the foundation: on a sufficiently large fault-tolerant quantum computer, Shor’s algorithm breaks factoring and discrete logarithms in polynomial time. Even though such a machine does not exist today, an adversary can **harvest encrypted traffic now and decrypt it fifteen years later**. That is why post-quantum cryptography is not a passing buzzword; it is the largest cryptographic migration in internet history, guided by theorems, reductions, and relentless cryptanalysis.
 
 **Cryptography** is the mathematics of **adversarial communication**: keeping secrets confidential, authenticating identity, and even letting mutually distrustful parties compute together honestly. This lecture separates symmetric primitives, public-key assumptions, post-quantum families (PQC), QKD, and advanced protocols (ZK, FHE, MPC)—always asking *what is proved, relative to what assumption?*
-
----
-
-## Key ideas: What Is Post-Quantum Cryptography and What Does It Study?
-
-With basic linear algebra and modular arithmetic, you can grasp the landscape of **Modern & Post-Quantum Cryptography** through **four main parts**:
-
-1. **Quantum-Resistant Hardness Problems (Lattices, Codes, Hashes):** Shor’s algorithm excels at finding *hidden periods* in abelian groups (the algebraic engine behind RSA and ECC). Post-quantum cryptography shifts to geometric and combinatorial problems without that periodic trapdoor—especially high-dimensional **lattices**, where finding a short vector or solving noisy linear equations (Learning With Errors) resists all known classical and quantum algorithms.
-2. **Provable Security via Reductions:** Cryptographers rarely prove unconditionally that “no attack exists.” Instead, they prove a reduction: *if* someone breaks my cipher, I can use them as a subroutine to solve a famous hard mathematical problem.
-3. **Advanced Cryptographic Protocols (ZK, FHE, MPC):** Moving far beyond locked envelopes, frontier protocols ask seemingly paradoxical questions: how do I prove I know a secret without revealing a single bit of it (Zero-Knowledge)? How can a cloud server compute on *encrypted* data without ever decrypting it (FHE)?
-4. **From Math to Silicon (Side Channels & Crypto-Agility):** A spotless reduction still fails in deployment if a chip leaks key bits through timing or power consumption. Modern cryptography unites algebra and complexity with constant-time hardware engineering.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Distinguish symmetric encryption (shared key) from public-key encryption and digital signatures at the protocol-role level.
-- Explain why RSA/ECC-style schemes are threatened by Shor, while well-designed symmetric schemes mainly face Grover-type quadratic search (key-length adjustments)—without overstating either.
-- Name major **post-quantum** families (lattices, codes, hashes, multivariate, isogenies with caution) and what “security reduction” aims to mean.
-- Contrast **QKD** (quantum channel + model assumptions) with **PQC** (classical algorithms, quantum-resistant assumptions).
-- State, informally, what zero-knowledge proofs and homomorphic encryption enable, and why efficiency and assumptions matter.
-- Critique migration hype: “quantum-safe” labels without parameters, proofs, or side-channel stories.
-
-**Prerequisites.** Modular arithmetic comfort; basic probability. Complexity classes at slogan level help; see the complexity lecture for depth.
 
 ---
 
@@ -117,7 +90,7 @@ Lattice-based post-quantum cryptography (LWE—*Learning With Errors*, the core 
      $$
      v - u^\top s = (e_1 + e_2) + 8m = (1 - 1) + 8(1) = 8.
      $$
-   - On the circle $$\mathbb{Z}_{17}$$, $$d = 8$$ is right on top of $$8$$ (and 8 steps away from $$0$$), so Bob recovers **$$m = 1$$** cleanly!
+   - On the circle $$\mathbb{Z}_{17}$$, $$d = 8$$ is right on top of $$8$$ (and 8 steps away from $$0$$), so Bob recovers **$$m = 1$$** cleanly.
 
 **Why does scaling to 500–1000 dimensions defeat both classical and quantum attackers?** Knowing $$s$$ lets Bob strip away the huge $$u^\top s$$ term and read off $$8m$$ above a tiny sum of errors. Without $$s$$, Gaussian elimination amplifies the errors exponentially at every row operation, leaving the attacker with a high-dimensional closest-lattice-vector problem that Shor’s algorithm cannot crack.
 
@@ -193,8 +166,6 @@ Even perfect reductions fail if implementations leak keys through timing, cache,
 
 ## Knowledge extracted from video research
 
-Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/future-cryptography/analysis.md`.
-
 ### Status
 
 **Standards evolving.** NIST released first PQC FIPS (203–205) in 2024; migration is ongoing. QKD is a different technology stack from classical PQC algorithms.
@@ -213,31 +184,7 @@ Shor's algorithm breaks RSA/ECC on a large fault-tolerant quantum computer (theo
 - Assuming quantum computers already break RSA at scale today.
 - Equating QKD with PQC (different trust and deployment models).
 
-
 ---
-
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as substitutes for primary proofs or papers when a claim is load-bearing. Full ranking and Mode B notes: `research/video-research/future-cryptography/`.
-
-**Recommended order**
-
-1. **Orientation** — SandboxAQ — NIST's PQC Standardization Explained: [https://www.youtube.com/watch?v=crPe69NeTdk](https://www.youtube.com/watch?v=crPe69NeTdk).  
-2. **Core** — IBM Research — NIST post-quantum standards webcast: [https://www.youtube.com/watch?v=YJ00O4gBs0I](https://www.youtube.com/watch?v=YJ00O4gBs0I).  
-3. **Foundation** — Cryptography 101 — PQC Standards explained: [https://www.youtube.com/watch?v=P9g1CMCu8DI](https://www.youtube.com/watch?v=P9g1CMCu8DI).  
-
-**Status reminder:** **Standards evolving.** NIST released first PQC FIPS (203–205) in 2024; migration is ongoing. QKD is a different technology stack from classical PQC algorithms.
-
----
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/future-cryptography/transcripts/` · status: `research/video-research/future-cryptography/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/future-cryptography_crPe69NeTdk_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
 
 ## References and further reading
 
@@ -249,9 +196,6 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 6. Related lessons: [Quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/), [Complexity theory]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/), [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/) (threat models vs hype patterns).
 
 ---
-
-
-Full URL bibliography from video research: `research/video-research/future-cryptography/references.md`.
 
 ### Videos (recommended path)
 
@@ -270,17 +214,7 @@ Full URL bibliography from video research: `research/video-research/future-crypt
 
 ### In this collection
 
-- Research pack: `research/video-research/future-cryptography/` (especially `references.md`, `learning_path.md`).
-
-## Further directions
-
-- **Quantum threat model in full:** [Quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/).
-- **Hardness language:** [Complexity theory]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/).
-- **Practice:** compare public key sizes and operation counts for a classical ECC scheme vs a lattice KEM using published benchmarks (order-of-magnitude only).
-- **Reading path:** Katz–Lindell core chapters → NIST PQC FAQ → one LWE survey paragraph a day.
-- Maintain a personal threat-model checklist before trusting any “unbreakable” claim.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [NIST's Post-Quantum Cryptography Standardization Explained](https://www.youtube.com/watch?v=crPe69NeTdk) — SandboxAQ, English. Watch first. “NIST's Post-Quantum Cryptography Standardization Explained” orients the lesson’s aim: Distinguish symmetric encryption (shared key) from public-key encryption and digital signatures at the protocol-role level.
 - [The next big leap in cryptography: NIST’s post-quantum cryptography standards](https://www.youtube.com/watch?v=YJ00O4gBs0I) — IBM Research, English. A second pass once the main claim is in view: Distinguish symmetric encryption (shared key) from public-key encryption and digital signatures at the protocol-role level.

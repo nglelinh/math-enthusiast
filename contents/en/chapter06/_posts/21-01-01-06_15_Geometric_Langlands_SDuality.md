@@ -9,46 +9,7 @@ categories:
 lesson_type: deep-dive
 ---
 
-In 1967, Robert Langlands mailed a 17-page handwritten letter to André Weil proposing a sweeping web of dualities linking number theory to harmonic analysis via a mysterious partner group called the **Langlands dual group** $$G^\vee$$. Ten years later, in a completely different universe—elementary particle physics—Claus Montonen and David Olive generalized Maxwell’s electric–magnetic symmetry to nonabelian gauge theories and stumbled upon **the exact same dual group $$G^\vee$$**!
-
-For nearly thirty years, that uncanny coincidence felt like two tunnel crews digging from opposite sides of a mountain hearing each other’s pickaxes through the rock. In 2006, Anton Kapustin and Edward Witten broke through the wall: they argued that **Geometric Langlands** (the algebraic-geometry cousin of the Langlands program on a Riemann surface) is the mathematical shadow of **S-duality** (electric–magnetic / strong–weak duality) in four-dimensional $$\mathcal N=4$$ super Yang–Mills theory, powered geometrically by **mirror symmetry of Hitchin systems**.
-
-This deep dive sits at one of the grandest junctions of modern mathematics and physics:
-
-- [Duality as a principle]({{ site.baseurl }}/contents/en/chapter06/06_12_Duality_Principle/)  
-- [Langlands / Ngô]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/) (arithmetic program; dual group)  
-- [Mirror symmetry]({{ site.baseurl }}/contents/en/chapter06/06_13_Mirror_Symmetry/) (Hitchin SYZ culture)
-
-**Do not** confuse Ngô’s Fundamental Lemma with “Langlands finished,” or physics dictionaries with complete proofs of every geometric correspondence.
-
-Pack: `research/video-research/geometric-langlands-sduality/`.
-
----
-
-## Key ideas: What Are Geometric Langlands and S-Duality?
-
-Terms like “moduli stack $$\mathrm{Bun}_G(C)$$,” “Hecke eigensheaf,” and “$$\mathcal N=4$$ SYM” can look daunting at first glance, yet the entire lesson rests on **three clear intuitive pieces**:
-
-1. **The Langlands Dual Group $$G^\vee$$:** Every familiar reductive matrix group $$G$$ has a dual twin $$G^\vee$$ built by inverting its root lattice. Some groups are self-dual ($$\mathrm{GL}_n^\vee = \mathrm{GL}_n$$), while others swap families ($$\mathrm{SO}_{2n+1}^\vee = \mathrm{Sp}_{2n}$$, and $$\mathrm{SU}(n)^\vee = \mathrm{PSU}(n)$$).
-2. **Geometric Langlands (Mathematics Side):** Instead of primes over $$\mathbb{Q}$$, we work on a smooth algebraic curve / Riemann surface $$C$$. On one side sit “wavefunctions / sheaves” on the moduli space $$\mathrm{Bun}_G(C)$$ of $$G$$-bundles; on the other sit spectral data (flat $$G^\vee$$-connections / local systems) on $$C$$—acting like a vast **nonabelian Fourier transform**.
-3. **S-Duality (Physics Side):** Extending Maxwell’s $$\mathbf{E} \leftrightarrow \mathbf{B}$$ symmetry to 4D quantum gauge theories: inverting strong coupling $$g$$ to weak coupling $$1/g$$ turns *electric charges* of $$G$$ into *magnetic monopoles* of the exact Langlands dual group $$G^\vee$$!
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Separate **arithmetic** Langlands from **geometric** Langlands (objects and base fields differ; dual-group spirit is shared).
-- State geometric Langlands at slogan level: sheaves on $$\mathrm{Bun}_G(C)$$ ↔ spectral data for $$G^\vee$$.
-- Explain **S-duality** of $$\mathcal N=4$$ SYM as strong/weak and $$G\leftrightarrow G^\vee$$.
-- Sketch the **Kapustin–Witten** compactification picture (4d theory on $$C\times \Sigma$$ → 2d sigma models / brane categories).
-- Relate **Hitchin systems** for $$G$$ and $$G^\vee$$ to mirror symmetry.
-- Keep status honest and credit physics as **bridge and muse**, not as automatic proof.
-
-**Prerequisites.** Duality principle; Ch.2 Langlands overview. Reductive groups and moduli stacks appear as names first.
-
----
+Rather than counting solutions over finite fields as in arithmetic Langlands, the **geometric Langlands program** fixes a compact Riemann surface $$C$$, a reductive group $$G$$, and its Langlands dual $$ {}^L G $$. It relates two categories built from different moduli spaces—$$\mathcal{D}$$-modules on $$\operatorname{Bun}_G(C)$$ and coherent sheaves on $$\operatorname{LocSys}_{ {}^L G }(C)$$—mirroring **S-duality** in four-dimensional supersymmetric gauge theory.
 
 ## 1. Two Langlands worlds
 
@@ -132,7 +93,7 @@ The slogan “S-duality turns strong coupling into weak coupling and swaps elect
    \tilde g^2 = 0.01!
    $$
 
-   An intractable nonperturbative problem flips into a weakly coupled calculation accurate in just a few terms!
+   An intractable nonperturbative problem flips into a weakly coupled calculation accurate in just a few terms.
 
 2. **Checking the electric $$n_e$$ ↔ magnetic $$n_m$$ swap:** In the BPS spectrum, a particle carrying electric and magnetic charges $$(n_e, n_m) \in \mathbb{Z}^2$$ has mass proportional to $$\lvert n_e + n_m \tau \rvert$$. Substitute $$\tau \mapsto -1/\tau$$ and factor out $$\lvert \tau \rvert^{-1}$$:
 
@@ -141,7 +102,7 @@ The slogan “S-duality turns strong coupling into weak coupling and swaps elect
    = \frac{1}{\lvert \tau \rvert}\,\lvert -n_m + n_e\tau \rvert.
    $$
 
-   Look at the new charge pair $$(n'_e, n'_m) = (-n_m, n_e)$$: a **purely electric** particle $$(1, 0)$$ (Wilson line) becomes a **purely magnetic** monopole $$(0, 1)$$ (’t Hooft line), and vice versa! When generalized from abelian $$U(1)$$ to a nonabelian group $$G$$, the electric charge lattice defines $$G$$ while the magnetic monopole lattice defines precisely the **Langlands dual group $$G^\vee$$**—bridging 4D gauge physics straight into Geometric Langlands.
+   Look at the new charge pair $$(n'_e, n'_m) = (-n_m, n_e)$$: a **purely electric** particle $$(1, 0)$$ (Wilson line) becomes a **purely magnetic** monopole $$(0, 1)$$ (’t Hooft line), and vice versa. When generalized from abelian $$U(1)$$ to a nonabelian group $$G$$, the electric charge lattice defines $$G$$ while the magnetic monopole lattice defines precisely the **Langlands dual group $$G^\vee$$**—bridging 4D gauge physics straight into Geometric Langlands.
 
 ## 5. Hitchin systems as mirrors
 
@@ -198,8 +159,6 @@ That diagram is the heart of the Kapustin–Witten culture.
 
 ## Mode C — reconstructed notes from flagship videos
 
-*Reconstructed from auto-captions of Kapustin, Gukov, and Frenkel. Captions: `research/video-research/geometric-langlands-sduality/transcripts/`. Units: `knowledge_units_mode_c.json`. Reconstruct; do not paste ASR.*
-
 ### C1. Kapustin — electric–magnetic seed
 
 Classical Maxwell (no charges) has a symmetry sending magnetic field to minus electric field and electric to magnetic. That is the **seed of S-duality**. In nonabelian / supersymmetric gauge theory the story upgrades: dual group $$G^\vee$$, dual line operators, and matching of observables.
@@ -222,20 +181,6 @@ Ngô’s Fundamental Lemma is **arithmetic endoscopy**, not “geometric Langlan
 
 ---
 
-## Video sources (research pack)
-
-Pack: `research/video-research/geometric-langlands-sduality/`.
-
-1. **Core / Mode C** — Kapustin, EM duality and geometric Langlands: [https://www.youtube.com/watch?v=oJRD3PshFjY](https://www.youtube.com/watch?v=oJRD3PshFjY) · captions in pack  
-2. **Core / Mode C** — Gukov, Geometric Langlands and S-duality: [https://www.youtube.com/watch?v=bCpVL6flCxo](https://www.youtube.com/watch?v=bCpVL6flCxo) · captions in pack  
-3. **Orientation / Mode C** — Frenkel, Gauge Theory, Geometric Langlands: [https://www.youtube.com/watch?v=8Pkw25J-Bg0](https://www.youtube.com/watch?v=8Pkw25J-Bg0) · captions in pack  
-4. **Bridge** — Witten, Mirror & Geometric Langlands: [https://www.youtube.com/watch?v=S02ghGCdNDo](https://www.youtube.com/watch?v=S02ghGCdNDo) · captions under mirror pack  
-
-Full URLs: `research/video-research/geometric-langlands-sduality/references.md`.  
-Transcript status: `research/video-research/geometric-langlands-sduality/TRANSCRIPT_STATUS.md`.
-
----
-
 ## References
 
 1. Kapustin–Witten — Electric-Magnetic Duality and the Geometric Langlands Program — https://arxiv.org/abs/hep-th/0604151  
@@ -243,9 +188,8 @@ Transcript status: `research/video-research/geometric-langlands-sduality/TRANSCR
 3. Gukov–Witten — Gauge theory, ramification, geometric Langlands — https://arxiv.org/abs/hep-th/0612073  
 4. Hausel–Thaddeus — Mirror symmetry, Langlands duality, Hitchin — https://arxiv.org/abs/math/0205236  
 5. Related lesson: [Langlands / Ngô]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/)  
-6. Pack: `research/video-research/geometric-langlands-sduality/`  
 
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Lecture 1: Geometric Langlands and S-duality in N = 4 SYM by Sergei Gukov](https://www.youtube.com/watch?v=bCpVL6flCxo) — International Centre for Theoretical Sciences, English. Watch first. “Lecture 1: Geometric Langlands and S-duality in N = 4 SYM by Sergei Gukov” orients the lesson’s aim: Separate arithmetic Langlands from geometric Langlands (objects and base fields differ; dual-group spirit is shared).
 - [Gauge Theory, Geometric Langlands, and All That - Edward Witten](https://www.youtube.com/watch?v=8Pkw25J-Bg0) — Viktór, English. A second pass once the main claim is in view: Separate arithmetic Langlands from geometric Langlands (objects and base fields differ; dual-group spirit is shared).

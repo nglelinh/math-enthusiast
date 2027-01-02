@@ -8,39 +8,7 @@ categories:
 - chapter06
 ---
 
-Năm 1736, cư dân thành phố Königsberg đố nhau một câu đố vui: liệu có thể đi dạo qua cả bảy cây cầu bắc qua sông Pregel, mỗi cây cầu đúng một lần rồi quay về không? Leonhard Euler không cần đi bộ một bước nào. Ông gạt bỏ bản đồ phố phường, rút gọn mỗi bờ sông và hòn đảo thành một chấm tròn, mỗi cây cầu thành một nét nối — và chỉ bằng vài dòng đếm số nét chạm vào mỗi chấm, ông chứng minh chuyến đi ấy bất khả thi. Khoa học về mạng lưới ra đời từ khoảnh khắc trừu tượng hóa giản dị đó.
-
-Gần ba thế kỷ sau, bài toán không còn dừng ở bảy cây cầu. Thành phố không chỉ có nhà mà còn có mạng giao thông. Não không chỉ có nơ-ron mà còn có hàng trăm nghìn tỷ khớp nối synapse. Dịch bệnh không chỉ là câu chuyện của virus mà là câu chuyện *ai gặp ai*. **Khoa học mạng** (Network Science) nghiên cứu cấu trúc và các quá trình động lực diễn ra trên những đồ thị khổng lồ của xã hội, hạ tầng, sinh học và thông tin. Lĩnh vực này có những thành tựu rất thật — từ thuật toán PageRank định hình internet đến lý thuyết ngưỡng dịch trên đồ thị tiếp xúc — nhưng cũng đầy những khẩu hiệu bị phóng đại quá mức kiểu “mọi mạng trong tự nhiên đều scale-free” hay “một chỉ số độ trung tâm là đủ tìm ra người quan trọng nhất”.
-
-Bài này đi dọc theo trục chính của ngành: đồ thị và ma trận → mô hình ngẫu nhiên → phân bố bậc và small world → động lực học trên mạng → suy luận đồ thị từ dữ liệu → giới hạn của cách nhìn mạng lưới.
-
----
-
-## Kiến thức cần nhớ: Khoa học mạng là gì và nghiên cứu những gì?
-
-Nếu lý thuyết đồ thị cổ điển trong toán rời rạc thường xét các đồ thị nhỏ hoặc có cấu trúc đối xứng chặt chẽ, thì **Khoa học Mạng** (Network Science) lại đứng ở ngã tư của **lý thuyết đồ thị, xác suất, đại số tuyến tính và vật lý thống kê** để nghiên cứu các mạng có hàng nghìn đến hàng tỷ đỉnh. Ngành này xoay quanh bốn câu hỏi trung tâm:
-
-1. **Cấu trúc tĩnh (Topology & Ma trận):** Một mạng lưới trông như thế nào khi ta không thể vẽ hết nó lên giấy? Ta dùng ma trận kề $$A$$, phân bố bậc $$P(k)$$, độ dài đường đi ngắn nhất, hệ số cụm (mức độ "bạn của bạn cũng là bạn") và các chỉ số độ trung tâm (centrality).
-2. **Mô hình sinh ngẫu nhiên (Random Graph Models):** Cơ chế nào sinh ra hình dạng của mạng thực? Ta so sánh dữ liệu thật với các "mô hình chuẩn" như Erdős–Rényi (nối hoàn toàn ngẫu nhiên), Watts–Strogatz (thế giới nhỏ) và Barabási–Albert (gắn kết ưu tiên tạo hub).
-3. **Động lực trên mạng (Dynamics on Networks):** Cấu trúc kết nối làm thay đổi quá trình diễn ra trên nó ra sao? Đó là sự lan truyền dịch bệnh (SIS/SIR), khuếch tán nhiệt và đồng thuận thông qua phổ của ma trận Laplacian $$L = D - A$$, hay bước đi ngẫu nhiên dẫn đến PageRank.
-4. **Suy luận từ dữ liệu (Network Inference):** Ngoài đời, ta hiếm khi thấy trọn vẹn đồ thị thật — dữ liệu đo luôn thiếu cạnh, nhiễu và có thiên lệch lấy mẫu. Làm sao phát hiện cộng đồng (community detection) hay khôi phục mạng gốc mà không bị đánh lừa bởi nhiễu?
-
----
-
-## Mục tiêu học tập
-
-Sau bài này, bạn có thể:
-
-- Định nghĩa $$G=(V,E)$$ và các thống kê cơ bản (bậc, độ dài đường đi, hệ số cụm).
-- Đối chiếu mô hình Erdős–Rényi, mô hình cấu hình (đuôi nặng) và small-world ở mức cơ chế.
-- Giải thích sự lan truyền hay dịch bệnh trên mạng, và vì sao ngưỡng trong xấp xỉ trường trung bình có thể phụ thuộc vào cấu trúc bậc.
-- Hiểu rằng độ trung tâm theo bậc, theo betweenness và theo vector riêng là những câu hỏi toán khác nhau.
-- Nêu được từ đồ thị phân bố bậc ta kết luận được gì và không kết luận được gì.
-- Phê phán quan niệm dân gian về scale-free và “sáu bậc xa cách”; đừng gộp khẩu hiệu với một thống kê được khớp.
-
-**Kiến thức nền.** Xác suất và tổ hợp cơ bản; phổ của Laplacian nếu bạn đã biết đại số tuyến tính.
-
----
+Trên một đồ thị ngẫu nhiên Erdős–Rényi $$G(n, p)$$ với $$n$$ đỉnh, khi xác suất nối cạnh vượt ngưỡng $$p = \frac{1}{n}$$, một thành phần liên thông khổng lồ chứa tỷ lệ dương số đỉnh đột ngột xuất hiện — một chuyển pha tổ hợp thực thụ. Tuy nhiên các mạng thực tế (internet, mạng trích dẫn, mạng xã hội) lại có phân phối bậc đuôi nặng $$P(k) \sim k^{-\gamma}$$ thay vì phân phối Poisson. Khoa học mạng dùng lý thuyết đồ thị ngẫu nhiên, quá trình phân nhánh và phổ ma trận Laplace để mô tả lan truyền dịch bệnh, độ bền mạng và động lực trên đồ thị lớn.
 
 ## 1. Đối tượng: đồ thị và ma trận
 
@@ -54,7 +22,7 @@ Một chi tiết thú vị của ma trận kề là lũy thừa của nó có ý
 
 ## 2. Đồ thị ngẫu nhiên: các mô hình chuẩn
 
-**Erdős–Rényi** $$G(n,p)$$: mỗi cạnh trong $$\binom{n}{2}$$ cạnh xuất hiện độc lập với xác suất $$p$$; bậc kỳ vọng là $$\lambda=(n-1)p$$. Ngưỡng nổi tiếng: xuất hiện **thành phần liên thông khổng lồ** khi $$\lambda$$ vượt qua $$1$$ (theo nghĩa tiệm cận, được phát biểu chặt chẽ bằng xác suất). Hãy hình dung bạn có 10.000 nút áo rải trên sàn và buộc ngẫu nhiên từng sợi dây giữa các cặp nút: khi trung bình mỗi nút mới có $$0.8$$ sợi dây, bạn chỉ thấy các cụm nhỏ rời rạc; nhưng vừa vượt qua ngưỡng trung bình $$1$$ sợi dây mỗi nút, một "mạng lưới khổng lồ" đột ngột kết tụ và gom một phần đáng kể toàn bộ số nút vào cùng một khối — giống hệt hiện tượng chuyển pha từ nước sang băng! Phân bố bậc của $$G(n,p)$$ có dạng Poisson khi $$\lambda$$ cố định (hiếm khi có đỉnh siêu nổi trội); hệ số cụm cũng thường rất thấp so với mạng xã hội thực.
+**Erdős–Rényi** $$G(n,p)$$: mỗi cạnh trong $$\binom{n}{2}$$ cạnh xuất hiện độc lập với xác suất $$p$$; bậc kỳ vọng là $$\lambda=(n-1)p$$. Ngưỡng nổi tiếng: xuất hiện **thành phần liên thông khổng lồ** khi $$\lambda$$ vượt qua $$1$$ (theo nghĩa tiệm cận, được phát biểu chặt chẽ bằng xác suất). Hãy hình dung bạn có 10.000 nút áo rải trên sàn và buộc ngẫu nhiên từng sợi dây giữa các cặp nút: khi trung bình mỗi nút mới có $$0.8$$ sợi dây, bạn chỉ thấy các cụm nhỏ rời rạc; nhưng vừa vượt qua ngưỡng trung bình $$1$$ sợi dây mỗi nút, một "mạng lưới khổng lồ" đột ngột kết tụ và gom một phần đáng kể toàn bộ số nút vào cùng một khối — giống hệt hiện tượng chuyển pha từ nước sang băng. Phân bố bậc của $$G(n,p)$$ có dạng Poisson khi $$\lambda$$ cố định (hiếm khi có đỉnh siêu nổi trội); hệ số cụm cũng thường rất thấp so với mạng xã hội thực.
 
 **Mô hình cấu hình** lấy mẫu theo một dãy bậc cho trước, nên cho phép đuôi nặng. Gắn kết ưu tiên (Barabási–Albert và các mô hình cùng họ) tạo ra các hub và đuôi gần giống lũy thừa, dưới giả thiết của mô hình: đỉnh mới ưu tiên gắn vào đỉnh có bậc cao ("kẻ giàu càng giàu thêm").
 
@@ -64,7 +32,7 @@ Một chi tiết thú vị của ma trận kề là lũy thừa của nó có ý
 
 ## 3. Small world và cấu trúc trung bình
 
-Nhiều mạng thực vừa có **đường đi rất ngắn** (giống đồ thị ngẫu nhiên), vừa có **hệ số cụm cao** (giống mạng lưới láng giềng địa phương): đó là **small world**. Mô hình Watts–Strogatz giải thích cơ chế này cực kỳ gọn: bắt đầu từ một vòng tròn nơi mỗi người chỉ quen hàng xóm cạnh nhà (cụm rất cao, nhưng đường đi vòng quanh rất dài), rồi chỉ cần nối lại ngẫu nhiên một tỷ lệ nhỏ cạnh thành vài "đường tắt" xuyên qua vòng tròn. Kết quả thật bất ngờ: độ dài đường đi trung bình sụp xuống theo hàm logarit gần như ngay lập tức, trong khi hệ số cụm gần như chưa kịp giảm! “Sáu bước xa cách” là hình bóng văn hóa của hiện tượng đường đi ngắn này; con số cụ thể phụ thuộc vào định nghĩa cạnh và cách lấy mẫu.
+Nhiều mạng thực vừa có **đường đi rất ngắn** (giống đồ thị ngẫu nhiên), vừa có **hệ số cụm cao** (giống mạng lưới láng giềng địa phương): đó là **small world**. Mô hình Watts–Strogatz giải thích cơ chế này cực kỳ gọn: bắt đầu từ một vòng tròn nơi mỗi người chỉ quen hàng xóm cạnh nhà (cụm rất cao, nhưng đường đi vòng quanh rất dài), rồi chỉ cần nối lại ngẫu nhiên một tỷ lệ nhỏ cạnh thành vài "đường tắt" xuyên qua vòng tròn. Kết quả thật bất ngờ: độ dài đường đi trung bình sụp xuống theo hàm logarit gần như ngay lập tức, trong khi hệ số cụm gần như chưa kịp giảm. “Sáu bước xa cách” là hình bóng văn hóa của hiện tượng đường đi ngắn này; con số cụ thể phụ thuộc vào định nghĩa cạnh và cách lấy mẫu.
 
 **Cộng đồng:** độ module (modularity), phân cụm phổ, mô hình khối ngẫu nhiên (SBM). SBM là mô hình sinh có nhãn nhóm; ngưỡng để khôi phục nhãn nối với ma trận ngẫu nhiên và lý thuyết thông tin. Không phải cực đại nào của modularity cũng là “cộng đồng thật”: giới hạn độ phân giải và việc chia quá nhỏ là những vấn đề đã biết.
 
@@ -98,7 +66,6 @@ với hệ số damping $$\alpha\in(0,1)$$ và vector cá nhân hóa $$v$$ (bư�
 
 Video dài khoảng 2 phút 03 giây (có thuyết minh tiếng Việt): ý tưởng xếp hạng qua liên kết, ma trận chuyển thô P₀ và bẫy nút cụt D, cách thêm teleport α = 0,85, tính tay bước k = 1, lặp lũy thừa hội tụ về π và so sánh α = 0,85 với α = 0,50.
 
-
 <div class="interactive-demo" markdown="1">
 <div data-demo="pagerank-explainer" data-preset="dangling" data-alpha="0.85" data-lang="vi"></div>
 </div>
@@ -127,8 +94,8 @@ Hãy tự nhân ma trận $$L$$ với bốn vector nguyên sau để kiểm tra 
    Lv_2 = \begin{pmatrix}2(1)-1(1)-1(0)+0\\-1(1)+2(1)-1(0)+0\\-1(1)-1(1)+3(0)-1(-2)\\0+0-1(0)+1(-2)\end{pmatrix}
    = \begin{pmatrix}1\\1\\0\\-2\end{pmatrix} = 1 \cdot v_2.
    $$
-   **Hãy nhìn dấu của các tọa độ trong $$v_2 = (+1, +1, 0, -2)^\top$$:** hai đỉnh thuộc tam giác $$\{1, 2\}$$ mang dấu **dương**, đỉnh đuôi $$4$$ mang dấu **âm**, còn đúng đỉnh cầu nối $$3$$ đứng ngay tại $$0$$! Phân cụm phổ cắt đồ thị ngay tại nút thắt cổ chai $$\{3,4\}$$ mà không cần "nhìn" hình vẽ.
-3. **Hai trị riêng còn lại:** tương tự, bạn có thể nhân tay kiểm tra $$v_3 = (1, -1, 0, 0)^\top$$ cho $$Lv_3 = 3v_3$$ ($$\lambda_3 = 3$$), và $$v_4 = (1, 1, -3, 1)^\top$$ cho $$Lv_4 = 4v_4$$ ($$\lambda_4 = 4$$). Kiểm tra nhanh vết ma trận: $$\operatorname{tr}(L) = 2+2+3+1 = 8 = 0+1+3+4$$, khớp hoàn hảo!
+   **Hãy nhìn dấu của các tọa độ trong $$v_2 = (+1, +1, 0, -2)^\top$$:** hai đỉnh thuộc tam giác $$\{1, 2\}$$ mang dấu **dương**, đỉnh đuôi $$4$$ mang dấu **âm**, còn đúng đỉnh mối liên hệ $$3$$ đứng ngay tại $$0$$ Phân cụm phổ cắt đồ thị ngay tại nút thắt cổ chai $$\{3,4\}$$ mà không cần "nhìn" hình vẽ.
+3. **Hai trị riêng còn lại:** tương tự, bạn có thể nhân tay kiểm tra $$v_3 = (1, -1, 0, 0)^\top$$ cho $$Lv_3 = 3v_3$$ ($$\lambda_3 = 3$$), và $$v_4 = (1, 1, -3, 1)^\top$$ cho $$Lv_4 = 4v_4$$ ($$\lambda_4 = 4$$). Kiểm tra nhanh vết ma trận: $$\operatorname{tr}(L) = 2+2+3+1 = 8 = 0+1+3+4$$, khớp hoàn hảo.
 
 Trong bài toán khuếch tán $$\dot x = -Lx$$, mọi sai lệch dọc theo $$v_2$$ tắt dần theo $$e^{-\lambda_2 t} = e^{-t}$$ — nghĩa là $$\lambda_2$$ càng nhỏ thì thông tin đi qua nút thắt cổ chai càng chậm.
 
@@ -171,7 +138,7 @@ Khoa học mạng là một **thấu kính**, không phải lý thuyết hoàn c
 
 ### Quá trình phân nhánh cho dịch (bản rút gọn)
 
-Trên mô hình cấu hình, giai đoạn đầu của dịch xấp xỉ một quá trình phân nhánh theo bậc dư (số cạnh còn lại của một láng giềng). Nếu số ca thứ cấp kỳ vọng từ một láng giềng nhiễm lớn hơn 1 thì có thể bùng phát thành dịch lớn; điều này liên quan đến $$\langle k(k-1)\rangle/\langle k\rangle$$, tức tỉ số moment bậc hai. Đuôi nặng làm moment bậc hai rất lớn và có thể kéo ngưỡng về 0 trong giới hạn vô hạn lý tưởng. Đó là một **cơ chế toán học**, không phải lời phán xét kiểu “hub là xấu”, và không tự động đúng cho mọi khảo sát tiếp xúc hữu hạn có hệ số cụm và hộ gia đình.
+Trên mô hình cấu hình, giai đoạn đầu của dịch xấp xỉ một quá trình phân nhánh theo bậc dư (số cạnh còn lại của một láng giềng). Nếu số ca thứ cấp kỳ vọng từ một láng giềng nhiễm lớn hơn 1 thì có thể bùng phát thành dịch lớn; điều này liên quan đến $$\langle k(k-1)\rangle/\langle k\rangle$$, tức tỷ số moment bậc hai. Đuôi nặng làm moment bậc hai rất lớn và có thể kéo ngưỡng về 0 trong giới hạn vô hạn lý tưởng. Đó là một **cơ chế toán học**, không phải lời phán xét kiểu “hub là xấu”, và không tự động đúng cho mọi khảo sát tiếp xúc hữu hạn có hệ số cụm và hộ gia đình.
 
 ### Phổ Laplacian trong một đoạn
 
@@ -180,19 +147,6 @@ Các giá trị riêng $$0=\lambda_1\le\lambda_2\le\cdots$$: $$\lambda_2>0$$ khi
 ### Hoạt động nhóm
 
 Tải (hoặc vẽ) một mạng nhỏ với $$n\le 30$$: (a) vẽ phân bố bậc; (b) so với mạng Erdős–Rényi có cùng $$n$$ và bậc trung bình, về hệ số cụm và độ dài đường đi trung bình; (c) chọn một chỉ số trung tâm và viết ra *nhiệm vụ* mà nó đo. Thảo luận: “gỡ hub để chặn dịch” đúng trong mô hình nào, và sai khi nào?
-
----
-
-## Những nhầm lẫn thường gặp
-
-| Tuyên bố | Chỉnh lại |
-|----------|-----------|
-| “Mạng thực luôn là scale-free.” | Một số mạng có đuôi nặng; cần khớp cẩn thận. |
-| “Độ trung tâm chính là tầm quan trọng.” | Quan trọng cho *nhiệm vụ nào*? |
-| “Small world nghĩa là ai cũng có ảnh hưởng.” | Đường đi ngắn không có nghĩa quyền lực đều nhau. |
-| “Gỡ hub luôn chặn được dịch.” | Phụ thuộc vào mô hình và cách vận hành. |
-| “Đồ thị quan sát được là đầy đủ.” | Thiên lệch do lấy mẫu là chuyện bình thường. |
-| “Mạng thay thế cho cơ chế của chuyên ngành.” | Topology đặt ràng buộc; cơ chế của chuyên ngành vẫn cần. |
 
 ---
 
@@ -220,24 +174,6 @@ Phần này là bản tóm lược; hãy đối chiếu với nguồn gốc và 
 
 ---
 
-## Nguồn video
-
-Hãy dùng video để **định hướng và làm quen với văn hóa nghiên cứu**, đừng dùng thay cho chứng minh hay bài báo gốc khi cần khẳng định điều quan trọng.
-
-**Thứ tự gợi ý**
-
-1. **Ý chính**: Barabási, Network Science: From Abstract to Physical (UiO): [https://www.youtube.com/watch?v=oqOyTdLsq3o](https://www.youtube.com/watch?v=oqOyTdLsq3o).  
-2. **Ý chính**: Barabási, DTU Ørsted Lecture: Architecture of Complexity: [https://www.youtube.com/watch?v=ZmJ9c-daNDY](https://www.youtube.com/watch?v=ZmJ9c-daNDY).  
-3. **Định hướng**: Systems Innovation, Centralized & Scale Free Networks: [https://www.youtube.com/watch?v=qmCrtuS9vtU](https://www.youtube.com/watch?v=qmCrtuS9vtU).  
-
-**Lưu ý về hiện trạng:** đây là lĩnh vực liên ngành đang hoạt động. Các mô hình Erdős–Rényi, small-world và scale-free là mốc so sánh cổ điển; suy luận và động lực trên mạng vẫn là chủ đề nghiên cứu.
-
----
-
-![Frame mẫu video]({{ site.baseurl }}/img/video_research/nonflagships/network-science_oqOyTdLsq3o_thumb.jpg)
-
-*Hình. Khung hình mẫu từ video chính.*
-
 ## Tài liệu tham khảo
 
 1. Newman — *Networks*.
@@ -263,17 +199,8 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 - Wikipedia — Erdős–Rényi model: https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93R%C3%A9nyi_model
 - Wikipedia — Small-world network: https://en.wikipedia.org/wiki/Small-world_network
 
-
-## Hướng đi tiếp
-
-- [Sinh học toán]({{ site.baseurl }}/contents/vi/chapter06/06_04_Mathematical_Biology/) cho động học đằng sau các cạnh tương tác.
-- [Độ phức tạp]({{ site.baseurl }}/contents/vi/chapter06/06_07_Complexity_Theory/) cho độ khó của các bài toán đồ thị.
-- Thực hành: so một mạng thực nhỏ với mạng ER có cùng $$n$$ và bậc trung bình.
-- Đọc: chương đầu của Newman, rồi một bài tổng quan về dịch trên mạng, rồi một bài phê phán thống kê scale-free.
-- Luôn hỏi: *cạnh nghĩa là gì, và ai vắng mặt trong tập đỉnh?*
-
 ## Video tham khảo
 
 - **Xem trước** — [Albert-László Barabási – Network Science: From Abstract to Physical Networks](https://www.youtube.com/watch?v=oqOyTdLsq3o) — UiO Realfagsbiblioteket, tiếng Anh. Xem trước để có cái nhìn chung về khoa học mạng, từ đồ thị trừu tượng đến mạng vật lý.
 - [DTU Ørsted Lecture, Albert-László Barabási, Network Science: Decoding the Architecture of Complexity](https://www.youtube.com/watch?v=ZmJ9c-daNDY) — DTUdk, tiếng Anh. Xem lượt thứ hai, khi ý chính đã rõ, để thấy bức tranh rộng hơn về kiến trúc của các hệ phức tạp.
-- [Centralized & Scale Free Networks](https://www.youtube.com/watch?v=qmCrtuS9vtU) — Systems Innovation Network, tiếng Anh. Góc nhìn bổ sung sau hai video đầu, về mạng tập trung và mạng scale-free.
+- [Centralized & Scale Free Networks](https://www.youtube.com/watch?v=qmCrtuS9vtU) — Systems Innovation Network, tiếng Anh. Cách tiếp cận bổ sung sau hai video đầu, về mạng tập trung và mạng scale-free.

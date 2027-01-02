@@ -7,40 +7,9 @@ lang: en
 categories:
 - chapter06
 ---
-
-Expand the smooth function $$f(g) = e^{-1/g^2}$$ in a Taylor series around $$g = 0$$, and you hit a startling wall: **every single derivative at every order is zero**, so its Taylor series is identically $$0 + 0g + 0g^2 + \cdots$$—completely blind to the function's own existence! In quantum field theory, Feynman diagrams act just like a Taylor series in the coupling $$g$$: they capture small ripples around a vacuum with extraordinary accuracy, yet remain completely blind to a deeper non-perturbative layer of size $$e^{-c/g^2}$$ locked in place by **topology**.
+Expand the smooth function $$f(g) = e^{-1/g^2}$$ in a Taylor series around $$g = 0$$, and you hit a startling wall: **every single derivative at every order is zero**, so its Taylor series is identically $$0 + 0g + 0g^2 + \cdots$$—completely blind to the function's own existence. In quantum field theory, Feynman diagrams act just like a Taylor series in the coupling $$g$$: they capture small ripples around a vacuum with extraordinary accuracy, yet remain completely blind to a deeper non-perturbative layer of size $$e^{-c/g^2}$$ locked in place by **topology**.
 
 Two stars rule this deeper layer: **instantons** (finite-action field configurations carrying a nonzero topological integer that mediate quantum tunneling between vacua) and **quantum anomalies** (classical symmetries broken upon quantization, whose strength is counted by the **topological index of the Dirac operator**). This Bridge essay ties [gauge geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/), [path integrals]({{ site.baseurl }}/contents/en/chapter06/06_20_Path_Integrals_Math_Status/), and the [Atiyah–Singer index theorem]({{ site.baseurl }}/contents/en/chapter08/08_11_Atiyah_Singer_Index/) into one coherent map.
-
----
-
-## Key ideas: What Do Gauge Topology, Instantons, and Index Theory Study?
-
-With undergraduate multivariable calculus, linear algebra, and differential equations, the three mathematical main parts behind this lesson are remarkably intuitive:
-
-### 1. Topology of Maps and Characteristic Classes (Winding & Chern Numbers)
-Picture a rubber band looped tightly around a pole (the circle $$S^1$$): you can wind it 0 times, 1 time, or 2 times before gluing its ends. No continuous stretching can change that integer without cutting the band—it is a **topological invariant** (winding number). In 4D Euclidean spacetime, finite-energy Yang–Mills bundles similarly split into disconnected sectors labeled by an integer $$k \in \mathbb{Z}$$ called the **second Chern number** (instanton number), computed by the curvature integral $$\frac{1}{8\pi^2}\int \operatorname{tr}(F\wedge F)$$.
-
-### 2. Non-Perturbative Analysis and Instantons
-Inside every nonzero topological sector $$k \neq 0$$, the Yang–Mills energy has a rigid lower bound (the Bogomol'nyi bound) proportional to $$|k|$$. Connections that hit that exact minimum are **instantons**. In the Euclidean path integral, instantons act as quantum tunneling bridges between vacua, producing effects of size $$e^{-c/g^2}$$ invisible to every finite order of perturbation theory.
-
-### 3. Atiyah–Singer Index Theory and Quantum Anomalies
-In finite-dimensional linear algebra, any square $$n\times n$$ matrix satisfies $$\dim\ker M = \dim\ker M^\dagger$$ (the difference is always zero). For **elliptic differential operators on infinite-dimensional spaces**—especially the Dirac operator $$D_A$$ coupled to a gauge field $$A$$—the difference $$\operatorname{ind} D_A = \dim\ker D_A - \dim\ker D_A^\dagger$$ can be **nonzero**, and the Atiyah–Singer theorem proves it equals a topological integral (precisely the instanton number $$k$$!). Physically, this mismatch between left- and right-handed zero modes breaks classical chiral symmetry inside the path-integral measure—a **quantum anomaly**.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Define an **instanton** slogan-wise: finite-action classical gauge field with nontrivial topological charge.
-- Explain why topological charge $$k\propto\int\operatorname{tr}(F\wedge F)$$ is stable under continuous deformations (within a class).
-- State what a **quantum anomaly** is: classical symmetry failing at the quantum level.
-- Connect the **chiral anomaly** / zero-mode counting to an **index** of a Dirac operator.
-- Place the $$U(1)$$ problem / $$\theta$$-vacuum discussion at literacy level (not a full QCD treatment).
-- Distinguish rigorous geometric facts (index, Chern numbers) from physical calculations that assume a QFT framework.
-
-**Prerequisites.** [Gauge as geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/); comfort with “kernel dimension” from linear algebra. Atiyah–Singer essay recommended.
 
 ---
 
@@ -66,15 +35,15 @@ To experience both "completing the square for a topological lower bound" and "a 
    $$
    \int_{-1}^{1} (1 - q^2)\,dq = \Bigl[q - \frac{q^3}{3}\Bigr]_{-1}^{1} = \frac{4}{3}.
    $$
-   Hence $$S_E[q] \ge \frac{4}{3}$$, with equality when $$\dot{q} = 1 - q^2$$, solved explicitly by $$q(\tau) = \tanh(\tau)$$—a **1D instanton** (kink) tunneling between vacua with amplitude $$\sim e^{-4/(3\hbar)}$$! In 4D Yang–Mills, writing $$\operatorname{tr}(F\wedge\star F) = \frac{1}{2}\operatorname{tr}\bigl((F \mp \star F)\wedge\star(F \mp \star F)\bigr) \pm \operatorname{tr}(F\wedge F)$$ runs the *exact same trick*.
+   Hence $$S_E[q] \ge \frac{4}{3}$$, with equality when $$\dot{q} = 1 - q^2$$, solved explicitly by $$q(\tau) = \tanh(\tau)$$—a **1D instanton** (kink) tunneling between vacua with amplitude $$\sim e^{-4/(3\hbar)}$$ In 4D Yang–Mills, writing $$\operatorname{tr}(F\wedge\star F) = \frac{1}{2}\operatorname{tr}\bigl((F \mp \star F)\wedge\star(F \mp \star F)\bigr) \pm \operatorname{tr}(F\wedge F)$$ runs the *exact same trick*.
 2. **Why an infinite-dimensional index can be nonzero:** On the Hilbert space of square-summable sequences $$\ell^2(\mathbb{N})$$, take the **right shift operator**
    $$
    S(a_0, a_1, a_2, \dots) = (0, a_0, a_1, a_2, \dots).
    $$
    - Kernel of $$S$$: $$S(a) = 0 \implies a = 0$$, so $$\dim\ker S = 0$$.
    - Its adjoint $$S^\dagger$$ is the **left shift**: $$S^\dagger(a_0, a_1, a_2, \dots) = (a_1, a_2, \dots)$$.
-   - Kernel of $$S^\dagger$$: $$S^\dagger(a) = 0 \iff a_1 = a_2 = \dots = 0$$ while $$a_0$$ is free! Thus $$\ker S^\dagger = \operatorname{span}\{(1,0,0,\dots)\}$$ has $$\dim\ker S^\dagger = 1$$.
-   - Therefore $$\operatorname{ind}(S) = 0 - 1 = -1 \neq 0$$—impossible for any finite square matrix, and completely stable under compact perturbations, capturing the topological spirit of Atiyah–Singer!
+   - Kernel of $$S^\dagger$$: $$S^\dagger(a) = 0 \iff a_1 = a_2 = \dots = 0$$ while $$a_0$$ is free. Thus $$\ker S^\dagger = \operatorname{span}\{(1,0,0,\dots)\}$$ has $$\dim\ker S^\dagger = 1$$.
+   - Therefore $$\operatorname{ind}(S) = 0 - 1 = -1 \neq 0$$—impossible for any finite square matrix, and completely stable under compact perturbations, capturing the topological spirit of Atiyah–Singer.
 
 **Physics use.** In the Euclidean path integral, instantons are non-perturbative saddles contributing factors like $$e^{-8\pi^2/g^2}$$, mediating tunneling between classical vacua and generating $$\theta$$-dependent physics.
 
@@ -100,7 +69,7 @@ Perturbation theory expands around a fixed vacuum sector in powers of a coupling
 
 ## 3. Anomalies: when classical symmetries fail quantumly
 
-A **symmetry of the classical action** need not survive quantization. **Gauge anomalies** destroy the consistency of a gauge theory and must cancel identically (in the Standard Model, anomaly cancellation remarkably locks quark and lepton electric charges together!). By contrast, **global anomalies** and **chiral anomalies** are completely legal and physically measurable.
+A **symmetry of the classical action** need not survive quantization. **Gauge anomalies** destroy the consistency of a gauge theory and must cancel identically (in the Standard Model, anomaly cancellation remarkably locks quark and lepton electric charges together.). By contrast, **global anomalies** and **chiral anomalies** are completely legal and physically measurable.
 
 Famous example: the **chiral (ABJ) anomaly** in theories with fermions—axial current conservation fails quantumly even if the classical Lagrangian looks axially symmetric, explaining the experimental decay rate of the neutral pion into two photons ($$\pi^0 \to \gamma\gamma$$). Triangle diagrams in perturbation theory detect it; modern geometry reads the same obstruction via descent equations and characteristic classes.
 
@@ -154,4 +123,4 @@ Naïve chiral symmetry expectations in QCD suggested a light ninth Goldstone-lik
 1. Coleman — “The uses of instantons” (Erice lectures).  
 2. Nakahara — topology for physicists (selected chapters).  
 3. Atiyah–Singer literature + Abel materials.  
-4. Related lessons above.  
+4. Related lessons above.

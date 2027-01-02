@@ -7,7 +7,6 @@ lang: en
 categories:
 - chapter06
 ---
-
 In classical mechanics, a tossed baseball follows one single parabolic arc—the unique trajectory that makes the *action* $$S[q]$$ stationary. Rethinking the double-slit experiment in the late 1940s, Richard Feynman pushed that picture to a breathtaking extreme: imagine opening three slits, four slits, then punching infinitely many holes through infinitely many screens between start and finish. A quantum particle traveling from $$(q_i,t_i)$$ to $$(q_f,t_f)$$ **does not pick one path—it explores every conceivable path simultaneously**, weighting each trajectory $$q(\cdot)$$ by a spinning unit complex arrow $$\exp\!\bigl(\tfrac{i}{\hbar}S[q]\bigr)$$:
 
 $$
@@ -15,34 +14,6 @@ $$
 $$
 
 As a physical idea, the **path integral** is dazzling: when $$\hbar$$ is small, wildly oscillating phases cancel out away from the classical path, while interference encodes all of quantum mechanics. Yet under the microscope of mathematical analysis, the symbol $$\mathcal{D}q$$ hides a sharp catch: there is **no translation-invariant Lebesgue measure on infinite-dimensional path space**. This lecture cleanly separates **the idea**, **what is already a theorem**, and **what remains heuristic**. Prerequisites: [Hilbert / QM]({{ site.baseurl }}/contents/en/chapter06/06_18_Hilbert_Spectral_QM/); companion: [distributions]({{ site.baseurl }}/contents/en/chapter03/03_12_Distributions_Dirac/).
-
----
-
-## Key ideas: What Do Functional Integration, Infinite-Dimensional Measure Theory, and Asymptotics Study?
-
-When the variable of integration is no longer a point $$x \in \mathbb{R}^n$$ but an entire **continuous curve** $$q: [0,T] \to \mathbb{R}^d$$, three branches of analysis meet:
-
-### 1. Infinite-Dimensional Measure Theory and Wiener Measure
-In $$\mathbb{R}^n$$, a cube of side $$2$$ has volume $$2^n \to \infty$$ as $$n \to \infty$$, while a cube of side $$1/2$$ has volume $$(1/2)^n \to 0$$—so **no uniform "volume" (Lebesgue measure) exists on infinite-dimensional path space**. Norbert Wiener's 1923 breakthrough was to absorb the Gaussian kinetic factor $$e^{-\frac{1}{2}\int \dot{q}^2 dt}$$ *into* the measure itself, producing **Wiener measure**—a completely rigorous probability measure on continuous paths that underpins Brownian motion, quantitative finance (Black–Scholes), and the Feynman–Kac formula for imaginary-time quantum mechanics.
-
-### 2. Stationary Phase and Asymptotic Analysis
-For finite-dimensional oscillatory integrals $$\int e^{iS(x)/\hbar} a(x)\,dx$$ as $$\hbar \to 0$$, asymptotic analysis proves that the dominant contribution comes strictly from neighborhoods of **critical points** $$S'(x_0) = 0$$ (or saddles in imaginary time). Physically, this explains how classical least-action trajectories emerge from quantum interference.
-
-### 3. Time-Slicing (Trotter) and Constructive Field Theory
-To give $$\mathcal{D}q$$ precise meaning, mathematicians discretize time (or all of spacetime) into $$N$$ slices—reducing the path integral to an ordinary $$N$$-variable integral—and study the $$N \to \infty$$ limit via the **Trotter product formula** in quantum mechanics or lattice regularization in constructive QFT.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- State the path-integral slogan and its relation to the classical action $$S$$.
-- Explain stationary-phase / $$\hbar\to 0$$ intuition connecting path integrals to classical mechanics.
-- Distinguish **real-time Feynman integrals**, **imaginary-time (Euclidean) integrals**, and **Wiener measure**.
-- Name at least two rigorous footholds (e.g. Trotter product formula → Schrödinger; Wiener measure for Brownian motion / imaginary time).
-- Place path integrals in QFT: generating functionals, Feynman diagrams, and the open constructive status in 4D ([YM mass gap]({{ site.baseurl }}/contents/en/chapter01/01_10_Yang_Mills_Mass_Gap/)).
-- Critique popular claims that “the path integral is fully rigorous mathematics for all QFTs.”
 
 ---
 
@@ -62,12 +33,12 @@ To see that a path integral is not magic, let us compute the imaginary-time (Euc
    $$
    q_1^2 + (x - q_1)^2 = 2q_1^2 - 2xq_1 + x^2 = 2\Bigl(q_1 - \frac{x}{2}\Bigr)^2 + \frac{x^2}{2}.
    $$
-   Notice that the minimum action occurs right at $$q_1^* = \frac{x}{2}$$—the midpoint on the classical straight-line path!
+   Notice that the minimum action occurs right at $$q_1^* = \frac{x}{2}$$—the midpoint on the classical straight-line path.
 3. **Integrate over all intermediate positions $$q_1 \in (-\infty,\infty)$$** (using $$\int_{-\infty}^{\infty} e^{-u^2/\varepsilon}\,du = \sqrt{\pi\varepsilon}$$):
    $$
    K(0 \to x;\, 2\varepsilon) = \int_{-\infty}^{\infty} \frac{1}{\sqrt{2\pi\varepsilon}}e^{-\frac{q_1^2}{2\varepsilon}} \cdot \frac{1}{\sqrt{2\pi\varepsilon}}e^{-\frac{(x-q_1)^2}{2\varepsilon}}\,dq_1 = \frac{1}{2\pi\varepsilon}\,e^{-\frac{x^2}{4\varepsilon}} \int_{-\infty}^{\infty} e^{-\frac{(q_1 - x/2)^2}{\varepsilon}}\,dq_1 = \frac{1}{\sqrt{4\pi\varepsilon}}\,e^{-\frac{x^2}{4\varepsilon}}.
    $$
-4. **Check the result:** With $$T = 2\varepsilon$$, $$\frac{1}{\sqrt{2\pi T}}e^{-x^2/(2T)}$$ is **exact**—it is the heat kernel solving $$\partial_T u = \frac{1}{2}\partial_x^2 u$$ (standard Brownian motion)! Repeating with $$N$$ slices and sending $$N \to \infty$$ reproduces Wiener measure rigorously.
+4. **Check the result:** With $$T = 2\varepsilon$$, $$\frac{1}{\sqrt{2\pi T}}e^{-x^2/(2T)}$$ is **exact**—it is the heat kernel solving $$\partial_T u = \frac{1}{2}\partial_x^2 u$$ (standard Brownian motion). Repeating with $$N$$ slices and sending $$N \to \infty$$ reproduces Wiener measure rigorously.
 
 **Core mechanism.** Quantum evolution is assembled from **amplitudes of entire trajectories**, weighted by phase $$e^{iS/\hbar}$$ (or $$e^{-S_E/\hbar}$$ in Euclidean time), not only from differential evolution of a wavefunction—though the two pictures match when both are well-defined.
 
@@ -149,4 +120,4 @@ In QFT, path integrals formally compute correlation functions by integrating ove
 1. Feynman & Hibbs — *Quantum Mechanics and Path Integrals* (physics classic).  
 2. Simon — *Functional Integration and Quantum Physics*.  
 3. Glimm & Jaffe — constructive tradition.  
-4. Related lesson: [Hilbert / QM]({{ site.baseurl }}/contents/en/chapter06/06_18_Hilbert_Spectral_QM/), [Instantons]({{ site.baseurl }}/contents/en/chapter06/06_21_Instantons_Anomalies/), [RG]({{ site.baseurl }}/contents/en/chapter06/06_22_Renormalization_Group/), [YM mass gap]({{ site.baseurl }}/contents/en/chapter01/01_10_Yang_Mills_Mass_Gap/).  
+4. Related lesson: [Hilbert / QM]({{ site.baseurl }}/contents/en/chapter06/06_18_Hilbert_Spectral_QM/), [Instantons]({{ site.baseurl }}/contents/en/chapter06/06_21_Instantons_Anomalies/), [RG]({{ site.baseurl }}/contents/en/chapter06/06_22_Renormalization_Group/), [YM mass gap]({{ site.baseurl }}/contents/en/chapter01/01_10_Yang_Mills_Mass_Gap/).

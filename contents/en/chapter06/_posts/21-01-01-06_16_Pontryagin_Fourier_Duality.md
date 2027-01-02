@@ -8,46 +8,9 @@ categories:
 - chapter06
 lesson_type: bridge
 ---
-
 Press a chord on a piano, and your ear hears a single rippling pressure wave in time—yet the sheet music on the stand writes down three crisp, discrete notes at three fixed frequencies. In mathematics and engineering, we usually meet three separate versions of this wave-splitting idea: *Fourier series* for periodic functions, the *Fourier integral transform* on the real line, and the *discrete Fourier transform (DFT/FFT)* for finite arrays on a computer. At first glance they look like three different formulas with three different conventions—until you discover they are all faces of **one single theorem**: **Pontryagin duality**.
 
 Before stepping into sweeping dualities like AdS/CFT holography or Langlands dual groups, Fourier analysis is the one duality every analyst and engineer meets with a complete, airtight proof. Pontryagin's theorem says that any locally compact abelian group $$G$$ can be reconstructed completely from the group of "pure waves" (characters) living on it. This bridge essay connects the dual-space intuition of [Duality as a principle]({{ site.baseurl }}/contents/en/chapter06/06_12_Duality_Principle/) to the frequency world of signals, PDEs, and number theory—giving you full conceptual literacy without needing a year-long course in abstract harmonic analysis.
-
----
-
-## Key ideas: What Are Abstract Harmonic Analysis and Pontryagin Duality?
-
-If you have an undergraduate background in linear algebra, complex numbers, and basic calculus, you already have everything needed to grasp the three main parts behind Pontryagin duality:
-
-### 1. Locally Compact Abelian (LCA) Groups and Haar Measure
-In first-year calculus, we integrate on the real line $$\mathbb{R}$$ using length $$dx$$, which is translation-invariant (shifting an interval $$[a,b]$$ to $$[a+c, b+c]$$ never changes its length). Real-world signals, however, live on many different domains: sampled sequences live on the integers $$\mathbb{Z}$$, periodic waves live on the circle $$S^1$$, and finite computer buffers of length $$N$$ live on the clock group $$\mathbb{Z}/N\mathbb{Z}$$. What unites all four is that they are **locally compact abelian groups** (commutative addition plus well-behaved small neighborhoods). Haar's theorem guarantees that every such group carries an essentially unique translation-invariant measure—Lebesgue integration $$dx$$ on $$\mathbb{R}$$, and simple summation $$\sum$$ on $$\mathbb{Z}$$ or $$\mathbb{Z}/N\mathbb{Z}$$!
-
-### 2. Characters = "Pure Waves"
-Why is the complex exponential $$e^{2\pi i \xi x}$$ the universal building block of linear time-invariant systems? Because it turns addition in time into multiplication of rotations on the unit circle $$S^1$$:
-
-$$
-\chi(x + y) = \chi(x)\,\chi(y), \qquad |\chi(x)| = 1.
-$$
-
-On any LCA group $$G$$, a continuous homomorphism into $$S^1$$ is called a **character**. The set of all characters forms a new group $$\widehat{G}$$—the generalized *frequency domain* of $$G$$.
-
-### 3. Involution and Practical Leverage
-**Pontryagin duality** states that taking the frequency domain of the frequency domain brings you right back home: $$G \cong \widehat{\widehat{G}}$$. That symmetry guarantees the Fourier inversion theorem and turns heavy **convolution** (filtering signals or solving linear PDEs) on $$G$$ into effortless **pointwise multiplication** on $$\widehat{G}$$. Beyond pure math, this exact principle powers MP3 compression, image filtering, fast polynomial multiplication via FFT, and adelic Fourier analysis in modern number theory (Tate's thesis on zeta functions).
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Define the **dual group** of a locally compact abelian group at slogan level (continuous characters to $$S^1$$).
-- State **Pontryagin duality**: $$G\cong\widehat{\widehat G}$$ (natural isomorphism).
-- Explain Fourier transform as “expanding functions on $$G$$ in characters of $$G$$.”
-- Give three examples: $$\mathbb{R}$$, $$\mathbb{Z}$$, finite cyclic $$\mathbb{Z}/n\mathbb{Z}$$.
-- Link discrete/compact swap: discrete $$G$$ ↔ compact $$\widehat G$$.
-- Avoid claiming every “frequency” metaphor is Pontryagin duality.
-
-**Prerequisites.** Linear algebra duals; complex exponentials; idea of a group. Topology of LCA groups stays light.
 
 ---
 
@@ -115,7 +78,7 @@ Let us verify the entire Pontryagin machine by hand on the smallest finite group
    - Multiply pointwise: $$\widehat{f}\cdot\widehat{g} = (6,\ 0,\ -2,\ 0)$$.
 4. **Invert back to $$G$$:** Apply $$(f*g)(n) = \frac{1}{4}\sum_{k=0}^3 (\widehat{f}\widehat{g})(k)\,i^{kn}$$:
    - $$n=0:\ \tfrac{1}{4}(6 - 2) = 1$$; $$n=1:\ \tfrac{1}{4}(6 + 2) = 2$$; $$n=2:\ \tfrac{1}{4}(6 - 2) = 1$$; $$n=3:\ \tfrac{1}{4}(6 + 2) = 2$$.
-   Every single entry matches $$(1, 2, 1, 2)$$! The entire magic boils down to one line: the character identity $$\overline{\chi_k(m + r)} = \overline{\chi_k(m)}\,\overline{\chi_k(r)}$$ splits a coupled double sum into the product of two independent sums.
+   Every single entry matches $$(1, 2, 1, 2)$$ The entire magic boils down to one line: the character identity $$\overline{\chi_k(m + r)} = \overline{\chi_k(m)}\,\overline{\chi_k(r)}$$ splits a coupled double sum into the product of two independent sums.
 
 That table is why Fourier methods solve PDEs and filter signals: hard operations on one side become simple multiplications on the other.
 
@@ -182,7 +145,7 @@ Characters are roots of unity $$\chi_k(m) = e^{2\pi i km/n}$$. The **discrete Fo
 2. Wikipedia — Pontryagin duality; Fourier transform on LCA groups.  
 3. Rudin — *Fourier Analysis on Groups* (classic reference).  
 
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [What is...the dual group?](https://www.youtube.com/watch?v=kE_Wn6g7vz0) — VisualMath, English. Watch first. “What is...the dual group?” orients the lesson’s aim: Define the dual group of a locally compact abelian group at slogan level (continuous characters to S^1).
 - [But what is the Fourier Transform? A visual introduction.](https://www.youtube.com/watch?v=spUNpyF58BY) — 3Blue1Brown, English. A second pass once the main claim is in view: Define the dual group of a locally compact abelian group at slogan level (continuous characters to S^1).

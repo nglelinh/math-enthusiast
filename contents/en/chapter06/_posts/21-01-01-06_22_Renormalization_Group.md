@@ -7,40 +7,9 @@ lang: en
 categories:
 - chapter06
 ---
-
-Picture placing a pot of water and a bar of iron side by side, and heating each right up to its critical phase-transition point (water's liquid–gas critical point at $$374^\circ\text{C}$$, and iron's Curie temperature at $$770^\circ\text{C}$$). Microscopically, they have nothing in common: chaotic $$\text{H}_2\text{O}$$ molecules colliding in one, quantum spins on a metallic crystal lattice in the other. Yet when you measure how physical quantities diverge near criticality, **both systems yield the exact same critical exponents**! Why does nature erase almost every microscopic detail and leave behind a handful of universal numbers?
+Picture placing a pot of water and a bar of iron side by side, and heating each right up to its critical phase-transition point (water's liquid–gas critical point at $$374^\circ\text{C}$$, and iron's Curie temperature at $$770^\circ\text{C}$$). Microscopically, they have nothing in common: chaotic $$\text{H}_2\text{O}$$ molecules colliding in one, quantum spins on a metallic crystal lattice in the other. Yet when you measure how physical quantities diverge near criticality, **both systems yield the exact same critical exponents**. Why does nature erase almost every microscopic detail and leave behind a handful of universal numbers?
 
 The answer is one of the deepest ideas of twentieth-century mathematical physics: the **renormalization group (RG)**. Rather than describing a system at one fixed magnification, RG turns **scale** into a dynamical flow on the space of theories—tracking how effective couplings evolve as you zoom out and blur short-distance ripples. Born from quantum field theory's struggle with infinities and transformed by Kenneth Wilson's theory of critical phenomena (1982 Nobel Prize), RG now unites QFT, statistical mechanics, probability, and geometry. Companions: [path integrals]({{ site.baseurl }}/contents/en/chapter06/06_20_Path_Integrals_Math_Status/), [YM mass gap]({{ site.baseurl }}/contents/en/chapter01/01_10_Yang_Mills_Mass_Gap/), [mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/).
-
----
-
-## Key ideas: What Three Main parts Underlie the Renormalization Group?
-
-If you have seen dynamical systems and probability as an undergraduate, you have already met the spirit of RG in disguise:
-
-### 1. Probability and a Generalized Central Limit Theorem
-Remember the **Central Limit Theorem (CLT)**: take thousands of independent random variables $$X_1, X_2, \dots$$ with almost any distribution (uniform, exponential, bimodal, as long as variance is finite), sum them in blocks, and divide by $$\sqrt{N}$$ to keep the width fixed. Repeating this "block + rescale" map drives every starting distribution to **one single fixed point**: the Gaussian! Every microscopic detail (skewness, kurtosis, higher moments) dies away. **RG** extends this exact idea to **strongly interacting systems**, where the fixed points are non-Gaussian critical theories!
-
-### 2. Dynamical Systems on the Space of Theories
-In RG, the "state space" is the **space of coupling parameters** $$g = (g_1, g_2, \dots)$$. An RG step $$g \mapsto R(g)$$ combines two moves: *coarse-graining* (integrating out short-distance modes) and *rescaling* lengths. (Called a "group" for historical reasons, it is really a *semigroup* since coarse-graining loses fine information.) Linearizing $$R$$ around a **fixed point** $$R(g_*) = g_*$$—just like a Jacobian matrix in ODEs—classifies perturbations into growing (*relevant*, phase-controlling) and decaying (*irrelevant*, creating **universality**).
-
-### 3. Effective Field Theory and Beta Functions
-In high-energy physics, RG explains why chemists do not need Planck-scale quantum gravity ($$10^{-35}\text{ m}$$) to compute molecular bonds: short-distance physics folds into a few effective couplings that "run" with energy scale $$\mu$$ according to the **beta function** $$\beta(g) = \mu\frac{\partial g}{\partial\mu}$$.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Explain **effective theory**: a model valid below a cutoff scale $$\Lambda$$ with finitely many important couplings.
-- State the RG slogan: integrate out short-distance degrees of freedom → flow of couplings $$g(\mu)$$ with scale $$\mu$$.
-- Define **relevant / irrelevant / marginal** operators at slogan level near a fixed point.
-- Connect critical phenomena (correlation length $$\to\infty$$) to RG fixed points and universality.
-- Relate asymptotic freedom in non-abelian gauge theory to an RG flow of the coupling (map-level).
-- Avoid common traps: “renormalization is just sweeping infinities under the rug,” or “RG proves the Clay mass gap.”
-
-**Prerequisites.** Comfort with parameters in models; [distributions]({{ site.baseurl }}/contents/en/chapter03/03_12_Distributions_Dirac/) optional for cutoff language. No QFT course required.
 
 ---
 
@@ -84,10 +53,10 @@ Rather than talking abstractly about "blocking spins," let us compute the **exac
    $$
    \tanh(K') = \tanh^2(K)!
    $$
-3. **Iterate the flow with concrete numbers:** Set $$x = \tanh(K) \in [0, 1]$$. The RG map is simply $$x \mapsto x^2$$!
+3. **Iterate the flow with concrete numbers:** Set $$x = \tanh(K) \in [0, 1]$$. The RG map is simply $$x \mapsto x^2$$
    - Its two fixed points ($$x = x^2$$) are $$x_* = 0$$ (infinite temperature, complete disorder) and $$x_* = 1$$ (zero temperature, perfect order).
-   - Start very cold at $$x_0 = 0.9$$: step 1 gives $$x_1 = 0.81$$, step 2 gives $$x_2 = 0.6561$$, step 3 gives $$x_3 = 0.4305$$, step 4 gives $$x_4 = 0.1853$$, rapidly plunging into $$x_* = 0$$!
-4. **Immediate theorem:** Every positive temperature ($$x_0 < 1$$) flows to complete disorder at long distances—proving in four lines that the 1D Ising model has **no phase transition at any positive temperature**! In 2D and 3D, a third *nontrivial* fixed point $$0 < x_* < 1$$ appears between $$0$$ and $$1$$, and that fixed point is the critical point.
+   - Start very cold at $$x_0 = 0.9$$: step 1 gives $$x_1 = 0.81$$, step 2 gives $$x_2 = 0.6561$$, step 3 gives $$x_3 = 0.4305$$, step 4 gives $$x_4 = 0.1853$$, rapidly plunging into $$x_* = 0$$
+4. **Immediate theorem:** Every positive temperature ($$x_0 < 1$$) flows to complete disorder at long distances—proving in four lines that the 1D Ising model has **no phase transition at any positive temperature**. In 2D and 3D, a third *nontrivial* fixed point $$0 < x_* < 1$$ appears between $$0$$ and $$1$$, and that fixed point is the critical point.
 
 Iterating $$R$$ yields a **flow**. **Fixed points** $$R(g_*)=g_*$$ describe scale-invariant theories. Near $$g_*$$, linearized RG eigenvalues classify perturbations:
 
@@ -151,4 +120,4 @@ RG is an **organizing principle and computational framework**, sometimes elevate
 1. Wilson & Kogut — Renormalization group and the $$\epsilon$$-expansion (classic).  
 2. Cardy — *Scaling and Renormalization in Statistical Physics*.  
 3. Peskin & Schroeder — QFT chapters on renormalization (physics).  
-4. Related lesson: [Path integrals]({{ site.baseurl }}/contents/en/chapter06/06_20_Path_Integrals_Math_Status/), [YM mass gap]({{ site.baseurl }}/contents/en/chapter01/01_10_Yang_Mills_Mass_Gap/), [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/).  
+4. Related lesson: [Path integrals]({{ site.baseurl }}/contents/en/chapter06/06_20_Path_Integrals_Math_Status/), [YM mass gap]({{ site.baseurl }}/contents/en/chapter01/01_10_Yang_Mills_Mass_Gap/), [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/).

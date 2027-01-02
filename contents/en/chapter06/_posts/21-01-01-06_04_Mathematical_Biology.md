@@ -7,7 +7,6 @@ lang: en
 categories:
 - chapter06
 ---
-
 In 1952, already famous for laying the foundations of computer science and helping crack Enigma, Alan Turing published a paper that had nothing to do with computers. He asked why leopards have spots, zebras have stripes, and a uniform sphere of embryonic cells spontaneously breaks symmetry into a living body. He wrote down two deceptively simple reaction–diffusion equations—and watched biological patterns emerge from mathematical instability.
 
 Biology has long been known as a noisy, multi-scale, exception-filled world, the opposite of physics’ clean symmetries. Yet every quantitative claim in biology—when an epidemic will peak, how a gene bursts on and off inside a single cell, or whether predator and prey coexist—ultimately becomes mathematics: rates of change, equilibria, spatial geometry, stochastic processes, and inference from noisy data. **Mathematical biology** is not a single theorem; it is the craft of matching the right mathematical language to the right biological scale.
@@ -15,46 +14,6 @@ Biology has long been known as a noisy, multi-scale, exception-filled world, the
 The hardest virtue here is **honesty about scales**: a clean ODE may describe a well-stirred flask accurately yet fail in solid tissue, while a genome-scale interaction graph can look impressive structurally yet leave dynamics completely underdetermined. This lecture surveys the core modeling families and sharpens your eye for “AI has solved biology” hype.
 
 ---
-
-## Key ideas: What Is Mathematical Biology and What Does It Study?
-
-Whereas classical physics often searches for one universal equation valid everywhere, **Mathematical Biology** works like a cartographer’s workshop producing maps at different resolutions. Depending on the biological scale, the mathematics shifts completely:
-
-1. **Populations & Epidemics (Ordinary Differential Equations — ODEs):** Ignoring individual spatial locations, we track total counts or fractions over time: logistic growth, Lotka–Volterra predator–prey cycles, and compartmental SIR epidemic models.
-2. **Tissues & Morphogenesis (Partial Differential Equations — PDEs):** When space matters—cells migrating, chemicals diffusing across an embryo—reaction–diffusion PDEs capture traveling waves and Turing pattern formation.
-3. **Inside Single Cells (Stochastic Processes — Markov Chains & Master Equations):** When a cell contains only a handful of mRNA molecules, “continuous concentration” breaks down; each reaction is a random jump governed by the chemical master equation.
-4. **Evolution & Systems (Game Theory & Graphs):** Natural selection is not static optimization—the fitness of a strategy depends on *what everyone else is playing* (replicator dynamics), while gene and protein networks form intricate feedback graphs.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Write and interpret a simple **compartment ODE** (e.g., logistic growth or SIR) and explain what “well-mixed” assumes.
-- Describe mass-action chemical kinetics as a system $$\dot x = f(x)$$ built from reaction stoichiometry, and name when stochastic models become essential.
-- State the idea of **Turing pattern formation** (diffusion-driven instability) without claiming it explains every biological pattern.
-- Explain why molecular noise matters in gene regulation using a birth–death or chemical master equation intuition.
-- Distinguish structural network properties (graphs of interactions) from dynamical predictions that require parameters and kinetics.
-- Critique one overclaim about “mathematical models predicting life” or “AI solving biology.”
-
-**Prerequisites.** Elementary ODEs and derivatives; basic probability; comfort with “rate of change” language. Linear algebra helps for multi-variable systems.
-
----
-
-### Short video: SIR epidemics for three values of R₀
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/sir-r0-epidemic_en.mp4"></video>
-</div>
-
-The same SIR model with $$R_0 = 0.8, 1.5, 3$$, starting with 3% infected. Below 1 the outbreak fades; above 1 it grows to a peak, and a larger $$R_0$$ gives a higher, earlier peak and more people infected in total.
-
-
-### Try it yourself: Change R₀ and watch the epidemic
-
-<div class="mex-explainer" data-mex="sir" data-lang="en"></div>
-
 
 ## 1. Populations and compartments: the ODE workhorse
 
@@ -80,7 +39,7 @@ Threshold quantities such as the basic reproduction number $$R_0$$ arise from li
 
 ### Explanation: Computing the SIR Epidemic Peak and Herd Immunity by Hand
 
-People often assume the nonlinear SIR system can only be understood through computer simulation. In fact, one clever division from first-year calculus lets you calculate the **exact height of the epidemic peak** without ever solving for $$I(t)$$ as a function of time!
+People often assume the nonlinear SIR system can only be understood through computer simulation. In fact, one clever division from first-year calculus lets you calculate the **exact height of the epidemic peak** without ever solving for $$I(t)$$ as a function of time.
 
 1. **Find an exact conserved quantity (first integral):** Divide $$\dot I = \beta SI - \gamma I$$ by $$\dot S = -\beta SI$$ to eliminate time $$t$$:
 
@@ -102,7 +61,7 @@ People often assume the nonlinear SIR system can only be understood through comp
      = 1 - \frac{1}{3} + \frac{1}{3}\ln\Bigl(\frac{1/3}{0.97}\Bigr)
      \approx 0.667 + \frac{1}{3}(-1.068) \approx 0.311.
      $$
-     More than **31% of the entire population is infected at the exact same moment**—explaining immediately why healthcare systems strain when $$R_0 = 3$$!
+     More than **31% of the entire population is infected at the exact same moment**—explaining immediately why healthcare systems strain when $$R_0 = 3$$
 
 3. **Herd immunity threshold:** To prevent an outbreak from growing at $$t=0$$, we need $$\dot I(0) \le 0 \Leftrightarrow S_0 \le \frac{1}{R_0}$$. For $$R_0 = 3$$, the minimum vaccinated fraction is
 
@@ -111,6 +70,18 @@ People often assume the nonlinear SIR system can only be understood through comp
    $$
 
 Every number above is an exact theorem *inside the well-mixed SIR model*. In real life, the decisive scientific question is never whether the integral was done right—it is how far real contact networks and changing behavior depart from the well-mixed assumption.
+
+### Short video: SIR epidemics for three values of R₀
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/sir-r0-epidemic_en.mp4"></video>
+</div>
+
+The same SIR model with $$R_0 = 0.8, 1.5, 3$$, starting with 3% infected. Below 1 the outbreak fades; above 1 it grows to a peak, and a larger $$R_0$$ gives a higher, earlier peak and more people infected in total.
+
+### Try it yourself: Change R₀ and watch the epidemic
+
+<div class="mex-explainer" data-mex="sir" data-lang="en"></div>
 
 ## 2. Biochemical networks: stoichiometry and kinetics
 
@@ -220,8 +191,6 @@ Before trusting a simulation, nondimensionalize. Logistic growth has a natural t
 
 ## Knowledge extracted from video research
 
-Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/mathematical-biology/analysis.md`.
-
 ### Status
 
 **Broad applied field.** ODE/PDE population models are classical; stochastic chemical kinetics, spatial pattern formation, and data-driven inference remain active.
@@ -240,32 +209,7 @@ SIR-type compartment models: $$\dot S=-\beta SI$$, $$\dot I=\beta SI-\gamma I$$,
 - Treating ODE forecasts as exact predictions without parameter/structural uncertainty.
 - Ignoring stochastic extinction in small populations.
 
-
 ---
-
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as substitutes for primary proofs or papers when a claim is load-bearing. Full ranking and Mode B notes: `research/video-research/mathematical-biology/`.
-
-**Recommended order**
-
-1. **Orientation** — 3Blue1Brown — Epidemic modeling / differential equations (related DE series): [https://www.youtube.com/watch?v=Kas0tIxDvrg](https://www.youtube.com/watch?v=Kas0tIxDvrg).  
-2. **Foundation** — 3Blue1Brown — Differential equations playlist entry points: [https://www.youtube.com/playlist?list=PLZHQObOWTQDDr3M1VmPZyiHkqHe7pf4Rs](https://www.youtube.com/playlist?list=PLZHQObOWTQDDr3M1VmPZyiHkqHe7pf4Rs).  
-3. **Orientation** — Dr. Trefor Bazett — The MATH of Pandemics &#124; Intro to the SIR Model: [https://www.youtube.com/watch?v=Qrp40ck3WpI](https://www.youtube.com/watch?v=Qrp40ck3WpI).  
-4. **Orientation** — Numberphile — The Coronavirus Curve (SIR): [https://www.youtube.com/watch?v=k6nLfCbAzgo](https://www.youtube.com/watch?v=k6nLfCbAzgo).  
-
-**Status reminder:** **Broad applied field.** ODE/PDE population models are classical; stochastic chemical kinetics, spatial pattern formation, and data-driven inference remain active.
-
----
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/mathematical-biology/transcripts/` · status: `research/video-research/mathematical-biology/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/mathematical-biology_Kas0tIxDvrg_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
 
 ## References and further reading
 
@@ -277,9 +221,6 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 6. Related lessons: [Network science]({{ site.baseurl }}/contents/en/chapter06/06_05_Network_Science/), [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/), [Optimal transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/) (for distribution comparison in data).
 
 ---
-
-
-Full URL bibliography from video research: `research/video-research/mathematical-biology/references.md`.
 
 ### Videos (recommended path)
 
@@ -298,17 +239,7 @@ Full URL bibliography from video research: `research/video-research/mathematical
 
 ### In this collection
 
-- Research pack: `research/video-research/mathematical-biology/` (especially `references.md`, `learning_path.md`).
-
-## Further directions
-
-- **Graphs in vivo:** [Network science]({{ site.baseurl }}/contents/en/chapter06/06_05_Network_Science/) for random-graph models and epidemics on networks.
-- **Learning from data:** [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/) when biological claims are statistical.
-- **Practice:** simulate SIR and a simple birth–death gene circuit; compare ODE mean to stochastic trajectories.
-- **Reading path:** one compartment model chapter + one stochastic gene expression paper + one critical essay on model limits.
-- Ask always: *At which scale is this equation valid?*
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Exponential growth and epidemics](https://www.youtube.com/watch?v=Kas0tIxDvrg) — 3Blue1Brown, English. Watch first. “Exponential growth and epidemics” orients the lesson’s aim: Write and interpret a simple compartment ODE (e.g., logistic growth or SIR) and explain what “well-mixed” assumes.
 - [The MATH of Pandemics &#124; Intro to the SIR Model](https://www.youtube.com/watch?v=Qrp40ck3WpI) — Dr. Trefor Bazett, English. A second pass once the main claim is in view: Write and interpret a simple compartment ODE (e.g., logistic growth or SIR) and explain what “well-mixed” assumes.

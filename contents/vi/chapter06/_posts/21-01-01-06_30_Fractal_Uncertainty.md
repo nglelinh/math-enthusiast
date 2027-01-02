@@ -7,52 +7,15 @@ lang: vi
 categories:
 - chapter06
 ---
-
 Trong bài trước, ta biết nguyên lý bất định cổ điển cấm một làn sóng và biến đổi Fourier của nó cùng chui vào một **khoảng** nhỏ hẹp. Nhưng điều gì xảy ra nếu ta không nhốt sóng vào một khoảng liền mạch, mà cho nó "lẩn trốn" trên một đám **bụi fractal** — giống tập Cantor bị khoét thủng vô số lỗ hổng ở mọi độ phóng đại, trải rộng ra cả đoạn thẳng nhưng tổng độ dài bằng không? Nếu là một viên bi cổ điển nảy giữa các bức tường cong hỗn loạn, nó hoàn toàn có thể bị giam giữ mãi mãi trên một bụi fractal như vậy mà không bao giờ thoát ra ngoài. Còn một **làn sóng lượng tử** thì sao? Liệu nó có thể co mình ẩn nấp mãi trên đám bụi fractal ấy không?
 
-Câu trả lời là **không** — và định lý giải tích Fourier khẳng định điều đó mang tên **nguyên lý bất định fractal** (fractal uncertainty principle, viết tắt **FUP**). Đây là một câu chuyện toán học đang diễn ra ngay trước mắt chúng ta: phiên bản 1 chiều do Jean Bourgain và Semyon Dyatlov chứng minh năm 2016; rồi gần một thập kỷ sau, nghiên cứu sinh Alex Cohen (MIT) giải được phiên bản nhiều chiều dưới điều kiện hình học **tính xốp theo đường thẳng** (*Annals of Mathematics* 2025; bản arXiv 2023), mở đường cho những đột phá mới trong **hỗn loạn lượng tử (quantum chaos)** — dù giả thuyết lớn nhất của ngành là tính ergodic duy nhất lượng tử (QUE) trong trường hợp tổng quát vẫn còn **mở**. Bài đi kèm [nguyên lý bất định]({{ site.baseurl }}/contents/vi/chapter06/06_29_Uncertainty_Principles/).
-
----
-
-## Kiến thức cần nhớ: Giải tích bán cổ điển, Hỗn loạn lượng tử và Bất định fractal đứng trên ba phần chính nào?
-
-Nếu bạn đã quen với biến đổi Fourier, phương trình sóng và hình ảnh tập Cantor từ toán đại học, ba phần chính sau ghép thành toàn cảnh ngành toán học đằng sau FUP:
-
-### 1. Hình học fractal và Tính xốp (Porosity)
-Một tập fractal (như tập Cantor bỏ phần ba giữa) có tổng độ dài bằng $$0$$ nhưng không hề "nằm gọn trong một khoảng nhỏ" — nó trải rộng khắp đoạn $$[0,1]$$, nên bất đẳng thức phương sai cổ điển không xử lý được! Thay vì đo độ dài hay phương sai, hình học fractal dùng khái niệm **tính xốp**: phóng to bất kỳ phần nào của tập ở mọi thang đo, ta luôn tìm thấy một lỗ trống chiếm một tỷ lệ cố định.
-
-### 2. Giải tích bán cổ điển (Semiclassical Analysis)
-Để nối quỹ đạo cổ điển (vị trí $$x$$ và động lượng $$\xi$$ cùng lúc) với sóng lượng tử bước sóng ngắn $$h \ll 1$$, các nhà toán học dùng biến đổi Fourier bán cổ điển:
-
-$$
-(\mathcal{F}_h f)(\xi) = \frac{1}{(2\pi h)^{d/2}} \int_{\mathbb{R}^d} e^{-i x \cdot \xi / h} f(x)\,dx.
-$$
-
-Ở thang bước sóng $$h$$, tập fractal $$X$$ được làm dày thành lân cận $$X(h)$$ bán kính $$h$$. **FUP** khẳng định chuẩn toán tử $$\|\mathbf{1}_{X(h)} \mathcal{F}_h \mathbf{1}_{Y(h)}\| \le C h^\beta$$ tắt dần theo một lũy thừa dương $$\beta > 0$$ khi $$h \to 0$$ — sóng bước sóng ngắn không thể cùng lúc "né mọi lỗ hổng" ở cả hai miền!
-
-### 3. Hỗn loạn lượng tử (Quantum Chaos) và Giả thuyết QUE
-Trên một mặt cong có độ cong âm (mặt hyperbolic), phần lớn quỹ đạo cổ điển quét đều khắp mặt, nhưng vẫn sót lại một bụi fractal các quỹ đạo bị giam giữ. Hỗn loạn lượng tử hỏi liệu các hàm sóng riêng năng lượng cao có bị mắc kẹt trên bụi fractal đó hay buộc phải tràn đều khắp không gian (**tính không định xứ** của Dyatlov–Jin là định lý; còn **phân bố đều tuyệt đối QUE** của Rudnick–Sarnak vẫn là giả thuyết lớn còn mở).
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Nêu **ý chính** của FUP: $$f$$ và $$\hat f$$ không thể cùng tập trung gần một tập fractal xốp.
-- Giải thích **tính xốp** qua tập Cantor bỏ một phần ba ở giữa, và vì sao đó là ràng buộc tập trung mạnh hơn "khoảng nhỏ".
-- Mô tả **vật cản đường thẳng** ở chiều $$\ge 2$$ (một tập chứa cả một đường thẳng có thể "đầy lỗ" nhưng vẫn làm FUP thất bại).
-- Định nghĩa **tính xốp theo đường thẳng** ở mức ý chính, và biết định lý Cohen là FUP dưới giả thiết đó.
-- Phân biệt **định lý** (FUP; kết quả không định xứ của Dyatlov–Jin trên mặt hyperbolic) với **giả thuyết** (QUE của Rudnick–Sarnak).
-- Tránh nói "mọi fractal ở mọi số chiều đều tuân theo FUP".
-
-**Kiến thức nền.** [Nguyên lý bất định]({{ site.baseurl }}/contents/vi/chapter06/06_29_Uncertainty_Principles/); tập Cantor trong bài [fractal]({{ site.baseurl }}/contents/vi/chapter04/04_03_Fractals/); biến đổi Fourier như ở Chương 3. Hình học hyperbolic chỉ cần ở mức hình dung.
+Câu trả lời là **không** — và định lý giải tích Fourier khẳng định điều đó mang tên **nguyên lý bất định fractal** (fractal uncertainty principle, viết tắt **FUP**). Đây là một câu chuyện toán học đang diễn ra ngay trước mắt chúng ta: phiên bản 1 chiều do Jean Bourgain và Semyon Dyatlov chứng minh năm 2016; rồi gần một thập kỷ sau, nghiên cứu sinh Alex Cohen (MIT) giải được phiên bản nhiều chiều dưới điều kiện hình học **tính xốp theo đường thẳng** (*Annals of Mathematics* 2025; bản arXiv 2023), mở đường cho những bước tiến lớn mới trong **hỗn loạn lượng tử (quantum chaos)** — dù giả thuyết lớn nhất của ngành là tính ergodic duy nhất lượng tử (QUE) trong trường hợp tổng quát vẫn còn **mở**. Bài đi kèm [nguyên lý bất định]({{ site.baseurl }}/contents/vi/chapter06/06_29_Uncertainty_Principles/).
 
 ---
 
 ## 1. Từ khoảng đến lỗ ở mọi thang đo
 
-Bất đẳng thức Pauli–Weyl cổ điển cấm một hàm tập trung đồng thời trên hai khoảng nhỏ, một trong không gian và một trong tần số. Nhưng một tập fractal có thể có **độ đo (độ dài) bằng không** mà vẫn trải rộng khắp đoạn $$[0,1]$$ — khiến phương sai của nó không hề nhỏ! Lấy ví dụ **tập Cantor bỏ một phần ba ở giữa**: sau bước $$n$$, ta chỉ còn $$2^n$$ đoạn nhỏ độ dài $$3^{-n}$$, tổng độ dài là $$(2/3)^n \to 0$$, nhưng bên trong *bất kỳ* khoảng con nào ta phóng to lên, luôn có ít nhất một phần ba bị khoét rỗng. Tính chất "luôn có một khoảng trống tỷ lệ cố định ở mọi thang đo từ $$h$$ đến $$1$$" được gọi là **tính xốp (porosity)**.
+Bất đẳng thức Pauli–Weyl cổ điển cấm một hàm tập trung đồng thời trên hai khoảng nhỏ, một trong không gian và một trong tần số. Nhưng một tập fractal có thể có **độ đo (độ dài) bằng không** mà vẫn trải rộng khắp đoạn $$[0,1]$$ — khiến phương sai của nó không hề nhỏ. Lấy ví dụ **tập Cantor bỏ một phần ba ở giữa**: sau bước $$n$$, ta chỉ còn $$2^n$$ đoạn nhỏ độ dài $$3^{-n}$$, tổng độ dài là $$(2/3)^n \to 0$$, nhưng bên trong *bất kỳ* khoảng con nào ta phóng to lên, luôn có ít nhất một phần ba bị khoét rỗng. Tính chất "luôn có một khoảng trống tỷ lệ cố định ở mọi thang đo từ $$h$$ đến $$1$$" được gọi là **tính xốp (porosity)**.
 
 ![Xây Cantor bỏ phần ba giữa, sáu thế hệ]({{ site.baseurl }}/img/chapter_img/fup_cantor_porosity.png)
 
@@ -83,7 +46,7 @@ Bất đẳng thức Pauli–Weyl cổ điển cấm một hàm tập trung đ�
    $$
    \sum_{k \in X} |\hat{v}(k)|^2 \approx 0.4444 + 0.1111 + 0.0034 + 0.0652 = 0.6241 < 1!
    $$
-   Chỉ sau đúng **2 thế hệ** của tập Cantor, gần **38% năng lượng sóng** đã bị biến đổi Fourier đẩy văng ra khỏi $$X$$ để tràn vào các lỗ trống $$\{1, 3, 4, 5, 7\}$$! Khi tăng số thế hệ $$n$$ ($$N = 3^n$$), sự rò rỉ này tích lũy qua mọi thang đo, ép chuẩn toán tử giảm theo lũy thừa $$O(h^\beta)$$:
+   Chỉ sau đúng **2 thế hệ** của tập Cantor, gần **38% năng lượng sóng** đã bị biến đổi Fourier đẩy văng ra khỏi $$X$$ để tràn vào các lỗ trống $$\{1, 3, 4, 5, 7\}$$ Khi tăng số thế hệ $$n$$ ($$N = 3^n$$), sự rò rỉ này tích lũy qua mọi thang đo, ép chuẩn toán tử giảm theo lũy thừa $$O(h^\beta)$$:
 
 $$
 \|\mathbf{1}_{X(h)}\,\mathcal{F}_h\,\mathbf{1}_{Y(h)}\|_{L^2 \to L^2} \le C h^\beta
@@ -105,7 +68,7 @@ Video dài khoảng 3 phút 41 giây. Nội dung: dựng tập Cantor và tính 
 
 Một hạt cổ điển trong bàn bi-a hỗn loạn thường đi khắp bàn. Nhưng trong những trường hợp cực hiếm, nó có thể nảy đi nảy lại mãi giữa vài chướng ngại vật (giống một tia sáng kẹt giữa ba chiếc gương hình tròn). Nếu đánh dấu tất cả các điểm xuất phát tạo ra quỹ đạo không bao giờ thoát ra ngoài, ta thu được một **bụi fractal** xốp: tập các quỹ đạo bị giam giữ.
 
-Hạt lượng tử là sóng, và sóng thì nhiễu xạ, rò rỉ qua khe hở. Câu hỏi Semyon Dyatlov đặt ra là liệu sự rò rỉ đó có bị hình học Fourier ép buộc bằng một định lý chặt chẽ hay không: nếu tập bị giam giữ là fractal xốp, hàm sóng có thể tập trung trên nó cả về vị trí lẫn tần số không? FUP trả lời dứt khoát là **không**. Do đó, trên một mặt hyperbolic compact, một hàm sóng riêng năng lượng cao **không bao giờ có thể né tránh hoàn toàn một miền mở** (dù nhỏ đến đâu): bởi nếu xóa bỏ mọi quỹ đạo cổ điển đi vào miền mở đó, phần còn lại chỉ là một bụi fractal xốp, và FUP cấm sóng co cụm lên phần còn lại ấy! Đây chính là khung lập luận nổi tiếng của **Dyatlov–Jin** (2017) trong hai chiều.
+Hạt lượng tử là sóng, và sóng thì nhiễu xạ, rò rỉ qua khe hở. Câu hỏi Semyon Dyatlov đặt ra là liệu sự rò rỉ đó có bị hình học Fourier ép buộc bằng một định lý chặt chẽ hay không: nếu tập bị giam giữ là fractal xốp, hàm sóng có thể tập trung trên nó cả về vị trí lẫn tần số không? FUP trả lời dứt khoát là **không**. Do đó, trên một mặt hyperbolic compact, một hàm sóng riêng năng lượng cao **không bao giờ có thể né tránh hoàn toàn một miền mở** (dù nhỏ đến đâu): bởi nếu xóa bỏ mọi quỹ đạo cổ điển đi vào miền mở đó, phần còn lại chỉ là một bụi fractal xốp, và FUP cấm sóng co cụm lên phần còn lại ấy. Đây chính là khung lập luận nổi tiếng của **Dyatlov–Jin** (2017) trong hai chiều.
 
 Bức tranh này cũng cho thấy FUP không chỉ là một sự tò mò về tập Cantor. Nó là cỗ máy biến **tập bị giam giữ cổ điển** thành **tính không định xứ lượng tử**.
 
@@ -127,7 +90,7 @@ Bước khó nhất của toàn chứng minh là dựng hàm làm tắt. Nó có
 
 ## 4. Nhiều chiều: đường thẳng phá vỡ phát biểu ngây thơ
 
-Khi bước từ đường thẳng $$\mathbb{R}$$ lên mặt phẳng $$\mathbb{R}^2$$, một cái bẫy hình học bất ngờ lập tức xuất hiện! Xét một đường thẳng đứng $$X = \{(0, y) : y \in \mathbb{R}\}$$. Xét về diện tích 2 chiều, đường thẳng này có diện tích bằng không và trông "đầy lỗ" ở mọi quả cầu 2 chiều! Thế nhưng biến đổi Fourier của một hàm chỉ sống trên đường thẳng đứng $$x = 0$$ lại tập trung hoàn toàn trên **đường thẳng ngang** $$\xi_2 = 0$$ (vì hàm hằng theo $$y$$ có tần số $$\xi_2 = 0$$, còn xung hẹp theo $$x$$ trải rộng theo $$\xi_1$$). Như vậy, **một đường thẳng và đường thẳng vuông góc với nó đều "xốp theo quả cầu"**, nhưng chuẩn toán tử của chúng không hề suy giảm — chúng là phản ví dụ phá vỡ ngay mọi khẩu hiệu cẩu thả kiểu "không thể có hai fractal"!
+Khi bước từ đường thẳng $$\mathbb{R}$$ lên mặt phẳng $$\mathbb{R}^2$$, một cái bẫy hình học bất ngờ lập tức xuất hiện. Xét một đường thẳng đứng $$X = \{(0, y) : y \in \mathbb{R}\}$$. Xét về diện tích 2 chiều, đường thẳng này có diện tích bằng không và trông "đầy lỗ" ở mọi quả cầu 2 chiều. Thế nhưng biến đổi Fourier của một hàm chỉ sống trên đường thẳng đứng $$x = 0$$ lại tập trung hoàn toàn trên **đường thẳng ngang** $$\xi_2 = 0$$ (vì hàm hằng theo $$y$$ có tần số $$\xi_2 = 0$$, còn xung hẹp theo $$x$$ trải rộng theo $$\xi_1$$). Như vậy, **một đường thẳng và đường thẳng vuông góc với nó đều "xốp theo quả cầu"**, nhưng chuẩn toán tử của chúng không hề suy giảm — chúng là phản ví dụ phá vỡ ngay mọi khẩu hiệu cẩu thả kiểu "không thể có hai fractal".
 
 Tam giác Sierpiński và nhiều thảm Sierpiński quen thuộc chứa trọn các đoạn thẳng dài (như cạnh đáy). Những tập đó trông rất thưa thớt trong mặt phẳng nhưng vẫn làm FUP ngây thơ thất bại, chính vì hiệu ứng đường thẳng này.
 
@@ -141,13 +104,13 @@ Cách Alex Cohen vượt qua là **loại trừ chính xác họ phản ví dụ
 
 ## 5. Tính xốp theo đường thẳng và định lý Cohen
 
-**Tính xốp theo đường thẳng (line porosity — ý chính).** Thay vì chỉ đòi hỏi mỗi hình tròn chứa một lỗ trống, hãy vẽ **một đường thẳng bất kỳ** theo mọi phương cắt qua tập fractal. Tập được gọi là *xốp theo đường thẳng* nếu trên mọi đường thẳng thử ấy, ở mọi thang đo, ta đều liên tục bắt gặp những đoạn trống có tỷ lệ kích thước cố định. Điều kiện này lập tức cấm tập chứa trọn bất kỳ đường thẳng hay đoạn thẳng dài nào! Một thảm Sierpiński nếu bị đục bỏ thêm một số ô để phá vỡ mọi đường thẳng xuyên suốt thì có thể thỏa mãn tính xốp theo đường thẳng; còn thảm thông thường thì không nhất thiết.
+**Tính xốp theo đường thẳng (line porosity — ý chính).** Thay vì chỉ đòi hỏi mỗi hình tròn chứa một lỗ trống, hãy vẽ **một đường thẳng bất kỳ** theo mọi phương cắt qua tập fractal. Tập được gọi là *xốp theo đường thẳng* nếu trên mọi đường thẳng thử ấy, ở mọi thang đo, ta đều liên tục bắt gặp những đoạn trống có tỷ lệ kích thước cố định. Điều kiện này lập tức cấm tập chứa trọn bất kỳ đường thẳng hay đoạn thẳng dài nào. Một thảm Sierpiński nếu bị đục bỏ thêm một số ô để phá vỡ mọi đường thẳng xuyên suốt thì có thể thỏa mãn tính xốp theo đường thẳng; còn thảm thông thường thì không nhất thiết.
 
 ![Trái: đường nằm trong tập. Phải: mọi đường thử đều bị khuyết]({{ site.baseurl }}/img/chapter_img/fup_line_porosity.png)
 
 *Hình. Giả thiết hình học bổ sung làm cho FUP nhiều chiều trở nên khả thi. (Đây là sơ đồ; định nghĩa trong bài báo mang tính định lượng.)*
 
-**Định lý (Cohen, arXiv:2305.05022; *Annals of Mathematics* **202** (2025)).** Một tập fractal trong $$\mathbb{R}^d$$ thỏa tính xốp theo đường thẳng thì tuân theo một nguyên lý bất định fractal (với chuẩn suy giảm $$O(h^\beta)$$). Nguyên liệu đột phá chính là **định lý nhân tử Beurling–Malliavin nhiều chiều**: hàm làm tắt được dựng lại cho hàm nhiều biến — điều từng bị nhiều chuyên gia bi quan cho là bất khả thi tại hội thảo IAS năm 2016!
+**Định lý (Cohen, arXiv:2305.05022; *Annals of Mathematics* **202** (2025)).** Một tập fractal trong $$\mathbb{R}^d$$ thỏa tính xốp theo đường thẳng thì tuân theo một nguyên lý bất định fractal (với chuẩn suy giảm $$O(h^\beta)$$). Nguyên liệu bước tiến lớn chính là **định lý nhân tử Beurling–Malliavin nhiều chiều**: hàm làm tắt được dựng lại cho hàm nhiều biến — điều từng bị nhiều chuyên gia bi quan cho là bất khả thi tại hội thảo IAS năm 2016.
 
 Đây là một định lý đã công bố chính thức, không phải tin đồn hay thông báo sơ bộ. Bài viết trên Quanta kể lại lịch sử thú vị của chứng minh (từ ghi chú của Bourgain đến luận án của Cohen). Trong tuyển tập, ta chỉ cần nắm phát biểu và giả thiết hình học, không cần dựng lại hàm nhân tử.
 
@@ -181,4 +144,3 @@ Mục tiêu mạnh hơn nữa là **tính ergodic duy nhất lượng tử** (qu
 - Bourgain–Dyatlov — [Spectral gaps without the pressure condition](https://arxiv.org/abs/1612.09040) (FUP 1D như dụng cụ).
 - Shalma Wegsman — [Graduate Student Proves a Quantum Uncertainty Principle for Fractals](https://www.quantamagazine.org/graduate-student-proves-the-fractal-uncertainty-principle-20260812/), *Quanta*, 12/08/2026 (truy cập 2026-08-19).
 - [Literacy bất định]({{ site.baseurl }}/contents/vi/chapter06/06_29_Uncertainty_Principles/); [Wang]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/); [fractal]({{ site.baseurl }}/contents/vi/chapter04/04_03_Fractals/); [chaos]({{ site.baseurl }}/contents/vi/chapter04/04_05_Chaos/).
-- Gói: `research/video-research/uncertainty-principles/`.

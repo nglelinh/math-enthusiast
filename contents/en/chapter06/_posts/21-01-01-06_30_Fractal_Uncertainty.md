@@ -7,46 +7,9 @@ lang: en
 categories:
 - chapter06
 ---
-
 In the previous lesson, we saw that classical uncertainty forbids a wave and its Fourier transform from squeezing into two small **intervals**. Now imagine a trickier hiding place: instead of a solid interval, let the wave hide on **fractal dust**—like the Cantor set, riddled with gaps at every magnification, spanning the entire unit interval yet having total length zero. A classical billiard ball bouncing between curved obstacles can stay trapped forever on such fractal dust without ever escaping. Can a **quantum wave** do the same?
 
 The answer is **no**—and the Fourier-analytic theorem that forces the wave to leak out is the **fractal uncertainty principle (FUP)**. This is live frontier mathematics unfolding right before our eyes: Jean Bourgain and Semyon Dyatlov proved the 1D version in 2016; nearly a decade later, MIT graduate student Alex Cohen proved the higher-dimensional version under the geometric condition of **line porosity** (*Annals of Mathematics* 2025; arXiv 2023), unlocking new breakthroughs in **quantum chaos**—while the field's grand dream, general quantum unique ergodicity (QUE), remains **open**. Companion to [uncertainty literacy]({{ site.baseurl }}/contents/en/chapter06/06_29_Uncertainty_Principles/).
-
----
-
-## Key ideas: What Three Main parts Support the Fractal Uncertainty Principle?
-
-With undergraduate Fourier transforms, wave equations, and the Cantor set, three main parts explain why FUP is one of the hottest tools in modern analysis:
-
-### 1. Fractal Geometry and Porosity
-A fractal like the middle-thirds Cantor set has zero length yet spans all of $$[0,1]$$, so classical variance inequalities fail to rule it out! Instead of length or variance, fractal geometry measures **porosity**: zoom in on *any* piece at *any* scale, and you always find a missing gap occupying a fixed fraction of that interval.
-
-### 2. Semiclassical Analysis
-To connect classical phase space (position $$x$$ and momentum $$\xi$$ together) with short-wavelength quantum waves ($$h \ll 1$$), analysts use the semiclassical Fourier transform:
-
-$$
-(\mathcal{F}_h f)(\xi) = \frac{1}{(2\pi h)^{d/2}} \int_{\mathbb{R}^d} e^{-i x \cdot \xi / h} f(x)\,dx.
-$$
-
-At wavelength $$h$$, a fractal $$X$$ is thickened to its $$h$$-neighborhood $$X(h)$$. **FUP** asserts a power-law operator-norm decay $$\|\mathbf{1}_{X(h)}\mathcal{F}_h\mathbf{1}_{Y(h)}\| \le C h^\beta$$ ($$\beta > 0$$) as $$h \to 0$$—a short-wavelength wave cannot simultaneously dodge the gaps in both space and frequency!
-
-### 3. Quantum Chaos and the QUE Conjecture
-On a negatively curved (hyperbolic) manifold, most classical trajectories wander everywhere, yet a porous fractal dust of trapped trajectories remains. Quantum chaos asks whether high-energy eigenfunctions delocalize away from those traps (**Dyatlov–Jin delocalization** is a theorem) or even equidistribute completely (**Rudnick–Sarnak QUE**, still a major open conjecture).
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- State the FUP **slogan**: $$f$$ and $$\hat f$$ cannot both live near porous fractal sets.
-- Explain **porosity** with the middle-thirds Cantor set, and why that is a stronger concentration constraint than “small interval.”
-- Describe the **line obstruction** in dimension $$\ge 2$$ (a set containing a full line can be “full of holes” yet fail FUP).
-- Define **line porosity** at slogan level and name Cohen’s theorem as FUP under that hypothesis.
-- Separate **theorem** (FUP; Dyatlov–Jin delocalization on hyperbolic surfaces) from **conjecture** (Rudnick–Sarnak QUE).
-- Avoid “every fractal in every dimension obeys FUP.”
-
-**Prerequisites.** [Uncertainty principles]({{ site.baseurl }}/contents/en/chapter06/06_29_Uncertainty_Principles/); the Cantor set from [fractals]({{ site.baseurl }}/contents/en/chapter04/04_03_Fractals/); Fourier as in Chapter 3. Hyperbolic geometry stays at picture level.
 
 ---
 
@@ -81,7 +44,7 @@ To see FUP work with concrete numbers, take the 2nd-generation discrete Cantor s
    $$
    \sum_{k \in X} |\hat{v}(k)|^2 \approx 0.4444 + 0.1111 + 0.0034 + 0.0652 = 0.6241 < 1!
    $$
-   After just **two generations**, nearly **38% of the wave's energy** has leaked straight into the Cantor gaps $$\{1, 3, 4, 5, 7\}$$! As the number of generations grows ($$N = 3^n$$), this leakage compounds across every scale, driving the operator norm down by a power law:
+   After just **two generations**, nearly **38% of the wave's energy** has leaked straight into the Cantor gaps $$\{1, 3, 4, 5, 7\}$$ As the number of generations grows ($$N = 3^n$$), this leakage compounds across every scale, driving the operator norm down by a power law:
 
 $$
 \|\mathbf{1}_{X(h)}\,\mathcal{F}_h\,\mathbf{1}_{Y(h)}\|_{L^2 \to L^2} \le C h^\beta
@@ -179,4 +142,3 @@ A stronger dream is **quantum unique ergodicity (QUE)**: chaotic eigenfunctions 
 - Bourgain–Dyatlov — [Spectral gaps without the pressure condition](https://arxiv.org/abs/1612.09040) (1D FUP as a tool).
 - Shalma Wegsman — [Graduate Student Proves a Quantum Uncertainty Principle for Fractals](https://www.quantamagazine.org/graduate-student-proves-the-fractal-uncertainty-principle-20260812/), *Quanta*, 12 Aug 2026 (accessed 2026-08-19).
 - [Uncertainty literacy]({{ site.baseurl }}/contents/en/chapter06/06_29_Uncertainty_Principles/); [Wang]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/); [fractals]({{ site.baseurl }}/contents/en/chapter04/04_03_Fractals/); [chaos]({{ site.baseurl }}/contents/en/chapter04/04_05_Chaos/).
-- Pack: `research/video-research/uncertainty-principles/`.

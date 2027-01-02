@@ -7,7 +7,6 @@ lang: vi
 categories:
 - chapter06
 ---
-
 Hãy tưởng tượng hai nhà thám hiểm bước vào cùng một căn phòng tối từ hai cánh cửa khác nhau và viết ra hai cuốn sổ tay bằng hai thứ tiếng hoàn toàn xa lạ. Một người đo đạc góc cạnh và đường cong hình học; người kia chỉ viết phương trình đại số. Thế nhưng khi có một "từ điển dịch thuật" đặt hai cuốn sổ cạnh nhau, mỗi bài toán hóc búa đến mức tuyệt vọng trong sổ của người thứ nhất lại hóa thành một phép tính gọn lỏn trong sổ của người thứ hai.
 
 Trong toán học và vật lý hiện đại, hiện tượng "từ điển hai thế giới" ấy không phải chuyện tình cờ hiếm gặp — nó xuất hiện ở khắp mọi nơi, đến mức Michael Atiyah từng nhận xét:
@@ -18,33 +17,6 @@ Trong toán học và vật lý hiện đại, hiện tượng "từ điển hai
 Từ "đối ngẫu" (duality) mang tầm vóc tương đương trong vật lý: hai lý thuyết có hình hài, chiều không gian hay hằng số tương tác khác hẳn nhau lại mô tả cùng một thực tại vật lý, và chế độ tương tác mạnh khó tính ở bên này lại biến thành chế độ tương tác yếu dễ tính ở bên kia. Bài này là **bản đồ toàn cảnh của nguyên lý đối ngẫu**: từ không gian đối ngẫu và biến đổi Fourier, qua đối ngẫu Poincaré và đại số–hình học, đến nhóm đối ngẫu Langlands, đối xứng gương, đối ngẫu điện–từ và AdS/CFT. Mỗi mục đều ghi rõ trạng thái: định lý đã đóng đinh, giả thuyết sâu, hay khẩu hiệu dẫn đường.
 
 Nên đọc sau bài [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/). Bài có liên kết sang [chương trình Langlands]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/), [Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/), và giải tích gauge ([Uhlenbeck]({{ site.baseurl }}/contents/vi/chapter08/08_04_Uhlenbeck_Gauge/)). Các bài đọc sâu (đối xứng gương, AdS/CFT, Langlands hình học) nằm ở sau; ở đây mục tiêu là **nhìn tất cả dưới một mái nhà** và biết đọc đúng từng loại.
-
----
-
-## Kiến thức cần nhớ: Nguyên lý đối ngẫu là gì và nghiên cứu những gì?
-
-Khác với giải tích hay đại số tuyến tính là một *ngành* cụ thể, **Nguyên lý Đối ngẫu** (Duality Principle) là một **kiến trúc tư duy xuyên ngành** trải khắp toán học và vật lý lý thuyết. Để một người tốt nghiệp đại học không bị choáng trước hàng chục cái tên (Pontryagin, Poincaré, Gelfand, Langlands, S/T, AdS/CFT), hãy gom chúng về **ba cấp độ tăng dần**:
-
-1. **Đối ngẫu tuyến tính và giải tích (Cấp độ công cụ):** Không gian đối ngẫu $$V^*$$ (vector ↔ phép đo tuyến tính), quy hoạch tuyến tính gốc–đối ngẫu (phân bổ nguồn lực ↔ đặt giá bóng), và biến đổi Fourier / Pontryagin (thời gian/vị trí ↔ tần số).
-2. **Đối ngẫu cấu trúc trong toán thuần túy (Cấp độ hình học – đại số):** Đối ngẫu Poincaré ghép các bậc đồng điều–đối đồng điều bù nhau trên đa tạp; đối ngẫu Gelfand và $$\mathrm{Spec}$$ biến *không gian hình học* thành *đại số các hàm* trên nó và ngược lại; lý thuyết Galois đảo ngược thứ tự giữa trường mở rộng và nhóm đối xứng.
-3. **Đối ngẫu giữa hai lý thuyết (Cấp độ biên giới Toán – Vật lý):** Đối xứng gương (hình học symplectic ↔ hình học phức), Chương trình Langlands (tự đẳng cấu ↔ Galois), đối ngẫu S và T trong lý thuyết trường/dây (mạnh ↔ yếu, lớn ↔ nhỏ), và AdS/CFT (hấp dẫn trong khối ↔ lý thuyết trường trên biên).
-
-Một ví dụ kinh điển giúp thấy ngay sức mạnh của đối ngẫu: năm 1941, Kramers và Wannier phát hiện mô hình từ tính Ising 2D ở **nhiệt độ cao** (dễ khai triển gần đúng) lại đối ngẫu chính xác với chính nó ở **nhiệt độ thấp**. Nếu hệ chỉ có đúng một điểm chuyển pha, thì điểm đó bắt buộc phải là **điểm tự đối ngẫu** — nhờ đó họ tính ra chính xác nhiệt độ tới hạn $$T_c$$ mà *không hề cần giải mô hình*!
-
----
-
-## Mục tiêu học tập
-
-Sau bài này bạn có thể:
-
-- Phát biểu cẩn thận, trong một câu, toán học thường hiểu **đối ngẫu** là gì (một phép ghép cặp, một phép đối hợp, hoặc một tương đương đảo chiều mũi tên / đổi sang chiều bù).
-- Nêu ba ví dụ toán học ở các tầng khác nhau (ví dụ: không gian đối ngẫu, đối ngẫu Poincaré, đối ngẫu Gelfand / Spec giữa không gian và đại số).
-- Nêu ba ví dụ vật lý (đối ngẫu điện–từ; đối ngẫu T hoặc S ở mức ý chính; AdS/CFT như nguyên lý toàn ảnh).
-- Giải thích vì sao đối ngẫu **hữu ích**: đòn bẩy tính toán, phân loại, và gộp "hai lý thuyết" thành một.
-- Tránh coi mọi phép đối ngẫu là định lý đã chứng minh, và tránh nhầm đối xứng thông thường của một Lagrangian với sự tương đương của hai lý thuyết.
-- Chỉ ra ít nhất hai chỗ trong tuyển tập đã có đối ngẫu (nhóm đối ngẫu Langlands; định lý chỉ số / lớp đặc trưng).
-
-**Kiến thức cần có.** Đại số tuyến tính (biết không gian đối ngẫu là có lợi); giải tích nhiều biến. Tôpô và lý thuyết trường lượng tử **không** bắt buộc; nắm ý chính và khái niệm ghép cặp là đủ. Nên đọc kèm bài vật lý toán để có bối cảnh về phương trình đạo hàm riêng và lý thuyết trường lượng tử.
 
 ---
 
@@ -89,7 +61,7 @@ $$
 \widehat G = \mathrm{Hom}(G,S^1)
 $$
 
-qua đẳng cấu tự nhiên $$G\cong\widehat{\widehat G}$$. Nhóm rời rạc đối ngẫu với nhóm compact và ngược lại (chẳng hạn vòng tròn $$S^1$$ đối ngẫu với tập số nguyên $$\mathbb{Z}$$ — đó chính là lý do hàm tuần hoàn khai triển thành chuỗi Fourier rời rạc!). Đây là nền tảng cấu trúc của giải tích điều hòa cổ điển, và là khuôn mẫu cho ý "không gian ↔ hàm trên đối ngẫu".
+qua đẳng cấu tự nhiên $$G\cong\widehat{\widehat G}$$. Nhóm rời rạc đối ngẫu với nhóm compact và ngược lại (chẳng hạn vòng tròn $$S^1$$ đối ngẫu với tập số nguyên $$\mathbb{Z}$$ — đó chính là lý do hàm tuần hoàn khai triển thành chuỗi Fourier rời rạc.). Đây là nền tảng cấu trúc của giải tích điều hòa cổ điển, và là khuôn mẫu cho ý "không gian ↔ hàm trên đối ngẫu".
 
 ### Video ngắn: Biến đổi Legendre: điểm và tiếp tuyến
 
@@ -125,7 +97,7 @@ $$
 
 ### Gelfand và hình học đại số
 
-**Đối ngẫu Gelfand** (ý chính): mỗi không gian Hausdorff compact tương ứng với C*-đại số giao hoán các hàm liên tục trên nó, và không gian được khôi phục như phổ các đặc trưng của đại số. **Hình học đại số** ghép vành giao hoán với lược đồ affine qua $$\mathrm{Spec}$$: đại số hàm ↔ không gian hình học (điểm của không gian ứng với iđêan cực đại của vành hàm!). Hình học không giao hoán cố ý giữ lại phía đại số ngay cả khi không còn không gian cổ điển nào.
+**Đối ngẫu Gelfand** (ý chính): mỗi không gian Hausdorff compact tương ứng với C*-đại số giao hoán các hàm liên tục trên nó, và không gian được khôi phục như phổ các đặc trưng của đại số. **Hình học đại số** ghép vành giao hoán với lược đồ affine qua $$\mathrm{Spec}$$: đại số hàm ↔ không gian hình học (điểm của không gian ứng với iđêan cực đại của vành hàm.). Hình học không giao hoán cố ý giữ lại phía đại số ngay cả khi không còn không gian cổ điển nào.
 
 ### Galois và thứ tự
 
@@ -153,7 +125,7 @@ Một số phát biểu đã là định lý cho các họ đặc biệt; chươ
 
 ### Đối ngẫu điện–từ
 
-Lý thuyết Maxwell (trong chân không, với đơn vị thích hợp) đối xử đối xứng giữa điện và từ: thay $$(\mathbf{E}, \mathbf{B}) \mapsto (\mathbf{B}, -\mathbf{E})$$, hệ phương trình vẫn y nguyên! Toán tử sao Hodge trên cường độ trường phát biểu điều này chính xác: $$F$$ và $$\star F$$. **Montonen–Olive** và các công trình sau mở rộng đối ngẫu điện–từ sang lý thuyết gauge không giao hoán: điện tích và đơn cực từ đổi vai cho nhau, thường kèm theo **mạnh ↔ yếu**. Đó là mầm mống của **đối ngẫu S**.
+Lý thuyết Maxwell (trong chân không, với đơn vị thích hợp) đối xử đối xứng giữa điện và từ: thay $$(\mathbf{E}, \mathbf{B}) \mapsto (\mathbf{B}, -\mathbf{E})$$, hệ phương trình vẫn y nguyên. Toán tử sao Hodge trên cường độ trường phát biểu điều này chính xác: $$F$$ và $$\star F$$. **Montonen–Olive** và các công trình sau mở rộng đối ngẫu điện–từ sang lý thuyết gauge không giao hoán: điện tích và đơn cực từ đổi vai cho nhau, thường kèm theo **mạnh ↔ yếu**. Đó là mầm mống của **đối ngẫu S**.
 
 ### Đối ngẫu S và đối ngẫu T (ý chính trong lý thuyết dây / lý thuyết trường lượng tử)
 
@@ -186,14 +158,14 @@ Chất cách điện tôpô, anyon và việc khớp dị thường (anomaly mat
    - Đặc trưng Euler bất biến: $$V - E + F = 8 - 12 + 6 = 2 = 6 - 12 + 8 = V' - E' + F'$$.
    - Lấy đối ngẫu thêm một lần nữa (tâm 8 mặt bát diện đều), ta quay về đúng khối lập phương ($$D^2 = \mathrm{id}$$).
 
-2. **Đối ngẫu Kramers–Wannier: tìm chính xác nhiệt độ chuyển pha Ising 2D mà không cần giải mô hình!**
+2. **Đối ngẫu Kramers–Wannier: tìm chính xác nhiệt độ chuyển pha Ising 2D mà không cần giải mô hình.**
    Trên lưới vuông 2D, mô hình từ tính Ising có tham số tương tác không thứ nguyên $$K = \frac{J}{k_B T}$$ ($$K$$ nhỏ ứng với nhiệt độ cao, $$K$$ lớn ứng với nhiệt độ thấp). Năm 1941, Kramers và Wannier chứng minh hàm phân hoạch ở nhiệt độ thấp $$K$$ tỷ lệ với chính hàm phân hoạch ở nhiệt độ cao $$K^*$$, liên hệ qua phép đối hợp:
 
    $$
    \sinh(2K)\,\sinh(2K^*) = 1.
    $$
 
-   Nếu mô hình có **duy nhất một điểm chuyển pha** $$K_c$$, thì ảnh đối ngẫu của nó cũng phải là điểm chuyển pha, suy ra $$K_c$$ buộc phải là **điểm tự đối ngẫu** $$K_c = K_c^*$$! Giải tay ngay lập tức:
+   Nếu mô hình có **duy nhất một điểm chuyển pha** $$K_c$$, thì ảnh đối ngẫu của nó cũng phải là điểm chuyển pha, suy ra $$K_c$$ buộc phải là **điểm tự đối ngẫu** $$K_c = K_c^*$$ Giải tay ngay lập tức:
 
    $$
    \sinh(2K_c) = 1
@@ -211,7 +183,7 @@ Chất cách điện tôpô, anyon và việc khớp dị thường (anomaly mat
    \frac{k_B T_c}{J} = \frac{2}{\ln(1 + \sqrt{2})} \approx 2.269.
    $$
 
-Ba năm sau, Lars Onsager mới giải chính xác toàn bộ mô hình Ising 2D bằng công trình khổng lồ — và nhiệt độ tới hạn khớp đến từng chữ số với phép tính 3 dòng bằng đối ngẫu ở trên!
+Ba năm sau, Lars Onsager mới giải chính xác toàn bộ mô hình Ising 2D bằng công trình khổng lồ — và nhiệt độ tới hạn khớp đến từng chữ số với phép tính 3 dòng bằng đối ngẫu ở trên.
 
 ## 7. Vì sao đối ngẫu thay đổi cách làm việc
 
@@ -255,19 +227,6 @@ AdS/CFT                 hấp dẫn bulk ↔ QFT biên
 
 ---
 
-## 10. Những nhầm lẫn thường gặp
-
-| Khẳng định | Chỉnh lại |
-|------------|-----------|
-| "Đối ngẫu = đối xứng của một Lagrangian." | Thường là **tương đương giữa hai lý thuyết**, không phải đối xứng thông thường của một hàm tác dụng. |
-| "Mọi đối ngẫu đều là phép đối hợp $$D^2=\mathrm{id}$$." | Đó là trường hợp lý tưởng; đôi khi chỉ dựng được một chiều, hoặc lấy đối ngẫu hai lần cho ra đối tượng lớn hơn. |
-| "Đối xứng gương luôn là đối ngẫu T." | SYZ gợi ý đối ngẫu T trên xuyến; đối xứng gương thuần nhất rộng hơn và mang tính phạm trù. |
-| "Langlands / AdS–CFT là định lý đã xong." | Đó là các chương trình với một số phần đã chứng minh; đừng phóng đại. |
-| "Đối ngẫu Poincaré = định lý chỉ số." | Hai ý tôpô có họ hàng; định lý chỉ số là đẳng thức giữa hai bất biến của một toán tử elliptic. |
-| "Đối ngẫu trong vật lý chỉ có ở lý thuyết dây." | Lý thuyết Maxwell, mô hình Ising, vật lý chất rắn, lý thuyết trường siêu đối xứng đều có đối ngẫu. |
-
----
-
 ## Tài liệu tham khảo
 
 1. Wikipedia — [Duality (mathematics)](https://en.wikipedia.org/wiki/Duality_(mathematics)).  
@@ -291,7 +250,6 @@ AdS/CFT                 hấp dẫn bulk ↔ QFT biên
   - [Geometric Langlands & S-duality]({{ site.baseurl }}/contents/vi/chapter06/06_15_Geometric_Langlands_SDuality/): liên kết Kapustin–Witten  
 - **Bài liên quan:** [Pontryagin & Fourier]({{ site.baseurl }}/contents/vi/chapter06/06_16_Pontryagin_Fourier_Duality/), [bài ngắn về Witten]({{ site.baseurl }}/contents/vi/chapter06/06_17_Witten_Physics_Math/)  
 - **Bài thực hành:** [Vẽ từ điển đối ngẫu]({{ site.baseurl }}/contents/vi/chapter07/07_10_Explore_Duality_Dictionary/)  
-- **Gói nghiên cứu:** `research/video-research/mirror-symmetry/`, `ads-cft/`, `geometric-langlands-sduality/`.  
 - **Thói quen nên có:** ghi ba cột: *cặp đối ngẫu / đổi gì / định lý hay giả thuyết*.  
 - **Câu hỏi thảo luận:** Lý thuyết chỉ số có phải là một phép đối ngẫu không? (Chỉ số giải tích = chỉ số tôpô là một *đẳng thức giữa hai bất biến*; gần với đối ngẫu, nhưng không phải là tương đương giữa hai lý thuyết.)
 

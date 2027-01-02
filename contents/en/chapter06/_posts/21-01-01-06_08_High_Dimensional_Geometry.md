@@ -8,39 +8,7 @@ categories:
 - chapter06
 ---
 
-Imagine buying a 100-dimensional orange of radius 10 cm with a peel 1 cm thick. For a familiar 3D orange at the market, the edible pulp makes up over $$72\%$$ of the volume. In 100 dimensions, however, the edible interior shrinks to $$0.9^{100} \approx 0.0027\%$$—meaning **more than 99.997% of the orange is peel**! Even stranger: pick two random arrows in 1000-dimensional space, and with overwhelming probability they will meet at almost a right angle, within a couple of degrees of $$90^\circ$$.
-
-Human brains evolved to navigate two and three dimensions, so everyday geometric intuition routinely betrays us inside $$\mathbb{R}^{1000}$$—the native home of digital images, language embeddings, and neural network weights. **High-dimensional geometry**, paired with concentration of measure, forms the quiet backbone of modern data analysis, compressed sensing, random projections, and statistical learning theory. It does not only unleash “curses”; it also grants surprising gifts, turning random high-dimensional quantities remarkably stable and predictable.
-
-This lecture develops the core effects—thin shells and equators, near-orthogonality of random vectors, Lipschitz concentration, Johnson–Lindenstrauss projections, and links to machine learning—while labeling theorems, heuristics, and hype clearly.
-
----
-
-## Key ideas: What Is High-Dimensional Geometry and What Does It Study?
-
-Whereas Euclidean geometry studies triangles, circles, and polyhedra in 2–3 dimensions, **High-Dimensional Geometry** (and Geometric Functional Analysis) studies how volumes, distances, angles, and convex bodies behave in $$\mathbb{R}^n$$ as $$n \to \infty$$. Tightly linked to **High-Dimensional Probability**, it rests on **four main parts**:
-
-1. **Counterintuitive Volume Geometry:** Mass flees the center of a high-dimensional ball into a thin outer shell and narrow equatorial band, while a hypercube sprouts $$2^n$$ sharp corners reaching $$\sqrt{n}$$ times farther than its inscribed sphere.
-2. **Concentration of Measure:** A geometric upgrade of the Law of Large Numbers—any smooth (Lipschitz) function of many independent random variables is pinned tightly near its median with high probability.
-3. **Metric Embeddings & Random Projections (Johnson–Lindenstrauss):** High-dimensional space is so roomy that projecting $$N$$ points randomly down to $$O(\varepsilon^{-2}\log N)$$ dimensions preserves all pairwise Euclidean distances up to $$1 \pm \varepsilon$$.
-4. **Low Intrinsic Dimension & Random Matrices:** Even when data sit in $$\mathbb{R}^n$$, real signals are often sparse or near low-dimensional manifolds—powering compressed sensing and random matrix spectral laws.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Explain why most volume of a high-dimensional Euclidean ball lies near its equator/shell, and why that breaks “volume = interior” intuition.
-- Compute or estimate typical squared norms and inner products for random vectors with i.i.d. coordinates under basic second-moment reasoning.
-- State a **concentration** slogan: Lipschitz functions of many independent variables are nearly constant with high probability.
-- Quote the **Johnson–Lindenstrauss** lemma informally: high-dimensional point sets embed into $$O(\varepsilon^{-2}\log N)$$ dimensions preserving pairwise distances up to $$1\pm\varepsilon$$.
-- Connect high-d geometry to nearest neighbors, curse of dimensionality, and random features—without claiming dimension reduction always works.
-- Critique “curse of dimensionality” as a single phrase covering multiple distinct phenomena.
-
-**Prerequisites.** Euclidean norm, basic probability (expectation, variance, independence), comfort with $$\mathbb{R}^n$$. Measure theory is not required; volume arguments stay heuristic-plus-classical.
-
----
+The volume of the unit ball in $$\mathbb{R}^n$$ is $$V_n = \frac{\pi^{n/2}}{\Gamma(n/2 + 1)}$$: it peaks at $$V_5 \approx 5.26$$ in dimension $$5$$ and then collapses to $$0$$ as $$n \to \infty$$ ($$V_{20} \approx 0.026$$, $$V_{100} \approx 2.37 \times 10^{-40}$$). Alongside this concentration of measure, the Johnson–Lindenstrauss lemma projects $$N$$ points from $$\mathbb{R}^d$$ into dimension $$O(\varepsilon^{-2}\log N)$$ while preserving all pairwise distances within factor $$1 \pm \varepsilon$$.
 
 ## 1. Volume in high dimension: shells and equators
 
@@ -117,9 +85,9 @@ To feel the shock of high-dimensional geometry using nothing more than the Pytha
    $$
 3. **Plug in concrete dimensions:**
    - $$n = 2$$: $$r_2 = \sqrt{2} - 1 \approx 0.41$$ (tiny circle trapped in the middle).
-   - $$n = 4$$: $$r_4 = \sqrt{4} - 1 = 1$$ (as big as the corner balls!).
-   - $$n = 9$$: $$r_9 = \sqrt{9} - 1 = 2$$ (reaches the walls of the cube $$[-2, 2]^9$$!).
-   - $$n = 16$$: $$r_{16} = \sqrt{16} - 1 = 3 > 2$$—**the central sphere trapped between the corner balls literally bursts OUTSIDE the hypercube $$[-2, 2]^{16}$$!**
+   - $$n = 4$$: $$r_4 = \sqrt{4} - 1 = 1$$ (as big as the corner balls.).
+   - $$n = 9$$: $$r_9 = \sqrt{9} - 1 = 2$$ (reaches the walls of the cube $$[-2, 2]^9$$).
+   - $$n = 16$$: $$r_{16} = \sqrt{16} - 1 = 3 > 2$$—**the central sphere trapped between the corner balls literally bursts OUTSIDE the hypercube $$[-2, 2]^{16}$$**
 
 4. **Check a Johnson–Lindenstrauss projection by hand:** Take two orthogonal points $$x = (1, 0, 0, 0)^\top$$ and $$y = (0, 1, 0, 0)^\top$$ in $$\mathbb{R}^4$$ (squared distance $$\|x - y\|_2^2 = 2$$) and project them into $$\mathbb{R}^2$$ with the scaled sign matrix
 
@@ -133,7 +101,7 @@ To feel the shock of high-dimensional geometry using nothing more than the Pytha
    \|Rx - Ry\|_2^2 = \frac{1}{2}\bigl((1 - (-1))^2 + (1 - 1)^2\bigr) = \frac{4}{2} = 2.
    $$
 
-   The distance is preserved identically even though we cut the dimension in half! In general, random projections preserve squared distances in expectation, and concentration of measure keeps every pair within $$1\pm\varepsilon$$ once $$k = O(\varepsilon^{-2}\log N)$$.
+   The distance is preserved identically even though we cut the dimension in half. In general, random projections preserve squared distances in expectation, and concentration of measure keeps every pair within $$1\pm\varepsilon$$ once $$k = O(\varepsilon^{-2}\log N)$$.
 
 ## 5. Curse of dimensionality: several curses, not one
 
@@ -207,8 +175,6 @@ To preserve distances among $$N$$ points, JL-scale targets $$k\sim C\varepsilon^
 
 ## Knowledge extracted from video research
 
-Summary (cross-checked against written sources; **no fabricated transcripts**). Pack: `research/video-research/high-dimensional-geometry/analysis.md`.
-
 ### Status
 
 **Classical + modern probability.** Concentration of measure and JL lemma are theorems; geometric aspects of data analysis remain active.
@@ -227,31 +193,7 @@ Concentration: Lipschitz functions on high-dimensional spheres/Gaussians are nea
 - Thinking all high-d phenomena are 'curses' (concentration also enables algorithms).
 - Ignoring that data often lie near low-dimensional structures.
 
-
 ---
-
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as substitutes for primary proofs or papers when a claim is load-bearing. Full ranking and Mode B notes: `research/video-research/high-dimensional-geometry/`.
-
-**Recommended order**
-
-1. **Core** — Roman Vershynin — High-Dimensional Probability Lecture 1: [https://www.youtube.com/watch?v=nKmYjFoiuYM](https://www.youtube.com/watch?v=nKmYjFoiuYM).  
-2. **Foundation** — Simons Institute — High Dimensional Geometry and Concentration I: [https://www.youtube.com/watch?v=UHvT1MxFuvo](https://www.youtube.com/watch?v=UHvT1MxFuvo).  
-3. **Meta** — Vershynin course page (all lectures): [https://www.math.uci.edu/~rvershyn/teaching/hdp/hdp.html](https://www.math.uci.edu/~rvershyn/teaching/hdp/hdp.html).  
-
-**Status reminder:** **Classical + modern probability.** Concentration of measure and JL lemma are theorems; geometric aspects of data analysis remain active.
-
----
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/high-dimensional-geometry/transcripts/` · status: `research/video-research/high-dimensional-geometry/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/high-dimensional-geometry_nKmYjFoiuYM_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
 
 ## References and further reading
 
@@ -262,9 +204,6 @@ Caption transcripts and time-chunk units for pack videos: `research/video-resear
 5. Related lessons: [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/), [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/), [Optimal transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/).
 
 ---
-
-
-Full URL bibliography from video research: `research/video-research/high-dimensional-geometry/references.md`.
 
 ### Videos (recommended path)
 
@@ -282,17 +221,7 @@ Full URL bibliography from video research: `research/video-research/high-dimensi
 
 ### In this collection
 
-- Research pack: `research/video-research/high-dimensional-geometry/` (especially `references.md`, `learning_path.md`).
-
-## Further directions
-
-- **Learning theory uses concentration:** [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/).
-- **Distributions as geometric objects:** [Optimal transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/).
-- **AI flagship:** [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/).
-- **Practice:** sample random Gaussian vectors in dimensions 2, 20, 200; histogram norms and pairwise absolute cosines.
-- **Reading path:** Vershynin early chapters → JL lemma → one random matrix vignette.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Lecture 1](https://www.youtube.com/watch?v=nKmYjFoiuYM) — Roman Vershynin, English. Watch first. “Lecture 1” orients the lesson’s aim: Explain why most volume of a high-dimensional Euclidean ball lies near its equator/shell, and why that breaks “volume = interior” intuition.
 - [High Dimensional Geometry and Concentration I](https://www.youtube.com/watch?v=UHvT1MxFuvo) — Simons Institute for the Theory of Computing, English. A second pass once the main claim is in view: Explain why most volume of a high-dimensional Euclidean ball lies near its equator/shell, and why that breaks “volume = interior” intuition.

@@ -7,40 +7,9 @@ lang: vi
 categories:
 - chapter06
 ---
-
-Giữa thập niên 1920, vật lý học rơi vào một tình huống lạ lùng: cùng một nguyên tử hydro mà có tới hai lý thuyết trông chẳng giống nhau chút nào. Werner Heisenberg mô tả electron bằng những bảng số vô hạn nhân với nhau không giao hoán (cơ học ma trận), còn Erwin Schrödinger lại viết ra một phương trình sóng liên tục trông như phương trình truyền sóng trên mặt nước (cơ học sóng). Cả hai đều cho ra đúng các vạch quang phổ đo được trong phòng thí nghiệm! Chính nhà toán học John von Neumann đã bước vào và chỉ ra bí mật đằng sau: hai lý thuyết ấy thực ra chỉ là **hai hệ tọa độ khác nhau của cùng một không gian hình học vô hạn chiều** — **không gian Hilbert**.
+Giữa thập niên 1920, vật lý học rơi vào một tình huống lạ lùng: cùng một nguyên tử hydro mà có tới hai lý thuyết trông chẳng giống nhau chút nào. Werner Heisenberg mô tả electron bằng những bảng số vô hạn nhân với nhau không giao hoán (cơ học ma trận), còn Erwin Schrödinger lại viết ra một phương trình sóng liên tục trông như phương trình truyền sóng trên mặt nước (cơ học sóng). Cả hai đều cho ra đúng các vạch quang phổ đo được trong phòng thí nghiệm. Chính nhà toán học John von Neumann đã bước vào và chỉ ra bí mật đằng sau: hai lý thuyết ấy thực ra chỉ là **hai hệ tọa độ khác nhau của cùng một không gian hình học vô hạn chiều** — **không gian Hilbert**.
 
 Nếu cơ học cổ điển theo dõi một điểm chuyển động trong không gian pha, thì cơ học lượng tử chuyển toàn bộ câu chuyện sang hình học tuyến tính: **trạng thái là một vector** (hoặc toán tử mật độ), **đại lượng đo được là một toán tử tuyến tính**, còn kết quả và xác suất đo được đọc ra từ **phổ** và các phép chiếu trực giao. Bài này nối trực tiếp từ thế giới hữu hạn chiều của [Thông tin lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_03_Quantum_Information/) sang các hệ liên tục vô hạn chiều và [bài trung tâm về vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).
-
----
-
-## Kiến thức cần nhớ: Giải tích hàm, Không gian Hilbert và Lý thuyết phổ nghiên cứu những gì?
-
-Với nền tảng đại số tuyến tính (vector trong $$\mathbb{R}^3$$, tích vô hướng, trị riêng – vector riêng) và giải tích, bạn có thể nhìn rõ ba phần chính toán học của cơ học lượng tử:
-
-### 1. Giải tích hàm và Không gian Hilbert
-Khi đối tượng không còn là mũi tên 3 tọa độ mà là **một hàm số** $$\psi(x)$$ (vector vô hạn thành phần), **giải tích hàm** hỏi: *những tính chất nào của hình học Euclid còn sống sót?* **Không gian Hilbert** là phiên bản vô hạn chiều "ngoan ngoãn" nhất của $$\mathbb{C}^n$$: nó có **tích vô hướng** (nên vẫn có độ dài, góc vuông, định lý Pythagoras và chuỗi trực chuẩn như chuỗi Fourier) và có **tính đầy đủ** (mọi dãy Cauchy đều hội tụ về một phần tử nằm bên trong không gian, không bị "rơi ra lỗ thủng"). Ngoài cơ học lượng tử, không gian Hilbert là nền tảng của phương trình đạo hàm riêng (không gian Sobolev), xử lý tín hiệu và phương pháp hạt nhân (kernel methods) trong học máy.
-
-### 2. Lý thuyết phổ và Toán tử tự liên hợp
-Với ma trận Hermite $$n \times n$$, ta luôn chéo hóa được nó bằng các trị riêng thực. Nhưng ở vô hạn chiều, một toán tử tự nhiên như toán tử vị trí $$(X\psi)(x) = x\psi(x)$$ trên $$L^2(\mathbb{R})$$ lại **không có bất kỳ vector riêng nào nằm trong $$L^2$$**! **Lý thuyết phổ** thay tập trị riêng rời rạc bằng **phổ** $$\sigma(A)$$ (gồm cả phần rời rạc như mức năng lượng nguyên tử hydro lẫn phần liên tục như hạt bay tự do), và đòi hỏi điều kiện **tự liên hợp** (chặt hơn đối xứng hình thức về miền xác định) để phổ luôn thực và có độ đo phổ chiếu trực giao.
-
-### 3. Động lực học unita và Phân bố suy rộng
-Trong cơ học lượng tử, không chỉ độ lớn mà cả **pha** $$e^{i\theta}$$ tạo ra giao thoa, nên ta làm việc trên số phức. **Định lý Stone** nối một–một toán tử năng lượng tự liên hợp $$H$$ với nhóm phép quay bảo toàn độ dài $$U(t) = e^{-itH/\hbar}$$. Còn những đối tượng lý tưởng như hàm delta Dirac $$|x\rangle$$ hay sóng phẳng $$e^{ipx/\hbar}$$ (nằm ngoài $$L^2$$) được đặt trên nền tảng chặt chẽ nhờ **lý thuyết phân bố** của Schwartz và **không gian Hilbert trang bị**.
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Định nghĩa **không gian Hilbert** ở mức đại học (có tích vô hướng và đầy đủ), và cho ví dụ $$\mathbb{C}^n$$, $$L^2(\mathbb{R})$$.
-- Giải thích ý chính của quy tắc Born: xác suất được tính bằng $$\vert \langle\phi\vert \psi\rangle\vert ^2$$ với các vector đơn vị.
-- Giải thích vì sao **đại lượng quan sát được** được mô hình bằng toán tử tự liên hợp (phổ thực, độ đo phổ gồm các phép chiếu trực giao).
-- Phác thảo **định lý phổ** cho ma trận Hermite, và ý chính của phiên bản vô hạn chiều cho toán tử không bị chặn.
-- Mô tả sự tiến hóa theo thời gian như một **nhóm unita** $$e^{-itH/\hbar}$$ sinh bởi Hamiltonian.
-- Nêu các điểm cần thận trọng: cách nói về biến ẩn, "sụp đổ hàm sóng" so với tiên đề về phép đo, việc bỏ qua miền xác định của toán tử không bị chặn.
-
-**Kiến thức nền.** Đại số tuyến tính (trị riêng, cơ sở trực chuẩn); số phức. Không cần lý thuyết độ đo.
 
 ---
 
@@ -54,7 +23,7 @@ $$
 \langle\phi|\psi\rangle = \int_{-\infty}^{\infty} \overline{\phi(x)}\,\psi(x)\,dx.
 $$
 
-Chính **tính đầy đủ** (mọi dãy Cauchy đều hội tụ trong $$L^2$$) làm cho không gian này là một **không gian Hilbert**, chứ không chỉ là không gian có tích vô hướng. Để thấy tính đầy đủ quan trọng thế nào, hãy nghĩ tới không gian các hàm liên tục trên $$[0,1]$$ với chuẩn $$L^2$$: ta có thể dựng một dãy hàm liên tục mịn tiến dần về hàm bậc thang nhảy vọt, nghĩa là giới hạn của dãy đã *rơi ra ngoài* không gian các hàm liên tục! Việc mở rộng sang $$L^2$$ lấp đầy mọi "lỗ thủng" đó, nhờ vậy các phép chiếu trực giao và khai triển theo cơ sở trực chuẩn luôn tồn tại.
+Chính **tính đầy đủ** (mọi dãy Cauchy đều hội tụ trong $$L^2$$) làm cho không gian này là một **không gian Hilbert**, chứ không chỉ là không gian có tích vô hướng. Để thấy tính đầy đủ quan trọng thế nào, hãy nghĩ tới không gian các hàm liên tục trên $$[0,1]$$ với chuẩn $$L^2$$: ta có thể dựng một dãy hàm liên tục mịn tiến dần về hàm bậc thang nhảy vọt, nghĩa là giới hạn của dãy đã *rơi ra ngoài* không gian các hàm liên tục. Việc mở rộng sang $$L^2$$ lấp đầy mọi "lỗ thủng" đó, nhờ vậy các phép chiếu trực giao và khai triển theo cơ sở trực chuẩn luôn tồn tại.
 
 ---
 
@@ -76,7 +45,7 @@ $$
 
 Đó là **định lý phổ** trong trường hợp hữu hạn chiều: mọi toán tử Hermite đều phân rã thành tổng có trọng số của các phép chiếu trực giao lên các trục riêng.
 
-Nhưng khi bước sang vô hạn chiều, nhiều toán tử vật lý quan trọng nhất lại **không bị chặn** — chẳng hạn toán tử xung lượng $$P = -i\hbar \frac{d}{dx}$$ hay Hamiltonian $$H = -\frac{\hbar^2}{2m}\frac{d^2}{dx^2} + V(x)$$. Không phải hàm $$L^2$$ nào cũng khả vi, nên $$P$$ hay $$H$$ chỉ xác định trên một **miền trù mật** $$D(A) \subset \mathcal{H}$$. Lúc này, điều kiện đối xứng hình thức $$\langle \phi, A\psi\rangle = \langle A\phi, \psi\rangle$$ là *chưa đủ* — ta cần điều kiện chặt hơn là **tính tự liên hợp** ($$D(A) = D(A^*)$$). Ví dụ kinh điển: xét toán tử xung lượng $$-i\frac{d}{dx}$$ trên đoạn hữu hạn $$[0,1]$$. Nếu chọn điều kiện biên $$\psi(0)=\psi(1)=0$$, toán tử đối xứng nhưng *không* tự liên hợp và không sinh ra tiến hóa unita; chỉ khi chọn điều kiện biên tuần hoàn $$\psi(1)=e^{i\theta}\psi(0)$$ thì nó mới trở thành tự liên hợp!
+Nhưng khi bước sang vô hạn chiều, nhiều toán tử vật lý quan trọng nhất lại **không bị chặn** — chẳng hạn toán tử xung lượng $$P = -i\hbar \frac{d}{dx}$$ hay Hamiltonian $$H = -\frac{\hbar^2}{2m}\frac{d^2}{dx^2} + V(x)$$. Không phải hàm $$L^2$$ nào cũng khả vi, nên $$P$$ hay $$H$$ chỉ xác định trên một **miền trù mật** $$D(A) \subset \mathcal{H}$$. Lúc này, điều kiện đối xứng hình thức $$\langle \phi, A\psi\rangle = \langle A\phi, \psi\rangle$$ là *chưa đủ* — ta cần điều kiện chặt hơn là **tính tự liên hợp** ($$D(A) = D(A^*)$$). Ví dụ kinh điển: xét toán tử xung lượng $$-i\frac{d}{dx}$$ trên đoạn hữu hạn $$[0,1]$$. Nếu chọn điều kiện biên $$\psi(0)=\psi(1)=0$$, toán tử đối xứng nhưng *không* tự liên hợp và không sinh ra tiến hóa unita; chỉ khi chọn điều kiện biên tuần hoàn $$\psi(1)=e^{i\theta}\psi(0)$$ thì nó mới trở thành tự liên hợp.
 
 Tính tự liên hợp bảo đảm phổ là tập con của $$\mathbb{R}$$ và tồn tại duy nhất một **độ đo phổ** $$E$$ nhận giá trị là các phép chiếu trực giao, sao cho
 
@@ -120,13 +89,13 @@ $$
    $$
    \psi(t) = \frac{1}{\sqrt{2}}e^{-i\omega t}|+\rangle + \frac{1}{\sqrt{2}}e^{+i\omega t}|-\rangle = \frac{1}{2}\begin{pmatrix} e^{-i\omega t} + e^{i\omega t} \\ e^{-i\omega t} - e^{i\omega t} \end{pmatrix} = \begin{pmatrix} \cos(\omega t) \\ -i\sin(\omega t) \end{pmatrix}.
    $$
-   Kiểm tra ngay tính bảo toàn chuẩn: $$\|\psi(t)\|^2 = \cos^2(\omega t) + |-i\sin(\omega t)|^2 = 1$$ ở mọi thời điểm $$t$$!
+   Kiểm tra ngay tính bảo toàn chuẩn: $$\|\psi(t)\|^2 = \cos^2(\omega t) + |-i\sin(\omega t)|^2 = 1$$ ở mọi thời điểm $$t$$
 4. **Đo đại lượng $$A = \sigma_z = \operatorname{diag}(1, -1)$$ tại thời điểm $$t = \frac{\pi}{6\omega}$$ (Quy tắc Born):** Khi đó $$\omega t = \frac{\pi}{6}$$, nên $$\psi(t) = \bigl(\frac{\sqrt{3}}{2},\ -\frac{i}{2}\bigr)^T$$.
    - Xác suất đo ra $$+1$$ (trạng thái $$\vert 0\rangle$$): $$\vert \langle 0\vert \psi(t)\rangle\vert ^2 = \bigl(\frac{\sqrt{3}}{2}\bigr)^2 = \frac{3}{4}$$.
    - Xác suất đo ra $$-1$$ (trạng thái $$\vert 1\rangle$$): $$\vert \langle 1\vert \psi(t)\rangle\vert ^2 = \bigl\vert -\frac{i}{2}\bigr\vert ^2 = \frac{1}{4}$$.
    - Giá trị kỳ vọng: $$\langle \sigma_z \rangle = (+1)\cdot\frac{3}{4} + (-1)\cdot\frac{1}{4} = \frac{1}{2} = \cos(2\omega t)$$.
 
-Đó chính là toàn bộ cỗ máy của cơ học lượng tử thu nhỏ trong 4 bước — ở vô hạn chiều, mọi bước vẫn y hệt, chỉ thay tổng $$\sum$$ bằng tích phân theo độ đo phổ $$\int dE(\lambda)$$!
+Đó chính là toàn bộ cỗ máy của cơ học lượng tử thu nhỏ trong 4 bước — ở vô hạn chiều, mọi bước vẫn y hệt, chỉ thay tổng $$\sum$$ bằng tích phân theo độ đo phổ $$\int dE(\lambda)$$
 
 ---
 
@@ -185,4 +154,4 @@ Hệ tiên đề của von Neumann đã biến cơ học ma trận và cơ học
 
 1. Hall, *Quantum Theory for Mathematicians* (Lý thuyết lượng tử cho nhà toán học).  
 2. Reed & Simon, *Methods of Modern Mathematical Physics* (Các phương pháp của vật lý toán hiện đại), tập I.  
-3. Trong tuyển tập: [Thông tin lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_03_Quantum_Information/), [Nguyên lý bất định]({{ site.baseurl }}/contents/vi/chapter06/06_29_Uncertainty_Principles/), [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/), [Lý thuyết gauge như hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/).  
+3. Trong tuyển tập: [Thông tin lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_03_Quantum_Information/), [Nguyên lý bất định]({{ site.baseurl }}/contents/vi/chapter06/06_29_Uncertainty_Principles/), [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/), [Lý thuyết gauge như hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/).

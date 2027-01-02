@@ -8,34 +8,11 @@ categories:
 - chapter06
 lesson_type: optional
 ---
-
 Walk into an AI lab, a structural biology institute, or a security architecture review in the mid-2020s, and you will see ideas that once lived in abstract research seminars humming on live server clusters. In just four years (2022–2026), four milestones reshaped everyday technical practice: an empirical scaling curve forced AI labs to reallocate millions of dollars of compute; a diffusion model began assembling 3D atomic coordinates of full protein–DNA–ligand complexes; a new class of neural operators started learning maps between entire function spaces to emulate fluid flow; and NIST locked in three standardized post-quantum cryptographic algorithms built on high-dimensional lattices and hash functions.
 
 Yet the closer you stand to a live frontier, the easier it is for headlines to blur **proven theorems**, **measured empirical regularities**, and **engineering standards backed by hardness conjectures**. This optional update places those four 2022–2026 landmarks accurately on Chapter 6’s map—without rewriting [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/) or [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/)—so you can practice reading fast-moving science with crisp epistemic labels.
 
 ---
-
-## Key ideas: Where Does 2022–2026 Frontier Math Live?
-
-For a university graduate comfortable with calculus, linear algebra, probability, and differential equations, a natural first question is: *what connects language-model scaling, protein folding, fluid simulation, and post-quantum cryptography in a single lesson?*
-
-All four belong to modern high-dimensional mathematics under uncertainty, resting on **three distinct main parts** with very different levels of mathematical certainty:
-
-- **Empirical Optimization & Scaling Laws:** Deep neural loss surfaces are wildly nonconvex, so instead of proving global convergence from scratch, researchers measure how test loss decays as power laws of parameter count $$N$$ and dataset size $$D$$, then solve a constrained optimization problem for a fixed compute budget $$C$$.
-- **Generative Modeling on Geometric & Function Spaces:** In structural biology, diffusion models invert a stochastic differential equation to denoise a random cloud of coordinates into 3D atomic structures. In scientific computing, **neural operators** lift neural networks from maps $$\mathbb{R}^d \to \mathbb{R}^k$$ to maps between infinite-dimensional *function spaces* (such as mapping an initial velocity field directly to the solution of a PDE at time $$t$$).
-- **Computational Complexity & Lattice Cryptography:** Because Shor’s quantum algorithm threatens integer factoring (RSA) and discrete logarithms (ECC) on a future fault-tolerant quantum computer, cryptographers have migrated toward geometric problems on high-dimensional **lattices** (like Learning With Errors) that currently resist both classical and quantum attacks.
-
-Keeping these three main parts apart lets you see immediately when a headline is describing a useful engineering surrogate versus a mathematical guarantee.
-
----
-
-## Learning objectives
-
-After this optional update you should be able to place four 2022–2026 artifacts—compute-optimal LLM training, AlphaFold 3, neural PDE operators, and standardized lattice KEMs—onto this chapter’s frontier map, labeling each sentence as theorem, empirical regularity, or engineering standard, without rewriting [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/) or [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/).
-
-## Prerequisites
-
-The flagship AI essay and the later lectures on [quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/), [future cryptography]({{ site.baseurl }}/contents/en/chapter06/06_06_Future_Cryptography/), [network science]({{ site.baseurl }}/contents/en/chapter06/06_05_Network_Science/), and [mathematical biology]({{ site.baseurl }}/contents/en/chapter06/06_04_Mathematical_Biology/).
 
 ## Introduction
 
@@ -113,7 +90,7 @@ This page does not redo attention derivations, PAC bounds, or AdS/CFT. Duality d
 - Kovachki, N., et al. (2023). Neural operator. *JMLR*, 24(89). [paper](https://jmlr.org/papers/v24/21-1524.html).
 - NIST. (2024). FIPS 203/204/205. [nist.gov announcement](https://www.nist.gov/news-events/news/2024/08/announcing-approval-three-federal-information-processing-standards-fips).
 
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Chinchilla Explained: Compute-Optimal Massive Language Models](https://www.youtube.com/watch?v=PZXN7jm9IC0) — Edan Meyer, English. Watch for the compute-optimal training tradeoff (Chinchilla): parameters versus tokens. An explainer of the scaling paper, not a primary author lecture.
 - [AlphaFold - The Most Useful Thing AI Has Ever Done](https://www.youtube.com/watch?v=P_fHJIYENdI) — Veritasium, English. A second pass once the main claim is in view: After this optional update you should be able to place four 2022–2026 artifacts—compute-optimal LLM training, AlphaFold 3, neural PDE operators, and standardized lattice KEMs—onto…

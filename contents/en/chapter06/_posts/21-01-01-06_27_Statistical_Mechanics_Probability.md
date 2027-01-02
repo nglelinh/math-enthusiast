@@ -8,43 +8,7 @@ categories:
 - chapter06
 ---
 
-An ordinary glass of water on your desk holds roughly $$10^{25}$$ $$\text{H}_2\text{O}$$ molecules colliding billions of times per second. No supercomputer on Earth could ever track every molecule's trajectory—yet at the human scale, that glass of water obeys astonishingly crisp laws: at $$0^\circ\text{C}$$ it snaps abruptly into ice, and at $$100^\circ\text{C}$$ it erupts into steam, with pressure and heat capacity predictable to many decimal places. How does microscopic chaos crystallize into razor-sharp jumps called **phase transitions**?
-
-**Equilibrium statistical mechanics** answers this through the lens of **probability theory**: instead of tracking a single trajectory, we place a probability distribution—a **Gibbs measure** weighted by $$e^{-\beta E(s)}$$—over all microscopic configurations, package the entire system into one generating function called the **partition function $$Z$$**, and send the particle count $$N \to \infty$$. This exact framework both fuels modern probability theory (large deviations, concentration of measure, SLE) and—via Wick rotation—mirrors Euclidean quantum field theory.
-
-This bridge map deepens §4 of the [mathematical physics hub]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/) and links [RG]({{ site.baseurl }}/contents/en/chapter06/06_22_Renormalization_Group/) and [path integrals]({{ site.baseurl }}/contents/en/chapter06/06_20_Path_Integrals_Math_Status/).
-
----
-
-## Key ideas: What Three Main parts Anchor Mathematical Statistical Mechanics?
-
-If you know undergraduate probability (expectations, law of large numbers, and the softmax function in machine learning), three clear main parts unlock this entire field:
-
-### 1. Boltzmann–Gibbs Weights and the Energy–Entropy Tug-of-War
-The familiar softmax function in neural networks is literally the **Boltzmann–Gibbs distribution** $$p(s) = \frac{1}{Z}e^{-\beta E(s)}$$ with inverse temperature $$\beta = 1/(k_B T)$$. Every equilibrium phenomenon is a tug-of-war between **energy** (pulling the system toward low-energy ordered states) and **entropy** (the overwhelming number of disordered configurations): at high $$T$$ ($$\beta \to 0$$) entropy wins (gas/paramagnet); at low $$T$$ ($$\beta \to \infty$$) energy wins (crystal/ferromagnet).
-
-### 2. The Thermodynamic Limit and Phase Transitions as Singularities
-For any finite number of particles $$N$$, $$Z_N(\beta)$$ is a finite sum of smooth positive exponentials, so it can never have a sharp corner or jump. A mathematical **phase transition** emerges strictly in the limit $$N \to \infty$$, when the free-energy density $$f(\beta) = \lim_{N\to\infty} -\frac{1}{\beta N}\log Z_N(\beta)$$ develops a **non-analytic singularity**, signaling the coexistence of *multiple* infinite-volume Gibbs measures.
-
-### 3. Strongly Interacting Probability and Cross-Disciplinary Reach
-Unlike introductory probability's *independent* random variables, statistical mechanics studies infinitely many **strongly interacting** variables on a lattice $$\mathbb{Z}^d$$—spawning large deviations, MCMC sampling and diffusion models in data science, 2D SLE scaling limits, and constructive Euclidean QFT.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Write a partition function $$Z=\sum_s e^{-\beta E(s)}$$ and interpret $$\beta=1/(kT)$$.
-- Explain the **thermodynamic limit** slogan: $$N\to\infty$$ with density fixed; phase transitions as singularities of free energy.
-- Connect Ising-type models to **phase transitions** and universality / RG fixed points.
-- State what a **Gibbs measure** is trying to be (probability on configurations weighted by energy).
-- Distinguish equilibrium statistical mechanics from nonequilibrium / turbulence frontiers.
-- Avoid the loose claim that “a phase transition is just when a simulation plot looks jumpy.”
-
-**Prerequisites.** Basic probability (expectation, independence idea); exponential function. [Probability → data science]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/) helpful.
-
----
+On a finite lattice $$\Lambda \subset \mathbb{Z}^d$$, assign each vertex $$i$$ a spin $$\sigma_i \in \{-1, +1\}$$ with energy $$H(\sigma) = -\sum_{i\sim j}\sigma_i\sigma_j$$ and partition function $$Z(\beta) = \sum_{\sigma} e^{-\beta H(\sigma)}$$. For finite $$\lvert\Lambda\rvert$$, $$\frac{1}{\lvert\Lambda\rvert}\ln Z(\beta)$$ is analytic in inverse temperature $$\beta$$; in the thermodynamic limit $$\lvert\Lambda\rvert \to \infty$$ for $$d \ge 2$$, non-analyticity emerges at a critical $$\beta_c$$—the mathematical signature of a **phase transition**.
 
 ## 1. Micro to macro in one formula
 
@@ -55,7 +19,7 @@ Z(\beta)=\sum_s e^{-\beta E(s)},\qquad
 \langle O\rangle = \frac{1}{Z}\sum_s O(s)\,e^{-\beta E(s)}.
 $$
 
-Free energy $$F=-\beta^{-1}\log Z$$ generates all of equilibrium thermodynamics: differentiating $$\log Z$$ with respect to $$\beta$$ gives $$\langle E\rangle = -\partial_\beta \log Z$$ and $$\operatorname{Var}(E) = \partial_\beta^2 \log Z$$ (proportional to heat capacity!). Probabilities $$p(s)\propto e^{-\beta E(s)}$$ are the **Boltzmann–Gibbs** weights.
+Free energy $$F=-\beta^{-1}\log Z$$ generates all of equilibrium thermodynamics: differentiating $$\log Z$$ with respect to $$\beta$$ gives $$\langle E\rangle = -\partial_\beta \log Z$$ and $$\operatorname{Var}(E) = \partial_\beta^2 \log Z$$ (proportional to heat capacity.). Probabilities $$p(s)\propto e^{-\beta E(s)}$$ are the **Boltzmann–Gibbs** weights.
 
 ### Explanation: Solving the 2-Spin Ising Model Completely by Hand
 
@@ -78,8 +42,8 @@ To see how $$Z(\beta)$$ generates every macroscopic observable, solve a tiny 2-s
    $$
 4. **Test two concrete temperatures:**
    - **High temperature ($$\beta J = 0.1$$):** $$\langle \sigma_1\sigma_2 \rangle = \tanh(0.1) \approx 0.10$$—the two spins barely notice each other.
-   - **Low temperature ($$\beta J = 3$$):** $$\langle \sigma_1\sigma_2 \rangle = \tanh(3) \approx 0.995$$—over $$99.7\%$$ probability that both spins lock together!
-   - Yet notice that $$\tanh(\beta J)$$ is infinitely smooth everywhere—showing visually why only the $$N \to \infty$$ limit can create a sharp phase transition!
+   - **Low temperature ($$\beta J = 3$$):** $$\langle \sigma_1\sigma_2 \rangle = \tanh(3) \approx 0.995$$—over $$99.7\%$$ probability that both spins lock together.
+   - Yet notice that $$\tanh(\beta J)$$ is infinitely smooth everywhere—showing visually why only the $$N \to \infty$$ limit can create a sharp phase transition.
 
 **Core mechanism.** Equilibrium macroscopic observables are **expectations under an energy-biased probability measure**, not single trajectories.
 
@@ -137,4 +101,4 @@ Euclidean quantum field theory formally looks like a continuum statistical field
 
 1. Baxter — *Exactly Solved Models in Statistical Mechanics*.  
 2. Georgii — *Gibbs Measures and Phase Transitions*.  
-3. Related lesson: [Math physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [RG]({{ site.baseurl }}/contents/en/chapter06/06_22_Renormalization_Group/), [Probability]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/).  
+3. Related lesson: [Math physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [RG]({{ site.baseurl }}/contents/en/chapter06/06_22_Renormalization_Group/), [Probability]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/).
