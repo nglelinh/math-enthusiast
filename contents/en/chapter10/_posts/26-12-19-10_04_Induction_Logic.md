@@ -7,15 +7,6 @@ lang: en
 categories:
 - chapter10
 ---
-
-<div class="textbook-objectives" markdown="1">
-**Learning Objectives**
-
-- Understand how **inductive types** in Lean 4 simultaneously define data (`Nat`, `List`, binary trees) and automatically generate their **structural induction** principles.
-- Master the `induction` tactic for proving summation formulas, arithmetic properties, and classic number theory results.
-- Distinguish clearly between **constructive proofs** and **classical proofs by contradiction** (`by_contra`, `Classical.em`) in Lean 4.
-</div>
-
 ## 1. Opening Problem
 
 Every student learns mathematical induction on $$\mathbb{N}$$: check the base case $$n = 0$$, assume the claim for $$n$$, and prove it for $$n + 1$$. In traditional textbooks, induction is posited as a separate axiom.
@@ -155,7 +146,7 @@ theorem sumOdd_eq_sq (n : Nat) : sumOdd n = n * n := by
 <details markdown="1">
 <summary>Solution</summary>
 
-Although often framed as a proof by contradiction in schoolbooks, it is genuinely **constructive**: `p = Nat.minFac (n! + 1)` is explicitly computable for every $$n$$, and $$p > n$$ follows directly without invoking the Axiom of Choice.
+Although often framed as a proof by contradiction in schoolbooks, it is genuinely **constructive**: `p = Nat.minFac (n. + 1)` is explicitly computable for every $$n$$, and $$p > n$$ follows directly without invoking the Axiom of Choice.
 </details>
 
 ### Tier 5: Exploratory
@@ -168,3 +159,9 @@ Although often framed as a proof by contradiction in schoolbooks, it is genuinel
 - Every inductive type in Lean 4 (`Nat`, `List`, trees) automatically generates its own **structural induction** principle via `induction`.
 - Lean 4 supports both **constructive** proofs (extracting explicit witnesses and algorithms) and **classical** proofs (`by_contra`, `Classical.em`), bridging computer science and mainstream mathematics.
 </div>
+
+## References
+
+- J. Avigad, L. de Moura, S. Kong, S. Ullrich, [*Theorem Proving in Lean 4*](https://lean-lang.org/theorem_proving_in_lean4/).
+- J. Avigad, P. Massot, [*Mathematics in Lean*](https://leanprover-community.github.io/mathematics_in_lean/).
+- Lean Community, [*Mathlib4 Documentation*](https://leanprover-community.github.io/mathlib4_docs/) and [Lean 4 homepage](https://lean-lang.org/).

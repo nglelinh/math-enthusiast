@@ -7,15 +7,6 @@ lang: vi
 categories:
 - chapter10
 ---
-
-<div class="textbook-objectives" markdown="1">
-**Mục tiêu học tập**
-
-- Hiểu tại sao logic mệnh đề đơn giản chưa đủ để diễn đạt toán học thực thụ, và cách **Lý thuyết Kiểu Phụ thuộc (Dependent Type Theory)** mở rộng Curry–Howard sang lượng từ $$\forall$$ (kiểu $$\Pi$$) và $$\exists$$ (kiểu $$\Sigma$$).
-- Hiểu hệ thống phân cấp vũ trụ (`Prop`, `Type 0`, `Type 1`, ...) giúp tránh nghịch lý Russell và cách `Prop` đạt được tính *bất khả phân biệt chứng minh (proof irrelevance)*.
-- Nắm kiến trúc **Nhân kiểm chứng (Trusted Kernel)** của Lean 4 và 3 tiên đề duy nhất Lean 4 thêm vào ngoài lý thuyết kiểu lõi (`propext`, `Quot.sound`, `Classical.choice`).
-</div>
-
 ## 1. Bài toán mở đầu
 
 Với tương ứng Curry–Howard ở Bài 10-01, ta đã diễn đạt được $$P \to Q$$ hay $$P \land Q$$. Nhưng toán học thực thụ không chỉ có các mệnh đề cố định $$P, Q$$ — nó đầy rẫy các lượng từ như *"với mọi số nguyên tố $$p$$ lớn hơn $$2$$, $$p$$ là số lẻ"* ($$\forall p \in \mathbb{N},\; \text{Prime}(p) \land p > 2 \to \text{Odd}(p)$$) hay *"tồn tại vô hạn số nguyên tố"* ($$\forall n, \exists p > n, \text{Prime}(p)$$).
@@ -28,9 +19,9 @@ Trong hệ kiểu đơn giản (như Java hay C), kiểu của đầu ra **khôn
 
 Câu trả lời là **Kiểu phụ thuộc (Dependent Types)** — ý tưởng nền tảng của **Phép tính Cấu trúc Quy nạp (Calculus of Inductive Constructions — CIC)** mà Lean 4 sử dụng:
 
-- **Hàm phụ thuộc ($$\Pi$$-type) cho lượng từ $$\forall$$:** Một chứng minh của $$\forall x : A,\; P(x)$$ là một hàm nhận bất kỳ phần tử `x : A` nào và trả về một bằng chứng thuộc kiểu `P x` — chú ý rằng **kiểu đầu ra `P x` phụ thuộc trực tiếp vào giá trị `x`**! Khi `P` không phụ thuộc vào `x`, kiểu $$\Pi$$ thu gọn về hàm thường `A → P`.
+- **Hàm phụ thuộc ($$\Pi$$-type) cho lượng từ $$\forall$$:** Một chứng minh của $$\forall x : A,\; P(x)$$ là một hàm nhận bất kỳ phần tử `x : A` nào và trả về một bằng chứng thuộc kiểu `P x` — chú ý rằng **kiểu đầu ra `P x` phụ thuộc trực tiếp vào giá trị `x`**. Khi `P` không phụ thuộc vào `x`, kiểu $$\Pi$$ thu gọn về hàm thường `A → P`.
 - **Cặp phụ thuộc ($$\Sigma$$-type) cho lượng từ $$\exists$$:** Một chứng minh của $$\exists x : A,\; P(x)$$ là một cặp `⟨a, h⟩` gồm một **vật chứng cụ thể `a : A`** và một **chứng minh `h : P a`** rằng vật chứng đó thỏa mãn tính chất $$P$$.
-- **Kiểu phụ thuộc trong cấu trúc dữ liệu:** Không chỉ dùng cho logic, kiểu phụ thuộc còn cho phép định nghĩa kiểu `Vector α n` (mảng độ dài đúng bằng $$n$$). Khi đó phép nối hai vector có kiểu chính xác `append : Vector α m → Vector α n → Vector α (m + n)` — lỗi vượt biên mảng bị loại bỏ hoàn toàn ở cấp độ kiểu!
+- **Kiểu phụ thuộc trong cấu trúc dữ liệu:** Không chỉ dùng cho logic, kiểu phụ thuộc còn cho phép định nghĩa kiểu `Vector α n` (mảng độ dài đúng bằng $$n$$). Khi đó phép nối hai vector có kiểu chính xác `append : Vector α m → Vector α n → Vector α (m + n)` — lỗi vượt biên mảng bị loại bỏ hoàn toàn ở cấp độ kiểu.
 
 Để tránh nghịch lý Russell (kiểu của mọi kiểu, hay `Type : Type` dẫn tới mâu thuẫn giống nghịch lý Girard), Lean 4 tổ chức các kiểu thành một thang **vũ trụ (Universes)**:
 
@@ -54,7 +45,7 @@ Ngoài các quy tắc lõi của Phép tính Cấu trúc Quy nạp (CIC), toàn 
 2. **`Quot.sound` (Tính đúng đắn của kiểu thương):** Cho phép xây dựng tập thương $$A / \!\sim$$ (như $$\mathbb{Z}$$ từ $$\mathbb{N} \times \mathbb{N}$$, $$\mathbb{Q}$$ từ $$\mathbb{Z} \times \mathbb{N}^+$$, $$\mathbb{R}$$ từ dãy Cauchy, và nhóm thương $$G/N$$).
 3. **`Classical.choice` (Tiên đề Chọn):** Tương đương với Tiên đề Chọn trong ZFC và kéo theo Luật Loại trừ Trung gian (`Classical.em : ∀ P, P ∨ ¬P`).
 
-Bạn có thể kiểm tra tức thì một định lý bất kỳ trong Lean 4 phụ thuộc vào những tiên đề nào bằng lệnh `#print axioms ten_dinh_ly`!
+Bạn có thể kiểm tra tức thì một định lý bất kỳ trong Lean 4 phụ thuộc vào những tiên đề nào bằng lệnh `#print axioms ten_dinh_ly`.
 </div>
 
 ## 4. Ví dụ minh họa và Tính toán
@@ -74,7 +65,7 @@ theorem exists_gt_nat : ∀ n : Nat, ∃ m : Nat, m > n :=
 **Phân tích:**
 - Hàm `fun n => ...` xử lý lượng từ `∀ n : Nat`.
 - Cặp `⟨n + 1, Nat.lt_succ_self n⟩` cung cấp vật chứng cụ thể `m = n + 1` cùng chứng minh rằng `n < n + 1`.
-- Lệnh `#print axioms` xác nhận định lý này thuần túy kiến thiết, thậm chí **không cần đến cả 3 tiên đề chuẩn** (và đặc biệt không chứa `sorryAx`)!
+- Lệnh `#print axioms` xác nhận định lý này thuần túy kiến thiết, thậm chí **không cần đến cả 3 tiên đề chuẩn** (và đặc biệt không chứa `sorryAx`).
 </div>
 
 ## 5. Ứng dụng
@@ -145,3 +136,9 @@ Trong ZFC, mọi đối tượng đều là tập hợp (kể cả số tự nhi
 - Thang vũ trụ `Prop : Type 0 : Type 1 : ...` ngăn nghịch lý tự quy chiếu, trong khi `Prop` đảm bảo tính bất khả phân biệt chứng minh.
 - Toàn bộ Mathlib chỉ dựa vào nhân kiểm chứng nhỏ gọn của Lean 4 cùng **3 tiên đề chuẩn** (`propext`, `Quot.sound`, `Classical.choice`), có thể kiểm toán tức thì bằng `#print axioms`.
 </div>
+
+## Tài liệu tham khảo
+
+- J. Avigad, L. de Moura, S. Kong, S. Ullrich, [*Theorem Proving in Lean 4*](https://lean-lang.org/theorem_proving_in_lean4/).
+- J. Avigad, P. Massot, [*Mathematics in Lean*](https://leanprover-community.github.io/mathematics_in_lean/).
+- Cộng đồng Lean, [*Tài liệu Mathlib4*](https://leanprover-community.github.io/mathlib4_docs/) và [trang chủ Lean 4](https://lean-lang.org/).

@@ -7,20 +7,11 @@ lang: vi
 categories:
 - chapter10
 ---
-
-<div class="textbook-objectives" markdown="1">
-**Mục tiêu học tập**
-
-- Hiểu cách **kiểu quy nạp (inductive types)** trong Lean 4 định nghĩa đồng thời dữ liệu (`Nat`, `List`, cây nhị phân) và nguyên lý **quy nạp toán học** tương ứng.
-- Thành thạo chiến thuật `induction` để chứng minh các công thức tổng, tính chất số học và các định lý kinh điển (như vô hạn số nguyên tố hay tính vô tỷ của $$\sqrt{2}$$).
-- Phân biệt rõ **chứng minh kiến thiết (constructive)** với **chứng minh phản chứng cổ điển (`by_contra`, `Classical.em`)** trong Lean 4.
-</div>
-
 ## 1. Bài toán mở đầu
 
 Mọi người học toán đều quen thuộc với nguyên lý quy nạp toán học trên tập số tự nhiên $$\mathbb{N}$$: kiểm tra trường hợp cơ sở $$n = 0$$, giả sử đúng với $$n$$, rồi chứng minh cho $$n + 1$$. Nhưng tại sao quy nạp lại đúng? Trong sách giáo khoa truyền thống, quy nạp thường được đặt làm một tiên đề riêng biệt.
 
-Trong Lean 4, số tự nhiên `Nat` được định nghĩa chỉ bằng **hai dòng** theo tinh thần Peano: hoặc là `zero`, hoặc là `succ n`. Và điều kỳ diệu là: ngay khi bạn định nghĩa xong một kiểu quy nạp như vậy, Lean 4 **tự động sinh ra nguyên lý quy nạp tương ứng** — không chỉ cho `Nat`, mà cho mọi danh sách `List`, cây nhị phân, biểu thức số học, hay đồ thị!
+Trong Lean 4, số tự nhiên `Nat` được định nghĩa chỉ bằng **hai dòng** theo tinh thần Peano: hoặc là `zero`, hoặc là `succ n`. Và điểm đáng chú ý là: ngay khi bạn định nghĩa xong một kiểu quy nạp như vậy, Lean 4 **tự động sinh ra nguyên lý quy nạp tương ứng** — không chỉ cho `Nat`, mà cho mọi danh sách `List`, cây nhị phân, biểu thức số học, hay đồ thị.
 
 **Câu hỏi:** Quy nạp cấu trúc trong Lean 4 vận hành ra sao, và làm thế nào ta chứng minh các định lý số học kinh điển (cả bằng quy nạp lẫn bằng phản chứng cổ điển) trong Lean 4?
 
@@ -34,7 +25,7 @@ inductive MyNat where
   | succ : MyNat → MyNat
 ```
 
-Mọi số tự nhiên đều được xây dựng hữu hạn từ `zero` bằng cách áp dụng `succ` nhiều lần. Do đó, nếu một tính chất $$P$$ thỏa mãn `P zero` và `∀ n, P n → P (succ n)`, thì bằng cách áp dụng bước quy nạp đúng $$k$$ lần ta chắc chắn có `P k`!
+Mọi số tự nhiên đều được xây dựng hữu hạn từ `zero` bằng cách áp dụng `succ` nhiều lần. Do đó, nếu một tính chất $$P$$ thỏa mãn `P zero` và `∀ n, P n → P (succ n)`, thì bằng cách áp dụng bước quy nạp đúng $$k$$ lần ta chắc chắn có `P k`.
 
 Tương tự, với danh sách `List α` (hoặc rỗng `[]`, hoặc ghép đầu `x :: xs`), chiến thuật `induction l` tự động tạo ra hai nhánh: trường hợp rỗng `[]` và trường hợp `x :: xs` kèm giả thiết quy nạp cho phần đuôi `xs`.
 
@@ -80,7 +71,7 @@ theorem two_mul_sumTo (n : Nat) : 2 * sumTo n = n * (n + 1) := by
 
 **Phân tích từng bước:**
 - Ở nhánh `zero`: cả hai vế đều rút gọn về `0`, nên `rfl` đóng mục tiêu ngay lập tức.
-- Ở nhánh `succ k ih`: ta có giả thiết quy nạp `ih : 2 * sumTo k = k * (k + 1)`. Lệnh `simp [sumTo]` mở định nghĩa `sumTo (k + 1) = sumTo k + (k + 1)`, rồi `linarith` (kết hợp với `ih`) tự động xác nhận $$2(\text{sumTo } k + k + 1) = k(k + 1) + 2(k + 1) = (k + 1)(k + 2)$$!
+- Ở nhánh `succ k ih`: ta có giả thiết quy nạp `ih : 2 * sumTo k = k * (k + 1)`. Lệnh `simp [sumTo]` mở định nghĩa `sumTo (k + 1) = sumTo k + (k + 1)`, rồi `linarith` (kết hợp với `ih`) tự động xác nhận $$2(\text{sumTo } k + k + 1) = k(k + 1) + 2(k + 1) = (k + 1)(k + 2)$$
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -97,7 +88,7 @@ theorem even_of_sq_even (n : ℤ) (h : Even (n ^ 2)) : Even n := by
   omega
 ```
 
-Ở đây `by_contra hodd` giả sử `n` không chẵn, tức `n = 2 * k + 1`; khi đó $$(2k + 1)^2 = 4k^2 + 4k + 1 = m + m$$ là điều vô lý về tính chẵn lẻ, và `omega` đóng ngay mâu thuẫn!
+Ở đây `by_contra hodd` giả sử `n` không chẵn, tức `n = 2 * k + 1`; khi đó $$(2k + 1)^2 = 4k^2 + 4k + 1 = m + m$$ là điều vô lý về tính chẵn lẻ, và `omega` đóng ngay mâu thuẫn.
 </div>
 
 ## 5. Ứng dụng
@@ -168,3 +159,9 @@ Dù thường được trình bày như chứng minh phản chứng ở trườn
 - Mọi kiểu quy nạp trong Lean 4 (`Nat`, `List`, cây nhị phân) đều tự động đi kèm nguyên lý **quy nạp cấu trúc** thông qua chiến thuật `induction`.
 - Lean 4 hỗ trợ song song cả chứng minh **kiến thiết** (sinh thuật toán trực tiếp) và chứng minh **cổ điển** (`by_contra`, `Classical.em`), giúp hình thức hóa tự nhiên toàn bộ lý thuyết số và giải tích.
 </div>
+
+## Tài liệu tham khảo
+
+- J. Avigad, L. de Moura, S. Kong, S. Ullrich, [*Theorem Proving in Lean 4*](https://lean-lang.org/theorem_proving_in_lean4/).
+- J. Avigad, P. Massot, [*Mathematics in Lean*](https://leanprover-community.github.io/mathematics_in_lean/).
+- Cộng đồng Lean, [*Tài liệu Mathlib4*](https://leanprover-community.github.io/mathlib4_docs/) và [trang chủ Lean 4](https://lean-lang.org/).

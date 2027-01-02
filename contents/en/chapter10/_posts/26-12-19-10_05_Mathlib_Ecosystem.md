@@ -6,7 +6,6 @@ order: 6
 lang: en
 categories: [chapter10]
 ---
-
 ## 1. Motivation and the Big Picture
 
 A proof assistant would be of limited use to working mathematicians if every project had to rebuild the real numbers, topological spaces, Lebesgue integration, or smooth manifolds from scratch. Historically, many formalization ecosystems suffered from fragmentation: separate libraries defined groups or rings in incompatible ways, preventing theorems from being reused across projects.
@@ -160,3 +159,9 @@ Two highlights stand out:
    - "If $$f$$ and $$g$$ are continuous, then $$f + g$$ is continuous."
    - "The product of two odd natural numbers is odd."
 10. Discussion: When formalizing a theorem from a modern research paper into Mathlib, how does factoring the proof into general lemmas with minimal assumptions differ from how the paper originally presents the argument?
+
+## References
+
+- J. Avigad, L. de Moura, S. Kong, S. Ullrich, [*Theorem Proving in Lean 4*](https://lean-lang.org/theorem_proving_in_lean4/).
+- J. Avigad, P. Massot, [*Mathematics in Lean*](https://leanprover-community.github.io/mathematics_in_lean/).
+- Lean Community, [*Mathlib4 Documentation*](https://leanprover-community.github.io/mathlib4_docs/) and [Lean 4 homepage](https://lean-lang.org/).

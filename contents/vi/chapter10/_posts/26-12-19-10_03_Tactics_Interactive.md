@@ -7,15 +7,6 @@ lang: vi
 categories:
 - chapter10
 ---
-
-<div class="textbook-objectives" markdown="1">
-**Mục tiêu học tập**
-
-- Hiểu cơ chế **trạng thái mục tiêu (tactic state / Infoview)** trong Lean 4: cách một chứng minh được xây dựng lùi từ kết luận về giả thiết.
-- Thành thạo bộ chiến thuật cốt lõi: `intro`, `exact`, `apply`, `rw`, `constructor`, `rcases`, `have`, `calc`.
-- Biết kết hợp các chiến thuật tự động mạnh của Mathlib (`simp`, `ring`, `linarith`, `omega`, `nlinarith`) để giải phóng tư duy khỏi các biến đổi đại số cơ học.
-</div>
-
 ## 1. Bài toán mở đầu
 
 Ở Bài 10-01 và 10-02, ta viết chứng minh bằng biểu thức hàm (proof term) như `fun hpq hqr hp => hqr (hpq hp)`. Với mệnh đề 2 dòng thì cách đó rất thanh lịch, nhưng với một định lý đại số hay bất đẳng thức dài 20 bước — ví dụ chứng minh $$a^2 + b^2 \ge 2ab$$ hay biến đổi hệ thức lượng giác — viết trực tiếp một biểu thức lambda khổng lồ bằng tay gần như bất khả thi.
@@ -35,7 +26,7 @@ h2 : b ≤ c
 
 Phía trên ký hiệu `⊢` (turnstile) là **ngữ cảnh giả thiết** bạn đang có trong tay; ngay sau `⊢` là **mục tiêu hiện tại** cần đóng. Mỗi chiến thuật (tactic) là một "nước đi" hợp lệ giúp biến đổi trạng thái đó — chia mục tiêu lớn thành các mục tiêu con nhỏ hơn, đơn giản hóa biểu thức, hoặc đóng hoàn toàn mục tiêu.
 
-Khi không còn mục tiêu nào (`No goals`), Lean 4 tự động ghép toàn bộ lịch sử chiến thuật thành một **proof term** hoàn chỉnh rồi chuyển cho **nhân kiểm chứng** duyệt lại từ đầu đến cuối!
+Khi không còn mục tiêu nào (`No goals`), Lean 4 tự động ghép toàn bộ lịch sử chiến thuật thành một **proof term** hoàn chỉnh rồi chuyển cho **nhân kiểm chứng** duyệt lại từ đầu đến cuối.
 
 ## 3. Định nghĩa và Kết quả chính
 
@@ -92,7 +83,7 @@ theorem two_mul_le_add_sq_calc (a b : ℝ) : 2 * a * b ≤ a ^ 2 + b ^ 2 := by
 ## 5. Ứng dụng
 
 - **Tư duy phản hồi tức thì (Interactive Proof Engineering):** Infoview biến việc chứng minh toán học thành trải nghiệm tương tác sống động — học sinh và nhà nghiên cứu không bao giờ phải đoán xem bước biến đổi của mình có hợp lệ hay thiếu điều kiện chia cho $$0$$ hay không.
-- **Tự động hóa phần cơ học:** Khi chứng minh các định lý giải tích dài, `ring`, `field_simp`, `linarith` và `positivity` loại bỏ 70–80% công việc biến đổi đại số lặp đi lặp lại, giúp người làm toán tập trung hoàn toàn vào ý tưởng cốt lõi.
+- **Tự động hóa phần cơ học:** Khi chứng minh các định lý giải tích dài, `ring`, `field_simp`, `linarith` và `positivity` loại bỏ 70–80% công việc biến đổi đại số lặp đi lặp lại, giúp người làm toán tập trung hoàn toàn vào ý tưởng trung tâm.
 
 ## 6. Bài tập và mở rộng
 
@@ -152,5 +143,11 @@ Vì $$2(a^2 + b^2 + c^2 - ab - bc - ca) = (a-b)^2 + (b-c)^2 + (c-a)^2 \ge 0$$, `
 
 <div class="content-box summary-box textbook-block" markdown="1">
 - Chế độ chiến thuật (`:= by`) và khung **Infoview** cho phép xây dựng chứng minh tương tác từng bước, luôn hiển thị rõ giả thiết và mục tiêu mở `⊢`.
-- Bộ chiến thuật cốt lõi (`intro`, `apply`, `exact`, `rw`, `rcases`, `have`, `calc`) kết hợp với các bộ giải tự động (`ring`, `linarith`, `omega`, `simp`) giúp viết chứng minh vừa tự nhiên như toán trên giấy vừa chính xác tuyệt đối.
+- Bộ chiến thuật trung tâm (`intro`, `apply`, `exact`, `rw`, `rcases`, `have`, `calc`) kết hợp với các bộ giải tự động (`ring`, `linarith`, `omega`, `simp`) giúp viết chứng minh vừa tự nhiên như toán trên giấy vừa chính xác tuyệt đối.
 </div>
+
+## Tài liệu tham khảo
+
+- J. Avigad, L. de Moura, S. Kong, S. Ullrich, [*Theorem Proving in Lean 4*](https://lean-lang.org/theorem_proving_in_lean4/).
+- J. Avigad, P. Massot, [*Mathematics in Lean*](https://leanprover-community.github.io/mathematics_in_lean/).
+- Cộng đồng Lean, [*Tài liệu Mathlib4*](https://leanprover-community.github.io/mathlib4_docs/) và [trang chủ Lean 4](https://lean-lang.org/).

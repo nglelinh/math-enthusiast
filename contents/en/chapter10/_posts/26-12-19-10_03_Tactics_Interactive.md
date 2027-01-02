@@ -7,15 +7,6 @@ lang: en
 categories:
 - chapter10
 ---
-
-<div class="textbook-objectives" markdown="1">
-**Learning Objectives**
-
-- Understand the **tactic state (Infoview)** in Lean 4 and how interactive proofs work backward from the goal toward the hypotheses.
-- Master the core tactic toolkit: `intro`, `exact`, `apply`, `rw`, `constructor`, `rcases`, `have`, and `calc`.
-- Combine Mathlib's automation tactics (`simp`, `ring`, `linarith`, `omega`, `nlinarith`) to delegate mechanical algebra while preserving mathematical clarity.
-</div>
-
 ## 1. Opening Problem
 
 In Lessons 10-01 and 10-02, we wrote direct functional proof terms like `fun hpq hqr hp => hqr (hpq hp)`. That is elegant for two-line logical tautologies, yet writing a giant raw lambda term by hand for a 20-step algebra or inequality proof—such as $$a^2 + b^2 \ge 2ab$$ or a trigonometric identity—would be excruciating.
@@ -154,3 +145,9 @@ Since $$2(a^2 + b^2 + c^2 - ab - bc - ca) = (a-b)^2 + (b-c)^2 + (c-a)^2 \ge 0$$,
 - Tactic mode (`:= by`) and the live **Infoview** let mathematicians construct proofs interactively while tracking hypotheses and open goals `⊢`.
 - Combining structural tactics (`intro`, `apply`, `exact`, `rw`, `rcases`, `have`, `calc`) with automation (`ring`, `linarith`, `omega`, `simp`) yields proofs that are both human-readable and 100% kernel-verified.
 </div>
+
+## References
+
+- J. Avigad, L. de Moura, S. Kong, S. Ullrich, [*Theorem Proving in Lean 4*](https://lean-lang.org/theorem_proving_in_lean4/).
+- J. Avigad, P. Massot, [*Mathematics in Lean*](https://leanprover-community.github.io/mathematics_in_lean/).
+- Lean Community, [*Mathlib4 Documentation*](https://leanprover-community.github.io/mathlib4_docs/) and [Lean 4 homepage](https://lean-lang.org/).

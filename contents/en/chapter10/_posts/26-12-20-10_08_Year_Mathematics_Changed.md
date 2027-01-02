@@ -6,7 +6,6 @@ order: 9
 lang: en
 categories: [chapter10]
 ---
-
 On December 19, 2026, [Quanta Magazine released the 28-minute video *The Year Mathematics Changed Forever*](https://youtu.be/PFJg8_-cTds), a review of the results produced by artificial intelligence (AI) systems during 2026. The video starts with a problem of Paul Erdős on primitive sets, continues through the disproof of the unit distance conjecture, the race around the Navier–Stokes equations and the release of hundreds of manuscripts on October 6, and ends with the proof of the [Riemann hypothesis]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/) announced on November 20, 2026. This article presents the mathematics of each result, checked against the primary sources, and records the reaction of the mathematical community.
 
 ![Main dates of mathematics and AI in 2026]({{ site.baseurl }}/img/chapter_img/ai_math_2026_timeline_en.svg)

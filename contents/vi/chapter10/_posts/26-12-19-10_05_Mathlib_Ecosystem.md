@@ -6,8 +6,7 @@ order: 6
 lang: vi
 categories: [chapter10]
 ---
-
-## 1. Động lực và Bức tranh Toàn cảnh
+## 1. Động lực và Tổng quan
 
 Một công cụ chứng minh hình thức sẽ gần như vô dụng cho toán học nghiên cứu nếu mỗi nhà toán học phải tự định nghĩa lại từ đầu thế nào là số thực, không gian tôpô, tích phân Lebesgue hay đa tạp trơn. Trong quá khứ, nhiều hệ thống chứng minh gặp tình trạng phân mảnh: mỗi dự án viết thư viện riêng, định nghĩa nhóm hay vành theo cách khác nhau nên các định lý không thể tái sử dụng chéo cho nhau.
 
@@ -15,7 +14,7 @@ Một công cụ chứng minh hình thức sẽ gần như vô dụng cho toán 
 
 ---
 
-## 2. Trực giác Cốt lõi: Bản đồ Cấu trúc Toán học
+## 2. Trực giác Trung tâm: Bản đồ Cấu trúc Toán học
 
 Trong toán học truyền thống, khi ta nói "$$\mathbb{R}$$ là một trường" và "$$\mathbb{R}$$ là một không gian metric đầy đủ", bộ não con người tự động nhớ rằng:
 - Vì $$\mathbb{R}$$ là trường, nó cũng là vành giao hoán, nhóm cộng Abel, vị nhóm nhân.
@@ -66,9 +65,9 @@ Khi áp dụng `mul_left_cancel_demo` cho hai số hữu tỷ khác $$0$$, hay h
 
 ## 4. Vấn đề "Kim cương" (Diamond Problem) trong Phân cấp Toán học
 
-Một thách thức kinh điển khi số hóa toán học là **vấn đề hình thoi (diamond problem)**. Giả sử một kiểu $$R$$ là một **vành** (`Ring R`), đồng thời là một **không gian vectơ** hay **đại số** theo hai con đường kế thừa khác nhau cùng dẫn về cấu trúc nhóm cộng `AddCommGroup R`.
+Một thách thức kinh điển khi số hóa toán học là **vấn đề hình thoi (diamond problem)**. Giả sử một kiểu $$R$$ là một **vành** (`Ring R`), đồng thời là một **không gian vector** hay **đại số** theo hai con đường kế thừa khác nhau cùng dẫn về cấu trúc nhóm cộng `AddCommGroup R`.
 
-Nếu hai con đường này tạo ra hai cấu trúc nhóm cộng *khác nhau về mặt định nghĩa* (không definitionally equal), Lean sẽ từ chối chấp nhận rằng $$a + b$$ theo con đường thứ nhất bằng $$a + b$$ theo con đường thứ hai!
+Nếu hai con đường này tạo ra hai cấu trúc nhóm cộng *khác nhau về mặt định nghĩa* (không definitionally equal), Lean sẽ từ chối chấp nhận rằng $$a + b$$ theo con đường thứ nhất bằng $$a + b$$ theo con đường thứ hai.
 
 Mathlib khắc phục vấn đề kim cương bằng các nguyên tắc thiết kế nghiêm ngặt:
 1. **Mixin classes (Lớp trộn thuộc tính):** Tách dữ liệu (như phép cộng `Add`, phép nhân `Mul`) khỏi các tiên đề (`IsAddComm`, `IsDistrib`) khi cần thiết.
@@ -84,7 +83,7 @@ Mathlib được tổ chức thành các phân nhánh lớn rõ ràng, tương �
 | Phân nhánh Mathlib | Nội dung chính | Ví dụ tiêu biểu |
 | :--- | :--- | :--- |
 | `Mathlib.Algebra` | Nhóm, vành, trường, môđun, đa thức | `Group`, `CommRing`, `Polynomial` |
-| `Mathlib.LinearAlgebra` | Không gian vectơ, ma trận, định thức, trị riêng | `Module`, `LinearMap`, `Matrix.det` |
+| `Mathlib.LinearAlgebra` | Không gian vector, ma trận, định thức, trị riêng | `Module`, `LinearMap`, `Matrix.det` |
 | `Mathlib.Topology` | Không gian tôpô, liên tục, compact, hội tụ bằng Filter | `TopologicalSpace`, `Continuous`, `Filter.Tendsto` |
 | `Mathlib.Analysis` | Giải tích thực/phức, không gian Banach/Hilbert, đạo hàm | `HasDerivAt`, `NormedSpace`, `InnerProductSpace` |
 | `Mathlib.MeasureTheory` | Độ đo, tích phân Bochner/Lebesgue, xác suất | `MeasureSpace`, `Integrable` |
@@ -98,7 +97,7 @@ Mathlib hợp nhất **tất cả** các khái niệm đó thành đúng một �
 
 $$f \text{ hội tụ theo bộ lọc } l_1 \text{ đến bộ lọc } l_2 \iff \text{Filter.Tendsto } f \, l_1 \, l_2$$
 
-Nhờ cách hợp nhất này, chỉ cần chứng minh một lần duy nhất rằng "hợp của hai ánh xạ hội tụ là hội tụ" (`Tendsto.comp`), định lý đó lập tức đúng cho dãy số, hàm một biến, hàm nhiều biến, giới hạn một phía, giới hạn ở vô cực và cả không gian tôpô bất kỳ!
+Nhờ cách hợp nhất này, chỉ cần chứng minh một lần duy nhất rằng "hợp của hai ánh xạ hội tụ là hội tụ" (`Tendsto.comp`), định lý đó lập tức đúng cho dãy số, hàm một biến, hàm nhiều biến, giới hạn một phía, giới hạn ở vô cực và cả không gian tôpô bất kỳ.
 
 ---
 
@@ -160,3 +159,9 @@ Chú ý hai điểm ấn tượng:
    - "Nếu $$f$$ và $$g$$ liên tục thì $$f + g$$ liên tục."
    - "Tích của hai số tự nhiên lẻ là một số tự nhiên lẻ."
 10. Thảo luận: Nếu bạn muốn hình thức hóa một định lý mới từ một bài báo toán học hiện đại vào Mathlib, quy trình tách định lý đó thành các bổ đề tổng quát theo "giả thiết tối thiểu" (minimal assumptions) sẽ khác gì so với cách trình bày trong bài báo gốc?
+
+## Tài liệu tham khảo
+
+- J. Avigad, L. de Moura, S. Kong, S. Ullrich, [*Theorem Proving in Lean 4*](https://lean-lang.org/theorem_proving_in_lean4/).
+- J. Avigad, P. Massot, [*Mathematics in Lean*](https://leanprover-community.github.io/mathematics_in_lean/).
+- Cộng đồng Lean, [*Tài liệu Mathlib4*](https://leanprover-community.github.io/mathlib4_docs/) và [trang chủ Lean 4](https://lean-lang.org/).

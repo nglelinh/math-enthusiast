@@ -6,7 +6,6 @@ order: 7
 lang: en
 categories: [chapter10]
 ---
-
 ## 1. Motivation: Can Lean Handle Frontier Research Mathematics?
 
 For decades, many pure mathematicians were skeptical of formal verification. A common view held that proof assistants could handle textbook theorems or computation-heavy combinatorial checks, but would buckle under the towering layers of abstraction found in modern algebraic geometry, functional analysis, and number theory.
@@ -112,3 +111,9 @@ These milestones signal a structural shift in how mathematics can be produced. T
 ### Tier 5 — Critical Thinking and Perspective
 7. Reflecting on the Liquid Tensor Experiment, Peter Scholze noted that the greatest benefit was not merely a binary "verified" stamp, but the deeper conceptual clarity gained during formalization. Explain what mechanisms in formal proof writing often lead mathematicians to discover simpler arguments.
 8. Compare the goal of the modern **Fermat's Last Theorem** formalization project with a literal line-by-line translation of Andrew Wiles's 1995 paper. Why did Kevin Buzzard's team choose more modern frameworks (such as later developments by Taylor, Wiles, and Kisin) rather than reproducing the 1995 route verbatim?
+
+## References
+
+- J. Avigad, L. de Moura, S. Kong, S. Ullrich, [*Theorem Proving in Lean 4*](https://lean-lang.org/theorem_proving_in_lean4/).
+- J. Avigad, P. Massot, [*Mathematics in Lean*](https://leanprover-community.github.io/mathematics_in_lean/).
+- Lean Community, [*Mathlib4 Documentation*](https://leanprover-community.github.io/mathlib4_docs/) and [Lean 4 homepage](https://lean-lang.org/).

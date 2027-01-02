@@ -6,7 +6,6 @@ order: 10
 lang: vi
 categories: [chapter10]
 ---
-
 Một [số nguyên tố]({{ site.baseurl }}/contents/vi/chapter05/05_02_Euclid_Infinite_Primes/) không chia hết cho số nguyên tố nào khác. Mở rộng tính chất này từ một số sang một tập hợp, ta được khái niệm **tập nguyên thủy**: một tập các số nguyên mà không phần tử nào chia hết một phần tử khác. Paul Erdős nghiên cứu các tập này từ năm 1935 và đặt ra nhiều câu hỏi về độ lớn của chúng. Hai câu hỏi tiêu biểu là giả thuyết tập nguyên thủy, được [Jared Duker Lichtman chứng minh năm 2022](https://arxiv.org/abs/2202.02384), và bài toán [Erdős 1196](https://www.erdosproblems.com/1196) về các tập nguyên thủy gồm toàn số lớn, được giải vào tháng 4/2026 và được nhắc tới trong bài [Năm 2026, năm toán học thay đổi]({{ site.baseurl }}/contents/vi/chapter10/10_08_Year_Mathematics_Changed/). Bài viết trình bày định nghĩa, các kết quả cổ điển và hai bài toán này cùng ý tưởng chứng minh.
 
 ---
@@ -25,7 +24,7 @@ Theo ngôn ngữ thứ tự, quan hệ chia hết là một thứ tự bộ ph�
 - Tập $$\mathcal{P}$$ các số nguyên tố là tập nguyên thủy.
 - Với mỗi $$k \ge 1$$, tập $$\mathbb{N}_k$$ gồm các số có đúng $$k$$ thừa số nguyên tố (kể cả bội) là tập nguyên thủy, vì nếu $$a$$ chia hết $$b$$ và $$a \ne b$$ thì $$b$$ có nhiều thừa số nguyên tố hơn $$a$$.
 - Với mọi $$x \ge 1$$, tập các số nguyên trong khoảng $$(x, 2x]$$ là tập nguyên thủy, vì nếu $$a < b$$ và $$a$$ chia hết $$b$$ thì $$b \ge 2a > 2x$$.
-- Tập các số hoàn hảo là tập nguyên thủy.
+- Tập các số hoàn hảo chẵn là tập nguyên thủy (mọi số hoàn hảo chẵn có dạng $$2^{p-1}(2^p - 1)$$ với $$2^p - 1$$ nguyên tố nên không số nào chia hết số kia; sự tồn tại của số hoàn hảo lẻ hiện vẫn còn mở).
 - Tập $$\{4, 6, 9, 10, 15, 25\}$$ là tập nguyên thủy, còn $$\{4, 6, 12, 18\}$$ không phải, vì $$4 \mid 12$$ và $$6 \mid 12$$.
 </div>
 
@@ -95,15 +94,12 @@ Chứng minh được đăng trên arXiv ngày [4/2/2022](https://arxiv.org/abs/
 **Bước 1. Định lý Mertens.** Với $$a \in A$$, gọi $$P(a)$$ là thừa số nguyên tố lớn nhất của $$a$$. Vì $$P(a) \le a$$,
 
 $$
-f(A) = \sum_{a \in A} \frac{1}{a \log a} \;<\; \sum_{a \in A} \frac{1}{a \log P(a)} \;\approx\; e^{\gamma} \sum_{a \in A} \frac{1}{a} \prod_{p < P(a)} \left(1 - \frac{1}{p}\right).
+f(A) = \sum_{a \in A} \frac{1}{a \log a} \;\le\; \sum_{a \in A} \frac{1}{a \log P(a)} \;\approx\; e^{\gamma} \sum_{a \in A} \frac{1}{a} \prod_{p < P(a)} \left(1 - \frac{1}{p}\right).
 $$
-
 
 **Bước 2. Bội thô.** Với mỗi $$a$$, xét tập $$L_a$$ gồm các bội $$ba$$ mà mọi thừa số nguyên tố của $$b$$ đều không nhỏ hơn $$P(a)$$. Mật độ tự nhiên của $$L_a$$ bằng $$a^{-1} \prod_{p < P(a)} (1 - p^{-1})$$. Tính nguyên thủy của $$A$$ kéo theo các tập $$L_a$$ đôi một rời nhau, nên tổng các mật độ này không vượt quá $$1$$. Kết hợp với bước 1 ta thu được cận $$e^{\gamma}$$ của Lichtman và Pomerance; lập luận này bắt nguồn từ chứng minh năm 1935 của Erdős.
 
-
 **Bước 3. Phần mất mát.** Khi thay $$\log a$$ bằng $$\log P(a)$$, ta mất một hệ số $$\log P(a)/\log a$$. Mất mát nhỏ khi $$a$$ gần với một số nguyên tố, tức khi $$P(a)$$ gần $$a$$, và lớn khi $$a$$ có nhiều thừa số nguyên tố nhỏ. Lichtman chứng minh rằng một tập nguyên thủy không thể chứa quá nhiều phần tử $$a$$ với $$P(a)$$ chỉ nhỏ hơn $$a$$ một chút: nếu $$P(a)^{1+v} > a$$ với mọi $$a \in A$$ thì tổng các mật độ ở bước 2 bị chặn bởi $$\sqrt{v}$$ thay vì $$1$$, với $$0 < v < 1$$.
-
 
 **Bước 4. Hệ số $$\pi/4$$.** Cân bằng giữa phần tiết kiệm $$1/(1+v)$$ và cận $$\sqrt{v}$$ dẫn tới một hệ số tiết kiệm bằng $$\int_0^1 \frac{dv}{2\sqrt{v}\,(1+v)} = \pi/4$$ cho phần đóng góp của các phần tử hợp số. Vì $$e^{\gamma} \pi/4 < f(\mathcal{P})$$, tổng $$f(A)$$ lớn nhất khi mọi phần tử đều là số nguyên tố. Các số nhỏ được xử lý riêng bằng các cận tường minh.
 

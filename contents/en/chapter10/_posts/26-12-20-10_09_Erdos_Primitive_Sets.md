@@ -6,7 +6,6 @@ order: 10
 lang: en
 categories: [chapter10]
 ---
-
 A [prime number]({{ site.baseurl }}/contents/en/chapter05/05_02_Euclid_Infinite_Primes/) is not divisible by any other prime. Extending this property from a single number to a set gives the notion of a **primitive set**: a set of integers in which no element divides another. Paul Erdős studied such sets from 1935 and posed several questions about their size. Two representative questions are the primitive set conjecture, [proved by Jared Duker Lichtman in 2022](https://arxiv.org/abs/2202.02384), and [Erdős problem 1196](https://www.erdosproblems.com/1196) on primitive sets of large numbers, solved in April 2026 and mentioned in [2026, the Year Mathematics Changed]({{ site.baseurl }}/contents/en/chapter10/10_08_Year_Mathematics_Changed/). This article presents the definition, the classical results, and these two problems together with the ideas of their proofs.
 
 ---
@@ -25,7 +24,7 @@ In the language of orders, divisibility is a partial order on the positive integ
 - The set $$\mathcal{P}$$ of primes is primitive.
 - For each $$k \ge 1$$, the set $$\mathbb{N}_k$$ of integers with exactly $$k$$ prime factors (counted with multiplicity) is primitive, because if $$a$$ divides $$b$$ and $$a \ne b$$, then $$b$$ has more prime factors than $$a$$.
 - For every $$x \ge 1$$, the integers in the interval $$(x, 2x]$$ form a primitive set, because if $$a < b$$ and $$a$$ divides $$b$$, then $$b \ge 2a > 2x$$.
-- The set of perfect numbers is primitive.
+- The set of even perfect numbers is primitive (every even perfect number has the form $$2^{p-1}(2^p - 1)$$ with $$2^p - 1$$ prime, so none divides another; whether odd perfect numbers exist remains open).
 - The set $$\{4, 6, 9, 10, 15, 25\}$$ is primitive, whereas $$\{4, 6, 12, 18\}$$ is not, since $$4 \mid 12$$ and $$6 \mid 12$$.
 </div>
 
@@ -95,15 +94,12 @@ The proof was posted on arXiv on [February 4, 2022](https://arxiv.org/abs/2202.0
 **Step 1. Mertens' theorem.** For $$a \in A$$, let $$P(a)$$ be the largest prime factor of $$a$$. Since $$P(a) \le a$$,
 
 $$
-f(A) = \sum_{a \in A} \frac{1}{a \log a} \;<\; \sum_{a \in A} \frac{1}{a \log P(a)} \;\approx\; e^{\gamma} \sum_{a \in A} \frac{1}{a} \prod_{p < P(a)} \left(1 - \frac{1}{p}\right).
+f(A) = \sum_{a \in A} \frac{1}{a \log a} \;\le\; \sum_{a \in A} \frac{1}{a \log P(a)} \;\approx\; e^{\gamma} \sum_{a \in A} \frac{1}{a} \prod_{p < P(a)} \left(1 - \frac{1}{p}\right).
 $$
-
 
 **Step 2. Rough multiples.** For each $$a$$, consider the set $$L_a$$ of multiples $$ba$$ such that every prime factor of $$b$$ is at least $$P(a)$$. The natural density of $$L_a$$ equals $$a^{-1} \prod_{p < P(a)} (1 - p^{-1})$$. Primitivity of $$A$$ implies that the sets $$L_a$$ are pairwise disjoint, so the sum of these densities is at most $$1$$. Combined with step 1, this gives the bound $$e^{\gamma}$$ of Lichtman and Pomerance; the argument goes back to Erdős's 1935 proof.
 
-
 **Step 3. The loss.** Replacing $$\log a$$ by $$\log P(a)$$ loses a factor $$\log P(a)/\log a$$. The loss is small when $$a$$ is close to a prime, that is, when $$P(a)$$ is close to $$a$$, and large when $$a$$ has many small prime factors. Lichtman proved that a primitive set cannot contain too many elements $$a$$ with $$P(a)$$ only slightly smaller than $$a$$: if $$P(a)^{1+v} > a$$ for all $$a \in A$$, then the sum of the densities in step 2 is bounded by $$\sqrt{v}$$ instead of $$1$$, for $$0 < v < 1$$.
-
 
 **Step 4. The factor $$\pi/4$$.** Balancing the saving $$1/(1+v)$$ against the bound $$\sqrt{v}$$ yields a saving factor $$\int_0^1 \frac{dv}{2\sqrt{v}\,(1+v)} = \pi/4$$ for the contribution of the composite elements. Since $$e^{\gamma} \pi/4 < f(\mathcal{P})$$, the sum $$f(A)$$ is largest when all elements are prime. Small numbers are handled separately by explicit bounds.
 

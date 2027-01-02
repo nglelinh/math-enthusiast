@@ -6,7 +6,6 @@ order: 8
 lang: en
 categories: [chapter10]
 ---
-
 ## 1. Motivation: Why AI Needs Lean 4 to Do Real Mathematics
 
 Modern large language models (LLMs) can generate fluent, persuasive natural-language math solutions — yet they frequently suffer from logical hallucinations: skipping subtle edge cases, invoking theorems whose hypotheses fail, or slipping a plausible-sounding fallacy into line 15 of a long argument.
@@ -152,3 +151,9 @@ Lean 4 does not take away the beauty or creativity of mathematics — rather, it
    - (a) Write the precise mathematical statement and identify all boundary conditions.
    - (b) Translate it into a Lean 4 `theorem` signature (choosing `ℕ`, `ℤ`, or `ℝ` deliberately).
    - (c) Sketch a short Blueprint of helper lemmas and write a complete (or partial) proof in Lean 4.
+
+## References
+
+- J. Avigad, L. de Moura, S. Kong, S. Ullrich, [*Theorem Proving in Lean 4*](https://lean-lang.org/theorem_proving_in_lean4/).
+- J. Avigad, P. Massot, [*Mathematics in Lean*](https://leanprover-community.github.io/mathematics_in_lean/).
+- Lean Community, [*Mathlib4 Documentation*](https://leanprover-community.github.io/mathlib4_docs/) and [Lean 4 homepage](https://lean-lang.org/).

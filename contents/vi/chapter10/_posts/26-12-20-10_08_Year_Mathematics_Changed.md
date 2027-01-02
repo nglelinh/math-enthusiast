@@ -6,7 +6,6 @@ order: 9
 lang: vi
 categories: [chapter10]
 ---
-
 Ngày 19/12/2026, [Quanta Magazine đăng video *The Year Mathematics Changed Forever*](https://youtu.be/PFJg8_-cTds), dài 28 phút, điểm lại chuỗi kết quả mà các hệ thống trí tuệ nhân tạo (AI) tạo ra trong năm 2026. Video bắt đầu từ một bài toán của Paul Erdős về tập nguyên thủy, đi qua việc bác bỏ giả thuyết khoảng cách đơn vị, cuộc chạy đua quanh phương trình Navier–Stokes, đợt công bố hàng trăm bản thảo ngày 6/10, và kết thúc ở chứng minh [giả thuyết Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/) công bố ngày 20/11/2026. Bài viết này trình bày phần toán học của từng kết quả, đối chiếu với các nguồn gốc, và ghi lại phản ứng của cộng đồng toán học.
 
 ![Các mốc chính của toán học và AI năm 2026]({{ site.baseurl }}/img/chapter_img/ai_math_2026_timeline_vi.svg)

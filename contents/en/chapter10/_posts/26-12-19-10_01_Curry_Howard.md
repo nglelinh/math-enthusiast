@@ -7,15 +7,6 @@ lang: en
 categories:
 - chapter10
 ---
-
-<div class="textbook-objectives" markdown="1">
-**Learning Objectives**
-
-- Understand the **Curry–Howard correspondence** (*Propositions as Types, Proofs as Programs*), the bridge uniting mathematical logic and computer science.
-- Translate propositional connectives ($$\to$$, $$\land$$, $$\lor$$, $$\neg$$, $$\bot$$, $$\top$$) directly into **Lean 4** type constructors (functions, products, disjoint unions, `False`, and `True`).
-- Write valid propositional proofs directly as **functional proof terms** in Lean 4 before invoking tactics.
-</div>
-
 ## 1. Opening Problem
 
 In software engineering, you write a function taking an `Int` and returning a `String`, with signature `f : Int → String`. In mathematics, you prove an implication "if $$P$$ then $$Q$$," written $$P \to Q$$. On the surface these belong to separate worlds: one executes on a CPU, the other lives on a chalkboard.
@@ -42,7 +33,7 @@ Checking whether `proof` genuinely proves `Theorem` therefore reduces to a class
 ## 3. Formal Definitions and Main Results
 
 <div class="textbook-definition" markdown="1">
-**Definition 10.2 (Curry–Howard Correspondence).**
+**Definition 10.1 (Curry–Howard Correspondence).**
 The *Curry–Howard correspondence* is a structural isomorphism between **intuitionistic natural deduction** and the **simply typed lambda calculus**:
 
 | Mathematical Logic | Type Theory / Lean 4 | Proof Meaning |
@@ -58,7 +49,7 @@ The *Curry–Howard correspondence* is a structural isomorphism between **intuit
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Theorem 10.1 (Modus Ponens and Transitivity of Implication).**
+**Theorem 10.2 (Modus Ponens and Transitivity of Implication).**
 For all propositions $$P, Q, R$$:
 1. Given $$h_1 : P \to Q$$ and $$h_2 : P$$, the application $$h_1(h_2)$$ has type $$Q$$.
 2. Given $$f : P \to Q$$ and $$g : Q \to R$$, the composite function $$x \mapsto g(f(x))$$ is a valid proof of $$P \to R$$.
@@ -155,3 +146,9 @@ Proving $$P \to (P \to \bot) \to \bot$$ only requires applying `hnp` to `hp`. Co
 - Propositional connectives ($$\to, \land, \lor, \top, \bot, \neg$$) map cleanly to functions, pairs, disjoint unions, unit, empty types, and functions into `False`.
 - Checking a proof in Lean 4 is literally type-checking its underlying proof term in the kernel.
 </div>
+
+## References
+
+- J. Avigad, L. de Moura, S. Kong, S. Ullrich, [*Theorem Proving in Lean 4*](https://lean-lang.org/theorem_proving_in_lean4/).
+- J. Avigad, P. Massot, [*Mathematics in Lean*](https://leanprover-community.github.io/mathematics_in_lean/).
+- Lean Community, [*Mathlib4 Documentation*](https://leanprover-community.github.io/mathlib4_docs/) and [Lean 4 homepage](https://lean-lang.org/).

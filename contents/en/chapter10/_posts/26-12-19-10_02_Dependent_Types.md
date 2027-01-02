@@ -7,15 +7,6 @@ lang: en
 categories:
 - chapter10
 ---
-
-<div class="textbook-objectives" markdown="1">
-**Learning Objectives**
-
-- Understand why simply typed logic cannot express full mathematics, and how **Dependent Type Theory** extends Curry–Howard to quantifiers $$\forall$$ ($$\Pi$$-types) and $$\exists$$ ($$\Sigma$$-types).
-- Understand the universe hierarchy (`Prop`, `Type 0`, `Type 1`, ...) that prevents Russell-style paradoxes, along with **proof irrelevance** in `Prop`.
-- Know the architecture of Lean 4's **Trusted Kernel** and the exact three standard axioms (`propext`, `Quot.sound`, `Classical.choice`) underpinning all of Mathlib.
-</div>
-
 ## 1. Opening Problem
 
 With the Curry–Howard correspondence from Lesson 10-01, we can encode $$P \to Q$$ and $$P \land Q$$. Real mathematics, however, is built on quantifiers such as *"every prime $$p > 2$$ is odd"* ($$\forall p \in \mathbb{N},\; \text{Prime}(p) \land p > 2 \to \text{Odd}(p)$$) or *"there exist infinitely many primes"* ($$\forall n, \exists p > n, \text{Prime}(p)$$).
@@ -145,3 +136,9 @@ In ZFC, every mathematical object (numbers, pairs, functions) is encoded as a se
 - The universe hierarchy `Prop : Type 0 : Type 1 : ...` prevents self-referential paradoxes, while `Prop` enforces proof irrelevance.
 - All of Mathlib rests on Lean 4's compact trusted kernel plus just **three standard axioms** (`propext`, `Quot.sound`, `Classical.choice`), auditable anytime via `#print axioms`.
 </div>
+
+## References
+
+- J. Avigad, L. de Moura, S. Kong, S. Ullrich, [*Theorem Proving in Lean 4*](https://lean-lang.org/theorem_proving_in_lean4/).
+- J. Avigad, P. Massot, [*Mathematics in Lean*](https://leanprover-community.github.io/mathematics_in_lean/).
+- Lean Community, [*Mathlib4 Documentation*](https://leanprover-community.github.io/mathlib4_docs/) and [Lean 4 homepage](https://lean-lang.org/).

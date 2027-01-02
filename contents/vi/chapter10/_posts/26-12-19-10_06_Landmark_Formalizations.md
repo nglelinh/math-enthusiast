@@ -6,7 +6,6 @@ order: 7
 lang: vi
 categories: [chapter10]
 ---
-
 ## 1. Động lực: Liệu Lean có Đủ sức cho Toán học Nghiên cứu Đỉnh cao?
 
 Trong nhiều thập kỷ, nhiều nhà toán học thuần túy tỏ ra hoài nghi về kiểm chứng hình thức (formal verification). Họ cho rằng máy tính chỉ có thể kiểm tra các định lý kinh điển trong giáo trình đại học hoặc các bài toán tổ hợp thuần túy tính toán, chứ không thể chạm tới sự trừu tượng tầng tầng lớp lớp của hình học đại số, giải tích hàm hay lý thuyết số hiện đại.
@@ -28,12 +27,12 @@ Hai công trình này chứng minh máy tính kiểm tra được các chứng m
 
 ## 3. Thí nghiệm Tensor Lỏng (Liquid Tensor Experiment, 2020–2022)
 
-Tháng 12 năm 2020, **Peter Scholze** (Huy chương Fields 2018) đăng một lời thách thức nổi tiếng trên blog *Xena* của Kevin Buzzard: ông cùng Dustin Clausen vừa xây dựng lý thuyết *Condensed Mathematics* (Toán học Cô đặc) nhằm hợp nhất đại số và tôpô, nhưng có một định lý cốt lõi — gọi là **Định lý chính về Không gian Vectơ Lỏng** (Main Theorem on Liquid Vector Spaces) — có chứng minh kỹ thuật phức tạp đến mức chính Scholze cũng lo lắng liệu có ẩn chứa lỗ hổng tinh vi nào không.
+Tháng 12 năm 2020, **Peter Scholze** (Huy chương Fields 2018) đăng một lời thách thức nổi tiếng trên blog *Xena* của Kevin Buzzard: ông cùng Dustin Clausen vừa xây dựng lý thuyết *Condensed Mathematics* (Toán học Cô đặc) nhằm hợp nhất đại số và tôpô, nhưng có một định lý trung tâm — gọi là **Định lý chính về Không gian Vector Lỏng** (Main Theorem on Liquid Vector Spaces) — có chứng minh kỹ thuật phức tạp đến mức chính Scholze cũng lo lắng liệu có ẩn chứa lỗ hổng tinh vi nào không.
 
 Scholze thách thức cộng đồng Lean hình thức hóa định lý này. Dự án **Liquid Tensor Experiment (LTE)** do Johan Commelin dẫn dắt đã quy tụ các nhà toán học khắp thế giới:
 - Chỉ sau **6 tháng** (tháng 6/2021), nửa quan trọng nhất của định lý đã được chứng minh hoàn toàn trong Lean.
 - Đến **tháng 7/2022**, toàn bộ định lý được kiểm chứng 100% không còn bất kỳ `sorry` nào.
-- Đáng chú ý hơn cả: trong quá trình hình thức hóa, cộng đồng Lean đã **tìm ra một cách đơn giản hóa chứng minh** ngắn gọn và trong sáng hơn cả bản thảo gốc của Clausen và Scholze!
+- Đáng chú ý hơn cả: trong quá trình hình thức hóa, cộng đồng Lean đã **tìm ra một cách đơn giản hóa chứng minh** ngắn gọn và trong sáng hơn cả bản thảo gốc của Clausen và Scholze.
 
 Scholze sau đó viết trên *Nature*: ông hoàn toàn bị thuyết phục rằng trình trợ lý chứng minh đã đạt đến độ chín để xử lý toán học nghiên cứu tuyến đầu.
 
@@ -51,7 +50,7 @@ Ngay khi bài báo vừa lên arXiv, **Terence Tao** (Huy chương Fields 2006) 
 2. **Phân tán công việc song song:** Hàng chục cộng tác viên trên toàn cầu nhận các nút "lá" độc lập (được tô màu xanh trên đồ thị) và chứng minh chúng song song, không cần hiểu toàn bộ bài báo.
 3. **Lắp ghép không cần tin tưởng lẫn nhau:** Nhờ nhân kiểm chứng (kernel) của Lean 4, Tao không cần đọc thủ công từng dòng mã của cộng tác viên — nếu Lean biên dịch thành công mà không có `sorry`, bổ đề đó chắc chắn đúng 100%.
 
-Kết quả gây chấn động giới toán học: **chỉ trong đúng 3 tuần**, toàn bộ chứng minh PFR đã được hình thức hóa hoàn toàn trong Lean 4! Hơn nữa, trong quá trình làm việc, nhóm còn phát hiện một vài sai sót nhỏ về hằng số trong bản nháp gốc và tinh chỉnh lại để chứng minh chặt chẽ hơn.
+Kết quả gây chấn động giới toán học: **chỉ trong đúng 3 tuần**, toàn bộ chứng minh PFR đã được hình thức hóa hoàn toàn trong Lean 4. Hơn nữa, trong quá trình làm việc, nhóm còn phát hiện một vài sai sót nhỏ về hằng số trong bản nháp gốc và tinh chỉnh lại để chứng minh chặt chẽ hơn.
 
 ---
 
@@ -60,7 +59,7 @@ Kết quả gây chấn động giới toán học: **chỉ trong đúng 3 tuầ
 Bên cạnh LTE và PFR, hai dự án biểu tượng khác cho thấy tầm vóc ngày càng rộng của Lean:
 
 ### 5.1. Sphere Eversion (2022)
-Định lý Smale (1958) khẳng định ta có thể lộn mặt trong ra mặt ngoài của mặt cầu $$S^2$$ trong $$\mathbb{R}^3$$ một cách trơn tru (cho phép tự cắt, nhưng không được tạo nếp gấp hay chèn thủng). Patrick Massot, Oliver Nash và Floris van Doorn đã hình thức hóa hoàn chỉnh **nguyên lý $$h$$ (h-principle)** của Gromov — một trụ cột của tôpô vi phân hiện đại — và từ đó suy ra định lý Sphere Eversion trong Lean.
+Định lý Smale (1958) khẳng định ta có thể lộn mặt trong ra mặt ngoài của mặt cầu $$S^2$$ trong $$\mathbb{R}^3$$ một cách trơn tru (cho phép tự cắt, nhưng không được tạo nếp gấp hay chèn thủng). Patrick Massot, Oliver Nash và Floris van Doorn đã hình thức hóa hoàn chỉnh **nguyên lý $$h$$ (h-principle)** của Gromov — một nhánh chính của tôpô vi phân hiện đại — và từ đó suy ra định lý Sphere Eversion trong Lean.
 
 ### 5.2. Dự án Định lý Lớn Fermat (Fermat's Last Theorem — Đang tiến hành)
 Năm 2024, **Kevin Buzzard** (Imperial College London) được cấp tài trợ nghiên cứu lớn để dẫn dắt dự án nhiều năm nhằm hình thức hóa toàn bộ chứng minh **Định lý Lớn Fermat** của Andrew Wiles và Richard Taylor trong Lean 4:
@@ -73,7 +72,7 @@ Mục tiêu của dự án không chỉ là "kiểm tra lại Wiles" (mọi ngư
 
 ## 6. Bảng Tổng hợp Các Cột mốc Tiêu biểu
 
-| Công trình | Năm | Hệ thống | Lĩnh vực cốt lõi | Ý nghĩa lịch sử |
+| Công trình | Năm | Hệ thống | Lĩnh vực trung tâm | Ý nghĩa lịch sử |
 | :--- | :--- | :--- | :--- | :--- |
 | Định lý Bốn Màu | 2005 | Coq | Lý thuyết đồ thị | Loại bỏ nghi ngờ về mã kiểm tra tổ hợp |
 | Giả thuyết Kepler | 2014 | HOL Light / Isabelle | Hình học rời rạc | Kiểm chứng 100% chứng minh nặng tính toán |
@@ -96,7 +95,7 @@ Các dự án trên định hình một phương thức làm toán hoàn toàn m
 ## 8. Hệ thống Bài tập (5 Bậc)
 
 ### Bậc 1 — Nhận diện và Hiểu bối cảnh
-1. Sự khác biệt cốt lõi giữa loại bài toán được hình thức hóa trong Định lý Bốn Màu / Giả thuyết Kepler và loại bài toán trong Liquid Tensor Experiment là gì?
+1. Sự khác biệt trung tâm giữa loại bài toán được hình thức hóa trong Định lý Bốn Màu / Giả thuyết Kepler và loại bài toán trong Liquid Tensor Experiment là gì?
 2. Trong dự án PFR của Terence Tao, công cụ **Lean Blueprint** đóng vai trò gì giúp dự án hoàn thành chỉ trong 3 tuần?
 
 ### Bậc 2 — Phân tích Cơ chế Cộng tác
@@ -112,3 +111,9 @@ Các dự án trên định hình một phương thức làm toán hoàn toàn m
 ### Bậc 5 — Tư duy Phản biện và Tầm nhìn
 7. Khi Peter Scholze thử thách cộng đồng Lean với Liquid Tensor Experiment, ông nói rằng giá trị lớn nhất không chỉ là nhận được dấu tích "đúng/sai", mà là quá trình hình thức hóa đã buộc mọi người hiểu rõ hơn cấu trúc sâu của chứng minh. Hãy phân tích cơ chế nào khiến việc viết chứng minh cho máy tính lại giúp con người tìm ra chứng minh đơn giản hơn.
 8. So sánh mục tiêu của dự án hình thức hóa **Định lý Lớn Fermat** với việc chỉ dịch chứng minh gốc năm 1995 của Wiles sang Lean. Vì sao nhóm của Kevin Buzzard lại chọn dùng các công cụ hiện đại hơn (như chứng minh sau này của Taylor–Wiles–Kisin) thay vì bám sát từng bước bản gốc năm 1995?
+
+## Tài liệu tham khảo
+
+- J. Avigad, L. de Moura, S. Kong, S. Ullrich, [*Theorem Proving in Lean 4*](https://lean-lang.org/theorem_proving_in_lean4/).
+- J. Avigad, P. Massot, [*Mathematics in Lean*](https://leanprover-community.github.io/mathematics_in_lean/).
+- Cộng đồng Lean, [*Tài liệu Mathlib4*](https://leanprover-community.github.io/mathlib4_docs/) và [trang chủ Lean 4](https://lean-lang.org/).

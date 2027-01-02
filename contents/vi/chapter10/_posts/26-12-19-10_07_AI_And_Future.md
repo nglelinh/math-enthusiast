@@ -6,7 +6,6 @@ order: 8
 lang: vi
 categories: [chapter10]
 ---
-
 ## 1. Động lực: Tại sao AI cần Lean 4 để Làm Toán Thực thụ?
 
 Các mô hình ngôn ngữ lớn (LLM) hiện đại có thể viết lời giải toán bằng ngôn ngữ tự nhiên nghe rất trôi chảy và thuyết phục — nhưng lại thường xuyên mắc lỗi "ảo giác logic" (hallucination): nhảy cóc bước biến đổi, dùng nhầm định lý khi điều kiện chưa thỏa mãn, hoặc ngụy biện tinh vi ở dòng thứ 15 của một chứng minh dài.
@@ -35,11 +34,11 @@ Sự kết hợp giữa AI và trình trợ lý chứng minh tạo nên một ki
    • "No goals to be solved!" → Chứng minh ĐÚNG 100%
 ```
 
-Điều cốt lõi là sự **bất đối xứng giữa tìm kiếm và kiểm tra (search vs. verification)**: tìm một chứng minh toán học có thể cực kỳ khó, nhưng một khi có mã Lean 4, việc kiểm tra tính đúng đắn chỉ mất vài phần nghìn giây và hoàn toàn đáng tin cậy.
+Điều trung tâm là sự **bất đối xứng giữa tìm kiếm và kiểm tra (search vs. verification)**: tìm một chứng minh toán học có thể cực kỳ khó, nhưng một khi có mã Lean 4, việc kiểm tra tính đúng đắn chỉ mất vài phần nghìn giây và hoàn toàn đáng tin cậy.
 
 ---
 
-## 3. Ba Trụ cột của Nghiên cứu AI + Lean 4 Hiện đại
+## 3. Ba Nhánh chính của Nghiên cứu AI + Lean 4 Hiện đại
 
 ### 3.1. Tìm kiếm Chứng minh Tương tác (Neural Theorem Proving)
 Thay vì viết toàn bộ chứng minh một lần rồi cầu may, các hệ thống AI tương tác với Lean 4 theo từng bước chiến thuật (tactic step), giống như cách AlphaGo chơi cờ vây:
@@ -85,7 +84,7 @@ Liệu AI và Lean 4 có thay thế nhà toán học? Câu trả lời của nh�
 
 ## 6. Ví dụ Thực hành: Tương tác theo Phong cách "AI Copilot" với `exact?` và `aesop`
 
-Ngay cả khi chưa dùng các mô hình AI khổng lồ, Lean 4 và Mathlib đã tích hợp sẵn các công cụ tìm kiếm chứng minh tự động mạnh mẽ giúp người học tăng tốc đáng kể:
+Ngay cả khi chưa dùng các mô hình AI khổng lồ, Lean 4 và Mathlib đã tích hợp sẵn các công cụ tìm kiếm chứng minh tự động hiệu quả giúp người học tăng tốc đáng kể:
 
 ```lean
 import Mathlib.Tactic
@@ -109,7 +108,7 @@ Khi kết hợp các chiến thuật quyết định (`omega`, `linarith`, `ring
 
 ---
 
-## 7. Nhìn lại Toàn bộ Hành trình Chương 10
+## 7. Nhìn lại Toàn bộ Quá trình Chương 10
 
 Qua 8 bài học của Chương 10, chúng ta đã đi một vòng trọn vẹn từ nền tảng lý thuyết đến tuyến đầu nghiên cứu hiện đại:
 - **Nền tảng logic:** Tương ứng Curry–Howard (`Định lý = Kiểu`, `Chứng minh = Chương trình`) và Lý thuyết Kiểu Phụ thuộc.
@@ -152,3 +151,9 @@ Lean 4 không làm mất đi vẻ đẹp sáng tạo của toán học — trái
    - (a) Viết phát biểu chính xác bằng ký hiệu toán học chuẩn và phân tích các điều kiện biên.
    - (b) Chuyển phát biểu đó sang chữ ký `theorem` trong Lean 4 (chú ý chọn kiểu `ℕ`, `ℤ`, hay `ℝ` phù hợp).
    - (c) Lập dàn ý các bước chứng minh (Blueprint) và viết chứng minh hoàn chỉnh (hoặc từng phần) trong Lean 4.
+
+## Tài liệu tham khảo
+
+- J. Avigad, L. de Moura, S. Kong, S. Ullrich, [*Theorem Proving in Lean 4*](https://lean-lang.org/theorem_proving_in_lean4/).
+- J. Avigad, P. Massot, [*Mathematics in Lean*](https://leanprover-community.github.io/mathematics_in_lean/).
+- Cộng đồng Lean, [*Tài liệu Mathlib4*](https://leanprover-community.github.io/mathlib4_docs/) và [trang chủ Lean 4](https://lean-lang.org/).
