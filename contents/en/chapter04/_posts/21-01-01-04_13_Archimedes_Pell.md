@@ -78,7 +78,7 @@ $$
 (x_1x_2 + d y_1y_2)^2 - d(x_1y_2 + x_2y_1)^2 = k_1k_2.
 $$
 
-Why does this magic identity work? Factor inside the ring $$\mathbb{Z}[\sqrt{d}]$$:
+Why does this identity work? Factor inside the ring $$\mathbb{Z}[\sqrt{d}]$$:
 
 $$
 (x_1 + y_1\sqrt{d})(x_2 + y_2\sqrt{d}) = (x_1x_2 + dy_1y_2) + (x_1y_2 + x_2y_1)\sqrt{d}.

@@ -7,11 +7,11 @@ lang: vi
 categories:
 - chapter04
 ---
-Hãy tưởng tượng bạn đi mua một quả cam trong không gian 100 chiều. Lớp vỏ của nó rất mỏng — chỉ dày đúng $$1\%$$ bán kính, trông chẳng khác gì một quả cam bình thường ngoài chợ. Thế nhưng khi bóc lớp vỏ mỏng tang đó đi, bạn sẽ sửng sốt: phần ruột còn lại chỉ chiếm $$(0{,}99)^{100} \approx 36{,}6\%$$ thể tích — tức là **hơn $$63\%$$ quả cam nằm ở vỏ**. Đẩy lên không gian 1000 chiều, phần ruột gần như biến mất hoàn toàn (chỉ còn $$0{,}004\%$$), còn $$99{,}996\%$$ quả cam chỉ toàn là vỏ.
+Hãy tưởng tượng ta đi mua một quả cam trong không gian 100 chiều. Lớp vỏ của nó rất mỏng, chỉ dày đúng $$1\%$$ bán kính, trông chẳng khác gì một quả cam bình thường ngoài chợ. Thế nhưng khi bóc lớp vỏ mỏng tang đó đi, ta thấy: phần ruột còn lại chỉ chiếm $$(0{,}99)^{100} \approx 36{,}6\%$$ thể tích, tức là **hơn $$63\%$$ quả cam nằm ở vỏ**. Đẩy lên không gian 1000 chiều, phần ruột gần như biến mất hoàn toàn (chỉ còn $$0{,}004\%$$), còn $$99{,}996\%$$ quả cam chỉ toàn là vỏ.
 
-**Không gian nhiều chiều** (higher dimensions) mở rộng các khái niệm độ dài, diện tích, thể tích ra ngoài ba tọa độ quen thuộc: một điểm trong $$\mathbb{R}^n$$ đơn giản là một bộ có thứ tự $$(x_1,\ldots,x_n)$$. Nhưng điểm đáng chú ý là thêm chiều không chỉ là "thêm một trục giống như cũ": **những hiện tượng cực hiếm trong 3 chiều lại trở thành quy luật điển hình trong 300 chiều**. Sự tập trung độ đo, "lời nguyền số chiều" trong dữ liệu và hình học kỳ lạ của siêu cầu đang âm thầm định hình toàn bộ xác suất, tối ưu hóa và học máy hiện đại.
+**Không gian nhiều chiều** (higher dimensions) mở rộng các khái niệm độ dài, diện tích, thể tích ra ngoài ba tọa độ quen thuộc: một điểm trong $$\mathbb{R}^n$$ đơn giản là một bộ có thứ tự $$(x_1,\ldots,x_n)$$. Nhưng điểm đáng chú ý là thêm chiều không chỉ là "thêm một trục giống như cũ": **những hiện tượng cực hiếm trong 3 chiều lại trở thành quy luật điển hình trong 300 chiều**. Sự tập trung độ đo, "lời nguyền số chiều" trong dữ liệu và hình học của siêu cầu đang âm thầm định hình toàn bộ xác suất, tối ưu hóa và học máy hiện đại.
 
-**Lộ trình:** tọa độ và khoảng cách → siêu lập phương và siêu cầu → lát cắt và phép chiếu → công thức thể tích và những điều bất ngờ → tập trung độ đo → dữ liệu và thuật toán → nhầm lẫn thường gặp, hướng đi tiếp.
+**Lộ trình:** tọa độ và khoảng cách → siêu lập phương và siêu cầu → lát cắt và phép chiếu → công thức thể tích và các hệ quả → tập trung độ đo → dữ liệu và thuật toán → nhầm lẫn thường gặp, hướng đi tiếp.
 
 ---
 
@@ -29,7 +29,7 @@ $$
 \|x-y\|_2=\sqrt{\sum_{i=1}^n(x_i-y_i)^2}.
 $$
 
-Không gian con tuyến tính, tính trực giao và phép chiếu hoạt động giống như trong ba chiều, với cùng các công thức đại số. Không có gì huyền bí ở $$n=4$$ hay $$n=100$$: định nghĩa không đòi hỏi ta phải tưởng tượng bốn trục vuông góc trong không gian thật. Hình dung chỉ là *công cụ*, không phải điều kiện để một mệnh đề đúng.
+Không gian con tuyến tính, tính trực giao và phép chiếu hoạt động giống như trong ba chiều, với cùng các công thức đại số. Không có gì bí ẩn ở $$n=4$$ hay $$n=100$$: định nghĩa không đòi hỏi ta phải tưởng tượng bốn trục vuông góc trong không gian thật. Hình dung chỉ là *công cụ*, không phải điều kiện để một mệnh đề đúng.
 
 Vật lý dùng không – thời gian 4 chiều với một metric có dấu khác; đó là một mô hình của tự nhiên. Hình học thuần túy của $$\mathbb{R}^n$$ là một chuyện khác, và là trọng tâm của bài này.
 
@@ -37,7 +37,7 @@ Vật lý dùng không – thời gian 4 chiều với một metric có dấu kh
 
 ## 2. Siêu lập phương và các phép đếm
 
-Siêu lập phương đơn vị $$[0,1]^n$$ có $$2^n$$ đỉnh, $$n\cdot 2^{n-1}$$ cạnh, và rất nhiều mặt ở các chiều khác nhau. Ngay cả đường chéo chính nối $$(0,\ldots,0)$$ tới $$(1,\ldots,1)$$ cũng gây bất ngờ: độ dài của nó là $$\sqrt{n}$$. Trong 2 chiều là $$\sqrt{2}\approx 1{,}41$$, trong 3 chiều là $$\sqrt{3}\approx 1{,}73$$, nhưng trong 100 chiều, dù mọi cạnh vẫn chỉ dài đúng $$1$$, hai đỉnh đối diện lại cách nhau tới $$\sqrt{100} = 10$$
+Siêu lập phương đơn vị $$[0,1]^n$$ có $$2^n$$ đỉnh, $$n\cdot 2^{n-1}$$ cạnh, và rất nhiều mặt ở các chiều khác nhau. Ngay cả đường chéo chính nối $$(0,\ldots,0)$$ tới $$(1,\ldots,1)$$ cũng đáng chú ý: độ dài của nó là $$\sqrt{n}$$. Trong 2 chiều là $$\sqrt{2}\approx 1{,}41$$, trong 3 chiều là $$\sqrt{3}\approx 1{,}73$$, nhưng trong 100 chiều, dù mọi cạnh vẫn chỉ dài đúng $$1$$, hai đỉnh đối diện lại cách nhau tới $$\sqrt{100} = 10$$.
 
 Thể tích (độ đo Lebesgue) của hình lập phương cạnh $$a$$ là $$a^n$$: với $$0<a<1$$, nó tiến về $$0$$ rất nhanh khi $$n\to\infty$$; với $$a>1$$, nó tăng vọt. **Số mũ theo số chiều lấn át trực giác mà ta rèn luyện ở $$n=3$$**.
 
@@ -79,13 +79,13 @@ So sánh thể tích quả cầu đơn vị $$V_n$$ với thể tích hình lậ
 |---:|---:|---:|---:|
 | 2 | $$3{,}142$$ | $$4$$ | $$78{,}5\%$$ |
 | 3 | $$4{,}189$$ | $$8$$ | $$52{,}4\%$$ |
-| 5 | **$$5{,}264$$** (đỉnh.) | $$32$$ | $$16{,}4\%$$ |
+| 5 | **$$5{,}264$$** (đỉnh) | $$32$$ | $$16{,}4\%$$ |
 | 10 | $$2{,}550$$ | $$1\,024$$ | $$0{,}249\%$$ |
 | 20 | $$0{,}0258$$ | $$1\,048\,576$$ | $$0{,}0000025\%$$ |
 
-Ở 20 chiều, nếu bạn thả ngẫu nhiên một hạt cát vào trong hộp $$[-1,1]^{20}$$, xác suất nó rơi trúng quả cầu nội tiếp chỉ là **1 phần 40 triệu** — gần như toàn bộ thể tích hình lập phương đều dồn ra các "góc nhọn" xa tâm.
+Ở 20 chiều, nếu ta thả ngẫu nhiên một hạt cát vào trong hộp $$[-1,1]^{20}$$, xác suất nó rơi trúng quả cầu nội tiếp chỉ là **1 phần 40 triệu**, gần như toàn bộ thể tích hình lập phương đều dồn ra các "góc nhọn" xa tâm.
 
-Một cú sốc nữa nổi tiếng không kém (câu đố "quả cầu kẹp trong hộp"): đặt $$2^n$$ quả cầu bán kính $$1$$ vào $$2^n$$ góc của hình lập phương $$[-2,2]^n$$ (tâm tại $$(\pm 1, \ldots, \pm 1)$$), rồi nhét một quả cầu nhỏ ở chính giữa tâm $$0$$ tiếp xúc với tất cả chúng. Khoảng cách từ gốc tới mỗi tâm là $$\sqrt{n}$$, nên bán kính quả cầu giữa là $$r = \sqrt{n} - 1$$. Ở 2 chiều, $$r \approx 0{,}41$$ (bé xíu); ở 3 chiều, $$r \approx 0{,}73$$; ở 4 chiều, $$r = 1$$; nhưng đến **chiều thứ 10**, $$r = \sqrt{10} - 1 \approx 2{,}16 > 2$$ — quả cầu "nằm ở giữa" phình to đến mức **chọc thủng ra ngoài chiếc hộp $$[-2,2]^n$$**.
+Một cú sốc nữa nổi tiếng không kém (câu đố "quả cầu kẹp trong hộp"): đặt $$2^n$$ quả cầu bán kính $$1$$ vào $$2^n$$ góc của hình lập phương $$[-2,2]^n$$ (tâm tại $$(\pm 1, \ldots, \pm 1)$$), rồi nhét một quả cầu nhỏ ở chính giữa tâm $$0$$ tiếp xúc với tất cả chúng. Khoảng cách từ gốc tới mỗi tâm là $$\sqrt{n}$$, nên bán kính quả cầu giữa là $$r = \sqrt{n} - 1$$. Ở 2 chiều, $$r \approx 0{,}41$$ (bé xíu); ở 3 chiều, $$r \approx 0{,}73$$; ở 4 chiều, $$r = 1$$; nhưng đến **chiều thứ 10**, $$r = \sqrt{10} - 1 \approx 2{,}16 > 2$$: quả cầu "nằm ở giữa" phình to đến mức **chọc thủng ra ngoài chiếc hộp $$[-2,2]^n$$**.
 
 ---
 
@@ -115,7 +115,7 @@ $$
 Mỗi tích $$u_i v_i$$ nhận giá trị $$+1$$ hoặc $$-1$$ với xác suất $$1/2$$, nên trung bình $$\mathbb{E}[\cos\theta] = 0$$ và phương sai $$\mathrm{Var}(\cos\theta) = \frac{1}{n^2}\cdot n = \frac{1}{n}$$, tức độ lệch chuẩn bằng $$\frac{1}{\sqrt{n}}$$:
 - Tại $$n = 2$$: độ lệch chuẩn $$1/\sqrt{2} \approx 0{,}71$$ (góc rải lung tung).
 - Tại $$n = 100$$: độ lệch chuẩn $$1/10 = 0{,}10 \implies$$ góc $$\theta$$ hầu như nằm trong khoảng $$90^\circ \pm 6^\circ$$
-- Tại $$n = 10\,000$$: độ lệch chuẩn $$1/100 = 0{,}01 \implies$$ góc $$\theta$$ bị ép chặt trong khoảng $$90^\circ \pm 0{,}6^\circ$$
+- Tại $$n = 10\,000$$: độ lệch chuẩn $$1/100 = 0{,}01 \implies$$ góc $$\theta$$ bị ép chặt trong khoảng $$90^\circ \pm 0{,}6^\circ$$.
 
 Phác thảo tổng quát: nếu $$X$$ phân bố đều trên mặt cầu (hoặc theo một độ đo tích phù hợp) và $$f$$ là hàm Lipschitz, thì
 
@@ -127,14 +127,14 @@ $$
 
 ### Giải thích: vì sao hình học nhiều chiều đảo ngược trực giác 3 chiều
 
-Nếu bạn cảm thấy "não hơi lag" khi quả cầu 20 chiều gần như không có thể tích còn hai vector ngẫu nhiên lại vuông góc với nhau, hãy đi chậm qua 4 bước:
+Nếu ta cảm thấy "não hơi lag" khi quả cầu 20 chiều gần như không có thể tích còn hai vector ngẫu nhiên lại vuông góc với nhau, hãy đi chậm qua 4 bước:
 
 1. **Sự thống trị của số mũ $$n$$:** Bất kỳ tỷ số nào nhỏ hơn $$1$$ (như phần ruột quả cam $$0{,}99$$ hay tỷ số thể tích cầu/hộp) khi nâng lên lũy thừa $$n$$ đều sụp về $$0$$ cực nhanh; mọi thể tích bị đẩy dạt ra sát biên và ra các góc nhọn.
-2. **Sự bùng nổ số hướng gần trực giao:** Trong 3 chiều bạn chỉ chọn được tối đa $$3$$ trục vuông góc; nhưng trong $$n$$ chiều, số vector *gần vuông góc* ($$\lvert u\cdot v\rvert < 0{,}1$$) tăng theo **hàm mũ** $$e^{cn}$$ — cho phép các mô hình AI nén hàng trăm nghìn khái niệm độc lập vào không gian vài nghìn chiều (hiện tượng superposition).
+2. **Sự bùng nổ số hướng gần trực giao:** Trong 3 chiều ta chỉ chọn được tối đa $$3$$ trục vuông góc; nhưng trong $$n$$ chiều, số vector *gần vuông góc* ($$\lvert u\cdot v\rvert < 0{,}1$$) tăng theo **hàm mũ** $$e^{cn}$$, cho phép các mô hình AI nén hàng trăm nghìn khái niệm độc lập vào không gian vài nghìn chiều (hiện tượng superposition).
 3. **Luật số lớn khoác áo hình học (Tập trung độ đo):** Khoảng cách bình phương $$\|x-y\|^2 = \sum_{i=1}^n (x_i-y_i)^2$$ là tổng của $$n$$ biến độc lập; khi $$n$$ lớn, mọi cặp điểm ngẫu nhiên đều cách nhau gần bằng cùng một con số trung bình.
 4. **Học máy sống sót nhờ cấu trúc ít chiều ẩn:** Vì không gian $$\mathbb{R}^n$$ quá thưa (lời nguyền số chiều), các thuật toán hiện đại (PCA, phép chiếu ngẫu nhiên Johnson–Lindenstrauss, mạng học sâu) không tìm kiếm trên toàn $$\mathbb{R}^n$$ mà khai thác việc dữ liệu thật nằm trên một đa tạp có số chiều nội tại nhỏ hơn nhiều.
 
-**Kiểm tra nhanh.** "Thấy" được không gian 100 chiều không có nghĩa là nhắm mắt tưởng tượng ra 100 trục vuông góc — mà là dùng đại số tuyến tính và bất đẳng thức xác suất để biết chính xác điều gì là điển hình.
+**Kiểm tra nhanh.** "Thấy" được không gian 100 chiều không có nghĩa là nhắm mắt tưởng tượng ra 100 trục vuông góc, mà là dùng đại số tuyến tính và bất đẳng thức xác suất để biết chính xác điều gì là điển hình.
 
 ---
 

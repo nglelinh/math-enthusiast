@@ -7,7 +7,7 @@ lang: vi
 categories:
 - chapter04
 ---
-Hãy uốn một đoạn dây thép thành một vòng cong uốn lượn tùy ý, nhúng vào chậu nước xà phòng rồi nhẹ nhàng nhấc lên. Trong chớp mắt, chẳng cần giải một phương trình vi phân nào, lớp màng xà phòng óng ánh tự co lại thành một mặt cong hình yên ngựa tuyệt đẹp — một "máy tính tương tự" của tự nhiên đang giải bài toán tối ưu hình học để cực tiểu hóa năng lượng sức căng bề mặt.
+Hãy uốn một đoạn dây thép thành một vòng cong uốn lượn tùy ý, nhúng vào chậu nước xà phòng rồi nhẹ nhàng nhấc lên. Trong chớp mắt, chẳng cần giải một phương trình vi phân nào, lớp màng xà phòng óng ánh tự co lại thành một mặt cong hình yên ngựa, một "máy tính tương tự" của tự nhiên đang giải bài toán tối ưu hình học để cực tiểu hóa năng lượng sức căng bề mặt.
 
 Trong toán học, những hình dạng như thế gọi là **mặt tối thiểu** (minimal surface): mặt có diện tích nhỏ nhất theo nghĩa địa phương. Về mặt giải tích, chúng là nghiệm của một điều kiện duy nhất nhưng cực kỳ sâu sắc: **độ cong trung bình bằng $$0$$**, dẫn tới một phương trình đạo hàm riêng phi tuyến. Hiếm có chủ đề nào nơi giải tích, hình học vi phân và vẻ đẹp thị giác gặp nhau trọn vẹn đến thế: catenoid, helicoid và mặt Costa vừa là định lý sâu sắc vừa như những tác phẩm điêu khắc.
 
@@ -36,8 +36,8 @@ $$
 (tùy theo quy ước chuẩn hóa). Mặt là **tối thiểu** khi $$H\equiv 0$$ ở mọi điểm.
 
 Hãy kiểm tra trực giác ngay bằng hai ví dụ quen thuộc:
-- **Mặt cầu bán kính $$R$$:** uốn cong về cùng một phía theo mọi hướng, nên $$\kappa_1 = \kappa_2 = 1/R \implies H = 1/R \neq 0$$. Vậy mặt cầu *không* phải là mặt tối thiểu. (Bong bóng xà phòng có dạng hình cầu chỉ vì nó phải nhốt một thể tích không khí cố định bên trong, tạo chênh lệch áp suất — nên nó có độ cong trung bình là *hằng số khác $$0$$*, chứ không bằng $$0$$.)
-- **Mặt yên ngựa (hoặc màng xà phòng mở):** hai bên màng đều tiếp xúc cùng áp suất khí quyển, nên để lực căng cân bằng, nếu mặt uốn lên theo hướng này ($$\kappa_1 > 0$$) thì nó buộc phải uốn xuống với đúng cường độ đó theo hướng vuông góc ($$\kappa_2 = -\kappa_1 < 0$$), khiến $$H = 0$$
+- **Mặt cầu bán kính $$R$$:** uốn cong về cùng một phía theo mọi hướng, nên $$\kappa_1 = \kappa_2 = 1/R \implies H = 1/R \neq 0$$. Vậy mặt cầu *không* phải là mặt tối thiểu. (Bong bóng xà phòng có dạng hình cầu chỉ vì nó phải nhốt một thể tích không khí cố định bên trong, tạo chênh lệch áp suất, nên nó có độ cong trung bình là *hằng số khác $$0$$*, chứ không bằng $$0$$).
+- **Mặt yên ngựa (hoặc màng xà phòng mở):** hai bên màng đều tiếp xúc cùng áp suất khí quyển, nên để lực căng cân bằng, nếu mặt uốn lên theo hướng này ($$\kappa_1 > 0$$) thì nó buộc phải uốn xuống với đúng cường độ đó theo hướng vuông góc ($$\kappa_2 = -\kappa_1 < 0$$), khiến $$H = 0$$.
 
 Nếu mặt là đồ thị $$z=u(x,y)$$, điều kiện $$H=0$$ trở thành **phương trình mặt tối thiểu**
 
@@ -70,7 +70,7 @@ Tại sao một câu hỏi hình học cực kỳ đơn giản ("diện tích nh
 3. **Tính tốc độ thay đổi diện tích ở bậc nhất (Công thức biến phân bậc nhất):** Tích phân từng phần cho thấy $$\left.\frac{d}{dt}\mathrm{Area}(S_t)\right\vert_{t=0} = -2\iint_S H f\,dA$$. Để diện tích dừng với *mọi* cách đẩy $$f$$, bắt buộc $$H \equiv 0$$ khắp mặt.
 4. **Kiểm tra độ bền bằng biến phân bậc hai và cực tiểu toàn cục:** $$H=0$$ mới là điều kiện cần (điểm dừng). Như trong video catenoid bên dưới, khi kéo hai vòng vượt quá $$d \approx 1{,}06$$ bán kính, catenoid vẫn thỏa $$H=0$$ nhưng hai đĩa rời đã có diện tích nhỏ hơn; vượt quá $$d \approx 1{,}325$$, nghiệm catenoid biến mất và màng vỡ tức thì.
 
-**Kiểm tra nhanh.** Một quả bóng bay hay bong bóng xà phòng tròn vo có phải là mặt tối thiểu không? Không — vì nó nhốt không khí bên trong nên áp suất trong lớn hơn ngoài, dẫn đến $$H = 1/R > 0$$ (độ cong trung bình hằng khác 0).
+**Kiểm tra nhanh.** Một quả bóng bay hay bong bóng xà phòng tròn vo có phải là mặt tối thiểu không? Không, vì nó nhốt không khí bên trong nên áp suất trong lớn hơn ngoài, dẫn đến $$H = 1/R > 0$$ (độ cong trung bình hằng khác 0).
 
 ---
 
@@ -90,9 +90,9 @@ Giữa hai vòng bán kính 1, màng là một catenoid. Khi hai vòng tách ra,
 
 **Mặt phẳng.** Cả hai độ cong chính đều bằng 0; mặt phẳng là mặt tối thiểu.
 
-**Catenoid.** Mặt tròn xoay sinh ra khi quay đường dây xích $$r(z) = a\cosh(z/a)$$ quanh trục $$z$$. Hai vòng tròn đồng trục bán kính $$1$$ nhúng vào nước xà phòng sẽ giữ một màng hình catenoid thắt eo ở giữa. Khi kéo hai vòng tách dần ra, diện tích catenoid tăng lên: vượt quá khoảng cách $$d \approx 1{,}06$$, hai đĩa tròn phẳng rời nhau (tổng diện tích $$2\pi \approx 6{,}28$$) đã có diện tích nhỏ hơn (catenoid trở thành cực tiểu *địa phương* giả bền); và khi vượt quá ngưỡng tới hạn $$d \approx 1{,}325$$, phương trình không còn nghiệm catenoid nào nữa nên màng vỡ đột ngột thành hai đĩa phẳng — một bước nhảy tôpô ngoạn mục ngay trước mắt ta.
+**Catenoid.** Mặt tròn xoay sinh ra khi quay đường dây xích $$r(z) = a\cosh(z/a)$$ quanh trục $$z$$. Hai vòng tròn đồng trục bán kính $$1$$ nhúng vào nước xà phòng sẽ giữ một màng hình catenoid thắt eo ở giữa. Khi kéo hai vòng tách dần ra, diện tích catenoid tăng lên: vượt quá khoảng cách $$d \approx 1{,}06$$, hai đĩa tròn phẳng rời nhau (tổng diện tích $$2\pi \approx 6{,}28$$) đã có diện tích nhỏ hơn (catenoid trở thành cực tiểu *địa phương* giả bền); và khi vượt quá ngưỡng tới hạn $$d \approx 1{,}325$$, phương trình không còn nghiệm catenoid nào nữa nên màng vỡ đột ngột thành hai đĩa phẳng, một bước nhảy tôpô ngay trước mắt ta.
 
-**Helicoid.** Mặt tối thiểu kẻ (ruled) có dạng cầu thang xoắn ốc; có thể hình dung nó như vết quét của một đường thẳng vừa tịnh tiến vừa quay như con vít. Helicoid và catenoid là cặp đôi cổ điển: có một họ biến dạng đẳng cự (không hề kéo giãn hay nhăn nheo khoảng cách trên mặt.) gồm toàn mặt tối thiểu nối liền mạch giữa chúng (họ liên kết, associate family; Bonnet).
+**Helicoid.** Mặt tối thiểu kẻ (ruled) có dạng cầu thang xoắn ốc; có thể hình dung nó như vết quét của một đường thẳng vừa tịnh tiến vừa quay như con vít. Helicoid và catenoid là cặp đôi cổ điển: có một họ biến dạng đẳng cự (không hề kéo giãn hay nhăn nheo khoảng cách trên mặt) gồm toàn mặt tối thiểu nối liền mạch giữa chúng (họ liên kết, associate family; Bonnet).
 
 **Mặt Scherk, mặt Enneper** và nhiều ví dụ khác. Biểu diễn Weierstrass–Enneper tạo ra mặt tối thiểu từ dữ liệu chỉnh hình: giải tích phức khoác áo hình học.
 
@@ -127,7 +127,7 @@ Mặt tối thiểu nối giữa **thị giác** và **giải tích**: thứ ta 
 
 ## 6. Vì sao đẹp
 
-Cùng một điều kiện $$H=0$$ sinh ra những hình dạng đa dạng đến bất ngờ, từ catenoid giản dị đến những mê cung hiện đại, nhưng tất cả đều xuất phát từ một ý hình học: **diện tích dừng** (đạo hàm diện tích bằng 0). Vẻ đẹp nằm ở sự thống nhất giữa nguyên lý biến phân, phương trình vi phân và lớp màng ta có thể chạm vào.
+Cùng một điều kiện $$H=0$$ sinh ra những hình dạng rất đa dạng, từ catenoid giản dị đến những mê cung hiện đại, nhưng tất cả đều xuất phát từ một ý hình học: **diện tích dừng** (đạo hàm diện tích bằng 0). Vẻ đẹp nằm ở sự thống nhất giữa nguyên lý biến phân, phương trình vi phân và lớp màng ta có thể chạm vào.
 
 ---
 

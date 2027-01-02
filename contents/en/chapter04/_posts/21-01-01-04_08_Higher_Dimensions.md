@@ -133,7 +133,7 @@ Watch what happens to the typical angle $$\theta$$ as $$n$$ grows:
 - In **$$n = 100$$**: $$\mathrm{SD}(\cos\theta) = 0.10$$—most pairs have $$\cos\theta \in [-0.1, 0.1]$$, meaning $$\theta \in [84^\circ, 96^\circ]$$.
 - In **$$n = 10{,}000$$**: $$\mathrm{SD}(\cos\theta) = 0.01$$—almost every pair of random directions sits within $$0.6^\circ$$ of a perfect $$90^\circ$$ right angle.
 
-In $$\mathbb{R}^3$$ you can fit at most $$3$$ mutually perpendicular directions. In $$\mathbb{R}^{10{,}000}$$, you can pack *millions* of *almost* perpendicular directions—a geometric miracle that powers modern neural-network superposition and high-dimensional vector embeddings.
+In $$\mathbb{R}^3$$ you can fit at most $$3$$ mutually perpendicular directions. In $$\mathbb{R}^{10{,}000}$$, you can pack *millions* of *almost* perpendicular directions, a geometric fact that powers modern neural-network superposition and high-dimensional vector embeddings.
 
 ---
 
@@ -149,7 +149,7 @@ When a dataset of $$N$$ points lives in $$\mathbb{R}^n$$ with large $$n$$:
 
 ### Explanation: How Dimension Turns Geometry Inside Out
 
-High-dimensional surprises feel like magic until you see they all stem from one engine—**independent coordinates compounding multiplicatively**. Walk through the four steps slowly:
+High-dimensional surprises look mysterious until you see they all stem from one engine—**independent coordinates compounding multiplicatively**. Walk through the four steps slowly:
 
 1. **Powers amplify tiny ratios.** Shrink a radius by just $$1\%$$ ($$0.99$$) and raise it to the $$n$$-th power: $$0.99^{100} \approx 0.366$$ and $$0.99^{1000} \approx 0.000043$$. That immediately forces almost all volume into the outer peel.
 2. **Diagonals outgrow sides by $$\sqrt{n}$$.** A cube’s face sits at distance $$1$$ from the center, while its corner sits at distance $$\sqrt{n}$$. Once $$n \ge 10$$, $$\sqrt{n}-1 > 2$$, so the central sphere wedged between corner balls bursts outside the box.

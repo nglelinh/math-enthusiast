@@ -8,11 +8,11 @@ categories:
 - chapter04
 lesson_type: optional
 ---
-Khi bước vào Chương 4, ta từng hỏi: *những ý tưởng nào đẹp và lạ đến mức các nhà toán học vẫn nghiên cứu chúng dù chẳng cần ứng dụng ngay?* Thật bất ngờ, chỉ trong giai đoạn 2022–2026, ba ý tưởng từng có vẻ "bay bổng" nhất của chương — phép lát không tuần hoàn, hệ động lực phi tuyến, và hiện tượng nảy sinh — đã đồng loạt bước ra khỏi bảng đen để xuất hiện trực tiếp trong công trình giải thưởng, phần mềm tạo ảnh AI và những tranh luận sôi nổi nhất về mô hình ngôn ngữ lớn.
+Khi bước vào Chương 4, ta từng hỏi: *những ý tưởng nào đẹp và lạ đến mức các nhà toán học vẫn nghiên cứu chúng dù chẳng cần ứng dụng ngay?* Chỉ trong giai đoạn 2022–2026, ba ý tưởng từng có vẻ "bay bổng" nhất của chương, gồm phép lát không tuần hoàn, hệ động lực phi tuyến và hiện tượng nảy sinh, đã đồng loạt bước ra khỏi bảng đen để xuất hiện trực tiếp trong công trình giải thưởng, phần mềm tạo ảnh AI và những tranh luận sôi nổi nhất về mô hình ngôn ngữ lớn.
 
 ## Mở đầu
 
-Chương 4 mời bạn thưởng thức những cú sốc: vô hạn cũng có kích thước; một bộ gạch có thể buộc cách lát phải không tuần hoàn; một hệ tất định có thể trông như ngẫu nhiên; một đám đông có thể làm điều mà không cá thể nào làm được. Ngày nay những cú sốc ấy đã có mặt trong mã nguồn. Viên gạch "hat" năm 2023 được tìm ra với sự hỗ trợ của tính toán kiểu SAT. Mô hình sinh dựa trên score là một hệ động lực được huấn luyện ở quy mô công nghiệp. "Năng lực nảy sinh" của mô hình ngôn ngữ trở thành khẩu hiệu năm 2022 và thành một cuộc tranh luận về cách đo năm 2023. Không điều nào trong số đó thay đổi sáu phần chính.
+Chương 4 mời người đọc thưởng thức những cú sốc: vô hạn cũng có kích thước; một bộ gạch có thể buộc cách lát phải không tuần hoàn; một hệ tất định có thể trông như ngẫu nhiên; một đám đông có thể làm điều mà không cá thể nào làm được. Ngày nay những cú sốc ấy đã có mặt trong mã nguồn. Viên gạch "hat" năm 2023 được tìm ra với sự hỗ trợ của tính toán kiểu SAT. Mô hình sinh dựa trên score là một hệ động lực được huấn luyện ở quy mô công nghiệp. "Năng lực nảy sinh" của mô hình ngôn ngữ trở thành khẩu hiệu năm 2022 và thành một cuộc tranh luận về cách đo năm 2023. Không điều nào trong số đó thay đổi sáu phần chính.
 
 ## Phát triển khái niệm
 
@@ -26,12 +26,12 @@ Smith, Myers, Kaplan và Goodman-Strauss (2023/2024) giới thiệu "hat", một
 
 ### 2. Khuếch tán như một hệ động lực được huấn luyện
 
-Hãy hình dung quá trình "phá hủy" một bức ảnh đẹp $$x_0$$: ở mỗi bước nhỏ, bạn rắc thêm một chút nhiễu Gauss cho đến khi bức ảnh biến thành nhiễu tuyết trắng $$x_T$$ hoàn toàn vô nghĩa. Mô hình khuếch tán làm điều ngược lại: nó huấn luyện một mạng nơ-ron học **hàm score** $$\nabla_x \log p_t(x)$$ — về mặt hình học, đó là một *trường vector* chỉ về phía những bức ảnh có xác suất "trông như thật" cao hơn. Khi tạo ảnh mới, ta lấy một điểm nhiễu ngẫu nhiên rồi giải ngược phương trình vi phân theo trường vector đó.
+Hãy hình dung quá trình "phá hủy" một bức ảnh đẹp $$x_0$$: ở mỗi bước nhỏ, ta rắc thêm một chút nhiễu Gauss cho đến khi bức ảnh biến thành nhiễu tuyết trắng $$x_T$$ hoàn toàn vô nghĩa. Mô hình khuếch tán làm điều ngược lại: nó huấn luyện một mạng nơ-ron học **hàm score** $$\nabla_x \log p_t(x)$$; về mặt hình học, đó là một *trường vector* chỉ về phía những bức ảnh có xác suất "trông như thật" cao hơn. Khi tạo ảnh mới, ta lấy một điểm nhiễu ngẫu nhiên rồi giải ngược phương trình vi phân theo trường vector đó.
 
 **Ví dụ tính toán làm từng bước — hàm score 1 chiều kéo điểm nhiễu về dữ liệu thật:**
 Giả sử "tập dữ liệu thật" của ta chỉ gồm đúng hai điểm $$x = -1$$ và $$x = +1$$. Sau khi thêm nhiễu Gauss phương sai $$\sigma^2 = 1$$, mật độ xác suất là hỗn hợp hai đường cong hình chuông:
 $$p(x) = \frac{1}{2\sqrt{2\pi}}\left(e^{-(x-1)^2/2} + e^{-(x+1)^2/2}\right).$$
-Lấy đạo hàm của $$\log p(x)$$ (chính là hàm score.), ta rút gọn được công thức cực đẹp:
+Lấy đạo hàm của $$\log p(x)$$ (chính là hàm score), ta rút gọn được công thức cực đẹp:
 
 $$
 s(x) = \frac{d}{dx}\log p(x) = \tanh(x) - x.
@@ -58,16 +58,16 @@ Giả sử mô hình làm bài toán cộng số có 4 chữ số, và xác su�
 | $$0{,}85$$ | $$85\%$$ | $$52{,}20\%$$ |
 | $$0{,}95$$ | $$95\%$$ | **$$81{,}45\%$$** |
 
-Độ chính xác từng chữ số tăng đều đặn, không có "chuyển pha" thần kỳ nào cả, nhưng qua hàm lũy thừa $$p^4$$ (hay nặng hơn là $$p^{10}$$), đồ thị bỗng xuất hiện một vách đá dựng đứng. Khi đổi sang thước đo mượt hơn (như xác suất log hoặc tỷ lệ đúng từng token), nhiều "vách đá" lập tức trở thành con dốc thoai thoải. Bài hiện tượng nảy sinh ở Chương 4 đã cảnh báo rằng hành vi tập thể cần một định nghĩa rõ ràng. Cặp bài báo 2022–2023 là cùng lời cảnh báo đó trong bối cảnh học máy: hãy nêu rõ thước đo trước khi nói đến chuyển pha.
+Độ chính xác từng chữ số tăng đều đặn, không có "chuyển pha" đột ngột nào cả, nhưng qua hàm lũy thừa $$p^4$$ (hay nặng hơn là $$p^{10}$$), đồ thị bỗng xuất hiện một vách đá dựng đứng. Khi đổi sang thước đo mượt hơn (như xác suất log hoặc tỷ lệ đúng từng token), nhiều "vách đá" lập tức trở thành con dốc thoai thoải. Bài hiện tượng nảy sinh ở Chương 4 đã cảnh báo rằng hành vi tập thể cần một định nghĩa rõ ràng. Cặp bài báo 2022–2023 là cùng lời cảnh báo đó trong bối cảnh học máy: hãy nêu rõ thước đo trước khi nói đến chuyển pha.
 
 ### Giải thích: từ định lý đẹp đến sản phẩm AI — 4 câu hỏi kiểm định
 
 Khi đọc báo công nghệ ca ngợi một bước tiến lớn AI hay thuật toán mới gắn với toán học đẹp, hãy đi chậm qua 4 bước kiểm định:
 
-1. **Xác định đối tượng toán học lõi:** Sản phẩm đang vận hành trên mô hình nào? (Gạch hat: bài toán thỏa mãn ràng buộc SAT; Diffusion: phương trình vi phân ODE/SDE với trường score $$\nabla_x \log p_t(x)$$; LLM: hàm mất mát xác suất trên chuỗi token.)
+1. **Xác định đối tượng toán học lõi:** Sản phẩm đang vận hành trên mô hình nào? (Gạch hat: bài toán thỏa mãn ràng buộc SAT; Diffusion: phương trình vi phân ODE/SDE với trường score $$\nabla_x \log p_t(x)$$; LLM: hàm mất mát xác suất trên chuỗi token).
 2. **Tách công cụ tính toán khỏi chứng minh:** Bộ giải SAT tìm ra ứng viên và kiểm tra hàng triệu trường hợp cục bộ, nhưng chỉ chứng minh toán học mới kết luận được cho mặt phẳng vô hạn.
 3. **Kiểm tra thước đo trước khi kết luận "chuyển pha":** Một bước nhảy trên đồ thị có còn tồn tại nếu đổi từ thước đo phi tuyến sắc nét (như $$p^k$$ hoặc exact-match) sang thước đo trơn (cross-entropy / Brier score) không?
-4. **Phân biệt mô hình hiệu dụng với bản chất vật lý:** Một mô hình khuếch tán sinh ảnh đẹp không chứng minh thế giới thực được sinh bởi quá trình khuếch tán ngược — nó chỉ chứng tỏ ngôn ngữ hệ động lực cực kỳ hiệu quả để xấp xỉ phân phối dữ liệu phức tạp.
+4. **Phân biệt mô hình hiệu dụng với bản chất vật lý:** Một mô hình khuếch tán sinh ảnh đẹp không chứng minh thế giới thực được sinh bởi quá trình khuếch tán ngược. Nó chỉ chứng tỏ ngôn ngữ hệ động lực cực kỳ hiệu quả để xấp xỉ phân phối dữ liệu phức tạp.
 
 **Kiểm tra nhanh.** Vì sao ví dụ $$p^4$$ ở trên lại quan trọng khi đọc các biểu đồ về AI? Vì nó cho thấy một cải thiện hoàn toàn tuyến tính ở tầng dưới có thể biến thành một "vách đá nảy sinh" giả tạo chỉ do cách ta định nghĩa điểm số ở tầng trên.
 

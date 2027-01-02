@@ -20,7 +20,7 @@ $$
 W_{13} = \text{R N R R N N N N R R N R}.
 $$
 
-Nhìn thoáng qua, dãy $$R$$ và $$N$$ nhảy múa hoàn toàn ngẫu nhiên, chẳng khác nào kết quả tung một đồng xu cân bằng $$p - 1$$ lần. Nếu thực sự giống đồng xu, một mẫu độ dài $$l$$ bất kỳ — chẳng hạn bốn thặng dư bình phương liên tiếp $$\text{RRRR}$$ — sẽ xuất hiện xấp xỉ $$p / 2^l$$ lần, và độ lệch quanh giá trị trung bình này sẽ dao động một cách ngẫu nhiên.
+Nhìn thoáng qua, dãy $$R$$ và $$N$$ nhảy múa hoàn toàn ngẫu nhiên, chẳng khác nào kết quả tung một đồng xu cân bằng $$p - 1$$ lần. Nếu thực sự giống đồng xu, một mẫu độ dài $$l$$ bất kỳ, chẳng hạn bốn thặng dư bình phương liên tiếp $$\text{RRRR}$$, sẽ xuất hiện xấp xỉ $$p / 2^l$$ lần, và độ lệch quanh giá trị trung bình này sẽ dao động một cách ngẫu nhiên.
 
 **Câu hỏi:** Độ lệch của số lần xuất hiện $$n_p(S)$$ quanh $$p / 2^l$$ có thực sự là nhiễu ngẫu nhiên thuần túy hay không, hay ẩn sau nó là một cấu trúc hình học đại số cứng nhắc điều khiển từng dao động?
 
@@ -47,7 +47,7 @@ $$
 n_p(\text{RR}) = \frac{p - 4 - \left(\frac{-1}{p}\right)}{4}, \qquad n_p(\text{RN}) = \frac{p - \left(\frac{-1}{p}\right)}{4}, \qquad n_p(\text{NN}) = n_p(\text{NR}) = \frac{p - 2 + \left(\frac{-1}{p}\right)}{4}.
 $$
 
-- **Độ dài $$l = 3$$ (Gauss 1814 & Jacobsthal 1906):** Khi $$p \equiv 3 \pmod 4$$, mọi mẫu độ dài $$3$$ vẫn chỉ phụ thuộc sơ cấp vào $$p \bmod 8$$. Nhưng khi $$p \equiv 1 \pmod 4$$, xuất hiện một số hạng dao động bậc $$\sqrt{p}$$ mà Jacobsthal (1906) biểu diễn qua phân tích $$p = a^2 + b^2$$ (với $$a$$ lẻ) — tiếp nối mục ghi cuối cùng nổi tiếng trong nhật ký toán học của Gauss năm 1814. Dưới cách tiếp cận hiện đại, số hạng dao động đó chính là **vết Frobenius** của đường cong elliptic $$E_0: y^2 = x(x+1)(x+2)$$.
+- **Độ dài $$l = 3$$ (Gauss 1814 & Jacobsthal 1906):** Khi $$p \equiv 3 \pmod 4$$, mọi mẫu độ dài $$3$$ vẫn chỉ phụ thuộc sơ cấp vào $$p \bmod 8$$. Nhưng khi $$p \equiv 1 \pmod 4$$, xuất hiện một số hạng dao động bậc $$\sqrt{p}$$ mà Jacobsthal (1906) biểu diễn qua phân tích $$p = a^2 + b^2$$ (với $$a$$ lẻ), tiếp nối mục ghi cuối cùng nổi tiếng trong nhật ký toán học của Gauss năm 1814. Dưới cách tiếp cận hiện đại, số hạng dao động đó chính là **vết Frobenius** của đường cong elliptic $$E_0: y^2 = x(x+1)(x+2)$$.
 - **Độ dài $$l = 4$$ cho mẫu $$\text{RRRR}$$ (Kiritchenko–Tsfasman–Vlăduţ–Zakharevich):** Nhóm tác giả chỉ ra rằng mẫu $$\text{RRRR}$$ gắn với một đường cong đại số có giống $$5$$, nhưng nhờ đối xứng đặc biệt nên Jacobian của nó tách thành các đường cong elliptic.
 - **Tất cả 16 mẫu độ dài $$4$$ và 32 mẫu độ dài $$5$$ (Buchaev & Tsfasman, 2026):** Trong bản thảo trên arXiv ([arXiv:2607.17418](https://arxiv.org/abs/2607.17418), cập nhật tháng 12/2026, chưa qua bình duyệt), Abdulkadyr Buchaev và Michael Tsfasman (MIPT, Moskva) mở rộng phương pháp hình học đại số để đưa ra công thức tường minh cho **toàn bộ 16 mẫu độ dài 4** và **toàn bộ 32 mẫu độ dài 5**, đồng thời mô tả phân phối giới hạn của sai số chuẩn hóa cho $$l = 4$$ thông qua giả thuyết Sato–Tate tổng quát.
 
@@ -103,7 +103,7 @@ $$
 
 Từ công thức giống $$g = \lfloor (t-1)/2 \rfloor$$, ta thấy ngay ba chế độ hình học khác nhau:
 
-- Khi $$t \le 2$$: $$g = 0$$ (đường cong hữu tỷ), nên $$a_p(C_{S,T}) = 0$$ — đó là lý do công thức Aladov ($$l = 2$$) không có số hạng dao động nào.
+- Khi $$t \le 2$$: $$g = 0$$ (đường cong hữu tỷ), nên $$a_p(C_{S,T}) = 0$$. Đó là lý do công thức Aladov ($$l = 2$$) không có số hạng dao động nào.
 - Khi $$t = 3$$ hoặc $$t = 4$$: $$g = 1$$ (đường cong **elliptic**), dao động có bậc $$\sqrt{p}$$ theo chặn Hasse $$\lvert a_p(E) \rvert \le 2\sqrt{p}$$.
 - Khi $$t \ge 5$$: $$g \ge 2$$ (đường cong **siêu elliptic**), lần đầu xuất hiện ở độ dài $$l = 5$$.
 
@@ -296,7 +296,7 @@ Do đó, với $$p \equiv 3 \pmod 4$$ thì $$\kappa_{\text{RRRR}, 3} = 1$$ (ch�
 
 ### Bậc 5: Khám phá mở rộng
 
-**Bài 5.** Viết một đoạn mã Python ngắn để tính $$n_p(\text{RRRR})$$ và $$\Delta_p(\text{RRRR}) = \bigl(n_p(\text{RRRR}) - p/16\bigr)/\sqrt{p}$$ cho tất cả các số nguyên tố $$5 \le p \le 20\,000$$, vẽ biểu đồ tần suất riêng cho hai họ $$p \equiv 1 \pmod 4$$ và $$p \equiv 3 \pmod 4$$. So sánh độ rộng hai phân phối bạn thu được với nhận xét ở Bài 4 và thảo luận xem hình dạng phân phối cho $$p \equiv 3 \pmod 4$$ có gợi nhắc đến quy luật bán nguyệt Sato–Tate hay không.
+**Bài 5.** Viết một đoạn mã Python ngắn để tính $$n_p(\text{RRRR})$$ và $$\Delta_p(\text{RRRR}) = \bigl(n_p(\text{RRRR}) - p/16\bigr)/\sqrt{p}$$ cho tất cả các số nguyên tố $$5 \le p \le 20\,000$$, vẽ biểu đồ tần suất riêng cho hai họ $$p \equiv 1 \pmod 4$$ và $$p \equiv 3 \pmod 4$$. So sánh độ rộng hai phân phối ta thu được với nhận xét ở Bài 4 và thảo luận xem hình dạng phân phối cho $$p \equiv 3 \pmod 4$$ có gợi nhắc đến quy luật bán nguyệt Sato–Tate hay không.
 
 ---
 

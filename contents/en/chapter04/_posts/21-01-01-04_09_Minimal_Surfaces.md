@@ -9,7 +9,7 @@ categories:
 ---
 Bend a copper wire into a twisted loop, dip it into soapy water, and lift it out into the light. Instantly, a shimmering membrane snaps taut across the wire, wobbling for a fraction of a second before freezing into a glassy, saddle-shaped sculpture. Without writing a single line of code, surface tension has just solved a nonlinear partial differential equation in real time—minimizing the surface area spanning your wire.
 
-In calculus, finding the minimum of a function $$f(x)$$ means setting its derivative to zero: $$f'(x)=0$$. **Minimal surface theory** is the breathtaking geometric upgrade of that exact idea: the unknown is no longer a number $$x$$, it is an entire two-dimensional *shape* $$S$$, and the condition for stationary area becomes **zero mean curvature** ($$H = 0$$). Pull two wire rings apart in soapy water and you witness a **catenoid** stretch, lose stability, and pop into two flat disks—a living demonstration of differential geometry, the calculus of variations, and topology colliding in your hands.
+In calculus, finding the minimum of a function $$f(x)$$ means setting its derivative to zero: $$f'(x)=0$$. **Minimal surface theory** is the geometric upgrade of that exact idea: the unknown is no longer a number $$x$$, it is an entire two-dimensional *shape* $$S$$, and the condition for stationary area becomes **zero mean curvature** ($$H = 0$$). Pull two wire rings apart in soapy water and you witness a **catenoid** stretch, lose stability, and pop into two flat disks—a living demonstration of differential geometry, the calculus of variations, and topology colliding in your hands.
 
 **Path:** soap films and Plateau’s problem → principal curvatures and $$H=0$$ → verifying $$H=0$$ on the catenoid by hand → classical examples and the Costa revolution → stability and topology → modern applications → common confusions and further directions.
 
@@ -93,7 +93,7 @@ $$
 H = \frac{\kappa_1 + \kappa_2}{2} = \frac{1}{2}\!\left(-\frac{1}{a\cosh^2(z/a)} + \frac{1}{a\cosh^2(z/a)}\right) = 0 \qquad \text{for every } z!
 $$
 
-Notice the miracle: at the narrowest neck ($$z=0$$), $$\kappa_1 = -1/a$$ and $$\kappa_2 = +1/a$$; further out toward the rings, both curvatures shrink at the exact same rate $$\operatorname{sech}^2(z/a)$$, staying locked in perfect cancellation everywhere.
+Notice what happens: at the narrowest neck ($$z=0$$), $$\kappa_1 = -1/a$$ and $$\kappa_2 = +1/a$$; further out toward the rings, both curvatures shrink at the exact same rate $$\operatorname{sech}^2(z/a)$$, staying locked in perfect cancellation everywhere.
 
 Now watch what happens in the **two-ring soap film experiment** (unit rings of radius $$R=1$$ separated by distance $$d$$):
 - For $$d < 1.055$$: the catenoid is the **global area minimizer** (less area than two flat disks of total area $$2\pi \approx 6.283$$).
@@ -129,7 +129,7 @@ Modern minimal surface research orbits four deep questions:
 - How do its **ends** behave as they stretch out to infinity?
 - Which complete minimal surfaces are **stable** under compactly supported deformations?
 
-Landmark theorems of Fischer-Colbrie, do Carmo, Schoen, and Colding–Minicozzi show that combining the analytic condition $$H=0$$ with global topology produces astonishing **rigidity**.
+Landmark theorems of Fischer-Colbrie, do Carmo, Schoen, and Colding–Minicozzi show that combining the analytic condition $$H=0$$ with global topology produces strong **rigidity**.
 
 ---
 

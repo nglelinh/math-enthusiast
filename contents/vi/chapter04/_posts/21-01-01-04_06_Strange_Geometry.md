@@ -7,7 +7,7 @@ lang: vi
 categories:
 - chapter04
 ---
-Hãy thử một thí nghiệm nhỏ ngay trên bàn làm việc: cắt một dải giấy dài, xoắn một đầu đúng nửa vòng ($$180^\circ$$) rồi dán hai đầu lại thành một vòng kín. Bạn vừa cầm trên tay một **dải Möbius**. Bây giờ, lấy kéo cắt dọc theo chính giữa dải giấy đó. Trực giác bảo bạn sẽ thu được hai vòng giấy rời nhau — nhưng khi nhát kéo khép lại, trước mắt bạn chỉ có **một vòng duy nhất dài gấp đôi**.
+Hãy thử một thí nghiệm nhỏ ngay trên bàn làm việc: cắt một dải giấy dài, xoắn một đầu đúng nửa vòng ($$180^\circ$$) rồi dán hai đầu lại thành một vòng kín. Ta vừa cầm trên tay một **dải Möbius**. Bây giờ, lấy kéo cắt dọc theo chính giữa dải giấy đó. Trực giác bảo ta sẽ thu được hai vòng giấy rời nhau, nhưng khi nhát kéo khép lại, trước mắt ta chỉ có **một vòng duy nhất dài gấp đôi**.
 
 Đó mới chỉ là màn khởi động. Toán học hiện đại còn tạo ra những không gian đi ngược trực giác hiệu quả hơn nhiều: một đường cong một chiều đi qua *mọi điểm* của một hình vuông, một mặt cầu nằm trong không gian ba chiều theo cách "hoang dại" đến mức vòng dây bên ngoài không thể rút ra được, hay định lý cho phép cắt một quả cầu thành hữu hạn mảnh rồi xoay ghép lại thành **hai** quả cầu y hệt ban đầu. Mỗi **đối tượng hình học lạ** không phải là trò ảo thuật, mà là một phép thử sắc bén buộc ta định nghĩa lại chính xác thế nào là "mặt", "đường cong", "biên" và "thể tích".
 
@@ -17,7 +17,7 @@ Hãy thử một thí nghiệm nhỏ ngay trên bàn làm việc: cắt một d�
 
 ## 1. Mặt một phía: dải Möbius và chai Klein
 
-Lấy một dải giấy hình chữ nhật, xoắn một đầu nửa vòng rồi dán hai đầu lại, ta được **dải Möbius**. Nếu tô màu dọc theo đường giữa, ta sẽ quay về điểm xuất phát sau khi đã đi qua cả hai "mặt" mà ban đầu ta tưởng là khác nhau. Dải Möbius chỉ có một mặt, và biên của nó chỉ gồm một đường cong khép kín. Thú vị hơn nữa: nếu bạn cắt dải Möbius theo đường cách mép $$1/3$$ bề rộng, kéo sẽ đi hết hai vòng rồi cho ra **hai vòng lồng vào nhau** — một vòng vẫn là dải Möbius nhỏ ở giữa và một vòng hai mặt dài gấp đôi.
+Lấy một dải giấy hình chữ nhật, xoắn một đầu nửa vòng rồi dán hai đầu lại, ta được **dải Möbius**. Nếu tô màu dọc theo đường giữa, ta sẽ quay về điểm xuất phát sau khi đã đi qua cả hai "mặt" mà ban đầu ta tưởng là khác nhau. Dải Möbius chỉ có một mặt, và biên của nó chỉ gồm một đường cong khép kín. Thú vị hơn nữa: nếu ta cắt dải Möbius theo đường cách mép $$1/3$$ bề rộng, kéo sẽ đi hết hai vòng rồi cho ra **hai vòng lồng vào nhau**: một vòng vẫn là dải Möbius nhỏ ở giữa và một vòng hai mặt dài gấp đôi.
 
 **Ví dụ tọa độ làm từng bước — thấy rõ sự lật chiều trên dải Möbius:**
 Biểu diễn dải giấy là hình chữ nhật $$[0, 1] \times [-1, 1]$$ với quy tắc dán hai cạnh trái–phải đảo ngược:
@@ -51,7 +51,7 @@ Một mặt là **không định hướng** khi không thể chọn chiều "thu
 
 ## 2. Đường cong lấp đầy
 
-Có đường cong liên tục nào lấp kín cả một hình vuông không? Năm 1890, Giuseppe **Peano** gây chấn động giới toán học (và David **Hilbert** ngay sau đó đưa ra phiên bản trực quan hơn) khi dựng được một toàn ánh liên tục
+Có đường cong liên tục nào lấp kín cả một hình vuông không? Năm 1890, Giuseppe **Peano** công bố một đường cong (và David **Hilbert** ngay sau đó đưa ra phiên bản trực quan hơn) khi dựng được một toàn ánh liên tục
 
 $$
 \gamma:[0,1]\to[0,1]^2.
@@ -68,9 +68,9 @@ Thay số cụ thể:
 - $$n = 1$$ (lưới $$2\times 2$$, $$4$$ ô): $$L_1 = 2 - 0{,}5 = 1{,}5$$.
 - $$n = 2$$ (lưới $$4\times 4$$, $$16$$ ô): $$L_2 = 4 - 0{,}25 = 3{,}75$$.
 - $$n = 3$$ (lưới $$8\times 8$$, $$64$$ ô): $$L_3 = 8 - 0{,}125 = 7{,}875$$.
-- $$n = 10$$ (lưới $$1024\times 1024$$): $$L_{10} \approx 1024$$ — dài hơn một nghìn lần cạnh hình vuông.
+- $$n = 10$$ (lưới $$1024\times 1024$$): $$L_{10} \approx 1024$$, dài hơn một nghìn lần cạnh hình vuông.
 
-Điểm đáng chú ý là với mỗi thời điểm $$t \in [0,1]$$ cố định, điểm $$\gamma_n(t)$$ chỉ xê dịch trong phạm vi một ô kích thước $$2^{-n}$$, nên dãy hàm $$\gamma_n$$ hội tụ đều về một hàm liên tục $$\gamma$$ đi qua **mọi điểm** của $$[0,1]^2$$ (Ngoài đời thực, đường Hilbert còn được dùng trong cơ sở dữ liệu không gian để ánh xạ tọa độ 2D thành chỉ mục 1D mà vẫn giữ các điểm gần nhau ở gần nhau.)
+Điểm đáng chú ý là với mỗi thời điểm $$t \in [0,1]$$ cố định, điểm $$\gamma_n(t)$$ chỉ xê dịch trong phạm vi một ô kích thước $$2^{-n}$$, nên dãy hàm $$\gamma_n$$ hội tụ đều về một hàm liên tục $$\gamma$$ đi qua **mọi điểm** của $$[0,1]^2$$ (Ngoài đời thực, đường Hilbert còn được dùng trong cơ sở dữ liệu không gian để ánh xạ tọa độ 2D thành chỉ mục 1D mà vẫn giữ các điểm gần nhau ở gần nhau).
 
 Vì sao điều này không phá vỡ khái niệm số chiều?
 
@@ -80,12 +80,12 @@ Vì sao điều này không phá vỡ khái niệm số chiều?
 
 ### Giải thích: vì sao "hình học lạ" không hề mâu thuẫn với logic hay vật lý
 
-Khi gặp chai Klein, đường Hilbert hay Banach–Tarski, rất dễ rơi vào hai thái cực: hoặc nghĩ "toán học bị lỗi", hoặc nghĩ "vũ trụ có phép màu". Hãy đi chậm qua 4 bước để đặt mọi đối tượng vào đúng chỗ:
+Khi gặp chai Klein, đường Hilbert hay Banach–Tarski, rất dễ rơi vào hai thái cực: hoặc nghĩ "toán học bị lỗi", hoặc nghĩ đó là điều không thể giải thích. Hãy đi chậm qua 4 bước để đặt mọi đối tượng vào đúng chỗ:
 
 1. **Đọc đúng đối tượng đang định nghĩa:** Chai Klein là một mặt 2 chiều trừu tượng (định nghĩa bằng quy tắc dán cạnh); việc nó tự cắt trong $$\mathbb{R}^3$$ chỉ nói rằng $$\mathbb{R}^3$$ quá "chật" để nhúng nó mà không chạm nhau.
-2. **Kiểm tra đủ giả thiết của định lý:** Đường cong Hilbert liên tục và phủ kín $$[0,1]^2$$, nhưng *không đơn ánh* — nên không vi phạm định lý bất biến số chiều (vốn đòi hỏi phép đồng phôi song ánh liên tục hai chiều).
+2. **Kiểm tra đủ giả thiết của định lý:** Đường cong Hilbert liên tục và phủ kín $$[0,1]^2$$, nhưng *không đơn ánh*, nên không vi phạm định lý bất biến số chiều (vốn đòi hỏi phép đồng phôi song ánh liên tục hai chiều).
 3. **Tách biệt tôpô nội tại và phần bù xung quanh:** Mặt cầu có sừng Alexander vẫn là $$S^2$$ nếu chỉ đi trên mặt; sự hoang dại nằm ở cách nó xoắn rối với không gian $$\mathbb{R}^3$$ bên ngoài.
-4. **Phân biệt vật thể xây dựng được với vật thể cần Tiên đề Chọn:** Mảnh cắt trong Banach–Tarski không đo được theo Lebesgue, tức là khái niệm "thể tích" hoàn toàn không xác định cho chúng — nên chúng không thể tồn tại như miếng gỗ hay quả cam vật lý.
+4. **Phân biệt vật thể xây dựng được với vật thể cần Tiên đề Chọn:** Mảnh cắt trong Banach–Tarski không đo được theo Lebesgue, tức là khái niệm "thể tích" hoàn toàn không xác định cho chúng, nên chúng không thể tồn tại như miếng gỗ hay quả cam vật lý.
 
 **Kiểm tra nhanh.** Trước khi tuyên bố một đối tượng hình học là "vô lý", hãy kiểm tra xem nó đang dùng quy tắc dán nào, không gian bao quanh mấy chiều, và liệu các tập con có đo được hay không.
 
@@ -93,7 +93,7 @@ Khi gặp chai Klein, đường Hilbert hay Banach–Tarski, rất dễ rơi và
 
 ## 3. Phép nhúng hoang dại: mặt cầu có sừng Alexander
 
-Trong mặt phẳng 2D, định lý đường cong Jordan–Schoenflies khẳng định mọi đường tròn biến dạng liên tục (không tự cắt) đều có thể kéo giãn nhẹ nhàng về lại đường tròn chuẩn. Người ta từng tin điều tương tự cũng đúng cho mặt cầu $$S^2$$ trong không gian 3D — cho đến năm 1924, khi **J. W. Alexander** dựng ra **mặt cầu có sừng**.
+Trong mặt phẳng 2D, định lý đường cong Jordan–Schoenflies khẳng định mọi đường tròn biến dạng liên tục (không tự cắt) đều có thể kéo giãn nhẹ nhàng về lại đường tròn chuẩn. Người ta từng tin điều tương tự cũng đúng cho mặt cầu $$S^2$$ trong không gian 3D, cho đến năm 1924, khi **J. W. Alexander** dựng ra **mặt cầu có sừng**.
 
 Hãy hình dung một quả bóng cao su: kéo ra hai chiếc sừng gần chạm nhau, rồi từ đầu mỗi sừng lại mọc ra hai sừng nhỏ hơn ngoắc vào nhau, cứ thế lặp vô hạn lần sao cho các đầu sừng nhỏ dần về một tập Cantor các điểm giới hạn. Về mặt tôpô nội tại, đối tượng này vẫn hoàn toàn đồng phôi với mặt cầu $$S^2$$ (không hề bị rách hay dán dính). Nhưng phần không gian bên ngoài lại **không đơn liên**: một vòng dây luồn qua cặp sừng đầu tiên không thể nào co về một điểm hay rút ra ngoài mà không chạm vào mặt, vì ở mọi cấp nhỏ hơn các cặp sừng vẫn ngoắc chặt lấy nhau.
 
@@ -103,7 +103,7 @@ Hãy hình dung một quả bóng cao su: kéo ra hai chiếc sừng gần chạ
 
 ## 4. Nghịch lý Banach–Tarski và tiên đề chọn
 
-**Nghịch lý Banach–Tarski** (1924): có thể chia một quả cầu đặc trong $$\mathbb{R}^3$$ thành hữu hạn mảnh (chỉ cần đúng 5 mảnh.), rồi dùng các phép dời hình cứng (quay và tịnh tiến, không kéo giãn) ghép lại thành **hai** quả cầu đặc có cùng bán kính với quả cầu ban đầu.
+**Nghịch lý Banach–Tarski** (1924): có thể chia một quả cầu đặc trong $$\mathbb{R}^3$$ thành hữu hạn mảnh (chỉ cần đúng 5 mảnh), rồi dùng các phép dời hình cứng (quay và tịnh tiến, không kéo giãn) ghép lại thành **hai** quả cầu đặc có cùng bán kính với quả cầu ban đầu.
 
 Điều này không mâu thuẫn với định luật bảo toàn khối lượng: các mảnh không phải là những vật thể có thể cắt bằng dao hay tia laser. Chúng là những **tập không đo được**, được dựng nhờ **tiên đề chọn** và dựa vào cấu trúc phong phú của nhóm phép quay không giao hoán $$SO(3)$$ trong không gian 3D (nó chứa một nhóm tự do hai phần tử sinh, cho phép "nhân đôi" tập hợp tương tự cách khách sạn Hilbert tách một dãy vô hạn thành hai dãy vô hạn). Không có công thức tường minh nào mô tả các mảnh như tập mở hay đa diện. Banach–Tarski là một định lý về **giới hạn của khái niệm thể tích**: ta không thể gán thể tích bất biến qua phép quay cho *mọi* tập con tùy ý của $$\mathbb{R}^3$$.
 
@@ -114,7 +114,7 @@ So sánh với fractal: tập Cantor và đường Koch được dựng tường
 ## 5. Một số ví dụ kinh điển khác
 
 - **Vòng cổ Antoine:** một phép nhúng hoang dại của tập Cantor vào $$\mathbb{R}^3$$ (tạo từ chuỗi vòng xuyến lồng vào nhau vô hạn cấp), với phần bù không đơn liên.
-- **Hồ Wada:** ba "hồ nước" rời nhau là các tập mở trong mặt phẳng nhưng lại có **chung hoàn toàn một đường biên fractal** — đứng ở bất kỳ điểm bờ nào, chỉ cần nhích một khoảng bé tùy ý bạn cũng chạm được cả ba hồ.
+- **Hồ Wada:** ba "hồ nước" rời nhau là các tập mở trong mặt phẳng nhưng lại có **chung hoàn toàn một đường biên fractal**: đứng ở bất kỳ điểm bờ nào, chỉ cần nhích một khoảng bé tùy ý ta cũng chạm được cả ba hồ.
 - **Mặt cầu lạ (Exotic spheres):** các đa tạp trơn đồng phôi (giống nhau về mặt tôpô) nhưng không vi phôi (khác nhau về phép tính vi phân) với mặt cầu chuẩn $$S^7$$ (John Milnor, 1956); hóa ra cấu trúc trơn trên một không gian có thể không duy nhất.
 - **Biên fractal và tập Julia:** phương trình trơn nhưng tập bất biến lại không trơn.
 
