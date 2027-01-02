@@ -7,55 +7,13 @@ lang: en
 categories:
 - chapter02
 ---
-
 In high school, **June Huh** dropped out to write poetry. He did not fall in love with mathematics until his final year of college, when the legendary Fields Medalist Heisuke Hironaka visited Seoul National University and sparked a fascination with algebraic singularities. Less than fifteen years later, Huh stood on the stage of the 2022 Fields Medal ceremony—recognized for solving a string of fifty-year-old counting conjectures that had baffled combinatorialists for generations.
 
 His secret? **Seeing hidden smooth geometry inside purely discrete counting problems.**
 
-Ask a graph theorist how many ways you can color a network with $$q$$ colors so no two connected vertices share a color. You get a polynomial whose coefficients always rise to a single peak and then fall—and even more mysteriously, every coefficient squared is at least the product of its two neighbors (**log-concavity**). For half a century, nobody could prove this elementary-looking inequality for all graphs, let alone for their abstract cousins called **matroids**. Huh—together with Karim Adiprasito, Eric Katz, Petter Brändén, and others—imported the heavy machinery of **Hodge theory** from complex algebraic geometry straight into combinatorics, proving log-concavity even when no geometric variety exists at all!
+Ask a graph theorist how many ways you can color a network with $$q$$ colors so no two connected vertices share a color. You get a polynomial whose coefficients always rise to a single peak and then fall—and even more mysteriously, every coefficient squared is at least the product of its two neighbors (**log-concavity**). For half a century, nobody could prove this elementary-looking inequality for all graphs, let alone for their abstract cousins called **matroids**. Huh—together with Karim Adiprasito, Eric Katz, Petter Brändén, and others—imported the heavy machinery of **Hodge theory** from complex algebraic geometry straight into combinatorics, proving log-concavity even when no geometric variety exists at all.
 
 This lesson serves two complementary roles: it is a **portrait of June Huh’s Fields Medal 2022 breakthrough** (complete with hand-checkable chromatic polynomials and matroids), and a **method map** showing how modern combinatorics trades tools with geometry, analysis, and computer science across Chapter 2.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Compute chromatic polynomials of $$K_3$$ and $$K_4$$ by hand and verify **log-concavity** directly on their coefficients.
-- Explain what a **matroid** is using a concrete 3-vector / triangle-graph example.
-- Articulate **June Huh’s** Fields Medal breakthrough: building a combinatorial **Hodge package** (Chow ring, Hodge–Riemann relations) and **Lorentzian polynomials** to prove Read’s, Heron–Rota–Welsh, Dowling–Wilson, and strong Mason conjectures.
-- Name five major bridges between combinatorics and geometry/analysis: **additive combinatorics**, **incidence geometry**, **spectral expanders**, the **polynomial method**, and **combinatorial Hodge theory**.
-- Use this essay as a routing map connecting [Viazovska]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/), [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/), [Maynard]({{ site.baseurl }}/contents/en/chapter02/02_09_Maynard_Primes/), and [Wang / Kakeya]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/).
-
-**Prerequisites.** Graphs, basic counting, linear independence of vectors in $$\mathbb{R}^2$$, and eigenvalues of symmetric matrices.
-
-**Related lessons.** Jump to [Chapter 7 explorations]({{ site.baseurl }}/contents/en/chapter07/) for hands-on discrete-geometry experiments, and to [Chapter 1 problem maps]({{ site.baseurl }}/contents/en/chapter01/) where combinatorial questions meet open analytic conjectures.
-
----
-
-## Key ideas: Why Do Discrete Counting and Smooth Geometry Need Each Other?
-
-At university, combinatorics (counting graphs, subsets, and colorings) and algebraic geometry (curved manifolds cut out by polynomials) are usually taught in completely different buildings. Modern mathematics thrives precisely where those two buildings connect.
-
-### 1. Combinatorics & Matroids: The Abstract Essence of Independence
-**What is it?** Combinatorics counts discrete structures—graphs, networks, subsets, tilings. A **matroid** distills the notion of "independence" that appears identically in two different worlds: linearly independent sets of vectors in linear algebra, and cycle-free forests of edges in graph theory.
-
-**What does it study?**
-- **Chromatic & characteristic polynomials:** Generating polynomials whose coefficients count colorings, independent sets, or regions of hyperplane arrangements.
-- **Unimodality & log-concavity:** A sequence of positive numbers $$a_0, a_1, \dots, a_d$$ is **log-concave** if $$a_k^2 \ge a_{k-1} a_{k+1}$$ for every $$k$$ (which automatically forces it to rise to a single peak and then fall—**unimodality**). Proving log-concavity by raw counting is often hopeless; geometry turns it into a quadratic inequality!
-
-### 2. Hodge Theory (from Algebraic Geometry): The Engine of Positivity
-**What is it?** On a smooth complex projective variety (like a complex torus or a smooth hypersurface), **Hodge theory** studies the cohomology ring—an algebraic record of how sub-shapes intersect each other.
-
-**What does it study?**
-- **The Kähler / Hodge package:** Three miracle properties—Poincaré duality, Hard Lefschetz, and the **Hodge–Riemann bilinear relations**. Importantly, the Hodge–Riemann relations say a certain intersection pairing has a strict signature (one positive sign, the rest negative), which instantly spits out Cauchy–Schwarz-style inequalities of the form $$a_k^2 \ge a_{k-1}a_{k+1}$$!
-
-### 3. Incidence Geometry, Expanders & the Polynomial Method
-**What is it?** Beyond Hodge theory, three other geometric toolkits now power combinatorics:
-- **Incidence geometry:** Counting how many times points and lines (or thin tubes) can meet—directly dual to Kakeya problems in harmonic analysis.
-- **Spectral expanders:** Sparse graphs whose adjacency-matrix eigenvalue gap mimics the curvature/Cheeger constant of a smooth manifold.
-- **The polynomial method:** Trapping a discrete point set inside the zero locus of a low-degree polynomial to force rigid counting bounds.
 
 ---
 
@@ -96,9 +54,9 @@ $$
 Which subsets of $$\{v_1, v_2, v_3\}$$ are linearly independent?
 - Any single vector: $$\{v_1\}, \{v_2\}, \{v_3\}$$.
 - Any pair of vectors: $$\{v_1, v_2\}, \{v_1, v_3\}, \{v_2, v_3\}$$.
-- **Not** all three together, because $$v_1 + v_2 - v_3 = (0,0)$$!
+- **Not** all three together, because $$v_1 + v_2 - v_3 = (0,0)$$
 
-Now compare that with the 3 edges $$\{e_1, e_2, e_3\}$$ of the triangle graph $$K_3$$! Which edge subsets contain no cycle? Any single edge, any pair of edges, and **not** all three together (which form a triangle cycle)! The list of independent subsets is **100% identical**. A **matroid** is the abstract combinatorial object recording that exact family of independent sets—even for exotic matroids that **cannot** be realized by vectors over any field at all!
+Now compare that with the 3 edges $$\{e_1, e_2, e_3\}$$ of the triangle graph $$K_3$$ Which edge subsets contain no cycle? Any single edge, any pair of edges, and **not** all three together (which form a triangle cycle). The list of independent subsets is **100% identical**. A **matroid** is the abstract combinatorial object recording that exact family of independent sets—even for exotic matroids that **cannot** be realized by vectors over any field at all.
 
 ---
 
@@ -107,13 +65,13 @@ Now compare that with the 3 edges $$\{e_1, e_2, e_3\}$$ of the triangle graph $$
 Why did a 50-year-old counting conjecture suddenly surrender to complex algebraic geometry? Follow the four-step arc slowly:
 
 #### Step 1: Realizable graphs & matroids hide a genuine algebraic variety
-In 2012, as a PhD student, June Huh realized that for a graph (or a vector-realizable matroid), the coefficients $$a_k$$ of the chromatic/characteristic polynomial secretly equal **intersection numbers** (Milnor numbers / mixed multiplicities) on a smooth projective variety built by blowing up hyperplane arrangements! Once the numbers live on a smooth algebraic variety, the classical **Hodge–Riemann bilinear relations** immediately force $$a_k^2 \ge a_{k-1}a_{k+1}$$, proving Read’s 1968 conjecture!
+In 2012, as a PhD student, June Huh realized that for a graph (or a vector-realizable matroid), the coefficients $$a_k$$ of the chromatic/characteristic polynomial secretly equal **intersection numbers** (Milnor numbers / mixed multiplicities) on a smooth projective variety built by blowing up hyperplane arrangements. Once the numbers live on a smooth algebraic variety, the classical **Hodge–Riemann bilinear relations** immediately force $$a_k^2 \ge a_{k-1}a_{k+1}$$, proving Read’s 1968 conjecture.
 
-#### Step 2: The wall—most matroids have NO algebraic variety!
+#### Step 2: The wall—most matroids have NO algebraic variety.
 Wait: what about **non-realizable matroids** (which make up almost all matroids)? There is no vector space, no hyperplane arrangement, and no complex manifold to apply classical Hodge theory to. That is why Heron–Rota–Welsh remained wide open.
 
 #### Step 3: Build the "Hodge package" purely combinatorially (Adiprasito–Huh–Katz, 2018)
-Karim Adiprasito, June Huh, and Eric Katz asked a daring question: *What if you keep the algebraic shadow—the **Chow ring $$A^*(M)$$** of the matroid—and prove Poincaré duality, Hard Lefschetz, and Hodge–Riemann directly on that finite-dimensional combinatorial ring by induction, without ever needing an underlying variety?* They pulled it off! Every matroid—realizable or not—obeys the Kähler package, immediately proving the **Heron–Rota–Welsh conjecture**.
+Karim Adiprasito, June Huh, and Eric Katz asked a daring question: *What if you keep the algebraic shadow—the **Chow ring $$A^*(M)$$** of the matroid—and prove Poincaré duality, Hard Lefschetz, and Hodge–Riemann directly on that finite-dimensional combinatorial ring by induction, without ever needing an underlying variety?* They pulled it off. Every matroid—realizable or not—obeys the Kähler package, immediately proving the **Heron–Rota–Welsh conjecture**.
 
 #### Step 4: Distill positivity into Lorentzian polynomials (Brändén–Huh, 2020)
 Even better: with Petter Brändén, Huh abstracted the essence of Hodge–Riemann signature into a sleek analytic class called **Lorentzian polynomials**—homogeneous polynomials whose Hessian matrices have at most one positive eigenvalue. That analytic engine effortlessly conquered the **strong Mason conjecture** (ultra-log-concavity of independent-set counts in every matroid) and opened bridges to optimization, sampling algorithms, and convex geometry.
@@ -129,7 +87,6 @@ a_k^2 \ge a_{k-1}a_{k+1}.
 $$
 
 ---
-
 
 ### Short Video 1: Chromatic Polynomials, Log-Concavity & Combinatorial Hodge Theory
 
@@ -190,7 +147,6 @@ The **polynomial method** proves combinatorial bounds by constructing a low-degr
 
 ---
 
-
 ### Short Video 2: Lorentzian Polynomials & Five Bridges of Modern Combinatorics
 
 <div class="reel-video" style="text-align:center;margin:1.5rem 0;">
@@ -230,34 +186,7 @@ Modern combinatorics is a **trading zone**: analysts import extremal configurati
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos and primary sources for **orientation and research culture**. Full ranking and Mode B notes: `research/video-research/Modern_Combinatorics_Geometry/`.
-
-**Recommended order**
-
-1. **Orientation** — Numberphile, *g-conjecture* (June Huh): [YouTube](https://www.youtube.com/watch?v=4445Mbw8pYg).  
-2. **Meta** — Simons / IMU Fields Medal videos (Huh): [Simons YT](https://www.youtube.com/watch?v=yO8lQWb6TZ4) · [IMU YT](https://www.youtube.com/watch?v=ritFtfoRYmY).  
-3. **Profile** — Quanta: [He Dropped Out to Become a Poet. Now He’s Won a Fields Medal](https://www.quantamagazine.org/june-huh-high-school-dropout-wins-the-fields-medal-20220705/).  
-4. **Optional extra** — Numberphile2 g-conjecture footage: [YouTube](https://www.youtube.com/watch?v=cFKGX3vAs_Q).
-
-**Status reminder:** Medal work imports Hodge-theoretic ideas into combinatorics (matroids, log-concavity, Dowling–Wilson / Rota-type results)—not “only counting tricks.”
-
----
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/Modern_Combinatorics_Geometry/transcripts/` · status: `research/video-research/Modern_Combinatorics_Geometry/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/Modern_Combinatorics_Geometry_4445Mbw8pYg_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
 ## References
-
-
-Full URL bibliography from video research (including secondary finds): `research/video-research/Modern_Combinatorics_Geometry/references.md`.
 
 ### Complete URL list (audit)
 
@@ -277,8 +206,6 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### Research pack
 
-14. Related lesson: pack: `research/video-research/Modern_Combinatorics_Geometry/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
-
 1. **T. Tao and V. Vu**, *Additive Combinatorics*, Cambridge University Press.
 2. Surveys on incidence geometry and the polynomial method (Guth; Zahl; Tao’s blog notes).
 3. **S. Hoory, N. Linial, A. Wigderson**, “Expander graphs and their applications,” *Bull. AMS* — standard survey entry.
@@ -287,14 +214,7 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ---
 
-## Further directions
-
-- Jump to [Explorations (Chapter 7)]({{ site.baseurl }}/contents/en/chapter07/) for discrete-geometry studio topics.
-- Build a personal reading list of five survey first pages—one per method family on this map.
-- Writing option: present a 10-minute “method passport” (definitions only, no full proofs) for either incidences or expanders.
-- Note open questions this survey raises: high-dimensional incidence bounds, explicit expanders with extreme parameters, and the ongoing dialogue between Kakeya-type analysis and discrete geometry.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [g-conjecture - Numberphile](https://www.youtube.com/watch?v=4445Mbw8pYg) — Numberphile, English. Watch first. “g-conjecture - Numberphile” orients the lesson’s aim: Name at least five bridges between combinatorics and geometry or analysis.
 - [Fields Medal: June Huh](https://www.youtube.com/watch?v=yO8lQWb6TZ4) — Simons Foundation, English. A second pass once the main claim is in view: Name at least five bridges between combinatorics and geometry or analysis.

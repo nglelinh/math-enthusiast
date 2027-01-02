@@ -7,8 +7,7 @@ lang: en
 categories:
 - chapter02
 ---
-
-Set two physical pictures side by side. First, a box of dilute gas: trillions of molecules bounce off one another, generating entropy and relaxing smoothly toward Maxwellian equilibrium. Second, a hot **plasma** cloud in deep space: charged particles are so sparse that they **almost never collide**, their equations of motion are completely time-reversible, and entropy *never increases*. Yet in 1946, **Lev Landau** predicted a stunning paradox: drop an electric-field oscillation into that collisionless plasma, and the macroscopic electric field still **decays exponentially to zero** as if friction were present!
+Set two physical pictures side by side. First, a box of dilute gas: trillions of molecules bounce off one another, generating entropy and relaxing smoothly toward Maxwellian equilibrium. Second, a hot **plasma** cloud in deep space: charged particles are so sparse that they **almost never collide**, their equations of motion are completely time-reversible, and entropy *never increases*. Yet in 1946, **Lev Landau** predicted a stunning paradox: drop an electric-field oscillation into that collisionless plasma, and the macroscopic electric field still **decays exponentially to zero** as if friction were present.
 
 For more than sixty years, whether this collisionless "friction" survives once full **nonlinear** interactions are restored—and how fast a **spatially inhomogeneous** gas equilibrates under the Boltzmann equation—stood as two flagship challenges of kinetic theory. In 2010, **Cédric Villani** received the **Fields Medal**:
 
@@ -18,45 +17,6 @@ For more than sixty years, whether this collisionless "friction" survives once f
 Let us clear up one ubiquitous myth immediately: although Villani authored two landmark textbooks on **optimal transport**, the 2010 IMU citation is **not** about optimal transport (see [Optimal transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/) and [Figalli]({{ site.baseurl }}/contents/en/chapter02/02_20_Figalli_Optimal_Transport/) for that wing of his career). The 2010 medal honors two kinetic PDE theorems: **nonlinear Landau damping** (with **Clément Mouhot**) for Vlasov–Poisson, and **quantitative convergence to equilibrium** for the inhomogeneous Boltzmann equation (with **Laurent Desvillettes**, alongside Villani’s **hypocoercivity** program). Meanwhile, his bestselling memoir *Théorème vivant* / *Birth of a Theorem* is literature about the collaboration with Mouhot, not a research article.
 
 **Lesson roadmap:** Key ideas (phase space, Vlasov vs. Boltzmann, phase mixing & hypocoercivity) → Hand-verifiable worked example: solving 1D free-transport phase mixing on a circle to watch density decay like $$e^{-t^2/2}$$ with zero collisions → Explanation: 4 steps taming plasma echoes (Mouhot–Villani) and inhomogeneous Boltzmann equilibration (Desvillettes–Villani) → Separating 2010 kinetic theory from optimal transport.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Contrast the **Vlasov** world (collisionless, reversible, phase mixing) with the **Boltzmann** world (collisional, entropy-increasing via the $$H$$-theorem).
-- Solve 1D free transport on a circle by hand to see how **phase mixing** produces super-exponential decay $$e^{-t^2/2}$$ in spatial density without losing energy or increasing entropy.
-- Credit **Mouhot–Villani** for nonlinear Landau damping (analytic/Gevrey data, taming plasma echoes) and **Desvillettes–Villani** for conditional $$O(t^{-\infty})$$ convergence in the spatially inhomogeneous Boltzmann equation.
-- Explain **hypocoercivity** intuitively: degenerate dissipation in velocity $$v$$ mixed by transport in space $$x$$ produces global decay.
-- Keep the 2010 Fields citation separate from Villani’s **optimal-transport** books and his popular memoir *Birth of a Theorem*.
-
-**Prerequisites.** Ordinary and partial differential equations at the level of a first serious analysis course; the idea of a probability density $$f(t,x,v)$$ on position-velocity space; entropy as a Lyapunov functional. Hamiltonian mechanics and Fourier analysis help for Landau damping but are not assumed in full.
-
-**Related lessons.** Pair with [optimal transport]({{ site.baseurl }}/contents/en/chapter06/06_09_Optimal_Transport/) and [Figalli]({{ site.baseurl }}/contents/en/chapter02/02_20_Figalli_Optimal_Transport/) for Villani’s other face, and with [mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/) for the broader culture. Same-year neighbour: [Smirnov]({{ site.baseurl }}/contents/en/chapter02/02_28_Smirnov_Percolation/).
-
----
-
-## Key ideas: What Do Kinetic Theory, Phase Mixing, and Hypocoercivity Study?
-
-### 1. Two extreme kinetic equations on phase space $$(x, v)$$
-Instead of tracking $$10^{23}$$ individual particles, **kinetic theory** evolves a phase-space density $$f(t,x,v) \ge 0$$ at position $$x$$ and velocity $$v$$, with macroscopic spatial density $$\rho(t,x) = \int f(t,x,v)\,dv$$:
-- **Vlasov–Poisson (collisionless plasma):**
-  $$
-  \partial_t f + v\cdot\nabla_x f + E[f]\cdot\nabla_v f = 0,
-  $$
-  driven by the self-consistent electric field $$E[f]$$ generated by $$\rho - 1$$. Time-reversible, energy-conserving, entropy-conserving!
-- **Boltzmann (collisional gas):**
-  $$
-  \partial_t f + v\cdot\nabla_x f = Q(f,f),
-  $$
-  where the collision operator $$Q(f,f)$$ decreases $$H(f) = \int f\log f$$ (increasing entropy) and drives velocities toward Gaussian Maxwellians.
-
-### 2. Phase mixing—runners on a circular track
-Imagine 10,000 runners starting together at the starting line of a circular track, each running at a different constant speed $$v$$ (no collisions, nobody slows down). After a few laps, fast runners lap slow runners, stretching the crowd into razor-thin filaments in $$(x,v)$$ space. If you only count the **total number of runners at each spot along the track** (averaging over $$v$$), the crowd density looks completely flat! Information was never destroyed—it simply moved into ultra-high velocity oscillations.
-
-### 3. Hypocoercivity
-In the Boltzmann equation, collisions only damp irregularities in **velocity $$v$$**, not directly in **position $$x$$**. Yet free transport $$v\cdot\nabla_x$$ continually mixes different positions together, spreading dissipation from $$v$$ into $$x$$ (in the spirit of Hörmander’s commutator theorem). Villani named this mechanism—*degenerate dissipation + conservative mixing $$\Rightarrow$$ explicit decay rates*—**hypocoercivity**.
 
 ---
 
@@ -76,7 +36,7 @@ $$
 f(t, x, v) = \frac{1}{\sqrt{2\pi}} e^{-v^2/2}\bigl(1 + \varepsilon\cos(x - vt)\bigr).
 $$
 
-Notice that the amplitude of $$f$$ is *still* $$\varepsilon$$ (zero energy lost, completely reversible!), yet $$\cos(x - vt)$$ oscillates faster and faster in $$v$$ at frequency $$t$$!
+Notice that the amplitude of $$f$$ is *still* $$\varepsilon$$ (zero energy lost, completely reversible.), yet $$\cos(x - vt)$$ oscillates faster and faster in $$v$$ at frequency $$t$$
 
 **Step 2 — Integrate over velocity $$v$$:** Using the standard Gaussian integral $$\frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty} e^{-v^2/2}\cos(vt)\,dv = e^{-t^2/2}$$:
 
@@ -84,7 +44,7 @@ $$
 \rho(t, x) = \int_{-\infty}^{\infty} f(t,x,v)\,dv = 1 + \varepsilon\,e^{-t^2/2}\cos x!
 $$
 
-The macroscopic density wave (and its electric field) decays **faster than exponentially**—like $$e^{-t^2/2}$$—purely by velocity averaging! (When the self-consistent field $$E[f]$$ is turned back on in linearized Vlasov–Poisson, **Landau (1946)** proved exponential decay $$e^{-\lambda t}$$ via complex contour deformation.)
+The macroscopic density wave (and its electric field) decays **faster than exponentially**—like $$e^{-t^2/2}$$—purely by velocity averaging. (When the self-consistent field $$E[f]$$ is turned back on in linearized Vlasov–Poisson, **Landau (1946)** proved exponential decay $$e^{-\lambda t}$$ via complex contour deformation.)
 
 ---
 
@@ -93,17 +53,17 @@ The macroscopic density wave (and its electric field) decays **faster than expon
 Why did nonlinear Landau damping stay open for 65 years, and why does inhomogeneous Boltzmann require hypocoercivity? Follow four steps:
 
 #### Step 1: The threat of "plasma echoes" in nonlinear Vlasov
-In free transport, filaments oscillate in $$v$$ at frequency $$kt$$. Once the nonlinear term $$E[f]\cdot\nabla_v f$$ is restored, a spatial electric mode $$k_1$$ can beat against a velocity filament $$k_2$$ and **reverse phase mixing**, causing a supposedly dead oscillation to suddenly roar back to life at a resonance time $$t_{\text{echo}}$$—a **plasma echo**! A chain of amplified echoes could shatter linear damping completely.
+In free transport, filaments oscillate in $$v$$ at frequency $$kt$$. Once the nonlinear term $$E[f]\cdot\nabla_v f$$ is restored, a spatial electric mode $$k_1$$ can beat against a velocity filament $$k_2$$ and **reverse phase mixing**, causing a supposedly dead oscillation to suddenly roar back to life at a resonance time $$t_{\text{echo}}$$—a **plasma echo**. A chain of amplified echoes could shatter linear damping completely.
 
 #### Step 2: The Mouhot–Villani breakthrough (*Acta Mathematica*, 2011; arXiv:0904.2760)
-**Clément Mouhot and Cédric Villani** proved that for small perturbations of a stable homogeneous equilibrium in **analytic** regularity (and certain **Gevrey** classes, with interaction potentials no rougher than Coulomb/Newton) on the torus $$\mathbb{T}^d$$, nonlinear Landau damping **still holds exponentially**! Their proof combines three weapons:
+**Clément Mouhot and Cédric Villani** proved that for small perturbations of a stable homogeneous equilibrium in **analytic** regularity (and certain **Gevrey** classes, with interaction potentials no rougher than Coulomb/Newton) on the torus $$\mathbb{T}^d$$, nonlinear Landau damping **still holds exponentially**. Their proof combines three weapons:
 - Sliding analytic norms measured along free transport—reinterpreting damping as a **transfer of regularity** into high frequencies;
 - Sharp quantitative bounds on chains of nonlinear plasma echoes showing analytic/Gevrey smoothness suppresses them before blow-up;
-- A **Newton–KAM** iteration scheme locking in the global nonlinear solution! *(Always credit **Mouhot–Villani** jointly; in low Sobolev regularity, echoes really can destroy Landau damping!)*
+- A **Newton–KAM** iteration scheme locking in the global nonlinear solution. *(Always credit **Mouhot–Villani** jointly; in low Sobolev regularity, echoes really can destroy Landau damping.)*
 
 #### Step 3: The "local Maxwellian" trap in inhomogeneous Boltzmann
-In the collisional Boltzmann equation on a box or torus, a density $$f(t,x,v)$$ can be a Gaussian Maxwellian in $$v$$ at *every individual point $$x$$*—making the collision operator $$Q(f,f) = 0$$ and dropping entropy production to **zero**—even while temperature or density varies wildly across $$x$$ (far from global equilibrium)!
-In *Inventiones Mathematicae* (2005), **Laurent Desvillettes and Cédric Villani** escaped this trap by combining a quantitative $$H$$-theorem (far from local Maxwellians $$\implies$$ fast entropy production) with **quantitative instability of the hydrodynamic regime** (near a non-uniform local Maxwellian, free transport $$v\cdot\nabla_x$$ immediately kicks $$f$$ *out* of local equilibrium, switching entropy production back on!) plus Korn-type inequalities—achieving global convergence at rate **$$O(t^{-\infty})$$** (faster than any power of $$t$$)!
+In the collisional Boltzmann equation on a box or torus, a density $$f(t,x,v)$$ can be a Gaussian Maxwellian in $$v$$ at *every individual point $$x$$*—making the collision operator $$Q(f,f) = 0$$ and dropping entropy production to **zero**—even while temperature or density varies wildly across $$x$$ (far from global equilibrium).
+In *Inventiones Mathematicae* (2005), **Laurent Desvillettes and Cédric Villani** escaped this trap by combining a quantitative $$H$$-theorem (far from local Maxwellians $$\implies$$ fast entropy production) with **quantitative instability of the hydrodynamic regime** (near a non-uniform local Maxwellian, free transport $$v\cdot\nabla_x$$ immediately kicks $$f$$ *out* of local equilibrium, switching entropy production back on.) plus Korn-type inequalities—achieving global convergence at rate **$$O(t^{-\infty})$$** (faster than any power of $$t$$).
 
 #### Step 4: Conditionality and the Hypocoercivity program
 Be precise about hypotheses: **Desvillettes–Villani (2005)** is **conditional**—assuming the solution enjoys uniform smoothness, rapid velocity decay, and strict positivity (not an unconditional global regularity theorem for arbitrary large data). Villani distilled this mechanism into *Hypocoercivity* (Memoirs AMS, 2009), turning "velocity dissipation + spatial transport" into constructive decay rates across kinetic PDEs.
@@ -161,12 +121,7 @@ Alongside kinetic theory, Villani popularized **optimal transport** through two 
 
 ---
 
-## Further directions
-
-- Read the opening of Mouhot–Villani (phase mixing versus energy loss) before the analytic norms; compare a homogeneous $$H$$-theorem with the inhomogeneous Desvillettes–Villani scheme.
-- Prompt: in what regularity class would you expect nonlinear Landau damping to fail, and why is that not a contradiction with the *Acta* theorem?
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Conferências Magnas: Cédric Villani - Large particle systems and Landau damping (2012)](https://www.youtube.com/watch?v=3Aa1Fyd1pW0) — Instituto de Matemática Pura e Aplicada, English. Watch first. “Conferências Magnas: Cédric Villani - Large particle systems and Landau damping (2012)” orients the lesson’s aim: Distinguish the Vlasov (collisionless, mean-field) setting of Landau damping from the Boltzmann (collisional) setting of trend to equilibrium.
 - [Cédric Villani - From KAM Theory to Landau Damping, IHP 30/09/2013 - Part 1](https://www.youtube.com/watch?v=pHJV-E1EOA8) — Institut Henri Poincaré, English. A second pass once the main claim is in view: Distinguish the Vlasov (collisionless, mean-field) setting of Landau damping from the Boltzmann (collisional) setting of trend to equilibrium.

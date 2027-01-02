@@ -7,10 +7,9 @@ lang: en
 categories:
 - chapter02
 ---
-
 In classical physics, every planetary orbit, swinging pendulum, or spinning top lives inside **phase space**—a space whose coordinates pair each position $$q_i$$ with its momentum $$p_i$$. As the system evolves under Hamilton’s equations, its shape can stretch wildly like taffy, yet something mysterious remains stubbornly conserved: a two-dimensional "area" measured by a skew-symmetric form $$\omega = \sum dq_i \wedge dp_i$$.
 
-Out of that nineteenth-century mechanics grew **symplectic geometry**, one of the richest and most unruly corners of modern mathematics. Since Mikhail Gromov’s 1985 revolution, symplectic geometers have probed hidden global structure by **counting pseudoholomorphic curves**—curved 2D surfaces inside higher-dimensional symplectic spaces—and packaging those counts into algebraic engines called **Fukaya categories**. Yet for decades, a terrifying foundational crack ran underneath the entire edifice: the spaces of curves you want to count are almost never smooth manifolds! They pinch, bubble, and intersect tangentially, threatening to make the counts mathematically undefined.
+Out of that nineteenth-century mechanics grew **symplectic geometry**, one of the richest and most unruly corners of modern mathematics. Since Mikhail Gromov’s 1985 revolution, symplectic geometers have probed hidden global structure by **counting pseudoholomorphic curves**—curved 2D surfaces inside higher-dimensional symplectic spaces—and packaging those counts into algebraic engines called **Fukaya categories**. Yet for decades, a terrifying foundational crack ran underneath the entire edifice: the spaces of curves you want to count are almost never smooth manifolds. They pinch, bubble, and intersect tangentially, threatening to make the counts mathematically undefined.
 
 At ICM 2026 in Philadelphia, **John Pardon** (Stony Brook / Simons Center) received the **Fields Medal 2026** for fortifying those very foundations—building clean, topological **virtual fundamental cycles** and **Fukaya categories**—while also solving major problems in **3-manifold group actions** and **knot theory**.
 
@@ -18,49 +17,6 @@ At ICM 2026 in Philadelphia, **John Pardon** (Stony Brook / Simons Center) recei
 For his achievements in symplectic geometry including new approaches to virtual fundamental cycles, Fukaya categories of certain manifolds and counting holomorphic curves, and for his contributions to other areas of geometry and topology, including group actions on 3-manifolds and knot theory.
 
 This essay translates modern symplectic topology into concrete, hand-checkable intuition—starting from a $$2\times 2$$ matrix, Gromov’s famous "symplectic camel" non-squeezing theorem, and two intersecting circles—before looking at Pardon’s virtual cycles, Fukaya categories, and his ongoing ICM 2026 work on **log derived regularity** (marked **in progress**).
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Verify by hand using the skew-symmetric matrix $$J$$ why every **symplectic manifold** must have **even dimension** $$2n$$.
-- Explain **Gromov’s non-squeezing theorem** ($$B^4(R) \not\hookrightarrow Z^4(r)$$ for $$r < R$$) to see why symplectic geometry is far more rigid than volume-preserving geometry.
-- Use the concrete example of **two circles** (transverse, tangent, and coincident) to explain why counting geometric intersections requires a **virtual fundamental cycle** when transversality fails.
-- Describe **Fukaya categories** as categorical invariants built from Lagrangian submanifolds and counts of holomorphic disks, feeding into homological mirror symmetry.
-- Name Pardon’s contributions beyond symplectic geometry (**group actions on 3-manifolds** and **knot theory**) and distinguish the official IMU citation from his ongoing ICM 2026 lecture on **log derived regularity**.
-
-**Prerequisites.** Multivariable calculus / differential forms, basic linear algebra (determinants), and elementary manifold intuition.
-
-**Related lessons.** Pair with [Mirzakhani / moduli]({{ site.baseurl }}/contents/en/chapter02/02_05_Mirzakhani_Moduli/) for another moduli-space story, and with [Perelman / Poincaré]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/) for 3-manifold topology.
-
----
-
-## Key ideas: What Is Symplectic Topology?
-
-If you met Euclidean geometry (lengths and angles) and differential topology (stretching rubber sheets), **symplectic geometry** sits dramatically right in between: far floppier than Riemannian geometry, yet astonishingly more rigid than pure volume-preserving topology.
-
-### 1. Symplectic Geometry: The Geometry of Phase Space & Area
-**What is it?** A **symplectic manifold** $$(M^{2n}, \omega)$$ is a smooth manifold equipped with a closed ($$d\omega = 0$$), nondegenerate 2-form $$\omega$$. Instead of measuring lengths of vectors (like a Riemannian metric), $$\omega(v,w)$$ measures the **signed area** of the parallelogram spanned by $$v$$ and $$w$$.
-
-**What does it study?**
-- **Hamiltonian flows:** Energy functions $$H: M \to \mathbb{R}$$ generate flows preserving $$\omega$$—the exact mathematical language of classical and celestial mechanics.
-- **Symplectic rigidity:** Unlike volume-preserving maps (which can squeeze a ball into an arbitrarily thin tube), symplectomorphisms cannot squeeze a 4D ball into a narrower 4D cylinder (**Gromov non-squeezing**).
-
-### 2. Pseudoholomorphic Curves & Moduli Spaces
-**What is it?** Inspired by complex analysis, Gromov introduced **$$J$$-holomorphic curves**: maps $$u: \Sigma \to M$$ from a Riemann surface $$\Sigma$$ satisfying the Cauchy–Riemann equation $$du \circ j = J \circ du$$.
-
-**What does it study?**
-- **Curve counting invariants (Gromov–Witten, Floer homology):** Fixing boundary or incidence constraints, you collect all solutions into a **moduli space $$\mathcal{M}$$** and count them.
-- **Virtual fundamental cycles:** Because $$\mathcal{M}$$ often fails to be smooth or has the wrong dimension, you need rigorous topological machinery (implicit atlases, Kuranishi structures, derived manifolds) to define a well-behaved "virtual count" $$[\mathcal{M}]^{\mathrm{vir}}$$.
-
-### 3. Low-Dimensional Topology: 3-Manifolds & Knots
-**What is it?** The study of 3-dimensional spaces and 1-dimensional loops (knots) embedded in 3D space.
-
-**What does it study?**
-- **Hilbert–Smith & group actions:** Which topological groups can act faithfully on a 3-manifold? (Pardon proved the Hilbert–Smith conjecture in dimension 3!)
-- **Knot invariants:** Geometric and Floer-theoretic invariants distinguishing knots and measuring their complexity (such as knot distortion).
 
 ---
 
@@ -87,20 +43,20 @@ $$
 \det(A) = \det(A^T) = \det(-A) = (-1)^m \det(A).
 $$
 
-If $$m$$ were **odd**, then $$(-1)^m = -1$$, forcing $$\det(A) = -\det(A) \implies \det(A) = 0$$! That contradicts nondegeneracy ($$\det(A) \neq 0$$). Therefore **every symplectic manifold automatically has even dimension $$m = 2n$$**—you can never build a symplectic 3-manifold!
+If $$m$$ were **odd**, then $$(-1)^m = -1$$, forcing $$\det(A) = -\det(A) \implies \det(A) = 0$$ That contradicts nondegeneracy ($$\det(A) \neq 0$$). Therefore **every symplectic manifold automatically has even dimension $$m = 2n$$**—you can never build a symplectic 3-manifold.
 
 ### Hand-Verifiable Example 2: Gromov’s Non-Squeezing Theorem ("The Symplectic Camel")
 Compare two 4-dimensional shapes in $$\mathbb{R}^4$$ with coordinates $$(x_1, y_1, x_2, y_2)$$ and $$\omega_0 = dx_1\wedge dy_1 + dx_2\wedge dy_2$$:
 - The **4D ball** of radius $$R$$: $$B^4(R) = \{x_1^2 + y_1^2 + x_2^2 + y_2^2 \le R^2\}$$ (finite volume $$\frac{1}{2}\pi^2 R^4$$).
-- The **4D symplectic cylinder** of radius $$r$$: $$Z^4(r) = \{x_1^2 + y_1^2 \le r^2\}$$ (infinite volume!).
+- The **4D symplectic cylinder** of radius $$r$$: $$Z^4(r) = \{x_1^2 + y_1^2 \le r^2\}$$ (infinite volume.).
 
-If you only preserve 4D volume, you can easily stretch $$B^4(R)$$ along $$(x_2, y_2)$$ and shrink $$(x_1, y_1)$$ to stuff the entire ball inside $$Z^4(r)$$ for *any* tiny $$r > 0$$! Yet in 1985, **Mikhail Gromov** proved a shocking theorem:
+If you only preserve 4D volume, you can easily stretch $$B^4(R)$$ along $$(x_2, y_2)$$ and shrink $$(x_1, y_1)$$ to stuff the entire ball inside $$Z^4(r)$$ for *any* tiny $$r > 0$$ Yet in 1985, **Mikhail Gromov** proved a shocking theorem:
 
 $$
 \text{A symplectic embedding } B^4(R) \hookrightarrow Z^4(r) \text{ exists } \Longleftrightarrow R \le r.
 $$
 
-When $$r < R$$, no symplectomorphism in the universe can squeeze the ball through the cylinder! Gromov proved this by showing that a **pseudoholomorphic disk** must pass through the ball’s center with symplectic area at least $$\pi R^2$$, yet inside the cylinder its projection onto the $$(x_1, y_1)$$-plane has area at most $$\pi r^2$$!
+When $$r < R$$, no symplectomorphism in the universe can squeeze the ball through the cylinder. Gromov proved this by showing that a **pseudoholomorphic disk** must pass through the ball’s center with symplectic area at least $$\pi R^2$$, yet inside the cylinder its projection onto the $$(x_1, y_1)$$-plane has area at most $$\pi r^2$$
 
 ---
 
@@ -113,11 +69,11 @@ In reality, four disasters strike routinely: **transversality fails** (wrong dim
 ### Hand-Verifiable Example 3: Two Circles and Why You Need a Virtual Count
 Forget infinite-dimensional PDEs for a moment and picture two unit circles $$C_1, C_2$$ in the plane $$\mathbb{R}^2$$. Expected dimension of their intersection $$C_1 \cap C_2$$ is $$1 + 1 - 2 = 0$$ (isolated points). Watch three cases:
 
-1. **Transverse case:** Shift $$C_2$$ slightly so they cross cleanly at **2 points** (one with sign $$+1$$, one with sign $$-1$$; algebraic count $$+1 - 1 = 0$$). Everything is smooth and well-defined!
-2. **Tangent case:** Slide $$C_2$$ until it barely kisses $$C_1$$ at **1 point**. Transversality fails—the naive point count jumps from $$2$$ to $$1$$, even though the topological intersection number is still $$0$$!
-3. **Coincident case:** Place $$C_2$$ directly on top of $$C_1$$! Now $$C_1 \cap C_2 = C_1$$ has dimension **1** instead of the expected dimension **0**—infinitely many points!
+1. **Transverse case:** Shift $$C_2$$ slightly so they cross cleanly at **2 points** (one with sign $$+1$$, one with sign $$-1$$; algebraic count $$+1 - 1 = 0$$). Everything is smooth and well-defined.
+2. **Tangent case:** Slide $$C_2$$ until it barely kisses $$C_1$$ at **1 point**. Transversality fails—the naive point count jumps from $$2$$ to $$1$$, even though the topological intersection number is still $$0$$
+3. **Coincident case:** Place $$C_2$$ directly on top of $$C_1$$ Now $$C_1 \cap C_2 = C_1$$ has dimension **1** instead of the expected dimension **0**—infinitely many points.
 
-In finite dimensions, you simply wiggle $$C_2$$ slightly to make the intersection transverse again. Inside a symplectic manifold, however, symmetries (such as multiple covers of a holomorphic sphere) make it **impossible** to perturb the geometric equation $$du \circ j = J \circ du$$ globally into a transverse position! You must instead extract a well-defined **virtual fundamental cycle** $$[\mathcal{M}]^{\mathrm{vir}}$$ directly from the obstructed moduli space itself.
+In finite dimensions, you simply wiggle $$C_2$$ slightly to make the intersection transverse again. Inside a symplectic manifold, however, symmetries (such as multiple covers of a holomorphic sphere) make it **impossible** to perturb the geometric equation $$du \circ j = J \circ du$$ globally into a transverse position. You must instead extract a well-defined **virtual fundamental cycle** $$[\mathcal{M}]^{\mathrm{vir}}$$ directly from the obstructed moduli space itself.
 
 ---
 
@@ -125,14 +81,14 @@ In finite dimensions, you simply wiggle $$C_2$$ slightly to make the intersectio
 
 For over twenty years, constructing rigorous virtual fundamental cycles in full generality was one of the most notoriously technical bottlenecks in symplectic geometry (with competing frameworks like Kuranishi structures and polyfolds). How did **John Pardon** transform this landscape? Follow the four-step arc slowly:
 
-#### Step 1: Isolate what a virtual cycle actually needs (avoid over-engineering smoothness!)
-Earlier approaches tried to give the singular moduli space $$\overline{\mathcal{M}}$$ a full smooth manifold-like atlas with smooth coordinate transition maps—which collides head-on with bubbling and gluing analysis, where gluing maps are often only continuous, not smoothly differentiable! Pardon asked: *To extract a homology class $$[\mathcal{M}]^{\mathrm{vir}} \in H_*(\overline{\mathcal{M}})$$, do we really need smooth transition maps?*
+#### Step 1: Isolate what a virtual cycle actually needs (avoid over-engineering smoothness.)
+Earlier approaches tried to give the singular moduli space $$\overline{\mathcal{M}}$$ a full smooth manifold-like atlas with smooth coordinate transition maps—which collides head-on with bubbling and gluing analysis, where gluing maps are often only continuous, not smoothly differentiable. Pardon asked: *To extract a homology class $$[\mathcal{M}]^{\mathrm{vir}} \in H_*(\overline{\mathcal{M}})$$, do we really need smooth transition maps?*
 
 #### Step 2: Build an "implicit atlas" using purely topological charts
-Pardon introduced **implicit atlases**: local thickening charts $$(V_\alpha, E_\alpha, s_\alpha)$$ where $$V_\alpha$$ is a finite-dimensional topological manifold, $$E_\alpha$$ is a finite-dimensional obstruction space, and the local moduli space is carved out as $$s_\alpha^{-1}(0)$$. Importantly, Pardon’s compatibility axioms require only **topological** (continuous, homological) gluing data—bypassing the brutal smooth-gluing bottleneck!
+Pardon introduced **implicit atlases**: local thickening charts $$(V_\alpha, E_\alpha, s_\alpha)$$ where $$V_\alpha$$ is a finite-dimensional topological manifold, $$E_\alpha$$ is a finite-dimensional obstruction space, and the local moduli space is carved out as $$s_\alpha^{-1}(0)$$. Importantly, Pardon’s compatibility axioms require only **topological** (continuous, homological) gluing data—bypassing the brutal smooth-gluing bottleneck.
 
 #### Step 3: Extract $$[\mathcal{M}]^{\mathrm{vir}}$$ via Čech cohomology and Alexander duality
-Using clean algebraic topology (Čech cohomology, duality, and a clever homological algebra package), Pardon proved that every implicit atlas canonically determines a **virtual fundamental cycle** $$[\mathcal{M}]^{\mathrm{vir}}$$ compatible with boundary strata, gluing, and orientations—without ever needing to choose global generic perturbations!
+Using clean algebraic topology (Čech cohomology, duality, and a clever homological algebra package), Pardon proved that every implicit atlas canonically determines a **virtual fundamental cycle** $$[\mathcal{M}]^{\mathrm{vir}}$$ compatible with boundary strata, gluing, and orientations—without ever needing to choose global generic perturbations.
 
 #### Step 4: Power up Floer homology, contact homology, and Fukaya categories
 With this rock-solid, flexible foundation, Pardon constructed rigorous **contact homology**, defined **Fukaya categories** for broad classes of symplectic manifolds (including Liouville sectors, in landmark joint work with Ganatra and Shende), and proved sweeping results on counting holomorphic curves—turning decades of conjectural symplectic algebra into airtight theorems.
@@ -164,7 +120,7 @@ This algebraic machine is one half of **Kontsevich’s Homological Mirror Symmet
 
 Pardon’s medal is not solely a symplectic medal. The IMU citation explicitly highlights his breakthroughs in low-dimensional topology:
 
-- **Group actions on 3-manifolds (2013):** Pardon proved the **3-dimensional Hilbert–Smith conjecture**: no $$p$$-adic integer group $$\mathbb{Z}_p$$ can act faithfully by homeomorphisms on a 3-manifold! (Meaning every locally compact group acting faithfully on a 3-manifold must be a Lie group.)
+- **Group actions on 3-manifolds (2013):** Pardon proved the **3-dimensional Hilbert–Smith conjecture**: no $$p$$-adic integer group $$\mathbb{Z}_p$$ can act faithfully by homeomorphisms on a 3-manifold. (Meaning every locally compact group acting faithfully on a 3-manifold must be a Lie group.)
 - **Knot theory (2011):** While still an undergraduate, Pardon settled Gromov’s 1983 question on **knot distortion**, proving that knots in $$\mathbb{R}^3$$ can have arbitrarily large distortion (no universal upper bound on how badly a knot must crumple in space).
 
 Together with [Perelman’s geometrization story]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/), Pardon’s work shows how alive 3-dimensional topology remains across completely different toolkits.
@@ -251,25 +207,7 @@ Like [Scholze]({{ site.baseurl }}/contents/en/chapter02/02_06_Scholze_Perfectoid
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Full ranking: `research/video-research/Pardon_Symplectic/`. Full ICM lecture may supersede the short reel.
-
-**Recommended order**
-
-1. **Profile** — Quanta: [John Pardon Wins the 2026 Fields Medal…](https://www.quantamagazine.org/john-pardon-wins-the-2026-fields-medal-for-work-in-symplectic-geometry-20260723/).  
-2. **Official** — IMU citation: [PDF](https://www.mathunion.org/fileadmin/documents/2026-07/John_Pardon_Citations.pdf) · [Fields 2026 page](https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2026).  
-3. **Visual clip** — ICM 2026 reel (Facebook; no full captions): [reel](https://www.facebook.com/reel/1666056391140628).  
-4. **Publications hub** — [Pardon homepage](https://www.math.stonybrook.edu/~jpardon/).
-
-**Status reminder:** Virtual fundamental cycles make curve-counting **legal** when transversality fails—foundations, not a single popular conjecture slogan.
-
----
-
 ## References
-
-
-Full URL bibliography from video research (including secondary finds): `research/video-research/Pardon_Symplectic/references.md`.
 
 ### Complete URL list (audit)
 
@@ -289,8 +227,6 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### Research pack
 
-14. Related lesson: pack: `research/video-research/Pardon_Symplectic/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
-
 1. IMU Fields Medal 2026 — John Pardon (citation PDF / mathunion.org).
 2. Selected papers of John Pardon on virtual cycles / symplectic topology / low-dimensional topology.
 3. Background: **D. McDuff and D. Salamon**, *J-holomorphic Curves and Symplectic Topology*; surveys on Floer/Fukaya theory.
@@ -300,15 +236,7 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ---
 
-## Further directions
-
-- Explore **mirror symmetry** as a consumer of Fukaya categories (Kontsevich’s homological mirror symmetry conjecture as a roadmap, not a homework problem).
-- Compare foundational medals (Pardon, Scholze) with single-conjecture medals in this chapter.
-- For log geometry vocabulary: look up *log smooth morphisms* and *derived stacks* in a survey before chasing research papers.
-- If a full ICM lecture video appears, re-run knowledge extraction for multi-unit segmentation beyond this single theorem slide.
-- Writing option: write a one-page brief “What must a virtual fundamental class satisfy?” with three axioms in your own words.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [2026 Fields Medal: John Pardon](https://www.youtube.com/watch?v=E4KP07YL0Js) — Simons Foundation, English. Watch first. “2026 Fields Medal: John Pardon” orients the lesson’s aim: State what symplectic geometry studies: closed nondegenerate 2-forms; Hamiltonian dynamics as structure-preserving flows.
 - [ICM 2026 Fields Medal Award Lecture - John Pardon](https://www.youtube.com/watch?v=YZ7hKBlCeGs) — Simons Foundation, English. A second pass once the main claim is in view: State what symplectic geometry studies: closed nondegenerate 2-forms; Hamiltonian dynamics as structure-preserving flows.

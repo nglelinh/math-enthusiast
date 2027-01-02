@@ -7,10 +7,9 @@ lang: vi
 categories:
 - chapter02
 ---
+Hãy thử một trò chơi đơn giản trên vòng tròn $$[0, 1)$$: mỗi bước bạn nhân vị trí hiện tại với $$2$$ rồi lấy phần thập phân ($$x \mapsto 2x \bmod 1$$). Hệ động lực này hỗn loạn đến mức có **vô số** cách phân bố xác suất bất biến — từ phân bố đều đến vô vàn phân bố fractal kỳ dị sống trên tập Cantor. Nhưng điều gì sẽ xảy ra nếu bạn bắt một phân bố xác suất phải bất biến *đồng thời* dưới cả phép nhân $$2$$ lẫn phép nhân $$3$$? Hillel Furstenberg phát hiện ra hiện tượng kỳ lạ gọi là **độ cứng độ đo** (*measure rigidity*): chỉ cần thêm một đối xứng giao hoán độc lập thứ hai, gần như toàn bộ thế giới fractal kỳ dị sụp đổ, chỉ còn lại những phân bố có nguồn gốc đại số gọn gàng.
 
-Hãy thử một trò chơi đơn giản trên vòng tròn $$[0, 1)$$: mỗi bước bạn nhân vị trí hiện tại với $$2$$ rồi lấy phần thập phân ($$x \mapsto 2x \bmod 1$$). Hệ động lực này hỗn loạn đến mức có **vô số** cách phân bố xác suất bất biến — từ phân bố đều đến vô vàn phân bố fractal kỳ dị sống trên tập Cantor. Nhưng điều gì sẽ xảy ra nếu bạn bắt một phân bố xác suất phải bất biến *đồng thời* dưới cả phép nhân $$2$$ lẫn phép nhân $$3$$? Hillel Furstenberg phát hiện ra hiện tượng kỳ lạ gọi là **độ cứng độ đo** (*measure rigidity*): chỉ cần thêm một đối xứng giao hoán độc lập thứ hai, gần như toàn bộ thế giới fractal kỳ dị sụp đổ, chỉ còn lại những phân bố có nguồn gốc đại số gọn gàng!
-
-Đáng kinh ngạc hơn nữa: câu hỏi tưởng chừng thuần túy về động lực học hỗn loạn đó lại nắm giữ chìa khóa mở hai pháo đài lớn của **lý thuyết số** và **vật lý lượng tử** — xấp xỉ đồng thời hai số vô tỷ (giả thuyết Littlewood) và phân bố năng lượng của sóng lượng tử trên mặt cong âm (tính ergodic lượng tử duy nhất). Năm 2010, **Elon Lindenstrauss** nhận **Huy chương Fields**:
+Đáng kinh ngạc hơn nữa: câu hỏi tưởng chừng thuần túy về động lực học hỗn loạn đó lại nắm giữ điểm quyết định mở hai pháo đài lớn của **lý thuyết số** và **vật lý lượng tử** — xấp xỉ đồng thời hai số vô tỷ (giả thuyết Littlewood) và phân bố năng lượng của sóng lượng tử trên mặt cong âm (tính ergodic lượng tử duy nhất). Năm 2010, **Elon Lindenstrauss** nhận **Huy chương Fields**:
 
 > “for his results on measure rigidity in ergodic theory, and their applications to number theory.”
 > — [IMU, Fields Medals 2010](https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2010)
@@ -23,48 +22,13 @@ Huy chương tôn vinh các định lý phân loại độ đo bất biến cho 
 
 ---
 
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Định nghĩa **độ cứng độ đo** và tự minh họa qua ví dụ cụ thể $$\times 2 \bmod 1$$ (vô số độ đo bất biến) so với $$\times 2, \times 3$$ (ép độ đo phải đại số).
-- Phân biệt rành mạch độ cứng cho dòng **lũy đơn** (định lý Ratner, phân loại hoàn toàn) với tác động **chéo hạng cao** (Einsiedler–Katok–Lindenstrauss, cần giả thiết entropy dương).
-- Phát biểu **giả thuyết Littlewood** và kết luận chính xác của EKL (tập ngoại lệ có **chiều Hausdorff bằng không**), đồng thời giải thích cách dịch Littlewood thành quỹ đạo trên $$\mathrm{SL}_3(\mathbb{R})/\mathrm{SL}_3(\mathbb{Z})$$.
-- Phát biểu **QUE số học** trên mặt hyperbolic số học compact (Lindenstrauss, 2006), ghi công Rudnick–Sarnak cho giả thuyết và Soundararajan (2010) cho mặt modular không compact.
-- Ghi công đúng cho Furstenberg, Margulis, Ratner, Katok, Einsiedler, Host–Kra, Bourgain và Holowinsky–Soundararajan, và phân biệt Huy chương Fields 2010 với Giải Abel 2020 trong [Chương 8]({{ site.baseurl }}/contents/vi/chapter08/).
-
-**Kiến thức nền.** Tác động nhóm; khái niệm độ đo bất biến và tính ergodic; hình học hyperbolic trên nửa mặt phẳng trên ở mức hình dung ($$\mathrm{SL}_2(\mathbb{Z})\backslash\mathbb{H}$$). Không gian thuần nhất $$\Gamma\backslash G$$ có thể hiểu đơn giản là "một lưới (lattice) tác động lên một nhóm Lie", chưa cần lý thuyết đầy đủ.
-
-**Liên kết với các bài khác.** [Furstenberg & Margulis]({{ site.baseurl }}/contents/vi/chapter08/08_05_Furstenberg_Margulis/) trình bày quan điểm được giải Abel 2020 ghi nhận: động lực học là công cụ cho lý thuyết số. [Green–Tao]({{ site.baseurl }}/contents/vi/chapter02/02_04_Green_Tao/) là một ví dụ khác về việc đưa phương pháp ergodic vào số học. [Venkatesh]({{ site.baseurl }}/contents/vi/chapter02/02_07_Venkatesh_Number_Theory/) cho thấy động lực học thuần nhất trong một chân dung Fields về sau.
-
----
-
-## Kiến thức cần nhớ: Lý thuyết ergodic, Động lực học thuần nhất và Độ cứng độ đo là gì?
-
-### 1. Lý thuyết ergodic nghiên cứu những câu hỏi nào?
-Lý thuyết ergodic nghiên cứu hành vi thống kê dài hạn của một hệ động lực bảo toàn độ đo $$(X, \mu, H)$$. Một độ đo xác suất $$\mu$$ gọi là **bất biến** nếu tác động của nhóm $$H$$ không làm thay đổi phân bố $$\mu$$, và gọi là **ergodic** nếu không thể tách $$X$$ thành hai mảnh bất biến độc lập đều có độ đo dương. Câu hỏi truyền thống là: *trung bình thời gian dọc theo quỹ đạo có hội tụ về trung bình không gian không?* Còn **độ cứng độ đo** hỏi sâu hơn một tầng: *tất cả những độ đo xác suất bất biến ergodic nào có thể tồn tại ngay từ đầu?*
-
-### 2. Không gian thuần nhất $$\Gamma \backslash G$$ — nơi lý thuyết số biến thành chuyển động hình học
-Xét tập tất cả các lưới có thể tích đơn vị trong $$\mathbb{R}^d$$. Mọi lưới như vậy có dạng $$g\mathbb{Z}^d$$ với $$g \in \mathrm{SL}_d(\mathbb{R})$$, và hai ma trận cho cùng một lưới khi sai khác bởi phép đổi cơ sở nguyên $$\gamma \in \mathrm{SL}_d(\mathbb{Z})$$. Vậy không gian các lưới chính là **không gian thuần nhất** $$\mathrm{SL}_d(\mathbb{R})/\mathrm{SL}_d(\mathbb{Z})$$. Một bài toán xấp xỉ Diophantine (như tìm số nguyên $$n$$ để $$n\alpha$$ rất gần số nguyên) dịch thẳng thành câu hỏi hình học: *khi kéo giãn lưới bởi ma trận chéo, lưới đó có chứa vector nguyên cực ngắn không — tức quỹ đạo có đi sâu ra vùng đỉnh nhọn (cusp) hay bị nhốt trong tập compact?*
-
-### 3. Hai loại tác động: Lũy đơn (Unipotent) và Chéo hạng cao (Higher-rank Diagonal)
-- **Dòng lũy đơn** (như ma trận trượt $$\begin{pmatrix}1 & t \\ 0 & 1\end{pmatrix}$$): quỹ đạo tách nhau chậm theo tốc độ **đa thức**. **Marina Ratner** (thập niên 1990) chứng minh mọi độ đo bất biến ergodic đều là độ đo đại số (không cần điều kiện phụ!). Trước đó **Margulis** dùng dòng lũy đơn để giải giả thuyết Oppenheim.
-- **Tác động chéo hạng cao** (như nhóm ma trận chéo dương 2 tham số $$\mathrm{diag}(e^s, e^t, e^{-s-t})$$ trên $$\mathrm{SL}_3(\mathbb{R})/\mathrm{SL}_3(\mathbb{Z})$$): quỹ đạo tách nhanh theo **hàm mũ**, sinh ra vô số tập fractal kỳ dị nên không có định lý không điều kiện như Ratner. Nhưng nếu áp thêm điều kiện **entropy dương** (loại bỏ các độ đo fractal suy biến bậc 0), Furstenberg và Margulis dự đoán độ đo vẫn bắt buộc phải đại số!
-
-| Hướng nghiên cứu | Tác động điển hình | Phân loại | Ứng dụng số học |
-|---------|-------------------|-----------|------------------|
-| Ratner / Margulis, lũy đơn | Nhóm một tham số lũy đơn | Đầy đủ, đại số | Oppenheim và nhiều kết quả khác |
-| Chéo, hạng cao | Xuyến tách, $$\times 2\times 3$$ | Từng phần; cần giả thiết entropy | Xấp xỉ Diophantine kiểu Littlewood |
-
----
-
 ## 1. Ví dụ làm từng bước: $$\times 2$$ vs. $$\times 3$$ trên vòng tròn và ma trận $$3\times 3$$ của Littlewood
 
 ### Ví dụ 1: Tại sao một phép biến đổi thì "mềm", còn hai phép giao hoán lại "cứng"?
 Xét ánh xạ $$T_2(x) = 2x \bmod 1$$ trên vòng tròn $$[0, 1)$$.
 - Thử lấy điểm $$x = \frac{1}{3}$$: $$T_2(1/3) = \frac{2}{3}$$, rồi $$T_2(2/3) = \frac{4}{3} \equiv \frac{1}{3} \pmod 1$$. Ta có ngay một độ đo bất biến ergodic tập trung trên 2 điểm: $$\mu = \frac{1}{2}\delta_{1/3} + \frac{1}{2}\delta_{2/3}$$.
-- Viết $$x$$ ở hệ nhị phân $$0.b_1 b_2 b_3\ldots$$, phép $$T_2$$ chỉ là **dịch trái một chữ số**. Nếu bạn chọn các bit $$b_k \in \{0, 1\}$$ độc lập với xác suất $$P(b_k = 1) = 0.7$$ (đồng xu lệch), phân bố thu được là một **độ đo fractal kỳ dị** hoàn toàn bất biến dưới $$T_2$$! Có vô số độ đo như vậy.
-- Bây giờ thử áp thêm phép $$T_3(x) = 3x \bmod 1$$: điểm $$1/3$$ bị kéo thẳng về $$0$$ (phá vỡ quỹ đạo tuần hoàn trên), còn cấu trúc bit nhị phân của đồng xu lệch $$0.7$$ bị xé nát hoàn toàn dưới phép nhân $$3$$! **Định lý Rudolph (1990)** chứng minh: nếu một độ đo xác suất trên vòng tròn bất biến dưới *cả* $$T_2$$ lẫn $$T_3$$ và có **entropy dương**, thì nó *bắt buộc* phải là độ đo Lebesgue đều trên $$[0, 1)$$!
+- Viết $$x$$ ở hệ nhị phân $$0.b_1 b_2 b_3\ldots$$, phép $$T_2$$ chỉ là **dịch trái một chữ số**. Nếu bạn chọn các bit $$b_k \in \{0, 1\}$$ độc lập với xác suất $$P(b_k = 1) = 0.7$$ (đồng xu lệch), phân bố thu được là một **độ đo fractal kỳ dị** hoàn toàn bất biến dưới $$T_2$$ Có vô số độ đo như vậy.
+- Bây giờ thử áp thêm phép $$T_3(x) = 3x \bmod 1$$: điểm $$1/3$$ bị kéo thẳng về $$0$$ (phá vỡ quỹ đạo tuần hoàn trên), còn cấu trúc bit nhị phân của đồng xu lệch $$0.7$$ bị xé nát hoàn toàn dưới phép nhân $$3$$ **Định lý Rudolph (1990)** chứng minh: nếu một độ đo xác suất trên vòng tròn bất biến dưới *cả* $$T_2$$ lẫn $$T_3$$ và có **entropy dương**, thì nó *bắt buộc* phải là độ đo Lebesgue đều trên $$[0, 1)$$
 
 ### Ví dụ 2: Dịch giả thuyết Littlewood sang quỹ đạo ma trận $$3\times 3$$
 <div class="textbook-statement" markdown="1">
@@ -98,7 +62,7 @@ $$
 \bigl\vert e^{-(s+t)} n \bigr\vert \cdot \bigl\vert e^s(n\alpha - p) \bigr\vert \cdot \bigl\vert e^t(n\beta - q) \bigr\vert = \vert n \vert \cdot \vert n\alpha - p \vert \cdot \vert n\beta - q \vert!
 $$
 
-Hãy nhìn điều kỳ diệu vừa hiện ra: nếu cặp $$(\alpha, \beta)$$ là một **phản ví dụ** của Littlewood (tức $$n\|n\alpha\|\|n\beta\| \ge c > 0$$ với mọi $$n \ge 1$$), thì mọi vector nguyên khác không trong lưới $$a(s,t)u_{\alpha,\beta}\mathbb{Z}^3$$ đều có độ dài bị chặn dưới bởi $$c^{1/3} > 0$$ với *mọi* $$s, t \ge 0$$! Theo tiêu chuẩn compact Mahler, điều đó có nghĩa là **toàn bộ quỹ đạo chéo của lưới bị nhốt mãi trong một tập compact**, không bao giờ thoát ra vô cực!
+Hãy nhìn điều đáng chú ý vừa hiện ra: nếu cặp $$(\alpha, \beta)$$ là một **phản ví dụ** của Littlewood (tức $$n\|n\alpha\|\|n\beta\| \ge c > 0$$ với mọi $$n \ge 1$$), thì mọi vector nguyên khác không trong lưới $$a(s,t)u_{\alpha,\beta}\mathbb{Z}^3$$ đều có độ dài bị chặn dưới bởi $$c^{1/3} > 0$$ với *mọi* $$s, t \ge 0$$ Theo tiêu chuẩn compact Mahler, điều đó có nghĩa là **toàn bộ quỹ đạo chéo của lưới bị nhốt mãi trong một tập compact**, không bao giờ thoát ra vô cực.
 
 ---
 
@@ -107,17 +71,17 @@ Hãy nhìn điều kỳ diệu vừa hiện ra: nếu cặp $$(\alpha, \beta)$$ 
 Làm sao một định lý phân loại độ đo trên không gian thuần nhất lại bẻ khóa đồng thời cả bài toán xấp xỉ Diophantine (Littlewood) lẫn hỗn loạn lượng tử (QUE)? Hãy theo dõi mạch lập luận 4 bước:
 
 #### Bước 1: Định lý phân loại độ đo EKL (Einsiedler–Katok–Lindenstrauss, *Annals*, 2006)
-Trên $$\mathrm{SL}_3(\mathbb{R})/\mathrm{SL}_3(\mathbb{Z})$$ (hạng $$2$$), EKL nghiên cứu các độ đo xác suất $$\mu$$ bất biến và ergodic dưới toàn bộ xuyến chéo $$A = \{a(s,t)\}$$. Bằng kỹ thuật **lá Lyapunov thô** (*coarse Lyapunov foliations*) và phân rã entropy theo từng hướng giãn/co của xuyến, họ chứng minh: nếu $$\mu$$ có **entropy dương** đối với ít nhất một phần tử của $$A$$, thì $$\mu$$ bắt buộc phải là **độ đo đại số** (độ đo Haar trên một quỹ đạo đóng của nhóm con trung gian — và trong trường hợp quỹ đạo bị chặn thì không có độ đo đại số nào tập trung quanh các ngoại lệ bị nhốt!).
+Trên $$\mathrm{SL}_3(\mathbb{R})/\mathrm{SL}_3(\mathbb{Z})$$ (hạng $$2$$), EKL nghiên cứu các độ đo xác suất $$\mu$$ bất biến và ergodic dưới toàn bộ xuyến chéo $$A = \{a(s,t)\}$$. Bằng kỹ thuật **lá Lyapunov thô** (*coarse Lyapunov foliations*) và phân rã entropy theo từng hướng giãn/co của xuyến, họ chứng minh: nếu $$\mu$$ có **entropy dương** đối với ít nhất một phần tử của $$A$$, thì $$\mu$$ bắt buộc phải là **độ đo đại số** (độ đo Haar trên một quỹ đạo đóng của nhóm con trung gian — và trong trường hợp quỹ đạo bị chặn thì không có độ đo đại số nào tập trung quanh các ngoại lệ bị nhốt.).
 
 #### Bước 2: Suy ra tập ngoại lệ của giả thuyết Littlewood có chiều Hausdorff bằng 0
-Giả sử tập các cặp phản ví dụ $$(\alpha, \beta)$$ vi phạm giả thuyết Littlewood có chiều Hausdorff dương $$> 0$$. Khi đó, bằng định lý Frostman và cách xây dựng độ đo giới hạn dọc theo các quỹ đạo bị nhốt trong tập compact, ta tạo ra được một độ đo bất biến dưới $$A$$ trên tập compact đó có **entropy dương**! Điều này mâu thuẫn trực tiếp với định lý phân loại ở Bước 1! Vậy **tập ngoại lệ của Littlewood bắt buộc có chiều Hausdorff bằng $$0$$!** (Vì tập chiều Hausdorff $$0$$ vẫn có thể khác rỗng, nên giả thuyết Littlewood đầy đủ vẫn còn mở.)
+Giả sử tập các cặp phản ví dụ $$(\alpha, \beta)$$ vi phạm giả thuyết Littlewood có chiều Hausdorff dương $$> 0$$. Khi đó, bằng định lý Frostman và cách xây dựng độ đo giới hạn dọc theo các quỹ đạo bị nhốt trong tập compact, ta tạo ra được một độ đo bất biến dưới $$A$$ trên tập compact đó có **entropy dương**. Điều này mâu thuẫn trực tiếp với định lý phân loại ở Bước 1. Vậy **tập ngoại lệ của Littlewood bắt buộc có chiều Hausdorff bằng $$0$$** (Vì tập chiều Hausdorff $$0$$ vẫn có thể khác rỗng, nên giả thuyết Littlewood đầy đủ vẫn còn mở.)
 
 #### Bước 3: Nâng bài toán sóng lượng tử (QUE) lên dòng trắc địa trên không gian pha
 Trên mặt hyperbolic $$M = \Gamma\backslash\mathbb{H}$$, một dạng Maass là hàm riêng $$-\Delta\phi = \lambda\phi$$ với phân bố khối lượng $$\mu_\phi = \vert\phi\vert^2 d\mathrm{vol}$$. Giả thuyết **QUE** của **Rudnick–Sarnak (1994)** khẳng định mọi dãy hàm riêng năng lượng cao đều hội tụ về phân bố đều (không có "vết sẹo lượng tử" tập trung trên một đường trắc địa đóng).
-Bằng phép **nâng vi địa phương** (*microlocal lift*), mọi giới hạn yếu $$\mu$$ của $$\mu_\phi$$ được nâng lên thành một độ đo bất biến dưới **dòng trắc địa** (tác động chéo hạng 1!) trên không gian phân thớ tiếp xúc đơn vị $$\Gamma\backslash\mathrm{SL}_2(\mathbb{R})$$.
+Bằng phép **nâng vi địa phương** (*microlocal lift*), mọi giới hạn yếu $$\mu$$ của $$\mu_\phi$$ được nâng lên thành một độ đo bất biến dưới **dòng trắc địa** (tác động chéo hạng 1.) trên không gian phân thớ tiếp xúc đơn vị $$\Gamma\backslash\mathrm{SL}_2(\mathbb{R})$$.
 
 #### Bước 4: Biến hạng 1 thành "hạng cao" nhờ toán tử Hecke (Lindenstrauss, *Annals*, 2006)
-Dòng trắc địa chỉ có hạng 1 nên tự nó không đủ độ cứng. Ý tưởng thiên tài của **Lindenstrauss** cho mặt hyperbolic **số học** là tận dụng việc $$\phi$$ còn là hàm riêng chung của vô hạn **toán tử Hecke** (dạng Hecke–Maass): các toán tử Hecke cung cấp thêm tính hồi quy theo các hướng $$p$$-adic / adelic (đóng vai trò như chiều chéo thứ hai!), đồng thời công trình trước đó của **Bourgain–Lindenstrauss** đảm bảo giới hạn lượng tử luôn có **entropy dương**! Ghép hai mảnh đó vào bộ máy độ cứng độ đo, Lindenstrauss chứng minh giới hạn lượng tử duy nhất trên mọi mặt hyperbolic số học **compact** chính là độ đo thể tích chuẩn hóa — hoàn tất **QUE số học trường hợp compact**!
+Dòng trắc địa chỉ có hạng 1 nên tự nó không đủ độ cứng. Ý tưởng thiên tài của **Lindenstrauss** cho mặt hyperbolic **số học** là tận dụng việc $$\phi$$ còn là hàm riêng chung của vô hạn **toán tử Hecke** (dạng Hecke–Maass): các toán tử Hecke cung cấp thêm tính hồi quy theo các hướng $$p$$-adic / adelic (đóng vai trò như chiều chéo thứ hai.), đồng thời công trình trước đó của **Bourgain–Lindenstrauss** đảm bảo giới hạn lượng tử luôn có **entropy dương**. Ghép hai mảnh đó vào bộ máy độ cứng độ đo, Lindenstrauss chứng minh giới hạn lượng tử duy nhất trên mọi mặt hyperbolic số học **compact** chính là độ đo thể tích chuẩn hóa — hoàn tất **QUE số học trường hợp compact**.
 
 (Với mặt modular **không compact** $$\mathrm{SL}_2(\mathbb{Z})\backslash\mathbb{H}$$, phương pháp của Lindenstrauss cho giới hạn có dạng $$c \cdot d\mathrm{vol}$$ với $$c \in [0, 1]$$; đến năm 2010, **Kannan Soundararajan** chứng minh $$c = 1$$ — không có khối lượng thoát ra đỉnh nhọn — hoàn tất QUE số học trên mặt modular. Còn QUE cho dạng cusp Hecke **chỉnh hình** là định lý độc lập của **Holowinsky–Soundararajan** (2010) bằng lý thuyết số giải tích; và QUE cho mặt hyperbolic *không số học* vẫn còn mở.)
 
@@ -203,11 +167,6 @@ Video dài khoảng 47 giây (có thuyết minh tiếng Việt): cực hạn duy
 9. Bài liên quan: [Furstenberg & Margulis]({{ site.baseurl }}/contents/vi/chapter08/08_05_Furstenberg_Margulis/), [Tổng quan Chương 8]({{ site.baseurl }}/contents/vi/chapter08/), [Venkatesh]({{ site.baseurl }}/contents/vi/chapter02/02_07_Venkatesh_Number_Theory/).
 
 ---
-
-## Hướng đi tiếp
-
-- Đọc một bài giảng ngắn về định lý Ratner trước khi đọc EKL, để thấy rõ phân loại cho trường hợp chéo còn thiếu những gì, thay vì coi hai bên như nhau.
-- Bài tập thêm: viết một trang tóm tắt "Littlewood sau EKL", liệt kê những gì một chứng minh đầy đủ còn cần, nhưng không tự bịa ra chứng minh.
 
 ## Video tham khảo
 

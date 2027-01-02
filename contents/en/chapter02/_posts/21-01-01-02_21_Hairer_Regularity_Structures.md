@@ -7,8 +7,7 @@ lang: en
 categories:
 - chapter02
 ---
-
-Watch the jagged glowing front of a burning sheet of paper, or the rough surface of falling snow piling up on a windowsill. Physicists love writing down partial differential equations driven by "white noise" to capture billions of tiny random kicks. On a chalkboard, those equations look crisp and evocative; to a mathematical analyst, they are a **logical nightmare**: the solutions are so rough that even squaring a derivative or cubing the solution means multiplying two infinite distributions together—an operation that has no meaning at all!
+Watch the jagged glowing front of a burning sheet of paper, or the rough surface of falling snow piling up on a windowsill. Physicists love writing down partial differential equations driven by "white noise" to capture billions of tiny random kicks. On a chalkboard, those equations look crisp and evocative; to a mathematical analyst, they are a **logical nightmare**: the solutions are so rough that even squaring a derivative or cubing the solution means multiplying two infinite distributions together—an operation that has no meaning at all.
 
 For decades, famous equations like **KPZ** and **dynamical $$\Phi^4_3$$** hung in mathematical limbo: everyone believed they described nature, yet nobody knew how to *define* what a solution even meant. In 2014, **Martin Hairer** received the **Fields Medal**
 
@@ -18,39 +17,6 @@ For decades, famous equations like **KPZ** and **dynamical $$\Phi^4_3$$** hung i
 This medal honors the creation of a **new language**. By upgrading classical Taylor polynomials—adding abstract "noise monomials" built directly from white noise alongside $$1, x, x^2, \ldots$$—Hairer’s **regularity structures** let analysts multiply rough distributions algebraically, perform **renormalization** rigorously, and then "reconstruct" a genuine solution. Along the way, we place Hairer’s theory beside **Terry Lyons’s rough paths** and the independent **paracontrolled distributions** of Gubinelli–Imkeller–Perkowski, while keeping two boundaries crisp: this does not solve the Clay 3D Navier–Stokes problem, and Hairer’s physics PhD is biography, not the theorem.
 
 **Lesson roadmap:** Key ideas (distributions, white noise, singular SPDEs) → Hand-verifiable worked examples (why $$\delta_0^2$$ blows up & the regularity power-counting table for KPZ and $$\Phi^4_3$$) → Explanation: 4 steps from noise-tree Taylor expansions to reconstruction, renormalization, and Banach fixed points → Rough paths & paracontrolled distributions → Scope and limits of the medal.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Compute by hand why $$\delta_\varepsilon(x)^2$$ diverges and use regularity power-counting to explain why $$(\partial_x h)^2$$ in KPZ and $$\Phi^3$$ in $$\Phi^4_3$$ are classically ill-defined.
-- Describe a **regularity structure** $$(\mathcal{A}, T, G)$$ as an upgraded Taylor expansion containing noise-built tree monomials.
-- Explain Hairer’s three-step engine: the **reconstruction theorem**, **model renormalization**, and a deterministic **Banach fixed-point** argument.
-- Credit **Lyons’s rough paths** as a predecessor and **paracontrolled distributions** (Gubinelli–Imkeller–Perkowski) as a parallel independent toolkit.
-- State the exact scope: **subcritical parabolic** singular SPDEs—not all SPDEs, and not the Clay 3D deterministic Navier–Stokes problem.
-
-**Prerequisites.** The heat equation and the idea of a PDE; Brownian motion as a continuous but nowhere differentiable path; distributions as continuous linear functionals on test functions. Stochastic integrals at the level of “white noise is the derivative of Brownian motion” are enough. No prior rough-path course is assumed.
-
-**Related lessons.** Place the story on the [mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/) map (which already flags Hairer’s SPDEs as a well-posedness problem). Contrast with [Deng PDE]({{ site.baseurl }}/contents/en/chapter02/02_12_Deng_PDE/) (deterministic kinetic limits) and with [Caffarelli]({{ site.baseurl }}/contents/en/chapter08/08_08_Caffarelli_PDE/) (regularity of nonlinear PDE *without* space-time white noise).
-
----
-
-## Key ideas: What Do Distributions, White Noise, and Singular SPDEs Study?
-
-### 1. Distributions: free derivatives at the price of multiplication
-A step function jumping from $$0$$ to $$1$$ at $$x = 0$$ has no classical derivative. Laurent Schwartz’s **theory of distributions** defines generalized functions by testing against smooth functions $$\varphi$$: $$\langle u, \varphi \rangle = \int u(x)\varphi(x)\,dx$$. Integration by parts makes every distribution infinitely differentiable (the step function’s derivative is the Dirac delta $$\delta_0$$), but the price is steep: **two rough distributions cannot generally be multiplied**.
-
-### 2. Brownian motion and space-time white noise
-**Brownian motion** $$B_t$$ is continuous everywhere yet nowhere differentiable: $$\vert B_{t+h} - B_t \vert \sim \vert h \vert^{1/2}$$, giving Hölder regularity $$1/2-$$ (meaning $$1/2 - \kappa$$ for every $$\kappa > 0$$). Its distributional derivative is **white noise** $$\xi$$, which has *negative* regularity. In parabolic space-time with $$d$$ spatial dimensions (where time counts double because $$t \sim x^2$$, giving parabolic dimension $$d + 2$$), space-time white noise has regularity:
-
-$$
-\mathrm{reg}(\xi) = -\frac{d+2}{2}-.
-$$
-
-### 3. Why singular SPDEs break Itô calculus
-Classical Itô calculus (1940s) solves ordinary SDEs in 1D time by separating past from future. For nonlinear **SPDEs** in space-time, space has no past/future arrow. When solutions are so rough that nonlinear terms multiply distributions whose regularities sum to $$\le 0$$, the equation is **singular**: making sense of it requires smoothing the noise to $$\xi^\varepsilon$$, subtracting explicit diverging counterterms (**renormalization**), and proving convergence as $$\varepsilon \to 0$$.
 
 ---
 
@@ -76,11 +42,11 @@ The heat inverse $$(\partial_t - \Delta)^{-1}$$ always **adds $$+2$$** to regula
 
 | Equation | Spatial dim $$d$$ | Noise $$\xi$$ | Solution regularity (after $$+2$$) | Nonlinear term & sum of regularities |
 |---|---|---|---|---|
-| Stochastic heat $$\partial_t u = \Delta u + \xi$$ | $$d = 1$$ | $$-3/2-$$ | $$u \sim +1/2-$$ | None (linear, well-posed!) |
-| **KPZ**: $$\partial_t h = \partial_x^2 h + (\partial_x h)^2 + \xi$$ | $$d = 1$$ | $$-3/2-$$ | $$h \sim +1/2- \implies \partial_x h \sim -1/2-$$ | $$(\partial_x h)^2$$: $$(-1/2-) + (-1/2-) = \mathbf{-1- < 0}$$ (Illegal!) |
-| **Dynamical $$\Phi^4_3$$**: $$\partial_t\Phi = \Delta\Phi - \Phi^3 + \xi$$ | $$d = 3$$ | $$-5/2-$$ | $$\Phi \sim -1/2-$$ (a distribution!) | $$\Phi^3$$: $$3 \times (-1/2-) = \mathbf{-3/2- < 0}$$ (Illegal!) |
+| Stochastic heat $$\partial_t u = \Delta u + \xi$$ | $$d = 1$$ | $$-3/2-$$ | $$u \sim +1/2-$$ | None (linear, well-posed.) |
+| **KPZ**: $$\partial_t h = \partial_x^2 h + (\partial_x h)^2 + \xi$$ | $$d = 1$$ | $$-3/2-$$ | $$h \sim +1/2- \implies \partial_x h \sim -1/2-$$ | $$(\partial_x h)^2$$: $$(-1/2-) + (-1/2-) = \mathbf{-1- < 0}$$ (Illegal.) |
+| **Dynamical $$\Phi^4_3$$**: $$\partial_t\Phi = \Delta\Phi - \Phi^3 + \xi$$ | $$d = 3$$ | $$-5/2-$$ | $$\Phi \sim -1/2-$$ (a distribution.) | $$\Phi^3$$: $$3 \times (-1/2-) = \mathbf{-3/2- < 0}$$ (Illegal.) |
 
-Those negative sums **$$-1-$$** and **$$-3/2-$$** show immediately why KPZ and $$\Phi^4_3$$ fail classically—and why smoothing the noise to $$\xi^\varepsilon$$ shifts $$(\partial_x h^\varepsilon)^2$$ by a diverging constant $$C_\varepsilon \sim 1/\varepsilon$$ that must be subtracted!
+Those negative sums **$$-1-$$** and **$$-3/2-$$** show immediately why KPZ and $$\Phi^4_3$$ fail classically—and why smoothing the noise to $$\xi^\varepsilon$$ shifts $$(\partial_x h^\varepsilon)^2$$ by a diverging constant $$C_\varepsilon \sim 1/\varepsilon$$ that must be subtracted.
 
 ---
 
@@ -89,23 +55,23 @@ Those negative sums **$$-1-$$** and **$$-3/2-$$** show immediately why KPZ and $
 Martin Hairer (born 1975 in Geneva, physics PhD 2001 under Jean-Pierre Eckmann) had already proved ergodicity of 2D stochastic Navier–Stokes with degenerate noise (with Jonathan Mattingly, *Annals*, 2006) and drew inspiration from **Terry Lyons’s rough paths**. After solving KPZ pathwise in 2013 (*Annals*), he unveiled the general framework in *A theory of regularity structures* (*Inventiones*, 2014; arXiv:1303.5113) in four clean steps:
 
 #### Step 1: Upgrade Taylor polynomials with "noise trees"
-A smooth function $$f \in C^\gamma$$ looks locally like a Taylor polynomial in $$1, (y-x), (y-x)^2, \ldots$$. A singular SPDE solution does *not* look like a polynomial at tiny scales—it looks like iterated integrals of white noise!
+A smooth function $$f \in C^\gamma$$ looks locally like a Taylor polynomial in $$1, (y-x), (y-x)^2, \ldots$$. A singular SPDE solution does *not* look like a polynomial at tiny scales—it looks like iterated integrals of white noise.
 Hairer defines a **regularity structure** $$(\mathcal{A}, T, G)$$ by adding a finite library of **tree symbols** (such as $$\Xi$$ for $$\xi$$ of degree $$-5/2-$$, $$\mathcal{I}(\Xi)$$ for the linear solution of degree $$-1/2-$$, $$\mathcal{I}(\Xi)^2$$ of degree $$-1-$$, etc.) alongside ordinary polynomials:
 - $$\mathcal{A} \subset \mathbb{R}$$: homogeneity degrees (now allowing negative degrees);
 - $$T = \bigoplus_{\alpha \in \mathcal{A}} T_\alpha$$: graded vector space spanned by polynomials and noise trees;
 - $$G$$: structure group recentering expansions from basepoint $$y$$ to $$x$$ (generalizing the binomial theorem).
 
-Inside the abstract algebra $$T$$, **multiplying two symbols simply grafts their trees together**—completely legal algebraically!
+Inside the abstract algebra $$T$$, **multiplying two symbols simply grafts their trees together**—completely legal algebraically.
 
 #### Step 2: Models $$(\Pi, \Gamma)$$ and the Reconstruction Theorem (Algebra $$\to$$ Analysis)
 A **model** $$(\Pi, \Gamma)$$ turns each abstract symbol $$\tau \in T$$ at basepoint $$x$$ into an actual distribution $$\Pi_x\tau$$ scaling like $$\lambda^{\vert\tau\vert}$$ at scale $$\lambda$$. A **modelled distribution** $$f(x) \in T$$ is an abstract jet whose coefficients vary smoothly under recentering $$\Gamma_{xy}$$.
 **Reconstruction Theorem:** If $$f$$ has positive regularity $$\gamma > 0$$, there exists a **unique** genuine distribution $$\mathcal{R}f \in \mathcal{S}'$$ that looks like $$\Pi_x f(x)$$ near every point $$x$$ up to error $$\lambda^\gamma$$.
 
 #### Step 3: Renormalizing the model (Isolating all the probability in one place)
-Smoothing $$\xi$$ to $$\xi^\varepsilon$$ produces natural models $$(\Pi^\varepsilon, \Gamma^\varepsilon)$$, whose nonlinear trees blow up as $$\varepsilon \to 0$$. Because the SPDE is **subcritical** (at small scales the nonlinearity weakens relative to the heat operator), only **finitely many** negative-degree trees diverge! Acting by a renormalization group (built from a Hopf algebra of rooted trees) subtracts a finite list of local counterterms (such as $$-C_\varepsilon \Phi$$ in $$\Phi^4_3$$), so the renormalized models $$(\hat{\Pi}^\varepsilon, \hat{\Gamma}^\varepsilon)$$ **converge probabilistically** to a limiting model $$(\hat{\Pi}, \hat{\Gamma})$$. Importantly, this probabilistic work is done *once* for finitely many basis trees!
+Smoothing $$\xi$$ to $$\xi^\varepsilon$$ produces natural models $$(\Pi^\varepsilon, \Gamma^\varepsilon)$$, whose nonlinear trees blow up as $$\varepsilon \to 0$$. Because the SPDE is **subcritical** (at small scales the nonlinearity weakens relative to the heat operator), only **finitely many** negative-degree trees diverge. Acting by a renormalization group (built from a Hopf algebra of rooted trees) subtracts a finite list of local counterterms (such as $$-C_\varepsilon \Phi$$ in $$\Phi^4_3$$), so the renormalized models $$(\hat{\Pi}^\varepsilon, \hat{\Gamma}^\varepsilon)$$ **converge probabilistically** to a limiting model $$(\hat{\Pi}, \hat{\Gamma})$$. Importantly, this probabilistic work is done *once* for finitely many basis trees.
 
 #### Step 4: A completely deterministic Banach fixed point
-Once the limiting model $$(\hat{\Pi}, \hat{\Gamma})$$ is in hand, everything else is **100% deterministic**: on the Banach space of modelled distributions, the singular SPDE becomes a short-time contraction mapping solved by Picard iteration! Applying $$\mathcal{R}$$ to the fixed point $$f$$ yields the genuine distribution $$\mathcal{R}f$$—giving the singular SPDE a rigorous, intrinsic solution!
+Once the limiting model $$(\hat{\Pi}, \hat{\Gamma})$$ is in hand, everything else is **100% deterministic**: on the Banach space of modelled distributions, the singular SPDE becomes a short-time contraction mapping solved by Picard iteration. Applying $$\mathcal{R}$$ to the fixed point $$f$$ yields the genuine distribution $$\mathcal{R}f$$—giving the singular SPDE a rigorous, intrinsic solution.
 
 Summary of Hairer’s machine:
 
@@ -169,12 +135,7 @@ $$
 
 ---
 
-## Further directions
-
-- Compare the Cole–Hopf transformation for KPZ with the regularity-structure construction: one exploits a special change of unknown; the other scales to equations with no such trick.
-- Question: in what sense is renormalization here the same as, and different from, renormalization in constructive quantum field theory?
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Martin Hairer Colloquium Talk: Taming Infinities](https://www.youtube.com/watch?v=nBbx0wEgUXY) — Sydney Mathematical Research Institute - SMRI, English. Watch first. “Martin Hairer Colloquium Talk: Taming Infinities” orients the lesson’s aim: Explain, in one paragraph, why a product of distributions is not in general defined, and why that obstruction appears in nonlinear SPDEs with space-time white noise.
 - [Martin Hairer Mini-course 1: Introduction to Regularity Structures](https://www.youtube.com/watch?v=c0HlcVA1SoI) — Sydney Mathematical Research Institute - SMRI, English. A second pass once the main claim is in view: Explain, in one paragraph, why a product of distributions is not in general defined, and why that obstruction appears in nonlinear SPDEs with space-time white noise.

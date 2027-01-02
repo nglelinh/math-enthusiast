@@ -7,8 +7,7 @@ lang: vi
 categories:
 - chapter02
 ---
-
-Hãy quan sát ranh giới cháy lan nhấp nhô trên một tờ giấy, hay bề mặt gồ ghề của một đám tuyết rơi dày. Các nhà vật lý rất thích viết xuống những phương trình đạo hàm riêng có thêm một số hạng "nhiễu trắng" đại diện cho vô số va chạm ngẫu nhiên li ti. Trên bảng phấn, những phương trình ấy trông cực kỳ gọn gàng; nhưng trong mắt nhà toán học giải tích, chúng là một **cơn ác mộng lôgic**: nghiệm của phương trình gồ ghề đến mức ngay cả việc bình phương đạo hàm hay lấy lập phương của nghiệm cũng trở thành "nhân hai đại lượng vô hạn với nhau" — một phép toán hoàn toàn vô nghĩa!
+Hãy quan sát ranh giới cháy lan nhấp nhô trên một tờ giấy, hay bề mặt gồ ghề của một đám tuyết rơi dày. Các nhà vật lý rất thích viết xuống những phương trình đạo hàm riêng có thêm một số hạng "nhiễu trắng" đại diện cho vô số va chạm ngẫu nhiên li ti. Trên bảng phấn, những phương trình ấy trông cực kỳ gọn gàng; nhưng trong mắt nhà toán học giải tích, chúng là một **cơn ác mộng lôgic**: nghiệm của phương trình gồ ghề đến mức ngay cả việc bình phương đạo hàm hay lấy lập phương của nghiệm cũng trở thành "nhân hai đại lượng vô hạn với nhau" — một phép toán hoàn toàn vô nghĩa.
 
 Suốt nhiều thập niên, những phương trình kinh điển như **KPZ** hay **$$\Phi^4_3$$ động lực** nằm trong tình trạng lơ lửng: ai cũng tin chúng mô tả đúng tự nhiên, nhưng không ai biết cách *định nghĩa* nghiệm của chúng. Năm 2014, **Martin Hairer** nhận **Huy chương Fields**
 
@@ -20,39 +19,6 @@ Suốt nhiều thập niên, những phương trình kinh điển như **KPZ** h
 Huy chương này trao cho một **ngôn ngữ mới**. Bằng cách mở rộng khai triển Taylor cổ điển — bổ sung vào danh sách đa thức $$1, x, x^2, \ldots$$ các "đơn thức trừu tượng" dựng từ chính nhiễu trắng — lý thuyết **cấu trúc chính quy** (*regularity structures*) của Hairer cho phép ta nhân các phân phối gồ ghề trong một không gian đại số, thực hiện **tái chuẩn hóa** chặt chẽ, rồi "tái dựng" thành nghiệm thật. Bài học này cũng đặt công trình của Hairer cạnh **đường thô** (*rough paths*) của Lyons và **phân phối paracontrol** của Gubinelli–Imkeller–Perkowski, đồng thời khẳng định rõ: đây không phải lời giải bài toán Navier–Stokes 3D của Viện Clay, và bằng tiến sĩ vật lý của Hairer chỉ là chi tiết tiểu sử.
 
 **Mạch bài học:** Kiến thức cần nhớ (phân phối, nhiễu trắng, SPDE kỳ dị) → Ví dụ làm từng bước: vì sao $$\delta_0^2$$ bùng nổ và bảng đếm bậc chính quy của KPZ, $$\Phi^4_3$$ → Giải thích: 4 bước từ khai triển Taylor mở rộng đến tái dựng, tái chuẩn hóa và điểm bất động → Đường thô (Lyons) & Phân phối paracontrol (GIP) → Phạm vi định lý và những điều không khẳng định.
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Tự tính ví dụ đỉnh hộp $$\delta_\varepsilon^2$$ và bảng đếm bậc chính quy để giải thích chính xác vì sao số hạng $$(\partial_x h)^2$$ trong KPZ và $$\Phi^3$$ trong $$\Phi^4_3$$ là bất hợp pháp theo nghĩa cổ điển.
-- Mô tả **cấu trúc chính quy** $$(\mathcal{A}, T, G)$$ như một khai triển Taylor mở rộng chứa thêm các đơn thức hình cây xây từ nhiễu trắng.
-- Phát biểu rõ chuỗi 3 bước chính của Hairer: **định lý tái dựng**, **tái chuẩn hóa mô hình**, và **điểm bất động Banach**.
-- Ghi công đúng cho **đường thô của Terry Lyons** (tiền đề) và **phân phối paracontrol của Gubinelli–Imkeller–Perkowski** (bộ công cụ song song độc lập).
-- Xác định đúng phạm vi: lớp **SPDE parabolic dưới tới hạn**, không phải mọi SPDE và không phải bài toán Clay về Navier–Stokes 3D tất định.
-
-**Kiến thức nền.** Phương trình nhiệt và khái niệm phương trình đạo hàm riêng; chuyển động Brown là đường liên tục nhưng không khả vi tại bất kỳ điểm nào; phân phối là phiếm hàm tuyến tính liên tục trên các hàm thử. Về tích phân ngẫu nhiên, chỉ cần hiểu "nhiễu trắng là đạo hàm của chuyển động Brown". Không cần học trước lý thuyết đường thô.
-
-**Liên kết với các bài khác.** Đặt câu chuyện này lên bản đồ [vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/). Bài đó đã nêu SPDE của Hairer như một bài toán về tính đặt đúng (well-posedness). So sánh với [Deng PDE]({{ site.baseurl }}/contents/vi/chapter02/02_12_Deng_PDE/) (giới hạn động học tất định) và với [Caffarelli]({{ site.baseurl }}/contents/vi/chapter08/08_08_Caffarelli_PDE/) (tính chính quy của PDE phi tuyến *không* có nhiễu trắng không-thời gian).
-
----
-
-## Kiến thức cần nhớ: Phân phối, Nhiễu trắng và SPDE kỳ dị nghiên cứu gì?
-
-### 1. Phân phối (Distributions) — lấy đạo hàm thoải mái, nhưng mất phép nhân
-Trong giải tích đại học, hàm bậc thang (nhảy từ $$0$$ lên $$1$$ tại $$x = 0$$) không có đạo hàm cổ điển. **Lý thuyết phân phối** của Laurent Schwartz định nghĩa hàm suy rộng qua tích phân với hàm thử trơn $$\varphi$$: $$\langle u, \varphi \rangle = \int u(x)\varphi(x)\,dx$$. Nhờ tích phân từng phần, mọi phân phối đều khả vi vô hạn lần (đạo hàm của hàm bậc thang là hàm delta Dirac $$\delta_0$$). Cái giá phải trả: **ta không thể nhân hai phân phối thô với nhau**.
-
-### 2. Chuyển động Brown và nhiễu trắng không-thời gian
-**Chuyển động Brown** $$B_t$$ liên tục nhưng cực kỳ gồ ghề: $$\vert B_{t+h} - B_t \vert \sim \vert h \vert^{1/2}$$, tức chỉ đạt bậc Hölder $$1/2-$$ (chính xác là $$1/2 - \kappa$$ với mọi $$\kappa > 0$$). Đạo hàm theo nghĩa phân phối của nó là **nhiễu trắng** $$\xi$$ — một phân phối có độ chính quy **âm**. Với phương trình nhiệt $$\partial_t - \Delta$$, thời gian $$t$$ đếm gấp đôi không gian $$x$$ (vì $$t \sim x^2$$), nên tổng số chiều parabolic của không-thời gian $$d$$ chiều không gian là $$d + 2$$, và độ chính quy của nhiễu trắng không-thời gian rơi xuống tận:
-
-$$
-\mathrm{reg}(\xi) = -\frac{d+2}{2}-.
-$$
-
-### 3. SPDE kỳ dị đặt câu hỏi gì?
-Giải tích Itô cổ điển (thập niên 1940) giải được phương trình vi phân ngẫu nhiên thường (1 chiều thời gian) nhờ tách quá khứ khỏi tương lai. Với **SPDE phi tuyến** trên không-thời gian, khi nghiệm thô đến mức số hạng phi tuyến là tích của các phân phối có tổng bậc chính quy $$\le 0$$, phương trình trở nên **kỳ dị**: ta phải tìm một quy trình **tái chuẩn hóa** (làm trơn nhiễu thành $$\xi^\varepsilon$$, trừ đi các hằng số phân kỳ rồi cho $$\varepsilon \to 0$$) để định nghĩa nghiệm một cách nội tại và duy nhất.
 
 ---
 
@@ -71,18 +37,18 @@ $$
 \int_{\mathbb{R}} \delta_\varepsilon(x)^2\,dx = \varepsilon \cdot \frac{1}{\varepsilon^2} = \frac{1}{\varepsilon} \xrightarrow{\varepsilon \to 0} +\infty!
 $$
 
-Phép bình phương bùng nổ ra vô cực (và thậm chí phụ thuộc vào dáng của hàm xấp xỉ)! Quy tắc vàng của giải tích điều hòa khẳng định: tích $$u \cdot v$$ chỉ xác định chính tắc khi **tổng độ chính quy $$\mathrm{reg}(u) + \mathrm{reg}(v) > 0$$**.
+Phép bình phương bùng nổ ra vô cực (và thậm chí phụ thuộc vào dáng của hàm xấp xỉ). Quy tắc vàng của giải tích điều hòa khẳng định: tích $$u \cdot v$$ chỉ xác định chính tắc khi **tổng độ chính quy $$\mathrm{reg}(u) + \mathrm{reg}(v) > 0$$**.
 
 ### Ví dụ 2: Bảng đếm bậc chính quy cho hai "con quái vật" KPZ và $$\Phi^4_3$$
 Toán tử nhiệt $$(\partial_t - \Delta)^{-1}$$ luôn **cộng thêm $$+2$$** vào độ chính quy, còn đạo hàm không gian $$\partial_x$$ **trừ đi $$-1$$**. Hãy cộng trừ trực tiếp trên bảng:
 
 | Phương trình | Số chiều không gian $$d$$ | Bậc của nhiễu $$\xi$$ | Bậc của nghiệm (sau cộng $$+2$$) | Số hạng phi tuyến & tổng bậc |
 |---|---|---|---|---|
-| Nhiệt ngẫu nhiên $$\partial_t u = \Delta u + \xi$$ | $$d = 1$$ | $$-3/2-$$ | $$u \sim +1/2-$$ | Không có (tuyến tính, đặt đúng!) |
-| **KPZ**: $$\partial_t h = \partial_x^2 h + (\partial_x h)^2 + \xi$$ | $$d = 1$$ | $$-3/2-$$ | $$h \sim +1/2- \implies \partial_x h \sim -1/2-$$ | $$(\partial_x h)^2$$: $$(-1/2-) + (-1/2-) = \mathbf{-1- < 0}$$ (Vỡ!) |
-| **$$\Phi^4_3$$ động lực**: $$\partial_t\Phi = \Delta\Phi - \Phi^3 + \xi$$ | $$d = 3$$ | $$-5/2-$$ | $$\Phi \sim -1/2-$$ (đã là phân phối!) | $$\Phi^3$$: $$3 \times (-1/2-) = \mathbf{-3/2- < 0}$$ (Vỡ!) |
+| Nhiệt ngẫu nhiên $$\partial_t u = \Delta u + \xi$$ | $$d = 1$$ | $$-3/2-$$ | $$u \sim +1/2-$$ | Không có (tuyến tính, đặt đúng.) |
+| **KPZ**: $$\partial_t h = \partial_x^2 h + (\partial_x h)^2 + \xi$$ | $$d = 1$$ | $$-3/2-$$ | $$h \sim +1/2- \implies \partial_x h \sim -1/2-$$ | $$(\partial_x h)^2$$: $$(-1/2-) + (-1/2-) = \mathbf{-1- < 0}$$ (Vỡ.) |
+| **$$\Phi^4_3$$ động lực**: $$\partial_t\Phi = \Delta\Phi - \Phi^3 + \xi$$ | $$d = 3$$ | $$-5/2-$$ | $$\Phi \sim -1/2-$$ (đã là phân phối.) | $$\Phi^3$$: $$3 \times (-1/2-) = \mathbf{-3/2- < 0}$$ (Vỡ.) |
 
-Nhìn vào bảng, ta thấy ngay con số **$$-1-$$** và **$$-3/2-$$** giải thích rành mạch vì sao cả KPZ lẫn $$\Phi^4_3$$ đều không thể định nghĩa theo cách cổ điển — và vì sao khi làm trơn nhiễu thành $$\xi^\varepsilon$$, số hạng $$(\partial_x h^\varepsilon)^2$$ lệch đi một hằng số cỡ $$C_\varepsilon \sim 1/\varepsilon$$ (cần trừ đi $$C_\varepsilon$$ để thu được giới hạn hữu hạn)!
+Nhìn vào bảng, ta thấy ngay con số **$$-1-$$** và **$$-3/2-$$** giải thích rành mạch vì sao cả KPZ lẫn $$\Phi^4_3$$ đều không thể định nghĩa theo cách cổ điển — và vì sao khi làm trơn nhiễu thành $$\xi^\varepsilon$$, số hạng $$(\partial_x h^\varepsilon)^2$$ lệch đi một hằng số cỡ $$C_\varepsilon \sim 1/\varepsilon$$ (cần trừ đi $$C_\varepsilon$$ để thu được giới hạn hữu hạn).
 
 ---
 
@@ -91,23 +57,23 @@ Nhìn vào bảng, ta thấy ngay con số **$$-1-$$** và **$$-3/2-$$** giải 
 Martin Hairer (sinh 1975 tại Geneva, tiến sĩ vật lý năm 2001 dưới sự hướng dẫn của Jean-Pierre Eckmann) trước đó đã nổi tiếng với định lý ergodic cho Navier–Stokes ngẫu nhiên 2D (cùng Jonathan Mattingly, *Annals*, 2006) và lấy cảm hứng sâu sắc từ **lý thuyết đường thô** (*rough paths*) của **Terry Lyons**. Sau bài giải KPZ năm 2013 (*Annals*), ông công bố bộ máy tổng quát *A theory of regularity structures* (*Inventiones*, 2014; arXiv:1303.5113) hoạt động qua 4 bước:
 
 #### Bước 1: Mở rộng đa thức Taylor bằng các "đơn thức hình cây" dựng từ nhiễu
-Hàm trơn $$f \in C^\gamma$$ gần điểm $$x$$ được xấp xỉ bởi đa thức Taylor $$f(y) \approx f(x)\cdot 1 + f'(x)(y-x) + \cdots$$. Nghiệm của SPDE kỳ dị *không* trông giống đa thức ở thang nhỏ — nó trông giống các tích phân lặp của nhiễu trắng!
+Hàm trơn $$f \in C^\gamma$$ gần điểm $$x$$ được xấp xỉ bởi đa thức Taylor $$f(y) \approx f(x)\cdot 1 + f'(x)(y-x) + \cdots$$. Nghiệm của SPDE kỳ dị *không* trông giống đa thức ở thang nhỏ — nó trông giống các tích phân lặp của nhiễu trắng.
 Hairer định nghĩa một **cấu trúc chính quy** $$(\mathcal{A}, T, G)$$ bằng cách ném thêm vào danh sách đơn thức $$1, X_i, X_i X_j, \ldots$$ một danh sách hữu hạn các **ký hiệu hình cây** (chẳng hạn ký hiệu $$\Xi$$ cho nhiễu $$\xi$$ bậc $$-5/2-$$, ký hiệu $$\mathcal{I}(\Xi)$$ cho nghiệm tuyến tính bậc $$-1/2-$$, ký hiệu $$\mathcal{I}(\Xi)^2$$ bậc $$-1-$$, $$\mathcal{I}(\Xi)^3$$ bậc $$-3/2-$$...):
 - $$\mathcal{A} \subset \mathbb{R}$$: tập các bậc thuần nhất (cho phép cả bậc âm);
 - $$T = \bigoplus_{\alpha \in \mathcal{A}} T_\alpha$$: không gian vector phân bậc sinh bởi đa thức và các cây nhiễu;
 - $$G$$: nhóm cấu trúc chuyển tâm khai triển từ điểm $$y$$ sang điểm $$x$$ (tổng quát hóa công thức nhị thức Newton).
 
-Trong không gian đại số $$T$$, **phép nhân hai ký hiệu chỉ đơn giản là ghép hai cây lại với nhau** — hoàn toàn hợp lệ về mặt đại số!
+Trong không gian đại số $$T$$, **phép nhân hai ký hiệu chỉ đơn giản là ghép hai cây lại với nhau** — hoàn toàn hợp lệ về mặt đại số.
 
 #### Bước 2: Mô hình $$(\Pi, \Gamma)$$ và Định lý Tái dựng (Liên kết đại số $$\to$$ giải tích)
 Một **mô hình** $$(\Pi, \Gamma)$$ gán cho mỗi ký hiệu cây $$\tau \in T$$ tại tâm $$x$$ một phân phối thật $$\Pi_x \tau$$ có độ lớn cỡ $$\lambda^{\vert\tau\vert}$$ ở thang $$\lambda$$. Một **phân phối được mô hình hóa** $$f(x) \in T$$ là bộ hệ số Taylor mở rộng biến thiên mượt theo phép chuyển tâm $$\Gamma_{xy}$$.
 **Định lý Tái dựng (Reconstruction Theorem):** Nếu $$f$$ có độ chính quy dương $$\gamma > 0$$, tồn tại **duy nhất** một phân phối thật $$\mathcal{R}f \in \mathcal{S}'$$ sao cho gần mọi điểm $$x$$, $$\mathcal{R}f$$ khớp với mô hình địa phương $$\Pi_x f(x)$$ tới sai số $$\lambda^\gamma$$.
 
 #### Bước 3: Tái chuẩn hóa mô hình (Tách riêng phần xác suất)
-Khi làm trơn nhiễu thành $$\xi^\varepsilon$$, các phân phối $$\Pi^\varepsilon_x \tau$$ ứng với cây phi tuyến (như $$\mathcal{I}(\Xi)^2$$) sẽ phân kỳ khi $$\varepsilon \to 0$$. Nhờ điều kiện **dưới tới hạn** (*subcritical* — ở thang nhỏ, số hạng phi tuyến yếu hơn phần tuyến tính), chỉ có **hữu hạn** cây có bậc âm gây phân kỳ! Tác động của một nhóm tái chuẩn hóa (gắn với đại số Hopf của cây) trừ đi đúng hữu hạn hằng số phân kỳ địa phương (như $$-C_\varepsilon \Phi$$ trong $$\Phi^4_3$$), giúp mô hình đã tái chuẩn hóa $$(\hat{\Pi}^\varepsilon, \hat{\Gamma}^\varepsilon)$$ **hội tụ xác suất** về một mô hình giới hạn $$(\hat{\Pi}, \hat{\Gamma})$$. Đáng kinh ngạc là bước xác suất nặng nề này chỉ cần làm *một lần duy nhất* cho hữu hạn cây cơ sở!
+Khi làm trơn nhiễu thành $$\xi^\varepsilon$$, các phân phối $$\Pi^\varepsilon_x \tau$$ ứng với cây phi tuyến (như $$\mathcal{I}(\Xi)^2$$) sẽ phân kỳ khi $$\varepsilon \to 0$$. Nhờ điều kiện **dưới tới hạn** (*subcritical* — ở thang nhỏ, số hạng phi tuyến yếu hơn phần tuyến tính), chỉ có **hữu hạn** cây có bậc âm gây phân kỳ. Tác động của một nhóm tái chuẩn hóa (gắn với đại số Hopf của cây) trừ đi đúng hữu hạn hằng số phân kỳ địa phương (như $$-C_\varepsilon \Phi$$ trong $$\Phi^4_3$$), giúp mô hình đã tái chuẩn hóa $$(\hat{\Pi}^\varepsilon, \hat{\Gamma}^\varepsilon)$$ **hội tụ xác suất** về một mô hình giới hạn $$(\hat{\Pi}, \hat{\Gamma})$$. Đáng kinh ngạc là bước xác suất nặng nề này chỉ cần làm *một lần duy nhất* cho hữu hạn cây cơ sở.
 
 #### Bước 4: Điểm bất động Banach hoàn toàn tất định
-Khi đã cầm trên tay mô hình giới hạn $$(\hat{\Pi}, \hat{\Gamma})$$, toàn bộ phần còn lại trở nên **tất định 100%**: trên không gian Banach các phân phối được mô hình hóa, SPDE kỳ dị biến thành một ánh xạ co trên khoảng thời gian ngắn, giải ra điểm bất động duy nhất $$f$$ (giống phép lặp Picard cho ODE). Áp dụng toán tử tái dựng $$\mathcal{R}$$, ta thu được $$\mathcal{R}f$$ — định nghĩa nội tại và duy nhất cho nghiệm của SPDE kỳ dị!
+Khi đã cầm trên tay mô hình giới hạn $$(\hat{\Pi}, \hat{\Gamma})$$, toàn bộ phần còn lại trở nên **tất định 100%**: trên không gian Banach các phân phối được mô hình hóa, SPDE kỳ dị biến thành một ánh xạ co trên khoảng thời gian ngắn, giải ra điểm bất động duy nhất $$f$$ (giống phép lặp Picard cho ODE). Áp dụng toán tử tái dựng $$\mathcal{R}$$, ta thu được $$\mathcal{R}f$$ — định nghĩa nội tại và duy nhất cho nghiệm của SPDE kỳ dị.
 
 Tóm tắt cỗ máy Hairer:
 
@@ -188,13 +154,8 @@ Video dài khoảng 38 giây (có thuyết minh tiếng Việt): phân phối pa
 6. M. Hairer và J. Mattingly, “Ergodicity of the 2D Navier–Stokes equations with degenerate stochastic forcing,” *Ann. of Math.* 164 (2006) — 2D ngẫu nhiên, không phải Clay 3D.
 7. Bài liên quan: [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/), [Deng PDE]({{ site.baseurl }}/contents/vi/chapter02/02_12_Deng_PDE/).
 
-## Hướng đi tiếp
-
-- So sánh phép biến đổi Cole–Hopf cho KPZ với cách xây dựng bằng cấu trúc chính quy. Cách thứ nhất dựa vào một phép đổi biến đặc biệt; cách thứ hai áp dụng được cho cả những phương trình không có mẹo đó.
-- Câu hỏi thảo luận: tái chuẩn hóa ở đây giống và khác tái chuẩn hóa trong lý thuyết trường lượng tử kiến thiết ở những điểm nào?
-
 ## Video tham khảo
 
 - **Xem trước**: [Martin Hairer Colloquium Talk: Taming Infinities](https://www.youtube.com/watch?v=nBbx0wEgUXY) (Sydney Mathematical Research Institute - SMRI, tiếng Anh). Bài nói đại chúng của chính Hairer về việc "thuần hóa các đại lượng vô hạn". Nên xem trước để nắm vì sao tích các phân phối gây khó và tái chuẩn hóa làm gì.
 - [Martin Hairer Mini-course 1: Introduction to Regularity Structures](https://www.youtube.com/watch?v=c0HlcVA1SoI) (Sydney Mathematical Research Institute - SMRI, tiếng Anh). Buổi đầu của một khóa ngắn giới thiệu cấu trúc chính quy. Nên xem sau khi đã đọc xong mục 3 và 4.
-- [Martin Hairer: Fine properties of random fields: from fluids to QTF](https://www.youtube.com/watch?v=VnmfSICGDo4) (Centre International de Rencontres Mathématiques, tiếng Anh). Bài giảng về tính chất tinh tế của trường ngẫu nhiên, từ chất lỏng đến lý thuyết trường lượng tử. Dùng làm góc nhìn bổ sung sau hai video đầu.
+- [Martin Hairer: Fine properties of random fields: from fluids to QTF](https://www.youtube.com/watch?v=VnmfSICGDo4) (Centre International de Rencontres Mathématiques, tiếng Anh). Bài giảng về tính chất tinh tế của trường ngẫu nhiên, từ chất lỏng đến lý thuyết trường lượng tử. Dùng làm cách tiếp cận bổ sung sau hai video đầu.

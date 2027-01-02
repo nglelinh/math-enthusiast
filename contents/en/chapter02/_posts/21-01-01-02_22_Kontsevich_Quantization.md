@@ -7,7 +7,6 @@ lang: en
 categories:
 - chapter02
 ---
-
 In the early 1990s, theoretical physics kept tossing astonishing prophecies across the fence to mathematics: from 2D quantum gravity, Edward Witten predicted that geometric intersection numbers on moduli spaces of curves must obey the shallow-water Korteweg–de Vries (KdV) equation; from Chern–Simons quantum field theory, physicists suggested that formally ill-defined path integrals encode every finite-type invariant of knots in $$\mathbb{R}^3$$; and from quantum mechanics, a 20-year-old algebraic question still stood open—can *every* classical Poisson phase space be deformation-quantized?
 
 **Maxim Kontsevich** stepped straight into that crossroads armed with a single, razor-sharp instinct: **weighted sums over graphs**, where the weights are integrals over configuration spaces. One by one, he turned all three into rigorous theorems, earning the **Fields Medal 1998**:
@@ -18,36 +17,6 @@ In the early 1990s, theoretical physics kept tossing astonishing prophecies acro
 Because Kontsevich (born 1964, permanent professor at IHÉS) later launched monumental programs such as **homological mirror symmetry** (HMS), motivic integration, and wall-crossing, it is tempting to rewrite the 1998 list in hindsight. This essay stays faithful to the official triad—**Witten’s conjecture** on $$\overline{\mathcal{M}}_{g,n}$$, the **universal Vassiliev invariant**, and **formal deformation quantization** of Poisson manifolds—while placing homological mirror symmetry in its proper seat: a landmark 1994 ICM proposal, not the third bullet of the 1998 Fields Medal.
 
 **Lesson roadmap:** Key ideas (Poisson manifolds, moduli spaces $$\overline{\mathcal{M}}_{g,n}$$, Vassiliev knot invariants) → Hand-verifiable worked examples (Moyal star product on $$q \star p$$ and $$q^2 \star p^2$$, plus the first intersection numbers on $$\overline{\mathcal{M}}_{g,n}$$) → Witten’s conjecture & the Kontsevich integral → Explanation: Formality theorem and the upper-half-plane graph formula → Homological mirror symmetry (1994) & keeping the 1998 record clean.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Recite the 1998 citation as **three** distinct theorems, refusing to swap the third bullet for homological mirror symmetry.
-- Compute the Moyal star product by hand up to order $$\hbar^2$$ on $$(q,p)$$ to see associativity and the first-order Poisson bracket in action.
-- State Witten’s conjecture (generating function of $$\psi$$-class intersections on $$\overline{\mathcal{M}}_{g,n}$$ is a KdV tau-function) and explain how Kontsevich proved it via Strebel ribbon graphs and a matrix Airy integral.
-- Describe the Kontsevich integral as the **universal finite-type (Vassiliev) knot invariant**, crediting Vassiliev and Bar-Natan for the combinatorial framework.
-- Explain why general Poisson manifolds are far harder than symplectic manifolds (no Darboux coordinates), and how Kontsevich’s **formality theorem** and graph formula solve the problem formally.
-- Place these results on the [mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/) map without confusing physical heuristics for proofs.
-
-**Prerequisites.** The idea of a moduli space of curves; Poisson brackets on $$\mathbb{R}^{2n}$$ or on a symplectic manifold; the Jones polynomial as “a knot invariant that is not just the fundamental group.” Complex analysis and a first algebraic geometry course help; quantum field theory is optional atmosphere.
-
-**Related lessons.** [Mirror symmetry]({{ site.baseurl }}/contents/en/chapter06/06_13_Mirror_Symmetry/) for the HMS program as a *later reading*, kept separate from 1998. [Pardon / symplectic]({{ site.baseurl }}/contents/en/chapter02/02_13_Pardon_Symplectic/) for Fukaya-side consumers of HMS.
-
----
-
-## Key ideas: What Do Deformation Quantization, Moduli Spaces, and Knot Theory Study?
-
-### 1. Deformation quantization of Poisson manifolds
-In classical mechanics, observables are smooth functions $$f(q,p), g(q,p)$$ on phase space multiplied point-by-point ($$fg = gf$$), equipped with an antisymmetric **Poisson bracket** $$\{f, g\}$$ obeying the Jacobi identity and Leibniz rule (a **Poisson manifold**). In quantum mechanics, position and momentum no longer commute: $$[\hat{q}, \hat{p}] = i\hbar$$. **Deformation quantization** asks an algebraic question: *can we deform pointwise multiplication into an **associative** star product $$f \star g = fg + \hbar B_1(f,g) + \hbar^2 B_2(f,g) + \cdots$$ on $$C^\infty(M)[\![\hbar]\!]$$ such that $$f\star g - g\star f = i\hbar\{f,g\} + O(\hbar^2)$$?*
-
-### 2. Moduli spaces $$\overline{\mathcal{M}}_{g,n}$$ and intersection theory
-The set of all complex algebraic curves (Riemann surfaces) of genus $$g$$ with $$n$$ marked points forms the **moduli space** $$\mathcal{M}_{g,n}$$; adding degenerate nodal curves yields the compact Deligne–Mumford space $$\overline{\mathcal{M}}_{g,n}$$ of complex dimension $$3g - 3 + n$$. Intersection theory asks what numerical laws govern integrals of natural tautological classes (the **$$\psi$$-classes**) over $$\overline{\mathcal{M}}_{g,n}$$.
-
-### 3. Finite-type (Vassiliev) knot invariants
-A **knot** is a closed loop in $$\mathbb{R}^3$$. **Vassiliev** organized knot invariants like higher-order derivatives: every time you flip an over-crossing to an under-crossing, you take the difference; an invariant that vanishes after $$m + 1$$ crossing differences has **finite type $$\le m$$**. The key question: *is there one universal invariant from which every finite-type invariant factors?*
 
 ---
 
@@ -69,9 +38,9 @@ Plug in two concrete pairs:
    $$
    q^2 \star p^2 = q^2 p^2 + 2i\hbar qp - \frac{\hbar^2}{2}.
    $$
-   Check associativity on $$(q \star q) \star p = q^2 \star p = q^2 p + i\hbar q$$ versus $$q \star (q \star p) = q \star (qp + \tfrac{i\hbar}{2}) = q^2 p + \tfrac{i\hbar}{2}q + \tfrac{i\hbar}{2}q = q^2 p + i\hbar q$$—exact match!
+   Check associativity on $$(q \star q) \star p = q^2 \star p = q^2 p + i\hbar q$$ versus $$q \star (q \star p) = q \star (qp + \tfrac{i\hbar}{2}) = q^2 p + \tfrac{i\hbar}{2}q + \tfrac{i\hbar}{2}q = q^2 p + i\hbar q$$—exact match.
 
-Moyal’s formula works effortlessly *only* because the Poisson bivector $$\pi$$ has constant coefficients! On a general Poisson manifold where $$\pi(x)$$ varies with $$x$$ (such as $$\{x,y\} = xy$$), derivatives of $$\pi$$ break Moyal’s associativity right at order $$\hbar^2$$!
+Moyal’s formula works effortlessly *only* because the Poisson bivector $$\pi$$ has constant coefficients. On a general Poisson manifold where $$\pi(x)$$ varies with $$x$$ (such as $$\{x,y\} = xy$$), derivatives of $$\pi$$ break Moyal’s associativity right at order $$\hbar^2$$
 
 ### Example 2: The first two intersection numbers of Witten’s conjecture
 The tautological intersection numbers $$\langle\tau_{d_1}\cdots\tau_{d_n}\rangle_g = \int_{\overline{\mathcal{M}}_{g,n}} \psi_1^{d_1}\cdots\psi_n^{d_n}$$ vanish unless $$\sum d_i = 3g - 3 + n$$:
@@ -82,13 +51,13 @@ The tautological intersection numbers $$\langle\tau_{d_1}\cdots\tau_{d_n}\rangle
 **Witten’s conjecture (proved by Kontsevich, 1992).** The generating function of *all* these numbers is a tau-function of the **KdV hierarchy**.
 </div>
 
-This means the KdV / Virasoro recursion uniquely computes every single number in every genus starting solely from $$\langle\tau_0^3\rangle_0 = 1$$!
+This means the KdV / Virasoro recursion uniquely computes every single number in every genus starting solely from $$\langle\tau_0^3\rangle_0 = 1$$
 
 ---
 
 ## 2. The First Two Bullets of Fields 1998: Witten’s Conjecture and the Kontsevich Integral
 
-**1. Proving Witten’s conjecture (1992).** In *Intersection theory on the moduli space of curves and the matrix Airy function* (*Comm. Math. Phys.* 147), Kontsevich used **Strebel differentials** to cut each marked Riemann surface canonically into a **ribbon graph** ("fat graph"). This cell decomposition converts geometric integrals of $$\psi$$-classes on $$\overline{\mathcal{M}}_{g,n}$$ into a **sum over trivalent ribbon graphs**—which, by Feynman rules, is precisely the asymptotic expansion of a **matrix Airy integral** over $$N\times N$$ Hermitian matrices! Since the matrix Airy integral was already known to satisfy KdV, Witten’s conjecture became a theorem.
+**1. Proving Witten’s conjecture (1992).** In *Intersection theory on the moduli space of curves and the matrix Airy function* (*Comm. Math. Phys.* 147), Kontsevich used **Strebel differentials** to cut each marked Riemann surface canonically into a **ribbon graph** ("fat graph"). This cell decomposition converts geometric integrals of $$\psi$$-classes on $$\overline{\mathcal{M}}_{g,n}$$ into a **sum over trivalent ribbon graphs**—which, by Feynman rules, is precisely the asymptotic expansion of a **matrix Airy integral** over $$N\times N$$ Hermitian matrices. Since the matrix Airy integral was already known to satisfy KdV, Witten’s conjecture became a theorem.
 
 **2. The universal Vassiliev invariant (1993).** **Vassiliev** introduced the finite-type filtration and **Bar-Natan** systematized the combinatorics of **chord diagrams** and **weight systems** (linking Lie algebras like $$\mathfrak{sl}_2$$ to the Jones polynomial). Kontsevich supplied the missing **universal** analytic invariant: embedding a knot $$K \subset \mathbb{C} \times \mathbb{R}$$ and taking **iterated integrals** of $$\frac{dz_j - dz'_j}{z_j - z'_j}$$ over configuration spaces of horizontal slice points. At degree $$1$$ it recovers Gauss’s classical linking integral; at all degrees it realizes the perturbative Chern–Simons expansion suggested by Witten, and every finite-type invariant factors through it.
 
@@ -104,12 +73,12 @@ On a symplectic manifold, Darboux’s theorem provides local coordinates where $
 #### Step 2: Recast both sides as Maurer–Cartan equations in two DGLAs
 Kontsevich embedded both "Poisson structures" and "associative star products" as solutions of the **Maurer–Cartan equation** $$d\gamma + \frac{1}{2}[\gamma,\gamma] = 0$$ in two differential graded Lie algebras:
 - **Geometric side ($$T_{\mathrm{poly}}$$):** polyvector fields with the Schouten–Nijenhuis bracket and $$d = 0$$; Maurer–Cartan elements are Poisson bivectors $$[\pi, \pi] = 0$$.
-- **Algebraic side ($$D_{\mathrm{poly}}$$):** Hochschild cochains (multidifferential operators on $$C^\infty(M)$$); Maurer–Cartan elements are **associative star products**!
+- **Algebraic side ($$D_{\mathrm{poly}}$$):** Hochschild cochains (multidifferential operators on $$C^\infty(M)$$); Maurer–Cartan elements are **associative star products**.
 
-By the Hochschild–Kostant–Rosenberg (HKR) theorem, $$T_{\mathrm{poly}}$$ is the cohomology of $$D_{\mathrm{poly}}$$, but the linear HKR map fails to preserve the Lie bracket!
+By the Hochschild–Kostant–Rosenberg (HKR) theorem, $$T_{\mathrm{poly}}$$ is the cohomology of $$D_{\mathrm{poly}}$$, but the linear HKR map fails to preserve the Lie bracket.
 
 #### Step 3: The Formality Theorem ($$L_\infty$$ quasi-isomorphism)
-Kontsevich proved that although the linear HKR map misses the bracket, one can add higher nonlinear maps $$U_1, U_2, U_3, \ldots$$ to build an **$$L_\infty$$ quasi-isomorphism** from $$T_{\mathrm{poly}}$$ to $$D_{\mathrm{poly}}$$! Immediately, every Maurer–Cartan element on the geometric side (every Poisson structure $$\pi$$) maps to a Maurer–Cartan element on the algebraic side (an **associative star product**), classifying star products up to gauge equivalence in 1–1 correspondence with formal Poisson structures!
+Kontsevich proved that although the linear HKR map misses the bracket, one can add higher nonlinear maps $$U_1, U_2, U_3, \ldots$$ to build an **$$L_\infty$$ quasi-isomorphism** from $$T_{\mathrm{poly}}$$ to $$D_{\mathrm{poly}}$$ Immediately, every Maurer–Cartan element on the geometric side (every Poisson structure $$\pi$$) maps to a Maurer–Cartan element on the algebraic side (an **associative star product**), classifying star products up to gauge equivalence in 1–1 correspondence with formal Poisson structures.
 
 #### Step 4: The explicit upper-half-plane graph formula
 On $$\mathbb{R}^d$$, Kontsevich wrote down the star product explicitly:
@@ -118,7 +87,7 @@ $$
 f \star g = fg + \sum_{n=1}^{\infty} \frac{\hbar^n}{n!} \sum_{\Gamma \in G_n} w_\Gamma \, B_{\Gamma, \pi}(f, g).
 $$
 
-Each admissible directed graph $$\Gamma$$ has $$n$$ interior vertices (carrying $$\pi$$) and $$2$$ boundary vertices (carrying $$f, g$$), defining a bidifferential operator $$B_{\Gamma,\pi}(f,g)$$. Its numerical weight $$w_\Gamma$$ is an explicit integral of hyperbolic angle forms over the configuration space of $$n$$ points in the **Poincaré upper half-plane** $$\mathbb{H}$$! Stokes’s theorem on the compactified configuration-space boundary proves associativity to every order in $$\hbar$$!
+Each admissible directed graph $$\Gamma$$ has $$n$$ interior vertices (carrying $$\pi$$) and $$2$$ boundary vertices (carrying $$f, g$$), defining a bidifferential operator $$B_{\Gamma,\pi}(f,g)$$. Its numerical weight $$w_\Gamma$$ is an explicit integral of hyperbolic angle forms over the configuration space of $$n$$ points in the **Poincaré upper half-plane** $$\mathbb{H}$$ Stokes’s theorem on the compactified configuration-space boundary proves associativity to every order in $$\hbar$$
 
 Summary of the graph-integral thread uniting all three 1998 theorems:
 
@@ -178,12 +147,7 @@ $$
 
 ---
 
-## Further directions
-
-- Read a modern exposition of tautological classes on $$\overline{\mathcal{M}}_{g,n}$$ to see what Witten–Kontsevich does *not* compute.
-- If you continue to HMS, keep a two-column notebook: “1994 proposal” vs “theorems proved by later authors.”
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [HLF Laureate Portraits: Maxim Kontsevich](https://www.youtube.com/watch?v=1CXvSRQVoZY) — Heidelberg Laureate Forum, English. Watch first. “HLF Laureate Portraits: Maxim Kontsevich” orients the lesson’s aim: Recite the 1998 citation as three results, and refuse to replace the third bullet by homological mirror symmetry.
 - [Maxim Kontsevich &#124; On the History of quantum cohomology and homological mirror symmetry](https://www.youtube.com/watch?v=Ml2x5NnEQ1I) — Harvard CMSA, English. A second pass once the main claim is in view: Recite the 1998 citation as three results, and refuse to replace the third bullet by homological mirror symmetry.

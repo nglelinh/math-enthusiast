@@ -8,60 +8,7 @@ categories:
 - chapter02
 ---
 
-One evening in 1998, a young Princeton graduate student named **Manjul Bhargava** sat in his dorm room fiddling with a miniature **$$2\times 2\times 2$$ Rubik’s cube**—imagining an integer written on each of its eight corners. When he sliced the cube in three different directions (front/back, left/right, top/bottom) and took simple $$2\times 2$$ determinants, three quadratic polynomials popped out—and miraculously, they obeyed **Carl Friedrich Gauss’s legendary 1801 composition law**!
-
-In that playful flash of insight, a 200-year-old algebraic thicket of twenty pages of formulas collapsed into a single 3D box of eight numbers. Even better, that cube was only the first of **fourteen new "higher composition laws"** Bhargava uncovered—turning abstract number rings of degrees $$2, 3, 4, 5$$ into concrete integer lattice points you can literally count by computing volumes!
-
-When Bhargava and **Arul Shankar** aimed that same counting engine at **elliptic curves**, they cracked a half-century mystery: proving that the **average rank** of elliptic curves over $$\mathbb{Q}$$ is **finite and bounded** (and that a positive proportion have rank $$0$$). For these breakthroughs, **Manjul Bhargava**—also an accomplished tabla player and the first person of Indian origin to win the prize—received the **Fields Medal in 2014**.
-
-This essay walks you by hand through an actual **Bhargava $$2\times 2\times 2$$ cube** (discriminant $$-23$$), contrasts rank-0 and rank-1 elliptic curves, and explains how counting **Selmer groups** bounds average ranks—while keeping a crystal-clear boundary between Bhargava–Shankar’s theorems and the still-open [Birch–Swinnerton-Dyer (BSD) conjecture]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/).
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Compute by hand the three binary quadratic forms produced by a **$$2\times 2\times 2$$ Bhargava cube** (discriminant $$-23$$) and verify directly that they compose to the identity.
-- Explain what **higher composition laws** do: parametrize rings of small rank (degrees $$2,3,4,5$$) by integer orbits so the **geometry of numbers** can count them asymptotically.
-- Compare a concrete rank-0 elliptic curve ($$y^2 = x^3 - x$$) with a rank-1 curve ($$y^2 = x^3 - 2$$ with point $$(3,5)$$) to understand Mordell–Weil rank.
-- Follow how **Bhargava–Shankar’s** theorem that the average 2-Selmer size is $$3$$ implies $$\mathbb{E}[r_E] \le 1.5$$ (and $$< 0.885$$ via 5-Selmer).
-- Distinguish Bhargava–Shankar’s proved average-rank bounds from the unproven **$$1/2$$ heuristic** and the still-open **BSD conjecture**.
-
-**Prerequisites.** Basic $$2\times 2$$ determinants, quadratic polynomials $$ax^2+bxy+cy^2$$ with discriminant $$b^2-4ac$$, and the basic notion of rational points on an elliptic curve.
-
-**Related lessons.** Arithmetic twin: [BSD conjecture]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/). Nearby portraits: [Tsimerman]({{ site.baseurl }}/contents/en/chapter02/02_14_Tsimerman_Arithmetic/), [Venkatesh]({{ site.baseurl }}/contents/en/chapter02/02_07_Venkatesh_Number_Theory/), [Langlands / Ngô]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/). Same 2014 class: [Avila]({{ site.baseurl }}/contents/en/chapter02/02_16_Avila_Dynamics/), [Mirzakhani]({{ site.baseurl }}/contents/en/chapter02/02_05_Mirzakhani_Moduli/).
-
----
-
-## Key ideas: What Are Arithmetic Statistics and the Geometry of Numbers?
-
-Instead of trying to solve one Diophantine equation at a time (which can be impossible!), **arithmetic statistics** asks: *if you pick a number field or an elliptic curve "at random," what does a typical one look like?* Three classical ingredients power Bhargava’s factory.
-
-### 1. Geometry of Numbers: Counting Lattice Points by Measuring Volume
-**What is it?** Founded by Hermann Minkowski in the 1890s, the **geometry of numbers** estimates how many integer grid points $$\mathbb{Z}^N$$ lie inside a geometric region $$\mathcal{R} \subset \mathbb{R}^N$$ by computing $$\operatorname{Vol}(\mathcal{R})$$—provided you can control thin, spiky "cusps" where the region stretches off to infinity!
-
-**What does it study?**
-- **Orbit parametrizations:** Turning an algebraic object (like a cubic or quartic number ring) into an equivalence class of integer tensors under a symmetry group like $$\mathrm{SL}_n(\mathbb{Z})$$.
-- **Prehomogeneous vector spaces:** A tradition (Sato–Shintani, Wright, Yukie, Datskovsky–Wright) that counts integral orbits of algebraic groups to obtain asymptotic densities of number fields.
-
-### 2. Quadratic Forms & Number Rings: From Gauss (1801) to Degree 5
-**What is it?** A **binary quadratic form** $$Q(x,y) = ax^2 + bxy + cy^2$$ with integer coefficients has **discriminant** $$D = b^2 - 4ac$$. Gauss shocked mathematics in 1801 by showing that equivalence classes of forms of the same discriminant $$D$$ can be "multiplied" together to form a finite abelian group (the **ideal class group** of the quadratic ring of discriminant $$D$$).
-
-**What does it study?**
-- **Counting rings of rank $$n$$:** How many degree-$$n$$ number rings/fields have discriminant $$\lvert D\rvert < X$$ as $$X \to \infty$$?
-
-### 3. Elliptic Curves, Mordell–Weil Rank & Selmer Groups
-**What is it?** An **elliptic curve** $$E: y^2 = x^3 + Ax + B$$ has a group law on its rational points $$E(\mathbb{Q})$$. By the **Mordell–Weil theorem**,
-$$
-E(\mathbb{Q}) \simeq \mathbb{Z}^{r_E} \oplus E(\mathbb{Q})_{\mathrm{tors}},
-$$
-where $$r_E \ge 0$$ is the **rank**: $$r_E = 0$$ means only finitely many rational points; $$r_E \ge 1$$ means infinitely many!
-
-**What does it study?**
-- **Selmer groups $$\mathrm{Sel}_n(E)$$:** Directly computing $$r_E$$ is famously hard, so number theorists wrap $$E(\mathbb{Q})/nE(\mathbb{Q})$$ inside a finite, computable "shadow group" called the **$$n$$-Selmer group**—whose elements turn out to be parametrized by integer polynomials (binary quartics for $$n=2$$, ternary cubics for $$n=3$$, etc.)!
-
----
+Place eight integers at the vertices of a $$2\times 2\times 2$$ cube and slice it along each of the three pairs of opposite faces: each slice yields two $$2\times 2$$ matrices $$(M_i, N_i)$$, and $$Q_i(x,y) = -\det(M_i x - N_i y)$$ produces three binary quadratic forms of the same discriminant. From this elementary construction, **Manjul Bhargava** (2014 Fields Medal) recovered Gauss's composition law, discovered thirteen new higher composition laws, and proved that positive proportions of elliptic curves have rank $$0$$ and rank $$1$$.
 
 ## 1. The Bhargava $$2\times 2\times 2$$ cube: verifying Gauss composition by hand
 
@@ -74,7 +21,7 @@ M_1 = \begin{pmatrix} -1 & 1 \\ 1 & 1 \end{pmatrix},
 M_2 = \begin{pmatrix} 1 & 1 \\ 1 & -2 \end{pmatrix}.
 $$
 
-Now compute the binary quadratic form $$Q_1(x,y) = -\det(M_1 x + M_2 y)$$ by hand! First form the combined $$2\times 2$$ matrix:
+Now compute the binary quadratic form $$Q_1(x,y) = -\det(M_1 x + M_2 y)$$ by hand. First form the combined $$2\times 2$$ matrix:
 
 $$
 M_1 x + M_2 y = \begin{pmatrix} -x + y & x + y \\ x + y & x - 2y \end{pmatrix}.
@@ -95,7 +42,7 @@ $$
 D = b^2 - 4ac = (-1)^2 - 4(2)(3) = 1 - 24 = -23.
 $$
 
-Now slice the exact same cube **left/right** and **top/bottom**! Because our cube was chosen symmetrically (every face pair equals $$(M_1, M_2)$$), all three slicings yield the **exact same form**:
+Now slice the exact same cube **left/right** and **top/bottom**. Because our cube was chosen symmetrically (every face pair equals $$(M_1, M_2)$$), all three slicings yield the **exact same form**:
 
 $$
 Q_1 = Q_2 = Q_3 = 2x^2 - xy + 3y^2 \quad (\text{discriminant } -23).
@@ -107,7 +54,7 @@ $$
 Q_1 \cdot Q_2 \cdot Q_3 = 1 \;\Longrightarrow\; (2x^2 - xy + 3y^2)^3 = 1!
 $$
 
-In six lines of elementary determinant arithmetic, you just constructed an element of order $$3$$ in the class group of $$\mathbb{Q}(\sqrt{-23})$$—no 20-page Gauss identities required!
+In six lines of elementary determinant arithmetic, you just constructed an element of order $$3$$ in the class group of $$\mathbb{Q}(\sqrt{-23})$$—no 20-page Gauss identities required.
 
 ---
 
@@ -117,10 +64,10 @@ That $$2\times 2\times 2$$ cube was merely the appetizer. In his Princeton PhD t
 
 - **Rank 2 (quadratic rings):** $$2\times 2\times 2$$ cubes and binary quadratic forms.
 - **Rank 3 (cubic rings):** Pairs of $$3\times 3$$ symmetric matrices / binary cubic forms.
-- **Rank 4 (quartic rings):** Pairs of ternary quadratic forms ($$2\times 3\times 3$$ symmetric boxes!).
-- **Rank 5 (quintic rings):** Quadruples of skew-symmetric $$5\times 5$$ matrices ($$4\times \Lambda^2 \mathbb{Z}^5$$)!
+- **Rank 4 (quartic rings):** Pairs of ternary quadratic forms ($$2\times 3\times 3$$ symmetric boxes.).
+- **Rank 5 (quintic rings):** Quadruples of skew-symmetric $$5\times 5$$ matrices ($$4\times \Lambda^2 \mathbb{Z}^5$$).
 
-Once rings are parametrized as integer orbits, the **geometry of numbers** computes the exact asymptotic number of quartic and quintic number fields of discriminant $$\lvert D\rvert < X$$—completing a quest that had stalled at degree 3 since Davenport–Heilbronn (1971). (Degree $$6$$ and higher remain wide open!)
+Once rings are parametrized as integer orbits, the **geometry of numbers** computes the exact asymptotic number of quartic and quintic number fields of discriminant $$\lvert D\rvert < X$$—completing a quest that had stalled at degree 3 since Davenport–Heilbronn (1971). (Degree $$6$$ and higher remain wide open.)
 
 ---
 
@@ -129,10 +76,10 @@ Once rings are parametrized as integer orbits, the **geometry of numbers** compu
 ### Hand-Verifiable Example 2: Rank 0 vs. Rank 1 Elliptic Curves
 Before bounding average ranks, feel the difference between rank $$0$$ and rank $$1$$ on two concrete curves:
 
-- **Rank 0: $$E_0: y^2 = x^3 - x$$.** Factor the right side as $$x(x-1)(x+1)$$. Its only rational points are $$(0,0), (1,0), (-1,0)$$ plus the point at infinity—just **4 points total** (all torsion), so $$r_{E_0} = 0$$!
-- **Rank 1: $$E_1: y^2 = x^3 - 2$$.** Check $$(x,y) = (3,5)$$ by hand: $$5^2 = 25 = 27 - 2 = 3^3 - 2$$! Using the chord-and-tangent law, doubling $$(3,5)$$ produces $$\left(\frac{129}{100}, -\frac{383}{1000}\right)$$, and repeating generates **infinitely many** rational points, so $$r_{E_1} = 1$$!
+- **Rank 0: $$E_0: y^2 = x^3 - x$$.** Factor the right side as $$x(x-1)(x+1)$$. Its only rational points are $$(0,0), (1,0), (-1,0)$$ plus the point at infinity—just **4 points total** (all torsion), so $$r_{E_0} = 0$$
+- **Rank 1: $$E_1: y^2 = x^3 - 2$$.** Check $$(x,y) = (3,5)$$ by hand: $$5^2 = 25 = 27 - 2 = 3^3 - 2$$ Using the chord-and-tangent law, doubling $$(3,5)$$ produces $$\left(\frac{129}{100}, -\frac{383}{1000}\right)$$, and repeating generates **infinitely many** rational points, so $$r_{E_1} = 1$$
 
-Now order all elliptic curves $$y^2 = x^3 + Ax + B$$ by their naive height $$H(E) = \max(4\lvert A\rvert^3, 27B^2)$$. What is the **average rank** $$\mathbb{E}[r_E]$$? Before 2010, nobody could even prove unconditionally that the average rank was **finite**—for all anyone knew, it could have diverged to $$\infty$$!
+Now order all elliptic curves $$y^2 = x^3 + Ax + B$$ by their naive height $$H(E) = \max(4\lvert A\rvert^3, 27B^2)$$. What is the **average rank** $$\mathbb{E}[r_E]$$? Before 2010, nobody could even prove unconditionally that the average rank was **finite**—for all anyone knew, it could have diverged to $$\infty$$
 
 ---
 
@@ -153,10 +100,10 @@ $$
 2^{r_E} \le \lvert \mathrm{Sel}_2(E)\rvert.
 $$
 
-And since $$2^r \ge 2r$$ for every integer $$r \ge 0$$ (check by hand: $$r=0: 1 \ge 0$$; $$r=1: 2 \ge 2$$; $$r=2: 4 \ge 4$$; $$r=3: 8 \ge 6$$!), bounding the average of $$\lvert \mathrm{Sel}_2(E)\rvert$$ instantly bounds the average rank!
+And since $$2^r \ge 2r$$ for every integer $$r \ge 0$$ (check by hand: $$r=0: 1 \ge 0$$; $$r=1: 2 \ge 2$$; $$r=2: 4 \ge 4$$; $$r=3: 8 \ge 6$$), bounding the average of $$\lvert \mathrm{Sel}_2(E)\rvert$$ instantly bounds the average rank.
 
-#### Step 2: Parametrize 2-Selmer elements by binary quartic forms!
-Miraculously, every element of $$\mathrm{Sel}_2(E)$$ corresponds to an equivalence class of **binary quartic forms** $$f(x,y) = ax^4 + bx^3y + cx^2y^2 + dxy^3 + ey^4$$ (a close cousin of Bhargava’s higher composition spaces!) whose classical invariants $$(I, J)$$ match the curve’s coefficients $$(A, B)$$.
+#### Step 2: Parametrize 2-Selmer elements by binary quartic forms.
+Miraculously, every element of $$\mathrm{Sel}_2(E)$$ corresponds to an equivalence class of **binary quartic forms** $$f(x,y) = ax^4 + bx^3y + cx^2y^2 + dxy^3 + ey^4$$ (a close cousin of Bhargava’s higher composition spaces.) whose classical invariants $$(I, J)$$ match the curve’s coefficients $$(A, B)$$.
 
 #### Step 3: Count integer quartics via the geometry of numbers (averaging trick + cusp slicing)
 To count binary quartic forms of bounded invariants, Bhargava and Shankar had to tame wicked infinite cusps in the fundamental domain of $$\mathrm{PGL}_2(\mathbb{Z})$$. Using Bhargava’s signature **averaging method** (averaging over a compact ball of translates to fatten up the cusp) together with a sharp **uniformity/sieve estimate**, they proved an astonishingly clean exact number:
@@ -165,14 +112,14 @@ $$
 \text{Average size of }\mathrm{Sel}_2(E) = 3!
 $$
 
-Check the immediate arithmetic consequence by hand! Using $$r_E \le \frac{1}{2}\lvert \mathrm{Sel}_2(E)\rvert$$ (and in fact $$2r_E \le 2^{r_E} \implies \mathbb{E}[r_E] \le \frac{1}{2}\mathbb{E}[2^{r_E}]$$, or more sharply $$r_E \le \frac{1}{2}(\lvert \mathrm{Sel}_2(E)\rvert - 1)$$? Wait—using $$2r \le 2^r$$ directly gives $$\mathbb{E}[r_E] \le \frac{3}{2} = 1.5$$!):
+Check the immediate arithmetic consequence by hand. Using $$r_E \le \frac{1}{2}\lvert \mathrm{Sel}_2(E)\rvert$$ (and in fact $$2r_E \le 2^{r_E} \implies \mathbb{E}[r_E] \le \frac{1}{2}\mathbb{E}[2^{r_E}]$$, or more sharply $$r_E \le \frac{1}{2}(\lvert \mathrm{Sel}_2(E)\rvert - 1)$$? Wait—using $$2r \le 2^r$$ directly gives $$\mathbb{E}[r_E] \le \frac{3}{2} = 1.5$$):
 
 $$
 \mathbb{E}[r_E] \le \frac{1}{2}\,\mathbb{E}\bigl[\lvert \mathrm{Sel}_2(E)\rvert\bigr] = \frac{3}{2} = 1.5!
 $$
 
 #### Step 4: Push to 3-, 4-, and 5-Selmer groups (and positive proportions)
-Bhargava and Shankar didn’t stop at 2-Selmer! Counting ternary cubics (3-Selmer, average size $$4$$), pairs of quaternary quadrics (4-Selmer, average size $$7$$), and $$5\times 5$$ skew-symmetric spaces (5-Selmer, average size $$6$$) pushed the unconditional upper bound on average rank all the way down to **$$< 0.885$$**—proving that a **positive proportion** of elliptic curves have rank $$0$$ (and, with Christopher Skinner, a positive proportion have rank $$1$$, and over $$66\%$$ of all elliptic curves satisfy BSD!).
+Bhargava and Shankar didn’t stop at 2-Selmer. Counting ternary cubics (3-Selmer, average size $$4$$), pairs of quaternary quadrics (4-Selmer, average size $$7$$), and $$5\times 5$$ skew-symmetric spaces (5-Selmer, average size $$6$$) pushed the unconditional upper bound on average rank all the way down to **$$< 0.885$$**—proving that a **positive proportion** of elliptic curves have rank $$0$$ (and, with Christopher Skinner, a positive proportion have rank $$1$$, and over $$66\%$$ of all elliptic curves satisfy BSD.).
 
 In one schematic line:
 
@@ -248,14 +195,7 @@ No video-research pack is attached to this lesson.
 
 ---
 
-## Further directions
-
-- Work another Gauss-composition example by hand (discriminant $$-31$$) using a $$2\times 2\times 2$$ cube before reading *Higher composition laws I*.
-- Read an expository account of 2-Selmer groups (e.g. a first chapter of Silverman plus a survey of arithmetic statistics) until the exact sequence above feels inevitable.
-- Writing option: a one-page brief on *what remains open*—the exact average rank, BSD, and counting fields of degree $$\ge 6$$—without inflating 2014 into a closing of number theory.
-- If you like cubes more than ranks, stay with the parametrizations; if you like ranks more than cubes, go to [BSD]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/) next and keep the Selmer/$$L$$-function distinction on the page.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Manjul Bhargava, The average rank of elliptic curves](https://www.youtube.com/watch?v=t5S8PO2PQgU) — Clay Mathematics Institute, English. Watch first. “Manjul Bhargava, The average rank of elliptic curves” orients the lesson’s aim: State the IMU 2014 citation in one paragraph, naming geometry of numbers, rings of small rank, and average elliptic ranks.
 - [Manjul Bhargava - The average rank of elliptic curves: data, conjectures, and theorems](https://www.youtube.com/watch?v=zm1v_FaTglw) — princetonmathematics, English. A second pass once the main claim is in view: State the IMU 2014 citation in one paragraph, naming geometry of numbers, rings of small rank, and average elliptic ranks.

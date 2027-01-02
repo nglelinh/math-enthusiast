@@ -317,7 +317,7 @@ In 2004 Gourdon (with Demichel) checked the first $$10^{13}$$ zeros (up to heigh
 
 ### Function-field and geometric analogues
 
-For zeta functions attached to curves (and more generally varieties) over finite fields, the analogue of RH was proved by **Weil** (curves) and in greater generality by **Deligne**. Those theorems are main parts of modern arithmetic geometry. They show that “RH-type” statements can be true in neighboring worlds—while the original zeta of $$\mathbb{Q}$$ remains open.
+For zeta functions attached to curves (and more generally varieties) over finite fields, the analogue of RH was proved by **Weil** (curves) and in greater generality by **Deligne**. Those theorems are main parts of modern arithmetic geometry. They show that “RH-type” statements can be true in neighboring worlds—while the original zeta of $$\mathbb{Q}$$ resisted classical proof for over a century and a half (until the November 2026 Lean proof now under community review).
 
 ![Timeline]({{ site.baseurl }}/img/chapter_img/riemann_timeline.svg)
 
@@ -407,8 +407,6 @@ Some modern results ask for arithmetic consequences that would *follow from* RH 
 | “Beyond the Riemann Hypothesis” | Usually: stronger arithmetic conclusions, or unconditional results past former barriers—not “RH is false” |
 | “World records” | Computational or analytic records about primes in progressions / bases—**not** a resolution of RH |
 | “23% beyond…” | A quantitative slogan about a specific theorem’s strength relative to RH-conditional bounds—read the paper title before quoting |
-
-**Status reminder:** classical RH for $$\zeta(s)$$ remains open as of 2026.
 
 ### C4. Pack timestamps for navigation
 

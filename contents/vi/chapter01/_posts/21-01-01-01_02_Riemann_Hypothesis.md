@@ -330,7 +330,7 @@ Năm 2004, Gourdon (cùng Demichel) kiểm tra $$10^{13}$$ không điểm đầu
 
 ### Các trường hợp tương tự trên trường hàm và trong hình học
 
-Với hàm zeta của đường cong (và đa tạp) trên trường hữu hạn, phiên bản tương tự của RH đã được **Weil** (cho đường cong) và **Deligne** (cho trường hợp tổng quát hơn) chứng minh. Đây là những phần chính của hình học số học hiện đại, cho thấy các phát biểu "kiểu RH" có thể đúng trong những bối cảnh gần gũi, trong khi hàm zeta gốc trên $$\mathbb{Q}$$ vẫn còn mở.
+Với hàm zeta của đường cong (và đa tạp) trên trường hữu hạn, phiên bản tương tự của RH đã được **Weil** (cho đường cong) và **Deligne** (cho trường hợp tổng quát hơn) chứng minh. Đây là những phần chính của hình học số học hiện đại, cho thấy các phát biểu "kiểu RH" có thể đúng trong những bối cảnh gần gũi, trong khi hàm zeta gốc trên $$\mathbb{Q}$$ suốt hơn một thế kỷ rưỡi không có chứng minh cổ điển nào (cho tới bản chứng minh hình thức hóa bằng Lean công bố tháng 11/2026 đang chờ cộng đồng kiểm tra).
 
 ![Dòng thời gian]({{ site.baseurl }}/img/chapter_img/riemann_timeline.svg)
 

@@ -7,8 +7,7 @@ lang: en
 categories:
 - chapter02
 ---
-
-Anyone who has zoomed into the boundary of the **Mandelbrot set** remembers the shock: buried deep inside its endless fractal filigree sit tiny, pristine baby copies of the Mandelbrot set itself! At first glance, iterating $$z \mapsto z^2 + c$$ on the complex plane seems light-years away from **negatively curved three-dimensional geometry**—the hyperbolic 3-manifolds at the heart of William Thurston’s geometrization program. Yet in the 1980s and 1990s, Sullivan’s dictionary and the razor-sharp theorems of **Curtis T. McMullen** revealed that both worlds run on the *exact same engine*: **renormalization** and **rigidity of conformal dynamical systems**.
+Anyone who has zoomed into the boundary of the **Mandelbrot set** remembers the shock: buried deep inside its endless fractal filigree sit tiny, pristine baby copies of the Mandelbrot set itself. At first glance, iterating $$z \mapsto z^2 + c$$ on the complex plane seems light-years away from **negatively curved three-dimensional geometry**—the hyperbolic 3-manifolds at the heart of William Thurston’s geometrization program. Yet in the 1980s and 1990s, Sullivan’s dictionary and the razor-sharp theorems of **Curtis T. McMullen** revealed that both worlds run on the *exact same engine*: **renormalization** and **rigidity of conformal dynamical systems**.
 
 At ICM Berlin in 1998, **Curtis T. McMullen** received the **Fields Medal** with the official citation:
 
@@ -20,46 +19,14 @@ This essay walks from hands-on quadratic iteration to **Teichmüller space**, **
 
 ---
 
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Recite the 1998 citation and state its two named theorems (**Bers’s conjecture** on density of cusps; **Kra’s theta-function conjecture** $$\|\Theta\| < 1$$).
-- Compute by hand the Fatou and Julia sets for $$z^2$$, $$z^2 - 2$$, and $$z^2 - 1$$, and explain what **renormalization** (quadratic-like maps) means.
-- Explain **Teichmüller space** $$\mathcal{T}(S)$$, the Bers embedding, and how pinching simple closed curves produces a **maximal cusp** on the Bers boundary.
-- State McMullen’s **amenability criterion** for coverings of Riemann surfaces and how it implies Kra’s contraction inequality $$\|\Theta\| < 1$$.
-- Distinguish McMullen’s work inside **Thurston’s geometrization program** from Perelman’s completion of geometrization, and link his lineage to [Mirzakhani’s moduli]({{ site.baseurl }}/contents/en/chapter02/02_05_Mirzakhani_Moduli/).
-
-**Prerequisites.** Holomorphic functions on $$\mathbb{C}$$ and the Riemann sphere $$\widehat{\mathbb{C}}$$; the idea of a compact Riemann surface of genus $$g\ge 2$$ with a hyperbolic metric; comfort with “iteration” as repeating a map. No prior Kleinian-group course is assumed.
-
-**Related lessons.** Geometry cousins: [Mirzakhani / moduli]({{ site.baseurl }}/contents/en/chapter02/02_05_Mirzakhani_Moduli/), [Perelman / Poincaré]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/). Complex-dynamics landscape: Fatou, Julia, Sullivan, Douady–Hubbard, Thurston, Yoccoz.
-
----
-
-## Key ideas: What Do Holomorphic Dynamics, Teichmüller Space, and Sullivan’s Dictionary Study?
-
-### 1. Holomorphic dynamics
-Take a rational map $$f: \widehat{\mathbb{C}} \to \widehat{\mathbb{C}}$$ (simplest case: $$f_c(z) = z^2 + c$$) and iterate $$z \mapsto f(z) \mapsto f^{\circ 2}(z) \mapsto \cdots$$. The Riemann sphere splits into two invariant pieces:
-- **Fatou set** (stability): nearby points share the same long-term fate.
-- **Julia set $$J(f)$$** (chaos): the fractal frontier where arbitrarily close starting points diverge.
-In parameter space $$c \in \mathbb{C}$$, the **Mandelbrot set** collects all $$c$$ for which the orbit of $$0$$ stays bounded (equivalently, $$J(f_c)$$ is connected).
-
-### 2. Teichmüller space $$\mathcal{T}(S)$$
-For a closed orientable surface $$S$$ of genus $$g \ge 2$$, **Teichmüller space** $$\mathcal{T}(S)$$ parametrizes all marked hyperbolic (or Riemann surface) structures on $$S$$—a smooth cell of real dimension $$6g - 6$$. Quotienting out the markings by the mapping class group produces **moduli space** $$\mathcal{M}_g$$ (the stage of [Mirzakhani’s lecture]({{ site.baseurl }}/contents/en/chapter02/02_05_Mirzakhani_Moduli/)).
-
-### 3. Sullivan’s dictionary—the link between 2D iteration and 3D hyperbolic geometry
-A **Kleinian group** (a discrete subgroup of Möbius maps $$\mathrm{PSL}(2,\mathbb{C})$$) acts conformally on the Riemann sphere at infinity (splitting it into a domain of discontinuity and a fractal **limit set**, just like Fatou and Julia!) while simultaneously acting by isometries on **hyperbolic 3-space** $$\mathbb{H}^3$$ inside! **Dennis Sullivan** mapped out a deep dictionary between rational maps and Kleinian groups—and McMullen turned that dictionary into analytic proofs.
-
----
-
 ## 1. Hand-Verifiable Worked Examples: Iterating $$z^2 + c$$ and Pinching a Genus-2 Surface
 
 ### Example 1: Three concrete values of $$c$$ in $$f_c(z) = z^2 + c$$
-1. **$$c = 0$$ ($$f_0(z) = z^2$$):** if $$\vert z\vert < 1$$, $$z^{2^n} \to 0$$; if $$\vert z\vert > 1$$, $$z^{2^n} \to \infty$$. The **Julia set** is the unit circle $$\vert z\vert = 1$$!
-2. **$$c = -2$$ ($$f_{-2}(z) = z^2 - 2$$):** substitute $$z = 2\cos\theta$$ to get $$f_{-2}(2\cos\theta) = 4\cos^2\theta - 2 = 2\cos(2\theta)$$! The critical orbit is $$0 \mapsto -2 \mapsto 2 \mapsto 2 \cdots$$ (bounded, sitting at the leftmost tip of the Mandelbrot set), and the **Julia set** collapses to the real interval $$[-2, 2]$$!
+1. **$$c = 0$$ ($$f_0(z) = z^2$$):** if $$\vert z\vert < 1$$, $$z^{2^n} \to 0$$; if $$\vert z\vert > 1$$, $$z^{2^n} \to \infty$$. The **Julia set** is the unit circle $$\vert z\vert = 1$$
+2. **$$c = -2$$ ($$f_{-2}(z) = z^2 - 2$$):** substitute $$z = 2\cos\theta$$ to get $$f_{-2}(2\cos\theta) = 4\cos^2\theta - 2 = 2\cos(2\theta)$$ The critical orbit is $$0 \mapsto -2 \mapsto 2 \mapsto 2 \cdots$$ (bounded, sitting at the leftmost tip of the Mandelbrot set), and the **Julia set** collapses to the real interval $$[-2, 2]$$
 3. **$$c = -1$$ ($$f_{-1}(z) = z^2 - 1$$):** the critical orbit cycles $$0 \mapsto -1 \mapsto 0 \cdots$$ (superattracting period 2), and the Julia set blooms into the famous **basilica** fractal.
 
-Now picture **renormalization**: pick $$c$$ inside a tiny baby Mandelbrot copy of period $$p$$. Restricting the $$p$$-th iterate $$f_c^{\circ p}$$ to a small disk around $$0$$ yields a **quadratic-like map** (Douady–Hubbard) that behaves just like a new quadratic polynomial. While **Yoccoz** (Fields 1994) solved the *finitely* renormalizable case of density of hyperbolicity, McMullen’s 1994 monograph attacked the stubborn **infinitely renormalizable** regime via geometric towers!
+Now picture **renormalization**: pick $$c$$ inside a tiny baby Mandelbrot copy of period $$p$$. Restricting the $$p$$-th iterate $$f_c^{\circ p}$$ to a small disk around $$0$$ yields a **quadratic-like map** (Douady–Hubbard) that behaves just like a new quadratic polynomial. While **Yoccoz** (Fields 1994) solved the *finitely* renormalizable case of density of hyperbolicity, McMullen’s 1994 monograph attacked the stubborn **infinitely renormalizable** regime via geometric towers.
 
 ### Example 2: Pinching a 2-holed torus ($$g = 2$$) to a maximal cusp on Bers’s boundary
 Take a closed genus-2 surface $$S$$. Cutting along $$3g - 3 = 3$$ disjoint simple closed curves decomposes $$S$$ into two "pairs of pants," giving $$6g - 6 = 6$$ real Fenchel–Nielsen parameters (3 lengths and 3 twists) for $$\mathcal{T}(S)$$.
@@ -71,7 +38,7 @@ Take a closed genus-2 surface $$S$$. Cutting along $$3g - 3 = 3$$ disjoint simpl
 **McMullen’s theorem (1991; Bers’s conjecture).** Maximal cusps are **dense** in the entire Bers boundary.
 </div>
 
-Bers asked this in 1970. In *"Cusps are dense"* (*Ann. of Math.* 133, 1991), **McMullen proved yes!** Degeneration is not exceptional on the edge of Teichmüller space—it is dense everywhere.
+Bers asked this in 1970. In *"Cusps are dense"* (*Ann. of Math.* 133, 1991), **McMullen proved yes.** Degeneration is not exceptional on the edge of Teichmüller space—it is dense everywhere.
 
 ---
 
@@ -85,7 +52,7 @@ $$
 \|\Theta\| = 1 \quad \Longleftrightarrow \quad \text{the covering } Y \to X \text{ is amenable}.
 $$
 
-Because the fundamental group of a finite-type hyperbolic surface contains a free group (hence is *non-amenable*), strict contraction $$\|\Theta\| < 1$$ follows immediately—handing geometry a sharp fixed-point contraction engine!
+Because the fundamental group of a finite-type hyperbolic surface contains a free group (hence is *non-amenable*), strict contraction $$\|\Theta\| < 1$$ follows immediately—handing geometry a sharp fixed-point contraction engine.
 
 ---
 
@@ -101,7 +68,7 @@ McMullen’s twin classics—*Complex Dynamics and Renormalization* (1994) and *
 To test whether two combinatorially equivalent systems must coincide (rigidity), assume a nontrivial quasiconformal deformation exists (an invariant field of infinitesimal ellipses on the Riemann sphere) and track how it transforms under iteration or covering.
 
 #### Step 3: Contraction (Kra) and quantitative inflexibility crush deformations exponentially
-Using his amenability contraction estimates (Kra’s theorem) and a new **quantitative inflexibility theorem** for open hyperbolic 3-manifolds (deepening Mostow rigidity), McMullen showed that deep inside a renormalization tower—or inside the infinite cyclic cover of a fibered 3-manifold—every quasiconformal deformation contracts **exponentially** to $$0$$!
+Using his amenability contraction estimates (Kra’s theorem) and a new **quantitative inflexibility theorem** for open hyperbolic 3-manifolds (deepening Mostow rigidity), McMullen showed that deep inside a renormalization tower—or inside the infinite cyclic cover of a fibered 3-manifold—every quasiconformal deformation contracts **exponentially** to $$0$$
 
 #### Step 4: Clean boundary between McMullen and Perelman
 This unified mechanism yields both rigidity for bounded-type infinitely renormalizable quadratic polynomials and a fresh, transparent proof of **Thurston’s hyperbolization theorem for 3-manifolds fibering over the circle**. Keep the credit clean: McMullen contributed renormalization and rigidity *inside* Thurston’s geometrization program; [Grigori Perelman]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/) *completed* full geometrization (and the Poincaré conjecture) via Ricci flow with surgery.
@@ -164,13 +131,7 @@ The same conformal-dynamics sensibility passed directly to McMullen’s doctoral
 
 ---
 
-## Further directions
-
-- Read Smale’s short ICM portrait before the 1994/1996 books.
-- Compare Bers’s boundary with the boundary of the Mandelbrot set: both are conjecturally organized by laminations (Thurston; Douady–Hubbard); McMullen’s density of cusps supports one side of that analogy.
-- Writing prompt: a one-page “dictionary” of three parallel words (rational map / Kleinian group; Julia set / limit set; renormalization / fibered hyperbolization)—without claiming the dictionary is an equivalence of categories.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Curtis McMullen: Manifolds, topology and dynamics](https://www.youtube.com/watch?v=g0fQDrV-UuE) — The Abel Prize, English. Watch first. “Curtis McMullen: Manifolds, topology and dynamics” orients the lesson’s aim: State the official 1998 citation and name its two explicitly cited theorems (Bers density of cusps; Kra’s theta-function conjecture).
 - [Planes in number theory, geometry and dynamics: C. McMullen](https://www.youtube.com/watch?v=hlDDHnk5aRU) — Fields Institute, English. A second pass once the main claim is in view: State the official 1998 citation and name its two explicitly cited theorems (Bers density of cusps; Kra’s theta-function conjecture).

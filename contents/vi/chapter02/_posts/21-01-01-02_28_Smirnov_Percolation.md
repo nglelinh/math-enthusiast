@@ -7,8 +7,7 @@ lang: vi
 categories:
 - chapter02
 ---
-
-Hãy trải một bàn cờ tổ ong khổng lồ gồm hàng triệu ô lục giác, rồi với mỗi ô bạn tung một đồng xu công bằng: ngửa tô **vàng**, sấp tô **xanh**. Bây giờ lùi ra thật xa đến khi từng ô lục giác nhỏ li ti hòa vào nhau thành một bức tranh liên tục, và hỏi: xác suất có một con đường toàn ô vàng nối từ cạnh trái sang cạnh phải phụ thuộc vào điều gì? Vật lý thống kê dự đoán một phép màu: ở đúng ngưỡng tới hạn $$p_c = 1/2$$, bức tranh ngẫu nhiên đó **quên sạch** hình dáng lục giác ban đầu và trở nên **bất biến bảo giác** — nếu bạn uốn cong khung tranh bằng bất kỳ ánh xạ giải tích phức nào bảo toàn góc, xác suất nối xuyên vẫn giữ nguyên không đổi!
+Hãy trải một bàn cờ tổ ong khổng lồ gồm hàng triệu ô lục giác, rồi với mỗi ô bạn tung một đồng xu công bằng: ngửa tô **vàng**, sấp tô **xanh**. Bây giờ lùi ra thật xa đến khi từng ô lục giác nhỏ li ti hòa vào nhau thành một bức tranh liên tục, và hỏi: xác suất có một con đường toàn ô vàng nối từ cạnh trái sang cạnh phải phụ thuộc vào điều gì? Vật lý thống kê dự đoán một phép màu: ở đúng ngưỡng tới hạn $$p_c = 1/2$$, bức tranh ngẫu nhiên đó **quên sạch** hình dáng lục giác ban đầu và trở nên **bất biến bảo giác** — nếu bạn uốn cong khung tranh bằng bất kỳ ánh xạ giải tích phức nào bảo toàn góc, xác suất nối xuyên vẫn giữ nguyên không đổi.
 
 Suốt nhiều thập niên, dự đoán đẹp như mơ ấy chưa có nổi một chứng minh toán học cho bất kỳ mô hình lưới nào. Năm 2001, bằng một bài báo ngắn gọn đến sững sờ chỉ dài **6 trang**, **Stanislav Smirnov** chứng minh trọn vẹn công thức Cardy và tính bất biến bảo giác cho mô hình thấm đỉnh trên lưới tam giác — rồi phát minh ra **fermion chỉnh hình rời rạc** để chinh phục **mô hình Ising phẳng**. Năm 2010, ông nhận **Huy chương Fields**:
 
@@ -17,39 +16,9 @@ Suốt nhiều thập niên, dự đoán đẹp như mơ ấy chưa có nổi m�
 
 *Tạm dịch: vì chứng minh tính bất biến bảo giác của mô hình thấm (percolation) và mô hình Ising phẳng trong vật lý thống kê.*
 
-Cần đọc lời trao giải thật tỉnh táo: IMU nêu chính xác **hai mô hình trên lưới**, không nói mọi mô hình phẳng tới hạn đều đã thành định lý (ngay cả mô hình thấm cạnh trên lưới vuông đến nay vẫn còn mở!). Công trình của Smirnov ghép khít với ngôn ngữ đường cong liên tục **SLE** của Oded Schramm và [Wendelin Werner]({{ site.baseurl }}/contents/vi/chapter02/02_30_Werner_SLE/) (Fields 2006), và mở đường cho các định lý chuyển pha chiều cao của học trò ông là [Hugo Duminil-Copin]({{ site.baseurl }}/contents/vi/chapter02/02_19_Duminil_Copin_Phase_Transitions/) (Fields 2022).
+Cần đọc lời trao giải thật tỉnh táo: IMU nêu chính xác **hai mô hình trên lưới**, không nói mọi mô hình phẳng tới hạn đều đã thành định lý (ngay cả mô hình thấm cạnh trên lưới vuông đến nay vẫn còn mở.). Công trình của Smirnov ghép khít với ngôn ngữ đường cong liên tục **SLE** của Oded Schramm và [Wendelin Werner]({{ site.baseurl }}/contents/vi/chapter02/02_30_Werner_SLE/) (Fields 2006), và mở đường cho các định lý chuyển pha chiều cao của học trò ông là [Hugo Duminil-Copin]({{ site.baseurl }}/contents/vi/chapter02/02_19_Duminil_Copin_Phase_Transitions/) (Fields 2022).
 
 **Mạch bài học:** Kiến thức cần nhớ (ánh xạ bảo giác, thấm đỉnh vs. thấm cạnh, giải tích phức rời rạc) → Ví dụ làm từng bước: đối xứng vàng–xanh trên lưới tổ ong nhỏ và công thức Cardy–Carleson trên tam giác đều → Giải thích: 4 bước từ đẳng thức đổi màu đến Cauchy–Riemann rời rạc, SLE$$_6$$ và fermion Ising → Những gì vẫn còn mở (thấm cạnh lưới vuông, đường đi tự tránh).
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Phân biệt **mô hình thấm đỉnh** (*site percolation*) với **mô hình thấm cạnh** (*bond percolation*), và giải thích vì sao chỉ tại điểm tới hạn $$p_c$$ mới xuất hiện giới hạn thang đo không tầm thường.
-- Tự tay tính xác suất nối xuyên trên tam giác đều cạnh $$1$$ theo **công thức Cardy–Carleson** và thấy ý nghĩa của đối xứng bậc ba trên lưới tổ ong/tam giác.
-- Giải thích vì sao định lý năm 2001 của Smirnov áp dụng chặt chẽ cho **mô hình thấm đỉnh tới hạn trên lưới tam giác**, còn **thấm cạnh trên lưới vuông** vẫn còn mở.
-- Phân công chính xác: **Schramm** định nghĩa SLE, **Lawler–Schramm–Werner** xây dựng lý thuyết giải tích SLE, còn **Smirnov** chứng minh hội tụ bất biến bảo giác cho các mô hình lưới rời rạc.
-- Mô tả ý chính của **fermion chỉnh hình rời rạc** cho **mô hình Ising phẳng** (Smirnov; Chelkak–Smirnov trên đồ thị đẳng bán kính) và thấy vì sao kết quả Ising lại "phổ quát" hơn kết quả thấm năm 2001.
-
-**Kiến thức nền.** Hàm chỉnh hình và ánh xạ bảo giác giữa các miền phẳng ở mức giáo trình giải tích phức nhập môn; biến ngẫu nhiên Bernoulli và ý tưởng giới hạn thang đo (bước lưới $$\delta\to 0$$); sự khác nhau giữa mô hình rời rạc và quá trình liên tục. Không cần học trước về SLE.
-
-**Liên kết với các bài khác.** Bài này cho thấy một dự đoán vật lý trở thành định lý gắn với một lưới cụ thể, và mối nối giữa mô hình rời rạc với hình học bảo giác liên tục. Đọc cùng [Werner / SLE]({{ site.baseurl }}/contents/vi/chapter02/02_30_Werner_SLE/) để hiểu ngôn ngữ đường cong, và [Duminil-Copin]({{ site.baseurl }}/contents/vi/chapter02/02_19_Duminil_Copin_Phase_Transitions/) cho các kết quả sắc nét về chuyển pha.
-
----
-
-## Kiến thức cần nhớ: Bất biến bảo giác và Giải tích phức rời rạc nghiên cứu gì?
-
-### 1. Ánh xạ bảo giác (Conformal Map) — phép biến hình giữ nguyên góc
-Một hàm chỉnh hình $$f: \Omega_1 \to \Omega_2$$ có $$f'(z) \neq 0$$ là **ánh xạ bảo giác**: cục bộ nó chỉ phóng to/thu nhỏ và xoay, không làm méo góc. Nhờ định lý ánh xạ Riemann, mọi miền đơn liên (hình vuông, hình tròn, tam giác, quả đậu...) đều biến đổi bảo giác được sang nhau. Một mô hình xác suất tới hạn có **tính bất biến bảo giác** nghĩa là nếu giải được nó trên một miền chuẩn (như tam giác đều), ta tự động biết ngay đáp số cho *mọi* hình dạng miền khác!
-
-### 2. Thấm đỉnh trên lưới tam giác vs. Thấm cạnh trên lưới vuông
-- **Thấm đỉnh trên lưới tam giác $$\mathbb{T}$$** (tô màu vàng/xanh từng ô lục giác của lưới tổ ong đối ngẫu): mỗi ô độc lập có xác suất $$p$$ tô vàng, $$1-p$$ tô xanh. Điểm tới hạn chính xác là $$p_c = 1/2$$.
-- **Thấm cạnh trên lưới vuông $$\mathbb{Z}^2$$:** mỗi cạnh mở/đóng độc lập với xác suất $$p$$ (cũng có $$p_c = 1/2$$). Dù trực giác vật lý tin rằng cả hai lưới có cùng giới hạn bảo giác (**tính phổ quát**), toán học hiện nay mới chứng minh được cho lưới tam giác.
-
-### 3. Giải tích phức rời rạc (Discrete Complex Analysis)
-Muốn chứng minh một hàm xác suất $$F_\delta$$ trên lưới mịn cỡ $$\delta$$ hội tụ về một hàm chỉnh hình khi $$\delta \to 0$$, ta tìm một đẳng thức tổ hợp ngay trên lưới sao cho $$F_\delta$$ thỏa **phương trình Cauchy–Riemann rời rạc** (tổng tích phân đường vòng quanh mỗi ô nhỏ bằng $$0$$). Khi $$\delta \to 0$$, mọi giới hạn theo dãy con đều thỏa Cauchy–Riemann liên tục và bị khóa duy nhất bởi điều kiện biên!
 
 ---
 
@@ -57,12 +26,12 @@ Muốn chứng minh một hàm xác suất $$F_\delta$$ trên lưới mịn cỡ
 
 ### Ví dụ 1: Tại sao $$p_c = 1/2$$ trên bàn cờ tổ ong đối xứng (trò chơi Hex)?
 Xét một bàn cờ hình thoi gồm $$N \times N$$ ô lục giác (chính là trò chơi **Hex** nổi tiếng do Piet Hein và John Nash phát minh). Tô ngẫu nhiên mỗi ô màu vàng hoặc xanh với xác suất $$p = 1/2$$:
-- Một định lý tôpô sơ cấp (tương đương định lý điểm bất động Brouwer!) khẳng định trò chơi Hex **không bao giờ hòa**: hoặc có một dải ô vàng nối cạnh trái với cạnh phải, hoặc có một dải ô xanh nối cạnh trên với cạnh dưới — *đúng một trong hai sự kiện xảy ra*!
+- Một định lý tôpô sơ cấp (tương đương định lý điểm bất động Brouwer.) khẳng định trò chơi Hex **không bao giờ hòa**: hoặc có một dải ô vàng nối cạnh trái với cạnh phải, hoặc có một dải ô xanh nối cạnh trên với cạnh dưới — *đúng một trong hai sự kiện xảy ra*.
 - Khi $$p = 1/2$$, xác suất hai màu hoàn toàn đối xứng, nên:
   $$
   \mathbb{P}_{1/2}(\text{vàng nối trái–phải}) = \mathbb{P}_{1/2}(\text{xanh nối trên–dưới}) = \frac{1}{2} \quad \text{với MỌI kích thước } N!
   $$
-Ngay cả khi $$N = 10^9$$ (bước lưới $$\delta \to 0$$), xác suất nối xuyên vẫn ghim chặt ở đúng $$1/2$$, không tụt về $$0$$ cũng không nhảy lên $$1$$! Đó là dấu hiệu rõ rệt nhất của **điểm tới hạn** $$p_c = 1/2$$.
+Ngay cả khi $$N = 10^9$$ (bước lưới $$\delta \to 0$$), xác suất nối xuyên vẫn ghim chặt ở đúng $$1/2$$, không tụt về $$0$$ cũng không nhảy lên $$1$$ Đó là dấu hiệu rõ rệt nhất của **điểm tới hạn** $$p_c = 1/2$$.
 
 ### Ví dụ 2: Công thức Cardy–Carleson trên tam giác đều cạnh bằng $$1$$
 Năm 1992, bằng lý thuyết trường bảo giác (CFT), **John Cardy** đoán ra công thức hàm siêu bội phức tạp cho xác suất nối xuyên của một hình chữ nhật bảo giác $$(\Omega; A, B, C, D)$$. **Lennart Carleson** nhận ra nếu ánh xạ bảo giác miền $$\Omega$$ thành **tam giác đều $$ABC$$ cạnh bằng $$1$$**, đặt điểm $$D$$ trên cạnh $$AC$$ cách $$C$$ một đoạn $$x \in [0, 1]$$, thì công thức của Cardy sụp gọn thành tuyến tính tuyệt đối:
@@ -88,15 +57,15 @@ Video dài khoảng 44 giây (có thuyết minh tiếng Việt): đối xứng v
 
 Bức tranh chứng minh của Smirnov cho cả hai mô hình (thấm năm 2001 và Ising năm 2010) cùng đi theo một kiến trúc 4 bước thanh lịch:
 
-#### Bước 1: Chọn đại lượng quan sát rời rạc $$H_A, H_B, H_C$$ và phép đổi màu kỳ diệu (Thấm, 2001)
+#### Bước 1: Chọn đại lượng quan sát rời rạc $$H_A, H_B, H_C$$ và phép đổi màu đáng chú ý (Thấm, 2001)
 Trong bài báo 6 trang trên *Comptes Rendus* (2001; bản dài [arXiv:0909.4499](https://arxiv.org/abs/0909.4499)), Smirnov xét miền $$\Omega$$ trên lưới tam giác $$\mathbb{T}$$ có 3 cung biên $$AB, BC, CA$$. Với mỗi điểm $$z \in \Omega$$, gọi $$H_A(z)$$ là xác suất có đường vàng tách $$z$$ và cung $$BC$$ khỏi đỉnh $$A$$ (tương tự cho $$H_B, H_C$$).
-Khi dịch chuyển $$z$$ qua một cạnh của ô lục giác, hiệu $$H_A(z') - H_A(z)$$ đúng bằng xác suất của một sự kiện "ba nhánh" (hai nhánh vàng và một nhánh xanh chạm vào cạnh đó). Nhờ **đẳng thức đổi màu** (*color-switching trick* — đảo màu một nhánh từ vàng sang xanh tại điểm rẽ mà không thay đổi xác suất ở $$p = 1/2$$, tận dụng chặt chẽ góc đối xứng $$120^\circ$$ của ô lục giác!), Smirnov chứng minh đạo hàm rời rạc của $$H_A, H_B, H_C$$ dọc theo ba hướng lệch nhau $$120^\circ$$ khớp nhau chính xác!
+Khi dịch chuyển $$z$$ qua một cạnh của ô lục giác, hiệu $$H_A(z') - H_A(z)$$ đúng bằng xác suất của một sự kiện "ba nhánh" (hai nhánh vàng và một nhánh xanh chạm vào cạnh đó). Nhờ **đẳng thức đổi màu** (*color-switching trick* — đảo màu một nhánh từ vàng sang xanh tại điểm rẽ mà không thay đổi xác suất ở $$p = 1/2$$, tận dụng chặt chẽ góc đối xứng $$120^\circ$$ của ô lục giác.), Smirnov chứng minh đạo hàm rời rạc của $$H_A, H_B, H_C$$ dọc theo ba hướng lệch nhau $$120^\circ$$ khớp nhau chính xác.
 
 #### Bước 2: Qua giới hạn $$\delta \to 0$$ thu được hàm chỉnh hình và Công thức Cardy
-Tổ hợp phức $$F_\delta(z) = H_A(z) + \tau H_B(z) + \tau^2 H_C(z)$$ (với $$\tau = e^{2\pi i/3}$$) thỏa **phương trình Cauchy–Riemann rời rạc**! Khi $$\delta \to 0$$, tính tiền compact (từ ước lượng Russo–Seymour–Welsh) đảm bảo $$F_\delta$$ hội tụ về một **hàm chỉnh hình** $$F$$ thỏa điều kiện biên ánh xạ $$\Omega$$ lên đúng **tam giác đều** — lập tức chứng minh **công thức Cardy–Carleson** và **tính bất biến bảo giác**!
+Tổ hợp phức $$F_\delta(z) = H_A(z) + \tau H_B(z) + \tau^2 H_C(z)$$ (với $$\tau = e^{2\pi i/3}$$) thỏa **phương trình Cauchy–Riemann rời rạc**. Khi $$\delta \to 0$$, tính tiền compact (từ ước lượng Russo–Seymour–Welsh) đảm bảo $$F_\delta$$ hội tụ về một **hàm chỉnh hình** $$F$$ thỏa điều kiện biên ánh xạ $$\Omega$$ lên đúng **tam giác đều** — lập tức chứng minh **công thức Cardy–Carleson** và **tính bất biến bảo giác**.
 
 #### Bước 3: Nối vào ngôn ngữ SLE của Schramm–Lawler–Werner
-Một năm trước đó, **Oded Schramm (2000)** định nghĩa **tiến hóa Schramm–Loewner** $$\mathrm{SLE}_\kappa$$ và chứng minh nó là giới hạn bất biến bảo giác duy nhất khả dĩ cho đường biên tới hạn. Sau định lý Cardy của Smirnov (2001), chính Smirnov và **Camia–Newman** chứng minh đường thám hiểm giữa vùng vàng và vùng xanh hội tụ về **$$\mathrm{SLE}_6$$**! (Lý thuyết giải tích SLE và hình học Brown là Huy chương Fields 2006 của [Werner]({{ site.baseurl }}/contents/vi/chapter02/02_30_Werner_SLE/), không phải của Smirnov.)
+Một năm trước đó, **Oded Schramm (2000)** định nghĩa **tiến hóa Schramm–Loewner** $$\mathrm{SLE}_\kappa$$ và chứng minh nó là giới hạn bất biến bảo giác duy nhất khả dĩ cho đường biên tới hạn. Sau định lý Cardy của Smirnov (2001), chính Smirnov và **Camia–Newman** chứng minh đường thám hiểm giữa vùng vàng và vùng xanh hội tụ về **$$\mathrm{SLE}_6$$**. (Lý thuyết giải tích SLE và hình học Brown là Huy chương Fields 2006 của [Werner]({{ site.baseurl }}/contents/vi/chapter02/02_30_Werner_SLE/), không phải của Smirnov.)
 
 | Đóng góp | Của ai, nói ngắn gọn |
 |----------|---------------------|
@@ -106,8 +75,8 @@ Một năm trước đó, **Oded Schramm (2000)** định nghĩa **tiến hóa S
 | Đại lượng quan sát được / đường biên của mô hình Ising phẳng | Smirnov; về sau Chelkak–Smirnov và các cộng sự |
 
 #### Bước 4: Fermion chỉnh hình rời rạc cho Mô hình Ising phẳng (2010–2012)
-Cho **mô hình Ising phẳng** tại nhiệt độ tới hạn $$\beta_c$$ (khác với lời giải năng lượng tự do năm 1944 của Onsager), **Smirnov** (*Ann. of Math.* 172, 2010) đưa ra **đại lượng fermion chỉnh hình rời rạc**: tổng có trọng số trên các đường biên spin kết thúc tại một cạnh, nhân thêm pha phức $$e^{-i\cdot\frac{1}{2}\text{góc quấn}}$$ (hệ số $$1/2$$ là chữ ký của fermion). Tại đúng $$\beta_c$$, đại lượng này thỏa tính *s-chỉnh hình rời rạc* với bài toán biên Riemann–Hilbert, hội tụ về hàm chỉnh hình bất biến bảo giác!
-Cùng **Dmitry Chelkak** (*Invent. Math.* 189, 2012; [arXiv:0910.2045](https://arxiv.org/abs/0910.2045)), Smirnov mở rộng chứng minh ra **toàn bộ họ đồ thị đẳng bán kính (isoradial)** — chứng minh **tính phổ quát** cho Ising 2D trên vô số dạng lưới! Các bài tiếp theo cùng Duminil-Copin, Hongler, Kemppainen chứng minh đường biên spin Ising hội tụ về **$$\mathrm{SLE}_3$$**.
+Cho **mô hình Ising phẳng** tại nhiệt độ tới hạn $$\beta_c$$ (khác với lời giải năng lượng tự do năm 1944 của Onsager), **Smirnov** (*Ann. of Math.* 172, 2010) đưa ra **đại lượng fermion chỉnh hình rời rạc**: tổng có trọng số trên các đường biên spin kết thúc tại một cạnh, nhân thêm pha phức $$e^{-i\cdot\frac{1}{2}\text{góc quấn}}$$ (hệ số $$1/2$$ là chữ ký của fermion). Tại đúng $$\beta_c$$, đại lượng này thỏa tính *s-chỉnh hình rời rạc* với bài toán biên Riemann–Hilbert, hội tụ về hàm chỉnh hình bất biến bảo giác.
+Cùng **Dmitry Chelkak** (*Invent. Math.* 189, 2012; [arXiv:0910.2045](https://arxiv.org/abs/0910.2045)), Smirnov mở rộng chứng minh ra **toàn bộ họ đồ thị đẳng bán kính (isoradial)** — chứng minh **tính phổ quát** cho Ising 2D trên vô số dạng lưới. Các bài tiếp theo cùng Duminil-Copin, Hongler, Kemppainen chứng minh đường biên spin Ising hội tụ về **$$\mathrm{SLE}_3$$**.
 
 Tóm tắt cỗ máy giải tích phức rời rạc của Smirnov:
 
@@ -174,11 +143,6 @@ Video dài khoảng 38 giây (có thuyết minh tiếng Việt): nối giới h�
 7. Wikipedia, [Stanislav Smirnov](https://en.wikipedia.org/wiki/Stanislav_Smirnov); chân dung trong tuyển tập [Werner]({{ site.baseurl }}/contents/vi/chapter02/02_30_Werner_SLE/) và [Duminil-Copin]({{ site.baseurl }}/contents/vi/chapter02/02_19_Duminil_Copin_Phase_Transitions/).
 
 ---
-
-## Hướng đi tiếp
-
-- Đọc một bài tổng quan về lập luận đổi màu trước khi đọc bài trên *Comptes Rendus*. Sau khi đọc [Werner]({{ site.baseurl }}/contents/vi/chapter02/02_30_Werner_SLE/), viết nửa trang về trình tự: tiên đề của SLE → công thức Cardy → chứng minh hội tụ về $$\mathrm{SLE}_6$$.
-- Bài tập thêm: viết một trang "những gì còn mở về mô hình thấm hai chiều", **không** khẳng định tính phổ quát là định lý.
 
 ## Video tham khảo
 

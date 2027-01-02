@@ -7,7 +7,6 @@ lang: en
 categories:
 - chapter02
 ---
-
 As you march further out along the number line, prime numbers grow lonelier and lonelier. Near $$10^{100}$$, the average gap between one prime and the next is roughly $$230$$; near $$10^{1000}$$, it is over $$2{,}300$$. Yet every now and then, two primes suddenly appear almost side by side—like $$29$$ and $$31$$, or $$10{,}000{,}000{,}000{,}000{,}061$$ and $$10{,}000{,}000{,}000{,}000{,}063$$.
 
 For centuries, mathematicians wondered: **do primes ever stop coming close together, or is there some fixed ceiling $$H$$ such that infinitely many consecutive primes sit at most $$H$$ apart?** Formally, writing $$p_n$$ for the $$n$$th prime, is
@@ -22,59 +21,9 @@ $$
 \liminf_{n\to\infty}(p_{n+1}-p_n)\;\le\;246.
 $$
 
-Maynard went on to crack major open problems on **large prime gaps**, **primes missing a decimal digit**, and **Duffin–Schaeffer Diophantine approximation**, earning the **Fields Medal in 2022**. This essay unpacks how his sieve actually works (with hand-checkable examples!), why $$246$$ is **not** "almost twin primes," and how sieve theory differs from [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/).
+Maynard went on to crack major open problems on **large prime gaps**, **primes missing a decimal digit**, and **Duffin–Schaeffer Diophantine approximation**, earning the **Fields Medal in 2022**. This essay unpacks how his sieve actually works (with hand-checkable examples.), why $$246$$ is **not** "almost twin primes," and how sieve theory differs from [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/).
 
 ---
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- State the **bounded-gap theorem**: $$\liminf_n(p_{n+1}-p_n)\le H$$ for an explicit finite $$H$$ (currently $$246$$ unconditionally).
-- Check by hand whether a tuple of shifts $$(h_1,\dots,h_k)$$ is **admissible** (avoiding congruence obstructions).
-- Explain the weighted pigeonhole principle behind **multidimensional sieve weights** on the simplex $$\Delta_k$$.
-- Place **Zhang (2013)**, **Maynard**, **Tao**, and **Polymath8** accurately in the community story.
-- Explain clearly why bounded gaps ($$H=246$$) do **not** almost prove the **twin prime conjecture** (the parity barrier).
-- Describe Maynard’s achievements beyond small gaps: **large gaps** and **primes with restricted digits**.
-- Contrast Maynard’s sieve toolkit with **Green–Tao’s** additive-combinatorics transference.
-
-**Prerequisites.** Primes, modular arithmetic, and the intuition that primes near $$x$$ have density about $$1/\ln x$$. No prior sieve theory is required.
-
-**Related lessons.** Core pair: [Twin Prime Conjecture]({{ site.baseurl }}/contents/en/chapter01/01_06_Twin_Prime_Conjecture/). Related: [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/), [Euclid infinitude]({{ site.baseurl }}/contents/en/chapter05/05_02_Euclid_Infinite_Primes/), [Riemann Hypothesis]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/), [prime predictability studio]({{ site.baseurl }}/contents/en/chapter07/07_04_Explore_Prime_Predictability/), and [crypto number theory]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/).
-
----
-
-## Key ideas: What Is Analytic Sieve Theory?
-
-If you remember the Sieve of Eratosthenes from school—crossing out multiples of $$2$$, then $$3$$, then $$5$$—you have already met the ancestor of Maynard’s toolkit. Modern sieve theory turns that childhood algorithm into a precision analytic instrument.
-
-### 1. Sieve Theory: Detecting Primes Without Listing Them
-**What is it?** Directly counting primes is notoriously hard. Sieve theory instead assigns a smooth, non-negative **weight** $$w_n \ge 0$$ to each integer $$n$$, making $$w_n$$ large when $$n$$ (or a cluster $$n+h_1, \dots, n+h_k$$) has no small prime divisors, and tiny otherwise.
-
-**What does it study?**
-- **Almost primes & prime constellations:** Using smooth weights (Selberg’s sieve, GPY, Maynard–Tao) to prove that among $$k$$ shifted numbers $$n+h_1, \dots, n+h_k$$, at least $$m$$ of them are simultaneously prime infinitely often.
-- **The parity barrier:** A fundamental obstruction discovered by Selberg: pure sieve weights built only from divisor information cannot tell the difference between a number with an **odd** number of prime factors (like a prime, $$1$$ factor) and an **even** number of prime factors (like $$p_1 p_2$$, $$2$$ factors).
-
-### 2. Distribution of Primes in Arithmetic Progressions
-**What is it?** Every sieve needs an input telling it how evenly primes are distributed across remainder classes $$a \bmod q$$ (for $$\gcd(a,q)=1$$).
-
-**What does it study?**
-- **Bombieri–Vinogradov theorem (1965):** Proves unconditionally that primes are uniformly distributed in arithmetic progressions "on average" up to moduli $$q \le x^{\theta}$$ with **level of distribution $$\theta = \tfrac{1}{2}$$**—essentially as strong as the Generalized Riemann Hypothesis on average!
-- **Elliott–Halberstam conjecture:** Predicts that $$\theta$$ can be pushed all the way to $$1$$. One of Maynard’s greatest triumphs is that his multidimensional sieve works using **only** Bombieri–Vinogradov ($$\theta = \tfrac{1}{2}$$), requiring no unproven conjecture at all.
-
-### 3. Harmonic Analysis on Digits & Diophantine Approximation
-**What is it?** Beyond prime gaps, Maynard also wields Fourier analysis (the circle method and Markov/Fourier estimates on base-$$10$$ digit expansions) and metric number theory to answer questions like: *Are there infinitely many primes with no digit $$7$$?* and *Which rational approximations occur for almost every real number?*
-
----
-
-
-### Short Video 1: Bounded Gaps Between Primes (70 Million → 246)
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/maynard-bounded-gaps_en.mp4"></video>
-</div>
-
-Short visual overview (1 min 1 sec): from Yitang Zhang's 70,000,000 bound to Maynard's 600 and Polymath8b's 246, m-tuples of primes in bounded intervals, and the parity barrier.
 
 ## 1. Gaps between primes: typical, small, and large
 
@@ -91,11 +40,19 @@ so *typical* gaps grow slowly to infinity. Yet averages hide extremes on both si
 
 ---
 
+### Short Video 1: Bounded Gaps Between Primes (70 Million → 246)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/maynard-bounded-gaps_en.mp4"></video>
+</div>
+
+Short visual overview (1 min 1 sec): from Yitang Zhang's 70,000,000 bound to Maynard's 600 and Polymath8b's 246, m-tuples of primes in bounded intervals, and the parity barrier.
+
 ## 2. Zhang’s breakthrough and the race to $$H=246$$
 
 In 2013, **Yitang Zhang** proved that $$\liminf_{n\to\infty}(p_{n+1}-p_n) \le 70{,}000{,}000$$. Using the **GPY method** (Goldston–Pintz–Yıldırım, 2005), which had been stranded right at the edge of Bombieri–Vinogradov’s $$\theta = \tfrac{1}{2}$$ threshold, Zhang ingeniously pushed the level of distribution *slightly past $$\tfrac{1}{2}$$* for smooth moduli using deep algebraic-geometric exponential sum bounds (Deligne).
 
-Immediately, a worldwide **Polymath8** collaboration drove Zhang’s $$70{,}000{,}000$$ down to $$4{,}680$$. Then, in November 2013, **James Maynard** (and independently **Terence Tao**) changed the game completely: instead of pushing past $$\theta = \tfrac{1}{2}$$, they redesigned the sieve weights themselves! Maynard’s first paper immediately yielded $$H \le 600$$ using only the classical 1965 Bombieri–Vinogradov theorem—and proved something Zhang’s method could not: **for every integer $$m \ge 2$$, there exist infinitely many bounded intervals containing at least $$m$$ primes!** Combining Maynard’s weights with Polymath8b optimizations brought the unconditional bound down to
+Immediately, a worldwide **Polymath8** collaboration drove Zhang’s $$70{,}000{,}000$$ down to $$4{,}680$$. Then, in November 2013, **James Maynard** (and independently **Terence Tao**) changed the game completely: instead of pushing past $$\theta = \tfrac{1}{2}$$, they redesigned the sieve weights themselves. Maynard’s first paper immediately yielded $$H \le 600$$ using only the classical 1965 Bombieri–Vinogradov theorem—and proved something Zhang’s method could not: **for every integer $$m \ge 2$$, there exist infinitely many bounded intervals containing at least $$m$$ primes.** Combining Maynard’s weights with Polymath8b optimizations brought the unconditional bound down to
 
 $$
 \liminf_{n\to\infty}(p_{n+1}-p_n)\;\le\;246.
@@ -114,17 +71,17 @@ Before hunting for prime constellations $$n+h_1, \dots, n+h_k$$, we must make su
 ### Hand-Verifiable Example 1: Admissible vs. Inadmissible Tuples
 A tuple $$(h_1, \dots, h_k)$$ is **admissible** if for *every* prime $$p$$, the shifts $$h_i \bmod p$$ miss at least one residue class modulo $$p$$. Check two triples by hand:
 
-- **Inadmissible triple $$(n, n+2, n+4)$$:** Reduce modulo $$3$$! The shifts $$(0, 2, 4)$$ become $$(0, 2, 1) \bmod 3$$—they hit **all three** residue classes modulo $$3$$. That means for *every* integer $$n$$, one of $$n, n+2, n+4$$ is divisible by $$3$$. The only all-prime triple is $$(3, 5, 7)$$; after that, the pattern dies forever!
+- **Inadmissible triple $$(n, n+2, n+4)$$:** Reduce modulo $$3$$ The shifts $$(0, 2, 4)$$ become $$(0, 2, 1) \bmod 3$$—they hit **all three** residue classes modulo $$3$$. That means for *every* integer $$n$$, one of $$n, n+2, n+4$$ is divisible by $$3$$. The only all-prime triple is $$(3, 5, 7)$$; after that, the pattern dies forever.
 - **Admissible triple $$(n, n+2, n+6)$$:**
   - Mod $$2$$: shifts are $$(0, 0, 0)$$ — misses $$1 \bmod 2$$ (safe whenever $$n$$ is odd).
   - Mod $$3$$: shifts are $$(0, 2, 0)$$ — misses $$1 \bmod 3$$ (safe whenever $$n \equiv 2 \pmod 3$$).
-  - Mod $$p \ge 5$$: there are only $$3$$ shifts and at least $$5$$ residue classes, so at least two classes are automatically missed!
+  - Mod $$p \ge 5$$: there are only $$3$$ shifts and at least $$5$$ residue classes, so at least two classes are automatically missed.
 
 Check it on small integers $$n \equiv 5 \pmod 6$$:
-- $$n=5 \implies (5, 7, 11)$$ (all 3 prime!)
-- $$n=11 \implies (11, 13, 17)$$ (all 3 prime!)
-- $$n=17 \implies (17, 19, 23)$$ (all 3 prime!)
-- $$n=41 \implies (41, 43, 47)$$ (all 3 prime!)
+- $$n=5 \implies (5, 7, 11)$$ (all 3 prime.)
+- $$n=11 \implies (11, 13, 17)$$ (all 3 prime.)
+- $$n=17 \implies (17, 19, 23)$$ (all 3 prime.)
+- $$n=41 \implies (41, 43, 47)$$ (all 3 prime.)
 
 ### Hand-Verifiable Example 2: The Weighted Pigeonhole Principle
 How does a sieve prove that at least two (or $$m$$) entries in an admissible $$k$$-tuple $$(n+h_1, \dots, n+h_k)$$ are prime? Pick non-negative weights $$w_n \ge 0$$ and form the difference
@@ -133,7 +90,7 @@ $$
 S(N) = \sum_{N < n \le 2N} \left(\sum_{i=1}^{k} \mathbf{1}_{\text{prime}}(n+h_i) - (m-1)\right) w_n.
 $$
 
-Look at the logic—it is pure pigeonhole! If every $$n$$ in $$(N, 2N]$$ had at most $$m-1$$ primes among $$n+h_1, \dots, n+h_k$$, then every term inside the parentheses would be $$\le 0$$, forcing $$S(N) \le 0$$. Therefore, **if you can prove $$S(N) > 0$$ for arbitrarily large $$N$$, there MUST be infinitely many $$n$$ for which at least $$m$$ of the numbers $$n+h_1, \dots, n+h_k$$ are simultaneously prime!**
+Look at the logic—it is pure pigeonhole. If every $$n$$ in $$(N, 2N]$$ had at most $$m-1$$ primes among $$n+h_1, \dots, n+h_k$$, then every term inside the parentheses would be $$\le 0$$, forcing $$S(N) \le 0$$. Therefore, **if you can prove $$S(N) > 0$$ for arbitrarily large $$N$$, there MUST be infinitely many $$n$$ for which at least $$m$$ of the numbers $$n+h_1, \dots, n+h_k$$ are simultaneously prime.**
 
 ---
 
@@ -167,7 +124,7 @@ $$
 M_k > \ln k - 2\ln\ln k - 2 \;\longrightarrow\; \infty \quad \text{as } k \to \infty!
 $$
 
-That single divergence changes everything: **for ANY positive level of distribution $$\theta > 0$$ and ANY desired number of primes $$m$$**, you simply pick $$k$$ large enough that $$\frac{\theta}{2} M_k > m-1$$! For $$m=2$$ and $$\theta=\tfrac{1}{2}$$, choosing $$k=50$$ (with diameter $$246$$, optimized by Polymath8b) pushes $$\frac{1}{4}M_{50} > 1$$, locking in $$\liminf (p_{n+1}-p_n) \le 246$$.
+That single divergence changes everything: **for ANY positive level of distribution $$\theta > 0$$ and ANY desired number of primes $$m$$**, you simply pick $$k$$ large enough that $$\frac{\theta}{2} M_k > m-1$$ For $$m=2$$ and $$\theta=\tfrac{1}{2}$$, choosing $$k=50$$ (with diameter $$246$$, optimized by Polymath8b) pushes $$\frac{1}{4}M_{50} > 1$$, locking in $$\liminf (p_{n+1}-p_n) \le 246$$.
 
 In one schematic line:
 
@@ -182,7 +139,6 @@ M_k \to \infty \implies \text{bounded gaps \& }m\text{-clusters}.
 $$
 
 ---
-
 
 ### Short Video 2: How the Maynard–Tao Multidimensional Sieve Breaks the 1D Bottleneck
 
@@ -204,7 +160,7 @@ $$
 \liminf g_n \le 246,
 $$
 
-but none of the reverse arrows follows from current theorems. Seeing $$246$$ and thinking "we are 99% of the way to $$2$$" is a classic trap. Even if you take $$k=2$$ (the twin tuple $$(n, n+2)$$), the **parity barrier** prevents pure sieve weights from proving $$\frac{\theta}{2} M_2 > 1$$ unless you somehow had $$\theta > 1$$—which is impossible! Closing the gap from $$246$$ to $$2$$ requires a genuinely new mechanism outside classical sieve weights.
+but none of the reverse arrows follows from current theorems. Seeing $$246$$ and thinking "we are 99% of the way to $$2$$" is a classic trap. Even if you take $$k=2$$ (the twin tuple $$(n, n+2)$$), the **parity barrier** prevents pure sieve weights from proving $$\frac{\theta}{2} M_2 > 1$$ unless you somehow had $$\theta > 1$$—which is impossible. Closing the gap from $$246$$ to $$2$$ requires a genuinely new mechanism outside classical sieve weights.
 
 **Chen’s theorem** (every sufficiently large even integer is $$p + P_2$$, a prime plus a product of at most two primes) illustrates the exact same parity wall from another angle. See the [twin prime lecture]({{ site.baseurl }}/contents/en/chapter01/01_06_Twin_Prime_Conjecture/) for Hardy–Littlewood heuristics and parity discussion.
 
@@ -215,11 +171,10 @@ but none of the reverse arrows follows from current theorems. Seeing $$246$$ and
 Maynard’s Fields Medal recognizes a sweeping body of work on the structure of primes, far beyond $$246$$:
 
 - **Large gaps (with Ford, Green, Konyagin, Tao):** Proved that gaps between consecutive primes can be arbitrarily large multiples of $$\frac{\ln p_n \ln\ln p_n \ln\ln\ln\ln p_n}{(\ln\ln\ln p_n)^2}$$, settling a classic Erdős problem by combining hypergraph covering ideas with Maynard’s multidimensional sieve.
-- **Primes with restricted digits (2019):** Proved there are infinitely many prime numbers whose base-10 expansion **never uses the digit 7** (or any single forbidden digit $$d \in \{0,\dots,9\}$$)! Numbers missing a digit are astonishingly sparse—up to $$10^N$$, only $$9^N = (10^N)^{0.954\dots}$$ integers survive, a zero-density fractal set. Maynard fused sieve theory with delicate Fourier analysis on base-10 expansions to prove primes still thrive inside it.
+- **Primes with restricted digits (2019):** Proved there are infinitely many prime numbers whose base-10 expansion **never uses the digit 7** (or any single forbidden digit $$d \in \{0,\dots,9\}$$). Numbers missing a digit are astonishingly sparse—up to $$10^N$$, only $$9^N = (10^N)^{0.954\dots}$$ integers survive, a zero-density fractal set. Maynard fused sieve theory with delicate Fourier analysis on base-10 expansions to prove primes still thrive inside it.
 - **Duffin–Schaeffer conjecture (with Koukoulopoulos, 2019):** Settled an 80-year-old foundational conjecture in Diophantine approximation using graph-theoretic "GCD graphs" to measure overlap of rational approximations.
 
 ---
-
 
 ### Short Video 3: Infinitely Many Primes Missing the Digit 7
 
@@ -266,34 +221,7 @@ Bounded gaps reopened a centuries-old frontier: asymptotic hopes became theorems
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos and primary sources for **orientation and research culture**. Full ranking and Mode B notes: `research/video-research/Maynard_Primes/`.
-
-**Recommended order**
-
-1. **Orientation** — Numberphile, *Twin Prime Conjecture* (James Maynard): [YouTube](https://www.youtube.com/watch?v=QKHKD8bRAro).  
-2. **History** — Numberphile, *Gaps between Primes* (Zhang-era): [YouTube](https://www.youtube.com/watch?v=vkMXdShDdtY) · extra: [YouTube](https://www.youtube.com/watch?v=D4_sNKoO-RA).  
-3. **Core** — Maynard, *Patterns in prime numbers* (G-Research): [YouTube](https://www.youtube.com/watch?v=ey_57qWhGEM).  
-4. **Meta** — Simons Fields Medal video page: [link](https://www.simonsfoundation.org/2022/07/05/fields-medal-video-james-maynard/); Numberphile Fields conversation: [YouTube](https://www.youtube.com/watch?v=eupAXdWPvX8).
-
-**Status reminder:** Bounded gaps **proved**; twin primes (gap $$2$$ infinitely often) remain **open**. Zhang’s breakthrough is part of the same story.
-
----
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/Maynard_Primes/transcripts/` · status: `research/video-research/Maynard_Primes/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/Maynard_Primes_QKHKD8bRAro_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
 ## References
-
-
-Full URL bibliography from video research (including secondary finds): `research/video-research/Maynard_Primes/references.md`.
 
 ### Complete URL list (audit)
 
@@ -315,8 +243,6 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### Research pack
 
-16. Related lesson: pack: `research/video-research/Maynard_Primes/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
-
 1. IMU Fields Medal 2022 citation — James Maynard.
 2. Y. Zhang — bounded gaps between primes (*Annals of Mathematics*, 2014).
 3. J. Maynard — small gaps between primes; work on large gaps and restricted digits.
@@ -326,15 +252,7 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ---
 
-## Further directions
-
-- Read a gentle introduction to the Selberg sieve, then revisit multidimensional weights as a modern upgrade.
-- Study Polymath as a model of collaborative analytic number theory (process + mathematics).
-- Exploration studio: compute consecutive prime gaps up to a bound $$N$$ and plot the running liminf candidate; discuss how computation illustrates but does not prove infinitude.
-- Optional: conditional world under Elliott–Halberstam—what $$H$$ become available, and why $$H=2$$ still resists.
-- Return to [Ch.01 twins]({{ site.baseurl }}/contents/en/chapter01/01_06_Twin_Prime_Conjecture/) for heuristics; stay here for the Fields-level sieve technology story.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Twin Prime Conjecture - Numberphile](https://www.youtube.com/watch?v=QKHKD8bRAro) — Numberphile, English. Watch first. “Twin Prime Conjecture - Numberphile” orients the lesson’s aim: State a bounded-gap theorem: \liminfn(p{n+1}-pn)\le H for an explicit finite H.
 - [Gaps between Primes - Numberphile](https://www.youtube.com/watch?v=vkMXdShDdtY) — Numberphile, English. A second pass once the main claim is in view: State a bounded-gap theorem: \liminfn(p{n+1}-pn)\le H for an explicit finite H.

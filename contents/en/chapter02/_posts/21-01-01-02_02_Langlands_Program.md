@@ -8,58 +8,7 @@ categories:
 - chapter02
 ---
 
-In the winter of 1967, a young Canadian mathematician named Robert Langlands sat down and wrote a 17-page handwritten letter to André Weil. At the top he added a modest disclaimer: *"If you are willing to read it as pure speculation I would appreciate that; if not—I am sure you have a waste basket handy."* Weil did not throw the letter away. It became the manifesto of the **Langlands program**—a web of conjectures so vast that mathematicians call it a *"Grand Unified Theory of Mathematics."* Langlands believed that two worlds that seemed to speak completely different languages—the discrete world of **number theory** (polynomial equations, prime numbers, Galois symmetries) and the continuous world of **harmonic analysis** (waves, spectra, automorphic forms)—were actually telling the exact same story.
-
-Yet for nearly three decades, many of the most important theorems in that program had to begin with a painful asterisk: *"Assuming the Fundamental Lemma..."* A single local integral identity—so modestly named because its creators initially hoped it would be a quick technical check—turned into a boulder blocking the entire highway. Direct $$p$$-adic computations broke down as soon as matrices grew beyond size 3 or 4.
-
-In the late 2000s, **Ngô Bảo Châu** (then at Université Paris-Sud) took a radically different route: instead of computing the $$p$$-adic integral by hand, he translated the entire analytic identity into **algebraic geometry**, turning mysterious numbers into the shapes of geometric spaces called the **Hitchin fibration**. That leap proved the **Fundamental Lemma** in full generality, cleared a thirty-year bottleneck, and earned him the **2010 Fields Medal**. Let us be clear from the start: Ngô did not "found" the Langlands program, and his proof did not settle the entire program—but it removed the word *"conditional"* from an entire generation of landmark theorems.
-
-**Lesson roadmap:** Key ideas (algebraic geometry, $$p$$-adic numbers, harmonic analysis on matrix groups) → Langlands vision via small worked examples → The trace formula & endoscopy via $$2\times 2$$ matrices → The Fundamental Lemma → Explanation: from $$p$$-adic integrals to the Hitchin fibration and Frobenius traces → Laumon–Ngô to Ngô (2010) → Arithmetic vs. Geometric Langlands.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Locate the Fundamental Lemma inside the Langlands program and the Arthur–Selberg trace-formula machine.
-- Explain intuitively—via a concrete $$2\times 2$$ matrix example—why matrices conjugate over $$\mathbb{C}$$ but not over $$\mathbb{R}$$ (or $$\mathbb{Q}_p$$) give rise to **endoscopy**.
-- Follow the core four-step translation: why **point counting over finite fields** and the **Hitchin fibration** can prove an equality of $$p$$-adic integrals.
-- Distinguish **Laumon–Ngô (2004)** (unitary groups) from **Ngô (2010)** (general reductive Lie algebras).
-- Separate **arithmetic Langlands** from **geometric Langlands**, and distinguish Robert Langlands's **2018 Abel Prize** from Ngô Bảo Châu's **2010 Fields Medal**.
-
-**Prerequisites.** Matrices, trace, determinant, and characteristic polynomials from undergraduate linear algebra, plus basic modular arithmetic. No prior algebraic geometry, $$p$$-adic analysis, or automorphic forms required—all are introduced with concrete examples below.
-
----
-
-## Key ideas: Algebraic Geometry, $$p$$-adic Numbers, and Analysis on Groups
-
-### 1. What Is Algebraic Geometry and What Does It Study?
-In high school and first-year calculus, you describe shapes by polynomial equations: $$x^2 + y^2 = 1$$ is a circle, $$y = x^2$$ is a parabola, $$x^2 + y^2 - z^2 = 1$$ is a one-sheeted hyperboloid. **Algebraic geometry** generalizes this idea to arbitrary systems of multivariate polynomials in any dimension—and importantly, over **any number system**, not only $$\mathbb{R}$$ or $$\mathbb{C}$$, but also **finite fields** $$\mathbb{F}_p = \{0, 1, \dots, p-1\}$$ (arithmetic modulo a prime $$p$$).
-
-The field revolves around four major questions:
-- **Classification of shapes (algebraic varieties):** How many components or "holes" (genus $$g$$) does a solution set have? Can every complex shape be simplified into a few building blocks?
-- **Singularities:** Where does a shape pinch, self-intersect, or form a sharp cone (like $$x^2 + y^2 = z^2$$ at the origin), and how can we smooth it out?
-- **Moduli spaces:** When we vary the coefficients of the equations, the *collection of all shapes* itself forms a new geometric space—Ngô's Hitchin fibration is a celebrated member of this family.
-- **Arithmetic geometry:** How many integer, rational, or $$\mathbb{F}_p$$ solutions does a polynomial system have? A miracle of 20th-century mathematics (Weil, Grothendieck, Deligne) shows that you do not need to count solutions one by one—you can read the count from **cohomology**, algebraic invariants that measure the shape's holes.
-
-Beyond pure math, algebraic geometry powers **elliptic-curve cryptography (ECC)** securing HTTPS and banking, **algebraic-geometric error-correcting codes** in satellite communications, and **inverse kinematics** for robotic arms.
-
-### 2. What Are $$p$$-adic Numbers? (A Hand-Verifiable Example for $$p = 5$$)
-In ordinary calculus, $$1$$ and $$2$$ are closer than $$1$$ and $$26$$ because $$\vert 2 - 1\vert = 1 < \vert 26 - 1\vert = 25$$. To a number theorist studying divisibility by $$p = 5$$, the opposite is true: $$26 - 1 = 25 = 5^2$$ is divisible by a high power of $$5$$!
-
-Define the **$$5$$-adic absolute value** so that numbers divisible by high powers of $$5$$ are *small*: $$\vert 5^k \cdot m\vert_5 = 5^{-k}$$ (when $$5 \nmid m$$). Then:
-
-$$
-\vert 2 - 1\vert_5 = 1, \qquad \vert 26 - 1\vert_5 = \vert 25\vert_5 = \frac{1}{25} = 0.04, \qquad \vert 626 - 1\vert_5 = \vert 5^4\vert_5 = \frac{1}{625} = 0.0016.
-$$
-
-Completing the rationals $$\mathbb{Q}$$ under the usual distance gives the real line $$\mathbb{R}$$; completing $$\mathbb{Q}$$ under the $$p$$-adic distance gives the **$$p$$-adic field** $$\mathbb{Q}_p$$, a tree-like analytic universe where derivatives and integrals still exist. Packing $$\mathbb{R}$$ and every $$\mathbb{Q}_p$$ (for all primes $$p = 2, 3, 5, 7, \dots$$) into one unified ring produces the **adeles** $$\mathbb{A}$$.
-
-### 3. Harmonic Analysis on Matrix Groups (Automorphic Forms)
-Undergraduate Fourier series decompose any periodic function on the circle $$S^1$$ into pure waves $$e^{2\pi i n x}$$. **Modern harmonic analysis** replaces the circle with highly symmetric **matrix groups** (called *reductive groups*, such as $$\mathrm{GL}_n$$, $$\mathrm{SL}_n$$, or unitary groups $$U(n)$$) over $$\mathbb{R}$$ and $$\mathbb{Q}_p$$. The "fundamental harmonics" invariant under arithmetic symmetries on these groups are **automorphic forms**.
-
----
+Test the congruence $$x^2 + 1 \equiv 0 \pmod p$$ for small primes: it has no solution for $$p = 3, 7$$, whereas for $$p = 5$$ ($$2^2 + 1 = 5$$) and $$p = 13$$ ($$5^2 + 1 = 26$$) it does—precisely when $$p \equiv 1 \pmod 4$$. That elementary rule is the $$\mathrm{GL}_1$$ case of the **Langlands program**, which links solution counts of polynomial equations modulo $$p$$ to harmonic analysis on matrix groups. **Ngô Bảo Châu** received the 2010 Fields Medal for proving the **Fundamental Lemma**, a core identity needed for the trace formula comparing both sides.
 
 ## 1. The Langlands Program in One Page — Through Two Worked Examples
 
@@ -81,7 +30,7 @@ matched via compatible **$$L$$-functions**.
    - $$p = 7$$: testing $$0..6$$ gives no root → **no solution**.
    - $$p = 13$$: $$5^2 + 1 = 26 \equiv 0 \pmod{13}$$ → **solutions** ($$x = 5, 8$$).
 
-   The rule is startlingly clean: $$x^2 + 1 \equiv 0 \pmod p$$ has a solution if and only if $$p \equiv 1 \pmod 4$$! A purely **arithmetic** question is governed completely by a simple **periodic function** modulo 4 ($$+1$$ if $$p\equiv 1\pmod 4$$, $$-1$$ if $$p\equiv 3\pmod 4$$).
+   The rule is startlingly clean: $$x^2 + 1 \equiv 0 \pmod p$$ has a solution if and only if $$p \equiv 1 \pmod 4$$ A purely **arithmetic** question is governed completely by a simple **periodic function** modulo 4 ($$+1$$ if $$p\equiv 1\pmod 4$$, $$-1$$ if $$p\equiv 3\pmod 4$$).
 
 2. **Rank 2 ($$\mathrm{GL}_2$$ — Elliptic Curves and Modular Forms):** Consider the cubic curve $$E:\ y^2 + y = x^3 - x^2$$. For each prime $$p$$, let $$N_p$$ be the number of pairs $$(x, y) \in \mathbb{F}_p^2$$ on $$E$$ and set $$a_p = p - N_p$$. Computing for $$p = 2, 3, 5, 7, 11, \dots$$ yields the erratic-looking sequence $$-2, -1, 1, -2, 1, \dots$$ Now expand a purely analytic function (a weight-2 **modular form**):
 
@@ -89,7 +38,7 @@ matched via compatible **$$L$$-functions**.
    f(q) = q \prod_{n=1}^{\infty} (1 - q^n)^2 (1 - q^{11n})^2 = q - 2q^2 - q^3 + 2q^4 + q^5 + 2q^6 - 2q^7 - 2q^9 - 2q^{10} + q^{11} + \cdots
    $$
 
-   Look at the coefficients of $$q^p$$: at $$q^2$$ it is $$-2$$, at $$q^3$$ it is $$-1$$, at $$q^5$$ it is $$+1$$, at $$q^7$$ it is $$-2$$, at $$q^{11}$$ it is $$+1$$—**matching $$a_p$$ digit for digit!** (This is the Modularity Theorem that Andrew Wiles and collaborators proved to settle Fermat's Last Theorem.)
+   Look at the coefficients of $$q^p$$: at $$q^2$$ it is $$-2$$, at $$q^3$$ it is $$-1$$, at $$q^5$$ it is $$+1$$, at $$q^7$$ it is $$-2$$, at $$q^{11}$$ it is $$+1$$—**matching $$a_p$$ digit for digit.** (This is the Modularity Theorem that Andrew Wiles and collaborators proved to settle Fermat's Last Theorem.)
 
 A vivid metaphor to keep in mind: **Langlands** drew the highway map between arithmetic and analysis; **endoscopy** is the rulebook for changing lanes between matrix groups; and the **Fundamental Lemma** was the missing overpass without which huge stretches of highway stayed "conditional."
 
@@ -119,7 +68,7 @@ Here the **orbital integral** $$O_\gamma(f)$$ averages a test function $$f$$ ove
 
 *Figure. Without matching orbital integrals, endoscopic transfer remains conditional.*
 
-### Why does "endoscopy" appear? Check this $$2\times 2$$ example by hand!
+### Why does "endoscopy" appear? Check this $$2\times 2$$ example by hand.
 
 In $$\mathrm{GL}_2(\mathbb{R})$$, two matrices with the same characteristic polynomial (and distinct roots) are always similar. Drop down slightly to $$\mathrm{SL}_2(\mathbb{R})$$ (real $$2\times 2$$ matrices of determinant $$1$$) and look at two $$90^\circ$$ rotations in opposite directions:
 
@@ -133,7 +82,7 @@ $$
 \det(g) = ad - bc = -(a^2 + b^2) \le 0!
 $$
 
-You can **never** achieve $$\det(g) = +1$$! One stable conjugacy class over $$\mathbb{C}$$ splits into **two disjoint conjugacy classes** over $$\mathbb{R}$$ (and similarly over $$\mathbb{Q}_p$$). Summing their orbital integrals gives the smooth **stable orbital integral** $$SO_\gamma(f) = O_{\gamma_1}(f) + O_{\gamma_2}(f)$$, while their **difference** $$O_{\gamma_1}(f) - O_{\gamma_2}(f)$$ (a $$\kappa$$-orbital integral) looks like interference noise.
+You can **never** achieve $$\det(g) = +1$$ One stable conjugacy class over $$\mathbb{C}$$ splits into **two disjoint conjugacy classes** over $$\mathbb{R}$$ (and similarly over $$\mathbb{Q}_p$$). Summing their orbital integrals gives the smooth **stable orbital integral** $$SO_\gamma(f) = O_{\gamma_1}(f) + O_{\gamma_2}(f)$$, while their **difference** $$O_{\gamma_1}(f) - O_{\gamma_2}(f)$$ (a $$\kappa$$-orbital integral) looks like interference noise.
 
 Langlands and Shelstad discovered that this interference term on $$G$$ equals a stable orbital integral on a smaller **endoscopic group** $$H$$ (here $$H = \mathrm{SO}(2)$$), multiplied by a normalizing **transfer factor** $$\Delta(\gamma_H, \gamma)$$. For the global trace formulas of $$G$$ and $$H$$ to match, this must hold locally at almost every prime $$p$$ for the unit Hecke function:
 
@@ -148,7 +97,7 @@ That local identity is the **Fundamental Lemma**—an equality at individual pri
 ## 3. A Thirty-Year Relay Race
 
 - **1980s:** Robert Langlands and Diana Shelstad formulated transfer factors and the full Fundamental Lemma; Robert Kottwitz linked orbital integrals to point counts on algebraic varieties.
-- **1990s:** Thomas Hales proved $$\mathrm{Sp}_4$$ by heroic direct calculation; importantly, **Jean-Loup Waldspurger** proved a transfer theorem showing that if the Lie-algebra Fundamental Lemma holds over **characteristic-$$p$$ function fields** $$\mathbb{F}_q((t))$$ (where algebraic geometry thrives), it automatically implies the characteristic-$$0$$ ($$\mathbb{Q}_p$$) and group versions!
+- **1990s:** Thomas Hales proved $$\mathrm{Sp}_4$$ by heroic direct calculation; importantly, **Jean-Loup Waldspurger** proved a transfer theorem showing that if the Lie-algebra Fundamental Lemma holds over **characteristic-$$p$$ function fields** $$\mathbb{F}_q((t))$$ (where algebraic geometry thrives), it automatically implies the characteristic-$$0$$ ($$\mathbb{Q}_p$$) and group versions.
 - **Laumon–Ngô (2004):** Gérard Laumon and Ngô Bảo Châu proved the Fundamental Lemma for **unitary groups** $$U(n)$$ by introducing the **Hitchin fibration**, proving that geometry could conquer arbitrary rank $$n$$.
 - **Ngô Bảo Châu (2008 / *Publ. Math. IHÉS* 2010):** In *Le lemme fondamental pour les algèbres de Lie*, Ngô proved a general **Support Theorem** for the Hitchin fibration, settling the Fundamental Lemma for all reductive Lie algebras.
 
@@ -173,10 +122,10 @@ $$
 $$
 
 **Verify it by hand on two tiny shapes:**
-- Projective line $$\mathbb{P}^1$$ (the finite-field sphere): $$p$$ finite points $$\{0,\dots,p-1\}$$ plus $$1$$ point at infinity gives $$p + 1$$ points; cohomology lives in degree $$0$$ (trace $$1$$) and degree $$2$$ (trace $$p$$), summing to $$1 + p$$!
-- Elliptic curve $$E$$ (a 1-hole torus): degree-1 cohomology has dimension $$2$$ with Frobenius trace $$a_p$$, giving $$\#E(\mathbb{F}_p) = 1 - a_p + p$$!
+- Projective line $$\mathbb{P}^1$$ (the finite-field sphere): $$p$$ finite points $$\{0,\dots,p-1\}$$ plus $$1$$ point at infinity gives $$p + 1$$ points; cohomology lives in degree $$0$$ (trace $$1$$) and degree $$2$$ (trace $$p$$), summing to $$1 + p$$
+- Elliptic curve $$E$$ (a 1-hole torus): degree-1 cohomology has dimension $$2$$ with Frobenius trace $$a_p$$, giving $$\#E(\mathbb{F}_p) = 1 - a_p + p$$
 
-So to prove two integrals match, it suffices to prove the two geometric spaces carry the **same cohomology package**!
+So to prove two integrals match, it suffices to prove the two geometric spaces carry the **same cohomology package**.
 
 #### Step 3: Why one fiber isn't enough — and what the Hitchin fibration is
 An isolated affine Springer fiber is infinite-dimensional and badly singular. To understand the **Hitchin map** using first-year linear algebra, take all traceless $$2\times 2$$ matrices:
@@ -189,10 +138,10 @@ Above each base point $$t = a^2 + bc$$ sits a **fiber**:
 - For $$t \neq 0$$ (**smooth locus**): $$a^2 + bc = t$$ is a **smooth, regular surface**.
 - For $$t = 0$$ (**singular point**): $$a^2 + bc = 0$$ collapses into a **sharp cone** with a singularity at $$(0,0,0)$$.
 
-Ngô's **Hitchin fibration** is the global version of "matrix $$\mapsto$$ characteristic polynomial" for Higgs bundles on an algebraic curve $$C$$. Instead of staring at one ugly singular fiber alone, Ngô embeds it into the **entire family** of fibers over the Hitchin base $$\mathcal{A}$$—where fibers over the open smooth locus are clean abelian varieties (high-dimensional tori)!
+Ngô's **Hitchin fibration** is the global version of "matrix $$\mapsto$$ characteristic polynomial" for Higgs bundles on an algebraic curve $$C$$. Instead of staring at one ugly singular fiber alone, Ngô embeds it into the **entire family** of fibers over the Hitchin base $$\mathcal{A}$$—where fibers over the open smooth locus are clean abelian varieties (high-dimensional tori).
 
 #### Step 4: Ngô's Support Theorem — forcing the singular to obey the smooth
-Could extra "hidden" cohomology pieces appear strictly over the singular locus, invisible from the smooth open set? Combining the symmetry action on Hitchin fibers with the Beilinson–Bernstein–Deligne–Gabber decomposition theorem, Ngô proved his **Support Theorem**: *no hidden cohomology pieces can escape the smooth locus!* Every cohomological piece—even over the most singular fibers—is completely determined by the smooth open set, where comparing $$G$$ and its endoscopic group $$H$$ becomes transparent. Frobenius traces match, and the **Fundamental Lemma** follows!
+Could extra "hidden" cohomology pieces appear strictly over the singular locus, invisible from the smooth open set? Combining the symmetry action on Hitchin fibers with the Beilinson–Bernstein–Deligne–Gabber decomposition theorem, Ngô proved his **Support Theorem**: *no hidden cohomology pieces can escape the smooth locus.* Every cohomological piece—even over the most singular fibers—is completely determined by the smooth open set, where comparing $$G$$ and its endoscopic group $$H$$ becomes transparent. Frobenius traces match, and the **Fundamental Lemma** follows.
 
 $$
 \text{$$p$$-adic orbital integral}
@@ -269,34 +218,7 @@ Kapustin and Witten (2007) interpreted geometric Langlands through **S-duality**
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos and primary sources for **orientation and research culture**, not as substitutes for reading the collection essay or primary papers. Full ranking and Mode B notes: `research/video-research/Langlands_Program/`.
-
-**Recommended order**
-
-1. **Orientation** — Quanta, *The Biggest Project in Modern Mathematics* (Langlands overview): [YouTube](https://www.youtube.com/watch?v=_bJeKUosqoY).  
-2. **Orientation / culture** — Numberphile, *The Langlands Program* (Edward Frenkel, ~63 min): [YouTube](https://www.youtube.com/watch?v=4dyytPboqvE) · [page](https://www.numberphile.com/videos/the-langlands-program).  
-3. **Core research** — B. C. Ngô, orbital integrals / moduli (IHÉS series, part 1/3): [YouTube](https://www.youtube.com/watch?v=74aq5gIDrFQ).  
-4. **Optional** — Frenkel Abel Prize lecture on Langlands: [YouTube](https://www.youtube.com/watch?v=b8e_HMEwKIY); Wiles (Oxford) on the Langlands programme: [YouTube](https://www.youtube.com/watch?v=ZFOPxZtlkig).
-
-**Status reminder:** Fundamental Lemma **proved** (Laumon–Ngô special case; Ngô general). The broader Langlands program remains largely open. Do not confuse Ngô’s lemma with “Langlands finished.”
-
----
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/Langlands_Program/transcripts/` · status: `research/video-research/Langlands_Program/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/Langlands_Program_74aq5gIDrFQ_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
 ## References and further reading
-
-
-Full URL bibliography from video research (including secondary finds): `research/video-research/Langlands_Program/references.md`.
 
 ### Complete URL list (audit)
 
@@ -319,8 +241,6 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### Research pack
 
-17. Related lesson: pack: `research/video-research/Langlands_Program/` (`README.md`, `analysis.md`, `learning_path.md`, `references.md`).
-
 1. **IMU Fields Medals 2010** materials on Ngô Bảo Châu.  
 2. **B. C. Ngô** (2010). *Le lemme fondamental pour les algèbres de Lie*. *Publ. Math. IHÉS*.  
 3. **G. Laumon & B. C. Ngô** — work on the Fundamental Lemma for unitary groups (2004 era).  
@@ -332,14 +252,7 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ---
 
-## Further directions
-
-- Watch a one-hour survey on endoscopy aimed at non-specialists.  
-- Revisit modularity of elliptic curves as another Langlands landmark with a completely different proof culture.  
-- For the ambitious: transfer factors of Langlands–Shelstad as the “dictionary coefficients” next to the lemma.  
-- Read alongside [Scholze]({{ site.baseurl }}/contents/en/chapter02/02_06_Scholze_Perfectoid/) to compare two different ways geometry enters arithmetic.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [The Biggest Project in Modern Mathematics](https://www.youtube.com/watch?v=_bJeKUosqoY) — Quanta Magazine, English. Watch first. Accessible overview of the Langlands program before diving into the lesson.
 - [The Langlands Program - Numberphile](https://www.youtube.com/watch?v=4dyytPboqvE) — Numberphile, English. Edward Frenkel explains the core ideas of the Langlands program once the main claim is in view.
