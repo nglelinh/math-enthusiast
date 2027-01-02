@@ -115,7 +115,7 @@ About 3 min 8 s. It covers pulling out $$k$$ as a common factor: $$n!+k=k\left(\
 
 ## Part II — Cantor: the reals are uncountable
 
-### From Hilbert’s Infinite Hotel to a Shocking Theorem
+### From Hilbert’s Infinite Hotel to a Surprising Theorem
 
 Before the late nineteenth century, most thinkers treated "infinity" as a single undifferentiated size. **Hilbert’s Hotel** illustrates why: a hotel with infinitely many rooms numbered $$1, 2, 3, \ldots$$—even when completely full—can always accommodate one more guest (move guest $$n$$ to room $$n+1$$), or even an infinite busload of new guests (move guest $$n$$ to room $$2n$$, freeing every odd room). Using clever room assignments, we can fit all integers $$\mathbb{Z}$$ and even all rational numbers $$\mathbb{Q}$$ into rooms $$1, 2, 3, \ldots$$.
 
@@ -127,7 +127,7 @@ The set of real numbers is uncountable: there is no bijection between $$\mathbb{
 
 ### Historical and conceptual setting
 
-Georg Cantor’s diagonal argument (late nineteenth century) forced mathematics to accept **different sizes of infinity**. Countable infinity—the size of the natural numbers, integers, and even the rationals—is not the only infinite cardinality. The continuum of real numbers is strictly larger. This was philosophically shocking and technically fertile: it launched modern set theory, clarified the meaning of “most” reals, and seeded diagonal methods across logic and computer science.
+Georg Cantor’s diagonal argument (late nineteenth century) forced mathematics to accept **different sizes of infinity**. Countable infinity—the size of the natural numbers, integers, and even the rationals—is not the only infinite cardinality. The continuum of real numbers is strictly larger. This was philosophically unsettling and technically fertile: it launched modern set theory, clarified the meaning of “most” reals, and seeded diagonal methods across logic and computer science.
 
 ### The idea
 
@@ -222,7 +222,7 @@ A good proof-idea narrative (about 300–500 words) includes:
 5. **What is not claimed** (one hygiene caveat: $$N$$ may be composite; decimals may be non-unique).  
 6. **One sentence on importance** (infinitude of primes; sizes of infinity / diagonal method).
 
-Grade the *clarity of the skeleton*, not ornamental history. A beautiful paragraph of biography cannot replace a correct modular step.
+Grade the *clarity of the skeleton*, not ornamental history. A polished paragraph of biography cannot replace a correct modular step.
 
 ---
 

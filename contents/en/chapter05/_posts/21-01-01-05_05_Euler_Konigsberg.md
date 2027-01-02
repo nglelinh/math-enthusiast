@@ -103,7 +103,7 @@ $$
 A \xrightarrow{\text{bridge } 1} B \xrightarrow{\text{bridge } 2} A \xrightarrow{\text{bridge } 3} C \xrightarrow{\text{bridge } 4} A \xrightarrow{\text{bridge } 5} D \xrightarrow{\text{bridge } 6} B \xrightarrow{\text{new bridge}} C \xrightarrow{\text{bridge } 7} D.
 $$
 
-Count the edges: all 8 bridges crossed exactly once. (Remarkably, bombing during World War II destroyed two of the original bridges in Kaliningrad, reducing the odd-degree count to $$2$$—so today an open Eulerian walk really is possible.)
+Count the edges: all 8 bridges crossed exactly once. (Incidentally, bombing during World War II destroyed two of the original bridges in Kaliningrad, reducing the odd-degree count to $$2$$—so today an open Eulerian walk really is possible.)
 
 ### Worked Check 3: Assembling DNA Genomes via de Bruijn Graphs
 Modern DNA sequencers shatter a genome into millions of tiny overlapping reads. Suppose a sequencer hands you four unordered 3-letter fragments (3-mers): `TGC`, `AAT`, `GCT`, `ATG`. How do you reconstruct the original strand?

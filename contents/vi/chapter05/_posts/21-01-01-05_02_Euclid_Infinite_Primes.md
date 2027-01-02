@@ -8,7 +8,7 @@ categories:
 - chapter05
 ---
 
-Lấy sáu số nguyên tố đầu tiên nhân lại rồi cộng $$1$$: $$2\cdot 3\cdot 5\cdot 7\cdot 11\cdot 13 + 1 = 30\,031$$. Số $$30\,031$$ **không** phải số nguyên tố — nó phân tích thành $$59 \times 509$$ — nhưng cả hai ước nguyên tố $$59$$ và $$509$$ đều nằm ngoài danh sách ban đầu. Đúng phép dựng đó là chứng minh của Euclid rằng tập số nguyên tố là vô hạn: với mọi danh sách hữu hạn $$p_1,\dots,p_k$$, mọi ước nguyên tố của $$N = p_1\cdots p_k + 1$$ đều buộc phải là một số nguyên tố mới.
+Lấy sáu số nguyên tố đầu tiên nhân lại rồi cộng $$1$$: $$2\cdot 3\cdot 5\cdot 7\cdot 11\cdot 13 + 1 = 30\,031$$. Số $$30\,031$$ **không** phải số nguyên tố: nó phân tích thành $$59 \times 509$$, nhưng cả hai ước nguyên tố $$59$$ và $$509$$ đều nằm ngoài danh sách ban đầu. Đúng phép dựng đó là chứng minh của Euclid rằng tập số nguyên tố là vô hạn: với mọi danh sách hữu hạn $$p_1,\dots,p_k$$, mọi ước nguyên tố của $$N = p_1\cdots p_k + 1$$ đều buộc phải là một số nguyên tố mới.
 
 ## Phần I. Euclid: có vô hạn số nguyên tố
 
@@ -16,7 +16,7 @@ Lấy sáu số nguyên tố đầu tiên nhân lại rồi cộng $$1$$: $$2\cd
 
 Trong đời thường, mọi bảng liệt kê đều có cảm giác hữu hạn: bảng tuần hoàn có hơn một trăm nguyên tố hóa học, bảng chữ cái có vài chục ký tự. Khi quan sát dãy số nguyên tố $$2, 3, 5, 7, 11, 13, \ldots$$ ngày càng thưa dần khi đi lên các số rất lớn, một người hoài nghi hoàn toàn có lý khi đặt câu hỏi: *"Biết đâu đến một ngưỡng khổng lồ nào đó, mọi số nguyên lớn hơn đều chỉ là tổ hợp nhân của các số nguyên tố đã xuất hiện trước đó?"*
 
-Ta không thể bác bỏ người hoài nghi chỉ bằng cách chạy máy tính tìm thêm vài triệu số nguyên tố mới — vì họ luôn có thể đáp: *"Thế thì danh sách dừng lại ngay sau số bạn vừa tìm."* Muốn dập tắt nghi ngờ mãi mãi, ta cần một cỗ máy biến **bất kỳ** danh sách hữu hạn nào thành bằng chứng cho thấy nó còn thiếu.
+Ta không thể bác bỏ người hoài nghi chỉ bằng cách chạy máy tính tìm thêm vài triệu số nguyên tố mới, vì họ luôn có thể đáp: *"Thế thì danh sách dừng lại ngay sau số bạn vừa tìm."* Muốn dập tắt nghi ngờ mãi mãi, ta cần một cỗ máy biến **bất kỳ** danh sách hữu hạn nào thành bằng chứng cho thấy nó còn thiếu.
 
 ### Định lý
 
@@ -54,7 +54,7 @@ Video dài khoảng 5 phút 17 giây. Nội dung: số nguyên tố sáng lên d
 
 ### Giải thích: kiểm tra bằng tay cỗ máy Euclid và mở rộng sang cấp số cộng
 
-Để thấy rõ vì sao "dư 1" đánh sập mọi danh sách hữu hạn — và vì sao $$N$$ **không cần** phải là số nguyên tố — hãy cầm bút tính trực tiếp từng trường hợp:
+Để thấy rõ vì sao "dư 1" đánh sập mọi danh sách hữu hạn, và vì sao $$N$$ **không cần** phải là số nguyên tố. Hãy cầm bút tính trực tiếp từng trường hợp:
 
 1. **Bước 1 — Chạy thử trên các danh sách nhỏ:**
 
@@ -64,7 +64,7 @@ Video dài khoảng 5 phút 17 giây. Nội dung: số nguyên tố sáng lên d
 | $$\{2, 3\}$$ | $$6$$ | $$7$$ | Nguyên tố | $$7$$ |
 | $$\{2, 3, 5\}$$ | $$30$$ | $$31$$ | Nguyên tố | $$31$$ |
 | $$\{2, 3, 5, 7, 11\}$$ | $$2310$$ | $$2311$$ | Nguyên tố | $$2311$$ |
-| $$\{2, 3, 5, 7, 11, 13\}$$ | $$30030$$ | $$30031$$ | $$59 \times 509$$ (hợp số.) | $$59$$ và $$509$$ |
+| $$\{2, 3, 5, 7, 11, 13\}$$ | $$30030$$ | $$30031$$ | $$59 \times 509$$ (hợp số) | $$59$$ và $$509$$ |
 
 2. **Bước 2 — Kiểm tra bằng tay trường hợp hợp số đầu tiên ($$30031$$):**
    - Nhân thử: $$2 \times 3 = 6$$; $$6 \times 5 = 30$$; $$30 \times 7 = 210$$; $$210 \times 11 = 2310$$; $$2310 \times 13 = 30030$$. Cộng $$1$$ ra $$N = 30031$$.
@@ -77,7 +77,7 @@ Video dài khoảng 5 phút 17 giây. Nội dung: số nguyên tố sáng lên d
    M = 4 p_1 p_2 \cdots p_m - 1.
    $$
    - Thử bằng tay với $$\{3, 7\}$$: $$M = 4 \cdot 3 \cdot 7 - 1 = 83$$ (nguyên tố dạng $$4k+3$$).
-   - Thử bằng tay với $$\{3, 7, 11\}$$: $$M = 4 \cdot 3 \cdot 7 \cdot 11 - 1 = 923 = 13 \times 71$$. Lưu ý $$13 \equiv 1 \pmod 4$$ nhưng $$71 \equiv 3 \pmod 4$$ Vì tích các số dạng $$4k+1$$ luôn có dạng $$4k+1$$, mà $$M \equiv 3 \pmod 4$$, nên $$M$$ **bắt buộc** phải có ít nhất một ước nguyên tố $$q \equiv 3 \pmod 4$$. Hơn nữa $$M \equiv -1 \pmod{p_i}$$, nên $$q$$ nằm ngoài danh sách. Chỉ một phép kiểm tra tay đã cho thấy kỹ thuật Euclid là cả một phương pháp chứ không phải mẹo dùng một lần.
+   - Thử bằng tay với $$\{3, 7, 11\}$$: $$M = 4 \cdot 3 \cdot 7 \cdot 11 - 1 = 923 = 13 \times 71$$. Lưu ý $$13 \equiv 1 \pmod 4$$ nhưng $$71 \equiv 3 \pmod 4$$. Vì tích các số dạng $$4k+1$$ luôn có dạng $$4k+1$$, mà $$M \equiv 3 \pmod 4$$, nên $$M$$ **bắt buộc** phải có ít nhất một ước nguyên tố $$q \equiv 3 \pmod 4$$. Hơn nữa $$M \equiv -1 \pmod{p_i}$$, nên $$q$$ nằm ngoài danh sách. Chỉ một phép kiểm tra tay đã cho thấy kỹ thuật Euclid là cả một phương pháp chứ không phải mẹo dùng một lần.
 
 ### Ý tưởng chứng minh *là* gì
 
@@ -111,9 +111,9 @@ Video dài khoảng 3 phút 8 giây. Nội dung: ở đây ta đặt $$k$$ làm 
 
 ### Từ nghịch lý Khách sạn Vô hạn đến định lý
 
-Trước thế kỷ XIX, ngay cả những bộ óc vĩ đại cũng thường coi "vô hạn" là một khối duy nhất: đã vô hạn thì cái nào cũng lớn như nhau. Trực giác này càng được củng cố bởi **Nghịch lý Khách sạn Hilbert**: một khách sạn có vô hạn phòng đánh số $$1, 2, 3, \ldots$$ dù đã kín chỗ vẫn luôn đón thêm được một khách mới (mỗi khách ở phòng $$n$$ dọn sang phòng $$n+1$$), thậm chí đón thêm được cả một chuyến xe buýt chở vô hạn khách mới (mỗi khách cũ dọn sang phòng $$2n$$, nhường toàn bộ phòng lẻ cho khách mới). Bằng cách sắp xếp khéo léo như thế, ta nhét gọn cả tập số nguyên $$\mathbb{Z}$$ lẫn tập số hữu tỷ $$\mathbb{Q}$$ vào đúng những căn phòng đánh số $$1, 2, 3, \ldots$$.
+Trước thế kỷ XIX, ngay cả những nhà toán học lớn cũng thường coi "vô hạn" là một khối duy nhất: đã vô hạn thì cái nào cũng lớn như nhau. Trực giác này càng được củng cố bởi **Nghịch lý Khách sạn Hilbert**: một khách sạn có vô hạn phòng đánh số $$1, 2, 3, \ldots$$ dù đã kín chỗ vẫn luôn đón thêm được một khách mới (mỗi khách ở phòng $$n$$ dọn sang phòng $$n+1$$), thậm chí đón thêm được cả một chuyến xe buýt chở vô hạn khách mới (mỗi khách cũ dọn sang phòng $$2n$$, nhường toàn bộ phòng lẻ cho khách mới). Bằng cách sắp xếp khéo léo như thế, ta nhét gọn cả tập số nguyên $$\mathbb{Z}$$ lẫn tập số hữu tỷ $$\mathbb{Q}$$ vào đúng những căn phòng đánh số $$1, 2, 3, \ldots$$.
 
-Câu hỏi tự nhiên nảy sinh: *liệu có thể làm điều tương tự cho mọi số thực trong khoảng $$(0,1)$$ không?* Georg Cantor chứng minh rằng **không** — có một loại vô hạn "dày đặc" đến mức làm vỡ tung cả Khách sạn Hilbert.
+Câu hỏi tự nhiên nảy sinh: *liệu có thể làm điều tương tự cho mọi số thực trong khoảng $$(0,1)$$ không?* Georg Cantor chứng minh rằng **không**: có một loại vô hạn "dày đặc" đến mức làm vỡ tung cả Khách sạn Hilbert.
 
 ### Định lý
 
@@ -182,7 +182,7 @@ Kiểm tra trực tiếp: $$d \neq r_1$$ (chữ số 1 là $$4 \neq 3$$), $$d \n
 
 ### Những kết quả kế thừa ý tưởng
 
-Định lý bất toàn của Gödel, tính không quyết định được của bài toán dừng (Turing), và nhiều lập luận đường chéo khác trong logic và khoa học máy tính có chung một thao tác: *với mọi danh sách được cho là chứa hết lời giải, dựng một phản ví dụ bằng cách đổi trên đường chéo.* Khi thấy Euclid và Cantor cạnh nhau, bạn sẽ bắt đầu nhận ra "phép dựng thoát ra" là một họ phương pháp, không phải những mẹo rời rạc.
+Định lý bất toàn của Gödel, tính không quyết định được của bài toán dừng (Turing), và nhiều lập luận đường chéo khác trong logic và khoa học máy tính có chung một thao tác: *với mọi danh sách được cho là chứa hết lời giải, dựng một phản ví dụ bằng cách đổi trên đường chéo.* Khi thấy Euclid và Cantor cạnh nhau, ta sẽ bắt đầu nhận ra "phép dựng thoát ra" là một họ phương pháp, không phải những mẹo rời rạc.
 
 ---
 

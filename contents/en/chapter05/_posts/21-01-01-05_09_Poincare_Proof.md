@@ -54,7 +54,7 @@ $$
 Yet on the two most important model shapes—a **round sphere** and a **cylindrical neck**—it collapses immediately to a first-year calculus ODE you can solve by hand in ten seconds.
 
 ### Worked Check 1: How a Round 3-Sphere $$S^3$$ Shrinks Under Ricci Flow
-Take a round 3-sphere of radius $$r(t)$$ with metric $$g(t) = r(t)^2 g_{\text{unit}}$$. A remarkable geometric fact is that the Ricci tensor of a round 3-sphere is **scale-invariant** and equals $$\operatorname{Ric}(g) = 2\, g_{\text{unit}}$$. Plugging straight into Ricci flow gives:
+Take a round 3-sphere of radius $$r(t)$$ with metric $$g(t) = r(t)^2 g_{\text{unit}}$$. A useful geometric fact is that the Ricci tensor of a round 3-sphere is **scale-invariant** and equals $$\operatorname{Ric}(g) = 2\, g_{\text{unit}}$$. Plugging straight into Ricci flow gives:
 
 $$
 \frac{d\bigl(r(t)^2\bigr)}{dt}\, g_{\text{unit}} \;=\; -2\bigl(2\, g_{\text{unit}}\bigr) \;\implies\; \frac{d(r^2)}{dt} = -4.

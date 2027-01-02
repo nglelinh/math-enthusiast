@@ -138,7 +138,7 @@ Terence Tao, in a [Big Think conversation](https://www.youtube.com/watch?v=OOMx2
 1. **“Non-terminating decimal ⇒ irrational.”** — False; $$1/3$$ terminates only in the sense of repeating.  
 2. **“Lowest terms is optional decoration.”** — Without minimality or descent, “both even” is not yet a contradiction.  
 3. **“The proof shows $$\sqrt{2}$$ cannot be approximated by rationals.”** — False; rationals approximate it arbitrarily well.  
-4. **“$$p^2$$ even implies $$p$$ even” is special magic for 2.”** — For prime moduli the analogue is Euclid’s lemma.  
+4. **“$$p^2$$ even implies $$p$$ even” is special to 2.”** — For prime moduli the analogue is Euclid’s lemma.  
 5. **“Idea of proof means skip the odd-square lemma.”** — That lemma *is* the idea’s hinge; name it.
 
 ---

@@ -9,7 +9,7 @@ categories:
 ---
 Vào cuối thế kỷ XIX, khi nhà toán học Đức **Georg Cantor** tuyên bố rằng có những cái vô hạn *lớn hơn hẳn* những cái vô hạn khác, giới toán học đã nổ ra một cuộc tranh cãi dữ dội. Leopold Kronecker gọi ông là "kẻ làm hư hỏng thanh niên", còn Henri Poincaré ví lý thuyết tập hợp của ông như một "căn bệnh" mà toán học sẽ sớm khỏi. Nhưng David Hilbert lại thốt lên câu nói bất hủ: *"Không ai có thể đuổi chúng ta ra khỏi thiên đường mà Cantor đã tạo nên."*
 
-Điều gì khiến một lập luận chỉ dài chưa đầy nửa trang giấy lại gây chấn động đến thế? Cantor đặt ra một câu hỏi tưởng chừng ngây thơ: trên một đoạn thẳng bé xíu từ $$0$$ đến $$1$$, liệu có nhiều điểm hơn toàn bộ tập hợp các số đếm $$1, 2, 3, \ldots$$ trải dài tới vô cùng hay không? Câu trả lời của ông — **lập luận đường chéo** — chứng minh rằng tập số thực **không đếm được**: mọi nỗ lực xếp các số thực thành một dãy $$r_1, r_2, r_3, \ldots$$ đều chắc chắn bỏ sót.
+Điều gì khiến một lập luận chỉ dài chưa đầy nửa trang giấy lại có sức nặng đến thế? Cantor đặt ra một câu hỏi tưởng chừng ngây thơ: trên một đoạn thẳng bé xíu từ $$0$$ đến $$1$$, liệu có nhiều điểm hơn toàn bộ tập hợp các số đếm $$1, 2, 3, \ldots$$ trải dài tới vô cùng hay không? Câu trả lời của ông, **lập luận đường chéo**, chứng minh rằng tập số thực **không đếm được**: mọi nỗ lực xếp các số thực thành một dãy $$r_1, r_2, r_3, \ldots$$ đều chắc chắn bỏ sót.
 
 Có thể nhớ toàn bộ tinh thần bài học bằng một câu: *với bất kỳ danh sách số thực nào được cho là đầy đủ, ta dựng một số thực khác phần tử thứ $$n$$ ở đúng vị trí thứ $$n$$.*
 
@@ -21,7 +21,7 @@ Có thể nhớ toàn bộ tinh thần bài học bằng một câu: *với bấ
 
 Tập $$S$$ **đếm được** nếu nó hữu hạn, hoặc có song ánh giữa $$S$$ và tập số tự nhiên $$\mathbb{N}$$. Với tập vô hạn, điều đó có nghĩa là ta có thể phát "số thứ tự phòng" $$1, 2, 3, \ldots$$ cho các phần tử thành một dãy $$s_1, s_2, s_3, \ldots$$ sao cho không một phần tử nào bị bỏ rơi mãi mãi.
 
-Hãy nhìn một nghịch lý đời thường quen thuộc: **Khách sạn Vô hạn Hilbert**. Dù tất cả các phòng đánh số $$1, 2, 3, \ldots$$ đã đầy khách, người lễ tân vẫn xếp chỗ được cho mọi số nguyên $$\mathbb{Z}$$ (xếp $$0, 1, -1, 2, -2, \ldots$$) và thậm chí cho toàn bộ tập số hữu tỷ dương $$\mathbb{Q}^+$$. "Đếm được" không có nghĩa là con người đủ kiên nhẫn đếm đến hết, mà là *tồn tại* một sơ đồ đánh số theo nghĩa toán học. Điều bất ngờ của định lý dưới đây là: tập số thực $$\mathbb{R}$$ lớn đến mức không một sơ đồ đánh số nào — dù khéo léo đến đâu — có thể chứa nổi.
+Hãy nhìn một nghịch lý đời thường quen thuộc: **Khách sạn Vô hạn Hilbert**. Dù tất cả các phòng đánh số $$1, 2, 3, \ldots$$ đã đầy khách, người lễ tân vẫn xếp chỗ được cho mọi số nguyên $$\mathbb{Z}$$ (xếp $$0, 1, -1, 2, -2, \ldots$$) và thậm chí cho toàn bộ tập số hữu tỷ dương $$\mathbb{Q}^+$$. "Đếm được" không có nghĩa là con người đủ kiên nhẫn đếm đến hết, mà là *tồn tại* một sơ đồ đánh số theo nghĩa toán học. Điểm chính của định lý dưới đây là: tập số thực $$\mathbb{R}$$ lớn đến mức không một sơ đồ đánh số nào, dù khéo léo đến đâu, có thể chứa nổi.
 
 ---
 
@@ -141,7 +141,7 @@ Ta dựng tập đường chéo $$D = \{x \in X : x \notin f(x)\}$$ bằng cách
 - Với $$x = 2$$: $$2 \notin f(2) = \{3\}$$ → **đưa $$2$$ vào $$D$$**.
 - Với $$x = 3$$: $$3 \in f(3) = \{1, 3\}$$ → **không** đưa $$3$$ vào $$D$$.
 
-Kết quả: $$D = \{2\}$$. Kiểm tra ngay: $$D \neq f(1)$$ (khác ở phần tử $$1$$), $$D \neq f(2)$$ (khác ở phần tử $$2$$), $$D \neq f(3)$$ (khác ở phần tử $$3$$). Tập $$D$$ chắc chắn bị bỏ sót — và phép kiểm tra này hoạt động y hệt cho cả tập vô hạn.
+Kết quả: $$D = \{2\}$$. Kiểm tra ngay: $$D \neq f(1)$$ (khác ở phần tử $$1$$), $$D \neq f(2)$$ (khác ở phần tử $$2$$), $$D \neq f(3)$$ (khác ở phần tử $$3$$). Tập $$D$$ chắc chắn bị bỏ sót, và phép kiểm tra này hoạt động y hệt cho cả tập vô hạn.
 
 ---
 
@@ -149,7 +149,7 @@ Kết quả: $$D = \{2\}$$. Kiểm tra ngay: $$D \neq f(1)$$ (khác ở phần t
 
 Số $$d$$ **phụ thuộc vào danh sách**, và đó là điểm mạnh: người hoài nghi đưa ra danh sách nào thì đường chéo trả lời đúng cho danh sách đó. Không có một số thực "vắng mặt" cố định cho mọi danh sách. Điều đúng là: *với mọi danh sách, tồn tại* một số thực không có trong danh sách đó. Thứ tự của các lượng từ ở đây rất quan trọng.
 
-Nếu người hoài nghi phản biện: *"Thế thì tôi nhét thêm số $$d$$ của bạn lên đầu danh sách thành $$r_0$$ là xong chứ gì?"* — thì ta chỉ việc chạy lại đúng thao tác đường chéo trên danh sách mới, và một số $$d'$$ mới tinh lại thoát ra. Cùng tinh thần với Euclid: số $$N=P+1$$ phụ thuộc vào danh sách số nguyên tố ta giả định, và các ước nguyên tố của nó nằm *ngoài* danh sách ấy.
+Nếu người hoài nghi phản biện: *"Thế thì tôi nhét thêm số $$d$$ của bạn lên đầu danh sách thành $$r_0$$ là xong chứ gì?"* thì ta chỉ việc chạy lại đúng thao tác đường chéo trên danh sách mới, và một số $$d'$$ mới tinh lại thoát ra. Cùng tinh thần với Euclid: số $$N=P+1$$ phụ thuộc vào danh sách số nguyên tố ta giả định, và các ước nguyên tố của nó nằm *ngoài* danh sách ấy.
 
 ---
 

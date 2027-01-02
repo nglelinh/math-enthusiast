@@ -80,7 +80,7 @@ $$
 \mathrm{Prov}_T(n) \;:\iff\; \exists m\, \mathrm{Proof}_T(m, n).
 $$
 
-Something astonishing has happened: $$T$$, designed only to talk about numbers, can now talk about **proofs of statements about numbers**, because proofs have become numbers.
+Something unexpected has happened: $$T$$, designed only to talk about numbers, can now talk about **proofs of statements about numbers**, because proofs have become numbers.
 
 ---
 
@@ -163,7 +163,7 @@ Cantor’s diagonal builds a real that escapes every list. Turing’s diagonal b
 - construct an object that disagrees on the diagonal;  
 - conclude no complete effective solution exists inside the given framework.
 
-Understanding Cantor makes Gödel’s strategy feel less like a magic trick and more like a high-precision cousin.
+Understanding Cantor makes Gödel’s strategy feel less like a trick and more like a high-precision cousin.
 
 ---
 

@@ -7,7 +7,7 @@ lang: vi
 categories:
 - chapter05
 ---
-Vào những buổi chiều Chủ nhật thế kỷ XVIII ở thành phố Königsberg bên dòng sông Pregel (nay là Kaliningrad), người dân có một thú tiêu khiển quen thuộc: vừa tản bộ vừa đánh cược xem có ai tìm ra được lộ trình **đi qua cả bảy cây cầu của thành phố, mỗi cây cầu đúng một lần** hay không. Nhiều người đã đi mòn gót giày, vẽ chi chít bản đồ, thử hết đường này sang ngõ nọ nhưng lần nào cũng bị kẹt ở cây cầu cuối cùng — hoặc buộc phải quay lại một cây cầu đã đi qua.
+Vào những buổi chiều Chủ nhật thế kỷ XVIII ở thành phố Königsberg bên dòng sông Pregel (nay là Kaliningrad), người dân có một thú tiêu khiển quen thuộc: vừa tản bộ vừa đánh cược xem có ai tìm ra được lộ trình **đi qua cả bảy cây cầu của thành phố, mỗi cây cầu đúng một lần** hay không. Nhiều người đã đi mòn gót giày, vẽ chi chít bản đồ, thử hết đường này sang ngõ nọ nhưng lần nào cũng bị kẹt ở cây cầu cuối cùng, hoặc buộc phải quay lại một cây cầu đã đi qua.
 
 Khi câu đố ấy được gửi đến **Leonhard Euler** ở St. Petersburg, ban đầu ông nghĩ đây chỉ là một trò tiêu khiển tầm thường không dính dáng gì đến toán học. Nhưng rồi Euler chợt nhận ra: ta chẳng cần đặt chân tới Königsberg, cũng chẳng cần biết cây cầu nào dài bao nhiêu mét hay dòng sông uốn lượn ra sao. Bằng cách **vứt bỏ toàn bộ hình học đo đạc** để chỉ giữ lại các chấm và đoạn nối, Euler không chỉ chứng minh câu đố là bất khả thi vào năm 1736, mà còn khai sinh ra cả một ngành toán học hoàn toàn mới: **lý thuyết đồ thị**.
 
@@ -17,9 +17,9 @@ Khi câu đố ấy được gửi đến **Leonhard Euler** ở St. Petersburg,
 
 ## 1. Câu đố lịch sử — và trò chơi vẽ một nét đời thường
 
-Trước khi nhìn vào bản đồ Königsberg, hãy nghĩ đến một câu đố quen thuộc thời tiểu học: **vẽ hình chiếc phong bì (hoặc ngôi nhà có hai đường chéo chữ X bên trong) bằng một nét liền không nhấc bút, không tô đè nét nào**. Nếu bạn từng thử, hẳn bạn nhận ra một "nghịch lý" kỳ lạ: nếu xuất phát từ đỉnh mái nhà thì loay hoay mãi không xong, nhưng chỉ cần đặt bút ở một trong hai góc đáy của bức tường thì lại vẽ trơn tru trong một lần.
+Trước khi nhìn vào bản đồ Königsberg, hãy nghĩ đến một câu đố quen thuộc thời tiểu học: **vẽ hình chiếc phong bì (hoặc ngôi nhà có hai đường chéo chữ X bên trong) bằng một nét liền không nhấc bút, không tô đè nét nào**. Nếu ta từng thử, hẳn ta nhận ra một "nghịch lý": nếu xuất phát từ đỉnh mái nhà thì loay hoay mãi không xong, nhưng chỉ cần đặt bút ở một trong hai góc đáy của bức tường thì lại vẽ trơn tru trong một lần.
 
-Tại sao điểm xuất phát lại quan trọng đến thế? Vì mỗi khi ngòi bút đi *ngang qua* một giao điểm trung gian, nó phải tốn **một nét đi vào** và **một nét đi ra** — tức là các nét tại mọi giao điểm trung gian luôn bị tiêu thụ thành từng cặp (số chẵn). Chỉ có hai điểm duy nhất được phép có số nét lẻ: điểm đặt bút ban đầu và điểm nhấc bút cuối cùng. Ở hình chiếc phong bì, hai góc đáy có đúng $$3$$ nét (số lẻ), các điểm còn lại đều chẵn — nên bạn *bắt buộc* phải bắt đầu ở một góc đáy và kết thúc ở góc đáy kia.
+Tại sao điểm xuất phát lại quan trọng đến thế? Vì mỗi khi ngòi bút đi *ngang qua* một giao điểm trung gian, nó phải tốn **một nét đi vào** và **một nét đi ra**, tức là các nét tại mọi giao điểm trung gian luôn bị tiêu thụ thành từng cặp (số chẵn). Chỉ có hai điểm duy nhất được phép có số nét lẻ: điểm đặt bút ban đầu và điểm nhấc bút cuối cùng. Ở hình chiếc phong bì, hai góc đáy có đúng $$3$$ nét (số lẻ), các điểm còn lại đều chẵn, nên ta *bắt buộc* phải bắt đầu ở một góc đáy và kết thúc ở góc đáy kia.
 
 Bố cục Königsberg cũng chính là bài toán vẽ một nét ở quy mô thành phố: bốn vùng đất (hai bờ sông và hai hòn đảo) nối với nhau bằng bảy cây cầu. Bài báo năm 1736 của Euler thường được xem là văn bản mở đường cho lý thuyết đồ thị, và cũng cho khía cạnh tổ hợp của tôpô: những tính chất vẫn giữ nguyên khi ta bỏ qua hình dạng.
 
@@ -101,17 +101,17 @@ Cộng tổng cả 4 hàng: $$5 + 3 + 3 + 3 = 14 = 2 \times 7$$ (khớp chuẩn 
 ### Ví dụ cầm tay 2: Nếu thành phố xây thêm ĐÚNG 1 cây mối liên hệ Bờ Bắc $$B$$ và Bờ Nam $$C$$ thì sao?
 Ta chỉ việc cộng $$+1$$ vào ô $$(B, C)$$ và $$(C, B)$$ trong ma trận $$M$$. Lập tức:
 - $$\deg(A) = 5$$ (lẻ),
-- $$\deg(B) = 3 + 1 = 4$$ (chẵn.),
-- $$\deg(C) = 3 + 1 = 4$$ (chẵn.),
+- $$\deg(B) = 3 + 1 = 4$$ (chẵn),
+- $$\deg(C) = 3 + 1 = 4$$ (chẵn),
 - $$\deg(D) = 3$$ (lẻ).
 
-Số đỉnh bậc lẻ rút xuống còn **đúng 2 đỉnh** ($$A$$ và $$D$$). Theo định lý Euler, nay *chắc chắn* tồn tại một đường Euler mở đi qua đủ cả 8 cây cầu, bắt đầu ở $$A$$ và kết thúc ở $$D$$ Hãy kiểm tra trực tiếp một quá trình 8 cầu hợp lệ:
+Số đỉnh bậc lẻ rút xuống còn **đúng 2 đỉnh** ($$A$$ và $$D$$). Theo định lý Euler, nay *chắc chắn* tồn tại một đường Euler mở đi qua đủ cả 8 cây cầu, bắt đầu ở $$A$$ và kết thúc ở $$D$$. Hãy kiểm tra trực tiếp một quá trình 8 cầu hợp lệ:
 
 $$
 A \xrightarrow{\text{cầu } 1} B \xrightarrow{\text{cầu } 2} A \xrightarrow{\text{cầu } 3} C \xrightarrow{\text{cầu } 4} A \xrightarrow{\text{cầu } 5} D \xrightarrow{\text{cầu } 6} B \xrightarrow{\text{cầu mới}} C \xrightarrow{\text{cầu } 7} D.
 $$
 
-Đếm lại bằng tay: đi qua đúng 8 cạnh không trùng cạnh nào. (Trong Thế chiến II, hai cây cầu thực tế bị phá hủy khiến số đỉnh bậc lẻ ở Kaliningrad hiện đại cũng giảm xuống còn $$2$$, nên ngày nay du khách thực sự đi được một đường Euler mở.)
+Đếm lại bằng tay: đi qua đúng 8 cạnh không trùng cạnh nào. (Trong Thế chiến II, hai cây cầu thực tế bị phá hủy khiến số đỉnh bậc lẻ ở Kaliningrad hiện đại cũng giảm xuống còn $$2$$, nên ngày nay du khách thực sự đi được một đường Euler mở).
 
 ### Ví dụ cầm tay 3: Lắp ráp bộ gen DNA bằng đồ thị de Bruijn
 Trong tin sinh học hiện đại, máy giải trình tự chỉ đọc được các mảnh DNA ngắn bị cắt vụn, ví dụ ta thu được 4 mảnh độ dài 3 (gọi là 3-mer) không rõ thứ tự: `TGC`, `AAT`, `GCT`, `ATG`. Làm sao ghép lại thành chuỗi DNA gốc?

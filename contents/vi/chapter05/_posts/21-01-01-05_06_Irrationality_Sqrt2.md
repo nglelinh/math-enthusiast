@@ -8,11 +8,11 @@ categories:
 - chapter05
 ---
 
-Các phân số $$\frac{3}{2}, \frac{7}{5}, \frac{17}{12}, \frac{41}{29}$$ xấp xỉ $$\sqrt{2}$$ ngày càng sát, với $$p^2 - 2q^2$$ lần lượt bằng $$+1, -1, +1, -1$$ — nhưng không cặp số nguyên dương $$(p, q)$$ nào làm cho $$p^2 - 2q^2 = 0$$. Dưới đây là ba chứng minh ngắn gọn cho tính vô tỷ của $$\sqrt{2}$$ (tính chẵn lẻ, định giá $$2$$-adic $$v_2$$, và xuống thang hình học), cùng phép thử ngược với $$\sqrt{4}$$ để thấy giả thiết nguyên tố cùng nhau và tính nguyên tố của $$2$$ gãy ở đâu.
+Các phân số $$\frac{3}{2}, \frac{7}{5}, \frac{17}{12}, \frac{41}{29}$$ xấp xỉ $$\sqrt{2}$$ ngày càng sát, với $$p^2 - 2q^2$$ lần lượt bằng $$+1, -1, +1, -1$$, nhưng không cặp số nguyên dương $$(p, q)$$ nào làm cho $$p^2 - 2q^2 = 0$$. Dưới đây là ba chứng minh ngắn gọn cho tính vô tỷ của $$\sqrt{2}$$ (tính chẵn lẻ, định giá $$2$$-adic $$v_2$$, và xuống thang hình học), cùng phép thử ngược với $$\sqrt{4}$$ để thấy giả thiết nguyên tố cùng nhau và tính nguyên tố của $$2$$ gãy ở đâu.
 
 ## 1. Từ nghịch lý "cây thước chia nhỏ mãi vẫn không vừa" đến định lý
 
-Trong đời sống và kỹ thuật, ta luôn có cảm giác rằng chỉ cần chia nhỏ vạch thước thêm nữa — từ milimet xuống micromet rồi nanomet — thì sớm muộn gì cũng có một đơn vị siêu nhỏ đo **vừa khít** cả cạnh lẫn đường chéo của hình vuông. Hãy thử kiểm tra bằng **dãy xấp xỉ Pell** sinh bởi quy tắc $$p_{n+1} = p_n + 2q_n,\ q_{n+1} = p_n + q_n$$ (bắt đầu từ $$p_1 = 1, q_1 = 1$$):
+Trong đời sống và kỹ thuật, ta luôn có cảm giác rằng chỉ cần chia nhỏ vạch thước thêm nữa, từ milimet xuống micromet rồi nanomet, thì sớm muộn gì cũng có một đơn vị siêu nhỏ đo **vừa khít** cả cạnh lẫn đường chéo của hình vuông. Hãy thử kiểm tra bằng **dãy xấp xỉ Pell** sinh bởi quy tắc $$p_{n+1} = p_n + 2q_n,\ q_{n+1} = p_n + q_n$$ (bắt đầu từ $$p_1 = 1, q_1 = 1$$):
 
 | Bước $$n$$ | Phân số $$p_n/q_n$$ | Giá trị thập phân | $$p_n^2$$ | $$2q_n^2$$ | Sai lệch $$p_n^2 - 2q_n^2$$ |
 |------------|---------------------|-------------------|-----------|------------|-----------------------------|
@@ -23,9 +23,9 @@ Trong đời sống và kỹ thuật, ta luôn có cảm giác rằng chỉ cầ
 | $$5$$ | $$41/29$$ | $$1.41379$$ | $$1681$$ | $$1682$$ | $$-1$$ |
 | $$6$$ | $$99/70$$ | $$1.41429$$ | $$9801$$ | $$9800$$ | $$+1$$ |
 
-Thật kỳ lạ: ta có thể tiến sát $$\sqrt{2} \approx 1.41421356\ldots$$ đến bất kỳ độ chính xác nào, nhưng phương trình nguyên $$p^2 = 2q^2$$ thì **luôn luôn lệch ít nhất $$1$$ đơn vị**.
+Đáng chú ý: ta có thể tiến sát $$\sqrt{2} \approx 1.41421356\ldots$$ đến bất kỳ độ chính xác nào, nhưng phương trình nguyên $$p^2 = 2q^2$$ thì **luôn luôn lệch ít nhất $$1$$ đơn vị**.
 
-Hai độ dài được gọi là **thông ước** nếu có một đơn vị chung sao cho mỗi độ dài bằng một số nguyên lần đơn vị đó; điều này tương đương với tỷ số của chúng là số hữu tỷ. Chứng minh tính vô tỷ cho thấy không có cây thước chung nào — dù tinh vi đến cỡ nguyên tử — đo được cả cạnh và đường chéo hình vuông một số nguyên lần.
+Hai độ dài được gọi là **thông ước** nếu có một đơn vị chung sao cho mỗi độ dài bằng một số nguyên lần đơn vị đó; điều này tương đương với tỷ số của chúng là số hữu tỷ. Chứng minh tính vô tỷ cho thấy không có cây thước chung nào, dù tinh vi đến cỡ nguyên tử, đo được cả cạnh và đường chéo hình vuông một số nguyên lần.
 
 ---
 
@@ -98,14 +98,14 @@ Giả sử có cặp số nguyên dương nhỏ nhất $$(a, b)$$ thỏa $$a^2 =
 - **Tự tay kiểm tra bằng khai triển:**
   - Vế trái: $$(2b - a)^2 = 4b^2 - 4ab + a^2$$.
   - Vế phải: $$2(a - b)^2 = 2a^2 - 4ab + 2b^2$$.
-  - Rút gọn $$-4ab$$ hai vế: $$4b^2 + a^2 = 2a^2 + 2b^2 \iff 2b^2 = a^2$$ (đúng hoàn toàn.).
-- Nhưng $$a' = 2b - a < a$$ và $$b' = a - b < b$$ lại là một cặp nghiệm nguyên dương **nhỏ hơn thực sự** — mâu thuẫn với tính nhỏ nhất của $$(a, b)$$
+  - Rút gọn $$-4ab$$ hai vế: $$4b^2 + a^2 = 2a^2 + 2b^2 \iff 2b^2 = a^2$$ (đúng hoàn toàn).
+- Nhưng $$a' = 2b - a < a$$ và $$b' = a - b < b$$ lại là một cặp nghiệm nguyên dương **nhỏ hơn thực sự**, mâu thuẫn với tính nhỏ nhất của $$(a, b)$$
 
 ### Cách nhìn 3: Bài kiểm tra ngược — vì sao chứng minh gãy ngay với $$\sqrt{4}$$?
 Nếu ta cố áp dụng máy móc lập luận cổ điển cho $$p^2 = 4q^2$$:
 - Vế phải chia hết cho $$4 \implies 4 \mid p^2$$.
-- Nhưng bước chuyển "$$4 \mid p^2 \Rightarrow 4 \mid p$$" **SAI.** (Ví dụ $$p = 2, q = 1$$ có $$p^2 = 4$$ chia hết cho $$4$$, nhưng $$p = 2$$ không chia hết cho $$4$$.)
-- Dùng ngôn ngữ định giá $$v_2$$: $$v_2(4q^2) = 2 + 2v_2(q)$$ là **số chẵn**, khớp hoàn toàn với $$v_2(p^2) = 2v_2(p)$$ — không có mâu thuẫn nào xảy ra.
+- Nhưng bước chuyển "$$4 \mid p^2 \Rightarrow 4 \mid p$$" **SAI.** (Ví dụ $$p = 2, q = 1$$ có $$p^2 = 4$$ chia hết cho $$4$$, nhưng $$p = 2$$ không chia hết cho $$4$$).
+- Dùng ngôn ngữ định giá $$v_2$$: $$v_2(4q^2) = 2 + 2v_2(q)$$ là **số chẵn**, khớp hoàn toàn với $$v_2(p^2) = 2v_2(p)$$, không có mâu thuẫn nào xảy ra.
 
 ---
 

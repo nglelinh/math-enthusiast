@@ -14,7 +14,7 @@ Năm 1879, Alfred Kempe dùng kỹ thuật đổi màu dọc hai chuỗi màu đ
 
 ### Từ câu đố bản đồ đến bẫy của Kempe
 
-Hãy thử tự tay vẽ một bản đồ cần nhiều màu nhất có thể trên tờ giấy. Bạn đặt 3 nước đôi một tiếp giáp nhau (dễ, cần 3 màu). Bạn bao bọc chúng bằng nước thứ 4 chạm cả 3 nước kia (tạo thành đồ thị đầy đủ $$K_4$$ — cần đúng 4 màu). Bây giờ hãy thử thêm nước thứ 5 sao cho nó chạm *cả 4* nước cũ mà không nhảy qua biên giới hay đục hầm xuyên giấy: bạn sẽ bị nhốt ngay lập tức, vì đồ thị đầy đủ $$K_5$$ **không thể vẽ phẳng** trên tờ giấy.
+Hãy thử tự tay vẽ một bản đồ cần nhiều màu nhất có thể trên tờ giấy. Ta đặt 3 nước đôi một tiếp giáp nhau (dễ, cần 3 màu). Ta bao bọc chúng bằng nước thứ 4 chạm cả 3 nước kia (tạo thành đồ thị đầy đủ $$K_4$$, cần đúng 4 màu). Bây giờ hãy thử thêm nước thứ 5 sao cho nó chạm *cả 4* nước cũ mà không nhảy qua biên giới hay đục hầm xuyên giấy: ta sẽ bị nhốt ngay lập tức, vì đồ thị đầy đủ $$K_5$$ **không thể vẽ phẳng** trên tờ giấy.
 
 Điều này sinh ra một trực giác rất hấp dẫn nhưng lại **sai**: nhiều người nghĩ *"không có 5 nước đôi một chạm nhau thì chắc chắn 4 màu là đủ"*. Thực tế, trong lý thuyết đồ thị tồn tại những đồ thị thậm chí không có hình tam giác ($$K_3$$) nào mà vẫn cần 4, 5 hay 100 màu. Bản đồ phẳng phức tạp hơn thế nhiều: các ràng buộc màu lan truyền dây chuyền từ đầu này sang đầu kia của bản đồ. Chính vì những chuỗi lan truyền màu (*chuỗi Kempe*) có thể đan chéo và vô hiệu hóa lẫn nhau nên chứng minh nổi tiếng năm 1879 của Kempe đã sụp đổ ở bước tưởng như hiển nhiên nhất.
 
@@ -43,7 +43,7 @@ Giả sử (để đi đến mâu thuẫn) có một đồ thị phẳng không 
 - **Cấu hình rút gọn được:** Một mảnh cục bộ không thể xuất hiện trong phản ví dụ tối thiểu $$G$$, vì sự có mặt của nó cho phép ta dựng cách tô 4 màu cho $$G$$ từ cách tô 4 màu của đồ thị nhỏ hơn.
 - **Tập không tránh được:** Một danh sách hữu hạn $$\mathcal{U} = \{C_1, \ldots, C_N\}$$ sao cho **mọi** phản ví dụ tối thiểu bắt buộc phải chứa ít nhất một $$C_i \in \mathcal{U}$$.
 
-Nếu chứng minh được **mọi** cấu hình trong tập không tránh được $$\mathcal{U}$$ đều rút gọn được, thì không thể có phản ví dụ tối thiểu nào tồn tại — định lý được chứng minh.
+Nếu chứng minh được **mọi** cấu hình trong tập không tránh được $$\mathcal{U}$$ đều rút gọn được, thì không thể có phản ví dụ tối thiểu nào tồn tại, nên định lý được chứng minh.
 
 ---
 
@@ -52,7 +52,7 @@ Nếu chứng minh được **mọi** cấu hình trong tập không tránh đư
 Để không thấy *discharging* hay *chuỗi Kempe* như những thuật ngữ trừu tượng, hãy cầm bút kiểm tra từng bước trên các khối hình cụ thể:
 
 ### Bước 1: Tự tay chứng minh đẳng thức "kế toán điện tích" $$\sum (6 - \deg(v)) = 12$$
-Xét một đồ thị phẳng đã **tam giác hóa** (thêm cạnh đến khi mọi miền, kể cả miền ngoài, đều là tam giác — việc thêm cạnh chỉ làm bài toán tô màu khó hơn, nên nếu đồ thị tam giác hóa tô được 4 màu thì đồ thị gốc cũng tô được).
+Xét một đồ thị phẳng đã **tam giác hóa** (thêm cạnh đến khi mọi miền, kể cả miền ngoài, đều là tam giác; việc thêm cạnh chỉ làm bài toán tô màu khó hơn, nên nếu đồ thị tam giác hóa tô được 4 màu thì đồ thị gốc cũng tô được).
 1. Vì mỗi mặt tam giác có $$3$$ cạnh và mỗi cạnh nằm giữa đúng $$2$$ mặt, ta có $$3F = 2E \implies F = \frac{2}{3}E$$.
 2. Thay $$F = \frac{2}{3}E$$ vào công thức Euler $$V - E + F = 2$$:
    $$
@@ -71,17 +71,17 @@ Xét một đồ thị phẳng đã **tam giác hóa** (thêm cạnh đến khi 
 | **Bát diện đều** | $$6$$ | $$12$$ | $$8$$ | $$6 - 12 + 8 = 2$$ | Mọi đỉnh bậc $$4$$ | $$6 \times (6 - 4) = \mathbf{12}$$ |
 | **Nhị thập diện đều** | $$12$$ | $$30$$ | $$20$$ | $$12 - 30 + 20 = 2$$ | Mọi đỉnh bậc $$5$$ | $$12 \times (6 - 5) = \mathbf{12}$$ |
 
-Vì tổng điện tích luôn bằng **$$+12 > 0$$**, nên **chắc chắn phải có ít nhất một đỉnh bậc $$\le 5$$** (nếu mọi đỉnh đều có bậc $$\ge 6$$ thì tổng sẽ $$\le 0$$, mâu thuẫn.).
+Vì tổng điện tích luôn bằng **$$+12 > 0$$**, nên **chắc chắn phải có ít nhất một đỉnh bậc $$\le 5$$** (nếu mọi đỉnh đều có bậc $$\ge 6$$ thì tổng sẽ $$\le 0$$, mâu thuẫn).
 
 ### Bước 2: Thử rút gọn đỉnh bậc $$\le 3$$ và chuỗi Kempe cho Định lý Năm Màu
-- **Đỉnh bậc $$\le 3$$ (cho 4 màu):** Nếu $$G$$ có đỉnh $$v$$ bậc $$\le 3$$, xóa tạm $$v$$ để được $$G - v$$ (tô được bằng 4 màu). Lắp $$v$$ lại: $$3$$ láng giềng của $$v$$ dùng tối đa $$3$$ màu, nên chắc chắn còn trống ít nhất $$1$$ màu cho $$v$$ Vậy đỉnh bậc $$\le 3$$ rút gọn được ngay.
+- **Đỉnh bậc $$\le 3$$ (cho 4 màu):** Nếu $$G$$ có đỉnh $$v$$ bậc $$\le 3$$, xóa tạm $$v$$ để được $$G - v$$ (tô được bằng 4 màu). Lắp $$v$$ lại: $$3$$ láng giềng của $$v$$ dùng tối đa $$3$$ màu, nên chắc chắn còn trống ít nhất $$1$$ màu cho $$v$$. Vậy đỉnh bậc $$\le 3$$ rút gọn được ngay.
 - **Đỉnh bậc $$5$$ (chứng minh Năm Màu bằng tay):** Giả sử có 5 màu (Đỏ, Xanh dương, Xanh lá, Vàng, Tím) và đỉnh $$v$$ có 5 láng giềng xếp vòng tròn theo chiều kim đồng hồ $$v_1$$ (Đỏ), $$v_2$$ (Xanh dương), $$v_3$$ (Xanh lá), $$v_4$$ (Vàng), $$v_5$$ (Tím).
   - Xét tất cả các đỉnh chỉ mang màu **Đỏ hoặc Xanh lá** nối thành mạng liên thông bắt đầu từ $$v_1$$ (gọi là **chuỗi Kempe Đỏ–Xanh lá**).
   - *Trường hợp A:* Chuỗi này **không chạm tới $$v_3$$**. Ta chỉ việc đảo toàn bộ màu Đỏ $$\leftrightarrow$$ Xanh lá trên chuỗi đó: $$v_1$$ chuyển thành Xanh lá, các láng giềng còn lại giữ nguyên → màu Đỏ trống ra cho $$v$$
-  - *Trường hợp B:* Chuỗi này **nối liền $$v_1$$ với $$v_3$$**. Vì đồ thị phẳng, chuỗi Đỏ–Xanh lá cộng với đường $$v_1 - v - v_3$$ tạo thành một **bức tường khép kín** nhốt $$v_2$$ (Xanh dương) ở bên trong và $$v_4$$ (Vàng) ở bên ngoài. Do đó chuỗi Kempe **Xanh dương–Vàng** xuất phát từ $$v_2$$ **không thể nào vượt tường sang tới $$v_4$$** — ta đảo Xanh dương $$\leftrightarrow$$ Vàng quanh $$v_2$$ để giải phóng màu Xanh dương cho $$v$$
+  - *Trường hợp B:* Chuỗi này **nối liền $$v_1$$ với $$v_3$$**. Vì đồ thị phẳng, chuỗi Đỏ–Xanh lá cộng với đường $$v_1 - v - v_3$$ tạo thành một **bức tường khép kín** nhốt $$v_2$$ (Xanh dương) ở bên trong và $$v_4$$ (Vàng) ở bên ngoài. Do đó chuỗi Kempe **Xanh dương–Vàng** xuất phát từ $$v_2$$ **không thể nào vượt tường sang tới $$v_4$$**; ta đảo Xanh dương $$\leftrightarrow$$ Vàng quanh $$v_2$$ để giải phóng màu Xanh dương cho $$v$$
 
 ### Bước 3: Vì sao mẹo đó gãy khi chỉ có 4 màu — và Discharging ra đời
-Khi chỉ có 4 màu, 5 láng giềng của $$v$$ phải lặp lại ít nhất một cặp màu (chẳng hạn $$v_1, v_3$$ cùng màu Đỏ, còn $$v_2, v_4, v_5$$ mang 3 màu kia). Nếu ta cần thực hiện *hai* phép đổi chuỗi Kempe đồng thời, chuỗi thứ nhất có thể làm hỏng cấu trúc chặn của chuỗi thứ hai (chính là lỗ hổng 11 năm của Kempe.). Vì đỉnh bậc $$5$$ đơn lẻ không tự rút gọn được cho 4 màu, Appel và Haken phải dùng **discharging** (chia bớt điện tích $$+1$$ của đỉnh bậc $$5$$ sang các đỉnh bậc $$\ge 7$$ đang âm, giữ tổng bằng $$+12$$) để ép đồ thị phải chứa một trong **1.936 cụm cấu hình lớn hơn** (như hai đỉnh bậc 5 kề nhau kèm vòng bao quanh), rồi dùng máy tính chứng minh từng cụm đều rút gọn được.
+Khi chỉ có 4 màu, 5 láng giềng của $$v$$ phải lặp lại ít nhất một cặp màu (chẳng hạn $$v_1, v_3$$ cùng màu Đỏ, còn $$v_2, v_4, v_5$$ mang 3 màu kia). Nếu ta cần thực hiện *hai* phép đổi chuỗi Kempe đồng thời, chuỗi thứ nhất có thể làm hỏng cấu trúc chặn của chuỗi thứ hai (chính là lỗ hổng 11 năm của Kempe). Vì đỉnh bậc $$5$$ đơn lẻ không tự rút gọn được cho 4 màu, Appel và Haken phải dùng **discharging** (chia bớt điện tích $$+1$$ của đỉnh bậc $$5$$ sang các đỉnh bậc $$\ge 7$$ đang âm, giữ tổng bằng $$+12$$) để ép đồ thị phải chứa một trong **1.936 cụm cấu hình lớn hơn** (như hai đỉnh bậc 5 kề nhau kèm vòng bao quanh), rồi dùng máy tính chứng minh từng cụm đều rút gọn được.
 
 ---
 
@@ -119,7 +119,7 @@ Bài học về phương pháp: *ý tưởng chứng minh có thể bao gồm vi
 
 ## 8. Định lý *không* nói gì
 
-- Nó không khẳng định mọi bản đồ trên mọi mặt đều tô được bằng 4 màu; số màu cần thiết thay đổi theo giống của mặt (công thức Heawood cho giống cao hơn — ví dụ trên bề mặt chiếc bánh donut/hình xuyến, có những bản đồ cần tới **7 màu**.).
+- Nó không khẳng định mọi bản đồ trên mọi mặt đều tô được bằng 4 màu; số màu cần thiết thay đổi theo giống của mặt (công thức Heawood cho giống cao hơn — ví dụ trên bề mặt chiếc bánh donut/hình xuyến, có những bản đồ cần tới **7 màu**).
 - Nó không cho một thuật toán thực tế nhanh nhất cho mọi trường hợp.
 - Nó không nói mọi bản đồ *cần* bốn màu; chỉ nói bốn màu luôn đủ, còn ba màu thì không phải lúc nào cũng đủ.
 - Nó không đồng nhất với **Định lý Năm Màu**, vốn có một chứng minh cổ điển ngắn.

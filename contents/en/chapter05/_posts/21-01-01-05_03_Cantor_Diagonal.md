@@ -192,7 +192,7 @@ Diagonalization is a universal pattern:
 - **Incompleteness** — Gödel constructs a sentence that asserts its own unprovability, a diagonal fixed-point in the language of arithmetic.  
 - **Computer science** — many “no universal algorithm” results (and time-hierarchy theorems in complexity theory) are diagonal arguments in disguise.
 
-Once the real-number case is clear, these later theorems feel less like magic and more like precision-engineered cousins.
+Once the real-number case is clear, these later theorems feel less mysterious and more like precision-engineered cousins.
 
 ---
 

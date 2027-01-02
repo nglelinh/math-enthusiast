@@ -8,7 +8,7 @@ categories:
 - chapter05
 lesson_type: optional
 ---
-Tháng 12 năm 2020, nhà toán học đoạt Huy chương Fields **Peter Scholze** đăng một bài viết đầy thẳng thắn lên blog: ông vừa cùng Dustin Clausen xây dựng một định lý nền tảng mới trong toán học ngưng tụ (*condensed mathematics*), với hàng chục trang đại số đồng điều tinh vi đến mức chính ông cũng không chắc 100% rằng không có một lỗi nhỏ nào ẩn nấp đâu đó. Scholze đặt ra một lời thách thức công khai — **Liquid Tensor Experiment**: *liệu một máy tính có thể kiểm chứng trọn vẹn một định lý toán học nghiên cứu mũi nhọn đương đại hay không?*
+Tháng 12 năm 2020, nhà toán học đoạt Huy chương Fields **Peter Scholze** đăng một bài viết đầy thẳng thắn lên blog: ông vừa cùng Dustin Clausen xây dựng một định lý nền tảng mới trong toán học ngưng tụ (*condensed mathematics*), với hàng chục trang đại số đồng điều tinh vi đến mức chính ông cũng không chắc 100% rằng không có một lỗi nhỏ nào ẩn nấp đâu đó. Scholze đặt ra một lời thách thức công khai, **Liquid Tensor Experiment**: *liệu một máy tính có thể kiểm chứng trọn vẹn một định lý toán học nghiên cứu mũi nhọn đương đại hay không?*
 
 Mười tám tháng sau, cộng đồng trợ lý chứng minh **Lean** trả lời bằng một dấu kiểm xanh tuyệt đối. Và chỉ hai năm sau đó (2024), những hệ thống AI kết hợp học sâu với suy diễn ký hiệu như **AlphaGeometry** và **AlphaProof** bắt đầu tự tìm ra lời giải cho các bài toán Olympic Toán học Quốc tế (IMO) rồi gửi trực tiếp cho Lean kiểm duyệt. Câu chuyện từ Euclid, Cantor, Gödel đến Định lý Bốn Màu đang bước sang một chương mới: nơi chứng minh không chỉ nằm trên bảng đen hay giấy in, mà trở thành **mã chương trình được kiểm toán ở cấp độ tiên đề**.
 
@@ -30,37 +30,37 @@ theorem modus_ponens (P Q : Prop) (hp : P) (hpq : P → Q) : Q :=
 
 Hãy đọc từng mảnh như một lập trình viên:
 - `P Q : Prop` khai báo hai mệnh đề (hai kiểu dữ liệu).
-- `hp : P` là giả thiết — một "bằng chứng" (phần tử) thuộc kiểu `P`.
-- `hpq : P → Q` là giả thiết thứ hai — một **hàm** nhận bằng chứng của `P` và trả về bằng chứng của `Q`.
+- `hp : P` là giả thiết, một "bằng chứng" (phần tử) thuộc kiểu `P`.
+- `hpq : P → Q` là giả thiết thứ hai, một **hàm** nhận bằng chứng của `P` và trả về bằng chứng của `Q`.
 - Kết luận `: Q` yêu cầu ta nộp ra một phần tử thuộc kiểu `Q`.
 - Thân chứng minh `hpq hp` đơn giản là **gọi hàm `hpq` lên đầu vào `hp`**. Kernel của Lean kiểm tra kiểu: `hp` có kiểu `P`, `hpq` có kiểu `P → Q`, suy ra `hpq hp` có đúng kiểu `Q` → **dấu kiểm xanh.**
 
 Tương tự, với bài toán số học *"nếu $$n$$ chẵn thì $$n^2$$ chẵn"*: giả sử ta có bằng chứng $$n = 2k$$, ta chỉ việc cung cấp nhân chứng mới $$m = 2k^2$$ và để kernel kiểm tra đẳng thức đại số $$(2k)^2 = 2(2k^2)$$. Mọi định lý khổng lồ như Liquid Tensor Experiment đều được xây chồng từ hàng nghìn khối gạch nhỏ chặt chẽ y hệt như vậy.
 
 ### Ví dụ cầm tay 2: Kiểm tra trực tiếp các tiên đề của một Phạm trù (Category)
-Xét một phạm trù quen thuộc nhất với sinh viên đại học — phạm trù **$$\mathbf{Set}$$**:
+Xét một phạm trù quen thuộc nhất với sinh viên đại học, phạm trù **$$\mathbf{Set}$$**:
 - **Đối tượng:** các tập hợp (ví dụ $$A = \{1, 2\},\ B = \{x, y\},\ C = \{\text{Đỏ}, \text{Xanh}\}$$)
 - **Mũi tên (cấu xạ):** các hàm số $$f: A \to B$$ và $$g: B \to C$$.
 - **Kiểm tra bằng tay hai tiên đề phạm trù:**
   1. *Mũi tên đồng nhất:* Với mỗi tập $$A$$, hàm $$\mathrm{id}_A(a) = a$$ thỏa $$f \circ \mathrm{id}_A = f$$ và $$\mathrm{id}_B \circ f = f$$.
   2. *Tính kết hợp:* Với $$f: A \to B$$, $$g: B \to C$$, $$h: C \to D$$, tại mọi $$a \in A$$ ta luôn có $$\bigl((h \circ g) \circ f\bigr)(a) = h\bigl(g(f(a))\bigr) = \bigl(h \circ (g \circ f)\bigr)(a)$$.
 
-Khi thay tập hợp bằng **không gian vector** và hàm bằng **ánh xạ tuyến tính (ma trận)**, ta có phạm trù **$$\mathbf{Vect}$$**. Phép gán một ma trận vuông $$M$$ với định thức $$\det(M)$$ biến phép nhân ma trận thành phép nhân số ($$\det(AB) = \det(A)\det(B)$$, $$\det(I) = 1$$) — đó chính là một **hàm tử** bảo toàn cấu trúc.
+Khi thay tập hợp bằng **không gian vector** và hàm bằng **ánh xạ tuyến tính (ma trận)**, ta có phạm trù **$$\mathbf{Vect}$$**. Phép gán một ma trận vuông $$M$$ với định thức $$\det(M)$$ biến phép nhân ma trận thành phép nhân số ($$\det(AB) = \det(A)\det(B)$$, $$\det(I) = 1$$). Đó chính là một **hàm tử** bảo toàn cấu trúc.
 
 ---
 
 ## Phát triển khái niệm: Lean, AI và giới hạn của Gödel
 
-Một trợ lý chứng minh kiểm tra rằng một hạng tử thuộc về một kiểu nào đó. Nếu $$T$$ là một phát biểu hình thức thì một chứng minh trong Lean là một phần tử của kiểu $$T$$, xét tương đối theo kernel, các tiên đề và các thư viện mà bạn tin tưởng.
+Một trợ lý chứng minh kiểm tra rằng một hạng tử thuộc về một kiểu nào đó. Nếu $$T$$ là một phát biểu hình thức thì một chứng minh trong Lean là một phần tử của kiểu $$T$$, xét tương đối theo kernel, các tiên đề và các thư viện mà ta tin tưởng.
 
-**Vì sao điều này không mâu thuẫn với Định lý bất toàn Gödel?** Định lý bất toàn của Gödel nói rằng mọi lý thuyết nhất quán, có tiên đề cho được hiệu quả, và đủ phong phú để làm số học đều để lại một số câu số học không quyết định được — và không tồn tại thuật toán vạn năng tự động trả lời đúng/sai cho *mọi* bài toán toán học. Hai sự thật này hoàn toàn cùng tồn tại:
+**Vì sao điều này không mâu thuẫn với Định lý bất toàn Gödel?** Định lý bất toàn của Gödel nói rằng mọi lý thuyết nhất quán, có tiên đề cho được hiệu quả, và đủ phong phú để làm số học đều để lại một số câu số học không quyết định được, và không tồn tại thuật toán vạn năng tự động trả lời đúng/sai cho *mọi* bài toán toán học. Hai sự thật này hoàn toàn cùng tồn tại:
 
 | Điều Lean & AlphaProof **LÀM ĐƯỢC** | Điều Định lý Gödel vẫn **GIỚI HẠN** |
 |-------------------------------------|-------------------------------------|
 | Kiểm tra chắc chắn *một chứng minh cụ thể* khi đã dựng được hạng tử hợp lệ. | Không có thuật toán đảm bảo tìm ra chứng minh (hoặc phản chứng) cho *mọi* mệnh đề số học. |
 | Phối hợp AI tìm kiếm với kernel để giảm tối đa sai sót của con người. | Bản thân hệ tiên đề của Lean không thể tự chứng minh tính nhất quán tuyệt đối của chính mình từ bên trong. |
 
-Bạn hoàn toàn có thể kiểm chứng chắc chắn *định lý này* ngay hôm nay mà vẫn không có một thủ tục quyết định vạn năng cho mọi định lý.
+Ta hoàn toàn có thể kiểm chứng chắc chắn *định lý này* ngay hôm nay mà vẫn không có một thủ tục quyết định vạn năng cho mọi định lý.
 
 ---
 
@@ -88,11 +88,11 @@ Cùng với AlphaGeometry 2, hệ thống giải được **4 trên 6** bài c�
 
 ## Diễn giải và nhận định
 
-Một dấu kiểm xanh của Lean là sự bảo đảm tương đối so với một đặc tả, đúng như tinh thần về kiểm chứng ở chương 9. Nó không chứng minh rằng bài toán gốc (viết bằng tiếng Anh hay tiếng Việt) đã được dịch sang phát biểu hình thức đúng ý tác giả — lỗi dịch đặc tả vẫn là trách nhiệm của con người — và cũng không phải lối thoát khỏi định lý bất toàn Gödel. *Số điểm* ngang huy chương bạc của AlphaProof không phải là huy chương bạc được trao cho một thí sinh theo luật của IMO.
+Một dấu kiểm xanh của Lean là sự bảo đảm tương đối so với một đặc tả, đúng như tinh thần về kiểm chứng ở chương 9. Nó không chứng minh rằng bài toán gốc (viết bằng tiếng Anh hay tiếng Việt) đã được dịch sang phát biểu hình thức đúng ý tác giả; lỗi dịch đặc tả vẫn là trách nhiệm của con người, và cũng không phải lối thoát khỏi định lý bất toàn Gödel. *Số điểm* ngang huy chương bạc của AlphaProof không phải là huy chương bạc được trao cho một thí sinh theo luật của IMO.
 
 ## Giới hạn và hướng mở rộng
 
-Bài này không hình thức hóa FLT hay giả thuyết Poincaré (dù một dự án cộng đồng lớn do Kevin Buzzard khởi xướng đang tiến hành hình thức hóa Định lý lớn Fermat trong Lean.). Nó cũng không khẳng định các bài tổ hợp nay đã dễ với các tác nhân dùng Lean (cả hai bài tổ hợp của IMO 2024 đều không được hệ thống giải).
+Bài này không hình thức hóa FLT hay giả thuyết Poincaré (dù một dự án cộng đồng lớn do Kevin Buzzard khởi xướng đang tiến hành hình thức hóa Định lý lớn Fermat trong Lean). Nó cũng không khẳng định các bài tổ hợp nay đã dễ với các tác nhân dùng Lean (cả hai bài tổ hợp của IMO 2024 đều không được hệ thống giải).
 
 ## Tài liệu tham khảo
 

@@ -8,13 +8,13 @@ categories:
 - chapter05
 ---
 
-Để đưa một đa tạp 3 chiều đóng, đơn liên bất kỳ về mặt cầu tròn $$S^3$$, Richard Hamilton đề xuất phương trình **dòng Ricci** $$\frac{\partial g}{\partial t} = -2\operatorname{Ric}(g)$$, làm phẳng dần độ cong giống phương trình truyền nhiệt. Khó khăn thật sự là các kỳ dị hình cổ chai (neck-pinch) xuất hiện trong thời gian hữu hạn: bài này theo dõi ý tưởng chứng minh của Perelman — dùng đơn điệu entropy $$\mathcal{W}$$, định lý không sụp đổ cục bộ và phép cắt dán (surgery) — để kiểm soát mọi kỳ dị cho đến khi đa tạp co về $$S^3$$.
+Để đưa một đa tạp 3 chiều đóng, đơn liên bất kỳ về mặt cầu tròn $$S^3$$, Richard Hamilton đề xuất phương trình **dòng Ricci** $$\frac{\partial g}{\partial t} = -2\operatorname{Ric}(g)$$, làm phẳng dần độ cong giống phương trình truyền nhiệt. Khó khăn thật sự là các kỳ dị hình cổ chai (neck-pinch) xuất hiện trong thời gian hữu hạn: bài này theo dõi ý tưởng chứng minh của Perelman, dùng đơn điệu entropy $$\mathcal{W}$$, định lý không sụp đổ cục bộ và phép cắt dán (surgery), để kiểm soát mọi kỳ dị cho đến khi đa tạp co về $$S^3$$.
 
 ## 1. Mặt cầu, vòng dây, và nghịch lý chiếc bánh donut
 
 Hãy kiểm tra trực giác "vòng dây" ở hai chiều quen thuộc:
-- Trên **mặt quả bóng $$S^2$$**: bạn buộc một sợi dây thun thành vòng bất kỳ lên bề mặt quả bóng. Bạn luôn có thể trượt nhẹ sợi dây (vẫn nằm sát mặt bóng) để thu nó nhỏ dần về đúng một điểm. Vậy $$S^2$$ là **đơn liên**.
-- Trên **mặt chiếc bánh donut (hình xuyến $$T^2$$)**: nếu bạn luồn sợi dây thun xuyên qua lỗ ở giữa bánh (hoặc vòng quanh thân bánh), bạn **không tài nào** thu nó về một điểm trên mặt bánh mà không cắt đứt dây hoặc cắt xuyên qua bánh. Vậy $$T^2$$ **không đơn liên**.
+- Trên **mặt quả bóng $$S^2$$**: ta buộc một sợi dây thun thành vòng bất kỳ lên bề mặt quả bóng. Ta luôn có thể trượt nhẹ sợi dây (vẫn nằm sát mặt bóng) để thu nó nhỏ dần về đúng một điểm. Vậy $$S^2$$ là **đơn liên**.
+- Trên **mặt chiếc bánh donut (hình xuyến $$T^2$$)**: nếu ta luồn sợi dây thun xuyên qua lỗ ở giữa bánh (hoặc vòng quanh thân bánh), ta **không tài nào** thu nó về một điểm trên mặt bánh mà không cắt đứt dây hoặc cắt xuyên qua bánh. Vậy $$T^2$$ **không đơn liên**.
 
 Ở hai chiều, định lý phân loại các mặt cho biết mặt đóng đơn liên duy nhất là mặt cầu $$S^2$$ (với mặt định hướng được: giống 0). Ở ba chiều, Poincaré hỏi:
 
@@ -29,7 +29,7 @@ Hãy kiểm tra trực giác "vòng dây" ở hai chiều quen thuộc:
 Một nghịch lý trớ trêu bậc nhất của lịch sử toán học là **chiều cao lại dễ giải hơn chiều thấp**:
 - Năm **1961**, Stephen Smale chứng minh Giả thuyết Poincaré cho mọi chiều $$n \ge 5$$ (giành Huy chương Fields).
 - Năm **1982**, Michael Freedman giải quyết chiều $$n = 4$$ ở phạm trù tôpô (cũng giành Huy chương Fields).
-- Mãi đến **2002–2003**, chiều $$n = 3$$ — chiều không gian gần gũi nhất với trực giác con người — mới được Perelman chinh phục.
+- Mãi đến **2002–2003**, chiều $$n = 3$$, chiều không gian gần gũi nhất với trực giác con người, mới được Perelman chinh phục.
 
 Vì sao chiều 3 lại ngoan cố đến thế? Ở chiều $$\ge 5$$, không gian có đủ "chỗ trống" để các vòng dây và mảnh phẫu thuật trượt tránh nhau không bị vướng nút; còn ở chiều 2 thì đủ đơn giản để cắt dán bằng tay. Chiều 3 rơi đúng vào vùng kẹt ở giữa: quá chật cho kỹ thuật của chiều cao, nhưng quá phức tạp cho cắt dán của chiều 2.
 
@@ -51,7 +51,7 @@ $$
 \frac{\partial}{\partial t} g \;=\; -2\operatorname{Ric}(g).
 $$
 
-Thế nhưng trên hai hình dạng chuẩn nhất — **mặt cầu tròn** và **chiếc cổ hình trụ** — nó rút gọn ngay về một phương trình vi phân năm nhất đại học mà bạn có thể giải bằng tay trong 10 giây.
+Thế nhưng trên hai hình dạng chuẩn nhất, **mặt cầu tròn** và **chiếc cổ hình trụ**, nó rút gọn ngay về một phương trình vi phân năm nhất đại học mà ta có thể giải bằng tay trong 10 giây.
 
 ### Ví dụ cầm tay 1: Mặt cầu 3 chiều $$S^3$$ co rút đều đặn như thế nào?
 Xét mặt cầu 3 chiều bán kính $$r(t)$$ theo thời gian, với metric $$g(t) = r(t)^2 g_{\text{đơn vị}}$$. Một tính chất hình học đẹp của mặt cầu 3 chiều là tenxơ Ricci của nó **không phụ thuộc vào bán kính** và bằng đúng $$\operatorname{Ric}(g) = 2\, g_{\text{đơn vị}}$$. Thay trực tiếp vào phương trình dòng Ricci:
@@ -77,7 +77,7 @@ Bây giờ hãy xét chiếc cổ nối hai đầu của một hình **quả t�
   $$
 
 Thử số cụ thể: nếu chiếc cổ có bán kính nhỏ $$r_0 = 1$$ trong khi hai bầu quả tạ hai đầu có bán kính lớn $$R_0 = 4$$, thì:
-- Tại $$t = 0.5$$: bán kính chiếc cổ sụp về $$r(0.5) = \sqrt{1 - 2(0.5)} = \mathbf{0}$$ — chiếc cổ **đứt phăng** thành một kỳ dị có độ cong vô cùng.
+- Tại $$t = 0.5$$: bán kính chiếc cổ sụp về $$r(0.5) = \sqrt{1 - 2(0.5)} = \mathbf{0}$$: chiếc cổ **đứt phăng** thành một kỳ dị có độ cong vô cùng.
 - Trong khi đó tại $$t = 0.5$$, hai bầu hai đầu vẫn còn rất to.
 
 Phép tính 2 dòng đó giải thích trọn vẹn vì sao Hamilton bị kẹt tại các điểm kỳ dị, và vì sao Perelman thực hiện **phẫu thuật toán học**: dừng dòng ngay trước $$t = 0.5$$ khi bán kính cổ chạm ngưỡng cực nhỏ $$\varepsilon$$, **cắt** bỏ chiếc cổ hẹp, **bịt** hai miệng cắt bằng hai nắp tròn chuẩn, rồi cho dòng Ricci tiếp tục chạy trên hai mảnh rời cho đến khi cả hai co rút trơn tru về mặt cầu.
@@ -97,9 +97,9 @@ Video dài khoảng 3 phút 18 giây. Nội dung: lập phương phủ mặt c�
 Các bản thảo của Perelman (2002–2003) cung cấp những công cụ giải tích và hình học sắc bén để hoàn thành chương trình của Hamilton:
 
 - **Phiếm hàm entropy và tính đơn điệu.** Perelman đưa ra các phiếm hàm lấy cảm hứng từ vật lý thống kê (gồm entropy $$\mathcal{W}$$) luôn đơn điệu dọc theo dòng Ricci. Tính đơn điệu đóng vai trò như một "mũi tên thời gian" (hàm Lyapunov) giúp loại trừ hoàn toàn các kỳ dị bệnh lý kiểu "cigar".
-- **Nghiệm cổ xưa và tính $$\kappa$$-không-sụp-đổ.** Định lý $$\kappa$$-không-sụp-đổ bảo đảm rằng thể tích cục bộ không thể sụp về $$0$$ một cách bất thường ở các thang đo có độ cong kiểm soát, buộc hình ảnh phóng đại (blow-up) của mọi kỳ dị phải rơi vào một danh sách hữu hạn các mô hình chuẩn (như cổ hình trụ $$S^2 \times \mathbb{R}$$ ta vừa tính ở trên.).
+- **Nghiệm cổ xưa và tính $$\kappa$$-không-sụp-đổ.** Định lý $$\kappa$$-không-sụp-đổ bảo đảm rằng thể tích cục bộ không thể sụp về $$0$$ một cách bất thường ở các thang đo có độ cong kiểm soát, buộc hình ảnh phóng đại (blow-up) của mọi kỳ dị phải rơi vào một danh sách hữu hạn các mô hình chuẩn (như cổ hình trụ $$S^2 \times \mathbb{R}$$ ta vừa tính ở trên).
 - **Lân cận chính tắc và cơ sở của phẫu thuật.** Gần các vùng có độ cong cao, hình học luôn trông giống một chiếc cổ hình trụ hoặc nắp tròn chuẩn, cho phép thực hiện thủ tục phẫu thuật cắt–bịt hoàn toàn xác định.
-- **Thời gian tuyệt chủng hữu hạn & Hình học hóa trong dài hạn.** Với đa tạp đơn liên, Perelman chứng minh mọi mảnh sau phẫu thuật đều co rút về mặt cầu và **tuyệt chủng hoàn toàn trong thời gian hữu hạn**. Lần ngược lại quy trình cắt–bịt (các phép tổng liên thông với mặt cầu $$S^3$$), ta suy ra đa tạp ban đầu bắt buộc đồng phôi với $$S^3$$
+- **Thời gian tuyệt chủng hữu hạn & Hình học hóa trong dài hạn.** Với đa tạp đơn liên, Perelman chứng minh mọi mảnh sau phẫu thuật đều co rút về mặt cầu và **tuyệt chủng hoàn toàn trong thời gian hữu hạn**. Lần ngược lại quy trình cắt–bịt (các phép tổng liên thông với mặt cầu $$S^3$$), ta suy ra đa tạp ban đầu bắt buộc đồng phôi với $$S^3$$.
 
 Cộng đồng toán học đã kiểm tra lập luận qua những bản triển khai chi tiết dài hàng trăm trang (Kleiner–Lott; Morgan–Tian; Cao–Zhu, v.v.). Đồng thuận hiện nay rất vững: giả thuyết Poincaré đã được chứng minh.
 

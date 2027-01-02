@@ -7,7 +7,7 @@ lang: vi
 categories:
 - chapter05
 ---
-Tháng 9 năm 1930, tại thành phố Königsberg — chính quê hương của bài toán bảy cây cầu — đại kiện tướng toán học **David Hilbert** khép lại bài diễn văn nghỉ hưu bằng lời tuyên ngôn vang vọng khắp thế kỷ: *"Wir müssen wissen, wir werden wissen"* — *"Chúng ta phải biết, chúng ta sẽ biết."* Giấc mơ cả đời ông (Chương trình Hilbert) là xây dựng một bộ tiên đề hoàn chỉnh, chặt chẽ tuyệt đối, không bao giờ tự mâu thuẫn, để từ đó có thể chứng minh hoặc bác bỏ **mọi** mệnh đề toán học.
+Tháng 9 năm 1930, tại thành phố Königsberg, chính quê hương của bài toán bảy cây cầu, đại kiện tướng toán học **David Hilbert** khép lại bài diễn văn nghỉ hưu bằng lời tuyên ngôn vang vọng khắp thế kỷ: *"Wir müssen wissen, wir werden wissen"* — *"Chúng ta phải biết, chúng ta sẽ biết."* Giấc mơ cả đời ông (Chương trình Hilbert) là xây dựng một bộ tiên đề hoàn chỉnh, chặt chẽ tuyệt đối, không bao giờ tự mâu thuẫn, để từ đó có thể chứng minh hoặc bác bỏ **mọi** mệnh đề toán học.
 
 Điều trớ trêu của lịch sử là: ngay ngày hôm trước, tại một bàn tròn nhỏ trong cùng hội nghị ấy, một nhà logic học 24 tuổi trầm lặng đến từ Vienna tên **Kurt Gödel** đã nhẹ nhàng công bố một kết quả làm sụp đổ vĩnh viễn giấc mơ đó.
 
@@ -67,7 +67,7 @@ $$
   Nhân lần lượt bằng tay: $$4 \times 3 = 12$$; $$12 \times 125 = 1\,500$$; $$1\,500 \times 49 = 73\,500$$; $$73\,500 \times 11 = 808\,500$$
 
 ### Bước 2: Giải mã ngược nhờ Định lý Cơ bản của Số học
-Nếu ai đó đưa bạn con số $$270$$ và hỏi đó là công thức nào, bạn chỉ cần phân tích ra thừa số nguyên tố: $$270 = 2^1 \cdot 3^3 \cdot 5^1$$. Đọc ba số mũ $$(1, 3, 1)$$ và tra ngược bảng mã: lập tức khôi phục chính xác chuỗi `0=0`. Vì phân tích thừa số nguyên tố là duy nhất, không bao giờ có hai công thức khác nhau trùng mã.
+Nếu ai đó đưa ta con số $$270$$ và hỏi đó là công thức nào, ta chỉ cần phân tích ra thừa số nguyên tố: $$270 = 2^1 \cdot 3^3 \cdot 5^1$$. Đọc ba số mũ $$(1, 3, 1)$$ và tra ngược bảng mã: lập tức khôi phục chính xác chuỗi `0=0`. Vì phân tích thừa số nguyên tố là duy nhất, không bao giờ có hai công thức khác nhau trùng mã.
 
 ### Bước 3: Biến "chứng minh được" thành một phương trình số học
 Một bản chứng minh gồm $$r$$ dòng công thức có mã $$g_1, g_2, \ldots, g_r$$ lại tiếp tục được gói thành một số tự nhiên duy nhất $$m = 2^{g_1} \cdot 3^{g_2} \cdots p_r^{g_r}$$. Vì các quy tắc suy diễn hoàn toàn cơ học (như "dòng $$j$$ thu được bằng cách thay biến trong dòng $$i$$"), quan hệ
@@ -82,7 +82,7 @@ $$
 \mathrm{Prov}_T(n) \;:\iff\; \exists m\, \mathrm{Proof}_T(m, n).
 $$
 
-Điều đáng kinh ngạc đã xảy ra: hệ $$T$$ vốn chỉ biết nói về số tự nhiên, nay bỗng nhiên **nói được về chính các bản chứng minh của mình**, bởi mỗi bản chứng minh đã hóa thân thành một con số.
+Điều xảy ra tiếp theo là: hệ $$T$$ vốn chỉ biết nói về số tự nhiên, nay bỗng nhiên **nói được về chính các bản chứng minh của mình**, bởi mỗi bản chứng minh đã hóa thân thành một con số.
 
 ---
 
@@ -96,13 +96,13 @@ Video dài khoảng 2 phút 23 giây (có thuyết minh tiếng Việt giọng A
 
 ## 4. Từ Nghịch lý Kẻ Nói Dối đến câu tự quy chiếu Gödel
 
-Hãy bắt đầu từ một nghịch lý đời thường có từ thời Hy Lạp cổ đại — **Nghịch lý Kẻ Nói Dối (Liar Paradox)**:
+Hãy bắt đầu từ một nghịch lý đời thường có từ thời Hy Lạp cổ đại, **Nghịch lý Kẻ Nói Dối (Liar Paradox)**:
 
 > *"Câu này là sai."*
 
 Nếu câu này đúng thì nội dung của nó buộc nó phải sai. Nếu nó sai thì điều nó nói lại hóa ra đúng. Trong ngôn ngữ tự nhiên, tự quy chiếu với khái niệm "sai" lập tức nổ tung thành mâu thuẫn.
 
-Cú thiên tài của Gödel là nhận ra: trong số học hình thức, ta **không thể** viết vị từ "sai" (Định lý không định nghĩa được chân lý của Tarski), nhưng ta **có thể** viết vị từ *"không chứng minh được trong $$T$$"* nhờ số hóa Gödel. Khi thay từ "sai" bằng cụm *"không chứng minh được trong $$T$$"*, nghịch lý không còn nổ tung thành mâu thuẫn nữa — nó biến hình thành một định lý chấn động.
+Cú thiên tài của Gödel là nhận ra: trong số học hình thức, ta **không thể** viết vị từ "sai" (Định lý không định nghĩa được chân lý của Tarski), nhưng ta **có thể** viết vị từ *"không chứng minh được trong $$T$$"* nhờ số hóa Gödel. Khi thay từ "sai" bằng cụm *"không chứng minh được trong $$T$$"*, nghịch lý không còn nổ tung thành mâu thuẫn nữa, nó biến thành một định lý.
 
 Nhưng làm sao một câu số học có thể "nhắc tới mã số của chính nó" mà không rơi vào vòng lặp vô hạn? Hãy nhìn một mẹo tự quy chiếu hoàn toàn hợp pháp trong tiếng Việt (theo tinh thần triết gia W. V. O. Quine):
 
@@ -124,10 +124,10 @@ Nói bằng lời: $$G$$ khẳng định rằng *"$$G$$ không chứng minh đư
 
 ### Vì sao nhất quán kéo theo $$G$$ đúng nhưng không chứng minh được
 
-- **Trường hợp 1:** Giả sử $$T \vdash G$$. Khi đó tồn tại một mã chứng minh cụ thể $$m$$ cho $$G$$, nên $$\mathrm{Proof}_T(m, \ulcorner G\urcorner)$$ đúng và chứng minh được trong $$T$$, suy ra $$T \vdash \mathrm{Prov}_T(\ulcorner G\urcorner)$$. Nhưng vì $$T \vdash G \leftrightarrow \neg\mathrm{Prov}_T(\ulcorner G\urcorner)$$, điều này kéo theo $$T \vdash \neg G$$. Vậy $$T$$ chứng minh cả $$G$$ lẫn $$\neg G$$ — **mâu thuẫn với tính nhất quán**.
-- **Trường hợp 2:** Do đó, nếu $$T$$ nhất quán thì **$$T \nvdash G$$**. Nhưng khoan đã: chính câu $$G$$ phát biểu rằng *"$$T \nvdash G$$"*. Vậy điều $$G$$ nói là **hoàn toàn đúng** trong mô hình chuẩn $$\mathbb{N}$$
+- **Trường hợp 1:** Giả sử $$T \vdash G$$. Khi đó tồn tại một mã chứng minh cụ thể $$m$$ cho $$G$$, nên $$\mathrm{Proof}_T(m, \ulcorner G\urcorner)$$ đúng và chứng minh được trong $$T$$, suy ra $$T \vdash \mathrm{Prov}_T(\ulcorner G\urcorner)$$. Nhưng vì $$T \vdash G \leftrightarrow \neg\mathrm{Prov}_T(\ulcorner G\urcorner)$$, điều này kéo theo $$T \vdash \neg G$$. Vậy $$T$$ chứng minh cả $$G$$ lẫn $$\neg G$$, **mâu thuẫn với tính nhất quán**.
+- **Trường hợp 2:** Do đó, nếu $$T$$ nhất quán thì **$$T \nvdash G$$**. Nhưng khoan đã: chính câu $$G$$ phát biểu rằng *"$$T \nvdash G$$"*. Vậy điều $$G$$ nói là **hoàn toàn đúng** trong mô hình chuẩn $$\mathbb{N}$$.
 
-Kết luận: $$G$$ **đúng nhưng không chứng minh được** trong $$T$$. Do đó $$T$$ không nắm hết chân lý số học và chắc chắn bất toàn. (Gödel ban đầu dùng giả thiết mạnh hơn gọi là $$\omega$$-nhất quán để loại trừ khả năng $$T \vdash \neg G$$; năm 1936, J. Barkley Rosser cải tiến câu tự quy chiếu để chỉ cần đúng giả thiết nhất quán.)
+Kết luận: $$G$$ **đúng nhưng không chứng minh được** trong $$T$$. Do đó $$T$$ không nắm hết chân lý số học và chắc chắn bất toàn. (Gödel ban đầu dùng giả thiết mạnh hơn gọi là $$\omega$$-nhất quán để loại trừ khả năng $$T \vdash \neg G$$; năm 1936, J. Barkley Rosser cải tiến câu tự quy chiếu để chỉ cần đúng giả thiết nhất quán).
 
 Cấu trúc của chứng minh có thể tóm lại thành một mạch bốn bước:
 
@@ -143,9 +143,9 @@ $$
 T \vdash \mathrm{Con}(T) \rightarrow G.
 $$
 
-Nếu $$T$$ chứng minh được $$\mathrm{Con}(T)$$, thì theo luật suy diễn *modus ponens*, $$T$$ lập tức chứng minh được $$G$$ — mâu thuẫn với định lý thứ nhất. Vì vậy, để chứng minh một hệ mạnh là nhất quán, ta buộc phải dùng những nguyên lý **không có sẵn trong hệ đó**, hoặc bước lên một siêu lý thuyết mạnh hơn (ví dụ: ta có thể chứng minh Số học Peano nhất quán bằng cách đứng bên trong ZFC, nhưng ZFC lại không thể tự bảo lãnh cho chính mình).
+Nếu $$T$$ chứng minh được $$\mathrm{Con}(T)$$, thì theo luật suy diễn *modus ponens*, $$T$$ lập tức chứng minh được $$G$$, mâu thuẫn với định lý thứ nhất. Vì vậy, để chứng minh một hệ mạnh là nhất quán, ta buộc phải dùng những nguyên lý **không có sẵn trong hệ đó**, hoặc bước lên một siêu lý thuyết mạnh hơn (ví dụ: ta có thể chứng minh Số học Peano nhất quán bằng cách đứng bên trong ZFC, nhưng ZFC lại không thể tự bảo lãnh cho chính mình).
 
-Đây là lý do hy vọng của Hilbert — chứng minh tính nhất quán của toàn bộ toán học bằng các phương tiện hữu hạn nằm gọn trong một hệ yếu — không thể thực hiện đối với các hệ đã chứa một lượng số học đáng kể.
+Đây là lý do hy vọng của Hilbert, chứng minh tính nhất quán của toàn bộ toán học bằng các phương tiện hữu hạn nằm gọn trong một hệ yếu, không thể thực hiện đối với các hệ đã chứa một lượng số học đáng kể.
 
 ---
 
@@ -186,7 +186,7 @@ Hiểu Cantor rồi thì chiến lược của Gödel bớt giống ảo thuật
 
 1. "Bất toàn nghĩa là tiên đề sai." Thực ra là không có tập tiên đề hiệu quả đủ mạnh nào vừa nhất quán vừa đầy đủ cho số học.
 2. "Thêm $$G$$ làm tiên đề là sửa xong mãi mãi." Hệ $$T+G$$ lại có một câu Gödel *riêng* của nó; bất toàn xuất hiện lại.
-3. "Số Gödel là thứ huyền bí tùy tiện." Đó là một lược đồ mã hóa, có sức mạnh vì số học biểu đạt được các quan hệ về mã.
+3. "Số Gödel là thứ bí ẩn, tùy tiện." Đó là một lược đồ mã hóa, có sức mạnh vì số học biểu đạt được các quan hệ về mã.
 4. "Định lý thứ hai nói ta không bao giờ tin được toán học." Nó chỉ nói một lý thuyết không thể là trọng tài duy nhất cho tính nhất quán của chính nó.
 5. "Ý tưởng chứng minh chỉ là tự quy chiếu mơ hồ." Tự quy chiếu ở đây hoàn toàn chặt chẽ, nhờ bổ đề điểm bất động và tính biểu diễn được.
 
