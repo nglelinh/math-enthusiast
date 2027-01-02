@@ -21,7 +21,7 @@ Nói cách khác: phương trình $$p'-p=2$$ có vô hạn nghiệm trong tập 
 
 Giả thuyết tổng quát hơn của **Polignac** dự đoán rằng mọi khoảng cách chẵn cố định $$2k$$ đều xuất hiện vô hạn lần giữa các cặp số nguyên tố. Sinh đôi là trường hợp $$k=1$$, khoảng cách chẵn nhỏ nhất có thể (hai số nguyên tố lẻ luôn cách nhau một số chẵn; khoảng cách lẻ chỉ xuất hiện duy nhất ở cặp $$(2,3)$$ vì 2 là số nguyên tố chẵn duy nhất).
 
-**Euclid đã biết có vô hạn số nguyên tố**; chứng minh cổ điển xét $$N=p_1\cdots p_k+1$$ để buộc phải có một số nguyên tố mới không nằm trong danh sách hữu hạn ban đầu. Lập luận đó **không** tạo ra được cặp cách nhau 2. Có vô hạn "điểm" trên trục số không hề tự động kéo theo có vô hạn "cặp điểm sát nhau" — chẳng hạn tập các lũy thừa của 2 ($$2, 4, 8, 16, \ldots$$) có vô hạn phần tử nhưng khoảng cách giữa chúng lớn dần ra vô cùng.
+**Euclid đã biết có vô hạn số nguyên tố**; chứng minh cổ điển xét $$N=p_1\cdots p_k+1$$ để buộc phải có một số nguyên tố mới không nằm trong danh sách hữu hạn ban đầu. Lập luận đó **không** tạo ra được cặp cách nhau 2. Có vô hạn "điểm" trên trục số không hề tự động kéo theo có vô hạn "cặp điểm sát nhau"; chẳng hạn tập các lũy thừa của 2 ($$2, 4, 8, 16, \ldots$$) có vô hạn phần tử nhưng khoảng cách giữa chúng lớn dần ra vô cùng.
 
 ---
 
@@ -41,12 +41,12 @@ Lưới đánh dấu 8 cặp số nguyên tố sinh đôi dưới 100. Biểu đ
 
 ### Ví dụ làm từng bước 1: Tự tính hệ số Hardy–Littlewood từ xác suất đồng dư
 
-Theo Định lý số nguyên tố, quanh mốc $$n$$, xác suất "ngẫu nhiên" để một số là nguyên tố vào khoảng $$1/\log n$$. Nếu $$n$$ và $$n+2$$ hoàn toàn độc lập với nhau như hai lần tung xúc xắc, xác suất để *cả hai* cùng nguyên tố sẽ là $$1/(\log n)^2$$. Nhưng chúng **tương quan mạnh** theo từng số nguyên tố nhỏ $$p$$ — hãy tự tay tính tỷ số (xác suất thật) / (xác suất độc lập) cho $$p = 2, 3, 5$$:
+Theo Định lý số nguyên tố, quanh mốc $$n$$, xác suất "ngẫu nhiên" để một số là nguyên tố vào khoảng $$1/\log n$$. Nếu $$n$$ và $$n+2$$ hoàn toàn độc lập với nhau như hai lần tung xúc xắc, xác suất để *cả hai* cùng nguyên tố sẽ là $$1/(\log n)^2$$. Nhưng chúng **tương quan mạnh** theo từng số nguyên tố nhỏ $$p$$. Hãy tự tay tính tỷ số (xác suất thật) / (xác suất độc lập) cho $$p = 2, 3, 5$$:
 
 - **Tại $$p = 2$$:**
   - Nếu độc lập: xác suất $$n$$ không chia hết cho 2 là $$1/2$$, của $$n+2$$ cũng là $$1/2 \implies$$ tích $$= \frac{1}{2}\cdot\frac{1}{2} = \frac{1}{4}$$.
   - Thực tế: cứ hễ $$n$$ lẻ là $$n+2$$ *tự động* lẻ theo. Nên xác suất thật là $$\frac{1}{2}$$.
-  - **Hệ số hiệu chỉnh tại $$p=2$$:** $$\frac{1/2}{1/4} = 2$$ (tăng gấp đôi.).
+  - **Hệ số hiệu chỉnh tại $$p=2$$:** $$\frac{1/2}{1/4} = 2$$ (tăng gấp đôi).
 - **Tại $$p = 3$$:**
   - Nếu độc lập: $$\frac{2}{3} \cdot \frac{2}{3} = \frac{4}{9}$$.
   - Thực tế: trong 3 lớp dư $$\{0, 1, 2\} \pmod 3$$, nếu $$n \equiv 0$$ thì $$3 \mid n$$; nếu $$n \equiv 1$$ thì $$3 \mid (n+2)$$; chỉ duy nhất $$n \equiv 2 \pmod 3$$ thoát được (xác suất $$\frac{1}{3}$$).
@@ -71,7 +71,7 @@ $$
 
 **Kiểm chứng số thực tế:**
 - Dưới $$100$$: có đúng 8 cặp thật là $$(3,5), (5,7), (11,13), (17,19), (29,31), (41,43), (59,61), (71,73)$$.
-- Dưới $$10^6$$ (một triệu): có đúng **8.169** cặp thật, trong khi công thức tích phân cho **$$\approx 8.248$$** — sai số dưới 1%.
+- Dưới $$10^6$$ (một triệu): có đúng **8.169** cặp thật, trong khi công thức tích phân cho **$$\approx 8.248$$**, sai số dưới 1%.
 
 Vì chuỗi $$\sum_n \frac{1}{(\log n)^2}$$ **phân kỳ** ra vô cùng, mô hình dự đoán có vô hạn cặp sinh đôi. Lập luận gần đúng **không phải chứng minh**, nhưng nó khẳng định không có trở ngại đồng dư ẩn nào ngăn các cặp sinh đôi tiếp tục xuất hiện.
 
@@ -83,7 +83,7 @@ Phương pháp **sàng** rất giỏi tìm các **số gần nguyên tố** (s�
 
 **Trực giác của vấn đề chẵn lẻ:** Một bộ sàng chỉ dùng thông tin "chia hết cho các số nguyên tố nhỏ" giống như một chiếc cân chỉ đo được tổng trọng lượng mà không phân biệt được chẵn hay lẻ số quả cân bên trong. Nói cụ thể hơn, bằng các công cụ sàng cổ điển, ta rất khó tách bạch tập các số có *số lẻ* thừa số nguyên tố (như số nguyên tố $$p$$, hay $$p_1 p_2 p_3$$) với tập các số có *số chẵn* thừa số nguyên tố (như tích hai số nguyên tố $$q_1 q_2$$).
 
-Vì vậy, đỉnh cao mà sàng cổ điển chạm tới được là **định lý Chen (1966/1973)**: có vô hạn số nguyên tố $$p$$ sao cho $$p+2$$ là số nguyên tố *hoặc* tích của đúng hai số nguyên tố (ví dụ $$7 + 2 = 9 = 3 \times 3$$, hay $$13 + 2 = 15 = 3 \times 5$$). Kết quả này sát nút giả thuyết sinh đôi một cách đáng kinh ngạc, nhưng vẫn chưa gỡ bỏ được khả năng tích hai số nguyên tố.
+Vì vậy, đỉnh cao mà sàng cổ điển chạm tới được là **định lý Chen (1966/1973)**: có vô hạn số nguyên tố $$p$$ sao cho $$p+2$$ là số nguyên tố *hoặc* tích của đúng hai số nguyên tố (ví dụ $$7 + 2 = 9 = 3 \times 3$$, hay $$13 + 2 = 15 = 3 \times 5$$). Kết quả này đã rất sát giả thuyết sinh đôi, nhưng vẫn chưa gỡ bỏ được khả năng tích hai số nguyên tố.
 
 Điều cần nhớ: **gần nguyên tố không phải là nguyên tố**; khoảng cách giữa "1 hoặc 2 thừa số" và "đúng 1 thừa số" có thể đòi hỏi cả một kỷ nguyên công cụ mới.
 
@@ -118,13 +118,13 @@ $$
 thì bắt buộc phải tồn tại vô hạn $$n$$ sao cho chùm đó chứa **ít nhất 2 số nguyên tố**. Và hai số nguyên tố ấy chắc chắn cách nhau không quá đường kính $$H = h_k - h_1$$ của chùm.
 
 #### Bước 2: Bước tiến lớn của Yitang Zhang (2013)
-Trọng số một chiều của GPY dừng lại ngay sát ngưỡng — nó chỉ thiếu đúng một chút xíu thông tin phân bố số nguyên tố trong cấp số cộng vượt qua mức $$\theta = 1/2$$ của Định lý Bombieri–Vinogradov. Năm 2013, **Yitang Zhang** chứng minh được một phiên bản mức phân bố $$\theta = \frac{1}{2} + \frac{1}{1168}$$ cho các môđun "trơn", đủ để tổng trọng số vượt ngưỡng $$1$$ khi chọn $$k = 3{,}5 \times 10^6$$ số → thu được:
+Trọng số một chiều của GPY dừng lại ngay sát ngưỡng: nó chỉ thiếu đúng một chút thông tin phân bố số nguyên tố trong cấp số cộng vượt qua mức $$\theta = 1/2$$ của Định lý Bombieri–Vinogradov. Năm 2013, **Yitang Zhang** chứng minh được một phiên bản mức phân bố $$\theta = \frac{1}{2} + \frac{1}{1168}$$ cho các môđun "trơn", đủ để tổng trọng số vượt ngưỡng $$1$$ khi chọn $$k = 3{,}5 \times 10^6$$ số → thu được:
 $$
 \liminf_{n\to\infty}(p_{n+1}-p_n) < 70{,}000{,}000.
 $$
 
 #### Bước 3: Cuộc cách mạng trọng số nhiều chiều của Maynard & Tao (2013)
-Chỉ vài tháng sau, **James Maynard** (và độc lập là **Terence Tao**) nhận ra không cần phá ngưỡng Bombieri–Vinogradov cực khó của Zhang: chỉ cần thay trọng số 1 biến của GPY bằng **trọng số sàng nhiều chiều** (mỗi phần tử $$n+h_i$$ trong chùm có biến trọng số riêng) là tổng vượt ngưỡng $$1$$ ngay lập tức với $$k$$ rất nhỏ — thậm chí vượt qua mọi ngưỡng $$m$$ để chứng minh có vô hạn cụm gồm $$3, 4, 100$$ số nguyên tố trong khoảng bị chặn.
+Chỉ vài tháng sau, **James Maynard** (và độc lập là **Terence Tao**) nhận ra không cần phá ngưỡng Bombieri–Vinogradov cực khó của Zhang: chỉ cần thay trọng số 1 biến của GPY bằng **trọng số sàng nhiều chiều** (mỗi phần tử $$n+h_i$$ trong chùm có biến trọng số riêng) là tổng vượt ngưỡng $$1$$ ngay lập tức với $$k$$ rất nhỏ, thậm chí vượt qua mọi ngưỡng $$m$$ để chứng minh có vô hạn cụm gồm $$3, 4, 100$$ số nguyên tố trong khoảng bị chặn.
 
 #### Bước 4: Tối ưu Polymath8b xuống $$H = 246$$ — và bức tường tại $$H = 2$$
 Dự án cộng tác mở **Polymath8b** tối ưu hóa hàm trọng số của Maynard và tìm ra bộ chấp nhận được hẹp nhất gồm $$k = 50$$ vị trí có đường kính đúng **$$H = 246$$**, chốt kỷ lục không điều kiện hiện nay:

@@ -22,7 +22,7 @@ $$
 \operatorname{li}(x) = \int_2^x \frac{dt}{\log t}
 $$
 
-(alongside the rougher estimate $$x/\log x$$). Let us check concrete numbers to feel how astonishingly accurate Gauss's guess is:
+(alongside the rougher estimate $$x/\log x$$). Let us check concrete numbers to see how accurate Gauss's guess is:
 
 - At $$x = 100$$: exact count $$\pi(100) = 25$$; $$100/\log 100 \approx 21.7$$; $$\operatorname{li}(100) \approx 30.1$$ (off by about 5).
 - At $$x = 10^6$$ (one million): $$\pi(10^6) = 78\,498$$; $$10^6/\log(10^6) \approx 72\,382$$ (off by over 6,000), while $$\operatorname{li}(10^6) \approx 78\,628$$ — **off by just 130**, less than $$0.17\%$$
@@ -34,7 +34,7 @@ $$
 \pi(x) \sim \operatorname{li}(x) \qquad (x\to\infty).
 $$
 
-RH lives at the **next level of precision**: once you subtract the smooth main term $$\operatorname{li}(x)$$, **how big can the error $$\pi(x) - \operatorname{li}(x)$$ get?** Think of flipping a fair coin $$N$$ times in introductory probability: the number of heads drifts away from $$N/2$$ by roughly $$\sqrt{N}$$. Remarkably, RH asserts that prime counting behaves just as cleanly—the error stays on the scale of $$\sqrt{x}$$ (up to a $$\log x$$ factor). In slogans:
+RH lives at the **next level of precision**: once you subtract the smooth main term $$\operatorname{li}(x)$$, **how big can the error $$\pi(x) - \operatorname{li}(x)$$ get?** Think of flipping a fair coin $$N$$ times in introductory probability: the number of heads drifts away from $$N/2$$ by roughly $$\sqrt{N}$$. RH asserts that prime counting behaves just as cleanly—the error stays on the scale of $$\sqrt{x}$$ (up to a $$\log x$$ factor). In slogans:
 
 - **PNT:** primes have a predictable average density.
 - **RH:** that density is **as regular as analysis permits**, with no "hidden surges" caused by zeros off the critical line.
@@ -78,7 +78,7 @@ $$
 \zeta(s) = \sum_{n=1}^{\infty} n^{-s} = 1 + 2^{-s} + 3^{-s} + 4^{-s} + \cdots.
 $$
 
-The series converges absolutely in that half-plane (just like the $$p$$-series test in first-year calculus). In the 18th century, Leonhard Euler uncovered an algebraic miracle: the very same function factors as an infinite product over **primes alone**:
+The series converges absolutely in that half-plane (just like the $$p$$-series test in first-year calculus). In the 18th century, Leonhard Euler observed that the very same function factors as an infinite product over **primes alone**:
 
 $$
 \zeta(s) = \prod_{p\ \text{prime}} \bigl(1 - p^{-s}\bigr)^{-1}, \qquad \operatorname{Re}(s)>1.

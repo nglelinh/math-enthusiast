@@ -54,7 +54,7 @@ $$
 F_{12} = 0 - 0 + [T_1, T_2] = \frac{1}{4}\begin{pmatrix} -2i & 0 \\ 0 & 2i \end{pmatrix} = \frac{1}{2}\begin{pmatrix} -i & 0 \\ 0 & i \end{pmatrix} = T_3 \neq 0!
 $$
 
-**Physical miracle in three lines of linear algebra:** Even when every derivative is zero, two constant non-commuting potentials generate a nonzero field strength $$F_{12} = T_3$$ Because $$F$$ is quadratic in $$A$$, the action $$\operatorname{tr}(F^2)$$ contains cubic ($$A^3$$) and quartic ($$A^4$$) terms—meaning the force field carries its own “charge” and pulls on itself. That self-interaction is the seed of asymptotic freedom, confinement, and the mass gap.
+**A physical fact in three lines of linear algebra:** Even when every derivative is zero, two constant non-commuting potentials generate a nonzero field strength $$F_{12} = T_3$$ Because $$F$$ is quadratic in $$A$$, the action $$\operatorname{tr}(F^2)$$ contains cubic ($$A^3$$) and quartic ($$A^4$$) terms—meaning the force field carries its own “charge” and pulls on itself. That self-interaction is the seed of asymptotic freedom, confinement, and the mass gap.
 
 ---
 
@@ -102,7 +102,7 @@ $$
 0 + 0\cdot g + 0\cdot g^2 + 0\cdot g^3 + \cdots \equiv 0!
 $$
 
-**The stunning lesson:** Even though $$e^{-1/g^2} > 0$$ for *every* positive coupling $$g > 0$$, its entire perturbative Taylor expansion is **identically zero**. You could compute a million orders of Feynman diagrams and the mass gap would still register as $$0.0000\ldots$$ That is why the Clay problem is fundamentally **non-perturbative**—you must control the global path integral directly, not just expand around $$g = 0$$.
+**The key lesson:** Even though $$e^{-1/g^2} > 0$$ for *every* positive coupling $$g > 0$$, its entire perturbative Taylor expansion is **identically zero**. You could compute a million orders of Feynman diagrams and the mass gap would still register as $$0.0000\ldots$$ That is why the Clay problem is fundamentally **non-perturbative**—you must control the global path integral directly, not just expand around $$g = 0$$.
 
 ---
 

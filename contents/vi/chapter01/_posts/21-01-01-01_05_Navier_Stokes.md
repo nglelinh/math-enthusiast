@@ -25,7 +25,7 @@ $$
 với độ nhớt động học $$\nu>0$$ và ngoại lực $$f$$ (có thể không có). Trên $$\mathbb{R}^3$$ hoặc trên xuyến $$\mathbb{T}^3$$, dữ liệu ban đầu thường được cho là trơn, có divergence bằng 0 và năng lượng hữu hạn.
 
 **Đọc hệ phương trình như định luật Newton $$a = F/m$$:**
-Nếu bạn từng học giải tích nhiều biến, hãy theo dõi một hạt nước nhỏ trôi theo quỹ đạo $$x(t)$$ với vận tốc $$u(x(t), t)$$. Theo quy tắc đạo hàm hàm hợp (chain rule), gia tốc thực sự mà hạt nước đó cảm nhận là:
+Nếu ta từng học giải tích nhiều biến, hãy theo dõi một hạt nước nhỏ trôi theo quỹ đạo $$x(t)$$ với vận tốc $$u(x(t), t)$$. Theo quy tắc đạo hàm hàm hợp (chain rule), gia tốc thực sự mà hạt nước đó cảm nhận là:
 
 $$
 \frac{d}{dt}\,u(x(t), t) = \partial_t u + (u\cdot\nabla)u.
@@ -42,7 +42,7 @@ $$
 
 ### Ví dụ làm từng bước 1: Tự kiểm chứng từng số hạng trên dòng chảy Poiseuille
 
-Để hệ Navier–Stokes không còn là những ký hiệu xa lạ, hãy thử kiểm tra trực tiếp một nghiệm trơn nổi tiếng — dòng nước chảy êm giữa hai thành ống song song $$y = -1$$ và $$y = 1$$ (dòng **Poiseuille**), với vận tốc parabol $$u(x,y) = \bigl(U(1 - y^2),\, 0\bigr)$$ và áp suất giảm tuyến tính $$p(x,y) = -2\nu U x$$ (không đổi theo thời gian, ngoại lực $$f=0$$):
+Để hệ Navier–Stokes không còn là những ký hiệu xa lạ, hãy thử kiểm tra trực tiếp một nghiệm trơn nổi tiếng: dòng nước chảy êm giữa hai thành ống song song $$y = -1$$ và $$y = 1$$ (dòng **Poiseuille**), với vận tốc parabol $$u(x,y) = \bigl(U(1 - y^2),\, 0\bigr)$$ và áp suất giảm tuyến tính $$p(x,y) = -2\nu U x$$ (không đổi theo thời gian, ngoại lực $$f=0$$):
 
 1. **Điều kiện không nén:** $$\nabla\cdot u = \frac{\partial}{\partial x}\bigl(U(1-y^2)\bigr) + \frac{\partial}{\partial y}(0) = 0 + 0 = 0$$ ✓.
 2. **Số hạng gia tốc cục bộ:** $$\partial_t u = (0, 0)$$.
@@ -58,7 +58,7 @@ Cộng vế phải: $$\nu\Delta u - \nabla p = (-2\nu U + 2\nu U,\, 0) = (0, 0) 
 - Khi mật ong nhỏ giọt chậm ($$\mathrm{Re} \ll 1$$), độ nhớt thắng tuyệt đối: dòng chảy êm ả, mượt mà (chảy tầng).
 - Khi nước chảy từ vòi bếp ($$\mathrm{Re} \sim 10^3\text{–}10^4$$) hay không khí lướt qua cánh máy bay phản lực ($$\mathrm{Re} \sim 10^7$$), quán tính phi tuyến lấn át độ nhớt: dòng chảy vỡ thành vô số xoáy chồng chéo ở nhiều thang đo (chảy rối).
 
-**Năng lượng.** Nhân phương trình động lượng với $$u$$ rồi lấy tích phân trên toàn không gian, số hạng đối lưu phi tuyến và áp suất triệt tiêu đẹp mắt nhờ $$\nabla\cdot u = 0$$, để lại **bất đẳng thức năng lượng**:
+**Năng lượng.** Nhân phương trình động lượng với $$u$$ rồi lấy tích phân trên toàn không gian, số hạng đối lưu phi tuyến và áp suất triệt tiêu gọn gàng nhờ $$\nabla\cdot u = 0$$, để lại **bất đẳng thức năng lượng**:
 
 $$
 \frac{1}{2}\int \vert u(x,t)\vert^2\,dx + \nu \int_0^t \int \vert \nabla u(x,s)\vert^2\,dx\,ds \le \frac{1}{2}\int \vert u_0(x)\vert^2\,dx
@@ -109,7 +109,7 @@ Tóm lại: "đã biết có nghiệm yếu toàn cục; chưa biết bài toán
 
 ### Ví dụ làm từng bước 2: Phép đổi tỷ lệ chỉ ra ranh giới sinh tử giữa 2D và 3D.
 
-Hệ Navier–Stokes không có ngoại lực sở hữu một đối xứng co giãn tuyệt đẹp: nếu $$u(x,t)$$ là một nghiệm trên $$\mathbb{R}^d$$, thì với mọi hệ số $$\lambda > 0$$, hàm đổi tỷ lệ
+Hệ Navier–Stokes không có ngoại lực sở hữu một đối xứng co giãn: nếu $$u(x,t)$$ là một nghiệm trên $$\mathbb{R}^d$$, thì với mọi hệ số $$\lambda > 0$$, hàm đổi tỷ lệ
 
 $$
 u_\lambda(x, t) = \lambda\, u(\lambda x, \lambda^2 t)
@@ -122,15 +122,15 @@ E(u_\lambda) = \frac{1}{2} \int_{\mathbb{R}^d} \lambda^2 \vert u(\lambda x, \lam
 $$
 
 Hãy nhìn chằm chằm vào số mũ **$$2 - d$$**:
-- **Trong 2 chiều ($$d = 2$$):** $$\lambda^{2-2} = \lambda^0 = 1$$ Động năng **bất biến tỷ lệ** — dù một xoáy có co nhỏ lại gấp 1.000 lần (đặt $$\lambda = 1000$$), nó vẫn phải tốn *nguyên vẹn* một lượng năng lượng như cũ để duy trì cường độ. Kho năng lượng hữu hạn ban đầu đủ sức khóa chặt mọi điểm kỳ dị.
-- **Trong 3 chiều ($$d = 3$$):** $$\lambda^{2-3} = \lambda^{-1}$$ Nếu bạn nén một xoáy vào vùng nhỏ hơn 1.000 lần ($$\lambda = 1000$$, vận tốc cực đại tăng gấp 1.000 lần.), động năng mà nó tiêu tốn lại **giảm đi 1.000 lần** ($$E(u_\lambda) = 10^{-3} E(u)$$).
+- **Trong 2 chiều ($$d = 2$$):** $$\lambda^{2-2} = \lambda^0 = 1$$. Động năng **bất biến tỷ lệ**, dù một xoáy có co nhỏ lại gấp 1.000 lần (đặt $$\lambda = 1000$$), nó vẫn phải tốn *nguyên vẹn* một lượng năng lượng như cũ để duy trì cường độ. Kho năng lượng hữu hạn ban đầu đủ sức khóa chặt mọi điểm kỳ dị.
+- **Trong 3 chiều ($$d = 3$$):** $$\lambda^{2-3} = \lambda^{-1}$$. Nếu ta nén một xoáy vào vùng nhỏ hơn 1.000 lần ($$\lambda = 1000$$, vận tốc cực đại tăng gấp 1.000 lần), động năng mà nó tiêu tốn lại **giảm đi 1.000 lần** ($$E(u_\lambda) = 10^{-3} E(u)$$).
 
 Đó chính xác là ý nghĩa của từ **siêu tới hạn (supercritical)**: trong 3 chiều, một giọt nước có tổng năng lượng bé xíu vẫn có đủ "ngân sách năng lượng" để nuôi một xoáy nhỏ li ti có vận tốc vọt lên vô hạn.
 
 ### Giải thích: Vì sao có nghiệm yếu toàn cục (1934) mà bài toán Clay vẫn mở?
 
 #### Bước 1: Cuộc kéo co giữa độ nhớt và kéo giãn xoáy
-Trong 3 chiều, độ nhớt $$\nu \Delta u$$ cố gắng làm phẳng vận tốc, nhưng cơ chế **kéo giãn xoáy** $$(\omega\cdot\nabla)u$$ lại kéo dài và bóp mảnh các ống xoáy — hệt như vận động viên trượt băng thu hai tay sát người để xoay nhanh hơn. Xoáy càng mạnh lại càng tự kéo giãn mình mạnh hơn.
+Trong 3 chiều, độ nhớt $$\nu \Delta u$$ cố gắng làm phẳng vận tốc, nhưng cơ chế **kéo giãn xoáy** $$(\omega\cdot\nabla)u$$ lại kéo dài và bóp mảnh các ống xoáy, hệt như vận động viên trượt băng thu hai tay sát người để xoay nhanh hơn. Xoáy càng mạnh lại càng tự kéo giãn mình mạnh hơn.
 
 #### Bước 2: Bất đẳng thức năng lượng chỉ cho ta "nghiệm yếu"
 Nhờ tổng năng lượng $$E(t)$$ bị chặn (và tích phân $$\int \vert \nabla u \vert^2$$ hữu hạn), Jean Leray (1934) chứng minh được luôn tồn tại một **nghiệm yếu** kéo dài mãi mãi tới $$t = \infty$$. Nhưng điều kiện tích phân bình phương hữu hạn vẫn cho phép hàm $$u$$ bị "nhọn vọt lên vô hạn" tại một vài điểm cô lập.
@@ -151,7 +151,7 @@ So sánh với [Collatz]({{ site.baseurl }}/contents/vi/chapter01/01_07_Collatz_
 
 **Dữ liệu nhỏ.** Nếu dữ liệu ban đầu đủ nhỏ (chẳng hạn vận tốc nhỏ hoặc độ nhớt $$\nu$$ rất lớn) trong một không gian tới hạn phù hợp thì có nghiệm trơn toàn cục. Dữ liệu lớn mới là vấn đề: về nguyên tắc, số hạng phi tuyến có thể dồn năng lượng vào các thang đo nhỏ.
 
-**Chính quy từng phần.** Với các nghiệm yếu phù hợp, **Caffarelli–Kohn–Nirenberg (1982)** (dựa trên công trình của Scheffer) chứng minh một kết quả kinh điển: nếu có điểm kỳ dị trong không–thời gian 4 chiều $$(x,y,z,t)$$, thì tập hợp tất cả các điểm kỳ dị đó có **chiều Hausdorff parabolic $$\le 1$$** — nghĩa là chúng thậm chí không thể tạo thành một đường cong liên tục theo thời gian. Đây là một định lý chính quy sâu sắc, nhưng tập "nhỏ" vẫn **chưa** chứng minh được là tập rỗng.
+**Chính quy từng phần.** Với các nghiệm yếu phù hợp, **Caffarelli–Kohn–Nirenberg (1982)** (dựa trên công trình của Scheffer) chứng minh một kết quả kinh điển: nếu có điểm kỳ dị trong không–thời gian 4 chiều $$(x,y,z,t)$$, thì tập hợp tất cả các điểm kỳ dị đó có **chiều Hausdorff parabolic $$\le 1$$**, nghĩa là chúng thậm chí không thể tạo thành một đường cong liên tục theo thời gian. Đây là một định lý chính quy sâu sắc, nhưng tập "nhỏ" vẫn **chưa** chứng minh được là tập rỗng.
 
 **Các mốc khác** (chỉ cần biết tên): Ladyzhenskaya, Prodi, Serrin; nghiệm mild của Kato; kỹ thuật tích phân lồi (convex integration) và tính không duy nhất cho các nghiệm *yếu hơn* (liên hệ với giả thuyết Onsager về phương trình Euler). Đây là lĩnh vực phát triển nhanh; cần đọc các bài phổ thông một cách thận trọng.
 

@@ -8,16 +8,16 @@ categories:
 - chapter01
 ---
 > **Lộ trình học A — Kakeya (3 bước)**  
-> **1. Bạn đang ở đây:** Chương 1, tổng quan về bài toán  
+> **1. Đang ở đây:** Chương 1, tổng quan về bài toán  
 > **2. Tiếp theo:** [Bài về Hong Wang, Chương 2 (Fields 2026)]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/): lý thuyết đầy đủ  
 > **3. Sau đó:** [Bài thực hành Kakeya, Chương 7]({{ site.baseurl }}/contents/vi/chapter07/07_02_Explore_Kakeya/): vẽ, lập trình, viết  
 > *Thời gian gợi ý:* khoảng 45 phút cho bài tổng quan, 2–3 giờ cho bài giảng, 1–2 giờ cho bài thực hành.
 
-Hãy tưởng tượng bạn đặt một **cây kim mảnh dài đúng 1 đơn vị** lên mặt bàn. Bạn muốn xoay đầu kim quay đủ một vòng theo **mọi hướng** (từ $$0^\circ$$ đến $$180^\circ$$), nhưng mặt bàn lại chật chội nên bạn muốn phần diện tích bị cây kim quét qua phải **nhỏ nhất có thể**. Câu trả lời đầu tiên nảy ra trong đầu hầu như ai cũng giống nhau: cứ giữ tâm kim đứng yên rồi xoay tròn thành hình đĩa diện tích $$\pi/4 \approx 0{,}785$$ là xong. Nhưng nếu bạn chịu khó vừa xoay vừa trượt khéo léo như kiểu lùi xe vào bãi hẹp (hình deltoid ba mũi nhọn), diện tích lập tức giảm xuống chỉ còn một nửa ($$\pi/8 \approx 0{,}393$$). Năm **1917**, nhà toán học Nhật Bản **Sōichi Kakeya** đặt câu hỏi đó một cách nghiêm túc: *diện tích nhỏ nhất ấy rốt cuộc là bao nhiêu?*
+Hãy tưởng tượng ta đặt một **cây kim mảnh dài đúng 1 đơn vị** lên mặt bàn. Ta muốn xoay đầu kim quay đủ một vòng theo **mọi hướng** (từ $$0^\circ$$ đến $$180^\circ$$), nhưng mặt bàn lại chật chội nên ta muốn phần diện tích bị cây kim quét qua phải **nhỏ nhất có thể**. Câu trả lời đầu tiên nảy ra trong đầu hầu như ai cũng giống nhau: cứ giữ tâm kim đứng yên rồi xoay tròn thành hình đĩa diện tích $$\pi/4 \approx 0{,}785$$ là xong. Nhưng nếu ta chịu khó vừa xoay vừa trượt khéo léo như kiểu lùi xe vào bãi hẹp (hình deltoid ba mũi nhọn), diện tích lập tức giảm xuống chỉ còn một nửa ($$\pi/8 \approx 0{,}393$$). Năm **1917**, nhà toán học Nhật Bản **Sōichi Kakeya** đặt câu hỏi đó một cách nghiêm túc: *diện tích nhỏ nhất ấy rốt cuộc là bao nhiêu?*
 
-Chỉ vài năm sau, **Abram Besicovitch** tung ra một câu trả lời làm đảo lộn mọi trực giác hình học thông thường: diện tích đó có thể **nhỏ tùy ý** — thậm chí tiến về **bằng không** (độ đo Lebesgue bằng 0). Một tập hợp "gần như chẳng chiếm chút diện tích nào" trên mặt phẳng mà vẫn giấu kín bên trong một đoạn thẳng dài 1 đơn vị theo *tất cả mọi hướng*.
+Chỉ vài năm sau, **Abram Besicovitch** tung ra một câu trả lời làm đảo lộn mọi trực giác hình học thông thường: diện tích đó có thể **nhỏ tùy ý**, thậm chí tiến về **bằng không** (độ đo Lebesgue bằng 0). Một tập hợp "gần như chẳng chiếm chút diện tích nào" trên mặt phẳng mà vẫn giấu kín bên trong một đoạn thẳng dài 1 đơn vị theo *tất cả mọi hướng*.
 
-Nghịch lý kỳ dị ấy đã khai sinh ra một câu hỏi còn sâu hơn gấp bội: nếu thể tích không đủ tinh để đo kích thước của những tập "mỏng tang" như vậy, hãy dùng thước đo sắc bén hơn là **chiều Hausdorff** và **chiều Minkowski**. **Giả thuyết tập Kakeya** dự đoán rằng dù thể tích có thể bằng 0, một tập chứa đoạn thẳng đơn vị theo mọi hướng trong $$\mathbb{R}^n$$ vẫn buộc phải "đủ dày" về mặt chiều hình học: $$\dim_H=\dim_M=n$$. Suốt nhiều thập niên, những tên tuổi lớn như **Wolff**, **Bourgain**, **Terence Tao** chỉ đạt được các chặn dưới từng phần. Cho đến đầu năm **2025**, **Hong Wang** và **Joshua Zahl** đã gây chấn động toàn cầu khi chứng minh trọn vẹn giả thuyết trong **không gian 3 chiều** — một cột mốc được ca ngợi là bước tiến lớn lớn bậc nhất của giải tích điều hòa trong hai thập kỷ, và là một phần quan trọng trong các công trình giúp Wang nhận **Huy chương Fields 2026** (cùng các đóng góp về bài toán hạn chế, làm trơn cục bộ, bài toán Falconer, Furstenberg; xem trích dẫn của IMU và [bài về Wang ở Chương 2]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/)).
+Nghịch lý ấy đã khai sinh ra một câu hỏi còn sâu hơn gấp bội: nếu thể tích không đủ tinh để đo kích thước của những tập "mỏng tang" như vậy, hãy dùng thước đo sắc bén hơn là **chiều Hausdorff** và **chiều Minkowski**. **Giả thuyết tập Kakeya** dự đoán rằng dù thể tích có thể bằng 0, một tập chứa đoạn thẳng đơn vị theo mọi hướng trong $$\mathbb{R}^n$$ vẫn buộc phải "đủ dày" về mặt chiều hình học: $$\dim_H=\dim_M=n$$. Suốt nhiều thập niên, những tên tuổi lớn như **Wolff**, **Bourgain**, **Terence Tao** chỉ đạt được các chặn dưới từng phần. Cho đến đầu năm **2025**, **Hong Wang** và **Joshua Zahl** đã gây chấn động toàn cầu khi chứng minh trọn vẹn giả thuyết trong **không gian 3 chiều**, một cột mốc được ca ngợi là bước tiến lớn bậc nhất của giải tích điều hòa trong hai thập kỷ, và là một phần quan trọng trong các công trình giúp Wang nhận **Huy chương Fields 2026** (cùng các đóng góp về bài toán hạn chế, làm trơn cục bộ, bài toán Falconer, Furstenberg; xem trích dẫn của IMU và [bài về Wang ở Chương 2]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/)).
 
 Đây là **bài tổng quan về bài toán ở Chương 1**: câu chuyện cây kim → nghịch lý độ đo bằng không → giả thuyết về số chiều → tình trạng cho 2, 3 và $$\ge 4$$ chiều → vì sao giải tích điều hòa quan tâm. Bài giảng đầy đủ (ống bán kính $$\delta$$, lập luận tự cải thiện, các công trình được giải Fields ghi nhận) là bước 2 của lộ trình trên.
 
@@ -139,7 +139,7 @@ Tập Cantor không hề có chút độ dài nào, nhưng theo kính hiển vi 
 - Trên một tờ giấy phẳng (**2 chiều**): ngang và dọc, tức hai hướng độc lập.  
 - Trong một căn phòng (**3 chiều**): thêm hướng lên xuống, tức ba chiều.
 
-Mỗi chiều ứng với một hướng độc lập. Trong bài toán Kakeya, số chiều của không gian quyết định độ phức tạp: **2 chiều** đã có điều bất ngờ của Besicovitch (diện tích gần bằng 0); **3 chiều** mở ra cả một loạt ý tưởng về ống và nhiều thang đo, dẫn đến chứng minh sâu sắc của **Wang–Zahl (2025)**.
+Mỗi chiều ứng với một hướng độc lập. Trong bài toán Kakeya, số chiều của không gian quyết định độ phức tạp: **2 chiều** đã có kết quả của Besicovitch (diện tích gần bằng 0); **3 chiều** mở ra cả một loạt ý tưởng về ống và nhiều thang đo, dẫn đến chứng minh sâu sắc của **Wang–Zahl (2025)**.
 
 **Từ đồ vật quen thuộc đến fractal.**
 
@@ -305,13 +305,13 @@ Một đoạn thẳng toán học có độ dày bằng 0 nên rất khó áp d�
 - **Thể tích 1 ống:** $$\pi \delta^2 \cdot 1 \approx 3{,}14 \times (0{,}01)^2 = 3{,}14 \times 10^{-4}$$.
 - **Số hướng phân biệt:** Trên mặt cầu đơn vị 2D, mỗi hướng chiếm một chỏm cầu diện tích $$\sim \delta^2$$, nên ta có khoảng $$\delta^{-2} = 10\,000$$ chiếc ống hướng khác nhau (cách nhau ít nhất góc $$\delta$$).
 - **Nếu chúng hầu như không chồng lên nhau:** Tổng thể tích $$\approx 10\,000 \times 3{,}14 \times 10^{-4} \approx 3{,}14$$ (cỡ $$O(1)$$).
-- **Nếu nén thể tích xuống cỡ $$\delta^\alpha$$** (ví dụ $$\alpha = 0{,}5 \implies$$ thể tích chỉ còn $$0{,}1$$, tức mỗi điểm bị trung bình hơn 30 ống đè chồng lên nhau.): Khi đó số ô lập phương cạnh $$\delta$$ phủ tập giảm theo $$\delta^{-(3-\alpha)}$$, khiến chiều Minkowski tụt xuống $$3 - \alpha = 2{,}5 < 3$$
+- **Nếu nén thể tích xuống cỡ $$\delta^\alpha$$** (ví dụ $$\alpha = 0{,}5 \implies$$ thể tích chỉ còn $$0{,}1$$, tức mỗi điểm bị trung bình hơn 30 ống đè chồng lên nhau): Khi đó số ô lập phương cạnh $$\delta$$ phủ tập giảm theo $$\delta^{-(3-\alpha)}$$, khiến chiều Minkowski tụt xuống $$3 - \alpha = 2{,}5 < 3$$
 
 ![δ-tube]({{ site.baseurl }}/img/chapter_img/kakeya_delta_tubes.svg)
 
 *Hình. Các ống chồng lên nhau nhiều là khó khăn chính về mặt giải tích.*
 
-Bài toán Kakeya 3 chiều quy về việc chứng minh: dù bạn có khéo léo sắp đặt 10.000 (hay $$\delta^{-2}$$) chiếc ống ấy đến đâu, thể tích hợp của chúng cũng **không thể** bị nén nhỏ xuống cỡ $$\delta^{\alpha}$$ với bất kỳ $$\alpha > 0$$ nào (nó chỉ có thể co nhẹ cỡ $$(\log(1/\delta))^{-c}$$).
+Bài toán Kakeya 3 chiều quy về việc chứng minh: dù ta có khéo léo sắp đặt 10.000 (hay $$\delta^{-2}$$) chiếc ống ấy đến đâu, thể tích hợp của chúng cũng **không thể** bị nén nhỏ xuống cỡ $$\delta^{\alpha}$$ với bất kỳ $$\alpha > 0$$ nào (nó chỉ có thể co nhẹ cỡ $$(\log(1/\delta))^{-c}$$).
 
 Các ống chỉ có thể chồng lên nhau **rất nhiều** khi chúng buộc phải mang một **cấu trúc hình học đặc biệt** (ví dụ tụ lại thành từng cụm gần như phẳng hoặc "dính" vào nhau ở nhiều thang đo); các lập luận nhiều thang đo biến chính cấu trúc ép buộc đó thành chặn thể tích tốt hơn (**tự cải thiện**, *self-improvement*). Bài báo của Wang–Zahl dài khoảng **127 trang** về phần hình học tinh vi này, hoàn toàn không phải một mẹo ngắn.
 
@@ -326,7 +326,7 @@ Các ống chỉ có thể chồng lên nhau **rất nhiều** khi chúng buộc
 Vì sao chứng minh về những chiếc ống trong $$\mathbb{R}^3$$ lại làm rung chuyển cả ngành giải tích điều hòa? Hãy nối 4 mắt xích sau:
 
 #### Bước 1: Gói sóng Fourier chính là các ống $$\delta$$-tube
-Khi bạn giải phương trình sóng trong $$\mathbb{R}^3$$ (ví dụ sóng ánh sáng hay sóng âm phát ra từ một nguồn), nguyên lý bất định Heisenberg/Fourier chia sóng thành hàng nghìn "gói sóng" cục bộ. Mỗi gói sóng lan truyền gần như thẳng dọc theo một hướng cố định trong một **chiếc ống mỏng** có kích thước $$1 \times \delta \times \delta$$ — đúng là một ống Kakeya.
+Khi ta giải phương trình sóng trong $$\mathbb{R}^3$$ (ví dụ sóng ánh sáng hay sóng âm phát ra từ một nguồn), nguyên lý bất định Heisenberg/Fourier chia sóng thành hàng nghìn "gói sóng" cục bộ. Mỗi gói sóng lan truyền gần như thẳng dọc theo một hướng cố định trong một **chiếc ống mỏng** có kích thước $$1 \times \delta \times \delta$$, đúng là một ống Kakeya.
 
 #### Bước 2: Chồng lấn ống quyết định biên độ giao thoa sóng
 Nếu vô số ống theo các hướng khác nhau có thể tụ tập chồng chéo dày đặc trong một thể tích bé xíu, thì các gói sóng tương ứng có thể **cộng hưởng cùng pha** tại đó, tạo ra đỉnh sóng khổng lồ làm phá vỡ các bất đẳng thức cơ bản của biến đổi Fourier (bài toán hạn chế Fourier, Bochner–Riesz, làm trơn cục bộ cho phương trình sóng).
@@ -335,7 +335,7 @@ Nếu vô số ống theo các hướng khác nhau có thể tụ tập chồng 
 Trong 2D, hai đường thẳng không song song *luôn* cắt nhau tại đúng 1 điểm nên Davies (1971) dễ dàng khống chế sự chồng lấn. Trong 3D, hai đường thẳng chéo nhau có thể **lướt qua nhau mà không cắt**, khiến các lập luận hình học cổ điển chỉ đẩy được chặn dưới chiều Hausdorff từ $$2{,}5$$ (Wolff) lên quanh $$2{,}59$$ (Katz–Zahl) suốt nhiều thập kỷ.
 
 #### Bước 4: Quy nạp đa thang đo & Cấu trúc hạt của Wang–Zahl (2025)
-Wang và Zahl chứng minh rằng nếu một họ ống trong $$\mathbb{R}^3$$ nén thể tích quá nhỏ, chúng buộc phải gom thành các **"hạt" (grains)** và mang tính **"dính" (sticky)** ở nhiều thang đo lồng nhau — nhưng chính cấu trúc hạt chặt chẽ đó lại tạo ra mâu thuẫn khi quy nạp qua các thang đo. Kết quả ép chiều Hausdorff và chiều Minkowski phải đạt trọn vẹn **3**, củng cố cơ sở của toàn bộ tòa tháp giải tích điều hòa.
+Wang và Zahl chứng minh rằng nếu một họ ống trong $$\mathbb{R}^3$$ nén thể tích quá nhỏ, chúng buộc phải gom thành các **"hạt" (grains)** và mang tính **"dính" (sticky)** ở nhiều thang đo lồng nhau, nhưng chính cấu trúc hạt chặt chẽ đó lại tạo ra mâu thuẫn khi quy nạp qua các thang đo. Kết quả ép chiều Hausdorff và chiều Minkowski phải đạt trọn vẹn **3**, củng cố cơ sở của toàn bộ tòa tháp giải tích điều hòa.
 
 Kakeya không phải một câu đố hình học đứng riêng. Cách các ống theo nhiều hướng sắp xếp với nhau chi phối:
 
@@ -358,7 +358,7 @@ Video của [Quanta Magazine](https://www.youtube.com/watch?v=5J3tYU_-IZI) (ph�
 3. **Bochner–Riesz**: "làm mịn" phần biên của tín hiệu bằng phương pháp Fourier.  
 4. **Làm trơn cục bộ**: kiểm soát định lượng sự **lan truyền của sóng** (phương trình đạo hàm riêng).
 
-Nếu Kakeya sai ở một số chiều nào đó, nhiều tầng phía trên sẽ sụp theo. Nếu các phương pháp cho Kakeya hiệu quả, chúng có thể giúp **leo lên các tầng trên**. Vì vậy định lý Wang–Zahl trong 3 chiều không chỉ là một kết quả hình học lý thú: nó thường được mô tả là bước tiến lớn lớn nhất của giải tích điều hòa trong khoảng hai thập niên.
+Nếu Kakeya sai ở một số chiều nào đó, nhiều tầng phía trên sẽ sụp theo. Nếu các phương pháp cho Kakeya hiệu quả, chúng có thể giúp **leo lên các tầng trên**. Vì vậy định lý Wang–Zahl trong 3 chiều không chỉ là một kết quả hình học lý thú: nó thường được mô tả là bước tiến lớn nhất của giải tích điều hòa trong khoảng hai thập niên.
 
 **Bước ngoặt lịch sử (Fefferman).** Vào thập niên 1970, **Charles Fefferman** đưa hình học kiểu Kakeya vào trung tâm của giải tích, qua mối liên hệ với biến đổi Fourier nhiều chiều (bài toán nhân đĩa — ball multiplier). Đó là cây cầu sớm giữa "tập kim" và biến đổi Fourier.
 

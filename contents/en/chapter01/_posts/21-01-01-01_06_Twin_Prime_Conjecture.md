@@ -71,7 +71,7 @@ $$
 
 ### Worked Example 1: Computing the Hardy–Littlewood Factor by Hand at $$p = 2, 3, 5$$
 
-Where does the mysterious factor $$2C_2 \approx 1.32032$$ come from? Let’s compute the first three local correction factors by hand, comparing the **actual** chance that neither $$n$$ nor $$n+2$$ is divisible by $$p$$ against the **independent** chance $$\bigl(1-\frac{1}{p}\bigr)^2$$:
+Where does the factor $$2C_2 \approx 1.32032$$ come from? Let’s compute the first three local correction factors by hand, comparing the **actual** chance that neither $$n$$ nor $$n+2$$ is divisible by $$p$$ against the **independent** chance $$\bigl(1-\frac{1}{p}\bigr)^2$$:
 
 1. **At $$p = 2$$:**
    - Independent guess: both $$n$$ and $$n+2$$ are odd with probability $$\frac{1}{2}\cdot\frac{1}{2} = \frac{1}{4}$$.

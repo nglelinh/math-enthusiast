@@ -10,7 +10,7 @@ lesson_type: optional
 ---
 Một nghịch lý thú vị của khoa học thế kỷ 21 là: những bài toán triệu đô của Viện Clay có thể vẫn đứng sừng sững chưa ai giải nổi, nhưng phần mềm và trí tuệ nhân tạo *lấy cảm hứng trực tiếp từ chúng* lại đang chạy mỗi giây trong các trung tâm dữ liệu, xưởng thiết kế chip và hệ thống dự báo thời tiết toàn cầu.
 
-Hằng ngày, các bộ giải SAT vẫn tìm nghiệm cho những công thức logic hàng trăm nghìn biến dù $$\mathbf{P}$$ vs $$\mathbf{NP}$$ còn mở; mạng nơ-ron Fourier dự báo dòng chảy rối nhanh gấp hàng nghìn lần mô phỏng truyền thống dù bài toán chính quy Navier–Stokes chưa có lời giải; hệ thống AlphaGeometry giải được 25 trên 30 bài hình học Olympic Toán Quốc tế dù các bài toán hình học liên tục như Kakeya nhiều chiều vẫn thách thức nhân loại; và cụm GPU đã kiểm tra giả thuyết Collatz vượt xa mốc $$2^{68}$$ mà vẫn không biến nó thành định lý. Bài tùy chọn này giúp bạn nhìn rõ sức mạnh thực sự của các công cụ tính toán giai đoạn 2022–2026 — đồng thời rèn con mắt tỉnh táo để không bao giờ đánh đồng một kỳ tích kỹ thuật với một chứng minh toán học thuần túy.
+Hằng ngày, các bộ giải SAT vẫn tìm nghiệm cho những công thức logic hàng trăm nghìn biến dù $$\mathbf{P}$$ vs $$\mathbf{NP}$$ còn mở; mạng nơ-ron Fourier dự báo dòng chảy rối nhanh gấp hàng nghìn lần mô phỏng truyền thống dù bài toán chính quy Navier–Stokes chưa có lời giải; hệ thống AlphaGeometry giải được 25 trên 30 bài hình học Olympic Toán Quốc tế dù các bài toán hình học liên tục như Kakeya nhiều chiều vẫn thách thức nhân loại; và cụm GPU đã kiểm tra giả thuyết Collatz vượt xa mốc $$2^{68}$$ mà vẫn không biến nó thành định lý. Bài tùy chọn này giúp người đọc nhìn rõ sức mạnh thực sự của các công cụ tính toán giai đoạn 2022–2026, đồng thời rèn con mắt tỉnh táo để không bao giờ đánh đồng một thành tựu kỹ thuật với một chứng minh toán học thuần túy.
 
 ## Mở đầu
 
@@ -64,18 +64,18 @@ Trên bộ 30 bài hình học IMO, hệ thống giải được **25 bài**, ti
 Barina (2021) công bố một phép kiểm tra song song trên GPU cho thấy ánh xạ Collatz đi vào chu trình tầm thường với mọi giá trị ban đầu đến cỡ $$2^{68}$$ (tức gần $$3 \times 10^{20}$$), và các cải tiến kỹ thuật sau đó tiếp tục đẩy mốc này vượt qua $$2^{71}$$.
 
 **Ví dụ làm từng bước 2 — Kỹ thuật sàng modulo $$2^3 = 8$$ loại ngay 75% số cần kiểm tra.**
-Giả sử bạn đã kiểm tra xong mọi số nhỏ hơn $$n$$ đều về 1; khi đó để kiểm tra $$n$$, bạn chỉ cần thấy quỹ đạo của $$n$$ rơi xuống **nhỏ hơn $$n$$** là dừng được ngay. Hãy xét cả 8 lớp chia dư modulo $$8$$:
+Giả sử ta đã kiểm tra xong mọi số nhỏ hơn $$n$$ đều về 1; khi đó để kiểm tra $$n$$, ta chỉ cần thấy quỹ đạo của $$n$$ rơi xuống **nhỏ hơn $$n$$** là dừng được ngay. Hãy xét cả 8 lớp chia dư modulo $$8$$:
 - $$n \equiv 0, 2, 4, 6 \pmod 8$$ (số chẵn): sau 1 bước ra $$n/2 < n$$ → **loại luôn 4 lớp.**
 - $$n = 8k + 1$$: $$8k+1 \to 24k+4 \to 12k+2 \to 6k+1 < 8k+1$$ → **loại luôn.**
 - $$n = 8k + 5$$: $$8k+5 \to 24k+16 \to 12k+8 \to 6k+4 \to 3k+2 < 8k+5$$ → **loại luôn.**
 
-Chỉ riêng phép sàng 3 dòng theo modulo 8 đã **loại sạch 6 trên 8 lớp (75% toàn bộ số nguyên.)**, chỉ còn phải tính cho $$n \equiv 3, 7 \pmod 8$$ Mở rộng đúng ý tưởng đó lên modulo $$2^{32}$$ kết hợp bảng tra cứu bit trên GPU, Barina loại ngay hơn 99% ứng viên trước khi chạy tiếp.
+Chỉ riêng phép sàng 3 dòng theo modulo 8 đã **loại sạch 6 trên 8 lớp (75% toàn bộ số nguyên)**, chỉ còn phải tính cho $$n \equiv 3, 7 \pmod 8$$. Mở rộng đúng ý tưởng đó lên modulo $$2^{32}$$ kết hợp bảng tra cứu bit trên GPU, Barina loại ngay hơn 99% ứng viên trước khi chạy tiếp.
 
 Nhưng một đoạn đầu hữu hạn, dù dài đến đâu, vẫn chỉ là một đoạn đầu hữu hạn. Định lý "hầu hết" của Tao và phát biểu còn mở cho "mọi $$n$$" vẫn là đối tượng của toán học.
 
 ---
 
-### Giải thích: Vì sao kỳ tích tính toán (2022–2026) không tự động trở thành định lý?
+### Giải thích: Vì sao thành tựu tính toán (2022–2026) không tự động trở thành định lý?
 
 Mỗi khi báo chí đưa tin *"AI đã giải quyết bài toán X"*, hãy dùng bộ lọc 4 bước sau để đặt kết quả về đúng vị trí:
 
@@ -83,10 +83,10 @@ Mỗi khi báo chí đưa tin *"AI đã giải quyết bài toán X"*, hãy dùn
 Định lý toán học mang lượng từ **$$\forall$$ (với mọi)** trên một tập vô hạn (mọi công thức SAT, mọi dữ liệu đầu trơn $$u_0$$, mọi số nguyên dương $$n$$). Phần mềm thực tế và mô hình AI chỉ đo độ chính xác trên một tập dữ liệu hữu hạn hoặc một phân phối cụ thể.
 
 #### Bước 2: Phân biệt "xấp xỉ nhanh" với "tồn tại và chính quy"
-Toán tử nơ-ron Fourier (FNO) chạy nhanh hơn 1.000 lần với sai số trung bình 1% là kỳ tích kỹ thuật tuyệt vời cho dự báo thời tiết, nhưng sai số 1% hoàn toàn không loại trừ khả năng phương trình liên tục có điểm kỳ dị nổ tung ở thang đo vi mô.
+Toán tử nơ-ron Fourier (FNO) chạy nhanh hơn 1.000 lần với sai số trung bình 1% là thành tựu kỹ thuật đáng kể cho dự báo thời tiết, nhưng sai số 1% hoàn toàn không loại trừ khả năng phương trình liên tục có điểm kỳ dị nổ tung ở thang đo vi mô.
 
 #### Bước 3: Kiểm tra xem có "lời chứng hình thức" đi kèm không
-Bộ giải SAT (như CDCL) và hệ lai ký hiệu (như AlphaGeometry) *có thể* sinh ra lời chứng máy kiểm tra được 100% cho **từng bài toán cụ thể** — đó là lý do chúng hỗ trợ rất mạnh cho chứng minh tổ hợp (kiểu Định lý Bốn Màu). Nhưng giải xong 1 triệu trường hợp riêng lẻ vẫn không chứng minh $$\mathbf{P} = \mathbf{NP}$$ hay Kakeya $$n \ge 4$$.
+Bộ giải SAT (như CDCL) và hệ lai ký hiệu (như AlphaGeometry) *có thể* sinh ra lời chứng máy kiểm tra được 100% cho **từng bài toán cụ thể**. Đó là lý do chúng hỗ trợ rất mạnh cho chứng minh tổ hợp (kiểu Định lý Bốn Màu). Nhưng giải xong 1 triệu trường hợp riêng lẻ vẫn không chứng minh $$\mathbf{P} = \mathbf{NP}$$ hay Kakeya $$n \ge 4$$.
 
 #### Bước 4: Đọc đúng giá trị thật của công cụ
 Khoa học máy tính hiện đại không cần phải "giải bài toán Thiên niên kỷ" mới có giá trị: nó biến ý tưởng toán học sâu sắc thành công cụ kiểm chứng phần cứng, dự báo khí hậu và trợ lý sáng tạo cho chính các nhà toán học.

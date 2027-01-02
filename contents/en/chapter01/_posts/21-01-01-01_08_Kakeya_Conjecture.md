@@ -144,7 +144,7 @@ Now measure $$C = \bigcap_{k=0}^{\infty} C_k$$ with two different rulers:
    - If $$s > \dfrac{\log 2}{\log 3}$$, then $$2/3^s < 1$$, so the sum collapses to $$0$$.
    - At the exact jump $$s = \dfrac{\log 2}{\log 3} \approx 0.6309$$, the sum equals $$1$$ for every $$k$$
 
-**Moral:** Zero length does **not** mean zero dimension. A Besicovitch set in $$\mathbb{R}^3$$ is the three-dimensional cousin of this miracle: its 3D volume can be $$0$$, yet Wang–Zahl (2025) proved its Hausdorff dimension is still **all the way up at $$3$$**.
+**Moral:** Zero length does **not** mean zero dimension. A Besicovitch set in $$\mathbb{R}^3$$ is the three-dimensional counterpart of this set: its 3D volume can be $$0$$, yet Wang–Zahl (2025) proved its Hausdorff dimension is still **all the way up at $$3$$**.
 
 ---
 
@@ -181,7 +181,7 @@ Rough scaling (Minkowski / box-counting flavor):
 | Unit square | side $$r$$ | $$\sim 1/r^{2}$$ |
 | Unit cube | side $$r$$ | $$\sim 1/r^{3}$$ |
 
-If a set needs about $$1/r^{d}$$ balls of radius $$r$$, then $$d$$ is its dimension. The miracle of fractal geometry is that $$d$$ need **not** be an integer: it can be $$1.26$$ or $$2.58$$.
+If a set needs about $$1/r^{d}$$ balls of radius $$r$$, then $$d$$ is its dimension. A key point of fractal geometry is that $$d$$ need **not** be an integer: it can be $$1.26$$ or $$2.58$$.
 
 **Hausdorff measure** makes this precise (formal ladder in the next subsection). Roughly: sum the diameters of covering balls raised to a power $$s$$, take a limit as the covers get fine, and look for a **critical** $$s$$:
 
@@ -420,7 +420,7 @@ In the plane ($$\mathbb{R}^2$$), two non-parallel lines **always** intersect at 
 Suppose someone handed you a hypothetical 3D Kakeya set of dimension $$< 3$$—meaning its $$\delta$$-tubes pack abnormally tightly. Wang and Zahl’s strategy (building on Katz, Tao, and Guth) exploits a dichotomy: tubes can only overlap heavily if they organize into special multiscale structures—either **sticky** (bundles of thin $$\delta$$-tubes clustering inside thicker $$\rho$$-tubes across scales) or **grainy** (tubes piling up inside tiny flat rectangular slabs called *grains*).
 
 #### Step 3: Climbing via induction on scales without losing the signal
-Once you classify how tubes cluster at an intermediate scale $$\rho \in (\delta, 1)$$, you apply an inductive volume bound at the coarse scale (bundles of size $$\rho$$) and another at the fine scale (thin tubes inside each bundle), then multiply the two gains together. The legendary headache—nicknamed the “Chinese whispers” problem—was that tiny efficiency losses at each scale snowballed across many scales. Wang and Zahl’s 2025 breakthrough introduced a cleaner, stronger statement about unions of **convex sets** that closes the induction with zero fatal loss.
+Once you classify how tubes cluster at an intermediate scale $$\rho \in (\delta, 1)$$, you apply an inductive volume bound at the coarse scale (bundles of size $$\rho$$) and another at the fine scale (thin tubes inside each bundle), then multiply the two gains together. The well-known difficulty—nicknamed the “Chinese whispers” problem—was that tiny efficiency losses at each scale snowballed across many scales. Wang and Zahl’s 2025 breakthrough introduced a cleaner, stronger statement about unions of **convex sets** that closes the induction with zero fatal loss.
 
 #### Step 4: What Wang–Zahl proved—and what remains open
 Their theorem proves $$\dim_H(K) = \dim_M(K) = 3$$ for every Kakeya set in $$\mathbb{R}^3$$. Importantly, it does **not** prove positive 3D volume (Besicovitch sets of volume $$0$$ still exist.), and it does **not** yet settle the Kakeya conjecture in dimensions $$n \ge 4$$, where even higher-dimensional curved algebraic traps (like thin neighborhoods of 3D hypersurfaces) await new ideas.

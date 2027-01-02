@@ -191,7 +191,7 @@ $$
 H(g)=\left\lfloor\frac{7+\sqrt{1+48g}}{2}\right\rfloor
 $$
 
-gives the exact maximum chromatic number for graphs embeddable on an orientable surface of genus $$g \ge 1$$ (completed by Ringel and Youngs in 1968). Plugging in $$g = 1$$ (the torus) gives $$H(1) = \lfloor(7+7)/2\rfloor = 7$$—matching our Worked Example 1 showing $$K_7$$ embeds on a torus. Remarkably, plugging $$g = 0$$ into the formula gives $$4$$, yet the planar case resisted far longer than every higher-genus surface.
+gives the exact maximum chromatic number for graphs embeddable on an orientable surface of genus $$g \ge 1$$ (completed by Ringel and Youngs in 1968). Plugging in $$g = 1$$ (the torus) gives $$H(1) = \lfloor(7+7)/2\rfloor = 7$$—matching our Worked Example 1 showing $$K_7$$ embeds on a torus. Note that plugging $$g = 0$$ into the formula gives $$4$$, yet the planar case resisted far longer than every higher-genus surface.
 
 ![Heawood formula]({{ site.baseurl }}/img/chapter_img/fourcolor_heawood.svg)
 

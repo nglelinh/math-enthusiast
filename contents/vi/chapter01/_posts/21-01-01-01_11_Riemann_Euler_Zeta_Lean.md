@@ -24,7 +24,7 @@ Nhân hai vế với $$1/2^s$$ ta được $$\frac{1}{2^s} + \frac{1}{4^s} + \fr
 
 $$\Bigl(1 - \frac{1}{2^s}\Bigr)\zeta(s) = 1 + \frac{1}{3^s} + \frac{1}{5^s} + \frac{1}{7^s} + \cdots$$
 
-Làm tiếp với $$3$$: nhân với $$1 - 3^{-s}$$ xoá các số hạng lẻ chia hết cho 3. Rồi với $$5$$, với $$7$$… Sau mỗi bước, các số còn lại là những số không chia hết cho các số nguyên tố đã dùng — đúng như sàng Eratosthenes. Sàng hết mọi số nguyên tố thì chỉ còn số $$1$$:
+Làm tiếp với $$3$$: nhân với $$1 - 3^{-s}$$ xoá các số hạng lẻ chia hết cho 3. Rồi với $$5$$, với $$7$$… Sau mỗi bước, các số còn lại là những số không chia hết cho các số nguyên tố đã dùng, đúng như sàng Eratosthenes. Sàng hết mọi số nguyên tố thì chỉ còn số $$1$$:
 
 <div class="textbook-theorem" markdown="1">
 **Định lý (Euler, 1737).** Với $$s > 1$$,
@@ -106,7 +106,7 @@ $$\pi(x) = \operatorname{li}(x) + O\bigl(\sqrt{x}\,\ln x\bigr).$$
 Schoenfeld (1976) cho hằng số cụ thể: nếu RH đúng thì $$\vert \pi(x) - \operatorname{li}(x)\vert  < \frac{\sqrt{x}\,\ln x}{8\pi}$$ với mọi $$x \ge 2657$$.
 </div>
 
-Nói gọn: RH nghĩa là các số nguyên tố "ngẫu nhiên vừa đủ" — sai số không lớn hơn cỡ căn bậc hai.
+Nói gọn: RH nghĩa là các số nguyên tố "ngẫu nhiên vừa đủ": sai số không lớn hơn cỡ căn bậc hai.
 
 ---
 
@@ -132,7 +132,7 @@ def RiemannHypothesis : Prop :=
     s.re = 1 / 2
 ```
 
-  Đọc thành lời: mọi $$s$$ mà $$\zeta(s) = 0$$, không phải $$-2, -4, -6, \dots$$, và khác $$1$$, đều có phần thực $$\tfrac12$$ — đúng như định nghĩa ở mục 2.
+  Đọc thành lời: mọi $$s$$ mà $$\zeta(s) = 0$$, không phải $$-2, -4, -6, \dots$$, và khác $$1$$, đều có phần thực $$\tfrac12$$, đúng như định nghĩa ở mục 2.
 - Andrew Sutherland (MIT) độc lập biên dịch lại kết quả trong Lean. Theo trang tổng quan của ông: thư viện có 175 187 tệp, 17 374 215 dòng (15 531 759 dòng mã), chỉ dùng ba tiên đề chuẩn của Lean (`propext`, `Classical.choice`, `Quot.sound`), và được chấp nhận bởi nhân (kernel) của Lean cùng các bộ kiểm tra độc lập như nanoda và con-leche.
 - Thư viện còn chứng minh **giả thuyết Riemann mở rộng (GRH) cho các hàm L Dirichlet** — đúng loại hàm xuất hiện trong [bài xoắn ốc số nguyên tố]({{ site.baseurl }}/contents/vi/chapter07/07_14_Explore_Prime_Spirals/).
 

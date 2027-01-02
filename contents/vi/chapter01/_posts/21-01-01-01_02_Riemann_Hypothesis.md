@@ -16,7 +16,7 @@ Về tình trạng hiện tại (đến 04/12/2026): ngày 20/11/2026, Levent Al
 
 Gọi $$\pi(x)$$ là số các số nguyên tố không vượt quá $$x$$. Số nguyên tố thưa dần khi ta đi xa trên trục số, nhưng từ hơn hai nghìn năm trước, Euclid đã chứng minh rằng chúng không bao giờ cạn. Câu hỏi định lượng hiện đại là: **$$\pi(x)$$ tăng nhanh như thế nào?**
 
-Khi mới 15 tuổi, Carl Friedrich Gauss ngồi lật bảng số nguyên tố và nhận ra một quy luật bất ngờ: mật độ trung bình của số nguyên tố quanh mốc $$t$$ xấp xỉ $$1/\log t$$ (ở đây $$\log$$ là logarit tự nhiên). Nếu mật độ tại mỗi điểm $$t$$ là $$1/\log t$$, thì tổng số nguyên tố từ $$2$$ đến $$x$$ một cách tự nhiên nên xấp xỉ tích phân:
+Khi mới 15 tuổi, Carl Friedrich Gauss ngồi lật bảng số nguyên tố và nhận ra một quy luật: mật độ trung bình của số nguyên tố quanh mốc $$t$$ xấp xỉ $$1/\log t$$ (ở đây $$\log$$ là logarit tự nhiên). Nếu mật độ tại mỗi điểm $$t$$ là $$1/\log t$$, thì tổng số nguyên tố từ $$2$$ đến $$x$$ một cách tự nhiên nên xấp xỉ tích phân:
 
 $$
 \operatorname{li}(x) = \int_2^x \frac{dt}{\log t}
@@ -25,8 +25,8 @@ $$
 (hoặc xấp xỉ thô hơn là $$x/\log x$$). Hãy thử vài con số cụ thể để cảm nhận độ chính xác của dự đoán này:
 
 - Tại $$x = 100$$: thực tế có $$\pi(100) = 25$$ số nguyên tố; $$100/\log 100 \approx 21.7$$; còn $$\operatorname{li}(100) \approx 30.1$$ (lệch khoảng 5).
-- Tại $$x = 10^6$$ (một triệu): thực tế có $$\pi(10^6) = 78\,498$$ số nguyên tố; $$10^6/\log(10^6) \approx 72\,382$$ (lệch hơn 6.000), nhưng $$\operatorname{li}(10^6) \approx 78\,628$$ — **chỉ lệch đúng 130**, chưa tới $$0.17\%$$
-- Tại $$x = 10^9$$ (một tỷ): $$\pi(10^9) = 50\,847\,534$$, trong khi $$\operatorname{li}(10^9) \approx 50\,849\,235$$ — sai số chỉ khoảng $$1\,701$$ trên hơn 50 triệu số nguyên tố.
+- Tại $$x = 10^6$$ (một triệu): thực tế có $$\pi(10^6) = 78\,498$$ số nguyên tố; $$10^6/\log(10^6) \approx 72\,382$$ (lệch hơn 6.000), nhưng $$\operatorname{li}(10^6) \approx 78\,628$$, **chỉ lệch đúng 130**, chưa tới $$0.17\%$$
+- Tại $$x = 10^9$$ (một tỷ): $$\pi(10^9) = 50\,847\,534$$, trong khi $$\operatorname{li}(10^9) \approx 50\,849\,235$$, sai số chỉ khoảng $$1\,701$$ trên hơn 50 triệu số nguyên tố.
 
 <div class="textbook-theorem" markdown="1">
 **Định lý số nguyên tố (PNT).** Khi $$x\to\infty$$,
@@ -40,7 +40,7 @@ nghĩa là tỷ số $$\pi(x)/\operatorname{li}(x)$$ tiến tới $$1$$.
 
 Định lý này được Hadamard và de la Vallée Poussin chứng minh độc lập năm 1896.
 
-RH nằm ở **mức chính xác tiếp theo**: sau khi trừ đi số hạng chính trơn tru $$\operatorname{li}(x)$$, **phần sai số $$\pi(x) - \operatorname{li}(x)$$ còn lại có thể lớn đến đâu?** Hãy nhớ lại quy luật tung đồng xu trong xác suất cơ bản: nếu bạn tung đồng xu cân bằng $$N$$ lần, số mặt ngửa lệch khỏi $$N/2$$ một khoảng cỡ $$\sqrt{N}$$. Điểm đáng chú ý là RH khẳng định sai số đếm số nguyên tố cũng hành xử đẹp gần như một quá trình ngẫu nhiên lý tưởng — độ lệch chỉ cỡ $$\sqrt{x}$$ (nhân thêm thừa số $$\log x$$). Tóm tắt:
+RH nằm ở **mức chính xác tiếp theo**: sau khi trừ đi số hạng chính trơn tru $$\operatorname{li}(x)$$, **phần sai số $$\pi(x) - \operatorname{li}(x)$$ còn lại có thể lớn đến đâu?** Hãy nhớ lại quy luật tung đồng xu trong xác suất cơ bản: nếu ta tung đồng xu cân bằng $$N$$ lần, số mặt ngửa lệch khỏi $$N/2$$ một khoảng cỡ $$\sqrt{N}$$. Điểm đáng chú ý là RH khẳng định sai số đếm số nguyên tố cũng hành xử đẹp gần như một quá trình ngẫu nhiên lý tưởng, với độ lệch chỉ cỡ $$\sqrt{x}$$ (nhân thêm thừa số $$\log x$$). Tóm tắt:
 
 - **PNT:** số nguyên tố có mật độ trung bình dự đoán được.
 - **RH:** mật độ đó **đều đặn** ở mức tốt nhất mà lý thuyết giải tích cho phép, không có "bất thường ẩn" nào gây ra bởi các không điểm nằm ngoài đường tới hạn.
@@ -84,7 +84,7 @@ $$
 \zeta(s) = \sum_{n=1}^{\infty} n^{-s} = 1 + 2^{-s} + 3^{-s} + 4^{-s} + \cdots.
 $$
 
-Chuỗi này hội tụ tuyệt đối trên nửa mặt phẳng $$\operatorname{Re}(s)>1$$ (nhớ lại tiêu chuẩn chuỗi $$p$$ trong giải tích 1: $$\sum 1/n^\sigma$$ hội tụ khi và chỉ khi $$\sigma > 1$$). Thế kỷ 18, Leonhard Euler nhận thấy một phép màu đại số: cùng hàm này có thể viết lại thành một **tích vô hạn chạy riêng trên các số nguyên tố**:
+Chuỗi này hội tụ tuyệt đối trên nửa mặt phẳng $$\operatorname{Re}(s)>1$$ (nhớ lại tiêu chuẩn chuỗi $$p$$ trong giải tích 1: $$\sum 1/n^\sigma$$ hội tụ khi và chỉ khi $$\sigma > 1$$). Thế kỷ 18, Leonhard Euler nhận thấy cùng hàm này có thể viết lại thành một **tích vô hạn chạy riêng trên các số nguyên tố**:
 
 $$
 \zeta(s) = \prod_{p\ \text{nguyên tố}} \bigl(1 - p^{-s}\bigr)^{-1}, \qquad \operatorname{Re}(s)>1.
@@ -97,7 +97,7 @@ $$
 \prod_{p} \bigl(1 - p^{-s}\bigr)^{-1} = \bigl(1 + 2^{-s} + 4^{-s} + 8^{-s} + \cdots\bigr)\bigl(1 + 3^{-s} + 9^{-s} + \cdots\bigr)\bigl(1 + 5^{-s} + 25^{-s} + \cdots\bigr)\cdots
 $$
 
-Khi bạn nhân bung các ngoặc này ra, mỗi số hạng nhận được bằng cách chọn một lũy thừa của $$2$$, một lũy thừa của $$3$$, một lũy thừa của $$5$$, v.v. Ví dụ, để tạo ra số hạng $$12^{-s}$$, chỉ có **đúng một cách duy nhất**: chọn $$4^{-s} = (2^2)^{-s}$$ từ ngoặc thứ nhất, chọn $$3^{-s}$$ từ ngoặc thứ hai, và chọn $$1$$ từ tất cả các ngoặc còn lại, bởi $$12 = 2^2 \cdot 3$$ là phân tích thừa số nguyên tố duy nhất của $$12$$
+Khi ta nhân bung các ngoặc này ra, mỗi số hạng nhận được bằng cách chọn một lũy thừa của $$2$$, một lũy thừa của $$3$$, một lũy thừa của $$5$$, v.v. Ví dụ, để tạo ra số hạng $$12^{-s}$$, chỉ có **đúng một cách duy nhất**: chọn $$4^{-s} = (2^2)^{-s}$$ từ ngoặc thứ nhất, chọn $$3^{-s}$$ từ ngoặc thứ hai, và chọn $$1$$ từ tất cả các ngoặc còn lại, bởi $$12 = 2^2 \cdot 3$$ là phân tích thừa số nguyên tố duy nhất của $$12$$.
 
 Nhờ Định lý cơ bản của Số học (mỗi số nguyên dương phân tích duy nhất thành tích các số nguyên tố), mọi $$n^{-s}$$ đều xuất hiện đúng một lần. Như vậy, **$$\zeta(s)$$ chính là cây cầu vàng nối thế giới dễ tính "tất cả các số nguyên" với thế giới bí ẩn "tất cả các số nguyên tố".**
 
@@ -142,7 +142,7 @@ Người học thường gặp hai câu có vẻ không liên quan: (A) "RH nói
 
 *Hình. Chuỗi Dirichlet của $$\zeta(s)$$ (Quanta); tích Euler viết lại cùng đối tượng bằng số nguyên tố.*
 
-Một hệ quả ngay lập tức cực kỳ đẹp mắt: nếu chỉ có hữu hạn số nguyên tố thì tích Euler chỉ gồm hữu hạn nhân tử giải tích khác 0 trên $$\operatorname{Re}(s)>1$$, nên khi $$s \to 1^+$$ giá trị của $$\zeta(s)$$ phải hữu hạn. Nhưng chuỗi điều hòa $$\sum 1/n$$ phân kỳ nên $$\zeta(s)\to\infty$$ khi $$s\to 1^+$$; đây là một chứng minh giải tích tuyệt đẹp của Euler về việc có vô hạn số nguyên tố. Lý thuyết số giải tích khai thác mối liên hệ này sâu hơn rất nhiều so với chỉ khẳng định "có vô hạn".
+Một hệ quả ngay lập tức: nếu chỉ có hữu hạn số nguyên tố thì tích Euler chỉ gồm hữu hạn nhân tử giải tích khác 0 trên $$\operatorname{Re}(s)>1$$, nên khi $$s \to 1^+$$ giá trị của $$\zeta(s)$$ phải hữu hạn. Nhưng chuỗi điều hòa $$\sum 1/n$$ phân kỳ nên $$\zeta(s)\to\infty$$ khi $$s\to 1^+$$; đây là một chứng minh giải tích ngắn gọn của Euler về việc có vô hạn số nguyên tố. Lý thuyết số giải tích khai thác mối liên hệ này sâu hơn rất nhiều so với chỉ khẳng định "có vô hạn".
 
 ---
 
@@ -164,7 +164,7 @@ $$
 \eta(s) = 1 - 2^{-s} + 3^{-s} - 4^{-s} + 5^{-s} - \cdots
 $$
 
-Khi $$\operatorname{Re}(s) > 1$$, ta dễ kiểm tra $$\eta(s) = (1 - 2^{1-s})\zeta(s)$$, tức là $$\zeta(s) = \frac{\eta(s)}{1 - 2^{1-s}}$$. Nhưng nhờ dấu cộng–trừ đan xen, chuỗi $$\eta(s)$$ hội tụ với mọi $$\operatorname{Re}(s) > 0$$ Chỉ bằng một dòng đại số ngắn gọn, cánh cửa vào dải tới hạn $$0 < \operatorname{Re}(s) < 1$$ đã mở toang.
+Khi $$\operatorname{Re}(s) > 1$$, ta dễ kiểm tra $$\eta(s) = (1 - 2^{1-s})\zeta(s)$$, tức là $$\zeta(s) = \frac{\eta(s)}{1 - 2^{1-s}}$$. Nhưng nhờ dấu cộng–trừ đan xen, chuỗi $$\eta(s)$$ hội tụ với mọi $$\operatorname{Re}(s) > 0$$. Chỉ bằng một dòng đại số ngắn gọn, cánh cửa vào dải tới hạn $$0 < \operatorname{Re}(s) < 1$$ đã mở toang.
 
 Bằng công cụ sâu hơn, Riemann chỉ ra rằng $$\zeta(s)$$ mở rộng được thành một hàm **phân hình** trên toàn bộ mặt phẳng phức: chỉnh hình ở mọi nơi trừ **một cực đơn tại $$s=1$$**.
 
@@ -257,11 +257,11 @@ $$
 x^{\rho} = x^{\beta + i\gamma} = x^{\beta}\, e^{i\gamma \log x} = x^{\beta}\bigl(\cos(\gamma \log x) + i\sin(\gamma \log x)\bigr).
 $$
 
-Hãy dừng lại vài giây để chiêm ngưỡng dòng công thức này — đây chính là phần chính của bài học.
+Hãy dừng lại vài giây để chiêm ngưỡng dòng công thức này: đây chính là phần chính của bài học.
 - Phần ảo $$\gamma$$ đóng vai trò như **tần số** của một con sóng (theo thang $$\log x$$).
 - Phần thực $$\beta$$ quyết định **biên độ** $$x^{\beta}$$ của con sóng đó.
 
-Nếu một không điểm có $$\beta = 0.9$$, con sóng tương ứng có biên độ $$x^{0.9}$$ — lớn khủng khiếp so với $$x^{0.5}$$ khi $$x$$ lớn (ví dụ tại $$x = 10^{10}$$, $$x^{0.5} = 10^5$$ còn $$x^{0.9} = 10^9$$, chênh nhau tới 10.000 lần.). Vì tính đối xứng của phương trình hàm, nếu có một không điểm tại $$\beta < 1/2$$ thì bắt buộc phải có một không điểm "sinh đôi" tại $$1-\beta > 1/2$$. Do đó, biên độ sai số nhỏ nhất có thể đạt được chính là khi **mọi không điểm đều bị ép chặt nằm đúng trên đường $$\beta = 1/2$$**. Khi đó ta thu được cận sai số gần tối ưu dạng
+Nếu một không điểm có $$\beta = 0.9$$, con sóng tương ứng có biên độ $$x^{0.9}$$, lớn hơn rất nhiều so với $$x^{0.5}$$ khi $$x$$ lớn (ví dụ tại $$x = 10^{10}$$, $$x^{0.5} = 10^5$$ còn $$x^{0.9} = 10^9$$, chênh nhau tới 10.000 lần). Vì tính đối xứng của phương trình hàm, nếu có một không điểm tại $$\beta < 1/2$$ thì bắt buộc phải có một không điểm "sinh đôi" tại $$1-\beta > 1/2$$. Do đó, biên độ sai số nhỏ nhất có thể đạt được chính là khi **mọi không điểm đều bị ép chặt nằm đúng trên đường $$\beta = 1/2$$**. Khi đó ta thu được cận sai số gần tối ưu dạng
 
 $$
 \pi(x) = \operatorname{li}(x) + O\bigl(x^{1/2}\log x\bigr)
@@ -277,7 +277,7 @@ $$
 
 Trong bối cảnh hàm zeta cổ điển, RH là khẳng định mạnh nhất về tính đều đặn ở mắt xích đầu tiên.
 
-**Hình ảnh "các họa âm" (Quanta / Kontorovich).** Hãy hình dung hàm đếm số nguyên tố đã điều chỉnh, có dạng bậc thang (nhảy một bước $$\log p$$ tại mỗi lũy thừa của số nguyên tố). Riemann chỉ ra rằng bậc thang này có thể dựng lại bằng tổng của **các dao động điều hòa** gắn với các không điểm của zeta: số hạng chính ứng với cực tại $$s=1$$, cộng thêm phần hiệu chỉnh từ mỗi không điểm không tầm thường. Càng thêm nhiều không điểm, tổng càng khớp với bậc thang gồ ghề — hệt như cách cộng nhiều sóng sin có tần số khác nhau trong chuỗi Fourier để tái tạo một tín hiệu vuông góc. **Vị trí** của các không điểm (giá trị $$\beta=\operatorname{Re}(\rho)$$ lớn đến đâu) quyết định sai số có thể lớn đến mức nào; đó là cách RH chi phối phân bố số nguyên tố.
+**Hình ảnh "các họa âm" (Quanta / Kontorovich).** Hãy hình dung hàm đếm số nguyên tố đã điều chỉnh, có dạng bậc thang (nhảy một bước $$\log p$$ tại mỗi lũy thừa của số nguyên tố). Riemann chỉ ra rằng bậc thang này có thể dựng lại bằng tổng của **các dao động điều hòa** gắn với các không điểm của zeta: số hạng chính ứng với cực tại $$s=1$$, cộng thêm phần hiệu chỉnh từ mỗi không điểm không tầm thường. Càng thêm nhiều không điểm, tổng càng khớp với bậc thang gồ ghề, hệt như cách cộng nhiều sóng sin có tần số khác nhau trong chuỗi Fourier để tái tạo một tín hiệu vuông góc. **Vị trí** của các không điểm (giá trị $$\beta=\operatorname{Re}(\rho)$$ lớn đến đâu) quyết định sai số có thể lớn đến mức nào; đó là cách RH chi phối phân bố số nguyên tố.
 
 **Viết cho đúng.** Bậc thang nhảy $$\log p$$ ở trên là hàm Chebyshev $$\psi(x)$$, và công thức tường minh của von Mangoldt (1895) là một **đẳng thức chính xác** (tại các điểm nhảy lấy giá trị trung bình):
 
@@ -319,14 +319,14 @@ Cái khó ở đây là **phát biểu đòi đẳng thức chính xác rất kh
 
 ### Bằng chứng bằng tính toán
 
-Năm 2004, Gourdon (cùng Demichel) kiểm tra $$10^{13}$$ không điểm đầu tiên (đến độ cao khoảng $$2{,}44\cdot 10^{12}$$), nhưng kết quả này không đăng trên tạp chí có phản biện. Kỷ lục chặt chẽ đã công bố là của **Platt và Trudgian** (*Bull. London Math. Soc.* 53, 2021; arXiv:2004.09765): dùng số học khoảng, họ chứng minh RH đúng tới độ cao $$3\,000\,175\,332\,800$$, tức là $$12\,363\,153\,437\,138$$ không điểm không tầm thường đầu tiên đều có phần thực $$1/2$$. Đó là bằng chứng mạnh và là một thành tựu kỹ thuật, nhưng **không** phải chứng minh. Trong lý thuyết số từng có những giả thuyết đúng cho tới tận $$10^{30}$$ rồi bất ngờ bị phá vỡ ở những con số lớn hơn nữa (ví dụ hiệu số $$\pi(x) - \operatorname{li}(x)$$ âm trong toàn bộ phạm vi dễ tính toán, nhưng Littlewood đã chứng minh nó đổi dấu vô hạn lần.). Chỉ cần một phản ví dụ ở độ cao rất lớn là RH sai; máy tính không thể kiểm tra đến vô hạn.
+Năm 2004, Gourdon (cùng Demichel) kiểm tra $$10^{13}$$ không điểm đầu tiên (đến độ cao khoảng $$2{,}44\cdot 10^{12}$$), nhưng kết quả này không đăng trên tạp chí có phản biện. Kỷ lục chặt chẽ đã công bố là của **Platt và Trudgian** (*Bull. London Math. Soc.* 53, 2021; arXiv:2004.09765): dùng số học khoảng, họ chứng minh RH đúng tới độ cao $$3\,000\,175\,332\,800$$, tức là $$12\,363\,153\,437\,138$$ không điểm không tầm thường đầu tiên đều có phần thực $$1/2$$. Đó là bằng chứng mạnh và là một thành tựu kỹ thuật, nhưng **không** phải chứng minh. Trong lý thuyết số từng có những giả thuyết đúng cho tới tận $$10^{30}$$ rồi bất ngờ bị phá vỡ ở những con số lớn hơn nữa (ví dụ hiệu số $$\pi(x) - \operatorname{li}(x)$$ âm trong toàn bộ phạm vi dễ tính toán, nhưng Littlewood đã chứng minh nó đổi dấu vô hạn lần). Chỉ cần một phản ví dụ ở độ cao rất lớn là RH sai; máy tính không thể kiểm tra đến vô hạn.
 
 ### Kết quả lý thuyết từng phần
 
 - **Vùng không có không điểm** gần $$\operatorname{Re}(s)=1$$: suy ra PNT với sai số cụ thể.  
 - **Định lý mật độ**: chặn trên số không điểm nằm xa đường tới hạn.  
 - **Tỷ lệ dương trên đường tới hạn**: một tỷ lệ dương (hiện nay trên 40%) các không điểm không tầm thường đã được chứng minh nằm đúng trên $$\operatorname{Re}(s)=1/2$$ (Selberg; Levinson; Conrey và các cải tiến sau này).  
-- **Mômen và tương quan cặp**: từ cuộc gặp gỡ huyền thoại giữa nhà lý thuyết số Hugh Montgomery và nhà vật lý Freeman Dyson tại Princeton năm 1972, người ta phát hiện khoảng cách giữa các không điểm của hàm zeta tuân theo cùng quy luật thống kê với **trị riêng của ma trận Hermitian ngẫu nhiên** (mô hình GUE trong vật lý hạt nhân). Khớp nối kinh ngạc này vẫn là một trong những manh mối sâu sắc nhất về bản chất ẩn giấu của RH.
+- **Mômen và tương quan cặp**: từ cuộc gặp gỡ giữa nhà lý thuyết số Hugh Montgomery và nhà vật lý Freeman Dyson tại Princeton năm 1972, người ta phát hiện khoảng cách giữa các không điểm của hàm zeta tuân theo cùng quy luật thống kê với **trị riêng của ma trận Hermitian ngẫu nhiên** (mô hình GUE trong vật lý hạt nhân). Sự tương ứng này vẫn là một trong những manh mối sâu sắc nhất về bản chất ẩn giấu của RH.
 
 ### Các trường hợp tương tự trên trường hàm và trong hình học
 

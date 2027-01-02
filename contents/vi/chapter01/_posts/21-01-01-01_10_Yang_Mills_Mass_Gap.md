@@ -40,7 +40,7 @@ $$
 [T_1, T_2] = T_1 T_2 - T_2 T_1 = -\frac{i}{2}\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} \neq 0!
 $$
 
-Hãy chú ý hệ quả gây sốc: giả sử bạn đặt một thế chuẩn **hằng số** trong không gian ($$A_1 = T_1,\, A_2 = T_2$$). Trong điện từ học $$U(1)$$, đạo hàm của hằng số bằng 0 và số thực giao hoán nên cường độ trường $$F_{12} = 0$$. Nhưng trong Yang–Mills $$SU(2)$$, dù $$\partial_\mu A_\nu = 0$$, độ cong $$F_{12} = [T_1, T_2] \neq 0$$ Các thành phần của trường tự tương tác trực tiếp với chính nhau — hệt như số hạng $$(u\cdot\nabla)u$$ trong Navier–Stokes.
+Hãy chú ý hệ quả gây sốc: giả sử ta đặt một thế chuẩn **hằng số** trong không gian ($$A_1 = T_1,\, A_2 = T_2$$). Trong điện từ học $$U(1)$$, đạo hàm của hằng số bằng 0 và số thực giao hoán nên cường độ trường $$F_{12} = 0$$. Nhưng trong Yang–Mills $$SU(2)$$, dù $$\partial_\mu A_\nu = 0$$, độ cong $$F_{12} = [T_1, T_2] \neq 0$$. Các thành phần của trường tự tương tác trực tiếp với chính nhau, hệt như số hạng $$(u\cdot\nabla)u$$ trong Navier–Stokes.
 
 **Tác dụng Yang–Mills** cổ điển trong bốn chiều tỷ lệ với
 
@@ -48,7 +48,7 @@ $$
 S[A] = \int \operatorname{tr}(F\wedge \star F).
 $$
 
-Các điểm tới hạn của $$S$$ thỏa mãn phương trình Yang–Mills, một dạng tổng quát phi tuyến của phương trình Maxwell. **Instanton** là các nghiệm có tác dụng hữu hạn trên những đa tạp 4 chiều thích hợp; tôpô (số Chern) đã nối giải tích PDE với lý thuyết các lớp đặc trưng và dẫn tới những bước tiến lớn vĩ đại trong hình học 4 chiều (Donaldson, Uhlenbeck).
+Các điểm tới hạn của $$S$$ thỏa mãn phương trình Yang–Mills, một dạng tổng quát phi tuyến của phương trình Maxwell. **Instanton** là các nghiệm có tác dụng hữu hạn trên những đa tạp 4 chiều thích hợp; tôpô (số Chern) đã nối giải tích PDE với lý thuyết các lớp đặc trưng và dẫn tới những bước tiến lớn trong hình học 4 chiều (Donaldson, Uhlenbeck).
 
 <div class="textbook-statement" markdown="1">
 **Ý chính hình học:** Tính dư thừa chuẩn địa phương (biến đổi $$A$$ bởi $$g(x)\in G$$ mà không làm thay đổi nội dung vật lý) buộc ta phải dùng ngôn ngữ hình học của **phân thớ chính và liên thông**. Đó là lý do vật lý hạt và hình học vi phân chia sẻ chung một bộ từ vựng.
@@ -74,7 +74,7 @@ trên không gian vô hạn chiều các cấu hình trường $$A$$, sao cho m�
 
 ## 3. Khe khối lượng là gì
 
-Trong một lý thuyết lượng tử có toán tử Hamilton $$H\geq 0$$ và năng lượng chân không được chuẩn hóa bằng $$0$$, **khe khối lượng (mass gap)** nghĩa là tồn tại một hằng số dương ngặt $$\Delta>0$$ sao cho phổ của $$H$$ không chứa bất kỳ giá trị nào trong khoảng $$(0, \Delta)$$ — mọi trạng thái kích thích đều có năng lượng ít nhất là $$\Delta$$.
+Trong một lý thuyết lượng tử có toán tử Hamilton $$H\geq 0$$ và năng lượng chân không được chuẩn hóa bằng $$0$$, **khe khối lượng (mass gap)** nghĩa là tồn tại một hằng số dương ngặt $$\Delta>0$$ sao cho phổ của $$H$$ không chứa bất kỳ giá trị nào trong khoảng $$(0, \Delta)$$: mọi trạng thái kích thích đều có năng lượng ít nhất là $$\Delta$$.
 
 Phát biểu tương đương theo ngôn ngữ Euclid cực kỳ trực quan: các hàm tương quan liên thông giữa hai điểm cách nhau khoảng cách $$r = \vert x - y \vert$$ phải **suy giảm theo hàm mũ**:
 
@@ -83,8 +83,8 @@ $$
 $$
 
 **Ý nghĩa vật lý:** Hãy so sánh hai tốc độ suy giảm:
-- Trong điện từ học (không có khe khối lượng, $$\Delta = 0$$), tương quan giảm chậm theo quy luật lũy thừa $$1/r$$ — đó là lý do lực Coulomb và ánh sáng truyền đi tầm xa vô tận.
-- Khi có khe khối lượng $$\Delta > 0$$, thừa số $$e^{-\Delta r}$$ dập tắt tương tác cực nhanh ở khoảng cách lớn hơn $$1/\Delta$$ Trong lý thuyết Yang–Mills thuần, điều đó có nghĩa các gluon không xuất hiện tự do như hạt không khối lượng, mà tự kết thành những trạng thái liên kết có khối lượng gọi là **glueball** (với khối lượng nhẹ nhất $$\ge \Delta$$). Hiện tượng giam hãm quark trong QCD đầy đủ còn phức tạp hơn; bài toán Clay về khe khối lượng cho trường chuẩn thuần là phần toán học "tinh khiết" nằm ngay lõi của hiện tượng này.
+- Trong điện từ học (không có khe khối lượng, $$\Delta = 0$$), tương quan giảm chậm theo quy luật lũy thừa $$1/r$$. Đó là lý do lực Coulomb và ánh sáng truyền đi tầm xa vô tận.
+- Khi có khe khối lượng $$\Delta > 0$$, thừa số $$e^{-\Delta r}$$ dập tắt tương tác cực nhanh ở khoảng cách lớn hơn $$1/\Delta$$. Trong lý thuyết Yang–Mills thuần, điều đó có nghĩa các gluon không xuất hiện tự do như hạt không khối lượng, mà tự kết thành những trạng thái liên kết có khối lượng gọi là **glueball** (với khối lượng nhẹ nhất $$\ge \Delta$$). Hiện tượng giam hãm quark trong QCD đầy đủ còn phức tạp hơn; bài toán Clay về khe khối lượng cho trường chuẩn thuần là phần toán học "tinh khiết" nằm ngay lõi của hiện tượng này.
 
 ### Ví dụ làm từng bước 2: Vì sao khai triển Taylor (giản đồ Feynman) "mù tịt" trước khe khối lượng?
 
@@ -99,12 +99,12 @@ Hãy dùng giải tích năm nhất xét hàm mẫu $$f(g) = e^{-1/g^2}$$ (với
 - Đạo hàm cấp $$n$$ bất kỳ tại $$g = 0$$ đều có dạng $$(\text{đa thức của } 1/g) \cdot e^{-1/g^2} \to 0$$, nên **$$f^{(n)}(0) = 0$$ với mọi $$n = 0, 1, 2, \ldots$$**.
 - Do đó, **chuỗi Taylor** của $$f(g)$$ quanh $$g = 0$$ là $$0 + 0g + 0g^2 + \cdots \equiv 0$$
 
-Dù bạn tính tới một triệu bậc giản đồ Feynman (chuỗi lũy thừa theo $$g$$), kết quả vẫn ra số **0** tròn trĩnh — không bao giờ thấy được khe khối lượng dương $$e^{-c/g^2} > 0$$ Đó chính là lý do khe khối lượng là hiện tượng **thuần túy không nhiễu loạn**.
+Dù ta tính tới một triệu bậc giản đồ Feynman (chuỗi lũy thừa theo $$g$$), kết quả vẫn ra số **0** tròn trĩnh, không bao giờ thấy được khe khối lượng dương $$e^{-c/g^2} > 0$$. Đó chính là lý do khe khối lượng là hiện tượng **thuần túy không nhiễu loạn**.
 
 ### Giải thích: Từ lý thuyết lưới đến bài toán Thiên niên kỷ Clay
 
 #### Bước 1: Rời rạc hóa lên mạng lưới 4D (Wilson, 1974)
-Trên không gian liên tục, tích phân vô hạn chiều $$\int e^{-S[A]}\mathcal{D}A$$ vô nghĩa trực tiếp. Kenneth Wilson thay không–thời gian 4D bằng một mạng lưới ô vuông cạnh $$a > 0$$: khi đó số biến trở thành hữu hạn, tích phân trên nhóm Lie compact $$G$$ hoàn toàn chặt chẽ — thậm chí chứng minh được có khe khối lượng khi tương tác mạnh.
+Trên không gian liên tục, tích phân vô hạn chiều $$\int e^{-S[A]}\mathcal{D}A$$ vô nghĩa trực tiếp. Kenneth Wilson thay không–thời gian 4D bằng một mạng lưới ô vuông cạnh $$a > 0$$: khi đó số biến trở thành hữu hạn, tích phân trên nhóm Lie compact $$G$$ hoàn toàn chặt chẽ, thậm chí chứng minh được có khe khối lượng khi tương tác mạnh.
 
 #### Bước 2: Thử thách lấy giới hạn liên tục $$a \to 0$$
 Để thu được vật lý liên tục, ta phải cho bước lưới $$a \to 0$$ đồng thời điều chỉnh hằng số tương tác $$g(a) \to 0$$ theo quy luật **tự do tiệm cận** (nhóm tái chuẩn hóa) sao cho kích thước vật lý của hạt giữ nguyên không đổi.
@@ -133,11 +133,11 @@ Cuối cùng, phải chứng minh hằng số suy giảm hàm mũ $$\Delta$$ kh�
 
 ## 5. Vì sao khó
 
-1. **Vô hạn bậc tự do.** Khác với cơ học lượng tử một hạt (tọa độ $$x \in \mathbb{R}^3$$), một trường gán một ma trận cho *mọi điểm* trong không gian — tức vô hạn chiều.  
+1. **Vô hạn bậc tự do.** Khác với cơ học lượng tử một hạt (tọa độ $$x \in \mathbb{R}^3$$), một trường gán một ma trận cho *mọi điểm* trong không gian, tức vô hạn chiều.  
 2. **Tính phi tuyến và các quỹ đạo chuẩn.** Một cấu hình vật lý không phải một hàm $$A$$ riêng lẻ mà là cả một lớp tương đương dưới vô hạn phép biến đổi chuẩn địa phương.  
 3. **Phân kỳ tử ngoại (UV divergence).** Khi cho bước lưới $$a \to 0$$, các dao động lượng tử ở bước sóng cực ngắn làm nhiều đại lượng phân kỳ ra vô cùng, đòi hỏi kỹ thuật tái chuẩn hóa nhiều thang đo cực kỳ tinh vi.  
 4. **Vật lý không nhiễu loạn.** Như ta vừa chứng minh qua ví dụ $$e^{-1/g^2}$$, chuỗi Taylor nhiễu loạn (giản đồ Feynman) hoàn toàn mù trước khe khối lượng.  
-5. **Bốn chiều là trường hợp tới hạn.** Phép đếm số mũ và hành vi của nhóm tái chuẩn hóa đặt không–thời gian 4 chiều nằm đúng trên "lưỡi dao" ranh giới — khó hơn hẳn 2 chiều và 3 chiều.
+5. **Bốn chiều là trường hợp tới hạn.** Phép đếm số mũ và hành vi của nhóm tái chuẩn hóa đặt không–thời gian 4 chiều nằm đúng trên "lưỡi dao" ranh giới, khó hơn hẳn 2 chiều và 3 chiều.
 
 Nhiều công cụ sâu sắc đã phát triển xung quanh bài toán: lý thuyết chuẩn trên lưới, lý thuyết trường kiến thiết, nhóm tái chuẩn hóa, và giải tích hình học của trường chuẩn, dù chúng mới chinh phục được các bài toán *lân cận* chứ chưa giải trọn bài toán Clay.
 
