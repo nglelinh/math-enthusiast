@@ -7,7 +7,7 @@ lang: vi
 categories:
 - chapter02
 ---
-Hãy thử một trò chơi tưởng chừng thuần túy giải trí: bạn lấy một bộ bài gồm $$n = 1{,}000{,}000$$ lá đánh số từ $$1$$ đến $$n$$, xáo trộn hoàn toàn ngẫu nhiên rồi tìm độ dài của **dãy con tăng dài nhất**. Ai có thể ngờ rằng dao động thống kê của con số ấy lại tuân theo **chính xác** cùng một định luật xác suất (luật Tracy–Widom) với trị riêng lớn nhất của một ma trận ngẫu nhiên khổng lồ? Và càng khó tin hơn nữa: cùng những bảng ô vuông (biểu đồ Young) điều khiển bộ bài xáo trộn ấy lại đang âm thầm điều khiển cả việc **đếm đường cong trong hình học đại số** lẫn việc **đếm instanton trong lý thuyết trường lượng tử bốn chiều**.
+Hãy thử một trò chơi tưởng chừng thuần túy giải trí: ta lấy một bộ bài gồm $$n = 1{,}000{,}000$$ lá đánh số từ $$1$$ đến $$n$$, xáo trộn hoàn toàn ngẫu nhiên rồi tìm độ dài của **dãy con tăng dài nhất**. Ai có thể ngờ rằng dao động thống kê của con số ấy lại tuân theo **chính xác** cùng một định luật xác suất (luật Tracy–Widom) với trị riêng lớn nhất của một ma trận ngẫu nhiên khổng lồ? Và càng khó tin hơn nữa: cùng những bảng ô vuông (biểu đồ Young) điều khiển bộ bài xáo trộn ấy lại đang âm thầm điều khiển cả việc **đếm đường cong trong hình học đại số** lẫn việc **đếm instanton trong lý thuyết trường lượng tử bốn chiều**.
 
 Người đã nhìn thấu và dựng nên những mối liên hệ nối liền ba lục địa tưởng chừng cách biệt ấy là **Andrei Okounkov**. Tại ICM Madrid năm 2006 — cùng đợt với **Terence Tao**, **Wendelin Werner** và **Grigori Perelman** — ông nhận **Huy chương Fields** với lời trao giải chỉ một câu đầy cô đọng:
 
@@ -31,14 +31,14 @@ Hãy thử với $$n = 3$$ (nhóm $$S_3$$ có $$3! = 6$$ hoán vị). Số $$3$$
 | $$(2, 1)$$ | Hàng 2 ô + hàng 1 ô | $$2$$ (biểu diễn chuẩn 2D) | $$2^2 / 6 = 4/6 = 2/3$$ |
 | $$(1, 1, 1)$$ | 1 cột 3 ô | $$1$$ (biểu diễn dấu) | $$1^2 / 6 = 1/6$$ |
 
-Kiểm tra tổng xác suất: $$\frac{1}{6} + \frac{4}{6} + \frac{1}{6} = 1$$ Hãy chú ý điều thú vị ngay ở $$n=3$$: phân hoạch "cân đối ở giữa" $$(2,1)$$ chiếm tới **$$2/3$$ xác suất**, trong khi hai dạng cực đoan dài dẹt $$(3)$$ và $$(1,1,1)$$ chỉ chiếm $$1/6$$ mỗi dạng. (Khi $$n$$ rất lớn, hiện tượng "tập trung vào dáng giữa" này chính là hình dạng giới hạn Vershik–Kerov–Logan–Shepp.)
+Kiểm tra tổng xác suất: $$\frac{1}{6} + \frac{4}{6} + \frac{1}{6} = 1$$. Hãy chú ý điều thú vị ngay ở $$n=3$$: phân hoạch "cân đối ở giữa" $$(2,1)$$ chiếm tới **$$2/3$$ xác suất**, trong khi hai dạng cực đoan dài dẹt $$(3)$$ và $$(1,1,1)$$ chỉ chiếm $$1/6$$ mỗi dạng. (Khi $$n$$ rất lớn, hiện tượng "tập trung vào dáng giữa" này chính là hình dạng giới hạn Vershik–Kerov–Logan–Shepp.)
 
 **Thử chạy thuật toán Robinson–Schensted trên hoán vị $$(2, 1, 3) \in S_3$$:**
 - Chèn $$2$$ vào bảng rỗng $$\to$$ hàng 1: `[2]`.
 - Chèn $$1$$: vì $$1 < 2$$, số $$1$$ đẩy $$2$$ xuống hàng 2 $$\to$$ hàng 1: `[1]`, hàng 2: `[2]`.
 - Chèn $$3$$: vì $$3 > 1$$, gắn $$3$$ vào cuối hàng 1 $$\to$$ hàng 1: `[1, 3]`, hàng 2: `[2]`.
 
-Hình dạng bảng thu được là phân hoạch **$$(2, 1)$$**, với chiều dài hàng đầu tiên $$\lambda_1 = 2$$ — **bằng đúng độ dài dãy con tăng dài nhất** `(2, 3)` hoặc `(1, 3)` của hoán vị `(2, 1, 3)`. Nếu bạn làm tương tự với cả 6 hoán vị của $$S_3$$, sẽ có đúng 1 hoán vị ra $$(3)$$, 4 hoán vị ra $$(2,1)$$, và 1 hoán vị ra $$(1,1,1)$$ — khớp **100%** với phân phối Plancherel.
+Hình dạng bảng thu được là phân hoạch **$$(2, 1)$$**, với chiều dài hàng đầu tiên $$\lambda_1 = 2$$ — **bằng đúng độ dài dãy con tăng dài nhất** `(2, 3)` hoặc `(1, 3)` của hoán vị `(2, 1, 3)`. Nếu ta làm tương tự với cả 6 hoán vị của $$S_3$$, sẽ có đúng 1 hoán vị ra $$(3)$$, 4 hoán vị ra $$(2,1)$$, và 1 hoán vị ra $$(1,1,1)$$ — khớp **100%** với phân phối Plancherel.
 
 ---
 
@@ -64,7 +64,7 @@ Làm sao cùng một bộ công cụ "biểu đồ Young + độ đo ngẫu nhi�
 **Lý thuyết Gromov–Witten** đếm (theo nghĩa ảo) số ánh xạ chỉnh hình từ đường cong giống $$g$$ vào đa tạp đích $$X$$. Khi đa tạp đích là **$$\mathbb{P}^1$$**, **Okounkov và Pandharipande** (*Ann. of Math.* 163, 2006; [arXiv:math/0207233](https://arxiv.org/abs/math/0207233)) đồng nhất phần dừng với **số Hurwitz** (đếm phủ phân nhánh — vốn là phép nhân trong tâm đại số nhóm $$S_n$$) có chèn các toán tử **chu trình hoàn chỉnh** (*completed cycles*). Khi chuyển sang cơ sở biểu đồ Young trong không gian Fock, toàn bộ hàm sinh Gromov–Witten đẳng biến của $$\mathbb{P}^1$$ hóa thành một hàm tau của **hệ phương trình khả tích 2-Toda**.
 
 #### Bước 2: Giả thuyết liên kết Gromov–Witten $$\leftrightarrow$$ Donaldson–Thomas (MNOP)
-Cùng **Maulik, Nekrasov và Pandharipande**, Okounkov đề xuất bộ giả thuyết nối lý thuyết **Gromov–Witten** (đếm đường cong trong đa tạp 3 chiều) với lý thuyết **Donaldson–Thomas** (đếm bó lý tưởng — mà trên không gian xuyến chính là đếm **phân hoạch phẳng 3D**.).
+Cùng **Maulik, Nekrasov và Pandharipande**, Okounkov đề xuất bộ giả thuyết nối lý thuyết **Gromov–Witten** (đếm đường cong trong đa tạp 3 chiều) với lý thuyết **Donaldson–Thomas** (đếm bó lý tưởng — mà trên không gian xuyến chính là đếm **phân hoạch phẳng 3D**).
 
 #### Bước 3: Hàm phân hoạch instanton Nekrasov biến thành độ đo trên phân hoạch (Nekrasov–Okounkov)
 Năm 2002, **Nikita Nekrasov** định nghĩa chặt chẽ hàm phân hoạch instanton của lý thuyết gauge siêu đối xứng $$\mathcal{N}=2$$ bốn chiều bằng tích phân định vị đẳng biến trên không gian moduli instanton. Nhờ định vị Atiyah–Bott, các điểm bất động được đánh chỉ số bởi các bộ biểu đồ Young. **Nekrasov và Okounkov** ([arXiv:math-ph/0601062](https://arxiv.org/abs/math-ph/0601062)) viết lại hàm phân hoạch đó thành một **độ đo xác suất trên phân hoạch ngẫu nhiên** (một biến dạng của độ đo Plancherel), rồi dùng phương pháp **hình dạng giới hạn** chứng minh năng lượng tự do (sức căng bề mặt) của hình dạng giới hạn khớp chính xác với **hàm thế trước Seiberg–Witten**.
@@ -95,7 +95,7 @@ Video dài khoảng 49 giây (có thuyết minh tiếng Việt): không gian Foc
 - Ông **không** phân loại mọi biểu diễn bất khả quy của mọi nhóm (công trình thế kỷ trải rộng trên nhóm hữu hạn, nhóm Lie, nhóm $$p$$-adic); sở trường của ông là nhóm đối xứng và lý thuyết biểu diễn tổ hợp làm liên kết.
 - Ông **không** thay thế hình học đại số bằng tổ hợp, và **không** phát minh lý thuyết gauge hay Seiberg–Witten (Nekrasov định nghĩa hàm phân hoạch; Nekrasov–Okounkov dựng từ điển nối với phân hoạch ngẫu nhiên).
 
-**Vì sao là Huy chương Fields 2006:** Như Giovanni Felder tổng kết trong bài giới thiệu tại ICM (*"The work of Andrei Okounkov"*, [arXiv:math/0609847](https://arxiv.org/abs/math/0609847)), huy chương tôn vinh một **bộ từ điển phi thường** cho phép ba ngành lớn — xác suất, lý thuyết biểu diễn và hình học đại số — mượn công cụ của nhau để giải những bài toán tưởng chừng bất khả xâm phạm.
+**Vì sao là Huy chương Fields 2006:** Như Giovanni Felder tổng kết trong bài giới thiệu tại ICM (*"The work of Andrei Okounkov"*, [arXiv:math/0609847](https://arxiv.org/abs/math/0609847)), huy chương tôn vinh một **bộ từ điển** cho phép ba ngành lớn — xác suất, lý thuyết biểu diễn và hình học đại số — mượn công cụ của nhau để giải những bài toán tưởng chừng bất khả xâm phạm.
 
 ---
 

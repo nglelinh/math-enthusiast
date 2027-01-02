@@ -13,16 +13,16 @@ Trong đặc số $$p$$, phép nâng lũy thừa $$(x + y)^p = x^p + y^p$$ là m
 ## 1. Số $$p$$-adic là gì? (Tính tay với $$p = 5$$)
 Trong giải tích thực, khoảng cách giữa $$a$$ và $$b$$ là $$\vert a - b\vert$$. Trong thế giới **$$5$$-adic**, hai số càng **gần nhau** nếu hiệu của chúng chia hết cho lũy thừa càng cao của $$5$$: viết $$n = 5^k \cdot m$$ (với $$5 \nmid m$$), ta định nghĩa chuẩn $$5$$-adic $$\vert n\vert_5 = 5^{-k}$$.
 
-Hãy tự kiểm tra hai phép tính gây kinh ngạc trong vành số nguyên $$5$$-adic $$\mathbb{Z}_5$$:
-- **Khoảng cách:** $$\vert 26 - 1\vert_5 = \vert 5^2\vert_5 = 1/25 = 0{,}04$$; còn $$\vert 626 - 1\vert_5 = \vert 5^4\vert_5 = 1/625 = 0{,}0016$$ — tức $$626$$ cực kỳ gần $$1$$
-- **Chuỗi vô hạn hội tụ về $$-1$$:** Xét chuỗi $$S = 4 + 4\cdot 5 + 4\cdot 5^2 + 4\cdot 5^3 + \cdots$$ Trong số thực, chuỗi này nổ ra $$+\infty$$. Nhưng trong $$\mathbb{Z}_5$$, số hạng thứ $$k$$ có chuẩn $$5^{-k} \to 0$$ nên chuỗi **hội tụ**. Ta cộng thêm $$1$$ vào $$S$$ (nhớ sang hàng kế tiếp hệt như cộng tiểu học trong hệ cơ số 5.):
+Hãy tự kiểm tra hai phép tính trong vành số nguyên $$5$$-adic $$\mathbb{Z}_5$$:
+- **Khoảng cách:** $$\vert 26 - 1\vert_5 = \vert 5^2\vert_5 = 1/25 = 0{,}04$$; còn $$\vert 626 - 1\vert_5 = \vert 5^4\vert_5 = 1/625 = 0{,}0016$$, tức $$626$$ cực kỳ gần $$1$$
+- **Chuỗi vô hạn hội tụ về $$-1$$:** Xét chuỗi $$S = 4 + 4\cdot 5 + 4\cdot 5^2 + 4\cdot 5^3 + \cdots$$. Trong số thực, chuỗi này nổ ra $$+\infty$$. Nhưng trong $$\mathbb{Z}_5$$, số hạng thứ $$k$$ có chuẩn $$5^{-k} \to 0$$ nên chuỗi **hội tụ**. Ta cộng thêm $$1$$ vào $$S$$ (nhớ sang hàng kế tiếp hệt như cộng tiểu học trong hệ cơ số 5):
   - Hàng đơn vị: $$1 + 4 = 5 = 0$$ (nhớ $$1$$ sang hàng $$5$$).
   - Hàng $$5$$: $$1 + 4 = 5 = 0$$ (nhớ $$1$$ sang hàng $$5^2$$).
   - Cứ thế mãi mãi → $$1 + S = 0 \implies S = -1$$ (Kiểm tra bằng công thức cấp số nhân: $$4 \cdot \frac{1}{1 - 5} = -1$$)
 
 Làm đầy $$\mathbb{Q}$$ theo chuẩn $$p$$-adic cho ta **trường số $$p$$-adic** $$\mathbb{Q}_p$$ (mọi phần tử là chuỗi $$\sum_{k \ge k_0} a_k p^k$$ với $$a_k \in \{0, \dots, p-1\}$$). Ngành **hình học số học $$p$$-adic** dùng $$\mathbb{Q}_p$$ làm kính lúp để nghiên cứu nghiệm phương trình đa thức và biểu diễn Galois tại từng số nguyên tố $$p$$.
 
-### 2. Thế giới đặc số $$p$$ và phép màu Frobenius (Tính tay với $$p = 3$$)
+### 2. Thế giới đặc số $$p$$ và ánh xạ Frobenius (Tính tay với $$p = 3$$)
 Bây giờ hãy nhìn "người anh em song sinh" của $$\mathbb{Q}_p$$: đó là trường chuỗi Laurent $$\mathbb{F}_p((t))$$ gồm các chuỗi $$\sum_{k \ge k_0} a_k t^k$$ với hệ số $$a_k \in \mathbb{F}_p = \{0, \dots, p-1\}$$, chỉ khác là ta thay số nguyên tố $$p$$ bằng biến hình thức $$t$$ và đặt $$p = 0$$ (**đặc số $$p$$**).
 
 Thế giới đặc số $$p$$ có một điểm mạnh mà đặc số $$0$$ không có: **phép nâng lũy thừa $$p$$ (phép Frobenius)** $$\varphi(x) = x^p$$ bảo toàn phép cộng. Thử ngay với $$p = 3$$:
@@ -35,8 +35,8 @@ Mọi hệ số nhị thức $$\binom{p}{k}$$ ở giữa đều chia hết cho $
 
 ### 3. Bức tường ngăn cách: "Phép nhớ" trong đặc số hỗn hợp
 Nếu $$\mathbb{Q}_p$$ (chuỗi theo $$p$$) và $$\mathbb{F}_p((t))$$ (chuỗi theo $$t$$) trông giống nhau như hai giọt nước, tại sao không thể đổi $$p \leftrightarrow t$$ là xong? Hãy thử cộng hai số trong $$\mathbb{Q}_5$$ và $$\mathbb{F}_5((t))$$:
-- Trong $$\mathbb{F}_5((t))$$: $$(3 + 0\cdot t) + (4 + 0\cdot t) = 2 + 0\cdot t$$ (vì $$3 + 4 = 7 \equiv 2 \pmod 5$$, **không có nhớ**.).
-- Trong $$\mathbb{Q}_5$$: $$(3 + 0\cdot 5) + (4 + 0\cdot 5) = 2 + \mathbf{1}\cdot 5$$ (**có nhớ 1 sang hàng kế tiếp**.).
+- Trong $$\mathbb{F}_5((t))$$: $$(3 + 0\cdot t) + (4 + 0\cdot t) = 2 + 0\cdot t$$ (vì $$3 + 4 = 7 \equiv 2 \pmod 5$$, **không có nhớ**).
+- Trong $$\mathbb{Q}_5$$: $$(3 + 0\cdot 5) + (4 + 0\cdot 5) = 2 + \mathbf{1}\cdot 5$$ (**có nhớ 1 sang hàng kế tiếp**).
 
 Chính sự chênh lệch do **phép nhớ** (tức bản chất của **đặc số hỗn hợp**: thớ tổng quát $$\mathbb{Q}_p$$ có đặc số $$0$$, còn thớ đặc biệt $$\mathbb{F}_p = \mathbb{Z}_p/p\mathbb{Z}_p$$ có đặc số $$p$$) đã ngăn không cho ta chuyển trực tiếp bài toán từ $$\mathbb{Q}_p$$ sang $$\mathbb{F}_p((t))$$
 
@@ -52,7 +52,7 @@ Chính sự chênh lệch do **phép nhớ** (tức bản chất của **đặc 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/scholze-perfectoid-overview_vi.mp4"></video>
 </div>
 
-Video dài khoảng 2 phút 8 giây (có thuyết minh tiếng Việt giọng Algenib): số 5-adic tính tay, phép màu Frobenius ở đặc số p, bức tường "phép nhớ" trong đặc số hỗn hợp, gắn vô hạn căn bậc p để tạo trường perfectoid và tác động nền tảng của Peter Scholze.
+Video dài khoảng 2 phút 8 giây (có thuyết minh tiếng Việt giọng Algenib): số 5-adic tính tay, ánh xạ Frobenius ở đặc số p, bức tường "phép nhớ" trong đặc số hỗn hợp, gắn vô hạn căn bậc p để tạo trường perfectoid và tác động nền tảng của Peter Scholze.
 
 ## 1. Giải thích: Không gian Perfectoid và Phép nghiêng xóa "phép nhớ" như thế nào?
 
@@ -63,7 +63,7 @@ Làm sao Peter Scholze bắc được cây cầu song ánh giữa hai thế gi�
 *Hình (minh họa ý tưởng). Phép nghiêng như một cây cầu chuyển thông tin giữa hai đặc số.*
 
 #### Bước 1: Gắn thêm vô hạn căn bậc $$p$$ — Trở nên "Perfectoid"
-Ở đặc số $$p$$, một trường gọi là **hoàn hảo** (*perfect*) nếu phép Frobenius $$x \mapsto x^p$$ là song ánh — tức *mọi phần tử đều rút được căn bậc $$p$$* (ví dụ mở rộng $$\mathbb{F}_p((t))$$ bằng cách gắn thêm $$t^{1/p}, t^{1/p^2}, t^{1/p^3}, \dots$$ rồi làm đầy).
+Ở đặc số $$p$$, một trường gọi là **hoàn hảo** (*perfect*) nếu phép Frobenius $$x \mapsto x^p$$ là song ánh, tức *mọi phần tử đều rút được căn bậc $$p$$* (ví dụ mở rộng $$\mathbb{F}_p((t))$$ bằng cách gắn thêm $$t^{1/p}, t^{1/p^2}, t^{1/p^3}, \dots$$ rồi làm đầy).
 
 Ở đặc số $$0$$ ($$\mathbb{Q}_p$$), ta làm điều tương tự: cố ý nhảy thẳng vào vùng **phân nhánh vô hạn** bằng cách gắn thêm toàn bộ dãy căn bậc $$p$$ của $$p$$:
 
@@ -81,13 +81,13 @@ x = \bigl(x^{(0)},\; x^{(1)},\; x^{(2)},\; \dots\bigr) \quad \text{sao cho} \qua
 $$
 
 - **Phép nhân** định nghĩa ngay theo từng tọa độ: $$(x \cdot y)^{(n)} = x^{(n)} y^{(n)}$$.
-- **Phép cộng (đây là phép màu.):** ta không thể cộng thẳng tọa độ vì $$\bigl(x^{(n+1)} + y^{(n+1)}\bigr)^p \neq x^{(n)} + y^{(n)}$$ do sai số chia hết cho $$p$$. Nhưng nếu lấy lũy thừa $$p^m$$ rồi cho $$m \to \infty$$:
+- **Phép cộng:** ta không thể cộng thẳng tọa độ vì $$\bigl(x^{(n+1)} + y^{(n+1)}\bigr)^p \neq x^{(n)} + y^{(n)}$$ do sai số chia hết cho $$p$$. Nhưng nếu lấy lũy thừa $$p^m$$ rồi cho $$m \to \infty$$:
 
 $$
 (x + y)^{(n)} \;=\; \lim_{m \to \infty} \bigl(x^{(n+m)} + y^{(n+m)}\bigr)^{p^m}.
 $$
 
-**Tự kiểm tra bằng tay vì sao phép nhớ biến mất:** Khi nâng lên lũy thừa $$p^m$$, mọi số hạng "nhớ" sinh ra đều chia hết cho $$p^m$$ nên trong chuẩn $$p$$-adic chúng co về $$0$$ với tốc độ $$p^{-m} \to 0$$ Và hãy thử tính $$p \cdot x$$ trong $$K^\flat$$: phần tử $$p^\flat = (p, p^{1/p}, p^{1/p^2}, \dots)$$ chính là biến $$t$$, còn tổng $$1 + 1 + \cdots + 1$$ ($$p$$ lần) cho giới hạn $$\lim_{m\to\infty} p^{p^m} = 0$$ trong $$K^\flat$$ — nghĩa là $$K^\flat$$ có **đặc số $$p$$**. Cụ thể hơn:
+**Tự kiểm tra bằng tay vì sao phép nhớ biến mất:** Khi nâng lên lũy thừa $$p^m$$, mọi số hạng "nhớ" sinh ra đều chia hết cho $$p^m$$ nên trong chuẩn $$p$$-adic chúng co về $$0$$ với tốc độ $$p^{-m} \to 0$$. Và hãy thử tính $$p \cdot x$$ trong $$K^\flat$$: phần tử $$p^\flat = (p, p^{1/p}, p^{1/p^2}, \dots)$$ chính là biến $$t$$, còn tổng $$1 + 1 + \cdots + 1$$ ($$p$$ lần) cho giới hạn $$\lim_{m\to\infty} p^{p^m} = 0$$ trong $$K^\flat$$, nghĩa là $$K^\flat$$ có **đặc số $$p$$**. Cụ thể hơn:
 
 $$
 \widehat{\mathbb{Q}_p(p^{1/p^\infty})}^\flat \;\simeq\; \widehat{\mathbb{F}_p((t^{1/p^\infty}))}.
@@ -95,10 +95,10 @@ $$
 
 #### Bước 3: Định lý tương đương (Tilting Equivalence) cho Không gian Perfectoid
 Phát hiện nền tảng của Fontaine–Wintenberger (1979) cho thấy nhóm Galois của $$K$$ và $$K^\flat$$ đẳng cấu với nhau. Bước nhảy vọt tầm Fields của **Peter Scholze (2012)** là nâng phép nghiêng từ *một điểm* (trường) lên **toàn bộ hình học** (**không gian perfectoid**, dán từ phổ của các đại số perfectoid theo ngôn ngữ không gian adic của Huber):
-- Hai không gian perfectoid $$X$$ (đặc số $$0$$) và $$X^\flat$$ (đặc số $$p$$) có **cùng không gian tô pô** và **cùng phạm trù các phủ étale** (do đó cùng đối đồng điều étale.).
+- Hai không gian perfectoid $$X$$ (đặc số $$0$$) và $$X^\flat$$ (đặc số $$p$$) có **cùng không gian tô pô** và **cùng phạm trù các phủ étale** (do đó cùng đối đồng điều étale).
 
 #### Bước 4: Đưa bài toán khó từ đặc số 0 sang đặc số $$p$$ để giải rồi đưa về
-Một ứng dụng kinh điển ngay trong bài báo 2012 của Scholze là **giả thuyết đơn đạo trọng số** (*weight-monodromy conjecture*): Deligne đã chứng minh nó ở đặc số $$p$$ từ năm 1980, nhưng ở đặc số $$0$$ nó bế tắc suốt 30 năm. Scholze nhúng đa tạp xạ ảnh (đặc số $$0$$) vào không gian xạ ảnh perfectoid $$\mathbb{P}^{n, \text{perf}}$$, **nghiêng** sang đặc số $$p$$, dùng kết quả của Deligne để chứng minh trên không gian nghiêng, rồi chuyển ngược đối đồng điều về đặc số $$0$$
+Một ứng dụng kinh điển ngay trong bài báo 2012 của Scholze là **giả thuyết đơn đạo trọng số** (*weight-monodromy conjecture*): Deligne đã chứng minh nó ở đặc số $$p$$ từ năm 1980, nhưng ở đặc số $$0$$ nó bế tắc suốt 30 năm. Scholze nhúng đa tạp xạ ảnh (đặc số $$0$$) vào không gian xạ ảnh perfectoid $$\mathbb{P}^{n, \text{perf}}$$, **nghiêng** sang đặc số $$p$$, dùng kết quả của Deligne để chứng minh trên không gian nghiêng, rồi chuyển ngược đối đồng điều về đặc số $$0$$.
 
 Tóm tắt mạch chứng minh:
 

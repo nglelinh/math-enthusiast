@@ -8,9 +8,9 @@ categories:
 - chapter02
 lesson_type: optional
 ---
-Khi khép lại quá trình qua hơn 30 chân dung Huy chương Fields — từ những đa tạp 4 chiều ngoại lai, phương trình Monge–Ampère, lưới xếp cầu 8 chiều cho đến chuyển pha thống kê — một câu hỏi rất tự nhiên nảy ra: *những ý tưởng toán học đỉnh cao ấy đi đâu khi bước ra khỏi giảng đường thuần túy?* Thú vị là, khi bước vào khoa học máy tính và công nghiệp giai đoạn 2022–2026, thứ được mang theo hiếm khi là tiểu sử hay nguyên văn một định lý trừu tượng, mà là **cấu trúc đối tượng tính toán**: một mạng nơ-ron học cách xấp xỉ phương án vận chuyển tối ưu để dịch ảnh không cặp, một bài toán hình học trên lưới nhiều chiều bảo vệ mọi giao dịch Internet trước kỷ nguyên máy tính lượng tử, hay thói quen săn tìm ngưỡng chuyển pha để thiết kế bộ giải SAT và kiến trúc mạng đồ thị hiện đại.
+Khi khép lại quá trình qua hơn 30 chân dung Huy chương Fields, từ những đa tạp 4 chiều ngoại lai, phương trình Monge–Ampère, lưới xếp cầu 8 chiều cho đến chuyển pha thống kê. Một câu hỏi rất tự nhiên nảy ra: *những ý tưởng toán học đỉnh cao ấy đi đâu khi bước ra khỏi giảng đường thuần túy?* Thú vị là, khi bước vào khoa học máy tính và công nghiệp giai đoạn 2022–2026, thứ được mang theo hiếm khi là tiểu sử hay nguyên văn một định lý trừu tượng, mà là **cấu trúc đối tượng tính toán**: một mạng nơ-ron học cách xấp xỉ phương án vận chuyển tối ưu để dịch ảnh không cặp, một bài toán hình học trên lưới nhiều chiều bảo vệ mọi giao dịch Internet trước kỷ nguyên máy tính lượng tử, hay thói quen săn tìm ngưỡng chuyển pha để thiết kế bộ giải SAT và kiến trúc mạng đồ thị hiện đại.
 
-Bài học tùy chọn này là nhịp cầu giúp bạn cầm nắm ba dòng chảy ứng dụng sống động đó — đồng thời giữ vững sự tỉnh táo ghi công: **toán học đoạt Huy chương Fields làm sáng tỏ cấu trúc và chứng minh định lý chặt chẽ; còn khoa học máy tính biến các cấu trúc ấy thành những hệ thống đủ nhanh, đủ rẻ để chạy trên dữ liệu thực.**
+Bài học tùy chọn này là nhịp cầu giúp người đọc cầm nắm ba dòng chảy ứng dụng đó, đồng thời giữ vững sự tỉnh táo ghi công: **toán học đoạt Huy chương Fields làm sáng tỏ cấu trúc và chứng minh định lý chặt chẽ; còn khoa học máy tính biến các cấu trúc ấy thành những hệ thống đủ nhanh, đủ rẻ để chạy trên dữ liệu thực.**
 
 **Mạch bài học:** Kiến thức cần nhớ (từ đối tượng toán thuần túy sang bài toán tính toán) → Ví dụ số làm từng bước cho cả ba ứng dụng (mẫu Module-LWE modulo 17, phương án OT rời rạc, ngưỡng 3-SAT) → Giải thích: 3 bước chuyển dịch từ định lý Fields sang hệ thống 2022–2026 (Neural OT, NIST FIPS 203 ML-KEM, SAT & GraphGPS) → Diễn giải ranh giới giữa định lý và xấp xỉ kỹ thuật.
 
@@ -30,13 +30,13 @@ $$
   $$
   b = As + e \equiv \begin{pmatrix} 0 + 1 \\ 13 - 1 \end{pmatrix} = \begin{pmatrix} 1 \\ 12 \end{pmatrix} \pmod{17}.
   $$
-  Chỉ cần một chút nhiễu nhỏ $$\vert e_i \vert \le 1$$, khử Gauss lập tức **sụp đổ hoàn toàn** vì nhiễu bị nhân khuếch đại hỗn loạn khi khử từng hàng. Trong thực tế (chuẩn ML-KEM với chiều $$n = 512, 768, 1024$$), việc tìm lại $$s$$ từ $$(A, b)$$ tương đương với bài toán tìm điểm lưới gần nhất trong không gian hàng trăm chiều — bài toán mà ngay cả máy tính lượng tử hiện nay cũng không biết thuật toán đa thức nào để phá.
+  Chỉ cần một chút nhiễu nhỏ $$\vert e_i \vert \le 1$$, khử Gauss lập tức **sụp đổ hoàn toàn** vì nhiễu bị nhân khuếch đại hỗn loạn khi khử từng hàng. Trong thực tế (chuẩn ML-KEM với chiều $$n = 512, 768, 1024$$), việc tìm lại $$s$$ từ $$(A, b)$$ tương đương với bài toán tìm điểm lưới gần nhất trong không gian hàng trăm chiều, bài toán mà ngay cả máy tính lượng tử hiện nay cũng không biết thuật toán đa thức nào để phá.
 
 ### Ví dụ 2: Ngưỡng chuyển pha trong bài toán $$3$$-SAT ngẫu nhiên
 Cho $$n = 1000$$ biến Boolean và $$m$$ mệnh đề ngẫu nhiên dạng $$(x_i \lor \neg x_j \lor x_k)$$. Đặt tỷ lệ mật độ $$\alpha = m/n$$:
 - Khi $$\alpha = 2.0$$ ($$2000$$ mệnh đề): hầu như chắc chắn **có nghiệm**, bộ giải tìm ra trong vài mili-giây.
 - Khi $$\alpha = 6.0$$ ($$6000$$ mệnh đề): quá nhiều ràng buộc mâu thuẫn, hầu như chắc chắn **vô nghiệm**.
-- Ngay sát **ngưỡng chuyển pha $$\alpha_c \approx 4.26$$** ($$4260$$ mệnh đề): xác suất có nghiệm rơi thẳng đứng từ $$1$$ xuống $$0$$ như một bậc thang, và không gian nghiệm vỡ vụn thành nhiều cụm tách biệt — tạo ra những bài toán khó nhất cho mọi bộ giải SAT hiện đại.
+- Ngay sát **ngưỡng chuyển pha $$\alpha_c \approx 4.26$$** ($$4260$$ mệnh đề): xác suất có nghiệm rơi thẳng đứng từ $$1$$ xuống $$0$$ như một bậc thang, và không gian nghiệm vỡ vụn thành nhiều cụm tách biệt, tạo ra những bài toán khó nhất cho mọi bộ giải SAT hiện đại.
 
 ---
 

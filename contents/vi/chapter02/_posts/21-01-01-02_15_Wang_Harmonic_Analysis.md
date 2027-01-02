@@ -10,15 +10,15 @@ categories:
 
 > **Lộ trình học A — Kakeya (bước 2/3)**  
 > **1. Bài trước:** [Bản đồ Kakeya, Chương 1]({{ site.baseurl }}/contents/vi/chapter01/01_08_Kakeya_Conjecture/)  
-> **2. Bạn đang ở đây:** Bài về Hong Wang, Chương 2 (lý thuyết đầy đủ)  
+> **2. Đang ở đây:** Bài về Hong Wang, Chương 2 (lý thuyết đầy đủ)  
 > **3. Bài tiếp:** [Studio Kakeya, Chương 7]({{ site.baseurl }}/contents/vi/chapter07/07_02_Explore_Kakeya/)  
-> *Nếu đây là lần đầu bạn gặp bài toán Kakeya, nên đọc bài ở Chương 1 trước.*
+> *Nếu đây là lần đầu ta gặp bài toán Kakeya, nên đọc bài ở Chương 1 trước.*
 
 Thay vì quay một đoạn thẳng mảnh có bề rộng $$0$$, xét một họ ống trụ kích thước $$\delta \times \delta \times 1$$ trong $$\mathbb{R}^3$$ hướng theo khoảng $$\delta^{-2}$$ phương tách biệt trên mặt cầu $$S^2$$. Tổng thể tích rời của các ống cỡ $$1$$; câu hỏi cốt tử của **giả thuyết Kakeya chiều 3** là chúng có thể chồng lên nhau mạnh đến mức thể tích hợp nhỏ hơn $$\delta^{\varepsilon}$$ hay không. Đầu năm 2025, **Hong Wang** và **Joshua Zahl** công bố chứng minh dài 127 trang giải trọn giả thuyết tập Kakeya trong $$\mathbb{R}^3$$ (chiều Hausdorff và Minkowski bằng $$3$$), mở ra hướng xử lý mới cho nhiều bài toán giải tích điều hòa.
 
 ## 1. Bài toán chiếc kim, Tập Besicovitch và Chiều fractal
 
-Năm 1917, **Sōichi Kakeya** hỏi diện tích nhỏ nhất để xoay liên tục một chiếc kim dài 1 quay $$180^\circ$$ trên mặt phẳng (hình tròn mất $$\pi/4 \approx 0{,}785$$; hình deltoid mất $$\pi/8 \approx 0{,}393$$). **Abram Besicovitch** (1919–1928) gây chấn động khi chứng minh tồn tại **tập Besicovitch / tập Kakeya** (chứa đoạn thẳng dài 1 theo *mọi* hướng) có **độ đo Lebesgue bằng 0** bằng cách cắt tam giác thành nhiều mảnh mỏng rồi trượt chồng lên nhau lặp đi lặp lại (cây Perron / rèm sáo).
+Năm 1917, **Sōichi Kakeya** hỏi diện tích nhỏ nhất để xoay liên tục một chiếc kim dài 1 quay $$180^\circ$$ trên mặt phẳng (hình tròn mất $$\pi/4 \approx 0{,}785$$; hình deltoid mất $$\pi/8 \approx 0{,}393$$). **Abram Besicovitch** (1919–1928) chứng minh tồn tại **tập Besicovitch / tập Kakeya** (chứa đoạn thẳng dài 1 theo *mọi* hướng) có **độ đo Lebesgue bằng 0** bằng cách cắt tam giác thành nhiều mảnh mỏng rồi trượt chồng lên nhau lặp đi lặp lại (cây Perron / rèm sáo).
 
 ![Đoạn đơn vị theo nhiều hướng]({{ site.baseurl }}/img/chapter_img/kakeya_needle_directions.svg)
 

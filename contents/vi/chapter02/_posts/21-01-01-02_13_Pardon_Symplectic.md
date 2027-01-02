@@ -7,7 +7,7 @@ lang: vi
 categories:
 - chapter02
 ---
-Nếu hình học Euclid cho ta thước đo *độ dài* và *góc*, thì **hình học symplectic** — ngôn ngữ hình học của cơ học cổ điển Hamilton — lại chỉ quan tâm đến *diện tích có hướng* trong không gian pha. Trong thế giới kỳ lạ ấy, mọi đa tạp symplectic cùng số chiều nhìn cục bộ đều giống hệt nhau (định lý Darboux), nên không hề có khái niệm "độ cong cục bộ" để phân biệt chúng. Muốn khám phá hình dạng toàn cục của một không gian symplectic, các nhà toán học thả vào đó những "đầu dò" gọi là **đường cong chỉnh hình** rồi đếm xem có bao nhiêu đường cong thỏa điều kiện cho trước.
+Nếu hình học Euclid cho ta thước đo *độ dài* và *góc*, thì **hình học symplectic** — ngôn ngữ hình học của cơ học cổ điển Hamilton — lại chỉ quan tâm đến *diện tích có hướng* trong không gian pha. Trong thế giới ấy, mọi đa tạp symplectic cùng số chiều nhìn cục bộ đều giống hệt nhau (định lý Darboux), nên không hề có khái niệm "độ cong cục bộ" để phân biệt chúng. Muốn khám phá hình dạng toàn cục của một không gian symplectic, các nhà toán học thả vào đó những "đầu dò" gọi là **đường cong chỉnh hình** rồi đếm xem có bao nhiêu đường cong thỏa điều kiện cho trước.
 
 Nghe thì tưởng gọn gàng, nhưng suốt nhiều thập kỷ, cả một tòa lâu đài lý thuyết (bất biến Gromov–Witten, đồng điều Floer, **phạm trù Fukaya** của đối xứng gương) đứng trước một vết nứt nguy hiểm ở nền tảng: tập hợp mọi đường cong chỉnh hình (không gian moduli) hiếm khi trơn tru và đúng số chiều như kỳ vọng. Nếu không có một cách "đếm" chặt chẽ khi không gian moduli bị méo mó hay có điểm kỳ dị, rất nhiều định lý quan trọng chỉ dừng lại ở mức phác thảo.
 

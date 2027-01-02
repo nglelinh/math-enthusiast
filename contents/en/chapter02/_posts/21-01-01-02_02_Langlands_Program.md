@@ -22,7 +22,7 @@ matched via compatible **$$L$$-functions**.
 
 *Figure. Schematic Langlands correspondence mediated by $$L$$-functions.*
 
-### Two hands-on examples of the Langlands "miracle"
+### Two hands-on examples of the Langlands correspondence
 
 1. **Rank 1 ($$\mathrm{GL}_1$$ — Quadratic Reciprocity):** Take the simple equation $$x^2 + 1 = 0$$ and test it modulo odd primes $$p$$:
    - $$p = 3$$: $$0^2+1=1,\ 1^2+1=2,\ 2^2+1=5\equiv 2 \pmod 3$$ → **no solution**.

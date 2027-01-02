@@ -7,7 +7,7 @@ lang: en
 categories:
 - chapter02
 ---
-In classical physics, every planetary orbit, swinging pendulum, or spinning top lives inside **phase space**—a space whose coordinates pair each position $$q_i$$ with its momentum $$p_i$$. As the system evolves under Hamilton’s equations, its shape can stretch wildly like taffy, yet something mysterious remains stubbornly conserved: a two-dimensional "area" measured by a skew-symmetric form $$\omega = \sum dq_i \wedge dp_i$$.
+In classical physics, every planetary orbit, swinging pendulum, or spinning top lives inside **phase space**—a space whose coordinates pair each position $$q_i$$ with its momentum $$p_i$$. As the system evolves under Hamilton’s equations, its shape can stretch wildly like taffy, yet something remains stubbornly conserved: a two-dimensional "area" measured by a skew-symmetric form $$\omega = \sum dq_i \wedge dp_i$$.
 
 Out of that nineteenth-century mechanics grew **symplectic geometry**, one of the richest and most unruly corners of modern mathematics. Since Mikhail Gromov’s 1985 revolution, symplectic geometers have probed hidden global structure by **counting pseudoholomorphic curves**—curved 2D surfaces inside higher-dimensional symplectic spaces—and packaging those counts into algebraic engines called **Fukaya categories**. Yet for decades, a terrifying foundational crack ran underneath the entire edifice: the spaces of curves you want to count are almost never smooth manifolds. They pinch, bubble, and intersect tangentially, threatening to make the counts mathematically undefined.
 
@@ -50,7 +50,7 @@ Compare two 4-dimensional shapes in $$\mathbb{R}^4$$ with coordinates $$(x_1, y_
 - The **4D ball** of radius $$R$$: $$B^4(R) = \{x_1^2 + y_1^2 + x_2^2 + y_2^2 \le R^2\}$$ (finite volume $$\frac{1}{2}\pi^2 R^4$$).
 - The **4D symplectic cylinder** of radius $$r$$: $$Z^4(r) = \{x_1^2 + y_1^2 \le r^2\}$$ (infinite volume.).
 
-If you only preserve 4D volume, you can easily stretch $$B^4(R)$$ along $$(x_2, y_2)$$ and shrink $$(x_1, y_1)$$ to stuff the entire ball inside $$Z^4(r)$$ for *any* tiny $$r > 0$$ Yet in 1985, **Mikhail Gromov** proved a shocking theorem:
+If you only preserve 4D volume, you can easily stretch $$B^4(R)$$ along $$(x_2, y_2)$$ and shrink $$(x_1, y_1)$$ to stuff the entire ball inside $$Z^4(r)$$ for *any* tiny $$r > 0$$ Yet in 1985, **Mikhail Gromov** proved a theorem:
 
 $$
 \text{A symplectic embedding } B^4(R) \hookrightarrow Z^4(r) \text{ exists } \Longleftrightarrow R \le r.

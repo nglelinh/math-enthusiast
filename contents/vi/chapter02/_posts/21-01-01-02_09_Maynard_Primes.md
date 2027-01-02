@@ -7,9 +7,9 @@ lang: vi
 categories:
 - chapter02
 ---
-Dãy số nguyên tố càng đi xa càng thưa dần — ở vùng gần $$10^{100}$$, trung bình phải đi qua hàng trăm số tự nhiên mới gặp lại một số nguyên tố. Thế nhưng thỉnh thoảng, hai số nguyên tố vẫn đứng sát rạt cạnh nhau, chỉ cách nhau đúng $$2$$ đơn vị: $$(3, 5)$$, $$(11, 13)$$, $$(29, 31)$$, $$(101, 103)$$, và thậm chí ở tận vùng hàng trăm nghìn chữ số. Liệu những cặp "số nguyên tố sinh đôi" như thế có xuất hiện mãi mãi không?
+Dãy số nguyên tố càng đi xa càng thưa dần: ở vùng gần $$10^{100}$$, trung bình phải đi qua hàng trăm số tự nhiên mới gặp lại một số nguyên tố. Thế nhưng thỉnh thoảng, hai số nguyên tố vẫn đứng sát rạt cạnh nhau, chỉ cách nhau đúng $$2$$ đơn vị: $$(3, 5)$$, $$(11, 13)$$, $$(29, 31)$$, $$(101, 103)$$, và thậm chí ở tận vùng hàng trăm nghìn chữ số. Liệu những cặp "số nguyên tố sinh đôi" như thế có xuất hiện mãi mãi không?
 
-Đó là một trong những câu hỏi cổ xưa và bướng bỉnh nhất của toán học. Suốt hàng thế kỷ, các nhà toán học thậm chí không chứng minh nổi rằng tồn tại *một hằng số hữu hạn nào đó* — dù là một tỉ. — sao cho có vô hạn cặp số nguyên tố cách nhau không quá hằng số ấy. Rồi mùa xuân năm 2013, bức tường ấy bất ngờ nứt toác khi Yitang Zhang đưa ra mốc 70 triệu; và chỉ vài tháng sau, một nghiên cứu sinh sau tiến sĩ trẻ tuổi tên là **James Maynard** (cùng lúc với Terence Tao) đã giới thiệu một chiếc sàng tinh gọn và hiệu quả đến mức kéo sập mốc ấy xuống chỉ còn vài trăm, đồng thời mở khóa hàng loạt bài toán khác về cấu trúc của số nguyên tố: khoảng cách cực lớn, số nguyên tố không chứa chữ số 7, và giả thuyết Duffin–Schaeffer trong xấp xỉ Diophantine.
+Đó là một trong những câu hỏi cổ xưa và bướng bỉnh nhất của toán học. Suốt hàng thế kỷ, các nhà toán học thậm chí không chứng minh nổi rằng tồn tại *một hằng số hữu hạn nào đó*, dù là một tỉ, sao cho có vô hạn cặp số nguyên tố cách nhau không quá hằng số ấy. Rồi mùa xuân năm 2013, bức tường ấy bị phá vỡ khi Yitang Zhang đưa ra mốc 70 triệu; và chỉ vài tháng sau, một nghiên cứu sinh sau tiến sĩ trẻ tuổi tên là **James Maynard** (cùng lúc với Terence Tao) đã giới thiệu một chiếc sàng tinh gọn và hiệu quả đến mức kéo sập mốc ấy xuống chỉ còn vài trăm, đồng thời mở khóa hàng loạt bài toán khác về cấu trúc của số nguyên tố: khoảng cách cực lớn, số nguyên tố không chứa chữ số 7, và giả thuyết Duffin–Schaeffer trong xấp xỉ Diophantine.
 
 Chính sự sắc bén và linh hoạt ấy đã mang về cho **James Maynard** tấm **Huy chương Fields 2022**.
 
@@ -41,7 +41,7 @@ Video dài khoảng 1 phút 9 giây (có thuyết minh tiếng Việt): quá tr�
 
 ## 2. Giải thích: Trọng số nhiều chiều của Maynard tạo nên bước nhảy vọt như thế nào?
 
-Chỉ vài tháng sau Zhang, **James Maynard** (và độc lập là Terence Tao) đã khiến giới toán học sững sờ khi không cần đến phần chứng minh siêu khó về môđun trơn của Zhang mà chỉ dùng đúng **Định lý Bombieri–Vinogradov (1965)** đã có sẵn — vừa hạ chặn từ 70 triệu xuống 600 (rồi Polymath8 kéo xuống **246**), vừa chứng minh được tồn tại vô hạn khoảng ngắn chứa **$$m$$ số nguyên tố** với mọi $$m \ge 2$$ Hãy đọc chậm 4 bước chính:
+Chỉ vài tháng sau Zhang, **James Maynard** (và độc lập là Terence Tao) đã khiến giới toán học sững sờ khi không cần đến phần chứng minh siêu khó về môđun trơn của Zhang mà chỉ dùng đúng **Định lý Bombieri–Vinogradov (1965)** đã có sẵn, vừa hạ chặn từ 70 triệu xuống 600 (rồi Polymath8 kéo xuống **246**), vừa chứng minh được tồn tại vô hạn khoảng ngắn chứa **$$m$$ số nguyên tố** với mọi $$m \ge 2$$. Hãy đọc chậm 4 bước chính:
 
 #### Bước 1: Chỉ ra nút thắt 1 chiều của sàng GPY cổ điển
 Trong sàng GPY (2005), trọng số $$w_n$$ có dạng bình phương phụ thuộc vào **một biến duy nhất** là tích $$d_1 d_2 \cdots d_k$$ của các ước $$d_j \mid (n + h_j)$$:
@@ -50,7 +50,7 @@ $$
 w_n^{\text{GPY}} = \left(\sum_{d \mid \prod (n+h_j)} \lambda_d\right)^2.
 $$
 
-Vì chỉ nhìn thấy tích chung $$d = d_1\cdots d_k$$ chứ không phân biệt được ước thuộc về số hạng $$n+h_j$$ nào, tỷ số tối đa $$M_k$$ giữa "phần nguyên tố" và "tổng trọng số" bị **chặn cứng bởi hằng số $$4$$** dù ta chọn chòm dài $$k$$ lớn đến mấy. Do đó GPY không thể vượt ngưỡng khi mức phân bố chỉ là $$\theta = 1/2$$ (vì $$4 \times \frac{1}{2} / 2 = 1$$ — chạm đúng vạch chứ không vượt qua $$1$$).
+Vì chỉ nhìn thấy tích chung $$d = d_1\cdots d_k$$ chứ không phân biệt được ước thuộc về số hạng $$n+h_j$$ nào, tỷ số tối đa $$M_k$$ giữa "phần nguyên tố" và "tổng trọng số" bị **chặn cứng bởi hằng số $$4$$** dù ta chọn chòm dài $$k$$ lớn đến mấy. Do đó GPY không thể vượt ngưỡng khi mức phân bố chỉ là $$\theta = 1/2$$ (vì $$4 \times \frac{1}{2} / 2 = 1$$, chạm đúng vạch chứ không vượt qua $$1$$).
 
 #### Bước 2: Giải phóng trọng số thành hàm $$k$$ biến độc lập (Sàng Maynard–Tao)
 Ý tưởng thiên tài của Maynard là cho hệ số sàng phụ thuộc vào **từng ước riêng biệt** $$(d_1, \dots, d_k)$$ thông qua một hàm mượt $$k$$ biến $$F(t_1, \dots, t_k)$$ xác định trên đơn hình $$\Delta_k = \{t_i \ge 0 : \sum_{i=1}^k t_i \le 1\}$$:
@@ -60,9 +60,9 @@ w_n^{\text{Maynard}} = \left(\sum_{\substack{d_i \mid (n+h_i) \\ d_1 \cdots d_k 
 $$
 
 #### Bước 3: Quy bài toán số học về bài toán cực trị giải tích trên đơn hình $$k$$ chiều
-Áp dụng định lý Bombieri–Vinogradov (mức phân bố $$\theta = 1/2$$), Maynard tính được tường minh tỷ số giữa tử và mẫu của bất đẳng thức Dirichlet qua hai tích phân $$k$$ chiều của hàm $$F$$ Bài toán số nguyên tố bỗng biến thành bài toán biến phân thuần túy: chọn hàm $$F$$ trên đơn hình $$\Delta_k$$ để cực đại hóa tỷ số $$M_k = \sup_F \frac{\sum_{j=1}^k J_k^{(j)}(F)}{I_k(F)}$$.
+Áp dụng định lý Bombieri–Vinogradov (mức phân bố $$\theta = 1/2$$), Maynard tính được tường minh tỷ số giữa tử và mẫu của bất đẳng thức Dirichlet qua hai tích phân $$k$$ chiều của hàm $$F$$. Bài toán số nguyên tố bỗng biến thành bài toán biến phân thuần túy: chọn hàm $$F$$ trên đơn hình $$\Delta_k$$ để cực đại hóa tỷ số $$M_k = \sup_F \frac{\sum_{j=1}^k J_k^{(j)}(F)}{I_k(F)}$$.
 
-#### Bước 4: Phép màu tăng theo $$\ln k$$ — Bắt được $$m$$ số nguyên tố bất kỳ.
+#### Bước 4: Sự tăng theo $$\ln k$$ — Bắt được $$m$$ số nguyên tố bất kỳ.
 Maynard chọn một hàm thử cực kỳ khéo léo (dạng tích đối xứng) và chứng minh:
 
 $$

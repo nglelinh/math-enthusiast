@@ -11,7 +11,7 @@ Walk past any fruit stand and you already know the most efficient way to stack o
 
 So when mathematicians asked the same question in **eight dimensions**—a space no human eye can picture—everyone expected the proof to be unimaginably harder, if not impossible.
 
-Then, in March 2016, Ukrainian mathematician **Maryna Viazovska** posted a quiet, 23-page preprint on arXiv. Using no brute-force casework and no supercomputer search, she constructed an explicit "magic function" out of **modular forms** and proved in one breathtaking stroke that the symmetric **$$E_8$$ lattice** is the densest possible sphere packing in $$\mathbb{R}^8$$. Within a single week, she and four collaborators—Henry Cohn, Abhinav Kumar, Stephen D. Miller, and Danylo Radchenko—adapted the same idea to settle **dimension 24** for the **Leech lattice**. For these breakthroughs and their wider impact on Fourier interpolation and energy minimization, Viazovska received the **Fields Medal in 2022**, becoming the second woman in history to win the prize (after Maryam Mirzakhani in 2014).
+Then, in March 2016, Ukrainian mathematician **Maryna Viazovska** posted a quiet, 23-page preprint on arXiv. Using no brute-force casework and no supercomputer search, she constructed an explicit "magic function" out of **modular forms** and proved that the symmetric **$$E_8$$ lattice** is the densest possible sphere packing in $$\mathbb{R}^8$$. Within a single week, she and four collaborators—Henry Cohn, Abhinav Kumar, Stephen D. Miller, and Danylo Radchenko—adapted the same idea to settle **dimension 24** for the **Leech lattice**. For these breakthroughs and their wider impact on Fourier interpolation and energy minimization, Viazovska received the **Fields Medal in 2022**, becoming the second woman in history to win the prize (after Maryam Mirzakhani in 2014).
 
 This essay follows the arc from oranges to modular forms:
 
@@ -86,10 +86,10 @@ In the plane a square grid covers about 78.5 percent and the honeycomb arrangeme
 
 ## 3. Lattices, especially $$E_8$$ and Leech
 
-A **lattice** $$\Lambda\subset\mathbb{R}^n$$ is a discrete subgroup spanning $$\mathbb{R}^n$$. What makes $$E_8$$ in dimension 8 so extraordinary that you can actually **count its nearest neighbors by hand**?
+A **lattice** $$\Lambda\subset\mathbb{R}^n$$ is a discrete subgroup spanning $$\mathbb{R}^n$$. What makes $$E_8$$ in dimension 8 so special that you can actually **count its nearest neighbors by hand**?
 
 ### Hand-Verifiable Example 2: Counting the 240 Shortest Vectors and Density of $$E_8$$
-The $$E_8$$ lattice has a remarkably explicit definition: it consists of all vectors $$(x_1, \dots, x_8) \in \mathbb{R}^8$$ such that
+The $$E_8$$ lattice has an explicit definition: it consists of all vectors $$(x_1, \dots, x_8) \in \mathbb{R}^8$$ such that
 - either all $$x_i$$ are integers ($$\mathbb{Z}^8$$), **or** all $$x_i$$ are half-integers ($$(\mathbb{Z}+\tfrac{1}{2})^8$$),
 - **and** the coordinate sum $$x_1 + x_2 + \dots + x_8$$ is an **even integer**.
 
@@ -130,7 +130,7 @@ In dimension 24, the **Leech lattice** is the unique even unimodular lattice wit
 
 How can you ever prove that **no** packing—not even a bizarre, non-periodic, irregular cluster of spheres—can beat $$E_8$$’s $$\pi^4/384$$?
 
-In 2003, Henry Cohn and Noam Elkies discovered a stunningly clean upper bound using **Poisson summation**.
+In 2003, Henry Cohn and Noam Elkies discovered a clean upper bound using **Poisson summation**.
 
 ### Hand-Verifiable Example 3: The 4-Line Poisson Summation Proof of the Cohn–Elkies Bound
 Suppose $$\Lambda \subset \mathbb{R}^n$$ is a lattice with shortest nonzero vector length $$\ge r$$ (we sketch the lattice case; Cohn–Elkies proved the exact same bound holds for *all* periodic and non-lattice packings too). Choose a radial Schwartz function $$f: \mathbb{R}^n \to \mathbb{R}$$ satisfying:
@@ -155,7 +155,7 @@ Rearranging gives $$\operatorname{Vol}(\mathbb{R}^n/\Lambda) \ge 1$$, which imme
 
 *Figure. Sign conditions on $$f$$ and $$\hat f$$ produce packing upper bounds.*
 
-### The equality miracle (and the magic function)
+### The equality case (and the magic function)
 Look closely at the two inequalities above. When can equality hold for a self-dual lattice $$\Lambda = \Lambda^*$$ like $$E_8$$ (where $$r = \sqrt{2}$$)? **Only if every single dropped term is literally zero:**
 - $$f(x) = 0$$ at every nonzero lattice length $$\|x\| = \sqrt{2}, \sqrt{4}, \sqrt{6}, \dots$$ (double zeros so $$f$$ stays $$\le 0$$),
 - $$\hat{f}(\xi) = 0$$ at every nonzero dual length $$\|\xi\| = \sqrt{2}, \sqrt{4}, \sqrt{6}, \dots$$ (double zeros so $$\hat{f}$$ stays $$\ge 0$$).
@@ -235,7 +235,7 @@ Popular accounts sometimes blur this distinction; careful teaching keeps it shar
 The Cohn–Elkies / Viazovska circle of ideas quickly blossomed far beyond hard spheres:
 
 - **Universal optimality:** Cohn, Kumar, Miller, Radchenko, and Viazovska (2019/2022) proved that $$E_8$$ and the Leech lattice minimize **every** completely monotonic potential energy (such as inverse power laws and Gaussians), not just hard-sphere repulsion.
-- **Fourier interpolation:** Radchenko and Viazovska discovered astonishing exact formulas recovering a radial function purely from the values of $$f$$ and $$\hat{f}$$ at $$\sqrt{n}$$.
+- **Fourier interpolation:** Radchenko and Viazovska discovered exact formulas recovering a radial function purely from the values of $$f$$ and $$\hat{f}$$ at $$\sqrt{n}$$.
 - **Exact discrete geometry via harmonic analysis:** A new bridge showing modular forms can solve global geometric optimization problems.
 
 ---
@@ -252,7 +252,7 @@ Short visual walkthrough (54 sec): the Leech lattice Λ₂₄ with 196,560 kissi
 
 - Settles two of the most famous exact packing problems in mathematics.
 - Demonstrates modular forms as tools of **geometric optimization**, not only of number-theoretic $$L$$-functions.
-- Complements computer-assisted 3D (Hales) with a pure-analysis miracle in exceptional dimensions.
+- Complements computer-assisted 3D (Hales) with a pure-analysis proof in exceptional dimensions.
 - Gives Chapter 2 another unforgettable bridge: **harmonic analysis & modular forms ↔ discrete geometry**.
 
 ---

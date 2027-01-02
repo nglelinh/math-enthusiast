@@ -11,7 +11,7 @@ categories:
 In characteristic $$p$$, the Frobenius map $$(x+y)^p = x^p + y^p$$ is a ring homomorphism, making algebraic geometry over $$\mathbb{F}_p((t))$$ far more rigid than over the $$p$$-adic numbers $$\mathbb{Q}_p$$, where carries break additivity. **Peter Scholze** (2018 Fields Medal) introduced **perfectoid spaces** and the tilting equivalence to transfer arithmetic-geometric problems from characteristic $$0$$ ($$\mathbb{Q}_p$$) to characteristic $$p$$ ($$\mathbb{F}_p((t))$$) while preserving étale cohomology.
 
 ## 1. What Are $$p$$-adic Numbers? (Calculate by Hand for $$p = 5$$)
-In the **$$5$$-adic** world, two integers are *close* if their difference is divisible by a high power of $$5$$: writing $$n = 5^k m$$ ($$5 \nmid m$$), define $$\vert n\vert_5 = 5^{-k}$$. Check two astonishing facts in the $$5$$-adic integers $$\mathbb{Z}_5$$:
+In the **$$5$$-adic** world, two integers are *close* if their difference is divisible by a high power of $$5$$: writing $$n = 5^k m$$ ($$5 \nmid m$$), define $$\vert n\vert_5 = 5^{-k}$$. Check two facts in the $$5$$-adic integers $$\mathbb{Z}_5$$:
 - **Distance:** $$\vert 26 - 1\vert_5 = \vert 5^2\vert_5 = 1/25 = 0.04$$, and $$\vert 626 - 1\vert_5 = \vert 5^4\vert_5 = 1/625 = 0.0016$$—so $$626$$ sits right next to $$1$$
 - **An infinite series converging to $$-1$$:** Consider $$S = 4 + 4\cdot 5 + 4\cdot 5^2 + 4\cdot 5^3 + \cdots$$ Over $$\mathbb{R}$$ it diverges, but in $$\mathbb{Z}_5$$ the $$k$$-th term has size $$5^{-k} \to 0$$, so it **converges**. Add $$1$$ to $$S$$ using grade-school base-5 carrying:
   - Units place: $$1 + 4 = 5 = 0$$ (carry $$1$$).
@@ -20,7 +20,7 @@ In the **$$5$$-adic** world, two integers are *close* if their difference is div
 
 Completing $$\mathbb{Q}$$ under $$\vert \cdot\vert_p$$ gives $$\mathbb{Q}_p$$ (power series $$\sum_{k \ge k_0} a_k p^k$$ with $$a_k \in \{0,\dots,p-1\}$$), the local microscope of $$p$$-adic arithmetic geometry.
 
-### 2. Characteristic $$p$$ and the Frobenius Miracle (Check for $$p = 3$$)
+### 2. Characteristic $$p$$ and the Frobenius Map (Check for $$p = 3$$)
 Now look at $$\mathbb{Q}_p$$'s twin: the Laurent series field $$\mathbb{F}_p((t))$$ of series $$\sum_{k \ge k_0} a_k t^k$$ with coefficients in $$\mathbb{F}_p$$, where $$p = 0$$ (**characteristic $$p$$**). Here, raising to the $$p$$-th power—the **Frobenius map** $$\varphi(x) = x^p$$—is a ring homomorphism. Check $$p = 3$$:
 
 $$
@@ -44,7 +44,7 @@ That carrying discrepancy is the essence of **mixed characteristic** (generic fi
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/scholze-perfectoid-overview_en.mp4"></video>
 </div>
 
-Short visual overview (1 min 9 sec): 5-adic hand arithmetic, the Frobenius miracle in char p, the carrying wall in mixed characteristic, adjoining infinite p-power roots, and Scholze's foundational legacy.
+Short visual overview (1 min 9 sec): 5-adic hand arithmetic, the Frobenius map in char p, the carrying wall in mixed characteristic, adjoining infinite p-power roots, and Scholze's foundational legacy.
 
 ## 1. Explanation: How Perfectoid Spaces and Tilting Erase Carrying
 
@@ -65,7 +65,7 @@ x = \bigl(x^{(0)},\; x^{(1)},\; x^{(2)},\; \dots\bigr) \quad \text{with} \quad \
 $$
 
 - **Multiplication** is coordinatewise: $$(x \cdot y)^{(n)} = x^{(n)} y^{(n)}$$.
-- **Addition (the magic trick.):** take the limit of $$p^m$$-th powers:
+- **Addition:** take the limit of $$p^m$$-th powers:
 
 $$
 (x + y)^{(n)} \;=\; \lim_{m \to \infty} \bigl(x^{(n+m)} + y^{(n+m)}\bigr)^{p^m}.

@@ -50,10 +50,10 @@ $$
 $$
 
 #### Bước 2: Tham số hóa nhóm 2-Selmer bằng dạng bậc 4 nhị phân.
-Birch và Swinnerton-Dyer đã biết từ lâu rằng mỗi phần tử của nhóm 2-Selmer $$\mathrm{Sel}_2(E)$$ ứng với một quỹ đạo của **dạng bậc 4 nhị phân** $$f(x, y) = ax^4 + bx^3y + cx^2y^2 + dxy^3 + ey^4$$ có hai bất biến $$(I, J)$$ đúng bằng hệ số $$(A, B)$$ của đường cong elliptic $$y^2 = x^3 + Ax + B$$ Đếm kích thước trung bình của $$\mathrm{Sel}_2(E)$$ bỗng biến thành bài toán **hình học các số**: đếm số quỹ đạo dạng bậc 4 nhị phân có bất biến bị chặn.
+Birch và Swinnerton-Dyer đã biết từ lâu rằng mỗi phần tử của nhóm 2-Selmer $$\mathrm{Sel}_2(E)$$ ứng với một quỹ đạo của **dạng bậc 4 nhị phân** $$f(x, y) = ax^4 + bx^3y + cx^2y^2 + dxy^3 + ey^4$$ có hai bất biến $$(I, J)$$ đúng bằng hệ số $$(A, B)$$ của đường cong elliptic $$y^2 = x^3 + Ax + B$$. Đếm kích thước trung bình của $$\mathrm{Sel}_2(E)$$ bỗng biến thành bài toán **hình học các số**: đếm số quỹ đạo dạng bậc 4 nhị phân có bất biến bị chặn.
 
 #### Bước 3: Kỹ thuật "lấy trung bình trên nhóm Lie" để diệt đỉnh nhọn (*cusp*)
-Đếm điểm lưới trên miền cơ bản của dạng bậc 4 nhị phân khó hơn nhiều so với dạng bậc 2 vì miền có các "mũi nhọn" (*cusp*) cực mảnh kéo dài ra vô tận. Bhargava và Shankar sáng tạo ra kỹ thuật **lấy trung bình miền cơ bản dọc theo một tập compact của nhóm Lie** kết hợp với phương pháp sàng hình học để chứng minh phần sai số ở đỉnh nhọn triệt tiêu — và tính ra con số tuyệt đẹp:
+Đếm điểm lưới trên miền cơ bản của dạng bậc 4 nhị phân khó hơn nhiều so với dạng bậc 2 vì miền có các "mũi nhọn" (*cusp*) cực mảnh kéo dài ra vô tận. Bhargava và Shankar sáng tạo ra kỹ thuật **lấy trung bình miền cơ bản dọc theo một tập compact của nhóm Lie** kết hợp với phương pháp sàng hình học để chứng minh phần sai số ở đỉnh nhọn triệt tiêu — và tính ra kết quả:
 
 $$
 \text{Trung bình của } \#\mathrm{Sel}_2(E) \;=\; \mathbf{3}!
@@ -66,7 +66,7 @@ $$
 2\,\mathbb{E}[r_E] \;\le\; \mathbb{E}[2^{r_E}] \;\le\; 3 \;\Longrightarrow\; \mathbb{E}[r_E] \;\le\; \mathbf{1{,}5}!
 $$
 
-Lần đầu tiên trong lịch sử, hạng trung bình của đường cong elliptic được chứng minh là **hữu hạn** vô điều kiện. Sau đó, bằng cách lặp lại chiến lược này cho nhóm 3-Selmer (trung bình $$= 4$$), 4-Selmer ($$= 7$$), 5-Selmer ($$= 6$$), Bhargava–Shankar kéo chặn trên hạng trung bình xuống **dưới $$0{,}885$$**, chứng minh phần lớn đường cong có hạng $$0$$ hoặc $$1$$, và một tỷ lệ dương có hạng $$0$$ (cùng Bhargava–Skinner chứng minh một tỷ lệ dương có hạng $$1$$ và thỏa mãn BSD.).
+Lần đầu tiên trong lịch sử, hạng trung bình của đường cong elliptic được chứng minh là **hữu hạn** vô điều kiện. Sau đó, bằng cách lặp lại chiến lược này cho nhóm 3-Selmer (trung bình $$= 4$$), 4-Selmer ($$= 7$$), 5-Selmer ($$= 6$$), Bhargava–Shankar kéo chặn trên hạng trung bình xuống **dưới $$0{,}885$$**, chứng minh phần lớn đường cong có hạng $$0$$ hoặc $$1$$, và một tỷ lệ dương có hạng $$0$$ (cùng Bhargava–Skinner chứng minh một tỷ lệ dương có hạng $$1$$ và thỏa mãn BSD).
 
 Tóm tắt mạch chứng minh:
 

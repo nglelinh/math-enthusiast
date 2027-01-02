@@ -7,7 +7,7 @@ lang: vi
 categories:
 - chapter02
 ---
-Hãy trải một bàn cờ tổ ong khổng lồ gồm hàng triệu ô lục giác, rồi với mỗi ô bạn tung một đồng xu công bằng: ngửa tô **vàng**, sấp tô **xanh**. Bây giờ lùi ra thật xa đến khi từng ô lục giác nhỏ li ti hòa vào nhau thành một bức tranh liên tục, và hỏi: xác suất có một con đường toàn ô vàng nối từ cạnh trái sang cạnh phải phụ thuộc vào điều gì? Vật lý thống kê dự đoán một phép màu: ở đúng ngưỡng tới hạn $$p_c = 1/2$$, bức tranh ngẫu nhiên đó **quên sạch** hình dáng lục giác ban đầu và trở nên **bất biến bảo giác** — nếu bạn uốn cong khung tranh bằng bất kỳ ánh xạ giải tích phức nào bảo toàn góc, xác suất nối xuyên vẫn giữ nguyên không đổi.
+Hãy trải một bàn cờ tổ ong khổng lồ gồm hàng triệu ô lục giác, rồi với mỗi ô ta tung một đồng xu công bằng: ngửa tô **vàng**, sấp tô **xanh**. Bây giờ lùi ra thật xa đến khi từng ô lục giác nhỏ li ti hòa vào nhau thành một bức tranh liên tục, và hỏi: xác suất có một con đường toàn ô vàng nối từ cạnh trái sang cạnh phải phụ thuộc vào điều gì? Vật lý thống kê dự đoán rằng ở đúng ngưỡng tới hạn $$p_c = 1/2$$, bức tranh ngẫu nhiên đó **quên sạch** hình dáng lục giác ban đầu và trở nên **bất biến bảo giác** — nếu ta uốn cong khung tranh bằng bất kỳ ánh xạ giải tích phức nào bảo toàn góc, xác suất nối xuyên vẫn giữ nguyên không đổi.
 
 Suốt nhiều thập niên, dự đoán đẹp như mơ ấy chưa có nổi một chứng minh toán học cho bất kỳ mô hình lưới nào. Năm 2001, bằng một bài báo ngắn gọn đến sững sờ chỉ dài **6 trang**, **Stanislav Smirnov** chứng minh trọn vẹn công thức Cardy và tính bất biến bảo giác cho mô hình thấm đỉnh trên lưới tam giác — rồi phát minh ra **fermion chỉnh hình rời rạc** để chinh phục **mô hình Ising phẳng**. Năm 2010, ông nhận **Huy chương Fields**:
 
@@ -16,7 +16,7 @@ Suốt nhiều thập niên, dự đoán đẹp như mơ ấy chưa có nổi m�
 
 *Tạm dịch: vì chứng minh tính bất biến bảo giác của mô hình thấm (percolation) và mô hình Ising phẳng trong vật lý thống kê.*
 
-Cần đọc lời trao giải thật tỉnh táo: IMU nêu chính xác **hai mô hình trên lưới**, không nói mọi mô hình phẳng tới hạn đều đã thành định lý (ngay cả mô hình thấm cạnh trên lưới vuông đến nay vẫn còn mở.). Công trình của Smirnov ghép khít với ngôn ngữ đường cong liên tục **SLE** của Oded Schramm và [Wendelin Werner]({{ site.baseurl }}/contents/vi/chapter02/02_30_Werner_SLE/) (Fields 2006), và mở đường cho các định lý chuyển pha chiều cao của học trò ông là [Hugo Duminil-Copin]({{ site.baseurl }}/contents/vi/chapter02/02_19_Duminil_Copin_Phase_Transitions/) (Fields 2022).
+Cần đọc lời trao giải thật tỉnh táo: IMU nêu chính xác **hai mô hình trên lưới**, không nói mọi mô hình phẳng tới hạn đều đã thành định lý (ngay cả mô hình thấm cạnh trên lưới vuông đến nay vẫn còn mở). Công trình của Smirnov ghép khít với ngôn ngữ đường cong liên tục **SLE** của Oded Schramm và [Wendelin Werner]({{ site.baseurl }}/contents/vi/chapter02/02_30_Werner_SLE/) (Fields 2006), và mở đường cho các định lý chuyển pha chiều cao của học trò ông là [Hugo Duminil-Copin]({{ site.baseurl }}/contents/vi/chapter02/02_19_Duminil_Copin_Phase_Transitions/) (Fields 2022).
 
 **Mạch bài học:** Kiến thức cần nhớ (ánh xạ bảo giác, thấm đỉnh vs. thấm cạnh, giải tích phức rời rạc) → Ví dụ làm từng bước: đối xứng vàng–xanh trên lưới tổ ong nhỏ và công thức Cardy–Carleson trên tam giác đều → Giải thích: 4 bước từ đẳng thức đổi màu đến Cauchy–Riemann rời rạc, SLE$$_6$$ và fermion Ising → Những gì vẫn còn mở (thấm cạnh lưới vuông, đường đi tự tránh).
 
@@ -26,12 +26,12 @@ Cần đọc lời trao giải thật tỉnh táo: IMU nêu chính xác **hai m�
 
 ### Ví dụ 1: Tại sao $$p_c = 1/2$$ trên bàn cờ tổ ong đối xứng (trò chơi Hex)?
 Xét một bàn cờ hình thoi gồm $$N \times N$$ ô lục giác (chính là trò chơi **Hex** nổi tiếng do Piet Hein và John Nash phát minh). Tô ngẫu nhiên mỗi ô màu vàng hoặc xanh với xác suất $$p = 1/2$$:
-- Một định lý tôpô sơ cấp (tương đương định lý điểm bất động Brouwer.) khẳng định trò chơi Hex **không bao giờ hòa**: hoặc có một dải ô vàng nối cạnh trái với cạnh phải, hoặc có một dải ô xanh nối cạnh trên với cạnh dưới — *đúng một trong hai sự kiện xảy ra*.
+- Một định lý tôpô sơ cấp (tương đương định lý điểm bất động Brouwer) khẳng định trò chơi Hex **không bao giờ hòa**: hoặc có một dải ô vàng nối cạnh trái với cạnh phải, hoặc có một dải ô xanh nối cạnh trên với cạnh dưới — *đúng một trong hai sự kiện xảy ra*.
 - Khi $$p = 1/2$$, xác suất hai màu hoàn toàn đối xứng, nên:
   $$
   \mathbb{P}_{1/2}(\text{vàng nối trái–phải}) = \mathbb{P}_{1/2}(\text{xanh nối trên–dưới}) = \frac{1}{2} \quad \text{với MỌI kích thước } N!
   $$
-Ngay cả khi $$N = 10^9$$ (bước lưới $$\delta \to 0$$), xác suất nối xuyên vẫn ghim chặt ở đúng $$1/2$$, không tụt về $$0$$ cũng không nhảy lên $$1$$ Đó là dấu hiệu rõ rệt nhất của **điểm tới hạn** $$p_c = 1/2$$.
+Ngay cả khi $$N = 10^9$$ (bước lưới $$\delta \to 0$$), xác suất nối xuyên vẫn ghim chặt ở đúng $$1/2$$, không tụt về $$0$$ cũng không nhảy lên $$1$$. Đó là dấu hiệu rõ rệt nhất của **điểm tới hạn** $$p_c = 1/2$$.
 
 ### Ví dụ 2: Công thức Cardy–Carleson trên tam giác đều cạnh bằng $$1$$
 Năm 1992, bằng lý thuyết trường bảo giác (CFT), **John Cardy** đoán ra công thức hàm siêu bội phức tạp cho xác suất nối xuyên của một hình chữ nhật bảo giác $$(\Omega; A, B, C, D)$$. **Lennart Carleson** nhận ra nếu ánh xạ bảo giác miền $$\Omega$$ thành **tam giác đều $$ABC$$ cạnh bằng $$1$$**, đặt điểm $$D$$ trên cạnh $$AC$$ cách $$C$$ một đoạn $$x \in [0, 1]$$, thì công thức của Cardy sụp gọn thành tuyến tính tuyệt đối:
@@ -59,7 +59,7 @@ Bức tranh chứng minh của Smirnov cho cả hai mô hình (thấm năm 2001 
 
 #### Bước 1: Chọn đại lượng quan sát rời rạc $$H_A, H_B, H_C$$ và phép đổi màu đáng chú ý (Thấm, 2001)
 Trong bài báo 6 trang trên *Comptes Rendus* (2001; bản dài [arXiv:0909.4499](https://arxiv.org/abs/0909.4499)), Smirnov xét miền $$\Omega$$ trên lưới tam giác $$\mathbb{T}$$ có 3 cung biên $$AB, BC, CA$$. Với mỗi điểm $$z \in \Omega$$, gọi $$H_A(z)$$ là xác suất có đường vàng tách $$z$$ và cung $$BC$$ khỏi đỉnh $$A$$ (tương tự cho $$H_B, H_C$$).
-Khi dịch chuyển $$z$$ qua một cạnh của ô lục giác, hiệu $$H_A(z') - H_A(z)$$ đúng bằng xác suất của một sự kiện "ba nhánh" (hai nhánh vàng và một nhánh xanh chạm vào cạnh đó). Nhờ **đẳng thức đổi màu** (*color-switching trick* — đảo màu một nhánh từ vàng sang xanh tại điểm rẽ mà không thay đổi xác suất ở $$p = 1/2$$, tận dụng chặt chẽ góc đối xứng $$120^\circ$$ của ô lục giác.), Smirnov chứng minh đạo hàm rời rạc của $$H_A, H_B, H_C$$ dọc theo ba hướng lệch nhau $$120^\circ$$ khớp nhau chính xác.
+Khi dịch chuyển $$z$$ qua một cạnh của ô lục giác, hiệu $$H_A(z') - H_A(z)$$ đúng bằng xác suất của một sự kiện "ba nhánh" (hai nhánh vàng và một nhánh xanh chạm vào cạnh đó). Nhờ **đẳng thức đổi màu** (*color-switching trick* — đảo màu một nhánh từ vàng sang xanh tại điểm rẽ mà không thay đổi xác suất ở $$p = 1/2$$, tận dụng chặt chẽ góc đối xứng $$120^\circ$$ của ô lục giác), Smirnov chứng minh đạo hàm rời rạc của $$H_A, H_B, H_C$$ dọc theo ba hướng lệch nhau $$120^\circ$$ khớp nhau chính xác.
 
 #### Bước 2: Qua giới hạn $$\delta \to 0$$ thu được hàm chỉnh hình và Công thức Cardy
 Tổ hợp phức $$F_\delta(z) = H_A(z) + \tau H_B(z) + \tau^2 H_C(z)$$ (với $$\tau = e^{2\pi i/3}$$) thỏa **phương trình Cauchy–Riemann rời rạc**. Khi $$\delta \to 0$$, tính tiền compact (từ ước lượng Russo–Seymour–Welsh) đảm bảo $$F_\delta$$ hội tụ về một **hàm chỉnh hình** $$F$$ thỏa điều kiện biên ánh xạ $$\Omega$$ lên đúng **tam giác đều** — lập tức chứng minh **công thức Cardy–Carleson** và **tính bất biến bảo giác**.

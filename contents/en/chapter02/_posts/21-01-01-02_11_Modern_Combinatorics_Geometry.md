@@ -7,7 +7,7 @@ lang: en
 categories:
 - chapter02
 ---
-In high school, **June Huh** dropped out to write poetry. He did not fall in love with mathematics until his final year of college, when the legendary Fields Medalist Heisuke Hironaka visited Seoul National University and sparked a fascination with algebraic singularities. Less than fifteen years later, Huh stood on the stage of the 2022 Fields Medal ceremony—recognized for solving a string of fifty-year-old counting conjectures that had baffled combinatorialists for generations.
+In high school, **June Huh** dropped out to write poetry. He did not fall in love with mathematics until his final year of college, when the Fields Medalist Heisuke Hironaka visited Seoul National University and sparked a fascination with algebraic singularities. Less than fifteen years later, Huh stood on the stage of the 2022 Fields Medal ceremony—recognized for solving a string of fifty-year-old counting conjectures that had baffled combinatorialists for generations.
 
 His secret? **Seeing hidden smooth geometry inside purely discrete counting problems.**
 
@@ -141,7 +141,7 @@ Expansion is geometry without Riemannian metrics: random walks mix fast (analysi
 
 The **polynomial method** proves combinatorial bounds by constructing a low-degree polynomial vanishing on a configuration and extracting geometric constraints from its zeros and derivatives:
 
-- **Dvir’s theorem (2008):** Solved the finite-field Kakeya conjecture in a breathtaking two-page proof using vanishing polynomials over $$\mathbb{F}_q^n$$.
+- **Dvir’s theorem (2008):** Solved the finite-field Kakeya conjecture in a two-page proof using vanishing polynomials over $$\mathbb{F}_q^n$$.
 - **Guth–Katz (2015):** Resolved the Erdős distinct distances problem in the plane (up to a logarithmic factor) via **polynomial partitioning** of $$\mathbb{R}^3$$.
 - **Combinatorial Nullstellensatz (Alon):** Extracts existence results directly from leading coefficients.
 

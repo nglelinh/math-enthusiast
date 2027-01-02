@@ -59,7 +59,7 @@ $$
 N_2 = 1 + 5^2 - (\alpha^2 + \bar{\alpha}^2) = 26 - \bigl((\alpha + \bar{\alpha})^2 - 2\alpha\bar{\alpha}\bigr) = 26 - (9 - 10) = 27!
 $$
 
-That is the miracle of the Weil conjectures in miniature: counting points over $$\mathbb{F}_q$$ reveals a characteristic polynomial whose complex eigenvalues sit **dead on the circle of radius $$\sqrt{q}$$**.
+That is the idea of the Weil conjectures in miniature: counting points over $$\mathbb{F}_q$$ reveals a characteristic polynomial whose complex eigenvalues sit **dead on the circle of radius $$\sqrt{q}$$**.
 
 ---
 

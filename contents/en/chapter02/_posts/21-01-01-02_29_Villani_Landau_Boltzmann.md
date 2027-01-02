@@ -7,7 +7,7 @@ lang: en
 categories:
 - chapter02
 ---
-Set two physical pictures side by side. First, a box of dilute gas: trillions of molecules bounce off one another, generating entropy and relaxing smoothly toward Maxwellian equilibrium. Second, a hot **plasma** cloud in deep space: charged particles are so sparse that they **almost never collide**, their equations of motion are completely time-reversible, and entropy *never increases*. Yet in 1946, **Lev Landau** predicted a stunning paradox: drop an electric-field oscillation into that collisionless plasma, and the macroscopic electric field still **decays exponentially to zero** as if friction were present.
+Set two physical pictures side by side. First, a box of dilute gas: trillions of molecules bounce off one another, generating entropy and relaxing smoothly toward Maxwellian equilibrium. Second, a hot **plasma** cloud in deep space: charged particles are so sparse that they **almost never collide**, their equations of motion are completely time-reversible, and entropy *never increases*. Yet in 1946, **Lev Landau** predicted a paradox: drop an electric-field oscillation into that collisionless plasma, and the macroscopic electric field still **decays exponentially to zero** as if friction were present.
 
 For more than sixty years, whether this collisionless "friction" survives once full **nonlinear** interactions are restored—and how fast a **spatially inhomogeneous** gas equilibrates under the Boltzmann equation—stood as two flagship challenges of kinetic theory. In 2010, **Cédric Villani** received the **Fields Medal**:
 

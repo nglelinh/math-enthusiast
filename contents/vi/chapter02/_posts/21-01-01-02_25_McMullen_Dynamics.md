@@ -7,7 +7,7 @@ lang: vi
 categories:
 - chapter02
 ---
-Ai từng phóng to đường viền của **tập Mandelbrot** đều khó quên cảm giác choáng ngợp: ẩn sâu bên trong những sợi ren fractal vô tận lại hiện ra vô số bản sao tí hon của chính tập Mandelbrot ban đầu. Thoạt nhìn, thế giới của phép lặp hàm phức $$z \mapsto z^2 + c$$ trên mặt phẳng và thế giới của **hình học không gian ba chiều cong âm** (những đa tạp hyperbolic 3D trong chương trình hình học hóa của William Thurston) chẳng có chút liên hệ nào. Ấy vậy mà vào thập niên 1980–1990, từ điển Sullivan cùng những định lý sắc như dao của **Curtis T. McMullen** đã hé lộ sự thật bất ngờ: hai thế giới đó được vận hành bởi *cùng một động cơ* — **tái chuẩn hóa** và **tính cứng của hệ động lực bảo giác**.
+Ai từng phóng to đường viền của **tập Mandelbrot** đều thấy cấu trúc tự lặp: ẩn sâu bên trong những sợi ren fractal vô tận lại hiện ra vô số bản sao tí hon của chính tập Mandelbrot ban đầu. Thoạt nhìn, thế giới của phép lặp hàm phức $$z \mapsto z^2 + c$$ trên mặt phẳng và thế giới của **hình học không gian ba chiều cong âm** (những đa tạp hyperbolic 3D trong chương trình hình học hóa của William Thurston) chẳng có chút liên hệ nào. Ấy vậy mà vào thập niên 1980–1990, từ điển Sullivan cùng những định lý sắc như dao của **Curtis T. McMullen** đã hé lộ rằng hai thế giới đó được vận hành bởi *cùng một động cơ* — **tái chuẩn hóa** và **tính cứng của hệ động lực bảo giác**.
 
 Tại ICM Berlin năm 1998, **Curtis T. McMullen** nhận **Huy chương Fields** với lời trao giải chính thức:
 
@@ -15,7 +15,7 @@ Tại ICM Berlin năm 1998, **Curtis T. McMullen** nhận **Huy chương Fields*
 
 *Tạm dịch: vì những đóng góp cho lý thuyết động lực học chỉnh hình và hình học hóa đa tạp ba chiều, trong đó có chứng minh giả thuyết Bers về tính trù mật của các điểm cusp trên biên không gian Teichmüller, và giả thuyết hàm theta của Kra.*
 
-Bài học này dẫn bạn từ những ví dụ lặp hàm bậc hai cầm tay đến **không gian Teichmüller**, **biên Bers**, toán tử chuỗi Poincaré của **Kra**, và chuyển sang **đa tạp hyperbolic ba chiều phân thớ trên đường tròn**. Cần phân định rõ ngay từ đầu: McMullen đóng góp các công cụ sắc bén *bên trong* chương trình hình học hóa của Thurston, chứ **không** phải người hoàn tất toàn bộ giả thuyết hình học hóa hay giả thuyết Poincaré — kỳ tích đó thuộc về [Grigori Perelman]({{ site.baseurl }}/contents/vi/chapter02/02_03_Perelman_Poincare/).
+Bài học này dẫn ta từ những ví dụ lặp hàm bậc hai cầm tay đến **không gian Teichmüller**, **biên Bers**, toán tử chuỗi Poincaré của **Kra**, và chuyển sang **đa tạp hyperbolic ba chiều phân thớ trên đường tròn**. Cần phân định rõ ngay từ đầu: McMullen đóng góp các công cụ sắc bén *bên trong* chương trình hình học hóa của Thurston, chứ **không** phải người hoàn tất toàn bộ giả thuyết hình học hóa hay giả thuyết Poincaré — công trình đó thuộc về [Grigori Perelman]({{ site.baseurl }}/contents/vi/chapter02/02_03_Perelman_Poincare/).
 
 **Mạch bài học:** Kiến thức cần nhớ (động lực chỉnh hình, không gian Teichmüller, từ điển Sullivan) → Ví dụ làm từng bước: lặp $$z^2 + c$$ tại $$c = 0, -2, -1$$ và hình ảnh bóp thắt vòng eo mặt giống $$g=2$$ thành cusp → Giả thuyết Bers & Giả thuyết hàm theta của Kra → Giải thích: tái chuẩn hóa nối tập Mandelbrot với đa tạp 3 chiều phân thớ trên đường tròn → Liên hệ tới Mirzakhani và Perelman.
 
@@ -29,7 +29,7 @@ Hãy thử tự tính quỹ đạo lặp của $$f_c(z) = z^2 + c$$ với ba gi�
    - Nếu $$\vert z \vert < 1$$: $$z^2, z^4, z^8 \to 0$$ (hút về gốc $$0$$).
    - Nếu $$\vert z \vert > 1$$: $$z^2, z^4, z^8 \to \infty$$ (thoát ra vô cực).
    - **Tập Julia** chính là đường tròn đơn vị $$\vert z \vert = 1$$ — ranh giới trơn giữa hai số phận.
-2. **$$c = -2$$ ($$f_{-2}(z) = z^2 - 2$$):** Đặt $$z = 2\cos\theta$$, ta có ngay $$f_{-2}(2\cos\theta) = 4\cos^2\theta - 2 = 2\cos(2\theta)$$ Quỹ đạo của $$0$$ là $$0 \mapsto -2 \mapsto 2 \mapsto 2 \mapsto \cdots$$ (bị chặn, nên $$-2$$ nằm ở mũi nhọn tận cùng của tập Mandelbrot), còn **Tập Julia** sụp gọn thành đúng đoạn thẳng $$[-2, 2]$$
+2. **$$c = -2$$ ($$f_{-2}(z) = z^2 - 2$$):** Đặt $$z = 2\cos\theta$$, ta có ngay $$f_{-2}(2\cos\theta) = 4\cos^2\theta - 2 = 2\cos(2\theta)$$. Quỹ đạo của $$0$$ là $$0 \mapsto -2 \mapsto 2 \mapsto 2 \mapsto \cdots$$ (bị chặn, nên $$-2$$ nằm ở mũi nhọn tận cùng của tập Mandelbrot), còn **Tập Julia** sụp gọn thành đúng đoạn thẳng $$[-2, 2]$$
 3. **$$c = -1$$ ($$f_{-1}(z) = z^2 - 1$$):** Quỹ đạo của $$0$$ là $$0 \mapsto -1 \mapsto 0 \mapsto -1 \mapsto \cdots$$ (chu kỳ hút siêu ổn định độ dài 2). Tập Julia biến thành hình fractal nổi tiếng mang tên **vương cung thánh đường (basilica)** — có vô số đĩa con chạm nhau.
 
 Bây giờ hãy hình dung phép **tái chuẩn hóa**: nếu ta chọn $$c$$ nằm trong một "tập Mandelbrot con" gắn vào chu kỳ độ dài $$p$$, thì khi thu hẹp ánh xạ lặp $$f_c^{\circ p}$$ vào một đĩa nhỏ quanh $$0$$, nó hành xử y hệt một đa thức bậc hai mới (Douady–Hubbard gọi là **ánh xạ dạng bậc hai** — *quadratic-like*). Nếu quá trình phóng to và thu hẹp đó lặp được **vô hạn lần**, ta có một đa thức *tái chuẩn hóa vô hạn lần* — đúng vùng khó nhất mà **Yoccoz** (Fields 1994, xử lý trường hợp hữu hạn lần) chưa chạm tới được và McMullen đã chinh phục trong chuyên khảo năm 1994.
@@ -56,7 +56,7 @@ Video dài khoảng 44 giây (có thuyết minh tiếng Việt): lặp $$f_c(z)=
 
 ## 2. Giả thuyết hàm theta của Kra: tiêu chuẩn khả trung bình sắc bén
 
-Xét một phép phủ các mặt Riemann hyperbolic $$Y \to X$$ (ví dụ phủ phổ dụng $$\mathbb{D} \to X = \mathbb{D}/\Gamma$$). Nó cảm sinh phép nhúng $$\mathcal{T}(X) \hookrightarrow \mathcal{T}(Y)$$, và theo ngôn ngữ đối ngẫu, sinh ra **toán tử chuỗi Poincaré** $$\Theta$$ (lấy trung bình vi phân bậc hai chỉnh hình trên $$\mathbb{D}$$ theo nhóm $$\Gamma$$). Ta luôn có $$\|\Theta\| \le 1$$; **giả thuyết hàm theta của Irwin Kra** khẳng định $$\|\Theta\| < 1$$ (co chặt.) đối với mọi mặt kiểu hữu hạn.
+Xét một phép phủ các mặt Riemann hyperbolic $$Y \to X$$ (ví dụ phủ phổ dụng $$\mathbb{D} \to X = \mathbb{D}/\Gamma$$). Nó cảm sinh phép nhúng $$\mathcal{T}(X) \hookrightarrow \mathcal{T}(Y)$$, và theo ngôn ngữ đối ngẫu, sinh ra **toán tử chuỗi Poincaré** $$\Theta$$ (lấy trung bình vi phân bậc hai chỉnh hình trên $$\mathbb{D}$$ theo nhóm $$\Gamma$$). Ta luôn có $$\|\Theta\| \le 1$$; **giả thuyết hàm theta của Irwin Kra** khẳng định $$\|\Theta\| < 1$$ (co chặt) đối với mọi mặt kiểu hữu hạn.
 
 Năm 1989 (*Invent. Math.* 97), **McMullen** chứng minh một tiêu chuẩn tôpô–đại số hoàn hảo cho mọi phép phủ $$Y \to X$$:
 

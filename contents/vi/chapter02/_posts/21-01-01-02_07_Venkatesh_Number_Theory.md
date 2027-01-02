@@ -7,7 +7,7 @@ lang: vi
 categories:
 - chapter02
 ---
-Nếu hỏi một nhà lý thuyết số cổ điển đang nghiên cứu điều gì, họ sẽ chỉ vào dãy số nguyên, phương trình tổng ba bình phương, hay những chuỗi phức gọi là **hàm $$L$$**. Nếu hỏi một nhà hệ động lực, họ lại kể về chuyển động của một điểm quay mãi không ngừng trên một không gian cong. Hai thế giới ấy từng đứng cách nhau rất xa — cho đến khi những nhà toán học như **Akshay Venkatesh** biến ranh giới giữa chúng thành một đại lộ hai chiều.
+Nếu hỏi một nhà lý thuyết số cổ điển đang nghiên cứu điều gì, họ sẽ chỉ vào dãy số nguyên, phương trình tổng ba bình phương, hay những chuỗi phức gọi là **hàm $$L$$**. Nếu hỏi một nhà hệ động lực, họ lại kể về chuyển động của một điểm quay mãi không ngừng trên một không gian cong. Hai thế giới ấy từng đứng cách nhau rất xa, cho đến khi những nhà toán học như **Akshay Venkatesh** biến ranh giới giữa chúng thành một đại lộ hai chiều.
 
 **Akshay Venkatesh** nhận **Huy chương Fields 2018** không vì hạ gục một giả thuyết đơn lẻ nào, mà nhờ tài **kết hợp** bậc thầy giữa lý thuyết số giải tích, **động lực học thuần nhất** (*homogeneous dynamics*), tô pô và lý thuyết biểu diễn. Phong cách làm toán của ông giống như một nhà phiên dịch xuất chúng: đặt một bài toán khó về đếm điểm nguyên hay ước lượng hàm $$L$$ lên một không gian hình học giàu đối xứng (thương số học của nhóm Lie $$G/\Gamma$$), dùng sức mạnh của tính trộn (*mixing*) và khe phổ để giải mã cấu trúc ẩn, rồi mang kết quả trở về phá vỡ những rào cản tồn tại hàng thập kỷ trong lý thuyết số.
 
@@ -38,10 +38,10 @@ Video dài khoảng 1 phút 51 giây (có thuyết minh tiếng Việt): trực 
 Tại sao chuyển một bài toán hàm $$L$$ hay đếm điểm nguyên sang không gian $$G/\Gamma$$ lại tạo ra bước tiến lớn? Hãy đi chậm qua mạch 4 bước đặc trưng của phong cách **Venkatesh** (và công trình mốc **Michel–Venkatesh** năm 2010):
 
 #### Bước 1: Viết đại lượng số học thành tích phân chu trình (Period Integral) trên $$G/\Gamma$$
-Nhờ công thức Waldspurger và lý thuyết biểu diễn tự đẳng cấu, giá trị tại tâm $$\vert L(1/2, \pi)\vert^2$$ của một hàm $$L$$ trên $$\mathrm{GL}_2$$ được biểu diễn chính xác thành bình phương của một **tích phân chu trình** — lấy trung bình một hàm tự đẳng cấu $$\varphi$$ dọc theo một quỹ đạo đóng (hoặc quỹ đạo tuần hoàn) trên không gian thương $$G/\Gamma$$.
+Nhờ công thức Waldspurger và lý thuyết biểu diễn tự đẳng cấu, giá trị tại tâm $$\vert L(1/2, \pi)\vert^2$$ của một hàm $$L$$ trên $$\mathrm{GL}_2$$ được biểu diễn chính xác thành bình phương của một **tích phân chu trình**, lấy trung bình một hàm tự đẳng cấu $$\varphi$$ dọc theo một quỹ đạo đóng (hoặc quỹ đạo tuần hoàn) trên không gian thương $$G/\Gamma$$.
 
 #### Bước 2: Dùng tính trộn định lượng (Quantitative Mixing) và Khe phổ (Spectral Gap)
-Trên không gian thuần nhất $$G/\Gamma$$, khi một dòng ma trận (như $$a_t$$) chạy đủ lâu, nó **trộn đều** mọi tập con với tốc độ theo hàm mũ $$e^{-\kappa t}$$ — trong đó hằng số $$\kappa > 0$$ được quyết định bởi **khe phổ** (khoảng cách từ trị riêng 0 đến trị riêng dương nhỏ nhất của toán tử Laplace trên $$G/\Gamma$$). Venkatesh đưa kỹ thuật **tính trộn định lượng** này vào làm đầu vào trực tiếp: ngay cả với những **dãy lấy mẫu thưa** (*sparse equidistribution*, như dọc theo quỹ đạo tại các thời điểm thưa thớt), khe phổ vẫn ép dãy phải phân bố đều.
+Trên không gian thuần nhất $$G/\Gamma$$, khi một dòng ma trận (như $$a_t$$) chạy đủ lâu, nó **trộn đều** mọi tập con với tốc độ theo hàm mũ $$e^{-\kappa t}$$, trong đó hằng số $$\kappa > 0$$ được quyết định bởi **khe phổ** (khoảng cách từ trị riêng 0 đến trị riêng dương nhỏ nhất của toán tử Laplace trên $$G/\Gamma$$). Venkatesh đưa kỹ thuật **tính trộn định lượng** này vào làm đầu vào trực tiếp: ngay cả với những **dãy lấy mẫu thưa** (*sparse equidistribution*, như dọc theo quỹ đạo tại các thời điểm thưa thớt), khe phổ vẫn ép dãy phải phân bố đều.
 
 #### Bước 3: Phá vỡ ngưỡng lồi một cách thống nhất (Định lý Michel–Venkatesh)
 Thay vì dùng những mẹo giải tích cổ điển vốn chỉ chạy được trên trường số hữu tỷ $$\mathbb{Q}$$ và phải chế riêng cho từng tham số (độ dẫn, trọng số, độ cao $$t$$), **Philippe Michel và Akshay Venkatesh** (2010) dùng ngôn ngữ biểu diễn và tính trộn trên không gian adele để chứng minh **ước lượng dưới lồi cho mọi hàm $$L$$ của $$\mathrm{GL}_2$$ trên mọi trường số bất kỳ**, xử lý đồng thời mọi tham số bằng cùng một cơ chế.
@@ -73,7 +73,7 @@ Video dài khoảng 1 phút 4 giây (có thuyết minh tiếng Việt): công th
 
 Không dừng ở động lực học thuần nhất, Venkatesh còn mở ra một hướng nghiên cứu cực kỳ sâu sắc nối **tô pô đại số** với **lý thuyết số**: nghiên cứu các **không gian đối xứng địa phương** $$\Gamma \backslash G / K$$ (ví dụ ở 2 chiều là mặt modular $$\mathrm{SL}_2(\mathbb{Z})\backslash \mathbb{H}$$, ở 3 chiều là các đa tạp hyperbolic số học như $$\mathrm{SL}_2(\mathbb{Z}[i])\backslash \mathbb{H}^3$$).
 
-Trên đa tạp 3 chiều số học, nhóm đối đồng điều $$H^1(\Gamma \backslash \mathbb{H}^3, \mathbb{Z})$$ thường có rất ít phần tự do (tương ứng với dạng tự đẳng cấu cổ điển), nhưng lại chứa lượng khổng lồ **phần xoắn** (*torsion* — các phần tử thỏa $$n \cdot c = 0$$). Venkatesh (cùng Bergeron, Calegari, Prasanna…) đã phát hiện quy luật tăng trưởng của phần xoắn theo thể tích đa tạp và đề xuất hệ giả thuyết chấn động về **tác động của đối đồng điều motivic** lên đối đồng điều của đa tạp số học, giải thích vì sao cùng một biểu diễn Galois có thể xuất hiện lặp lại ở nhiều bậc đối đồng điều khác nhau.
+Trên đa tạp 3 chiều số học, nhóm đối đồng điều $$H^1(\Gamma \backslash \mathbb{H}^3, \mathbb{Z})$$ thường có rất ít phần tự do (tương ứng với dạng tự đẳng cấu cổ điển), nhưng lại chứa lượng khổng lồ **phần xoắn** (*torsion* — các phần tử thỏa $$n \cdot c = 0$$). Venkatesh (cùng Bergeron, Calegari, Prasanna…) đã phát hiện quy luật tăng trưởng của phần xoắn theo thể tích đa tạp và đề xuất hệ giả thuyết về **tác động của đối đồng điều motivic** lên đối đồng điều của đa tạp số học, giải thích vì sao cùng một biểu diễn Galois có thể xuất hiện lặp lại ở nhiều bậc đối đồng điều khác nhau.
 
 ---
 

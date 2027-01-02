@@ -7,11 +7,11 @@ lang: vi
 categories:
 - chapter02
 ---
-Hãy thử tưởng tượng một khối Rubik kỳ lạ: bạn chỉ có đúng $$d = 2$$ thao tác xoay cơ bản là $$a$$ và $$b$$, và mọi chuỗi xoay bất kỳ $$x$$ mà bạn tổ hợp ra, chỉ cần lặp lại đúng $$n$$ lần là khối Rubik quay về nguyên trạng ban đầu ($$x^n = 1$$). Trực giác mách bảo rằng với luật siết chặt như thế, tổng số trạng thái khác nhau của khối Rubik chắc chắn phải là hữu hạn. Năm 1902, **William Burnside** đặt chính câu hỏi đó cho lý thuyết nhóm — và suốt gần một thế kỷ, nó đã tạo ra những cú ngoặt ngoạn mục bậc nhất lịch sử đại số.
+Hãy thử tưởng tượng một khối Rubik: ta chỉ có đúng $$d = 2$$ thao tác xoay cơ bản là $$a$$ và $$b$$, và mọi chuỗi xoay bất kỳ $$x$$ mà ta tổ hợp ra, chỉ cần lặp lại đúng $$n$$ lần là khối Rubik quay về nguyên trạng ban đầu ($$x^n = 1$$). Trực giác mách bảo rằng với luật siết chặt như thế, tổng số trạng thái khác nhau của khối Rubik chắc chắn phải là hữu hạn. Năm 1902, **William Burnside** đặt chính câu hỏi đó cho lý thuyết nhóm — và suốt gần một thế kỷ, nó đã tạo ra những bước ngoặt lớn của lịch sử đại số.
 
-Bất ngờ thứ nhất: trực giác đó **sai**. Ngay cả khi cố định số mũ $$n$$ chung cho mọi phần tử, vẫn tồn tại những **nhóm vô hạn** chỉ cần 2 phần tử sinh mà mọi phần tử đều thỏa $$x^n = 1$$ (do Golod–Shafarevich, rồi Novikov–Adian, Ol’shanskii, Ivanov, Lysënok xây dựng). Nhưng giữa rừng "quái vật vô hạn" ấy, từ thập niên 1930 các nhà đại số đặt ra một câu hỏi sắc bén hơn mang tên **bài toán Burnside hạn chế**: nếu ta chỉ xét các nhóm **hữu hạn** được sinh bởi $$d$$ phần tử và có số mũ $$n$$, liệu cấp của chúng có thể lớn tùy ý không, hay bị khóa chặt bởi một trần trên duy nhất chỉ phụ thuộc vào $$(d, n)$$?
+Điểm thứ nhất: trực giác đó **sai**. Ngay cả khi cố định số mũ $$n$$ chung cho mọi phần tử, vẫn tồn tại những **nhóm vô hạn** chỉ cần 2 phần tử sinh mà mọi phần tử đều thỏa $$x^n = 1$$ (do Golod–Shafarevich, rồi Novikov–Adian, Ol’shanskii, Ivanov, Lysënok xây dựng). Nhưng giữa rừng "quái vật vô hạn" ấy, từ thập niên 1930 các nhà đại số đặt ra một câu hỏi sắc bén hơn mang tên **bài toán Burnside hạn chế**: nếu ta chỉ xét các nhóm **hữu hạn** được sinh bởi $$d$$ phần tử và có số mũ $$n$$, liệu cấp của chúng có thể lớn tùy ý không, hay bị khóa chặt bởi một trần trên duy nhất chỉ phụ thuộc vào $$(d, n)$$?
 
-Năm 1990–1991, bằng một cú chuyển ngôn ngữ ngoạn mục từ lý thuyết nhóm sang **đại số Lie** và **đại số Jordan**, **Efim Zelmanov** chứng minh câu trả lời là **CÓ** cho mọi $$d$$ và mọi $$n$$ — và nhận **Huy chương Fields 1994**:
+Năm 1990–1991, bằng một bước chuyển ngôn ngữ từ lý thuyết nhóm sang **đại số Lie** và **đại số Jordan**, **Efim Zelmanov** chứng minh câu trả lời là **CÓ** cho mọi $$d$$ và mọi $$n$$ — và nhận **Huy chương Fields 1994**:
 
 > “For the solution of the restricted Burnside problem.”  
 > — [IMU, Fields Medals 1994](https://www.mathunion.org/imu-awards/fields-medal/fields-medals-1994)
@@ -46,14 +46,14 @@ $$
 M(u, v, w) = \begin{pmatrix} 1 & u & w \\ 0 & 1 & v \\ 0 & 0 & 1 \end{pmatrix}, \qquad u, v, w \in \mathbb{F}_3,
 $$
 
-có đúng $$3^3 = 27$$ ma trận, được sinh bởi hai ma trận $$a = M(1,0,0)$$ và $$b = M(0,1,0)$$, và bạn có thể tự tính ngay lập phương của bất kỳ ma trận nào:
+có đúng $$3^3 = 27$$ ma trận, được sinh bởi hai ma trận $$a = M(1,0,0)$$ và $$b = M(0,1,0)$$, và ta có thể tự tính ngay lập phương của bất kỳ ma trận nào:
 
 $$
 M(u, v, w)^3 = \begin{pmatrix} 1 & 3u & 3w + 3uv \\ 0 & 1 & 3v \\ 0 & 0 & 1 \end{pmatrix} \equiv \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix} \pmod 3!
 $$
 
-Giao hoán tử $$c = [a, b] = M(0, 0, 1) \neq I$$, nhưng giao hoán tử bậc ba $$[c, a] = [[a, b], a] = I$$ và $$[c, b] = [[a, b], b] = I$$
-Burnside (1902) và Levi–van der Waerden chứng minh rằng chính nhóm cấp $$27$$ này là toàn bộ $$B(2, 3)$$ Nhìn vào phương trình $$[[a, b], a] = 1$$, khi dịch sang đại số Lie $$L(G)$$ trên $$\mathbb{F}_3$$, nó chính là **đồng nhất thức Engel bậc 2**:
+Giao hoán tử $$c = [a, b] = M(0, 0, 1) \neq I$$, nhưng giao hoán tử bậc ba $$[c, a] = [[a, b], a] = I$$ và $$[c, b] = [[a, b], b] = I$$.
+Burnside (1902) và Levi–van der Waerden chứng minh rằng chính nhóm cấp $$27$$ này là toàn bộ $$B(2, 3)$$. Nhìn vào phương trình $$[[a, b], a] = 1$$, khi dịch sang đại số Lie $$L(G)$$ trên $$\mathbb{F}_3$$, nó chính là **đồng nhất thức Engel bậc 2**:
 
 $$
 (\mathrm{ad}\,x)^2(y) = [[y, x], x] = 0 \quad \forall x, y \in L(G)!
@@ -84,7 +84,7 @@ Suốt 30 năm sau Kostrikin, ngay cả số mũ $$p^2$$ cũng chặn đứng m�
 Trong hai bài báo lịch sử — năm **1990** cho số mũ **lẻ** ($$p$$ lẻ) và năm **1991** cho **$$2$$-nhóm** ($$n = 2^k$$, trường hợp khó nhất vì đặc số $$2$$ phá hủy nhiều phép tuyến tính hóa) — **Efim Zelmanov** vận dụng toàn bộ kho vũ khí ông đã rèn từ lý thuyết cấu trúc **đại số Jordan vô hạn chiều** (đồng nhất thức Glennie, đại số Jordan đặc biệt) để kiểm soát các phần tử sandwich và chứng minh định lý lõi: *mọi đại số Lie $$d$$-sinh trên $$\mathbb{F}_p$$ thỏa đồng nhất thức đa thức và điều kiện Engel trên các phần tử thuần nhất đều **lũy linh**.*
 
 #### Bước 4: Dịch ngược từ đại số Lie về trần trên cho cấp nhóm hữu hạn
-Vì đại số Lie $$L(G)$$ lũy linh với lớp $$c(d, p^k)$$ chỉ phụ thuộc $$d$$ và $$p^k$$, số chiều của $$L(G)$$ trên $$\mathbb{F}_p$$ bị chặn bởi một hằng số $$N(d, p^k)$$, kéo theo cấp của $$p$$-nhóm hữu hạn $$G$$ bị chặn bởi $$p^{N(d, p^k)}$$ Kết hợp với Bước 1, bài toán Burnside hạn chế được giải quyết trọn vẹn cho **mọi $$d$$ và mọi $$n$$**.
+Vì đại số Lie $$L(G)$$ lũy linh với lớp $$c(d, p^k)$$ chỉ phụ thuộc $$d$$ và $$p^k$$, số chiều của $$L(G)$$ trên $$\mathbb{F}_p$$ bị chặn bởi một hằng số $$N(d, p^k)$$, kéo theo cấp của $$p$$-nhóm hữu hạn $$G$$ bị chặn bởi $$p^{N(d, p^k)}$$. Kết hợp với Bước 1, bài toán Burnside hạn chế được giải quyết trọn vẹn cho **mọi $$d$$ và mọi $$n$$**.
 
 Tóm tắt chuỗi chuyển hóa đại số của Zelmanov:
 

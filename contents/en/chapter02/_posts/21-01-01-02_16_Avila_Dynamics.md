@@ -109,7 +109,7 @@ $$
 
 ## 3. Honest attribution
 
-The 2014 IMU news release explicitly highlights Avila’s remarkably collaborative style—working with roughly thirty coauthors across Brazil, France, and the world:
+The 2014 IMU news release explicitly highlights Avila’s collaborative style—working with roughly thirty coauthors across Brazil, France, and the world:
 
 | Result (slogan) | Credit |
 |-----------------|--------|

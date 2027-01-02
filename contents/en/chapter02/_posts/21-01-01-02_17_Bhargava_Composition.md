@@ -106,7 +106,7 @@ And since $$2^r \ge 2r$$ for every integer $$r \ge 0$$ (check by hand: $$r=0: 1 
 Miraculously, every element of $$\mathrm{Sel}_2(E)$$ corresponds to an equivalence class of **binary quartic forms** $$f(x,y) = ax^4 + bx^3y + cx^2y^2 + dxy^3 + ey^4$$ (a close cousin of Bhargava’s higher composition spaces.) whose classical invariants $$(I, J)$$ match the curve’s coefficients $$(A, B)$$.
 
 #### Step 3: Count integer quartics via the geometry of numbers (averaging trick + cusp slicing)
-To count binary quartic forms of bounded invariants, Bhargava and Shankar had to tame wicked infinite cusps in the fundamental domain of $$\mathrm{PGL}_2(\mathbb{Z})$$. Using Bhargava’s signature **averaging method** (averaging over a compact ball of translates to fatten up the cusp) together with a sharp **uniformity/sieve estimate**, they proved an astonishingly clean exact number:
+To count binary quartic forms of bounded invariants, Bhargava and Shankar had to tame wicked infinite cusps in the fundamental domain of $$\mathrm{PGL}_2(\mathbb{Z})$$. Using Bhargava’s signature **averaging method** (averaging over a compact ball of translates to fatten up the cusp) together with a sharp **uniformity/sieve estimate**, they proved an exact number:
 
 $$
 \text{Average size of }\mathrm{Sel}_2(E) = 3!
@@ -152,7 +152,7 @@ Bhargava was born in 1974 in Hamilton, Ontario, grew up largely on Long Island, 
 
 ## 5. Why a Fields Medal
 
-The 2014 medal celebrates a **method that became a factory**. Higher composition laws are beautiful algebra on their own; they became transformative when the very same integral orbit spaces classifying number rings also classified Selmer elements of elliptic curves—turning arithmetic statistics into one of the most dynamic frontiers of twenty-first-century number theory.
+The 2014 medal celebrates a **method that became a factory**. Higher composition laws are interesting algebra on their own; they became transformative when the very same integral orbit spaces classifying number rings also classified Selmer elements of elliptic curves—turning arithmetic statistics into one of the most dynamic frontiers of twenty-first-century number theory.
 
 ---
 

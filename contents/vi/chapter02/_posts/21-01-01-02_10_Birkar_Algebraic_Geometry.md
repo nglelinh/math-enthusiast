@@ -8,7 +8,7 @@ categories:
 - chapter02
 ---
 
-Các đường cong đại số phẳng trơn (chiều $$1$$) phân loại hoàn toàn theo giống $$g$$: độ cong dương ($$g = 0$$, đường thẳng xạ ảnh $$\mathbb{P}^1$$), độ cong bằng không ($$g = 1$$, đường cong elliptic), và độ cong âm ($$g \ge 2$$). Sang chiều $$3$$ trở lên, chương trình mô hình tối thiểu (MMP) tách mọi đa tạp đại số thành ba khối cơ bản tương ứng — trong đó họ đa tạp độ cong dương là **đa tạp Fano**. **Caucher Birkar** (Huy chương Fields 2018) chứng minh tính bị chặn của họ các đa tạp Fano có kỳ dị kiểm soát (giả thuyết BAB), hoàn tất một mảnh ghép lớn của bài toán phân loại.
+Các đường cong đại số phẳng trơn (chiều $$1$$) phân loại hoàn toàn theo giống $$g$$: độ cong dương ($$g = 0$$, đường thẳng xạ ảnh $$\mathbb{P}^1$$), độ cong bằng không ($$g = 1$$, đường cong elliptic), và độ cong âm ($$g \ge 2$$). Sang chiều $$3$$ trở lên, chương trình mô hình tối thiểu (MMP) tách mọi đa tạp đại số thành ba khối cơ bản tương ứng, trong đó họ đa tạp độ cong dương là **đa tạp Fano**. **Caucher Birkar** (Huy chương Fields 2018) chứng minh tính bị chặn của họ các đa tạp Fano có kỳ dị kiểm soát (giả thuyết BAB), hoàn tất một mảnh ghép lớn của bài toán phân loại.
 
 ## 1. Giải thích: Từ phép co chiều 2 đến Flip, BCHM và Bước tiến lớn của Birkar
 
@@ -21,7 +21,7 @@ Trên mặt 2 chiều, nếu có một đường cong mà trên đó $$K_X < 0$$
 Ở chiều 3 trở lên, khi ta co một đường cong có $$K_X < 0$$ (phép co nhỏ, đối chiều $$\ge 2$$), điểm kỳ dị mới sinh ra xấu đến mức không còn định nghĩa nổi giao cắt với $$K_X$$ nữa. Để đi tiếp, Shigefumi Mori (Fields 1990) và các nhà hình học đại số phải chấp nhận cho đa tạp mang những **kỳ dị nhẹ được kiểm soát** (gọi là kỳ dị *klt*), đồng thời thay phép co bằng một ca phẫu thuật gọi là **Flip**: nhổ bỏ đường cong có $$K_X < 0$$ rồi vá lại đúng chỗ đó bằng một đường cong mới có $$K_X > 0$$
 
 #### Bước 3: Định lý BCHM (2010) — Bảo đảm Flip tồn tại và Vành chính tắc hữu hạn sinh
-Suốt hơn 20 năm, câu hỏi liệu Flip có luôn tồn tại ở chiều $$\ge 4$$ hay không đã treo lơ lửng trên đầu toàn bộ ngành. Năm 2010, bốn nhà toán học **Birkar–Cascini–Hacon–McKernan (BCHM)** gây chấn động khi chứng minh tính **hữu hạn sinh của vành chính tắc**:
+Suốt hơn 20 năm, câu hỏi liệu Flip có luôn tồn tại ở chiều $$\ge 4$$ hay không đã treo lơ lửng trên đầu toàn bộ ngành. Năm 2010, bốn nhà toán học **Birkar–Cascini–Hacon–McKernan (BCHM)** chứng minh tính **hữu hạn sinh của vành chính tắc**:
 
 $$
 R(X, K_X) = \bigoplus_{m \ge 0} H^0(X, mK_X),

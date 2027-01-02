@@ -148,7 +148,7 @@ Thurston’s geometrization conjecture holds: every closed orientable 3-manifold
 
 ---
 
-## Common misconceptions (fact-check)
+## Checking some claims
 
 | Claim | Verdict | Correction |
 |-------|---------|------------|

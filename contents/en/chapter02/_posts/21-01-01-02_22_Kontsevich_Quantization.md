@@ -7,7 +7,7 @@ lang: en
 categories:
 - chapter02
 ---
-In the early 1990s, theoretical physics kept tossing astonishing prophecies across the fence to mathematics: from 2D quantum gravity, Edward Witten predicted that geometric intersection numbers on moduli spaces of curves must obey the shallow-water Korteweg–de Vries (KdV) equation; from Chern–Simons quantum field theory, physicists suggested that formally ill-defined path integrals encode every finite-type invariant of knots in $$\mathbb{R}^3$$; and from quantum mechanics, a 20-year-old algebraic question still stood open—can *every* classical Poisson phase space be deformation-quantized?
+In the early 1990s, theoretical physics kept tossing bold predictions across the fence to mathematics: from 2D quantum gravity, Edward Witten predicted that geometric intersection numbers on moduli spaces of curves must obey the shallow-water Korteweg–de Vries (KdV) equation; from Chern–Simons quantum field theory, physicists suggested that formally ill-defined path integrals encode every finite-type invariant of knots in $$\mathbb{R}^3$$; and from quantum mechanics, a 20-year-old algebraic question still stood open—can *every* classical Poisson phase space be deformation-quantized?
 
 **Maxim Kontsevich** stepped straight into that crossroads armed with a single, razor-sharp instinct: **weighted sums over graphs**, where the weights are integrals over configuration spaces. One by one, he turned all three into rigorous theorems, earning the **Fields Medal 1998**:
 

@@ -44,9 +44,9 @@ Toán tử nhiệt $$(\partial_t - \Delta)^{-1}$$ luôn **cộng thêm $$+2$$** 
 
 | Phương trình | Số chiều không gian $$d$$ | Bậc của nhiễu $$\xi$$ | Bậc của nghiệm (sau cộng $$+2$$) | Số hạng phi tuyến & tổng bậc |
 |---|---|---|---|---|
-| Nhiệt ngẫu nhiên $$\partial_t u = \Delta u + \xi$$ | $$d = 1$$ | $$-3/2-$$ | $$u \sim +1/2-$$ | Không có (tuyến tính, đặt đúng.) |
-| **KPZ**: $$\partial_t h = \partial_x^2 h + (\partial_x h)^2 + \xi$$ | $$d = 1$$ | $$-3/2-$$ | $$h \sim +1/2- \implies \partial_x h \sim -1/2-$$ | $$(\partial_x h)^2$$: $$(-1/2-) + (-1/2-) = \mathbf{-1- < 0}$$ (Vỡ.) |
-| **$$\Phi^4_3$$ động lực**: $$\partial_t\Phi = \Delta\Phi - \Phi^3 + \xi$$ | $$d = 3$$ | $$-5/2-$$ | $$\Phi \sim -1/2-$$ (đã là phân phối.) | $$\Phi^3$$: $$3 \times (-1/2-) = \mathbf{-3/2- < 0}$$ (Vỡ.) |
+| Nhiệt ngẫu nhiên $$\partial_t u = \Delta u + \xi$$ | $$d = 1$$ | $$-3/2-$$ | $$u \sim +1/2-$$ | Không có (tuyến tính, đặt đúng) |
+| **KPZ**: $$\partial_t h = \partial_x^2 h + (\partial_x h)^2 + \xi$$ | $$d = 1$$ | $$-3/2-$$ | $$h \sim +1/2- \implies \partial_x h \sim -1/2-$$ | $$(\partial_x h)^2$$: $$(-1/2-) + (-1/2-) = \mathbf{-1- < 0}$$ (Vỡ) |
+| **$$\Phi^4_3$$ động lực**: $$\partial_t\Phi = \Delta\Phi - \Phi^3 + \xi$$ | $$d = 3$$ | $$-5/2-$$ | $$\Phi \sim -1/2-$$ (đã là phân phối) | $$\Phi^3$$: $$3 \times (-1/2-) = \mathbf{-3/2- < 0}$$ (Vỡ) |
 
 Nhìn vào bảng, ta thấy ngay con số **$$-1-$$** và **$$-3/2-$$** giải thích rành mạch vì sao cả KPZ lẫn $$\Phi^4_3$$ đều không thể định nghĩa theo cách cổ điển — và vì sao khi làm trơn nhiễu thành $$\xi^\varepsilon$$, số hạng $$(\partial_x h^\varepsilon)^2$$ lệch đi một hằng số cỡ $$C_\varepsilon \sim 1/\varepsilon$$ (cần trừ đi $$C_\varepsilon$$ để thu được giới hạn hữu hạn).
 
@@ -70,7 +70,7 @@ Một **mô hình** $$(\Pi, \Gamma)$$ gán cho mỗi ký hiệu cây $$\tau \in 
 **Định lý Tái dựng (Reconstruction Theorem):** Nếu $$f$$ có độ chính quy dương $$\gamma > 0$$, tồn tại **duy nhất** một phân phối thật $$\mathcal{R}f \in \mathcal{S}'$$ sao cho gần mọi điểm $$x$$, $$\mathcal{R}f$$ khớp với mô hình địa phương $$\Pi_x f(x)$$ tới sai số $$\lambda^\gamma$$.
 
 #### Bước 3: Tái chuẩn hóa mô hình (Tách riêng phần xác suất)
-Khi làm trơn nhiễu thành $$\xi^\varepsilon$$, các phân phối $$\Pi^\varepsilon_x \tau$$ ứng với cây phi tuyến (như $$\mathcal{I}(\Xi)^2$$) sẽ phân kỳ khi $$\varepsilon \to 0$$. Nhờ điều kiện **dưới tới hạn** (*subcritical* — ở thang nhỏ, số hạng phi tuyến yếu hơn phần tuyến tính), chỉ có **hữu hạn** cây có bậc âm gây phân kỳ. Tác động của một nhóm tái chuẩn hóa (gắn với đại số Hopf của cây) trừ đi đúng hữu hạn hằng số phân kỳ địa phương (như $$-C_\varepsilon \Phi$$ trong $$\Phi^4_3$$), giúp mô hình đã tái chuẩn hóa $$(\hat{\Pi}^\varepsilon, \hat{\Gamma}^\varepsilon)$$ **hội tụ xác suất** về một mô hình giới hạn $$(\hat{\Pi}, \hat{\Gamma})$$. Đáng kinh ngạc là bước xác suất nặng nề này chỉ cần làm *một lần duy nhất* cho hữu hạn cây cơ sở.
+Khi làm trơn nhiễu thành $$\xi^\varepsilon$$, các phân phối $$\Pi^\varepsilon_x \tau$$ ứng với cây phi tuyến (như $$\mathcal{I}(\Xi)^2$$) sẽ phân kỳ khi $$\varepsilon \to 0$$. Nhờ điều kiện **dưới tới hạn** (*subcritical* — ở thang nhỏ, số hạng phi tuyến yếu hơn phần tuyến tính), chỉ có **hữu hạn** cây có bậc âm gây phân kỳ. Tác động của một nhóm tái chuẩn hóa (gắn với đại số Hopf của cây) trừ đi đúng hữu hạn hằng số phân kỳ địa phương (như $$-C_\varepsilon \Phi$$ trong $$\Phi^4_3$$), giúp mô hình đã tái chuẩn hóa $$(\hat{\Pi}^\varepsilon, \hat{\Gamma}^\varepsilon)$$ **hội tụ xác suất** về một mô hình giới hạn $$(\hat{\Pi}, \hat{\Gamma})$$. Đáng chú ý là bước xác suất nặng nề này chỉ cần làm *một lần duy nhất* cho hữu hạn cây cơ sở.
 
 #### Bước 4: Điểm bất động Banach hoàn toàn tất định
 Khi đã cầm trên tay mô hình giới hạn $$(\hat{\Pi}, \hat{\Gamma})$$, toàn bộ phần còn lại trở nên **tất định 100%**: trên không gian Banach các phân phối được mô hình hóa, SPDE kỳ dị biến thành một ánh xạ co trên khoảng thời gian ngắn, giải ra điểm bất động duy nhất $$f$$ (giống phép lặp Picard cho ODE). Áp dụng toán tử tái dựng $$\mathcal{R}$$, ta thu được $$\mathcal{R}f$$ — định nghĩa nội tại và duy nhất cho nghiệm của SPDE kỳ dị.

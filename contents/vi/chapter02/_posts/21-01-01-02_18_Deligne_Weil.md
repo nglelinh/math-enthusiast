@@ -46,7 +46,7 @@ $$
 N_1 = \#E(\mathbb{F}_5) = 2 + 0 + 2 + 2 + 2 + 1 = 9.
 $$
 
-Hãy kiểm tra **chặn Hasse**: độ lệch so với $$q + 1 = 6$$ là $$a_5 = (5 + 1) - 9 = -3$$, thỏa $$\vert -3 \vert = 3 \le 2\sqrt{5} \approx 4.47$$
+Hãy kiểm tra **chặn Hasse**: độ lệch so với $$q + 1 = 6$$ là $$a_5 = (5 + 1) - 9 = -3$$, thỏa $$\vert -3 \vert = 3 \le 2\sqrt{5} \approx 4.47$$.
 Hơn nữa, theo công thức Weil cho đường cong elliptic, đa thức tử số là $$P_1(T) = 1 - a_5 T + 5T^2 = 1 + 3T + 5T^2$$, nên hàm zeta của $$E$$ có dạng:
 
 $$
@@ -65,7 +65,7 @@ $$
 N_2 = 1 + 5^2 - (\alpha^2 + \bar{\alpha}^2) = 26 - \bigl((\alpha+\bar{\alpha})^2 - 2\alpha\bar{\alpha}\bigr) = 26 - (9 - 10) = 27.
 $$
 
-Đó chính là phép màu của các giả thuyết Weil: đếm điểm trên $$\mathbb{F}_q$$ mở ra một đa thức đặc trưng với hai trị riêng phức nằm **chính xác trên đường tròn bán kính $$\sqrt{q}$$**.
+Đó chính là sức mạnh của các giả thuyết Weil: đếm điểm trên $$\mathbb{F}_q$$ mở ra một đa thức đặc trưng với hai trị riêng phức nằm **chính xác trên đường tròn bán kính $$\sqrt{q}$$**.
 
 ---
 
@@ -89,9 +89,9 @@ với $$P_i(T) \in \mathbb{Z}[T]$$, $$P_0(T) = 1 - T$$ và $$P_{2n}(T) = 1 - q^n
 4. **Liên hệ số Betti:** Nếu $$X$$ là phép rút gọn theo modulo $$p$$ của một đa tạp xạ ảnh trơn trên $$\mathbb{C}$$, thì $$\deg P_i = b_i$$ (số Betti thứ $$i$$ của đa tạp phức đó).
 
 **Cuộc chạy tiếp sức ba chặng:**
-- **Bernard Dwork (1960):** Gây bất ngờ lớn khi chứng minh **tính hữu tỷ** bằng giải tích $$p$$-adic, hoàn toàn không cần xây dựng đối đồng điều.
+- **Bernard Dwork (1960):** Chứng minh **tính hữu tỷ** bằng giải tích $$p$$-adic, hoàn toàn không cần xây dựng đối đồng điều.
 - **Grothendieck, Michael Artin và trường phái SGA (thập niên 1960):** Xây dựng **đối đồng điều étale** $$\ell$$-adic, chứng minh công thức vết Lefschetz và đối ngẫu Poincaré, qua đó hoàn tất tính hữu tỷ, phương trình hàm và liên hệ số Betti. Grothendieck kỳ vọng suy ra mảnh ghép cuối cùng (tính thuần khiết) từ **các giả thuyết chuẩn** về chu trình đại số — nhưng các giả thuyết chuẩn đến nay vẫn còn mở.
-- **Pierre Deligne (*Weil I*, 1974):** Đi một con đường hoàn toàn bất ngờ, vòng qua các giả thuyết chuẩn để chứng minh trọn vẹn **tính thuần khiết** $$\vert \alpha_{i,j}\vert  = q^{i/2}$$
+- **Pierre Deligne (*Weil I*, 1974):** Đi một con đường khác, vòng qua các giả thuyết chuẩn để chứng minh trọn vẹn **tính thuần khiết** $$\vert \alpha_{i,j}\vert  = q^{i/2}$$
 
 ---
 

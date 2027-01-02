@@ -11,7 +11,7 @@ Imagine a bizarre Rubik’s cube with only $$d = 2$$ basic twists, $$a$$ and $$b
 
 Plot twist number one: that intuition is **false**. Even when a single exponent $$n$$ is fixed for every element, there exist **infinite** two-generator groups in which every element satisfies $$x^n = 1$$ (constructed by Golod–Shafarevich, and for bounded exponents by Novikov–Adian, Ol’shanskii, Ivanov, and Lysënok). Yet amid this jungle of infinite monsters, algebraists in the 1930s asked a sharper question—named by Wilhelm Magnus the **restricted Burnside problem**: if we look *only* at **finite** $$d$$-generated groups of exponent $$n$$, can their orders grow arbitrarily large, or are they all trapped under one universal ceiling depending only on $$(d, n)$$?
 
-In 1990–1991, through a breathtaking translation from group theory into **Lie algebras** and **Jordan algebras**, **Efim Zelmanov** proved the answer is **YES** for every $$d$$ and every $$n$$—earning the **Fields Medal 1994**:
+In 1990–1991, through a translation from group theory into **Lie algebras** and **Jordan algebras**, **Efim Zelmanov** proved the answer is **YES** for every $$d$$ and every $$n$$—earning the **Fields Medal 1994**:
 
 > “For the solution of the restricted Burnside problem.”  
 > — [IMU, Fields Medals 1994](https://www.mathunion.org/imu-awards/fields-medal/fields-medals-1994)

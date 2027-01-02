@@ -9,7 +9,7 @@ categories:
 ---
 Play a simple game on the circle $$[0, 1)$$: at each step, multiply your position by $$2$$ and drop the integer part ($$x \mapsto 2x \bmod 1$$). This chaotic map admits a wild zoo of invariant probability measures—Lebesgue measure, periodic point masses, and uncountably many fractal measures supported on Cantor sets. Now add just one extra rule: demand that the measure be invariant *simultaneously* under multiplication by $$2$$ **and** multiplication by $$3$$. Hillel Furstenberg discovered a striking phenomenon called **measure rigidity**: adding a second independent commuting symmetry collapses nearly the entire fractal zoo, leaving only clean algebraic measures.
 
-Even more astonishingly, that question about chaotic dynamics unlocks two of the deepest problems in **number theory** and **quantum physics**—simultaneous Diophantine approximation (**Littlewood’s conjecture**) and the high-energy distribution of quantum waves on negatively curved surfaces (**quantum unique ergodicity**). In 2010, **Elon Lindenstrauss** received the **Fields Medal**:
+Moreover, that question about chaotic dynamics unlocks two of the deepest problems in **number theory** and **quantum physics**—simultaneous Diophantine approximation (**Littlewood’s conjecture**) and the high-energy distribution of quantum waves on negatively curved surfaces (**quantum unique ergodicity**). In 2010, **Elon Lindenstrauss** received the **Fields Medal**:
 
 > “for his results on measure rigidity in ergodic theory, and their applications to number theory.”
 > — [IMU, Fields Medals 2010](https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2010)

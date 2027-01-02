@@ -7,9 +7,9 @@ lang: vi
 categories:
 - chapter02
 ---
-Nếu bạn hỏi một nhà hình học số học từ thập niên 1980 rằng *logic toán học* có giúp giải được các giả thuyết lớn về phương trình Diophantine hay đa tạp Shimura không, có lẽ họ sẽ mỉm cười lắc đầu. Logic và lý thuyết mô hình từ lâu được coi là một ngành nghiên cứu nền tảng trừu tượng, tách biệt hẳn với thế giới của đường cong elliptic và lý thuyết Hodge.
+Nếu ta hỏi một nhà hình học số học từ thập niên 1980 rằng *logic toán học* có giúp giải được các giả thuyết lớn về phương trình Diophantine hay đa tạp Shimura không, có lẽ họ sẽ mỉm cười lắc đầu. Logic và lý thuyết mô hình từ lâu được coi là một ngành nghiên cứu nền tảng trừu tượng, tách biệt hẳn với thế giới của đường cong elliptic và lý thuyết Hodge.
 
-Vậy mà trong hai thập kỷ gần đây, một khái niệm bắt nguồn từ logic toán — **tính o-tối tiểu** (*o-minimality*, hay "hình học thuần") — đã bất ngờ trở thành một trong những yếu tố quyết định vạn năng mạnh nhất của hình học số học hiện đại. **Jacob Tsimerman** (Đại học Toronto) nhận **Huy chương Fields 2026** chính vì vai trò trung tâm trong cuộc cách mạng đó: biến tính o-tối tiểu thành phương pháp nền tảng của hình học số học và hình học đại số phức, đồng thời cùng các cộng sự chinh phục hai giả thuyết biểu tượng là **giả thuyết André–Oort** (cho đa tạp modular Siegel, rồi mở rộng ra toàn bộ đa tạp Shimura) và **giả thuyết Griffiths** về tính đại số của ảnh ánh xạ chu kỳ.
+Vậy mà trong hai thập kỷ gần đây, một khái niệm bắt nguồn từ logic toán — **tính o-tối tiểu** (*o-minimality*, hay "hình học thuần") — đã trở thành một trong những yếu tố quyết định vạn năng mạnh nhất của hình học số học hiện đại. **Jacob Tsimerman** (Đại học Toronto) nhận **Huy chương Fields 2026** chính vì vai trò trung tâm trong cuộc cách mạng đó: biến tính o-tối tiểu thành phương pháp nền tảng của hình học số học và hình học đại số phức, đồng thời cùng các cộng sự chinh phục hai giả thuyết biểu tượng là **giả thuyết André–Oort** (cho đa tạp modular Siegel, rồi mở rộng ra toàn bộ đa tạp Shimura) và **giả thuyết Griffiths** về tính đại số của ảnh ánh xạ chu kỳ.
 
 **Trích dẫn ngắn của IMU:**  
 For his contribution in the recasting of o-minimality as a fundamental method of arithmetic and complex algebraic geometry, and his role in the proof of many central conjectures including Griffiths’ conjecture on the algebraicity of images of the period maps, and the André–Oort conjecture for Siegel modular varieties.
@@ -27,7 +27,7 @@ For his contribution in the recasting of o-minimality as a fundamental method of
 Giả thuyết André–Oort là trường hợp trọng tâm của chương trình **Zilber–Pink** về *giao không điển hình*:
 
 <div class="textbook-statement" markdown="1">
-**Giả thuyết André–Oort.** Nếu một đa tạp con đại số $$V \subset S$$ chứa một tập điểm đặc biệt trù mật theo Zariski ("quá nhiều" điểm đặc biệt.), thì bản thân $$V$$ **bắt buộc phải là một đa tạp con đặc biệt**.
+**Giả thuyết André–Oort.** Nếu một đa tạp con đại số $$V \subset S$$ chứa một tập điểm đặc biệt trù mật theo Zariski ("quá nhiều" điểm đặc biệt), thì bản thân $$V$$ **bắt buộc phải là một đa tạp con đặc biệt**.
 </div>
 
 Song song đó, **Giả thuyết Griffiths** hỏi về **ánh xạ chu kỳ** (*period map*) gắn mỗi đa tạp trong một họ đại số với tọa độ là các tích phân siêu việt (như tích phân elliptic $$\int_\gamma \frac{dx}{y}$$): dù xây bằng giải tích siêu việt, ảnh của ánh xạ chu kỳ có luôn là một **tập đại số** không?
@@ -49,16 +49,16 @@ Làm thế nào một định lý từ logic toán (Pila–Wilkie) lại chinh p
 #### Bước 1: Cắt miền cơ bản để "thuần hóa" ánh xạ siêu việt
 Ánh xạ phủ đồng nhất $$\pi: \mathbb{H} \to \mathbb{H}/\mathrm{SL}_2(\mathbb{Z})$$ (như hàm modular $$j(\tau)$$) là hàm tuần hoàn $$j(\tau + 1) = j(\tau)$$ nên **hoang** trên toàn bộ $$\mathbb{H}$$. Nhưng nếu ta cắt lấy đúng một **miền cơ bản** $$\mathcal{F} = \{\tau \in \mathbb{H} : \vert\operatorname{Re}\tau\vert \le 1/2,\; \vert\tau\vert \ge 1\}$$, thì Peterzil–Starchenko (và Bakker–Brunebarbe–Tsimerman cho ánh xạ chu kỳ tổng quát) chứng minh rằng hạn chế $$\pi\vert_{\mathcal{F}}$$ là **định nghĩa được trong cấu trúc o-tối tiểu $$\mathbb{R}_{\mathrm{an,exp}}$$**. Mọi hàm siêu việt phức tạp bỗng trở nên "thuần".
 
-#### Bước 2: Đối đầu hai bất đẳng thức — Đếm điểm Pila–Wilkie vs Quỹ đạo Galois (Bước tiến lớn Tsimerman.)
+#### Bước 2: Đối đầu hai bất đẳng thức — Đếm điểm Pila–Wilkie vs Quỹ đạo Galois (bước tiến của Tsimerman)
 Giả sử đa tạp con $$V$$ chứa nhiều điểm đặc biệt $$x$$. Ta kéo ngược $$V$$ lên miền cơ bản thành tập o-tối tiểu $$Z = \pi^{-1}(V) \cap \mathcal{F}$$; mỗi điểm CM $$x \in V$$ tương ứng với một điểm bậc số học thấp (độ cao $$H$$) trên $$Z$$:
-- **Chặn dưới (Số học — Quỹ đạo Galois):** Nếu $$x$$ là điểm CM với biệt thức $$D$$, các liên hợp Galois của $$x$$ đều nằm trên $$V$$ và số lượng của chúng phải tăng **nhanh theo đa thức** $$D^\delta$$ Suốt nhiều năm, nút thắt khó nhất của André–Oort cho đa tạp modular Siegel $$\mathcal{A}_g$$ là chưa chứng minh được chặn dưới Galois này. Năm 2018, **Jacob Tsimerman** phá vỡ nút thắt đó bằng cách vận dụng công thức Colmez trung bình (Andreatta–Goren–Howard–Madapusi Pera / Yuan–Zhang), chứng minh trọn vẹn **André–Oort cho $$\mathcal{A}_g$$**.
+- **Chặn dưới (Số học — Quỹ đạo Galois):** Nếu $$x$$ là điểm CM với biệt thức $$D$$, các liên hợp Galois của $$x$$ đều nằm trên $$V$$ và số lượng của chúng phải tăng **nhanh theo đa thức** $$D^\delta$$. Suốt nhiều năm, nút thắt khó nhất của André–Oort cho đa tạp modular Siegel $$\mathcal{A}_g$$ là chưa chứng minh được chặn dưới Galois này. Năm 2018, **Jacob Tsimerman** phá vỡ nút thắt đó bằng cách vận dụng công thức Colmez trung bình (Andreatta–Goren–Howard–Madapusi Pera / Yuan–Zhang), chứng minh trọn vẹn **André–Oort cho $$\mathcal{A}_g$$**.
 - **Chặn trên (Logic — Pila–Wilkie):** Trên phần siêu việt của $$Z$$, số điểm độ cao $$\le D$$ lại tăng **chậm hơn mọi lũy thừa** $$D^\varepsilon$$
 
 #### Bước 3: Cuộc đụng độ ép ra mảnh đại số & Định lý Ax–Schanuel hàm
 Vì $$D^\delta \gg D^\varepsilon$$ khi $$D$$ lớn, hai bất đẳng thức đụng độ nảy lửa — cách duy nhất để không mâu thuẫn là tập o-tối tiểu $$Z$$ **bắt buộc phải chứa một mảnh đại số thực sự** (không nằm trong phần siêu việt). Sau đó, bằng phiên bản hàm của **định lý siêu việt Ax–Schanuel** (Mok–Pila–Tsimerman), mảnh đại số ấy bị ép phải là một **đa tạp con đặc biệt**.
 
 #### Bước 4: Nâng o-minimality thành công cụ của Lý thuyết Hodge (Giả thuyết Griffiths)
-Cùng với **Benjamin Bakker và Yohan Brunebarbe**, Tsimerman phát hiện tính o-tối tiểu còn mạnh hơn cả việc đếm điểm: họ chứng minh một phiên bản **Định lý Chow cho không gian giải tích định nghĩa được** (nếu một tập giải tích phức định nghĩa được trong cấu trúc o-tối tiểu thì nó tự động mang cấu trúc đại số.). Áp dụng định lý này cho ảnh của **ánh xạ chu kỳ** (đã được họ chứng minh định nghĩa được trong $$\mathbb{R}_{\mathrm{an,exp}}$$), họ chứng minh trọn vẹn **Giả thuyết Griffiths** về tính đại số của ảnh ánh xạ chu kỳ.
+Cùng với **Benjamin Bakker và Yohan Brunebarbe**, Tsimerman phát hiện tính o-tối tiểu còn mạnh hơn cả việc đếm điểm: họ chứng minh một phiên bản **Định lý Chow cho không gian giải tích định nghĩa được** (nếu một tập giải tích phức định nghĩa được trong cấu trúc o-tối tiểu thì nó tự động mang cấu trúc đại số). Áp dụng định lý này cho ảnh của **ánh xạ chu kỳ** (đã được họ chứng minh định nghĩa được trong $$\mathbb{R}_{\mathrm{an,exp}}$$), họ chứng minh trọn vẹn **Giả thuyết Griffiths** về tính đại số của ảnh ánh xạ chu kỳ.
 
 Tóm tắt toàn bộ cây cầu:
 

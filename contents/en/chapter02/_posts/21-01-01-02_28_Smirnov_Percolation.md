@@ -7,9 +7,9 @@ lang: en
 categories:
 - chapter02
 ---
-Spread out an enormous honeycomb board made of millions of hexagonal tiles, and flip a fair coin for each tile: heads paints it **yellow**, tails paints it **blue**. Now step far back until the individual hexagons blur into a continuous picture, and ask: what determines the probability of finding a continuous yellow path connecting the left boundary of a shape to the right? Statistical physicists predicted a miracle: right at the critical threshold $$p_c = 1/2$$, the random pattern **forgets** its hexagonal grid completely and becomes **conformally invariant**—bend the domain by any angle-preserving complex-analytic map, and the crossing probability stays unchanged.
+Spread out an enormous honeycomb board made of millions of hexagonal tiles, and flip a fair coin for each tile: heads paints it **yellow**, tails paints it **blue**. Now step far back until the individual hexagons blur into a continuous picture, and ask: what determines the probability of finding a continuous yellow path connecting the left boundary of a shape to the right? Statistical physicists predicted that right at the critical threshold $$p_c = 1/2$$, the random pattern **forgets** its hexagonal grid completely and becomes **conformally invariant**—bend the domain by any angle-preserving complex-analytic map, and the crossing probability stays unchanged.
 
-For decades, that dream had not a single rigorous proof for any concrete lattice model. In 2001, in a breathtaking **6-page paper**, **Stanislav Smirnov** proved Cardy’s formula and conformal invariance for critical site percolation on the triangular lattice—and then invented **discrete holomorphic fermions** to conquer the **planar Ising model**. In 2010, he received the **Fields Medal**:
+For decades, that dream had not a single rigorous proof for any concrete lattice model. In 2001, in a **6-page paper**, **Stanislav Smirnov** proved Cardy’s formula and conformal invariance for critical site percolation on the triangular lattice—and then invented **discrete holomorphic fermions** to conquer the **planar Ising model**. In 2010, he received the **Fields Medal**:
 
 > “For the proof of conformal invariance of percolation and the planar Ising model in statistical physics.”  
 > — [IMU, Fields Medals 2010](https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2010)

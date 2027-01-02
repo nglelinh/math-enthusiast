@@ -9,7 +9,7 @@ categories:
 ---
 Hãy đặt hai bức tranh vật lý tưởng chừng trái ngược nhau cạnh nhau. Bức tranh thứ nhất là một bình khí loãng: hàng tỷ tỷ phân tử bay hỗn loạn và va chạm chan chát vào nhau, sinh ra entropy và dần đưa khí về trạng thái cân bằng Maxwell. Bức tranh thứ hai là một đám mây **plasma** nóng rực ngoài không gian: các hạt tích điện loãng đến mức **hầu như không bao giờ va chạm**, phương trình chuyển động hoàn toàn thuận nghịch theo thời gian và entropy *không hề tăng*. Ấy vậy mà năm 1946, **Lev Landau** tiên đoán một nghịch lý đáng chú ý: thả một dao động điện trường vào đám mây plasma không va chạm đó, điện trường vĩ mô vẫn tự động **tắt dần theo hàm mũ** như thể có ma sát.
 
-Suốt hơn 60 năm, câu hỏi liệu "ma sát không va chạm" kỳ lạ đó có sống sót khi giữ lại số hạng **phi tuyến** thực sự hay không — và tốc độ tiến về cân bằng của một chất khí **không thuần nhất** theo phương trình Boltzmann nhanh đến mức nào — là hai thách thức lớn của lý thuyết động học. Năm 2010, **Cédric Villani** nhận **Huy chương Fields**:
+Suốt hơn 60 năm, câu hỏi liệu "ma sát không va chạm" đó có sống sót khi giữ lại số hạng **phi tuyến** thực sự hay không — và tốc độ tiến về cân bằng của một chất khí **không thuần nhất** theo phương trình Boltzmann nhanh đến mức nào — là hai thách thức lớn của lý thuyết động học. Năm 2010, **Cédric Villani** nhận **Huy chương Fields**:
 
 > “For his proofs of nonlinear Landau damping and convergence to equilibrium for the Boltzmann equation.”  
 > — [IMU, Fields Medals 2010](https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2010)
@@ -38,7 +38,7 @@ $$
 f(t, x, v) = \frac{1}{\sqrt{2\pi}} e^{-v^2/2}\bigl(1 + \varepsilon\cos(x - vt)\bigr).
 $$
 
-Nhìn vào $$f(t,x,v)$$: biên độ dao động vẫn y nguyên là $$\varepsilon$$ (không hề mất năng lượng, hoàn toàn thuận nghịch.), nhưng khi $$t$$ lớn, $$\cos(x - vt)$$ **dao động cực kỳ nhanh theo biến $$v$$** (tần số bằng $$t$$).
+Nhìn vào $$f(t,x,v)$$: biên độ dao động vẫn y nguyên là $$\varepsilon$$ (không hề mất năng lượng, hoàn toàn thuận nghịch), nhưng khi $$t$$ lớn, $$\cos(x - vt)$$ **dao động cực kỳ nhanh theo biến $$v$$** (tần số bằng $$t$$).
 
 **Bước 2 — Tính mật độ không gian quan sát được $$\rho(t, x)$$:** Lấy tích phân Gauss quen thuộc $$\frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty} e^{-v^2/2}\cos(vt)\,dv = e^{-t^2/2}$$, ta thu được ngay:
 
@@ -46,7 +46,7 @@ $$
 \rho(t, x) = \int_{-\infty}^{\infty} f(t,x,v)\,dv = 1 + \varepsilon\,e^{-t^2/2}\cos x!
 $$
 
-Hãy ngắm công thức đó: biên độ sóng mật độ (và kéo theo điện trường sinh ra bởi nó) **tắt nhanh hơn cả hàm mũ** theo $$e^{-t^2/2}$$ Không có va chạm, không tăng entropy — chỉ thuần túy do phép lấy trung bình theo vận tốc đã triệt tiêu các dao động siêu nhanh của **trộn pha**. (Khi bật lại điện trường tự hợp $$E[f]$$ trong Vlasov–Poisson tuyến tính hóa, **Lev Landau (1946)** chứng minh tốc độ tắt dần là hàm mũ $$e^{-\lambda t}$$.)
+Hãy ngắm công thức đó: biên độ sóng mật độ (và kéo theo điện trường sinh ra bởi nó) **tắt nhanh hơn cả hàm mũ** theo $$e^{-t^2/2}$$. Không có va chạm, không tăng entropy — chỉ thuần túy do phép lấy trung bình theo vận tốc đã triệt tiêu các dao động siêu nhanh của **trộn pha**. (Khi bật lại điện trường tự hợp $$E[f]$$ trong Vlasov–Poisson tuyến tính hóa, **Lev Landau (1946)** chứng minh tốc độ tắt dần là hàm mũ $$e^{-\lambda t}$$.)
 
 ---
 
@@ -67,11 +67,11 @@ Trong ví dụ trên, các sợi $$f(t, x, v)$$ dao động ngày càng nhanh th
 **Clément Mouhot và Cédric Villani** chứng minh rằng nếu nhiễu ban đầu quanh trạng thái cân bằng ổn định là đủ nhỏ và có độ chính quy **giải tích** (hoặc trong lớp **Gevrey** đủ cao, với thế tương tác không kỳ dị hơn Coulomb/Newton), thì tắt dần Landau phi tuyến **vẫn đúng với tốc độ hàm mũ**. Chiến lược của họ gồm 3 mũi nhọn:
 - Theo dõi các chuẩn giải tích (đo bán kính hội tụ thu hẹp dần theo thời gian) dọc theo dòng vận chuyển tự do — biến tắt dần thành sự chuyển dịch chính quy sang tần số cao;
 - Chặn định lượng chuỗi tiếng vọng plasma để chứng minh lớp giải tích/Gevrey đủ mạnh để dập tắt chúng trước khi kịp bùng nổ;
-- Dùng sơ đồ lặp kiểu **Newton–KAM** để khóa nghiệm phi tuyến toàn cục. *(Lưu ý: định lý là kết quả chung **Mouhot–Villani**, và ở lớp chính quy Sobolev thấp, tiếng vọng thực sự có thể phá hỏng sự tắt dần.)*
+- Dùng sơ đồ lặp kiểu **Newton–KAM** để khóa nghiệm phi tuyến toàn cục. *(Lưu ý: định lý là kết quả chung **Mouhot–Villani**, và ở lớp chính quy Sobolev thấp, tiếng vọng thực sự có thể phá hỏng sự tắt dần)*
 
 #### Bước 3: Bẫy "cân bằng địa phương" của phương trình Boltzmann không thuần nhất
 Sang thế giới có va chạm của phương trình Boltzmann trên hộp kín/xuyến, một phân bố có thể đạt dạng hình chuông Maxwell tại *từng điểm $$x$$ riêng lẻ* (làm toán tử va chạm $$Q(f,f) = 0$$ và tốc độ sinh entropy tụt về $$0$$), nhưng nhiệt độ hay mật độ lại **khác nhau giữa các điểm $$x$$** (chưa cân bằng toàn cục).
-Trong bài báo bước ngoặt năm 2005 (*Invent. Math.* 159), **Laurent Desvillettes và Cédric Villani** vượt qua cái bẫy đó: họ chứng minh định lý $$H$$ định lượng (nếu $$f$$ xa cân bằng địa phương thì entropy tăng nhanh) kết hợp với **tính không ổn định của chế độ thủy động lực** (nếu $$f$$ tiến sát cân bằng địa phương không đồng nhất, số hạng vận chuyển $$v\cdot\nabla_x$$ lập tức kéo nó *rời khỏi* lớp cân bằng địa phương, buộc sự sinh entropy bật sáng trở lại.) và bất đẳng thức kiểu Korn — thu được tốc độ hội tụ toàn cục **$$O(t^{-\infty})$$** (nhanh hơn mọi lũy thừa của $$t$$).
+Trong bài báo bước ngoặt năm 2005 (*Invent. Math.* 159), **Laurent Desvillettes và Cédric Villani** vượt qua cái bẫy đó: họ chứng minh định lý $$H$$ định lượng (nếu $$f$$ xa cân bằng địa phương thì entropy tăng nhanh) kết hợp với **tính không ổn định của chế độ thủy động lực** (nếu $$f$$ tiến sát cân bằng địa phương không đồng nhất, số hạng vận chuyển $$v\cdot\nabla_x$$ lập tức kéo nó *rời khỏi* lớp cân bằng địa phương, buộc sự sinh entropy bật sáng trở lại) và bất đẳng thức kiểu Korn — thu được tốc độ hội tụ toàn cục **$$O(t^{-\infty})$$** (nhanh hơn mọi lũy thừa của $$t$$).
 
 #### Bước 4: Ranh giới "có điều kiện" và chương trình Hypocoercivity
 Cần ghi nhận trung thực: định lý **Desvillettes–Villani (2005)** là một định lý **có điều kiện** — giả thiết nghiệm đang xét đủ trơn, suy giảm tốt theo vận tốc và bị chặn dưới dương (không phải lời giải cho bài toán mở về tính chính quy toàn cục không điều kiện với dữ kiện lớn). Từ thành công đó, Villani khái quát hóa thành chuyên khảo *Hypocoercivity* (Memoirs AMS, 2009), biến lập luận "tiêu tán theo $$v$$ + vận chuyển theo $$x$$" thành công cụ tính tốc độ hội tụ tường minh cho cả một họ rộng phương trình động học.
@@ -131,7 +131,7 @@ Lý do Villani nhận Huy chương Fields 2010 rất thuyết phục: ông cùng
 2. **C. Mouhot and C. Villani**, “On Landau damping,” *Acta Math.* 207 (2011), 29–201, arXiv:0904.2760.
 3. **L. Desvillettes and C. Villani**, “On the trend to global equilibrium for spatially inhomogeneous kinetic systems: The Boltzmann equation,” *Invent. Math.* 159 (2005), 245–316.
 4. **C. Villani**, *Hypocoercivity*, Mem. Amer. Math. Soc. 202 (2009), no. 950.
-5. **C. Villani**, *Topics in Optimal Transportation*, Grad. Stud. Math. 58, AMS, 2003; *Optimal Transport: Old and New*, Grundlehren 338, Springer, 2009. (Bối cảnh; không phải citation Fields.)
+5. **C. Villani**, *Topics in Optimal Transportation*, Grad. Stud. Math. 58, AMS, 2003; *Optimal Transport: Old and New*, Grundlehren 338, Springer, 2009. (Bối cảnh; không phải trích dẫn về Fields.)
 6. **C. Villani**, *Théorème vivant*, Grasset, 2012; bản Anh *Birth of a Theorem*, Farrar, Straus and Giroux, 2015. (Hồi ký, không phải bài nghiên cứu.)
 7. Wikipedia, [Cédric Villani](https://en.wikipedia.org/wiki/C%C3%A9dric_Villani); các chương đã dẫn trong tuyển tập.
 

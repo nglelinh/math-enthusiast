@@ -15,7 +15,7 @@ $$
 \liminf_{n\to\infty}(p_{n+1}-p_n) < \infty?
 $$
 
-In April 2013, **Yitang Zhang** stunned the world by proving the answer is yes—with $$H = 70{,}000{,}000$$. Months later, a young postdoc named **James Maynard** (and independently Terence Tao) unveiled a far simpler, astonishingly flexible **multidimensional sieve** that slashed the bound down to $$600$$—and, via the collaborative **Polymath8b** project, all the way to
+In April 2013, **Yitang Zhang** stunned the world by proving the answer is yes—with $$H = 70{,}000{,}000$$. Months later, a young postdoc named **James Maynard** (and independently Terence Tao) unveiled a far simpler, highly flexible **multidimensional sieve** that slashed the bound down to $$600$$—and, via the collaborative **Polymath8b** project, all the way to
 
 $$
 \liminf_{n\to\infty}(p_{n+1}-p_n)\;\le\;246.
@@ -171,7 +171,7 @@ but none of the reverse arrows follows from current theorems. Seeing $$246$$ and
 Maynard’s Fields Medal recognizes a sweeping body of work on the structure of primes, far beyond $$246$$:
 
 - **Large gaps (with Ford, Green, Konyagin, Tao):** Proved that gaps between consecutive primes can be arbitrarily large multiples of $$\frac{\ln p_n \ln\ln p_n \ln\ln\ln\ln p_n}{(\ln\ln\ln p_n)^2}$$, settling a classic Erdős problem by combining hypergraph covering ideas with Maynard’s multidimensional sieve.
-- **Primes with restricted digits (2019):** Proved there are infinitely many prime numbers whose base-10 expansion **never uses the digit 7** (or any single forbidden digit $$d \in \{0,\dots,9\}$$). Numbers missing a digit are astonishingly sparse—up to $$10^N$$, only $$9^N = (10^N)^{0.954\dots}$$ integers survive, a zero-density fractal set. Maynard fused sieve theory with delicate Fourier analysis on base-10 expansions to prove primes still thrive inside it.
+- **Primes with restricted digits (2019):** Proved there are infinitely many prime numbers whose base-10 expansion **never uses the digit 7** (or any single forbidden digit $$d \in \{0,\dots,9\}$$). Numbers missing a digit are very sparse—up to $$10^N$$, only $$9^N = (10^N)^{0.954\dots}$$ integers survive, a zero-density fractal set. Maynard fused sieve theory with delicate Fourier analysis on base-10 expansions to prove primes still thrive inside it.
 - **Duffin–Schaeffer conjecture (with Koukoulopoulos, 2019):** Settled an 80-year-old foundational conjecture in Diophantine approximation using graph-theoretic "GCD graphs" to measure overlap of rational approximations.
 
 ---

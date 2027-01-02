@@ -24,11 +24,11 @@ Hãy xét phương trình $$F(u') = \vert u'(x) \vert - 1 = 0$$ trên $$[-1, 1]$
 Hãy dùng định nghĩa **nghiệm nhớt** của Crandall–Lions kiểm tra từng ứng cử viên ngay tại điểm không khả vi $$x_0 = 0$$:
 1. **Kiểm tra $$u_1(x) = 1 - \vert x \vert$$ tại $$x_0 = 0$$:**
    - *Điều kiện nghiệm dưới* (hàm thử trơn $$\varphi$$ chạm $$u_1$$ từ **phía trên** tại $$0$$): vì đồ thị $$\varphi$$ nằm trên cái lều có hai mái dốc $$+1$$ (bên trái) và $$-1$$ (bên phải), tiếp tuyến của $$\varphi$$ tại đỉnh $$0$$ bắt buộc có độ dốc nằm trong $$[-1, 1]$$, tức $$\vert \varphi'(0) \vert \le 1 \implies \vert \varphi'(0) \vert - 1 \le 0$$. **Đạt.**
-   - *Điều kiện nghiệm trên* (hàm thử trơn $$\varphi$$ chạm $$u_1$$ từ **phía dưới** tại $$0$$): bạn không thể nhét bất kỳ đường cong trơn nào nằm dưới hai mái chụm nhọn lên trên mà chạm được đỉnh $$0$$ Vì *không tồn tại* hàm thử nào như vậy, điều kiện nghiệm trên tự động đúng. **Đạt.**
+   - *Điều kiện nghiệm trên* (hàm thử trơn $$\varphi$$ chạm $$u_1$$ từ **phía dưới** tại $$0$$): ta không thể nhét bất kỳ đường cong trơn nào nằm dưới hai mái chụm nhọn lên trên mà chạm được đỉnh $$0$$. Vì *không tồn tại* hàm thử nào như vậy, điều kiện nghiệm trên tự động đúng. **Đạt.**
    - Kết luận: **$$u_1(x) = 1 - \vert x \vert$$ là một nghiệm nhớt.**
 
 2. **Kiểm tra $$u_2(x) = \vert x \vert - 1$$ tại $$x_0 = 0$$:**
-   - *Điều kiện nghiệm trên* (hàm thử trơn $$\varphi$$ chạm $$u_2$$ từ **phía dưới** tại $$0$$): hãy chọn ngay hàm hằng cực đơn giản $$\varphi(x) \equiv -1$$ Nó chạm đáy chữ V của $$u_2$$ từ phía dưới tại $$x_0 = 0$$ và có đạo hàm $$\varphi'(0) = 0$$. Thay vào phương trình:
+   - *Điều kiện nghiệm trên* (hàm thử trơn $$\varphi$$ chạm $$u_2$$ từ **phía dưới** tại $$0$$): hãy chọn ngay hàm hằng cực đơn giản $$\varphi(x) \equiv -1$$. Nó chạm đáy chữ V của $$u_2$$ từ phía dưới tại $$x_0 = 0$$ và có đạo hàm $$\varphi'(0) = 0$$. Thay vào phương trình:
      $$
      \vert \varphi'(0) \vert - 1 = 0 - 1 = -1 < 0 \quad (\text{vi phạm điều kiện nghiệm trên } \ge 0!).
      $$

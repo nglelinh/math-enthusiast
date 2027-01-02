@@ -7,7 +7,7 @@ lang: vi
 categories:
 - chapter02
 ---
-Hãy hình dung một chiếc bàn bi-a hình đa giác kỳ lạ, và bạn đánh một viên bi lăn mãi không dừng. Quỹ đạo của viên bi sẽ lặp lại một vòng kín, hay dần dần tô kín toàn bộ mặt bàn? Nghe tưởng như một câu đố giải trí, nhưng bài toán bi-a trong đa giác lại dẫn thẳng vào một trong những vùng đất trừu tượng và đẹp đẽ nhất của toán học hiện đại: hình học của **các mặt cong** và **không gian chứa mọi hình dạng có thể có của chúng** — gọi là *không gian mô-đun*.
+Hãy hình dung một chiếc bàn bi-a hình đa giác, và ta đánh một viên bi lăn mãi không dừng. Quỹ đạo của viên bi sẽ lặp lại một vòng kín, hay dần dần tô kín toàn bộ mặt bàn? Nghe tưởng như một câu đố giải trí, nhưng bài toán bi-a trong đa giác lại dẫn thẳng vào một trong những vùng đất trừu tượng và đẹp đẽ nhất của toán học hiện đại: hình học của **các mặt cong** và **không gian chứa mọi hình dạng có thể có của chúng**, gọi là *không gian mô-đun*.
 
 Năm 2014, **Maryam Mirzakhani** trở thành **người phụ nữ đầu tiên** trong lịch sử nhận **Huy chương Fields**, nhờ những đóng góp có ý nghĩa lớn cho **động lực học và hình học** của **mặt Riemann** và **không gian mô-đun** của chúng. Thay vì coi không gian mô-đun như một khái niệm trừu tượng chỉ để định nghĩa, công trình của bà đã biến "vũ trụ của mọi hình dạng" thành một đối tượng vừa **tính toán được** (đo được thể tích, đếm được số đường cong khép kín) vừa **nghiên cứu được bằng hệ động lực** (theo dõi các dòng chuyển động và tính hỗn loạn đều khắp), bắc một cây cầu rực rỡ giữa hình học hyperbolic, lý thuyết Teichmüller và hệ động lực.
 
@@ -17,7 +17,7 @@ Năm 2014, **Maryam Mirzakhani** trở thành **người phụ nữ đầu tiên
 
 ## 1. Mặt Riemann, đường trắc địa đơn và tọa độ $$6g - 6$$
 
-Một **mặt Riemann đóng** giống $$g$$ có đặc trưng Euler $$\chi = 2 - 2g$$. Với $$g \ge 2$$, $$\chi < 0$$ nên mặt mang metric hyperbolic độ cong $$-1$$. **Đường trắc địa đóng đơn** là vòng khép kín ngắn nhất địa phương và **không tự cắt** — hãy hình dung một sợi dây chun căng ôm chặt lấy một cái eo trên chiếc bánh vòng nhiều lỗ.
+Một **mặt Riemann đóng** giống $$g$$ có đặc trưng Euler $$\chi = 2 - 2g$$. Với $$g \ge 2$$, $$\chi < 0$$ nên mặt mang metric hyperbolic độ cong $$-1$$. **Đường trắc địa đóng đơn** là vòng khép kín ngắn nhất địa phương và **không tự cắt**. Hãy hình dung một sợi dây chun căng ôm chặt lấy một cái eo trên chiếc bánh vòng nhiều lỗ.
 
 **Không gian Teichmüller** $$\mathcal{T}_g$$ tham số hóa các mặt hyperbolic *được đánh dấu* (nhớ rõ nhãn của từng đường cong). **Không gian mô-đun** $$\mathcal{M}_g = \mathcal{T}_g / \mathrm{Mod}_g$$ là thương theo **nhóm lớp ánh xạ** $$\mathrm{Mod}_g$$ (bỏ đi nhãn đánh dấu, chỉ giữ lại hình dạng thuần túy).
 
@@ -25,7 +25,7 @@ Một **mặt Riemann đóng** giống $$g$$ có đặc trưng Euler $$\chi = 2 
 Hãy cắt chiếc bánh vòng $$g$$ lỗ dọc theo các đường tròn rời nhau thành những mảnh cơ bản nhất không thể cắt tiếp được: mỗi mảnh là một **"chiếc quần"** (*pair of pants* — mặt cầu khoét 3 lỗ có đặc trưng Euler $$\chi = 2 - 3 = -1$$).
 - Vì đặc trưng Euler cộng được khi dán dọc đường tròn ($$\chi(S^1) = 0$$), mặt giống $$g$$ (có $$\chi = 2 - 2g$$) tách thành đúng **$$2g - 2$$ chiếc quần**.
 - Mỗi chiếc quần có 3 ống biên, nên tổng số ống biên là $$3(2g - 2) = 6g - 6$$. Vì cứ 2 ống dán vào nhau tạo thành 1 đường cắt, ta có đúng **$$3g - 3$$ đường cắt**.
-- Hình học hyperbolic của mỗi chiếc quần được xác định duy nhất bởi độ dài 3 đường biên. Vậy $$3g - 3$$ đường cắt cho **$$3g - 3$$ tham số độ dài** $$(\ell_1, \dots, \ell_{3g-3})$$. Khi dán hai ống lại, tại mỗi đường dán ta được quyền *xoay lệch* một góc tùy ý — thêm **$$3g - 3$$ tham số góc xoắn** $$(\theta_1, \dots, \theta_{3g-3})$$.
+- Hình học hyperbolic của mỗi chiếc quần được xác định duy nhất bởi độ dài 3 đường biên. Vậy $$3g - 3$$ đường cắt cho **$$3g - 3$$ tham số độ dài** $$(\ell_1, \dots, \ell_{3g-3})$$. Khi dán hai ống lại, tại mỗi đường dán ta được quyền *xoay lệch* một góc tùy ý, thêm **$$3g - 3$$ tham số góc xoắn** $$(\theta_1, \dots, \theta_{3g-3})$$.
 
 Tổng cộng: $$(3g - 3) + (3g - 3) = \mathbf{6g - 6}$$ tham số thực (**tọa độ Fenchel–Nielsen**). Thử với mặt 2 lỗ ($$g = 2$$): ta cắt theo **3 đường tròn** thành **2 chiếc quần**, được đúng $$3 + 3 = 6$$ tọa độ.
 
@@ -51,7 +51,7 @@ $$
 N_X(L) \;\sim\; c_X\, L^{6g-6} \qquad (L \to \infty).
 $$
 
-Số mũ $$6g-6$$ khớp tuyệt đối với số chiều thực của không gian mô-đun (bậc $$6$$ với mặt 2 lỗ, bậc $$12$$ với mặt 3 lỗ.). Hơn thế nữa, Mirzakhani tính được cả **tỷ lệ chính xác** giữa các kiểu tô pô: chẳng hạn trên mặt 2 lỗ, tỷ lệ giữa đường trắc địa đơn *cắt mặt thành hai mảnh rời* so với đường *không tách mặt* là một con số hữu tỷ đẹp tuyệt đối — đúng bằng **$$1/48$$** (suy trực tiếp từ tỷ số thể tích không gian mô-đun).
+Số mũ $$6g-6$$ khớp tuyệt đối với số chiều thực của không gian mô-đun (bậc $$6$$ với mặt 2 lỗ, bậc $$12$$ với mặt 3 lỗ). Hơn thế nữa, Mirzakhani tính được cả **tỷ lệ chính xác** giữa các kiểu tô pô: chẳng hạn trên mặt 2 lỗ, tỷ lệ giữa đường trắc địa đơn *cắt mặt thành hai mảnh rời* so với đường *không tách mặt* là một số hữu tỷ, đúng bằng **$$1/48$$** (suy trực tiếp từ tỷ số thể tích không gian mô-đun).
 
 ---
 
@@ -69,18 +69,18 @@ $$
 Lấy lũy thừa ngoài của $$\omega_{\mathrm{WP}}$$ cho ta một phần tử thể tích tự nhiên trên không gian mô-đun $$\mathcal{M}_{g,n}(L_1, \dots, L_n)$$ (các mặt giống $$g$$ có $$n$$ biên độ dài $$L_1, \dots, L_n$$), với tổng thể tích ký hiệu là $$V_{g,n}(L_1, \dots, L_n)$$.
 
 #### Bước 2: Đồng nhất thức McShane tổng quát và Công thức đệ quy Mirzakhani
-Để tính $$V_{g,n}(L_1, \dots, L_n)$$, Mirzakhani chọn một đường biên $$L_1$$, bắn các tia trắc địa vuông góc từ $$L_1$$ vào bên trong mặt và xem tia nào tự cắt trước. Điều đó tách biên $$L_1$$ thành một tổng các khoảng xác suất ứng với các "chiếc quần" chứa $$L_1$$ — cho ra **đồng nhất thức McShane tổng quát**. Lấy tích phân đồng nhất thức này trên toàn bộ không gian mô-đun biến phép cắt một chiếc quần thành **công thức đệ quy** tính $$V_{g,n}$$ từ các mặt đơn giản hơn (giảm $$g$$ hoặc $$n$$).
+Để tính $$V_{g,n}(L_1, \dots, L_n)$$, Mirzakhani chọn một đường biên $$L_1$$, bắn các tia trắc địa vuông góc từ $$L_1$$ vào bên trong mặt và xem tia nào tự cắt trước. Điều đó tách biên $$L_1$$ thành một tổng các khoảng xác suất ứng với các "chiếc quần" chứa $$L_1$$, cho ra **đồng nhất thức McShane tổng quát**. Lấy tích phân đồng nhất thức này trên toàn bộ không gian mô-đun biến phép cắt một chiếc quần thành **công thức đệ quy** tính $$V_{g,n}$$ từ các mặt đơn giản hơn (giảm $$g$$ hoặc $$n$$).
 
-**Ví dụ cầm tay để tự kiểm tra:** Với mặt xuyến khoét 1 lỗ ($$g = 1, n = 1$$) có biên dài $$L$$, công thức đệ quy Mirzakhani cho ra đa thức bậc hai tuyệt đẹp:
+**Ví dụ cầm tay để tự kiểm tra:** Với mặt xuyến khoét 1 lỗ ($$g = 1, n = 1$$) có biên dài $$L$$, công thức đệ quy Mirzakhani cho ra đa thức bậc hai:
 
 $$
 V_{1,1}(L) = \frac{1}{24}\bigl(L^2 + 4\pi^2\bigr).
 $$
 
-Thử cho $$L \to 0$$ (lỗ biên co về một đỉnh nhọn cusp): ta thu được $$V_{1,1}(0) = \frac{\pi^2}{6}$$, trùng khít với thể tích cổ điển của không gian mô-đun mặt xuyến. Tổng quát hơn, Mirzakhani chứng minh mọi $$V_{g,n}(L_1, \dots, L_n)$$ đều là **đa thức theo $$L_1^2, \dots, L_n^2$$** — và các hệ số bậc cao nhất của đa thức đó chính là các số giao trên không gian mô-đun (từ đó bà cho một chứng minh hình học mới cực ngắn cho **giả thuyết Witten–Kontsevich** trong vật lý hấp dẫn lượng tử 2D.).
+Thử cho $$L \to 0$$ (lỗ biên co về một đỉnh nhọn cusp): ta thu được $$V_{1,1}(0) = \frac{\pi^2}{6}$$, trùng khít với thể tích cổ điển của không gian mô-đun mặt xuyến. Tổng quát hơn, Mirzakhani chứng minh mọi $$V_{g,n}(L_1, \dots, L_n)$$ đều là **đa thức theo $$L_1^2, \dots, L_n^2$$**, và các hệ số bậc cao nhất của đa thức đó chính là các số giao trên không gian mô-đun (từ đó bà cho một chứng minh hình học mới cực ngắn cho **giả thuyết Witten–Kontsevich** trong vật lý hấp dẫn lượng tử 2D).
 
 #### Bước 3: Chuyển đổi "đếm trên một mặt" thành "tích phân trên không gian mô-đun"
-Cố định một kiểu tô pô đường cong $$\gamma$$. Trên mỗi mặt $$X \in \mathcal{M}_g$$, hàm $$s_\gamma(X) = \#\{\text{ảnh của } \gamma \text{ có độ dài} \le L\}$$ rất khó tính trực tiếp. Nhưng nếu lấy **tích phân** hàm đó trên toàn bộ $$\mathcal{M}_g$$, ta có thể đổi thứ tự tích phân (giống mở phủ không gian thương): thay vì cố định mặt rồi cộng theo mọi đường cong, ta **cắt mặt dọc theo đường cong độ dài $$\ell \le L$$** rồi lấy tích phân thể tích $$V_{g', n'}(\ell, \ell)$$ của phần mặt còn lại theo $$\ell$$ từ $$0$$ đến $$L$$ Vì $$V_{g', n'}$$ là đa thức bậc $$6g - 8$$ theo $$\ell$$ (cộng thêm yếu tố góc xoắn $$\ell$$ khi dán lại), tích phân $$\int_0^L \ell \cdot \ell^{6g-8}\, d\ell$$ lập tức cho ra đúng bậc **$$L^{6g-6}$$**.
+Cố định một kiểu tô pô đường cong $$\gamma$$. Trên mỗi mặt $$X \in \mathcal{M}_g$$, hàm $$s_\gamma(X) = \#\{\text{ảnh của } \gamma \text{ có độ dài} \le L\}$$ rất khó tính trực tiếp. Nhưng nếu lấy **tích phân** hàm đó trên toàn bộ $$\mathcal{M}_g$$, ta có thể đổi thứ tự tích phân (giống mở phủ không gian thương): thay vì cố định mặt rồi cộng theo mọi đường cong, ta **cắt mặt dọc theo đường cong độ dài $$\ell \le L$$** rồi lấy tích phân thể tích $$V_{g', n'}(\ell, \ell)$$ của phần mặt còn lại theo $$\ell$$ từ $$0$$ đến $$L$$. Vì $$V_{g', n'}$$ là đa thức bậc $$6g - 8$$ theo $$\ell$$ (cộng thêm yếu tố góc xoắn $$\ell$$ khi dán lại), tích phân $$\int_0^L \ell \cdot \ell^{6g-8}\, d\ell$$ lập tức cho ra đúng bậc **$$L^{6g-6}$$**.
 
 #### Bước 4: Dùng tính ergodic của dòng động đất để quay về đúng mặt $$X$$ ban đầu
 Bước 3 cho ta giá trị *trung bình* trên toàn không gian mô-đun $$\mathcal{M}_g$$. Để chứng minh rằng công thức đó đúng cho **từng mặt $$X$$ cố định**, Mirzakhani sử dụng tính **ergodic** của dòng động đất (*earthquake flow*) trên không gian các lá phân đo được: khi $$L \to \infty$$, quỹ đạo các đường cong dài trên $$X$$ phân bố đều đặn khắp không gian mô-đun nên kết quả trên từng mặt $$X$$ khớp đúng với tích phân thể tích.
@@ -113,7 +113,7 @@ Một **phép động đất** (Thurston) biến dạng mặt hyperbolic bằng 
 
 Song song với đó, hãy quay lại **bàn bi-a đa giác** ở đầu bài: mỗi khi viên bi chạm vào một cạnh bàn, thay vì cho viên bi bật lại, ta *lật phản chiếu* cả chiếc bàn qua cạnh đó để viên bi đi thẳng tắp. Dán các bản sao đối xứng ấy lại (ví dụ với bàn bi-a hình tam giác đều hay hình chữ nhật), ta thu được một **mặt phẳng dịch chuyển** (*translation surface*). Nhóm ma trận $$\mathrm{SL}_2(\mathbb{R})$$ tác động tự nhiên lên không gian các mặt phẳng dịch chuyển (kéo giãn một chiều, nén chiều kia).
 
-Trong kiệt tác mệnh danh là **"Định lý Cây đũa thần"** (*Magic Wand Theorem*, 2013), **Alex Eskin và Maryam Mirzakhani** (cùng Amir Mohammadi) đã chứng minh rằng mọi bao đóng quỹ đạo và độ đo bất biến của tác động $$\mathrm{SL}_2(\mathbb{R})$$ đều cực kỳ đẹp và "cứng" (luôn là các đa tạp con affine) — hoàn toàn tương tự định lý Ratner kinh điển trên không gian thuần nhất, dù không gian mô-đun phức tạp hơn rất nhiều.
+Trong kiệt tác mệnh danh là **"Định lý Cây đũa thần"** (*Magic Wand Theorem*, 2013), **Alex Eskin và Maryam Mirzakhani** (cùng Amir Mohammadi) đã chứng minh rằng mọi bao đóng quỹ đạo và độ đo bất biến của tác động $$\mathrm{SL}_2(\mathbb{R})$$ đều cực kỳ đẹp và "cứng" (luôn là các đa tạp con affine), hoàn toàn tương tự định lý Ratner kinh điển trên không gian thuần nhất, dù không gian mô-đun phức tạp hơn rất nhiều.
 
 ---
 

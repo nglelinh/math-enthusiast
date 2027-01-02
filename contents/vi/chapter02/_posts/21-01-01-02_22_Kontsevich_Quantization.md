@@ -7,9 +7,9 @@ lang: vi
 categories:
 - chapter02
 ---
-Đầu thập niên 1990, vật lý lý thuyết liên tiếp ném sang giới toán học những lời tiên đoán gây choáng váng: từ hấp dẫn lượng tử hai chiều, Edward Witten dự đoán các số giao hình học trên không gian moduli đường cong phải tuân theo phương trình sóng nước nông KdV; từ lý thuyết trường lượng tử Chern–Simons, các nhà vật lý gợi ý những tích phân đường tưởng chừng vô nghĩa lại mã hóa toàn bộ bất biến của các nút thắt trong $$\mathbb{R}^3$$; và từ cơ học lượng tử, một câu hỏi mở suốt 20 năm vẫn đứng vững: liệu *mọi* không gian pha Poisson cổ điển đều có thể lượng tử hóa biến dạng được hay không?
+Đầu thập niên 1990, vật lý lý thuyết liên tiếp ném sang giới toán học những lời tiên đoán táo bạo: từ hấp dẫn lượng tử hai chiều, Edward Witten dự đoán các số giao hình học trên không gian moduli đường cong phải tuân theo phương trình sóng nước nông KdV; từ lý thuyết trường lượng tử Chern–Simons, các nhà vật lý gợi ý những tích phân đường tưởng chừng vô nghĩa lại mã hóa toàn bộ bất biến của các nút thắt trong $$\mathbb{R}^3$$; và từ cơ học lượng tử, một câu hỏi mở suốt 20 năm vẫn đứng vững: liệu *mọi* không gian pha Poisson cổ điển đều có thể lượng tử hóa biến dạng được hay không?
 
-**Maxim Kontsevich** bước vào đúng ngã ba giông bão ấy với một thứ vũ khí thống nhất đến kỳ lạ: **tổng có trọng số trên các đồ thị**, trong đó mỗi trọng số là một tích phân trên không gian cấu hình. Ông lần lượt biến cả ba bài toán đó thành định lý toán học chặt chẽ, và nhận **Huy chương Fields 1998**:
+**Maxim Kontsevich** bước vào đúng ngã ba giông bão ấy với một công cụ thống nhất: **tổng có trọng số trên các đồ thị**, trong đó mỗi trọng số là một tích phân trên không gian cấu hình. Ông lần lượt biến cả ba bài toán đó thành định lý toán học chặt chẽ, và nhận **Huy chương Fields 1998**:
 
 > “For his contributions to algebraic geometry, topology, and mathematical physics, including the proof of Witten's conjecture of intersection numbers in moduli spaces of stable curves, construction of the universal Vassiliev invariant of knots, and formal quantization of Poisson manifolds.”
 > — Citation IMU, ICM 1998 (như được ghi trong hồ sơ [Fields Medal](https://www.mathunion.org/imu-awards/fields-medal) và các nguồn tiểu sử chuẩn)
@@ -40,14 +40,14 @@ Hãy tự tay thay hai cặp hàm cực đơn giản vào công thức:
    $$
    q^2 \star p^2 = q^2 p^2 + \frac{i\hbar}{2}(4qp) + \frac{(i\hbar)^2}{8}(2\cdot 2) = q^2 p^2 + 2i\hbar qp - \frac{\hbar^2}{2}.
    $$
-   Bạn có thể tự kiểm tra ngay bằng đại số sơ cấp: $$(q \star q) \star p = q \star (q \star p) = q^2 p + i\hbar q$$ — **tính kết hợp được bảo toàn hoàn hảo.**
+   Ta có thể tự kiểm tra ngay bằng đại số sơ cấp: $$(q \star q) \star p = q \star (q \star p) = q^2 p + i\hbar q$$ — **tính kết hợp được bảo toàn hoàn hảo.**
 
 Công thức Moyal hoạt động dễ dàng như thế chỉ vì các hệ số của móc Poisson $$\pi$$ là **hằng số** (đạo hàm của $$\pi$$ bằng $$0$$). Ngay khi sang một **đa tạp Poisson tổng quát** nơi $$\pi(x)$$ biến thiên theo tọa độ $$x$$ (chẳng hạn $$\{x, y\} = x y$$ hay cấu trúc Lie–Poisson $$\{x_i, x_j\} = \sum c_{ij}^k x_k$$), công thức Moyal gãy ngay ở bậc $$\hbar^2$$ vì tính kết hợp bị phá vỡ bởi các đạo hàm của $$\pi$$
 
 ### Ví dụ 2: Hai số giao đầu tiên của giả thuyết Witten
 Các số giao tautological trên $$\overline{\mathcal{M}}_{g,n}$$ được định nghĩa là $$\langle\tau_{d_1}\cdots\tau_{d_n}\rangle_g = \int_{\overline{\mathcal{M}}_{g,n}} \psi_1^{d_1}\cdots\psi_n^{d_n}$$ (khác $$0$$ chỉ khi $$\sum d_i = 3g - 3 + n$$):
 - Với $$g = 0, n = 3$$: chiều phức là $$3(0) - 3 + 3 = 0$$, không gian $$\overline{\mathcal{M}}_{0,3}$$ chỉ là một điểm duy nhất, nên $$\langle\tau_0^3\rangle_0 = 1$$.
-- Với $$g = 1, n = 1$$: chiều phức là $$3(1) - 3 + 1 = 1$$, và phép tính hình học cho $$\langle\tau_1\rangle_1 = \frac{1}{24}$$ (hệ số $$1/24$$ xuất hiện vì đường cong elliptic có nhóm tự đẳng cấu cấp $$2$$ và liên hệ với dạng modular.).
+- Với $$g = 1, n = 1$$: chiều phức là $$3(1) - 3 + 1 = 1$$, và phép tính hình học cho $$\langle\tau_1\rangle_1 = \frac{1}{24}$$ (hệ số $$1/24$$ xuất hiện vì đường cong elliptic có nhóm tự đẳng cấu cấp $$2$$ và liên hệ với dạng modular).
 
 <div class="textbook-theorem" markdown="1">
 **Giả thuyết Witten (Kontsevich chứng minh năm 1992).** Hàm sinh $$F(t_0, t_1, \ldots)$$ của toàn bộ vô hạn các số giao này thỏa hệ phương trình **KdV**.
@@ -59,7 +59,7 @@ Nghĩa là chỉ từ hai phương trình dây và giãn (ràng buộc Virasoro)
 
 ## 2. Hai phần chính đầu tiên của Fields 1998: Giả thuyết Witten và Tích phân Kontsevich
 
-**1. Chứng minh giả thuyết Witten (1992).** Trong bài báo *Intersection theory on the moduli space of curves and the matrix Airy function* (*Comm. Math. Phys.* 147), Kontsevich dùng định lý **vi phân Strebel** để cắt mỗi mặt Riemann có điểm đánh dấu thành một **đồ thị ruy-băng** (*ribbon graph* — đồ thị có thứ tự cạnh quanh mỗi đỉnh). Phép chia ô bằng đồ thị ruy-băng biến tích phân hình học của các lớp $$\psi$$ trên $$\overline{\mathcal{M}}_{g,n}$$ thành một **tổng trên tất cả các đồ thị ruy-băng bậc 3** — mà theo quy tắc khai triển Feynman, tổng này chính là khai triển tiệm cận của **tích phân ma trận Airy** trên không gian ma trận Hermite $$N\times N$$ Vì tích phân ma trận Airy đã được biết là hàm tau của hệ KdV, giả thuyết Witten được chứng minh trọn vẹn.
+**1. Chứng minh giả thuyết Witten (1992).** Trong bài báo *Intersection theory on the moduli space of curves and the matrix Airy function* (*Comm. Math. Phys.* 147), Kontsevich dùng định lý **vi phân Strebel** để cắt mỗi mặt Riemann có điểm đánh dấu thành một **đồ thị ruy-băng** (*ribbon graph* — đồ thị có thứ tự cạnh quanh mỗi đỉnh). Phép chia ô bằng đồ thị ruy-băng biến tích phân hình học của các lớp $$\psi$$ trên $$\overline{\mathcal{M}}_{g,n}$$ thành một **tổng trên tất cả các đồ thị ruy-băng bậc 3** — mà theo quy tắc khai triển Feynman, tổng này chính là khai triển tiệm cận của **tích phân ma trận Airy** trên không gian ma trận Hermite $$N\times N$$. Vì tích phân ma trận Airy đã được biết là hàm tau của hệ KdV, giả thuyết Witten được chứng minh trọn vẹn.
 
 **2. Bất biến Vassiliev phổ dụng — Tích phân Kontsevich (1993).** **Vassiliev** đưa ra lọc kiểu hữu hạn, còn **Bar-Natan** hệ thống hóa phần tổ hợp gồm **sơ đồ dây** (*chord diagrams*) và **hệ trọng số** (như từ đại số Lie $$\mathfrak{sl}_2$$ sinh ra đa thức Jones). Kontsevich xây dựng công cụ giải tích **phổ dụng** biến *mọi* hệ trọng số thành một bất biến nút thật: nhúng nút $$K$$ vào $$\mathbb{C} \times \mathbb{R}$$ và lấy **tích phân lặp** của dạng vi phân logarit $$\frac{dz_j - dz'_j}{z_j - z'_j}$$ trên không gian cấu hình các điểm cắt nút tại các độ cao $$t_1 < \cdots < t_m$$. Ở bậc $$m = 1$$, nó thu về đúng **tích phân số móc nối Gauss** cổ điển; ở mọi bậc, nó là hiện thực toán học chặt chẽ của chuỗi nhiễu loạn Chern–Simons mà Witten từng gợi ý. Mọi bất biến kiểu hữu hạn (kể cả đa thức Jones, HOMFLY-PT) đều thu được từ tích phân Kontsevich.
 
@@ -86,7 +86,7 @@ Kontsevich nhìn cả hai phía — "cấu trúc Poisson" và "tích sao kết h
 Theo định lý Hochschild–Kostant–Rosenberg (HKR), đối đồng điều của $$D_{\mathrm{poly}}$$ đẳng cấu với $$T_{\mathrm{poly}}$$, nhưng ánh xạ HKR thông thường lại *không* bảo toàn móc Lie.
 
 #### Bước 3: Định lý hình thức (Formality Theorem)
-Kontsevich chứng minh rằng tuy ánh xạ HKR tuyến tính không bảo toàn móc Lie, ta có thể bổ sung các số hạng phi tuyến bậc cao $$U_1, U_2, U_3, \ldots$$ để dựng một **tựa đẳng cấu $$L_\infty$$** từ $$T_{\mathrm{poly}}$$ sang $$D_{\mathrm{poly}}$$ Hệ quả tức thì: mọi phần tử Maurer–Cartan bên phía hình học (mọi cấu trúc Poisson $$\pi$$) tự động được đẩy sang một phần tử Maurer–Cartan bên phía đại số (một **tích sao kết hợp**), và lớp tương đương của tích sao tương ứng **1–1** với lớp tương đương của các cấu trúc Poisson hình thức.
+Kontsevich chứng minh rằng tuy ánh xạ HKR tuyến tính không bảo toàn móc Lie, ta có thể bổ sung các số hạng phi tuyến bậc cao $$U_1, U_2, U_3, \ldots$$ để dựng một **tựa đẳng cấu $$L_\infty$$** từ $$T_{\mathrm{poly}}$$ sang $$D_{\mathrm{poly}}$$. Hệ quả tức thì: mọi phần tử Maurer–Cartan bên phía hình học (mọi cấu trúc Poisson $$\pi$$) tự động được đẩy sang một phần tử Maurer–Cartan bên phía đại số (một **tích sao kết hợp**), và lớp tương đương của tích sao tương ứng **1–1** với lớp tương đương của các cấu trúc Poisson hình thức.
 
 #### Bước 4: Công thức đồ thị tường minh trên nửa mặt phẳng trên Poincaré
 Điều khiến cả giới toán học sững sờ là Kontsevich viết ra **công thức đóng tường minh** cho từng số hạng $$\hbar^n B_n(f,g)$$ trên $$\mathbb{R}^d$$:
@@ -95,7 +95,7 @@ $$
 f \star g = fg + \sum_{n=1}^{\infty} \frac{\hbar^n}{n!} \sum_{\Gamma \in G_n} w_\Gamma \, B_{\Gamma, \pi}(f, g).
 $$
 
-Mỗi đồ thị có hướng $$\Gamma$$ có $$n$$ đỉnh nội (đặt $$\pi$$) và $$2$$ đỉnh biên (đặt $$f, g$$), sinh ra một toán tử song vi phân $$B_{\Gamma,\pi}(f,g)$$. Còn con số trọng số $$w_\Gamma$$ là một tích phân hoàn toàn tường minh của các góc cực hyperbolic trên không gian cấu hình $$n$$ điểm nằm trong **nửa mặt phẳng trên** $$\mathbb{H}$$ Chính định lý Stokes trên biên không gian cấu hình chứng minh các trọng số $$w_\Gamma$$ thỏa đúng điều kiện kết hợp ở mọi bậc $$\hbar^n$$
+Mỗi đồ thị có hướng $$\Gamma$$ có $$n$$ đỉnh nội (đặt $$\pi$$) và $$2$$ đỉnh biên (đặt $$f, g$$), sinh ra một toán tử song vi phân $$B_{\Gamma,\pi}(f,g)$$. Còn con số trọng số $$w_\Gamma$$ là một tích phân hoàn toàn tường minh của các góc cực hyperbolic trên không gian cấu hình $$n$$ điểm nằm trong **nửa mặt phẳng trên** $$\mathbb{H}$$. Chính định lý Stokes trên biên không gian cấu hình chứng minh các trọng số $$w_\Gamma$$ thỏa đúng điều kiện kết hợp ở mọi bậc $$\hbar^n$$.
 
 Tóm tắt sợi chỉ đỏ xuyên suốt cả ba kết quả Fields 1998:
 
@@ -105,7 +105,7 @@ $$
 \text{Đồ thị trên } \mathbb{H} \leftrightarrow \text{Tích sao Poisson}.
 $$
 
-*(Lưu ý chữ **"hình thức"**: kết quả làm việc trên chuỗi lũy thừa hình thức $$\mathbb{R}[\![\hbar]\!]$$, không khẳng định chuỗi hội tụ theo giá trị số thực của $$\hbar$$ hay xây dựng cơ học lượng tử trên không gian Hilbert cho mọi đa tạp Poisson.)*
+*(Lưu ý chữ **"hình thức"**: kết quả làm việc trên chuỗi lũy thừa hình thức $$\mathbb{R}[\![\hbar]\!]$$, không khẳng định chuỗi hội tụ theo giá trị số thực của $$\hbar$$ hay xây dựng cơ học lượng tử trên không gian Hilbert cho mọi đa tạp Poisson)*
 
 ---
 

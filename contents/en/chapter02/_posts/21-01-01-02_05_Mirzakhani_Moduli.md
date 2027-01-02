@@ -7,7 +7,7 @@ lang: en
 categories:
 - chapter02
 ---
-Picture a billiard table shaped like an exotic polygon, and imagine striking a frictionless ball that rolls forever. Will its path close into a periodic loop, or will it eventually paint the entire table evenly? What sounds like a recreational puzzle leads straight into one of the most abstract and breathtaking landscapes of modern mathematics: the geometry of **curved surfaces** and the **space of all possible shapes** they can take—called **moduli space**.
+Picture a billiard table shaped like an exotic polygon, and imagine striking a frictionless ball that rolls forever. Will its path close into a periodic loop, or will it eventually paint the entire table evenly? What sounds like a recreational puzzle leads straight into one of the most abstract areas of modern mathematics: the geometry of **curved surfaces** and the **space of all possible shapes** they can take—called **moduli space**.
 
 In 2014, **Maryam Mirzakhani** (1977–2017) became the **first woman** in history to receive the **Fields Medal**, honored for transforming how mathematicians measure, count, and run dynamical systems on **Riemann surfaces** and their moduli spaces. Rather than treating moduli space as an ethereal abstraction, Mirzakhani made this "universe of shapes" both **computable** (exact recursive formulas for its volumes and curve counts) and **dynamical** (ergodic flows and the celebrated *Magic Wand Theorem* with Alex Eskin), uniting hyperbolic geometry, Teichmüller theory, and ergodic dynamics.
 
@@ -44,14 +44,14 @@ $$
 N_X(L) \;\sim\; c_X\, L^{6g-6} \qquad (L \to \infty).
 $$
 
-The exponent $$6g - 6$$ matches the real dimension of moduli space. Even more remarkably, Mirzakhani determined exact ratios between topological curve types: on a genus-2 surface, a long random simple closed geodesic is **48 times** more likely to be non-separating than to cut the surface into two pieces—a crisp rational ratio read straight off moduli-space volumes.
+The exponent $$6g - 6$$ matches the real dimension of moduli space. Moreover, Mirzakhani determined exact ratios between topological curve types: on a genus-2 surface, a long random simple closed geodesic is **48 times** more likely to be non-separating than to cut the surface into two pieces—a crisp rational ratio read straight off moduli-space volumes.
 
 ---
 
 ## 3. Explanation: From Counting on One Surface to Volumes of Moduli Space
 
 #### Step 1: The Weil–Petersson Volume Form
-By Wolpert's theorem, the **Weil–Petersson (WP)** symplectic form in Fenchel–Nielsen coordinates is astonishingly simple:
+By Wolpert's theorem, the **Weil–Petersson (WP)** symplectic form in Fenchel–Nielsen coordinates is very simple:
 
 $$
 \omega_{\mathrm{WP}} = \sum_{i=1}^{3g-3} d\ell_i \wedge d\theta_i.
@@ -66,7 +66,7 @@ $$
 V_{1,1}(L) = \frac{1}{24}\bigl(L^2 + 4\pi^2\bigr).
 $$
 
-Check the cusp limit $$L \to 0$$: $$V_{1,1}(0) = \frac{\pi^2}{6}$$, recovering the classical WP volume of the modular surface. In general, every $$V_{g,n}(L_1, \dots, L_n)$$ is a **polynomial in $$L_1^2, \dots, L_n^2$$** whose top coefficients encode intersection numbers on moduli space—yielding a breathtaking new geometric proof of the **Witten–Kontsevich conjecture** from 2D quantum gravity.
+Check the cusp limit $$L \to 0$$: $$V_{1,1}(0) = \frac{\pi^2}{6}$$, recovering the classical WP volume of the modular surface. In general, every $$V_{g,n}(L_1, \dots, L_n)$$ is a **polynomial in $$L_1^2, \dots, L_n^2$$** whose top coefficients encode intersection numbers on moduli space—yielding a new geometric proof of the **Witten–Kontsevich conjecture** from 2D quantum gravity.
 
 #### Step 3: Integrating "Curve Counts" Turns into Integrating WP Volumes
 Fix a topological curve type $$\gamma$$. Integrating the count of $$\gamma$$-type curves of length $$\le L$$ over *all* surfaces $$X \in \mathcal{M}_g$$ lets you swap the order of integration: instead of fixing $$X$$ and summing over curves, **cut the surface along a curve of length $$\ell \le L$$** and integrate the volume $$V_{g', n'}(\ell, \ell)$$ of the remaining surface from $$\ell = 0$$ to $$L$$ Since $$V_{g',n'}$$ has degree $$6g - 8$$ in $$\ell$$ (times a twist factor $$\ell$$), $$\int_0^L \ell \cdot \ell^{6g-8}\,d\ell$$ immediately produces the exact exponent **$$L^{6g-6}$$**.

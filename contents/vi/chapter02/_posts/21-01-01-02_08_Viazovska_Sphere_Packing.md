@@ -7,11 +7,11 @@ lang: vi
 categories:
 - chapter02
 ---
-Nếu bạn đi qua một sạp bán cam, bạn sẽ thấy người bán luôn xếp cam theo từng lớp lục giác chồng so le lên nhau. Năm 1611, Johannes Kepler phỏng đoán rằng đó là cách xếp quả cầu đặc nhất có thể trong không gian 3 chiều — nhưng phải mất gần bốn thế kỷ (tới năm 1998), Thomas Hales mới chứng minh được điều ấy nhờ hàng trăm trang lập luận kết hợp với hàng nghìn giờ tính toán trên máy tính. Thế nên khi các nhà toán học hỏi tiếp: *"Vậy trong không gian 4 chiều, 8 chiều, hay 24 chiều thì xếp cầu thế nào là khít nhất?"*, ai cũng nghĩ bài toán sẽ còn khó gấp bội.
+Nếu ta đi qua một sạp bán cam, ta sẽ thấy người bán luôn xếp cam theo từng lớp lục giác chồng so le lên nhau. Năm 1611, Johannes Kepler phỏng đoán rằng đó là cách xếp quả cầu đặc nhất có thể trong không gian 3 chiều, nhưng phải mất gần bốn thế kỷ (tới năm 1998), Thomas Hales mới chứng minh được điều ấy nhờ hàng trăm trang lập luận kết hợp với hàng nghìn giờ tính toán trên máy tính. Thế nên khi các nhà toán học hỏi tiếp: *"Vậy trong không gian 4 chiều, 8 chiều, hay 24 chiều thì xếp cầu thế nào là khít nhất?"*, ai cũng nghĩ bài toán sẽ còn khó gấp bội.
 
 Rồi vào một ngày tháng 3 năm 2016, **Maryna Viazovska** đăng lên arXiv một bài báo chỉ dài hơn 20 trang, tinh tế đến mức khiến cả cộng đồng toán học sững sờ: không cần siêu máy tính kiểm tra hàng nghìn trường hợp, bà chứng minh trọn vẹn rằng lưới đối xứng **$$E_8$$** cho mật độ xếp cầu tối ưu tuyệt đối trong **8 chiều**. Chỉ một tuần sau, cùng bốn cộng sự (Cohn, Kumar, Miller, Radchenko), bà áp dụng cùng ý tưởng đó để giải luôn bài toán trong **24 chiều** với **lưới Leech**. Thành tựu rực rỡ này mang về cho Viazovska **Huy chương Fields 2022**, đưa bà trở thành **người phụ nữ thứ hai** trong lịch sử đoạt giải (sau Maryam Mirzakhani năm 2014).
 
-Điều đáng chú ý nhất của câu chuyện nằm ở cú chuyển ngôn ngữ: thay vì xếp thử vô số quả cầu trong không gian 8 chiều, Viazovska đã dùng **dạng modular** — một công cụ tưởng chỉ sống trong lý thuyết số — để thiết kế một **"hàm kỳ diệu"** trong giải tích Fourier, tự động loại bỏ mọi đối thủ xếp cầu khác chỉ bằng một bất đẳng thức.
+Điều đáng chú ý nhất của câu chuyện nằm ở cú chuyển ngôn ngữ: thay vì xếp thử vô số quả cầu trong không gian 8 chiều, Viazovska đã dùng **dạng modular**, một công cụ tưởng chỉ sống trong lý thuyết số, để thiết kế một **"hàm kỳ diệu"** trong giải tích Fourier, tự động loại bỏ mọi đối thủ xếp cầu khác chỉ bằng một bất đẳng thức.
 
 **Mạch bài học:** Kiến thức cần nhớ (tính tay mật độ 2D và đếm đủ 240 vector của $$E_8$$, công thức tổng Poisson, dạng modular) → Các chiều đã biết & từ đạn đại bác đến mã 5G → Giải thích 4 bước: chặn Cohn–Elkies và cách Viazovska thiết kế "hàm kỳ diệu" → Lưới Leech 24D & tính tối ưu phổ quát.
 
@@ -30,13 +30,13 @@ Rồi vào một ngày tháng 3 năm 2016, **Maryna Viazovska** đăng lên arXi
 | $$n=3$$ | FCC / HCP ($$\pi/\sqrt{18} \approx 74{,}05\%$$): giả thuyết Kepler, Hales (cùng kiểm chứng hình thức) |
 | $$n=8$$ | $$E_8$$ ($$\pi^4/384 \approx 25{,}37\%$$): **Viazovska (2016)** |
 | $$n=24$$ | Leech ($$\pi^{12}/12! \approx 0{,}193\%$$): **Cohn–Kumar–Miller–Radchenko–Viazovska** |
-| $$n$$ tổng quát | Phần lớn còn mở (kể cả chiều 4, 5, 6, 7.); đã có các chặn tiệm cận |
+| $$n$$ tổng quát | Phần lớn còn mở (kể cả chiều 4, 5, 6, 7); đã có các chặn tiệm cận |
 
 ### Từ đạn đại bác đến chuỗi bit (theo lời kể của Tao)
 
 Trong [cuộc trò chuyện với Big Think](https://www.youtube.com/watch?v=OOMx2BHHWtE) cho loạt *Six Math Essentials*, Terence Tao kể về bài toán xếp cầu như một ví dụ tiêu biểu cho chặng đường từ sự tò mò thuần túy đến công nghệ hiện đại. Từ câu hỏi chất đạn đại bác trên tàu thủy của Kepler đến chứng minh có máy tính hỗ trợ của Hales năm 1998, các nhà toán học hỏi tiếp về xếp cầu trong không gian nhiều chiều và trong không gian *rời rạc* gồm các chuỗi bit.
 
-Khi điện thoại gửi tín hiệu số, mỗi thông điệp là một chuỗi bit. Ta muốn các tín hiệu hợp lệ nằm cách đủ xa nhau trong khối lập phương nhiều chiều để nhiễu không làm nhầm lẫn tín hiệu — đó chính là bài toán xếp cầu rời rạc (**mã sửa lỗi**), quyết định giới hạn lý thuyết cho số bit mỗi giây qua một dải tần vô tuyến. Tuy nhiên cần tách bạch: công trình được giải Fields của Viazovska là xếp cầu trong không gian Euclid **liên tục** 8 và 24 chiều, không phải thiết kế mạng 5G. Xem thêm: [Sáu Điều Cốt Yếu]({{ site.baseurl }}/contents/vi/chapter04/04_01_Six_Math_Essentials/); bài thực hành: [Khám phá xếp cầu]({{ site.baseurl }}/contents/vi/chapter07/07_03_Explore_Sphere_Packing/).
+Khi điện thoại gửi tín hiệu số, mỗi thông điệp là một chuỗi bit. Ta muốn các tín hiệu hợp lệ nằm cách đủ xa nhau trong khối lập phương nhiều chiều để nhiễu không làm nhầm lẫn tín hiệu. Đó chính là bài toán xếp cầu rời rạc (**mã sửa lỗi**), quyết định giới hạn lý thuyết cho số bit mỗi giây qua một dải tần vô tuyến. Tuy nhiên cần tách bạch: công trình được giải Fields của Viazovska là xếp cầu trong không gian Euclid **liên tục** 8 và 24 chiều, không phải thiết kế mạng 5G. Xem thêm: [Sáu Điều Cốt Yếu]({{ site.baseurl }}/contents/vi/chapter04/04_01_Six_Math_Essentials/); bài thực hành: [Khám phá xếp cầu]({{ site.baseurl }}/contents/vi/chapter07/07_03_Explore_Sphere_Packing/).
 
 ---
 
@@ -83,7 +83,7 @@ $$
 1 \;=\; f(0) \;\ge\; \underbrace{f(0) + \sum_{x \in \Lambda \setminus \{0\}} f(x)}_{\text{vì } f(x) \le 0 \text{ khi } \|x\| \ge r} \;=\; \frac{1}{\operatorname{Vol}(\mathbb{R}^n/\Lambda)} \underbrace{\left(\hat{f}(0) + \sum_{\xi \in \Lambda^* \setminus \{0\}} \hat{f}(\xi)\right)}_{\ge\, \hat{f}(0)\, =\, 1 \text{ vì } \hat{f} \ge 0} \;\ge\; \frac{1}{\operatorname{Vol}(\mathbb{R}^n/\Lambda)}.
 $$
 
-Suy ra $$\operatorname{Vol}(\mathbb{R}^n/\Lambda) \ge 1$$ — nghĩa là mật độ của **mọi** cách xếp (kể cả không phải lưới, dùng phép lấy trung bình.) đều bị chặn trên bởi $$\operatorname{Vol}(B_{r/2})$$
+Suy ra $$\operatorname{Vol}(\mathbb{R}^n/\Lambda) \ge 1$$, nghĩa là mật độ của **mọi** cách xếp (kể cả không phải lưới, dùng phép lấy trung bình) đều bị chặn trên bởi $$\operatorname{Vol}(B_{r/2})$$
 
 #### Bước 2: Yêu cầu cực ngặt của "Hàm kỳ diệu" (*Magic Function*)
 Để chặn trên này **khớp tuyệt đối** với mật độ của $$E_8$$ (nơi $$r = \sqrt{2}$$ và $$\operatorname{Vol}(\mathbb{R}^8/E_8) = 1$$), cả hai dấu $$\ge$$ ở Bước 1 phải đồng thời trở thành **dấu bằng**. Điều đó ép buộc:
@@ -99,7 +99,7 @@ $$
 a(x) \;=\; \sin^2\!\left(\frac{\pi \|x\|^2}{2}\right) \int_0^\infty \phi(it)\, e^{-\pi \|x\|^2 t}\, dt.
 $$
 
-Điều đáng chú ý xảy ra: điều kiện $$\hat{a} = +a$$ và $$\hat{b} = -b$$ biến đổi chính xác thành **phương trình biến đổi modular** cho hàm $$\phi(\tau)$$ Và vì không gian các dạng gần modular (sinh bởi $$E_2, E_4, E_6$$ và $$\Delta$$) có số chiều cực nhỏ, Viazovska viết ra **công thức tường minh duy nhất** cho $$\phi(\tau)$$ và kiểm tra chặt chẽ các điều kiện dấu bằng giải tích thuần túy.
+Điều đáng chú ý xảy ra: điều kiện $$\hat{a} = +a$$ và $$\hat{b} = -b$$ biến đổi chính xác thành **phương trình biến đổi modular** cho hàm $$\phi(\tau)$$. Và vì không gian các dạng gần modular (sinh bởi $$E_2, E_4, E_6$$ và $$\Delta$$) có số chiều cực nhỏ, Viazovska viết ra **công thức tường minh duy nhất** cho $$\phi(\tau)$$ và kiểm tra chặt chẽ các điều kiện dấu bằng giải tích thuần túy.
 
 #### Bước 4: Định lý tối ưu cho 8D, 24D và Tính tối ưu phổ quát
 <div class="textbook-theorem" markdown="1">
@@ -145,7 +145,7 @@ Video dài khoảng 57 giây (có thuyết minh tiếng Việt): lưới Leech �
 - **Chiều 24:** công trình hợp tác **Cohn–Kumar–Miller–Radchenko–Viazovska** (CKMRV).
 - Bà là **người phụ nữ thứ hai** nhận Huy chương Fields (2022).
 
-**Nghịch lý đáng nhớ:** Quy luật "số chiều càng cao càng khó" bị phá vỡ ngoạn mục ở chiều 8 và 24 — ta vẫn chưa giải nổi chiều 4 hay chiều 5, nhưng lại có chứng minh giải tích tuyệt đối ngắn gọn cho chiều 8 và 24 nhờ tính đối xứng ngoại lệ của $$E_8$$ và Leech. (Lưu ý: **số hôn** — số quả cầu chạm 1 quả cầu, bằng 240 ở 8D và 196.560 ở 24D — có liên hệ nhưng *khác* với mật độ xếp cầu toàn không gian.)
+**Nghịch lý đáng nhớ:** Quy luật "số chiều càng cao càng khó" bị phá vỡ ở chiều 8 và 24: ta vẫn chưa giải nổi chiều 4 hay chiều 5, nhưng lại có chứng minh giải tích tuyệt đối ngắn gọn cho chiều 8 và 24 nhờ tính đối xứng ngoại lệ của $$E_8$$ và Leech. (Lưu ý: **số hôn** — số quả cầu chạm 1 quả cầu, bằng 240 ở 8D và 196.560 ở 24D — có liên hệ nhưng *khác* với mật độ xếp cầu toàn không gian.)
 
 ---
 

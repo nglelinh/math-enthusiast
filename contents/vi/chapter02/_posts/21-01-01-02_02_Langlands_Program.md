@@ -8,7 +8,7 @@ categories:
 - chapter02
 ---
 
-Thử giải phương trình $$x^2 + 1 \equiv 0 \pmod p$$ với vài số nguyên tố đầu: tại $$p = 3$$ và $$7$$ phương trình vô nghiệm, còn tại $$p = 5$$ ($$2^2 + 1 = 5$$) và $$p = 13$$ ($$5^2 + 1 = 26$$) nó có nghiệm — đúng khi $$p \equiv 1 \pmod 4$$. Quy luật sơ cấp đó là trường hợp $$\mathrm{GL}_1$$ của **chương trình Langlands**, vốn nối số nghiệm phương trình đa thức modulo $$p$$ với các đối tượng giải tích điều hòa trên nhóm ma trận. **Ngô Bảo Châu** nhận Huy chương Fields năm 2010 vì chứng minh **Bổ đề Cơ bản** (Fundamental Lemma), bước nền tảng cho công thức vết so sánh hai phía của mạng lưới đối ngẫu này.
+Thử giải phương trình $$x^2 + 1 \equiv 0 \pmod p$$ với vài số nguyên tố đầu: tại $$p = 3$$ và $$7$$ phương trình vô nghiệm, còn tại $$p = 5$$ ($$2^2 + 1 = 5$$) và $$p = 13$$ ($$5^2 + 1 = 26$$) nó có nghiệm, đúng khi $$p \equiv 1 \pmod 4$$. Quy luật sơ cấp đó là trường hợp $$\mathrm{GL}_1$$ của **chương trình Langlands**, vốn nối số nghiệm phương trình đa thức modulo $$p$$ với các đối tượng giải tích điều hòa trên nhóm ma trận. **Ngô Bảo Châu** nhận Huy chương Fields năm 2010 vì chứng minh **Bổ đề Cơ bản** (Fundamental Lemma), bước nền tảng cho công thức vết so sánh hai phía của mạng lưới đối ngẫu này.
 
 ## 1. Chương trình Langlands trong một trang — bắt đầu từ một ví dụ nhỏ
 
@@ -23,7 +23,7 @@ thông qua các hệ **hàm $$L$$** tương thích với nhau.
 
 *Hình. Sơ đồ tương ứng Langlands, với hàm $$L$$ làm liên kết.*
 
-### Hai ví dụ làm từng bước để thấy "phép màu" Langlands
+### Hai ví dụ làm từng bước để thấy sự tương ứng Langlands
 
 1. **Bậc 1 ($$\mathrm{GL}_1$$ — Luật tương hỗ bậc hai):** Hãy xét phương trình đa thức đơn giản $$x^2 + 1 = 0$$ và thử giải nó theo modulo từng số nguyên tố lẻ $$p$$:
    - Với $$p = 3$$: $$0^2+1=1,\ 1^2+1=2,\ 2^2+1=5\equiv 2 \pmod 3$$ → **vô nghiệm**.
@@ -31,19 +31,19 @@ thông qua các hệ **hàm $$L$$** tương thích với nhau.
    - Với $$p = 7$$: thử $$0..6$$ đều không ra $$0 \pmod 7$$ → **vô nghiệm**.
    - Với $$p = 13$$: $$5^2 + 1 = 26 \equiv 0 \pmod{13}$$ → **có nghiệm** ($$x = 5, 8$$).
 
-   Lập bảng dài ra, ta thấy một quy luật kỳ lạ: $$x^2 + 1 \equiv 0 \pmod p$$ có nghiệm khi và chỉ khi $$p \equiv 1 \pmod 4$$ Nói theo ngôn ngữ Langlands: một câu hỏi thuần túy **số học** ("phương trình có nghiệm modulo $$p$$ không?") được điều khiển hoàn toàn bởi một hàm **tuần hoàn** cực kỳ đơn giản theo modulo 4 ($$+1$$ nếu $$p\equiv 1\pmod 4$$, $$-1$$ nếu $$p\equiv 3\pmod 4$$).
+   Lập bảng dài ra, ta thấy một quy luật: $$x^2 + 1 \equiv 0 \pmod p$$ có nghiệm khi và chỉ khi $$p \equiv 1 \pmod 4$$. Nói theo ngôn ngữ Langlands: một câu hỏi thuần túy **số học** ("phương trình có nghiệm modulo $$p$$ không?") được điều khiển hoàn toàn bởi một hàm **tuần hoàn** cực kỳ đơn giản theo modulo 4 ($$+1$$ nếu $$p\equiv 1\pmod 4$$, $$-1$$ nếu $$p\equiv 3\pmod 4$$).
 
-2. **Bậc 2 ($$\mathrm{GL}_2$$ — Đường cong elliptic và dạng modular):** Xét phương trình bậc ba $$E:\ y^2 + y = x^3 - x^2$$. Với mỗi số nguyên tố $$p$$, gọi $$N_p$$ là số cặp $$(x, y) \in \mathbb{F}_p^2$$ thỏa mãn phương trình và đặt độ lệch $$a_p = p - N_p$$. Nếu bạn ngồi lập bảng tính $$a_p$$ cho $$p = 2, 3, 5, 7, 11, \dots$$, bạn nhận được dãy số $$-2, -1, 1, -2, 1, \dots$$ tưởng chừng hỗn loạn. Thế nhưng nếu bạn bung một hàm giải tích thuần túy (một **dạng modular** bậc 2):
+2. **Bậc 2 ($$\mathrm{GL}_2$$ — Đường cong elliptic và dạng modular):** Xét phương trình bậc ba $$E:\ y^2 + y = x^3 - x^2$$. Với mỗi số nguyên tố $$p$$, gọi $$N_p$$ là số cặp $$(x, y) \in \mathbb{F}_p^2$$ thỏa mãn phương trình và đặt độ lệch $$a_p = p - N_p$$. Nếu ta ngồi lập bảng tính $$a_p$$ cho $$p = 2, 3, 5, 7, 11, \dots$$, ta nhận được dãy số $$-2, -1, 1, -2, 1, \dots$$ tưởng chừng hỗn loạn. Thế nhưng nếu ta bung một hàm giải tích thuần túy (một **dạng modular** bậc 2):
 
    $$
    f(q) = q \prod_{n=1}^{\infty} (1 - q^n)^2 (1 - q^{11n})^2 = q - 2q^2 - q^3 + 2q^4 + q^5 + 2q^6 - 2q^7 - 2q^9 - 2q^{10} + q^{11} + \cdots
    $$
 
-   hãy nhìn hệ số đứng trước $$q^p$$: tại $$q^2$$ là $$-2$$, tại $$q^3$$ là $$-1$$, tại $$q^5$$ là $$+1$$, tại $$q^7$$ là $$-2$$, tại $$q^{11}$$ là $$+1$$ — **trùng khít từng con số một** với $$a_p$$ của đường cong elliptic. (Đây chính là nội dung Định lý Modular mà Andrew Wiles và cộng sự chứng minh để giải Định lý lớn Fermat.)
+   hãy nhìn hệ số đứng trước $$q^p$$: tại $$q^2$$ là $$-2$$, tại $$q^3$$ là $$-1$$, tại $$q^5$$ là $$+1$$, tại $$q^7$$ là $$-2$$, tại $$q^{11}$$ là $$+1$$, **trùng khít từng con số một** với $$a_p$$ của đường cong elliptic. (Đây chính là nội dung Định lý Modular mà Andrew Wiles và cộng sự chứng minh để giải Định lý lớn Fermat.)
 
 Langlands dự đoán rằng sự trùng khớp đáng chú ý này không chỉ là may mắn ở bậc 1 hay bậc 2: với **mọi** phương trình đa thức nhiều ẩn và **mọi** nhóm ma trận $$G$$, luôn tồn tại một cuốn từ điển nối thế giới số học với thế giới sóng tự đẳng cấu.
 
-Một hình ảnh dễ nhớ cho toàn bộ bài học: **Langlands** vẽ bản đồ các xa lộ nối số học và giải tích; **lý thuyết nội soi** là quy tắc chuyển làn giữa các nhóm ma trận khác nhau; còn **Bổ đề Cơ bản** là chiếc cầu vượt còn thiếu — chừng nào chưa xây xong chiếc cầu này, hàng loạt tuyến xa lộ chỉ được mở "có điều kiện".
+Một hình ảnh dễ nhớ cho toàn bộ bài học: **Langlands** vẽ bản đồ các xa lộ nối số học và giải tích; **lý thuyết nội soi** là quy tắc chuyển làn giữa các nhóm ma trận khác nhau; còn **Bổ đề Cơ bản** là chiếc cầu vượt còn thiếu: chừng nào chưa xây xong chiếc cầu này, hàng loạt tuyến xa lộ chỉ được mở "có điều kiện".
 
 ---
 
@@ -79,25 +79,25 @@ $$
 
 ### Tại sao lại xuất hiện "lý thuyết nội soi" (Endoscopy)? Hãy xem một ví dụ $$2\times 2$$
 
-Trong nhóm $$\mathrm{GL}_2(\mathbb{R})$$, hai ma trận có cùng đa thức đặc trưng (với hai nghiệm phân biệt) thì luôn đồng dạng với nhau. Nhưng khi chuyển sang nhóm nhỏ hơn một chút là $$\mathrm{SL}_2(\mathbb{R})$$ (các ma trận $$2\times 2$$ thực có định thức bằng 1), một hiện tượng tinh tế bất ngờ xảy ra. Hãy xét hai ma trận quay $$90^\circ$$ ngược chiều nhau:
+Trong nhóm $$\mathrm{GL}_2(\mathbb{R})$$, hai ma trận có cùng đa thức đặc trưng (với hai nghiệm phân biệt) thì luôn đồng dạng với nhau. Nhưng khi chuyển sang nhóm nhỏ hơn một chút là $$\mathrm{SL}_2(\mathbb{R})$$ (các ma trận $$2\times 2$$ thực có định thức bằng 1), một hiện tượng tinh tế xảy ra. Hãy xét hai ma trận quay $$90^\circ$$ ngược chiều nhau:
 
 $$
 \gamma_1 = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}, \qquad \gamma_2 = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}.
 $$
 
-Cả hai đều có định thức $$1$$, vết $$0$$, và cùng đa thức đặc trưng $$\lambda^2 + 1 = 0$$ (cùng cặp giá trị riêng $$\pm i$$). Nếu cho phép dùng ma trận đổi cơ sở phức trong $$\mathrm{SL}_2(\mathbb{C})$$, ta dễ dàng biến $$\gamma_1$$ thành $$\gamma_2$$ — giới toán học gọi chúng là **liên hợp ổn định** (*stably conjugate*).
+Cả hai đều có định thức $$1$$, vết $$0$$, và cùng đa thức đặc trưng $$\lambda^2 + 1 = 0$$ (cùng cặp giá trị riêng $$\pm i$$). Nếu cho phép dùng ma trận đổi cơ sở phức trong $$\mathrm{SL}_2(\mathbb{C})$$, ta dễ dàng biến $$\gamma_1$$ thành $$\gamma_2$$; giới toán học gọi chúng là **liên hợp ổn định** (*stably conjugate*).
 
-Thế nhưng, nếu chỉ được dùng ma trận đổi cơ sở **thực** $$g \in \mathrm{SL}_2(\mathbb{R})$$, bạn có thể thử giải phương trình $$g\gamma_1 = \gamma_2 g$$ với $$g = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$$: ta lập tức thu được $$a = -d$$ và $$b = c$$, suy ra
+Thế nhưng, nếu chỉ được dùng ma trận đổi cơ sở **thực** $$g \in \mathrm{SL}_2(\mathbb{R})$$, ta có thể thử giải phương trình $$g\gamma_1 = \gamma_2 g$$ với $$g = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$$: ta lập tức thu được $$a = -d$$ và $$b = c$$, suy ra
 
 $$
 \det(g) = ad - bc = -(a^2 + b^2) \le 0!
 $$
 
-Không bao giờ có thể đạt $$\det(g) = +1$$ Như vậy, một lớp liên hợp ổn định duy nhất trên $$\mathbb{C}$$ đã **bị tách làm hai lớp liên hợp rời nhau** trên $$\mathbb{R}$$ (tương tự, trên trường $$p$$-adic $$\mathbb{Q}_p$$, một lớp liên hợp ổn định cũng bị tách thành nhiều mảnh rời nhau).
+Không bao giờ có thể đạt $$\det(g) = +1$$. Như vậy, một lớp liên hợp ổn định duy nhất trên $$\mathbb{C}$$ đã **bị tách làm hai lớp liên hợp rời nhau** trên $$\mathbb{R}$$ (tương tự, trên trường $$p$$-adic $$\mathbb{Q}_p$$, một lớp liên hợp ổn định cũng bị tách thành nhiều mảnh rời nhau).
 
 Khi ta cộng các tích phân quỹ đạo trên tất cả các mảnh cùng lớp liên hợp ổn định (gọi là **tích phân ổn định** $$SO_\gamma(f) = O_{\gamma_1}(f) + O_{\gamma_2}(f)$$), mọi thứ rất đẹp. Nhưng phần **hiệu** $$O_{\gamma_1}(f) - O_{\gamma_2}(f)$$ (tổng có trọng số dấu, gọi là **tích phân $$\kappa$$-quỹ đạo**) lại giống như một "nhiễu giao thoa".
 
-Phát hiện thiên tài của Langlands và Shelstad là: phần nhiễu giao thoa $$O_{\gamma_1}(f) - O_{\gamma_2}(f)$$ trên nhóm lớn $$G$$ không hề vô nghĩa — nó **bằng đúng một tích phân ổn định trên một nhóm nhỏ hơn $$H$$** (trong ví dụ $$\mathrm{SL}_2$$ ở trên, $$H$$ chính là nhóm quay đường tròn $$\mathrm{SO}(2)$$), gọi là **nhóm nội soi** (*endoscopic group*, nghĩa đen của *endoscopy* là "soi vào bên trong" để thấy cấu trúc ẩn của $$G$$).
+Phát hiện thiên tài của Langlands và Shelstad là: phần nhiễu giao thoa $$O_{\gamma_1}(f) - O_{\gamma_2}(f)$$ trên nhóm lớn $$G$$ không hề vô nghĩa: nó **bằng đúng một tích phân ổn định trên một nhóm nhỏ hơn $$H$$** (trong ví dụ $$\mathrm{SL}_2$$ ở trên, $$H$$ chính là nhóm quay đường tròn $$\mathrm{SO}(2)$$), gọi là **nhóm nội soi** (*endoscopic group*, nghĩa đen của *endoscopy* là "soi vào bên trong" để thấy cấu trúc ẩn của $$G$$).
 
 ### Nút thắt địa phương – toàn cục
 
@@ -116,7 +116,7 @@ $$
 Bổ đề Cơ bản không phải là câu chuyện của một người đơn độc từ vạch xuất phát; nó là một cuộc chạy tiếp sức kéo dài hơn ba thập kỷ:
 
 - **Thập niên 1980 (Xây dựng khung):** Robert Langlands và Diana Shelstad định nghĩa chính xác **hệ số chuyển** $$\Delta(\gamma_H, \gamma)$$ và phát biểu đầy đủ Bổ đề Cơ bản; Robert Kottwitz chỉ ra cách gắn tích phân quỹ đạo với việc đếm điểm trên các đa tạp đại số.
-- **Thập niên 1990 (Những trường hợp riêng & Liên kết đặc số):** Thomas Hales chứng minh cho nhóm $$\mathrm{Sp}_4$$ bằng tính toán trực tiếp cực kỳ công phu; quan trọng nhất, **Jean-Loup Waldspurger** chứng minh một định lý chuyển đổi tuyệt đẹp: nếu Bổ đề Cơ bản đúng cho **đại số Lie** trên **trường hàm đặc số $$p$$** (như $$\mathbb{F}_q((t))$$ — nơi có đầy đủ công cụ hình học đại số.), thì nó tự động kéo theo trường hợp đặc số 0 ($$\mathbb{Q}_p$$) và trường hợp nhóm.
+- **Thập niên 1990 (Những trường hợp riêng & Liên kết đặc số):** Thomas Hales chứng minh cho nhóm $$\mathrm{Sp}_4$$ bằng tính toán trực tiếp cực kỳ công phu; quan trọng nhất, **Jean-Loup Waldspurger** chứng minh một định lý chuyển đổi: nếu Bổ đề Cơ bản đúng cho **đại số Lie** trên **trường hàm đặc số $$p$$** (như $$\mathbb{F}_q((t))$$ — nơi có đầy đủ công cụ hình học đại số), thì nó tự động kéo theo trường hợp đặc số 0 ($$\mathbb{Q}_p$$) và trường hợp nhóm.
 - **Laumon–Ngô (2004):** Gérard Laumon và Ngô Bảo Châu chứng minh Bổ đề Cơ bản cho **nhóm unita** $$U(n)$$ bằng cách đưa **phân thớ Hitchin** vào cuộc. Đây là bước tiến lớn chứng tỏ "lối đi hình học" không chỉ đẹp về lý thuyết mà thực sự giải được bài toán cho mọi số chiều $$n$$.
 - **Ngô Bảo Châu (2008 / xuất bản IHÉS 2010):** Trong công trình *Le lemme fondamental pour les algèbres de Lie*, Ngô Bảo Châu hoàn thiện và mở rộng toàn bộ bộ máy hình học — đặc biệt là chứng minh **Định lý về giá (Support Theorem)** tổng quát — để giải quyết trọn vẹn Bổ đề Cơ bản cho mọi đại số Lie rút gọn được.
 
@@ -144,7 +144,7 @@ $$
 
 **Ví dụ nhỏ để cầm nắm ngay:**
 - Với đường thẳng xạ ảnh $$\mathbb{P}^1$$ (mặt cầu Riemann phiên bản trên $$\mathbb{F}_p$$): ta có $$p$$ điểm hữu hạn $$\{0, 1, \dots, p-1\}$$ cộng thêm $$1$$ điểm ở vô cùng, tổng cộng $$p + 1$$ điểm. Đối đồng điều của mặt cầu chỉ khác 0 ở bậc $$0$$ (vết $$= 1$$) và bậc $$2$$ (vết $$= p$$), cho đúng $$1 + p$$
-- Với đường cong elliptic $$E$$ (hình xuyến có 1 lỗ): đối đồng điều bậc $$1$$ có số chiều $$2$$, và vết Frobenius trên $$H^1$$ chính là số $$a_p$$ ta đã gặp ở Mục 1, cho số điểm $$\#E(\mathbb{F}_p) = 1 - a_p + p$$
+- Với đường cong elliptic $$E$$ (hình xuyến có 1 lỗ): đối đồng điều bậc $$1$$ có số chiều $$2$$, và vết Frobenius trên $$H^1$$ chính là số $$a_p$$ ta đã gặp ở Mục 1, cho số điểm $$\#E(\mathbb{F}_p) = 1 - a_p + p$$.
 
 Nhờ công thức này, muốn chứng minh hai tích phân quỹ đạo (của $$G$$ và $$H$$) bằng nhau, ta chỉ cần chứng minh hai không gian hình học tương ứng có **cùng "gói đối đồng điều"** (tương thích với tác động của Frobenius).
 
@@ -165,12 +165,12 @@ Ta gắn mỗi ma trận $$A$$ với định thức của nó: $$h(A) = -\det(A)
 
 **Phân thớ Hitchin** của Ngô Bảo Châu là phiên bản toàn cục của ánh xạ "ma trận $$\mapsto$$ đa thức đặc trưng" này, nhưng thực hiện cho các phân thớ Higgs trên cả một đường cong đại số $$C$$. Thay vì nhìn vào một thớ Springer affine kỳ dị đứng trơ trọi (ứng với một tích phân quỹ đạo cố định), Ngô nhúng nó vào **cả một họ liên tục** các thớ nằm trên đáy Hitchin $$\mathcal{A}$$ — nơi hầu hết các thớ nằm ở vùng mở trơn đều là các không gian đẹp đẽ (đa tạp abel / mặt xuyến nhiều chiều) rất dễ tính toán.
 
-#### Bước 4: Định lý về giá (Support Theorem) — điểm quyết định quyết định
+#### Bước 4: Định lý về giá (Support Theorem) — điểm quyết định
 Một câu hỏi quan trọng lập tức nảy ra: *khi ta đi từ vùng trơn tiến vào các điểm kỳ dị ở đáy, liệu có sinh ra thêm những thành phần đối đồng điều "ẩn" chỉ sống bám trên tập kỳ dị mà vùng trơn không nhìn thấy không?*
 
 Bằng cách khai thác cấu trúc đối xứng sâu sắc của phân thớ Hitchin (tác động của nhóm đối xứng trên các thớ) kết hợp với định lý phân tách của Beilinson–Bernstein–Deligne–Gabber, Ngô Bảo Châu chứng minh **Định lý về giá**: *không có bất kỳ thành phần đối đồng điều ẩn nào nằm lọt ra ngoài vùng trơn.* Mọi mảnh đối đồng điều trên toàn bộ phân thớ — kể cả tại những thớ kỳ dị nhất — đều được **xác định hoàn toàn bởi hành vi trên tập mở trơn**. Mà trên tập mở trơn, việc so sánh gói đối đồng điều giữa nhóm $$G$$ và nhóm nội soi $$H$$ lại trở nên trong sáng và trực tiếp. Từ đó, đẳng thức vết Frobenius — và kéo theo toàn bộ **Bổ đề Cơ bản** — lập tức được chứng minh.
 
-Tóm tắt chuỗi chuyển ngôn ngữ vĩ đại:
+Tóm tắt chuỗi chuyển ngôn ngữ:
 
 $$
 \text{tích phân quỹ đạo } p\text{-adic}
@@ -241,7 +241,7 @@ Chủ đề xuyên suốt của Chương 2 là toán học hiện đại tầm g
 | Nhóm đối ngẫu | $$G^\vee$$ | $$G^\vee$$ |
 | Vai trò Bổ đề của Ngô | Công cụ chính cho **nội soi / công thức vết** | Không phải cùng một định lý (dù chia sẻ hình học Hitchin) |
 
-**Liên kết với vật lý lý thuyết:** Năm 2007, Anton Kapustin và Edward Witten diễn giải Langlands hình học như biểu hiện toán học của **đối ngẫu S** (đối ngẫu điện–từ) trong lý thuyết trường siêu Yang–Mills $$\mathcal{N}=4$$ trong 4 chiều, với đối xứng gương của không gian Hitchin đóng vai trò quan trọng. Đây là một bộ từ điển và nguồn cảm hứng nghiên cứu tuyệt vời (xem thêm [bài về Witten]({{ site.baseurl }}/contents/vi/chapter06/06_17_Witten_Physics_Math/)), nhưng bản thân trực giác vật lý không thay thế cho chứng minh toán học chặt chẽ.
+**Liên kết với vật lý lý thuyết:** Năm 2007, Anton Kapustin và Edward Witten diễn giải Langlands hình học như biểu hiện toán học của **đối ngẫu S** (đối ngẫu điện–từ) trong lý thuyết trường siêu Yang–Mills $$\mathcal{N}=4$$ trong 4 chiều, với đối xứng gương của không gian Hitchin đóng vai trò quan trọng. Đây là một bộ từ điển và nguồn cảm hứng nghiên cứu phong phú (xem thêm [bài về Witten]({{ site.baseurl }}/contents/vi/chapter06/06_17_Witten_Physics_Math/)), nhưng bản thân trực giác vật lý không thay thế cho chứng minh toán học chặt chẽ.
 
 **Một câu tóm tắt chuẩn xác khi thảo luận:** *"Ngô Bảo Châu chứng minh Bổ đề Cơ bản để mở khóa phép so sánh nội soi trong công thức vết; chương trình Langlands số học nói chung vẫn là một mạng lưới giả thuyết đang phát triển; còn Langlands hình học là một chương trình song song ở ngôn ngữ phạm trù có chung nhóm đối ngẫu $$G^\vee$$."*
 
