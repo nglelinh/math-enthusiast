@@ -8,7 +8,7 @@ categories:
 - chapter08
 lesson_type: required
 ---
-Hãy thử tưởng tượng một trò chơi tưởng chừng chẳng liên quan gì đến vật lý hay chuyển động: bạn chọn tùy ý một tập hợp các số nguyên dương chiếm ít nhất 1% mật độ của trục số—dù bạn cố tình chọn chúng lộn xộn đến đâu, liệu trong tập đó có luôn ẩn chứa một cấp số cộng dài 100 số hạng cách đều nhau không? Hoặc một câu hỏi khác: nếu bạn lấy ba số nguyên $$x, y, z$$ bất kỳ và tính $$x^2 + y^2 - \sqrt{2}\,z^2$$, tập các giá trị thu được có thể tiến sát *mọi* số thực tùy ý hay không?
+Hãy thử tưởng tượng một trò chơi tưởng chừng chẳng liên quan gì đến vật lý hay chuyển động: ta chọn tùy ý một tập hợp các số nguyên dương chiếm ít nhất 1% mật độ của trục số: dù ta cố tình chọn chúng lộn xộn đến đâu, liệu trong tập đó có luôn ẩn chứa một cấp số cộng dài 100 số hạng cách đều nhau không? Hoặc một câu hỏi khác: nếu ta lấy ba số nguyên $$x, y, z$$ bất kỳ và tính $$x^2 + y^2 - \sqrt{2}\,z^2$$, tập các giá trị thu được có thể tiến sát *mọi* số thực tùy ý hay không?
 
 Suốt nhiều thập niên, những câu hỏi thuần túy về số nguyên và tổ hợp ấy đã làm nản lòng bao thế hệ dùng công cụ đếm cổ điển. Thế rồi hai nhà toán học xuất hiện với một ý tưởng táo bạo đến mức làm thay đổi bản đồ của toán học thuần túy: **hãy biến các con số tĩnh lặng ấy thành chuyển động.** Thay vì đếm từng phần tử, hãy nhìn chúng như quỹ đạo của một điểm đang chạy trong một không gian có đối xứng, dưới sự dẫn dắt của xác suất và hệ động lực.
 
@@ -51,7 +51,7 @@ $$
 
 ### Giải thích: Tự tay tính thử hai thành phần cơ bản — quỹ đạo vô tỉ và Giả thuyết Oppenheim
 
-Để cảm nhận tận tay cách chuyển động "gõ cửa" lý thuyết số, bạn hãy thử hai phép tính ngắn bằng máy tính bỏ túi hoặc nhẩm tay dưới đây:
+Để cảm nhận tận tay cách chuyển động "gõ cửa" lý thuyết số, hãy thử hai phép tính ngắn bằng máy tính bỏ túi hoặc nhẩm tay dưới đây:
 
 #### Ví dụ 1: Phép quay vô tỉ $$Tx = (x + \sqrt{2}) \bmod 1$$ trên đường tròn $$[0, 1)$$
 Xuất phát từ $$x_0 = 0$$, vì $$\sqrt{2} \approx 1.4142$$ nên phần lẻ của $$k\sqrt{2}$$ nhảy như sau:
@@ -62,7 +62,7 @@ Xuất phát từ $$x_0 = 0$$, vì $$\sqrt{2} \approx 1.4142$$ nên phần lẻ 
 - $$k = 4 \implies x_4 = 0.6569$$
 - $$k = 5 \implies x_5 = 0.0711$$
 
-Chỉ sau 5 bước, quỹ đạo đã rải gần như đều khắp các khoảng $$[0, 0.2), [0.2, 0.4), [0.4, 0.6), [0.6, 0.8), [0.8, 1)$$ và **không bao giờ trùng lặp** (nếu $$k\sqrt{2} \equiv m\sqrt{2} \pmod 1$$ với $$k \neq m$$ thì $$\sqrt{2}$$ đã là số hữu tỉ.). Theo định lý ergodic, tỷ lệ số bước rơi vào bất kỳ cung nhỏ nào dài $$0.1$$ sẽ hội tụ chính xác về $$0.1$$.
+Chỉ sau 5 bước, quỹ đạo đã rải gần như đều khắp các khoảng $$[0, 0.2), [0.2, 0.4), [0.4, 0.6), [0.6, 0.8), [0.8, 1)$$ và **không bao giờ trùng lặp** (nếu $$k\sqrt{2} \equiv m\sqrt{2} \pmod 1$$ với $$k \neq m$$ thì $$\sqrt{2}$$ đã là số hữu tỉ). Theo định lý ergodic, tỷ lệ số bước rơi vào bất kỳ cung nhỏ nào dài $$0.1$$ sẽ hội tụ chính xác về $$0.1$$.
 
 #### Ví dụ 2: Săn giá trị gần 0 của dạng Oppenheim $$Q(x, y, z) = x^2 + y^2 - \sqrt{2}\,z^2$$
 Ta muốn thử xem có thể chọn các bộ số nguyên $$(x, y, z) \neq (0,0,0)$$ để $$\lvert Q(x,y,z)\rvert$$ nhỏ dần mãi về 0 hay không:
@@ -88,7 +88,7 @@ Video dài khoảng 3 phút 12 giây. Nội dung: với phép quay $$x\mapsto x+
 
 Năm 1975, Endre Szemerédi chứng minh một định lý tổ hợp lừng danh: *mọi tập con $$E \subset \mathbb{N}$$ có mật độ trên dương (ví dụ chứa ít nhất 0,001% các số tự nhiên) đều chứa những cấp số cộng dài $$k$$ tùy ý.* Chứng minh gốc của Szemerédi là một kiệt tác tổ hợp nhưng vô cùng dài và phức tạp.
 
-Chỉ hai năm sau (1977), **Hillel Furstenberg** gây chấn động khi tìm ra một chứng minh hoàn toàn mới bằng **lý thuyết ergodic**. Qua **nguyên lý tương ứng Furstenberg**, ông dịch tập số nguyên $$E$$ thành một hệ động lực $$(X, \mu, T)$$ cùng một tập $$A \subset X$$ có độ đo dương $$\mu(A) > 0$$ (đóng vai trò mật độ của $$E$$). Khi đó, việc $$E$$ chứa một cấp số cộng $$k$$ số hạng $$a, a+n, a+2n, \dots, a+(k-1)n$$ tương đương với **Định lý tái hồi nhiều lần Furstenberg**: tồn tại bước thời gian $$n \ge 1$$ sao cho
+Chỉ hai năm sau (1977), **Hillel Furstenberg** tìm ra một chứng minh hoàn toàn mới bằng **lý thuyết ergodic**. Qua **nguyên lý tương ứng Furstenberg**, ông dịch tập số nguyên $$E$$ thành một hệ động lực $$(X, \mu, T)$$ cùng một tập $$A \subset X$$ có độ đo dương $$\mu(A) > 0$$ (đóng vai trò mật độ của $$E$$). Khi đó, việc $$E$$ chứa một cấp số cộng $$k$$ số hạng $$a, a+n, a+2n, \dots, a+(k-1)n$$ tương đương với **Định lý tái hồi nhiều lần Furstenberg**: tồn tại bước thời gian $$n \ge 1$$ sao cho
 
 $$
 \mu\big(A \cap T^{-n}A \cap T^{-2n}A \cap \cdots \cap T^{-(k-1)n}A\big) > 0.
@@ -96,11 +96,11 @@ $$
 
 Nếu định lý tái hồi Poincaré cổ điển (thế kỷ XIX) chỉ bảo đảm một điểm sẽ quay lại vùng $$A$$ một lần (ứng với $$k=2$$), thì Furstenberg chứng minh nó sẽ quay lại **liên tiếp $$k$$ lần theo những nhịp thời gian đều đặn**.
 
-Ý tưởng sâu xa phía sau rất đẹp: **sự tái hồi của quỹ đạo mã hóa các mẫu hình tổ hợp.** Để chứng minh định lý tái hồi, Furstenberg xây dựng một định lý cấu trúc phân tách mọi hệ động lực thành phần "có trật tự" (compact / gần tuần hoàn) và phần "trộn mạnh" (weakly mixing)—và chính tư tưởng phân tách cấu trúc–ngẫu nhiên này về sau trở thành phần chính của chứng minh Định lý Green–Tao về cấp số cộng trong các số nguyên tố.
+Ý tưởng sâu xa phía sau rất đẹp: **sự tái hồi của quỹ đạo mã hóa các mẫu hình tổ hợp.** Để chứng minh định lý tái hồi, Furstenberg xây dựng một định lý cấu trúc phân tách mọi hệ động lực thành phần "có trật tự" (compact / gần tuần hoàn) và phần "trộn mạnh" (weakly mixing), và chính tư tưởng phân tách cấu trúc–ngẫu nhiên này về sau trở thành phần chính của chứng minh Định lý Green–Tao về cấp số cộng trong các số nguyên tố.
 
 ### Ứng dụng số học và biên
 
-Ngoài tái hồi nhiều lần, Furstenberg còn mở đường cho **lý thuyết biên (Furstenberg boundary)** của các bước đi ngẫu nhiên trên nhóm Lie và nhóm rời rạc—biến việc nghiên cứu xác suất của bước đi ngẫu nhiên thành công cụ khám phá cấu trúc hình học ở vô cùng của nhóm. Phong cách của ông mang dấu ấn không thể lẫn: dịch một câu hỏi rời rạc khô cứng thành bài toán động lực có độ đo, rồi thu hoạch tính tái hồi và cấu trúc.
+Ngoài tái hồi nhiều lần, Furstenberg còn mở đường cho **lý thuyết biên (Furstenberg boundary)** của các bước đi ngẫu nhiên trên nhóm Lie và nhóm rời rạc, biến việc nghiên cứu xác suất của bước đi ngẫu nhiên thành công cụ khám phá cấu trúc hình học ở vô cùng của nhóm. Phong cách của ông mang dấu ấn không thể lẫn: dịch một câu hỏi rời rạc khô cứng thành bài toán động lực có độ đo, rồi thu hoạch tính tái hồi và cấu trúc.
 
 ---
 
@@ -110,7 +110,7 @@ Nếu Furstenberg là bậc thầy của những hệ động lực trừu tư�
 
 ### Siêu cứng (Superrigidity)
 
-Định lý **siêu cứng** của Margulis là một trong những kết quả gây kinh ngạc nhất của thế kỷ XX: nếu $$\Gamma$$ là một lattice trong một nhóm Lie nửa đơn "hạng cao" (như $$\mathrm{SL}_3(\mathbb{Z}) \subset \mathrm{SL}_3(\mathbb{R})$$), thì hầu như mọi đồng cấu nhóm từ $$\Gamma$$ vào một nhóm ma trận đại số khác đều không thể hành xử tùy tiện—nó buộc phải mở rộng thành một ánh xạ đại số trơn trên toàn bộ nhóm Lie $$G$$ Trực giác: khi số chiều đối xứng đủ cao, cấu trúc hình học trở nên "cứng như kim cương", khóa chặt mọi phép biến dạng hoang dại.
+Định lý **siêu cứng** của Margulis là một trong những kết quả nổi bật nhất của thế kỷ XX: nếu $$\Gamma$$ là một lattice trong một nhóm Lie nửa đơn "hạng cao" (như $$\mathrm{SL}_3(\mathbb{Z}) \subset \mathrm{SL}_3(\mathbb{R})$$), thì hầu như mọi đồng cấu nhóm từ $$\Gamma$$ vào một nhóm ma trận đại số khác đều không thể hành xử tùy tiện: nó buộc phải mở rộng thành một ánh xạ đại số trơn trên toàn bộ nhóm Lie $$G$$. Trực giác: khi số chiều đối xứng đủ cao, cấu trúc hình học trở nên "cứng như kim cương", khóa chặt mọi phép biến dạng hoang dại.
 
 ### Tính số học (Arithmeticity)
 
@@ -126,11 +126,11 @@ $$
 
 Vì hệ số $$\sqrt{2}$$ là số vô tỉ, ta có thể làm cho $$\lvert Q(x, y, z)\rvert$$ nhỏ tùy ý (chẳng hạn nhỏ hơn $$10^{-100}$$) bằng cách chọn các số nguyên $$(x, y, z) \neq (0,0,0)$$ không? Phương pháp lý thuyết số giải tích truyền thống chỉ làm được khi số biến từ 5 trở lên, và hoàn toàn bó tay ở 3 biến.
 
-Margulis đã xoay chuyển cục diện chỉ bằng vài trang lập luận tuyệt đẹp: ông xét không gian thuần nhất $$X = \mathrm{SL}_3(\mathbb{R})/\mathrm{SL}_3(\mathbb{Z})$$ (chính là không gian của tất cả các mạng lưới 3 chiều có thể tích đơn vị) và cho nhóm đối xứng $$H = \mathrm{SO}(2,1)$$ bảo toàn dạng $$Q$$ tác động lên đó. Câu hỏi về giá trị của $$Q$$ tại điểm nguyên hóa ra tương đương với việc hỏi **quỹ đạo của nhóm $$H$$ trong $$X$$ có bị chặn hay lan ra trù mật**. Bằng cách khai thác tính cứng của các dòng unipotent (mà Marina Ratner sau này hoàn thiện thành bộ định lý tổng quát), Margulis chứng minh quỹ đạo ấy không thể thu gọn lại một cách bệnh lý—và Giả thuyết Oppenheim lập tức sụp đổ.
+Margulis đã xoay chuyển cục diện chỉ bằng vài trang lập luận: ông xét không gian thuần nhất $$X = \mathrm{SL}_3(\mathbb{R})/\mathrm{SL}_3(\mathbb{Z})$$ (chính là không gian của tất cả các mạng lưới 3 chiều có thể tích đơn vị) và cho nhóm đối xứng $$H = \mathrm{SO}(2,1)$$ bảo toàn dạng $$Q$$ tác động lên đó. Câu hỏi về giá trị của $$Q$$ tại điểm nguyên hóa ra tương đương với việc hỏi **quỹ đạo của nhóm $$H$$ trong $$X$$ có bị chặn hay lan ra trù mật**. Bằng cách khai thác tính cứng của các dòng unipotent (mà Marina Ratner sau này hoàn thiện thành bộ định lý tổng quát), Margulis chứng minh quỹ đạo ấy không thể thu gọn lại một cách bệnh lý, và Giả thuyết Oppenheim lập tức sụp đổ.
 
 ### Expander và giao diện giữa toán thuần túy và khoa học máy tính
 
-Năm 1973, Margulis còn tạo ra một bước ngoặt khác: ông dùng tính chất (T) của Kazhdan trong lý thuyết nhóm để xây dựng họ **đồ thị expander tường minh đầu tiên** trong lịch sử. Đồ thị expander là những mạng lưới rất thưa (mỗi đỉnh chỉ nối với vài đỉnh lân cận) nhưng kết nối cực kỳ chắc chắn và trộn thông tin nhanh chóng. Ngày nay expander là thành phần cơ bản của lý thuyết mã sửa lỗi, mật mã học, mạng truyền thông và khoa học máy tính lý thuyết—nối trực tiếp Giải Abel 2020 sang Giải Abel 2021 của Lovász và Wigderson.
+Năm 1973, Margulis còn tạo ra một bước ngoặt khác: ông dùng tính chất (T) của Kazhdan trong lý thuyết nhóm để xây dựng họ **đồ thị expander tường minh đầu tiên** trong lịch sử. Đồ thị expander là những mạng lưới rất thưa (mỗi đỉnh chỉ nối với vài đỉnh lân cận) nhưng kết nối cực kỳ chắc chắn và trộn thông tin nhanh chóng. Ngày nay expander là thành phần cơ bản của lý thuyết mã sửa lỗi, mật mã học, mạng truyền thông và khoa học máy tính lý thuyết, nối trực tiếp Giải Abel 2020 sang Giải Abel 2021 của Lovász và Wigderson.
 
 ---
 

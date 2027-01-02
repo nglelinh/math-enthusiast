@@ -8,7 +8,7 @@ categories:
 - chapter08
 lesson_type: required
 ---
-Một buổi sáng đầu năm 1962 tại Oxford, **Isadore Singer** ghé thăm **Michael Atiyah** và đặt lên bàn một câu hỏi thoạt nghe thật kỳ lạ: *tại sao một con số nguyên kỳ bí mang tên $$\hat{A}$$-genus—vốn được tính thuần túy từ hình dạng tôpô của một đa tạp cong—lại luôn ra đúng một số nguyên đẹp đẽ trên những không gian có cấu trúc spin?* Chỉ vài tuần thảo luận sôi nổi bên bảng đen, hai người nhận ra họ không chỉ tình cờ tìm thấy một phương trình vi phân (toán tử Dirac) giải thích con số đó, mà đang đứng trước một trong những định lý thống nhất vĩ đại nhất của toán học thế kỷ XX: **số lượng nghiệm bền vững của một phương trình đạo hàm riêng hoàn toàn được quyết định bởi hình dạng toàn cục của không gian.**
+Một buổi sáng đầu năm 1962 tại Oxford, **Isadore Singer** ghé thăm **Michael Atiyah** và đặt lên bàn một câu hỏi thoạt nghe thật lạ: *tại sao một con số nguyên bí ẩn mang tên $$\hat{A}$$-genus, vốn được tính thuần túy từ hình dạng tôpô của một đa tạp cong, lại luôn ra đúng một số nguyên đẹp đẽ trên những không gian có cấu trúc spin?* Chỉ vài tuần thảo luận sôi nổi bên bảng đen, hai người nhận ra họ không chỉ tình cờ tìm thấy một phương trình vi phân (toán tử Dirac) giải thích con số đó, mà đang đứng trước một trong những định lý thống nhất quan trọng nhất của toán học thế kỷ XX: **số lượng nghiệm bền vững của một phương trình đạo hàm riêng hoàn toàn được quyết định bởi hình dạng toàn cục của không gian.**
 
 Năm **2004** (mùa trao giải thứ hai trong lịch sử Giải Abel), **Sir Michael Francis Atiyah** và **Isadore M. Singer** cùng nhận **Giải Abel**:
 
@@ -37,7 +37,7 @@ $$
 \mathrm{ind}_{\mathrm{analytic}}(D) := \dim \ker D - \dim \mathrm{coker}\, D.
 $$
 
-Vì số nguyên này bất biến dưới mọi phép biến dạng liên tục giữ nguyên tính elliptic, Atiyah và Singer đặt câu hỏi: **liệu có thể tính chính xác $$\mathrm{ind}_{\mathrm{analytic}}(D)$$ hoàn toàn từ dữ liệu tôpô của đa tạp $$M$$ và biểu tượng chính (*symbol*) của $$D$$—mà không cần giải PDE không?**
+Vì số nguyên này bất biến dưới mọi phép biến dạng liên tục giữ nguyên tính elliptic, Atiyah và Singer đặt câu hỏi: **liệu có thể tính chính xác $$\mathrm{ind}_{\mathrm{analytic}}(D)$$ hoàn toàn từ dữ liệu tôpô của đa tạp $$M$$ và biểu tượng chính (*symbol*) của $$D$$, mà không cần giải PDE không?**
 
 Câu trả lời là **Định lý chỉ số Atiyah–Singer (1963)**:
 
@@ -63,7 +63,7 @@ Như ta vừa kiểm tra ở Phép tính 1 trong Giải thích, khi tham số ma
 
 ## 2b. Từ việc chải lông quả bóng đến chỉ số
 
-Định lý chỉ số trông trừu tượng cho đến khi bạn gặp một họ hàng của nó mà ai cũng hình dung được: **định lý Quả cầu có lông** (Hairy Ball Theorem). Hãy tưởng tượng một quả bóng phủ đầy lông. Bạn muốn chải mọi sợi xuống đều, liên tục, sao cho không có chỗ nào dựng đứng và không có xoáy. Tôpô trả lời là **không thể**: trên mặt cầu 2 chiều thông thường, mọi trường vector tiếp xúc liên tục luôn có ít nhất một điểm triệt tiêu (một túm lông dựng đứng, một xoáy, một “điểm hói” của trường). Định lý này **phụ thuộc vào hình dạng**. Trên **hình xuyến** (torus, chiếc bánh donut) thì bạn *có thể* chải mượt mà không có điểm không: hình dạng toàn cục cho phép tồn tại một trường tiếp xúc liên tục không triệt tiêu.
+Định lý chỉ số trông trừu tượng cho đến khi ta gặp một họ hàng của nó mà ai cũng hình dung được: **định lý Quả cầu có lông** (Hairy Ball Theorem). Hãy tưởng tượng một quả bóng phủ đầy lông. Ta muốn chải mọi sợi xuống đều, liên tục, sao cho không có chỗ nào dựng đứng và không có xoáy. Tôpô trả lời là **không thể**: trên mặt cầu 2 chiều thông thường, mọi trường vector tiếp xúc liên tục luôn có ít nhất một điểm triệt tiêu (một túm lông dựng đứng, một xoáy, một “điểm hói” của trường). Định lý này **phụ thuộc vào hình dạng**. Trên **hình xuyến** (torus, chiếc bánh donut) thì ta *có thể* chải mượt mà không có điểm không: hình dạng toàn cục cho phép tồn tại một trường tiếp xúc liên tục không triệt tiêu.
 
 Có thể phát biểu bằng khí tượng: nếu gió trên Trái Đất là một trường vector tiếp xúc liên tục trên mặt cầu, thì luôn có ít nhất một điểm mà tốc độ gió bằng không. Một hình ảnh đời thường đã nằm dưới một quy luật tôpô.
 
@@ -75,7 +75,7 @@ $$
 \chi = V - E + F.
 $$
 
-Với khối lập phương ($$8 - 12 + 6 = 2$$) và mọi đa diện kiểu mặt cầu mà bạn bóp méo miễn là không đục lỗ, ta luôn được $$\chi = 2$$. Đục một lỗ rồi dán lại như bánh donut thì $$\chi = 0$$; hai lỗ thì $$\chi = -2$$, và cứ thế. Con số này là **bất biến tôpô**: nó không đổi khi biến dạng liên tục mà không đổi “loại” bề mặt. Đó là phép đếm sơ đẳng nhất, vậy mà nó mã hóa hình dạng toàn cục.
+Với khối lập phương ($$8 - 12 + 6 = 2$$) và mọi đa diện kiểu mặt cầu mà ta bóp méo miễn là không đục lỗ, ta luôn được $$\chi = 2$$. Đục một lỗ rồi dán lại như bánh donut thì $$\chi = 0$$; hai lỗ thì $$\chi = -2$$, và cứ thế. Con số này là **bất biến tôpô**: nó không đổi khi biến dạng liên tục mà không đổi “loại” bề mặt. Đó là phép đếm sơ đẳng nhất, vậy mà nó mã hóa hình dạng toàn cục.
 
 **Poincaré–Hopf** nối phép đếm đó với hành vi xoáy cục bộ. Với một trường vector phù hợp trên đa tạp compact, tổng **chỉ số** của các điểm không cô lập bằng $$\chi(M)$$. Trên mặt cầu, $$\chi(S^2)=2\neq 0$$, nên không thể làm mọi điểm không biến mất: “ngân sách xoáy” toàn cục bị buộc bằng 2. Trên torus, $$\chi=0$$, nên trường không có điểm không là được phép. Hình dạng toàn cục quyết định tổng các kỳ dị cục bộ phải bằng bao nhiêu. Đó là nét đặc trưng của **tôpô vi phân**, do Henri Poincaré mở ra vào cuối thế kỷ XIX và được Heinz Hopf cùng nhiều người khác hoàn thiện: hành vi cục bộ của trường vector bị ràng buộc bởi tôpô toàn cục.
 
@@ -85,13 +85,13 @@ Câu chuyện tiếp tục ở chiều cao hơn. Trên mặt cầu $$S^n$$, tồ
 
 ### Từ Euler đến lớp đặc trưng rồi đến Atiyah–Singer
 
-Đặc trưng Euler của bề mặt thực ra là một trường hợp riêng của một khái niệm rộng hơn. Poincaré mở rộng phép đếm (đỉnh, cạnh, mặt và các đối tượng chiều cao hơn) cho đa tạp trơn theo cách ổn định qua các biến dạng. Hình học thế kỷ XX gói các phép đo độ xoắn và độ cong của bó thành **lớp đặc trưng** (characteristic classes). Atiyah và Singer rồi nối các gói tôpô đó với **giải tích**: với nhiều toán tử elliptic, bạn không cần giải PDE một cách tường minh vẫn biết được một số nguyên quan trọng, đó là **chỉ số**, hiệu giữa số chiều của không gian nghiệm và số chiều của không gian cản trở (coker). Số đó chỉ phụ thuộc hình dạng tôpô của đa tạp nền và symbol của toán tử.
+Đặc trưng Euler của bề mặt thực ra là một trường hợp riêng của một khái niệm rộng hơn. Poincaré mở rộng phép đếm (đỉnh, cạnh, mặt và các đối tượng chiều cao hơn) cho đa tạp trơn theo cách ổn định qua các biến dạng. Hình học thế kỷ XX gói các phép đo độ xoắn và độ cong của bó thành **lớp đặc trưng** (characteristic classes). Atiyah và Singer rồi nối các gói tôpô đó với **giải tích**: với nhiều toán tử elliptic, ta không cần giải PDE một cách tường minh vẫn biết được một số nguyên quan trọng, đó là **chỉ số**, hiệu giữa số chiều của không gian nghiệm và số chiều của không gian cản trở (coker). Số đó chỉ phụ thuộc hình dạng tôpô của đa tạp nền và symbol của toán tử.
 
-Nói theo khẩu hiệu: giải tích hỏi “nghiệm là gì?”; tôpô hỏi “không gian có hình dạng ra sao?”; còn **Atiyah–Singer** nói rằng hình dạng quyết định một phần bền vững của cấu trúc nghiệm, tức chỉ số, trước khi bạn viết ra bất kỳ nghiệm tường minh nào. Tần số dao động của một chiếc trống rất khó tính, nhưng một số đếm về các mode đã bị tôpô của màng trống cố định từ trước. Một ma trận $$3\times 4$$ $$A$$ cho ta biết, qua hạng, có bao nhiêu tham số tự do trong nghiệm của $$Ax=0$$ mà không cần liệt kê chúng; định lý chỉ số làm công việc ghi sổ tương tự cho toán tử vi phân, với lớp đặc trưng thay cho hạng ma trận.
+Nói theo khẩu hiệu: giải tích hỏi “nghiệm là gì?”; tôpô hỏi “không gian có hình dạng ra sao?”; còn **Atiyah–Singer** nói rằng hình dạng quyết định một phần bền vững của cấu trúc nghiệm, tức chỉ số, trước khi ta viết ra bất kỳ nghiệm tường minh nào. Tần số dao động của một chiếc trống rất khó tính, nhưng một số đếm về các mode đã bị tôpô của màng trống cố định từ trước. Một ma trận $$3\times 4$$ $$A$$ cho ta biết, qua hạng, có bao nhiêu tham số tự do trong nghiệm của $$Ax=0$$ mà không cần liệt kê chúng; định lý chỉ số làm công việc ghi sổ tương tự cho toán tử vi phân, với lớp đặc trưng thay cho hạng ma trận.
 
 ### Phả hệ ngắn (hơn 250 năm của ý tưởng)
 
-Đếm đa diện trực quan → tôpô toàn cục của Poincaré → chỉ số trường vector của Hopf → lớp đặc trưng và tôpô vi phân hiện đại (René Thom, Fields 1958; John Milnor, Fields 1962, với các mặt cầu kỳ lạ; Stephen Smale, Fields 1966) → định lý chỉ số Atiyah–Singer vào đầu thập niên 1960 (Atiyah, Fields 1966; Singer; cùng nhận giải Abel năm **2004**) → đối thoại về sau với vật lý và những nhân vật như Edward Witten, người đưa nhiều ý tưởng vật lý vào tôpô hiện đại. Cây phả hệ này đi từ việc chải lông quả bóng đến một trong những cây cầu trung tâm của toán học thế kỷ XX.
+Đếm đa diện trực quan → tôpô toàn cục của Poincaré → chỉ số trường vector của Hopf → lớp đặc trưng và tôpô vi phân hiện đại (René Thom, Fields 1958; John Milnor, Fields 1962, với các mặt cầu lạ; Stephen Smale, Fields 1966) → định lý chỉ số Atiyah–Singer vào đầu thập niên 1960 (Atiyah, Fields 1966; Singer; cùng nhận giải Abel năm **2004**) → đối thoại về sau với vật lý và những nhân vật như Edward Witten, người đưa nhiều ý tưởng vật lý vào tôpô hiện đại. Cây phả hệ này đi từ việc chải lông quả bóng đến một trong những cây cầu trung tâm của toán học thế kỷ XX.
 
 ### Video ngắn: Chỉ số: từ Poincaré–Hopf đến Atiyah–Singer
 
@@ -105,7 +105,7 @@ Video dài khoảng 3 phút 13 giây. Nội dung: chỉ số của một điểm
 
 ## 3. Các trường hợp cổ điển (để cảm nhận định lý)
 
-Bạn không cần toàn bộ máy K-lý thuyết để cảm nhận vì sao kết quả này làm thay đổi cả bức tranh. Bốn phần chính lừng danh của hình học thế kỷ XIX–XX hóa ra chỉ là **bốn cách thay toán tử $$D$$ khác nhau** vào đúng một công thức duy nhất của Atiyah–Singer:
+Ta không cần toàn bộ máy K-lý thuyết để cảm nhận vì sao kết quả này làm thay đổi cả bức tranh. Bốn phần chính lừng danh của hình học thế kỷ XIX–XX hóa ra chỉ là **bốn cách thay toán tử $$D$$ khác nhau** vào đúng một công thức duy nhất của Atiyah–Singer:
 
 ### Đặc trưng Euler và dạng Gauss–Bonnet
 
@@ -113,12 +113,12 @@ Lấy $$D = d + d^*$$ từ phức de Rham (đạo hàm ngoài trên các dạng 
 
 ### Hirzebruch–Riemann–Roch và hình học chỉnh hình
 
-Trên đa tạp phức, lấy toán tử Dolbeault $$D = \bar{\partial} + \bar{\partial}^*$$. Vế trái đếm đặc trưng Euler chỉnh hình (số hàm phân hình độc lập trừ đi cản trở), còn vế phải cho ra tích phân của đặc trưng Chern nhân với lớp Todd—khôi phục trọn vẹn định lý **Hirzebruch–Riemann–Roch** (nền tảng của hình học đại số và giải tích phức).
+Trên đa tạp phức, lấy toán tử Dolbeault $$D = \bar{\partial} + \bar{\partial}^*$$. Vế trái đếm đặc trưng Euler chỉnh hình (số hàm phân hình độc lập trừ đi cản trở), còn vế phải cho ra tích phân của đặc trưng Chern nhân với lớp Todd, khôi phục trọn vẹn định lý **Hirzebruch–Riemann–Roch** (nền tảng của hình học đại số và giải tích phức).
 
 ### Signature và Dirac
 
 - Lấy **toán tử signature** trên đa tạp $$4k$$ chiều, định lý chỉ số khôi phục **Định lý Signature Hirzebruch**.
-- Lấy **toán tử Dirac** trên đa tạp spin (chính bài toán khơi nguồn cuộc trò chuyện năm 1962 giữa Singer và Atiyah.), chỉ số giải tích bằng đúng **$$\hat{A}$$-genus**—lập tức giải thích vì sao $$\hat{A}(M)$$ luôn là số nguyên (vì nó là hiệu số chiều của hai không gian vector). Về sau, vật lý lượng tử nhận ra chỉ số của toán tử Dirac đếm sự chênh lệch giữa các hạt fermion quay trái và quay phải (*chiral anomaly*), mở ra mối lương duyên vĩ đại giữa toán và vật lý.
+- Lấy **toán tử Dirac** trên đa tạp spin (chính bài toán khơi nguồn cuộc trò chuyện năm 1962 giữa Singer và Atiyah), chỉ số giải tích bằng đúng **$$\hat{A}$$-genus**, lập tức giải thích vì sao $$\hat{A}(M)$$ luôn là số nguyên (vì nó là hiệu số chiều của hai không gian vector). Về sau, vật lý lượng tử nhận ra chỉ số của toán tử Dirac đếm sự chênh lệch giữa các hạt fermion quay trái và quay phải (*chiral anomaly*), mở ra mối liên hệ sâu sắc giữa toán và vật lý.
 
 Mỗi định lý cổ điển ấy từng đòi hỏi những chứng minh hoàn toàn riêng biệt và vô cùng khó khăn. Định lý chỉ số cho thấy tất cả chỉ là **những khuôn mặt khác nhau của cùng một bản thể**.
 
@@ -126,7 +126,7 @@ Mỗi định lý cổ điển ấy từng đòi hỏi những chứng minh hoà
 
 ## 4. Người ta chứng minh một định lý cỡ này như thế nào (chỉ nói về cách làm, không chứng minh đầy đủ)
 
-Tuyển tập này không chứng minh Atiyah–Singer. Nó chỉ giới thiệu **các cách tiếp cận chứng minh** mà bạn sẽ gặp sau này:
+Tuyển tập này không chứng minh Atiyah–Singer. Nó chỉ giới thiệu **các cách tiếp cận chứng minh** mà ta sẽ gặp sau này:
 
 - **Tiếp cận cobordism và K-lý thuyết** (hướng gốc của Atiyah–Singer): rút gọn qua K-lý thuyết tôpô của symbol, bất biến cobordism, rồi tính trên các phần tử sinh.  
 - **Hạt nhân nhiệt và tiệm cận** (McKean–Singer, Atiyah–Bott–Patodi, Getzler, Bismut, …): chỉ số xuất hiện như siêu vết của toán tử nhiệt; tiệm cận thời gian ngắn của hạt nhân nhiệt cho mật độ địa phương mà tích phân của nó là lớp đặc trưng.  
@@ -165,7 +165,7 @@ Buổi phỏng vấn nói về quá trình khám phá, sự hợp tác và đố
 
 ### Cách dùng
 
-Hãy bắt đầu từ phần phỏng vấn, rồi xem bài giảng của Freed hoặc Raghunathan. Với bài viết của bạn: nêu khẩu hiệu đẳng thức và một trường hợp đặc biệt bằng lời của mình.
+Hãy bắt đầu từ phần phỏng vấn, rồi xem bài giảng của Freed hoặc Raghunathan. Với bài viết: nêu khẩu hiệu đẳng thức và một trường hợp đặc biệt bằng lời của mình.
 
 ---
 
@@ -230,6 +230,6 @@ Việc so sánh này luôn đáng làm: **lý thuyết chỉ số tính chiều 
 
 ## Video tham khảo
 
-- **Xem trước** — [Isadore Singer and Michael Atiyah - The Abel Prize interview 2004](https://www.youtube.com/watch?v=UOv9wJyPGUQ) — The Abel Prize, tiếng Anh. Buổi phỏng vấn giúp bạn hình dung toàn cảnh định lý chỉ số và cách hai tác giả nhìn về công trình của mình.
+- **Xem trước** — [Isadore Singer and Michael Atiyah - The Abel Prize interview 2004](https://www.youtube.com/watch?v=UOv9wJyPGUQ) — The Abel Prize, tiếng Anh. Buổi phỏng vấn giúp người đọc hình dung toàn cảnh định lý chỉ số và cách hai tác giả nhìn về công trình của mình.
 - [Dan Freed &#124; The Atiyah-Singer Index Theorem](https://www.youtube.com/watch?v=AJHKp9kYm90) — Harvard CMSA, tiếng Anh. Xem lượt thứ hai, khi ý chính đã rõ, để nghe cách trình bày định lý chỉ số và các hướng chứng minh.
 - [The Atiyah Singer Index Theorem - an Overview by Madabusi Raghunathan](https://www.youtube.com/watch?v=0M6iYaA67Mo) — International Centre for Theoretical Sciences, tiếng Anh. Cách tiếp cận bổ sung sau hai video đầu, một bài tổng quan về định lý.

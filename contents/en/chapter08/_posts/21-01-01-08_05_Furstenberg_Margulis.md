@@ -72,7 +72,7 @@ Can we choose nonzero integer triples $$(x, y, z)$$ to push $$\lvert Q(x, y, z)\
 - Try $$(3, 2, 3)$$: $$Q(3, 2, 3) = 9 + 4 - 9\sqrt{2} = 13 - 12.7279 \approx \mathbf{+0.2721}$$.
 - Try $$(28, 10, 25)$$: $$28^2 + 10^2 = 784 + 100 = 884$$, while $$25^2\sqrt{2} = 625 \times 1.41421356 \approx 883.8835$$, giving $$Q(28, 10, 25) \approx \mathbf{+0.1165}$$
 
-By brute force, trying to push $$\lvert Q\rvert < 10^{-50}$$ makes $$x, y, z$$ explode, and you never know whether values secretly hit a positive floor. Margulis’s miracle was to translate this integer hunt into the **orbit of the symmetry group $$\mathrm{SO}(2, 1)$$** acting on the space of 3D lattices $$\mathrm{SL}_3(\mathbb{R})/\mathrm{SL}_3(\mathbb{Z})$$: proving that the orbit cannot stay trapped in a compact set immediately guarantees $$\lvert Q(x, y, z)\rvert$$ gets arbitrarily small.
+By brute force, trying to push $$\lvert Q\rvert < 10^{-50}$$ makes $$x, y, z$$ explode, and you never know whether values secretly hit a positive floor. Margulis’s insight was to translate this integer hunt into the **orbit of the symmetry group $$\mathrm{SO}(2, 1)$$** acting on the space of 3D lattices $$\mathrm{SL}_3(\mathbb{R})/\mathrm{SL}_3(\mathbb{Z})$$: proving that the orbit cannot stay trapped in a compact set immediately guarantees $$\lvert Q(x, y, z)\rvert$$ gets arbitrarily small.
 
 ### Short video: Time averages and equidistribution of a rotation
 

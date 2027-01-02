@@ -15,7 +15,7 @@ Diagonalizing a symmetric matrix $$A = Q\Lambda Q^T$$ does more than solve one l
 
 For most of the twentieth century, mathematics lacked an annual, open-age honor with Nobel-scale public visibility. The **Nobel Prizes** never included mathematics as a category. The **Fields Medal**, awarded every four years at the International Congress of Mathematicians to mathematicians under forty, became the field’s most famous individual honor—and for good reason. Fields captures *lightning*: breakthroughs that redefine a subject early in a career.
 
-But mathematics is also made by *weather systems*: decades of estimates that become standard, dictionaries between categories that rewire several subjects at once, and infrastructure theorems that let other people prove spectacular results. Those contributions often mature after forty, or accumulate across many papers rather than a single announcement. The Abel Prize was created to honor **deep, lasting contributions** of that kind, without an age limit, on an annual cycle that keeps pure mathematics in public view.
+But mathematics is also made by *weather systems*: decades of estimates that become standard, dictionaries between categories that rewire several subjects at once, and infrastructure theorems that let other people prove major results. Those contributions often mature after forty, or accumulate across many papers rather than a single announcement. The Abel Prize was created to honor **deep, lasting contributions** of that kind, without an age limit, on an annual cycle that keeps pure mathematics in public view.
 
 Niels Henrik Abel is a fitting namesake. In a tragically short life of twenty-six years (1802–1829), he proved the impossibility of solving the general quintic equation by radicals (helping spark group theory and Galois theory) and transformed the theory of elliptic functions—work whose modern descendants sit at the heart of algebraic geometry, complex analysis, and number theory. Naming a lifetime prize after Abel is a statement about continuity: the subject measures itself by depth across centuries, not by passing fashion.
 
@@ -27,7 +27,7 @@ Open any Abel citation at [abelprize.no](https://abelprize.no/) and you will usu
 
 - **Serre (2003):** key role in *shaping* the modern form of topology, algebraic geometry, and number theory (first Abel Prize).  
 - **Atiyah & Singer (2004):** discovery and proof of the index theorem, *bringing together* topology, geometry and analysis, and outstanding *bridges* to theoretical physics.  
-- **Wiles (2016):** stunning proof of Fermat’s Last Theorem *by way of* the modularity conjecture for semistable elliptic curves, *opening a new era* in number theory.  
+- **Wiles (2016):** proof of Fermat’s Last Theorem *by way of* the modularity conjecture for semistable elliptic curves, *opening a new era* in number theory.  
 - **Uhlenbeck (2019):** *pioneering* achievements in geometric PDE, gauge theory, and integrable systems, and *fundamental impact* on analysis, geometry, and mathematical physics.  
 - **Furstenberg & Margulis (2020):** *pioneering* use of probability and dynamics in group theory, number theory, and combinatorics.  
 - **Lovász & Wigderson (2021):** *foundational* contributions to theoretical computer science and discrete mathematics, and a *leading role* in making them central fields of modern mathematics.  

@@ -8,7 +8,7 @@ categories:
 - chapter08
 lesson_type: required
 ---
-Thả một viên đá lạnh vào ly nước ấm và quan sát thật kỹ: ranh giới giữa phần đá rắn và phần nước lỏng không hề đứng yên—nó liên tục dịch chuyển, uốn cong và co rút theo chính dòng nhiệt đang truyền qua nó. Hay hãy tưởng tượng bạn kéo căng một tấm màng đàn hồi phủ lên một viên sỏi nhẵn: chỗ nào tấm màng ôm sát mặt sỏi, chỗ nào nó lơ lửng trên không? Đường ranh giới tách biệt hai vùng ấy không hề được vẽ sẵn trên đề bài—nó là một **ẩn số hình học** tự hình thành từ cân bằng lực. Liệu đường ranh giới ấy có luôn mượt mà, hay có thể đột ngột xuất hiện những góc nhọn sắc lẹm?
+Thả một viên đá lạnh vào ly nước ấm và quan sát thật kỹ: ranh giới giữa phần đá rắn và phần nước lỏng không hề đứng yên: nó liên tục dịch chuyển, uốn cong và co rút theo chính dòng nhiệt đang truyền qua nó. Hay hãy tưởng tượng ta kéo căng một tấm màng đàn hồi phủ lên một viên sỏi nhẵn: chỗ nào tấm màng ôm sát mặt sỏi, chỗ nào nó lơ lửng trên không? Đường ranh giới tách biệt hai vùng ấy không hề được vẽ sẵn trên đề bài; nó là một **ẩn số hình học** tự hình thành từ cân bằng lực. Liệu đường ranh giới ấy có luôn mượt mà, hay có thể đột ngột xuất hiện những góc nhọn sắc lẹm?
 
 Suốt hơn bốn thập niên, **Luis A. Caffarelli** (Đại học Texas tại Austin) đã biến câu hỏi tưởng như đầy cảm tính ấy thành một trong những lý thuyết sâu sắc và sắc bén nhất của giải tích hiện đại. Năm **2023**, ông nhận **Giải Abel**:
 
@@ -39,13 +39,13 @@ Với bài toán biên cố định, miền $$\Omega$$ được chốt sẵn (v�
 
 Ba ví dụ kinh điển từ đời thực đến tài chính:
 
-- **Bài toán chướng ngại (Obstacle problem):** Phủ một tấm màng đàn hồi lên một vật cản cứng $$\varphi$$ và cố định mép màng ở bên ngoài. Vùng màng chạm sát vật cản là $$\{u = \varphi\}$$, vùng màng căng lơ lửng trên không là $$\{u > \varphi\}$$, còn ranh giới giữa hai vùng đó—**biên tự do** $$\partial\{u > \varphi\}$$—do tự nhiên tự chọn để cực tiểu hóa thế năng đàn hồi.
+- **Bài toán chướng ngại (Obstacle problem):** Phủ một tấm màng đàn hồi lên một vật cản cứng $$\varphi$$ và cố định mép màng ở bên ngoài. Vùng màng chạm sát vật cản là $$\{u = \varphi\}$$, vùng màng căng lơ lửng trên không là $$\{u > \varphi\}$$, còn ranh giới giữa hai vùng đó, **biên tự do** $$\partial\{u > \varphi\}$$, do tự nhiên tự chọn để cực tiểu hóa thế năng đàn hồi.
 - **Bài toán Stefan:** Mô hình hóa một tảng băng đang tan trong nước. Nhiệt độ thỏa phương trình nhiệt trong phần nước và bằng $$0$$ trong phần đá; mặt phân cách rắn–lỏng dịch chuyển liên tục theo thời gian và là ẩn số của bài toán.
 - **Định giá quyền chọn kiểu Mỹ (American options):** Trong toán tài chính, quyền chọn kiểu Mỹ cho phép thực hiện bất cứ lúc nào trước hạn. Ranh giới giữa "vùng nên giữ tiếp" và "vùng nên thực hiện ngay" chính là một biên tự do.
 
 ### Caffarelli làm thay đổi lĩnh vực
 
-Trước Caffarelli (thập niên 1970), người ta biết bài toán chướng ngại có nghiệm yếu, nhưng gần như mù mờ về hình dạng của biên tự do ở chiều $$n \ge 3$$—liệu nó có thể là một tập fractal lởm chởm không? Năm 1977, Caffarelli tạo ra bước ngoặt lịch sử bằng kỹ thuật **phóng đại (blow-up)**, kết hợp các ước lượng hình học và **công thức đơn điệu**. Ông chứng minh rằng tại mọi điểm "chính quy", biên tự do của bài toán chướng ngại thực chất là một siêu mặt **trơn mượt** (thậm chí giải tích thực), còn tại các điểm kỳ dị hiếm hoi, tập kỳ dị bị giam gọn trong một siêu mặt trơn có chiều thấp hơn. Câu hỏi của ngành lập tức thay đổi: từ *"nghiệm có tồn tại không?"* sang *"biên tự do trơn đến mức nào và phân loại kỳ dị ra sao?"*.
+Trước Caffarelli (thập niên 1970), người ta biết bài toán chướng ngại có nghiệm yếu, nhưng gần như mù mờ về hình dạng của biên tự do ở chiều $$n \ge 3$$: liệu nó có thể là một tập fractal lởm chởm không? Năm 1977, Caffarelli tạo ra bước ngoặt lịch sử bằng kỹ thuật **phóng đại (blow-up)**, kết hợp các ước lượng hình học và **công thức đơn điệu**. Ông chứng minh rằng tại mọi điểm "chính quy", biên tự do của bài toán chướng ngại thực chất là một siêu mặt **trơn mượt** (thậm chí giải tích thực), còn tại các điểm kỳ dị hiếm hoi, tập kỳ dị bị giam gọn trong một siêu mặt trơn có chiều thấp hơn. Câu hỏi của ngành lập tức thay đổi: từ *"nghiệm có tồn tại không?"* sang *"biên tự do trơn đến mức nào và phân loại kỳ dị ra sao?"*.
 
 ---
 
@@ -99,7 +99,7 @@ $$
 
 Vì sao định thức của ma trận Hessian lại xuất hiện khắp nơi?
 1. **Hình học vi phân:** Với một mặt cong $$z = u(x,y)$$, độ cong Gauss tại mỗi điểm tỷ lệ trực tiếp với $$\det D^2 u$$. Vì vậy bài toán tìm một mặt lồi có độ cong Gauss cho trước chính là phương trình Monge–Ampère.
-2. **Vận chuyển tối ưu (Optimal Transport):** Giả sử bạn cần di chuyển một đống cát có phân bố mật độ $$\mu$$ sang lấp một cái hố có hình dạng mật độ $$\nu$$ sao cho tổng chi phí vận chuyển (bình phương khoảng cách) là nhỏ nhất. Theo định lý Brenier, ánh xạ vận chuyển tối ưu có dạng $$T(x) = \nabla u(x)$$ với $$u$$ là một hàm lồi, và điều kiện bảo toàn khối lượng cát viết đúng thành phương trình Monge–Ampère: $$\det D^2 u(x) = \frac{\mu(x)}{\nu(\nabla u(x))}$$
+2. **Vận chuyển tối ưu (Optimal Transport):** Giả sử ta cần di chuyển một đống cát có phân bố mật độ $$\mu$$ sang lấp một cái hố có hình dạng mật độ $$\nu$$ sao cho tổng chi phí vận chuyển (bình phương khoảng cách) là nhỏ nhất. Theo định lý Brenier, ánh xạ vận chuyển tối ưu có dạng $$T(x) = \nabla u(x)$$ với $$u$$ là một hàm lồi, và điều kiện bảo toàn khối lượng cát viết đúng thành phương trình Monge–Ampère: $$\det D^2 u(x) = \frac{\mu(x)}{\nu(\nabla u(x))}$$
 
 Nếu hàm $$u$$ trơn, ta có thể di chuyển từng hạt cát một cách liên tục không bị xé rách; nếu $$u$$ có vết gãy, đống cát phải bị "chẻ đôi" ở ranh giới. Lý thuyết chính quy của Caffarelli cho phương trình Monge–Ampère (thập niên 1990) đã xác định chính xác khi nào nghiệm $$u$$ trơn $$C^{1,\alpha}$$ hay $$C^{2,\alpha}$$, trở thành phần chính của cả giải tích hình học lẫn lý thuyết vận chuyển tối ưu hiện đại (và ứng dụng sâu vào học máy, thị giác máy tính ngày nay).
 
@@ -107,9 +107,9 @@ Nếu hàm $$u$$ trơn, ta có thể di chuyển từng hạt cát một cách l
 
 ## 5. Tính chính quy từng phần của Navier–Stokes (CKN)
 
-Năm 1982, cùng với **Robert Kohn** và **Louis Nirenberg**, Caffarelli chứng minh một trong những định lý sâu sắc nhất từng đạt được cho **phương trình Navier–Stokes 3 chiều**—phương trình mô tả chuyển động của chất lỏng nhớt không nén được.
+Năm 1982, cùng với **Robert Kohn** và **Louis Nirenberg**, Caffarelli chứng minh một trong những định lý sâu sắc nhất từng đạt được cho **phương trình Navier–Stokes 3 chiều**, phương trình mô tả chuyển động của chất lỏng nhớt không nén được.
 
-Cho đến tận hôm nay, chưa ai biết liệu một dòng chất lỏng 3D xuất phát từ trạng thái hoàn toàn êm ả có thể đột ngột tạo ra điểm kỳ dị (vận tốc bùng nổ lên vô cực trong thời gian hữu hạn) hay không—đó chính là [bài toán Clay Millennium về Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/). Tuy chưa chứng minh được rằng tập kỳ dị là **rỗng**, định lý **Caffarelli–Kohn–Nirenberg (CKN)** chứng minh rằng tập kỳ dị trong không–thời gian 4 chiều (nếu có tồn tại) phải **vô cùng nhỏ bé**: độ đo Hausdorff parabolic 1 chiều của nó bằng $$0$$ Nói một cách trực quan, trong không–thời gian 4 chiều, các điểm kỳ dị (nếu có) thậm chí không đủ "dày" để tạo thành một đường cong liên tục kéo dài theo thời gian.
+Cho đến tận hôm nay, chưa ai biết liệu một dòng chất lỏng 3D xuất phát từ trạng thái hoàn toàn êm ả có thể đột ngột tạo ra điểm kỳ dị (vận tốc bùng nổ lên vô cực trong thời gian hữu hạn) hay không; đó chính là [bài toán Clay Millennium về Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/). Tuy chưa chứng minh được rằng tập kỳ dị là **rỗng**, định lý **Caffarelli–Kohn–Nirenberg (CKN)** chứng minh rằng tập kỳ dị trong không–thời gian 4 chiều (nếu có tồn tại) phải **vô cùng nhỏ bé**: độ đo Hausdorff parabolic 1 chiều của nó bằng $$0$$. Nói một cách trực quan, trong không–thời gian 4 chiều, các điểm kỳ dị (nếu có) thậm chí không đủ "dày" để tạo thành một đường cong liên tục kéo dài theo thời gian.
 
 ### Ba trục cần phân biệt (rất quan trọng)
 
@@ -137,7 +137,7 @@ $$
 u_r(x) = \frac{u(x_0 + r x)}{\text{normalization}(r)}
 $$
 
-rồi cho $$r \to 0$$. Giới hạn thu được thường là một nghiệm thuần nhất rất gọn (như mặt phẳng hay hình nón); việc phân loại các hình mẫu giới hạn đó cho ta thông tin chính quy ngược lại về biên tự do ban đầu. Công thức đơn điệu đóng vai trò chiếc khóa ổn định, ngăn nghiệm dao động hỗn loạn khi phóng to. Nắm được triết lý này còn giá trị hơn việc thuộc lòng từng hằng số kỹ thuật—và chính trường phái Caffarelli đã biến nó thành nghệ thuật chuẩn mực.
+rồi cho $$r \to 0$$. Giới hạn thu được thường là một nghiệm thuần nhất rất gọn (như mặt phẳng hay hình nón); việc phân loại các hình mẫu giới hạn đó cho ta thông tin chính quy ngược lại về biên tự do ban đầu. Công thức đơn điệu đóng vai trò chiếc khóa ổn định, ngăn nghiệm dao động hỗn loạn khi phóng to. Nắm được triết lý này còn giá trị hơn việc thuộc lòng từng hằng số kỹ thuật, và chính trường phái Caffarelli đã biến nó thành nghệ thuật chuẩn mực.
 
 ---
 
@@ -170,7 +170,7 @@ rồi cho $$r \to 0$$. Giới hạn thu được thường là một nghiệm th
 
 ### Cảnh báo về CFD
 
-Các chương trình CFD “giải Navier–Stokes” hằng ngày bằng rời rạc hóa và mô hình hóa. Bài toán mở của toán học nói về *phương trình liên tục chính xác* trong một lớp không gian hàm được phát biểu chặt chẽ. Hãy để thành công kỹ thuật và trạng thái Millennium ở **hai cột khác nhau** trong bài luận của bạn.
+Các chương trình CFD “giải Navier–Stokes” hằng ngày bằng rời rạc hóa và mô hình hóa. Bài toán mở của toán học nói về *phương trình liên tục chính xác* trong một lớp không gian hàm được phát biểu chặt chẽ. Hãy để thành công kỹ thuật và trạng thái Millennium ở **hai cột khác nhau** trong bài luận.
 
 ---
 

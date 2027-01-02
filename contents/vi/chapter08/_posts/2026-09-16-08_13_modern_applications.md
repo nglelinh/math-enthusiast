@@ -8,7 +8,7 @@ categories:
 - chapter08
 lesson_type: optional
 ---
-Mỗi khi một mô hình AI dự báo thời tiết nhanh hơn siêu máy tính cổ điển hàng nghìn lần, hay một mạng nơ-ron đồ thị dự đoán cấu trúc phân tử thuốc mới, hiếm ai nhìn thấy bóng dáng của những định lý toán học thuần túy từng giành Giải Abel. Trong các bài báo khoa học máy tính giai đoạn 2022–2026, chúng khoác lên mình những cái tên hoàn toàn mới: *cận PAC–Bayes*, *Neural Operator*, hay *Graph Transformer*. Thế nhưng chỉ cần bóc lớp vỏ kỹ thuật ra, bạn sẽ nhận ra ngay nhịp đập quen thuộc của những công trình trọn đời mà ta vừa đi qua: **hiện tượng tập trung độ đo** (Talagrand), **tính chính quy của PDE phi tuyến** (Caffarelli), và **cấu trúc đồ thị rời rạc / expander** (Lovász–Wigderson).
+Mỗi khi một mô hình AI dự báo thời tiết nhanh hơn siêu máy tính cổ điển hàng nghìn lần, hay một mạng nơ-ron đồ thị dự đoán cấu trúc phân tử thuốc mới, hiếm ai nhìn thấy bóng dáng của những định lý toán học thuần túy từng giành Giải Abel. Trong các bài báo khoa học máy tính giai đoạn 2022–2026, chúng khoác lên mình những cái tên hoàn toàn mới: *cận PAC–Bayes*, *Neural Operator*, hay *Graph Transformer*. Thế nhưng chỉ cần bóc lớp vỏ kỹ thuật ra, ta sẽ nhận ra ngay nhịp đập quen thuộc của những công trình trọn đời mà ta vừa đi qua: **hiện tượng tập trung độ đo** (Talagrand), **tính chính quy của PDE phi tuyến** (Caffarelli), và **cấu trúc đồ thị rời rạc / expander** (Lovász–Wigderson).
 
 **Mạch bài học:** Ta sẽ xây bản đồ ba sợi dây kết nối toán học Giải Abel với AI/CS hiện đại → tự tay thế số tính thử một cận tổng quát hóa PAC–Bayes để thấy rõ khi nào cận có nghĩa và khi nào bị "vô nghĩa" → soi kỹ ba công trình đại diện giai đoạn 2022–2026 cùng ranh giới trung thực giữa lý thuyết và kỹ thuật.
 
@@ -18,7 +18,7 @@ Các bài về giải Abel nói về những công cụ được xây dựng qua
 
 ## Phát triển khái niệm
 
-Một hàm Lipschitz $$f$$ của nhiều biến độc lập tập trung cực chặt quanh kỳ vọng: xác suất lệch cỡ $$t$$ giảm nhanh theo $$e^{-t^2/c}$$. Lý thuyết học máy chuyển hóa trực giác này thành các cận **PAC–Bayes** và cận dựa trên lý thuyết thông tin cho độ chênh tổng quát hóa $$R(\hat h)-\hat R_S(\hat h)$$. Với PDE liên tục, câu hỏi chính là liệu một biên tự do hay một dòng chảy Navier–Stokes có thể sinh ra kỳ dị hay không; một neural operator không đặt câu hỏi ấy vẫn có thể nội suy mượt mà trên tập dữ liệu huấn luyện—nhưng chỉ trong chế độ đã được làm trơn. Còn toán rời rạc chỉ ra những cấu trúc đồ thị (như mã hóa vị trí phổ, khoảng cách ngắn kiểu expander) mà một mạng nơ-ron đồ thị cần có để truyền thông tin hiệu quả.
+Một hàm Lipschitz $$f$$ của nhiều biến độc lập tập trung cực chặt quanh kỳ vọng: xác suất lệch cỡ $$t$$ giảm nhanh theo $$e^{-t^2/c}$$. Lý thuyết học máy chuyển hóa trực giác này thành các cận **PAC–Bayes** và cận dựa trên lý thuyết thông tin cho độ chênh tổng quát hóa $$R(\hat h)-\hat R_S(\hat h)$$. Với PDE liên tục, câu hỏi chính là liệu một biên tự do hay một dòng chảy Navier–Stokes có thể sinh ra kỳ dị hay không; một neural operator không đặt câu hỏi ấy vẫn có thể nội suy mượt mà trên tập dữ liệu huấn luyện, nhưng chỉ trong chế độ đã được làm trơn. Còn toán rời rạc chỉ ra những cấu trúc đồ thị (như mã hóa vị trí phổ, khoảng cách ngắn kiểu expander) mà một mạng nơ-ron đồ thị cần có để truyền thông tin hiệu quả.
 
 ## Ba ví dụ
 
@@ -36,13 +36,13 @@ Cơ chế đằng sau dấu căn thức và xác suất tin cậy $$1 - \delta$$
 
 **Kovachki và cộng sự (2023)** tổng hợp nền tảng của **Neural Operator** (như Fourier Neural Operator – FNO), cho thấy mạng học sâu có thể xấp xỉ ánh xạ lời giải của các PDE kiểu Darcy hay Navier–Stokes 2D nhanh hơn nhiều bậc so với bộ giải phần tử hữu hạn truyền thống.
 
-Hãy đọc công trình ấy song song với lý thuyết chính quy của **Caffarelli**: dữ liệu huấn luyện của neural operator thường được sinh ra từ các mô phỏng số trên lưới hữu hạn với lực cưỡng bức trơn. Nếu chuyển sang bài toán 3D ở chế độ chảy rối cực mạnh hoặc bài toán biên tự do có điểm gãy góc, một mạng nơ-ron trơn vốn chỉ học được **phiên bản đã được làm trơn** của thế giới vật lý. PINN và neural operator là những công cụ tăng tốc kỹ thuật tuyệt vời, nhưng chúng không thể thay thế câu hỏi toán học về tính chính quy và sự hình thành kỳ dị.
+Hãy đọc công trình ấy song song với lý thuyết chính quy của **Caffarelli**: dữ liệu huấn luyện của neural operator thường được sinh ra từ các mô phỏng số trên lưới hữu hạn với lực cưỡng bức trơn. Nếu chuyển sang bài toán 3D ở chế độ chảy rối cực mạnh hoặc bài toán biên tự do có điểm gãy góc, một mạng nơ-ron trơn vốn chỉ học được **phiên bản đã được làm trơn** của thế giới vật lý. PINN và neural operator là những công cụ tăng tốc kỹ thuật hiệu quả, nhưng chúng không thể thay thế câu hỏi toán học về tính chính quy và sự hình thành kỳ dị.
 
 ### 3. Đồ thị là thành phần cơ bản trong kiến trúc
 
 **Rampášek và cộng sự (2022)** giới thiệu kiến trúc **GraphGPS** (General, Powerful, Scalable Graph Transformer) tại hội nghị NeurIPS, kết hợp ba mảnh ghép trong mỗi tầng: **mã hóa vị trí/cấu trúc** (như trị riêng–vector riêng của ma trận Laplacian đồ thị), **truyền thông điệp cục bộ (MPNN)** dọc theo các cạnh gốc, và **attention toàn cục** cho phép mọi cặp đỉnh trao đổi trực tiếp.
 
-Đây là minh họa sống động cho tinh thần **Lovász–Wigderson**: cấu trúc đồ thị rời rạc (phổ đồ thị, khoảng cách, hiệu ứng trộn nhanh) không còn là bài tập phụ, mà nằm ngay ở lõi kiến trúc AI hiện đại. Việc gắn thêm tầng attention toàn cục giúp xóa bỏ điểm nghẽn *over-squashing* theo cùng trực giác trộn nhanh của đồ thị **expander**—tuy nhiên, cần phân biệt rõ: hiệu ứng trộn giống expander giải thích *vì sao* cơ chế này hữu ích, chứ không chứng minh bản thân mạng GraphGPS là một phép dựng expander toán học.
+Đây là minh họa sống động cho tinh thần **Lovász–Wigderson**: cấu trúc đồ thị rời rạc (phổ đồ thị, khoảng cách, hiệu ứng trộn nhanh) không còn là bài tập phụ, mà nằm ngay ở lõi kiến trúc AI hiện đại. Việc gắn thêm tầng attention toàn cục giúp xóa bỏ điểm nghẽn *over-squashing* theo cùng trực giác trộn nhanh của đồ thị **expander**; tuy nhiên, cần phân biệt rõ: hiệu ứng trộn giống expander giải thích *vì sao* cơ chế này hữu ích, chứ không chứng minh bản thân mạng GraphGPS là một phép dựng expander toán học.
 
 ## Diễn giải và nhận định
 

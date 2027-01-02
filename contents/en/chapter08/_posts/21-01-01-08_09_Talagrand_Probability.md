@@ -8,14 +8,14 @@ categories:
 - chapter08
 lesson_type: required
 ---
-Flip a fair coin 10,000 times and no one is surprised when the number of heads lands close to 5,000. Now raise the stakes dramatically: drop 10,000 random cities on a map and measure the *length of the shortest tour* visiting them all (the Traveling Salesman Problem), or wire thousands of microscopic magnets with random competing interactions into a disordered material called a **spin glass** and measure its lowest possible energy. Those quantities are vastly more intricate than a simple sum—yet astonishingly, in thousand-dimensional space, they almost **freeze into a deterministic constant**, rarely budging far from their mean.
+Flip a fair coin 10,000 times and no one is surprised when the number of heads lands close to 5,000. Now raise the stakes dramatically: drop 10,000 random cities on a map and measure the *length of the shortest tour* visiting them all (the Traveling Salesman Problem), or wire thousands of microscopic magnets with random competing interactions into a disordered material called a **spin glass** and measure its lowest possible energy. Those quantities are vastly more intricate than a simple sum—yet, in thousand-dimensional space, they almost **freeze into a deterministic constant**, rarely budging far from their mean.
 
 The mathematician who turned that startling phenomenon into a razor-sharp toolkit used across statistics, machine learning, computer science, and mathematical physics is **Michel Talagrand** (CNRS, Paris). In **2024**, he received the **Abel Prize**:
 
 > “for his groundbreaking contributions to probability theory and functional analysis, with outstanding applications in mathematical physics and statistics.”  
 > — [Abel Prize Committee citation](https://abelprize.no/citation/citation-michel-talagrand)
 
-From **concentration of measure** and **generic chaining** to a complete, rigorous proof of Giorgio Parisi’s legendary **spin-glass** formula, Talagrand revealed that high-dimensional randomness is not lawless chaos—it obeys an extraordinarily disciplined geometry. Official materials: [abelprize.no](https://abelprize.no/).
+From **concentration of measure** and **generic chaining** to a complete, rigorous proof of Giorgio Parisi’s well-known **spin-glass** formula, Talagrand revealed that high-dimensional randomness is not lawless chaos—it obeys an extraordinarily disciplined geometry. Official materials: [abelprize.no](https://abelprize.no/).
 
 **Lesson arc:** Key ideas (high-dimensional geometry, functional analysis, generic chaining and spin glasses) → Concentration of measure → Explanation: computing the 1000-dimensional orange peel, Gaussian norm concentration, and exponential tails vs. Chebyshev by hand → Applications in ML and random graphs → Spin glasses and the Parisi formula → Common confusions.
 

@@ -8,14 +8,14 @@ categories:
 - chapter08
 lesson_type: required
 ---
-Nếu bạn tung một đồng xu công bằng 10.000 lần, chẳng ai ngạc nhiên khi thấy số lần ngửa nằm sát con số 5.000. Nhưng hãy thử nâng câu hỏi lên một tầm vóc hoàn toàn khác: bạn thả ngẫu nhiên 10.000 thành phố trên bản đồ rồi tìm *độ dài đường đi ngắn nhất* nối tất cả chúng (bài toán Người du lịch), hoặc bạn ghép ngẫu nhiên hàng nghìn nam châm nhỏ xíu tương tác trái ngược nhau thành một khối vật liệu hỗn loạn gọi là **spin glass** rồi đo năng lượng thấp nhất của nó. Những đại lượng ấy phức tạp gấp bội một phép cộng đơn giản—thế mà một cách kỳ lạ, trong không gian hàng nghìn chiều, chúng gần như **đông cứng lại thành một hằng số tất định**, hiếm khi chịu lệch xa kỳ vọng.
+Nếu ta tung một đồng xu công bằng 10.000 lần, chẳng ai ngạc nhiên khi thấy số lần ngửa nằm sát con số 5.000. Nhưng hãy thử nâng câu hỏi lên một tầm vóc hoàn toàn khác: ta thả ngẫu nhiên 10.000 thành phố trên bản đồ rồi tìm *độ dài đường đi ngắn nhất* nối tất cả chúng (bài toán Người du lịch), hoặc ta ghép ngẫu nhiên hàng nghìn nam châm nhỏ xíu tương tác trái ngược nhau thành một khối vật liệu hỗn loạn gọi là **spin glass** rồi đo năng lượng thấp nhất của nó. Những đại lượng ấy phức tạp gấp bội một phép cộng đơn giản, thế mà, trong không gian hàng nghìn chiều, chúng gần như **đông cứng lại thành một hằng số tất định**, hiếm khi chịu lệch xa kỳ vọng.
 
 Người đã biến trực giác đáng chú ý ấy thành một hệ thống bất đẳng thức sắc bén dùng khắp thống kê, học máy, khoa học máy tính và vật lý toán là **Michel Talagrand** (CNRS, Paris). Năm **2024**, ông nhận **Giải Abel**:
 
 > “for his groundbreaking contributions to probability theory and functional analysis, with outstanding applications in mathematical physics and statistics.”  
 > — [Citation của ủy ban Abel](https://abelprize.no/citation/citation-michel-talagrand)
 
-Từ hiện tượng **tập trung của độ đo** (*concentration of measure*) và kỹ thuật **xâu chuỗi tổng quát (generic chaining)** đến việc chứng minh chặt chẽ công thức Parisi huyền thoại cho **spin glass**, Talagrand cho thấy thế giới ngẫu nhiên ở số chiều cao không hề hỗn loạn vô định—nó tuân theo một thứ hình học kỷ luật đến kinh ngạc. Tài liệu chính thức: [abelprize.no](https://abelprize.no/).
+Từ hiện tượng **tập trung của độ đo** (*concentration of measure*) và kỹ thuật **xâu chuỗi tổng quát (generic chaining)** đến việc chứng minh chặt chẽ công thức Parisi nổi tiếng cho **spin glass**, Talagrand cho thấy thế giới ngẫu nhiên ở số chiều cao không hề hỗn loạn vô định—nó tuân theo một thứ hình học rất kỷ luật. Tài liệu chính thức: [abelprize.no](https://abelprize.no/).
 
 **Mạch bài học:** Kiến thức cần nhớ (Hình học chiều cao, giải tích hàm, generic chaining và spin glass) → Hiện tượng tập trung của độ đo → Giải thích: tính tay "quả cam 1000 chiều" và chặn đuôi mũ vs. Chebyshev → Ứng dụng trong ML và đồ thị ngẫu nhiên → Spin glass và công thức Parisi → Những nhầm lẫn.
 
@@ -25,7 +25,7 @@ Từ hiện tượng **tập trung của độ đo** (*concentration of measure*
 
 ### Hiện tượng
 
-Ở số chiều cao, một đại lượng quan sát $$f(X_1, \dots, X_n)$$ phụ thuộc "êm ái" (Lipschitz) vào nhiều tọa độ ngẫu nhiên độc lập $$X_1, \dots, X_n$$—sao cho thay đổi bất kỳ một tọa độ nào cũng chỉ làm $$f$$ nhích đi rất ít—sẽ nằm cực sát giá trị kỳ vọng $$\mathbb{E} f(X)$$, với xác suất lệch xa giảm nhanh theo **đuôi dưới Gauss** ($$e^{-ct^2}$$) hoặc **dưới mũ**.
+Ở số chiều cao, một đại lượng quan sát $$f(X_1, \dots, X_n)$$ phụ thuộc "êm ái" (Lipschitz) vào nhiều tọa độ ngẫu nhiên độc lập $$X_1, \dots, X_n$$, sao cho thay đổi bất kỳ một tọa độ nào cũng chỉ làm $$f$$ nhích đi rất ít, sẽ nằm cực sát giá trị kỳ vọng $$\mathbb{E} f(X)$$, với xác suất lệch xa giảm nhanh theo **đuôi dưới Gauss** ($$e^{-ct^2}$$) hoặc **dưới mũ**.
 
 Mẫu hình nguyên mẫu (bất đẳng thức tập trung Gauss): nếu $$X = (X_1, \dots, X_n)$$ là vector Gauss chuẩn trong $$\mathbb{R}^n$$ và $$f: \mathbb{R}^n \to \mathbb{R}$$ là hàm $$1$$-Lipschitz ($$\lvert f(x) - f(y)\rvert \le \lVert x - y\rVert_2$$) thì với mọi $$t > 0$$:
 
@@ -33,13 +33,13 @@ $$
 \mathbb{P}\big(\lvert f(X)-\mathbb{E} f(X)\rvert \ge t\big) \le 2 e^{-t^2/2}.
 $$
 
-Hãy dừng lại nhìn vế phải: **số chiều $$n$$ hoàn toàn biến mất.** Dù bạn ở không gian 10 chiều hay 10 triệu chiều, độ lệch của một hàm $$1$$-Lipschitz không hề phình to theo $$n$$.
+Hãy dừng lại nhìn vế phải: **số chiều $$n$$ hoàn toàn biến mất.** Dù ta ở không gian 10 chiều hay 10 triệu chiều, độ lệch của một hàm $$1$$-Lipschitz không hề phình to theo $$n$$.
 
 ### Giải thích: Tự tay tính "quả cam 1000 chiều" và sức mạnh của đuôi mũ
 
 Để cảm nhận tận tay vì sao số chiều cao lại khóa chặt sự ngẫu nhiên, hãy làm ba phép tính nhanh trên giấy:
 
-1. **Tỷ lệ vỏ của quả cam 1000 chiều:** Thể tích quả cầu bán kính $$r$$ trong $$\mathbb{R}^n$$ tỷ lệ thuận với $$r^n$$. Nếu bạn gọt bỏ lớp vỏ dày đúng $$1\%$$ ngoài cùng của quả cam bán kính $$1$$ (tức giữ lại phần ruột bán kính $$0.99$$) trong không gian $$n = 1000$$ chiều, phần ruột chỉ chiếm:
+1. **Tỷ lệ vỏ của quả cam 1000 chiều:** Thể tích quả cầu bán kính $$r$$ trong $$\mathbb{R}^n$$ tỷ lệ thuận với $$r^n$$. Nếu ta gọt bỏ lớp vỏ dày đúng $$1\%$$ ngoài cùng của quả cam bán kính $$1$$ (tức giữ lại phần ruột bán kính $$0.99$$) trong không gian $$n = 1000$$ chiều, phần ruột chỉ chiếm:
    $$
    \frac{\mathrm{Vol}(B_{0.99})}{\mathrm{Vol}(B_1)} = 0.99^{1000} \approx e^{-10} \approx 0.0000454.
    $$
@@ -50,18 +50,18 @@ Hãy dừng lại nhìn vế phải: **số chiều $$n$$ hoàn toàn biến m�
    $$
    Dù có tới **1.000 tọa độ ngẫu nhiên độc lập**, độ dài của vector $$X$$ vẫn bị kẹp chặt trong một chiếc vỏ mỏng bán kính $$31.62 \pm 3$$ với xác suất gần $$98\%$$
 3. **Đuôi mũ đè bẹp bất đẳng thức Chebyshev:** Với một sai số ngẫu nhiên $$Z$$ có $$\mathbb{E}Z=0$$ và độ lệch chuẩn $$\sigma$$, tại ngưỡng $$t = 10\sigma$$:
-   - Bất đẳng thức Chebyshev cổ điển chỉ chặn được $$\mathbb{P}(\lvert Z\rvert \ge 10\sigma) \le \frac{1}{10^2} = \mathbf{10^{-2}}$$ (quá lỏng để cộng xác suất cho 10.000 sự kiện.).
-   - Bất đẳng thức tập trung đuôi dưới Gauss cho $$\mathbb{P}(\lvert Z\rvert \ge 10\sigma) \le 2 e^{-100/2} = 2e^{-50} \approx \mathbf{3.86 \times 10^{-22}}$$ — nhỏ hơn cả xác suất chọn trúng một nguyên tử cụ thể trong cả đại dương.
+   - Bất đẳng thức Chebyshev cổ điển chỉ chặn được $$\mathbb{P}(\lvert Z\rvert \ge 10\sigma) \le \frac{1}{10^2} = \mathbf{10^{-2}}$$ (quá lỏng để cộng xác suất cho 10.000 sự kiện).
+   - Bất đẳng thức tập trung đuôi dưới Gauss cho $$\mathbb{P}(\lvert Z\rvert \ge 10\sigma) \le 2 e^{-100/2} = 2e^{-50} \approx \mathbf{3.86 \times 10^{-22}}$$, nhỏ hơn cả xác suất chọn trúng một nguyên tử cụ thể trong cả đại dương.
 
 ### Các bất đẳng thức của Talagrand và ví dụ cụ thể
 
 Bất đẳng thức Gauss ở trên chỉ áp dụng cho biến liên tục chuẩn. Điều làm nên tên tuổi lẫy lừng của Talagrand trong thập niên 1990 là các **bất đẳng thức tập trung cho không gian tích tổng quát** (đặc biệt là biến rời rạc Bernoulli, phân bố bị chặn bất kỳ) thông qua **khoảng cách lồi Talagrand** và phương pháp **vận chuyển độ đo**.
 
 **Ví dụ cụ thể (Bài toán xếp thùng – Bin Packing & Dãy con tăng dài nhất):**
-- Giả sử bạn có $$n = 10.000$$ món hàng với trọng lượng ngẫu nhiên độc lập trong $$[0, 1]$$ và cần xếp vào số lượng thùng (sức chứa 1) ít nhất có thể. Gọi $$B_n$$ là số thùng tối ưu. Đây là một bài toán tối ưu NP-khó, ta thậm chí không có công thức tường minh cho $$B_n$$ Thế nhưng vì thay đổi trọng lượng 1 món hàng chỉ làm $$B_n$$ đổi nhiều nhất 1 thùng, bất đẳng thức khoảng cách lồi của Talagrand lập tức chứng minh $$B_n$$ tập trung cực chặt quanh trung vị của nó trong một dải rộng chỉ cỡ $$\sqrt{n}$$
+- Giả sử ta có $$n = 10.000$$ món hàng với trọng lượng ngẫu nhiên độc lập trong $$[0, 1]$$ và cần xếp vào số lượng thùng (sức chứa 1) ít nhất có thể. Gọi $$B_n$$ là số thùng tối ưu. Đây là một bài toán tối ưu NP-khó, ta thậm chí không có công thức tường minh cho $$B_n$$. Thế nhưng vì thay đổi trọng lượng 1 món hàng chỉ làm $$B_n$$ đổi nhiều nhất 1 thùng, bất đẳng thức khoảng cách lồi của Talagrand lập tức chứng minh $$B_n$$ tập trung cực chặt quanh trung vị của nó trong một dải rộng chỉ cỡ $$\sqrt{n}$$
 - Tương tự, với một hoán vị ngẫu nhiên của $$1, 2, \dots, n$$, độ dài của **dãy con tăng dài nhất** (*Longest Increasing Subsequence*) tưởng như đầy biến động lại tập trung sắc lẹm quanh $$2\sqrt{n}$$ nhờ bất đẳng thức Talagrand.
 
-Đóng góp của Talagrand không phải là một bất đẳng thức rời rạc để học thuộc, mà là một **cỗ máy phổ quát**: chỉ cần kiểm tra điều kiện hình học (tính lồi, Lipschitz), bạn lập tức nhận về chặn đuôi xác suất sắc bén.
+Đóng góp của Talagrand không phải là một bất đẳng thức rời rạc để học thuộc, mà là một **cỗ máy phổ quát**: chỉ cần kiểm tra điều kiện hình học (tính lồi, Lipschitz), ta lập tức nhận về chặn đuôi xác suất sắc bén.
 
 ### Video ngắn: Hàm Lipschitz của vector Gauss tập trung
 
@@ -75,9 +75,9 @@ Video dài khoảng 3 phút 10 giây. Nội dung: độ dài $$\|X\|$$ của vec
 
 ## 2. Vì sao số chiều cao gây ra sự tập trung
 
-Trên mặt cầu $$S^{n-1}$$ nhiều chiều, gần như toàn bộ độ đo nằm gọn trong một dải mỏng quanh đường xích đạo ứng với một cực bất kỳ. Nếu bạn lấy một tập $$A \subset S^{n-1}$$ chiếm đúng một nửa mặt cầu (độ đo $$1/2$$) rồi nới rộng nó thêm một bán kính nhỏ $$\varepsilon$$, phần lân cận $$A_\varepsilon$$ lập tức nuốt chửng gần như toàn bộ mặt cầu (độ đo tiến sát $$1 - e^{-n\varepsilon^2/2}$$).
+Trên mặt cầu $$S^{n-1}$$ nhiều chiều, gần như toàn bộ độ đo nằm gọn trong một dải mỏng quanh đường xích đạo ứng với một cực bất kỳ. Nếu ta lấy một tập $$A \subset S^{n-1}$$ chiếm đúng một nửa mặt cầu (độ đo $$1/2$$) rồi nới rộng nó thêm một bán kính nhỏ $$\varepsilon$$, phần lân cận $$A_\varepsilon$$ lập tức nuốt chửng gần như toàn bộ mặt cầu (độ đo tiến sát $$1 - e^{-n\varepsilon^2/2}$$).
 
-Hiện tượng hình học gọi là **bất đẳng thức đẳng chu** này kéo theo trực tiếp sự tập trung của mọi hàm Lipschitz: gọi $$m$$ là trung vị của $$f$$ (nửa mặt cầu có $$f \le m$$). Hễ bạn bước ra khỏi tập $$\{f \le m\}$$ một khoảng $$\varepsilon$$ là đã quét gần sạch cả mặt cầu, mà do tính Lipschitz nên giá trị $$f$$ chỉ tăng thêm tối đa $$L\varepsilon$$. Do đó hầu như toàn bộ mặt cầu buộc phải có $$f \approx m$$
+Hiện tượng hình học gọi là **bất đẳng thức đẳng chu** này kéo theo trực tiếp sự tập trung của mọi hàm Lipschitz: gọi $$m$$ là trung vị của $$f$$ (nửa mặt cầu có $$f \le m$$). Hễ ta bước ra khỏi tập $$\{f \le m\}$$ một khoảng $$\varepsilon$$ là đã quét gần sạch cả mặt cầu, mà do tính Lipschitz nên giá trị $$f$$ chỉ tăng thêm tối đa $$L\varepsilon$$. Do đó hầu như toàn bộ mặt cầu buộc phải có $$f \approx m$$
 
 Khi một bài báo hiện đại về học máy, tổ hợp hay ma trận ngẫu nhiên viết gọn lỏn *"by concentration"*, đứng phía sau câu chữ ngắn ngủi ấy thường là một ước lượng từ di sản của Lévy, Milman, Ledoux và đặc biệt là Talagrand.
 
@@ -105,7 +105,7 @@ Trong phân tích thuật toán (nối sang thế giới của Wigderson ở Bà
 
 ### Hình học của các vật thể lồi nhiều chiều
 
-[Hình học chiều cao]({{ site.baseurl }}/contents/vi/chapter06/06_08_High_Dimensional_Geometry/) dùng hiện tượng tập trung như một định lý cấu trúc (như Định lý Dvoretzky: mọi vật thể lồi đối xứng đủ nhiều chiều đều chứa một lát cắt gần như hình cầu tròn trịa.). Xác suất và hình học trở thành hai mặt của một đồng xu.
+[Hình học chiều cao]({{ site.baseurl }}/contents/vi/chapter06/06_08_High_Dimensional_Geometry/) dùng hiện tượng tập trung như một định lý cấu trúc (như Định lý Dvoretzky: mọi vật thể lồi đối xứng đủ nhiều chiều đều chứa một lát cắt gần như hình cầu tròn trịa). Xác suất và hình học trở thành hai mặt của một đồng xu.
 
 ---
 
@@ -113,9 +113,9 @@ Trong phân tích thuật toán (nối sang thế giới của Wigderson ở Bà
 
 ### Bức tranh vật lý
 
-Hãy tưởng tượng một mạng gồm $$N$$ nam châm nhỏ xíu (spin $$\sigma_i \in \{-1, +1\}$$). Trong nam châm sắt thông thường (mô hình Ising), mọi cặp hàng xóm đều muốn cùng hướng—vì vậy ở nhiệt độ thấp, tất cả đồng loạt chỉ lên hoặc chỉ xuống, rất có trật tự. Trong **spin glass** (mô hình Sherrington–Kirkpatrick), cường độ tương tác $$g_{ij}$$ giữa mỗi cặp spin $$i, j$$ là một **biến ngẫu nhiên Gauss độc lập** (lúc dương muốn cùng chiều, lúc âm muốn ngược chiều.).
+Hãy tưởng tượng một mạng gồm $$N$$ nam châm nhỏ xíu (spin $$\sigma_i \in \{-1, +1\}$$). Trong nam châm sắt thông thường (mô hình Ising), mọi cặp hàng xóm đều muốn cùng hướng, vì vậy ở nhiệt độ thấp, tất cả đồng loạt chỉ lên hoặc chỉ xuống, rất có trật tự. Trong **spin glass** (mô hình Sherrington–Kirkpatrick), cường độ tương tác $$g_{ij}$$ giữa mỗi cặp spin $$i, j$$ là một **biến ngẫu nhiên Gauss độc lập** (lúc dương muốn cùng chiều, lúc âm muốn ngược chiều).
 
-Hãy xét chỉ 3 spin tạo thành một tam giác: $$1$$ muốn cùng chiều với $$2$$, $$2$$ muốn cùng chiều với $$3$$, nhưng $$3$$ lại muốn *ngược chiều* với $$1$$ Không có cách nào làm hài lòng cả ba cặp cùng lúc—vật lý gọi đó là **sự bức bối (frustration)**. Khi có $$N$$ spin, hàm năng lượng ngẫu nhiên trên tập $$\{\pm 1\}^N$$ tạo ra một cảnh quan núi non cực kỳ gồ ghề với vô số cực tiểu địa phương. Nhà vật lý **Giorgio Parisi** (giải Nobel Vật lý 2021) đã đưa ra một công thức biến phân đáng chú ý dựa trên ý tưởng **phá vỡ đối xứng bản sao (replica symmetry breaking)** để tính năng lượng tự do của hệ—nhưng phương pháp tính của vật lý dùng thủ thuật "cho số bản sao $$n \to 0$$" đầy táo bạo, chưa hề có chứng minh toán học suốt hơn hai thập niên.
+Hãy xét chỉ 3 spin tạo thành một tam giác: $$1$$ muốn cùng chiều với $$2$$, $$2$$ muốn cùng chiều với $$3$$, nhưng $$3$$ lại muốn *ngược chiều* với $$1$$. Không có cách nào làm hài lòng cả ba cặp cùng lúc; vật lý gọi đó là **sự bức bối (frustration)**. Khi có $$N$$ spin, hàm năng lượng ngẫu nhiên trên tập $$\{\pm 1\}^N$$ tạo ra một cảnh quan núi non cực kỳ gồ ghề với vô số cực tiểu địa phương. Nhà vật lý **Giorgio Parisi** (giải Nobel Vật lý 2021) đã đưa ra một công thức biến phân đáng chú ý dựa trên ý tưởng **phá vỡ đối xứng bản sao (replica symmetry breaking)** để tính năng lượng tự do của hệ, nhưng phương pháp tính của vật lý dùng thủ thuật "cho số bản sao $$n \to 0$$" đầy táo bạo, chưa hề có chứng minh toán học suốt hơn hai thập niên.
 
 ### Làm chặt về mặt toán học
 

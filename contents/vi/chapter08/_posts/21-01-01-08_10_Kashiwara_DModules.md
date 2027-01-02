@@ -8,9 +8,9 @@ categories:
 - chapter08
 lesson_type: required
 ---
-Khi giải một hệ phương trình vi phân tuyến tính, phản xạ tự nhiên của hầu hết chúng ta là tìm nghiệm $$u(x)$$ bằng tích phân, chuỗi lũy thừa hay ước lượng giải tích. Thế nhưng năm 1970, một cậu sinh viên thạc sĩ 23 tuổi tại Đại học Tokyo tên là **Masaki Kashiwara**—dưới sự dẫn dắt của bậc thầy Mikio Sato—lại đặt ra một câu hỏi ngược đời: *tại sao ta cứ mãi đi săn lùng từng nghiệm riêng lẻ, thay vì nghiên cứu chính **cấu trúc đại số** của hệ phương trình vi phân đó?*
+Khi giải một hệ phương trình vi phân tuyến tính, phản xạ tự nhiên của hầu hết chúng ta là tìm nghiệm $$u(x)$$ bằng tích phân, chuỗi lũy thừa hay ước lượng giải tích. Thế nhưng năm 1970, một cậu sinh viên thạc sĩ 23 tuổi tại Đại học Tokyo tên là **Masaki Kashiwara**, dưới sự dẫn dắt của bậc thầy Mikio Sato, lại đặt ra một câu hỏi ngược đời: *tại sao ta cứ mãi đi săn lùng từng nghiệm riêng lẻ, thay vì nghiên cứu chính **cấu trúc đại số** của hệ phương trình vi phân đó?*
 
-Từ luận văn thạc sĩ xây dựng cơ sở ấy, Kashiwara đã xây dựng cả một ngôn ngữ mới kéo dài hơn nửa thế kỷ, nối liền phương trình vi phân với tôpô hình học và lý thuyết biểu diễn—đồng thời hai thập niên sau lại khám phá ra một cấu trúc tổ hợp đẹp như viên pha lê mang tên **crystal base** (cơ sở tinh thể) khi "đóng băng" các đối xứng lượng tử về nhiệt độ tuyệt đối. Năm **2025**, **Masaki Kashiwara** (RIMS, Đại học Kyoto; Viện Nghiên cứu Cao cấp Đại học Kyoto) trở thành **nhà toán học Nhật Bản đầu tiên** nhận **Giải Abel**:
+Từ luận văn thạc sĩ xây dựng cơ sở ấy, Kashiwara đã xây dựng cả một ngôn ngữ mới kéo dài hơn nửa thế kỷ, nối liền phương trình vi phân với tôpô hình học và lý thuyết biểu diễn, đồng thời hai thập niên sau lại khám phá ra một cấu trúc tổ hợp đẹp như viên pha lê mang tên **crystal base** (cơ sở tinh thể) khi "đóng băng" các đối xứng lượng tử về nhiệt độ tuyệt đối. Năm **2025**, **Masaki Kashiwara** (RIMS, Đại học Kyoto; Viện Nghiên cứu Cao cấp Đại học Kyoto) trở thành **nhà toán học Nhật Bản đầu tiên** nhận **Giải Abel**:
 
 > “for his fundamental contributions to algebraic analysis and representation theory, in particular the development of the theory of $$D$$-modules and the discovery of crystal graphs.”  
 > — [Citation của ủy ban Abel](https://abelprize.no/citation/citation-abel-prize-committee-masaki-kashiwara)
@@ -23,7 +23,7 @@ Từ luận văn thạc sĩ xây dựng cơ sở ấy, Kashiwara đã xây dựn
 
 ## 1. Giải tích đại số
 
-Giải tích cổ điển viết ra một phương trình đạo hàm riêng rồi dùng tích phân, chuỗi hay bất đẳng thức để ước lượng nghiệm. Trường phái **Mikio Sato** tại Nhật Bản—với Masaki Kashiwara là người xây dựng chính—chọn một cách nhìn hoàn toàn khác: xử lý các hệ PDE tuyến tính bằng **đại số**.
+Giải tích cổ điển viết ra một phương trình đạo hàm riêng rồi dùng tích phân, chuỗi hay bất đẳng thức để ước lượng nghiệm. Trường phái **Mikio Sato** tại Nhật Bản, với Masaki Kashiwara là người xây dựng chính, chọn một cách nhìn hoàn toàn khác: xử lý các hệ PDE tuyến tính bằng **đại số**.
 
 Một toán tử vi phân tuyến tính một biến có dạng:
 
@@ -37,7 +37,7 @@ $$
 M = D / D\cdot P.
 $$
 
-Điểm đáng chú ý là: mọi nghiệm $$u$$ của phương trình $$P u = 0$$ (trong bất kỳ không gian hàm nào $$\mathcal{F}$$ bạn muốn—hàm chỉnh hình, phân bố hay hyperfunction) đều tương ứng 1–1 với các đồng cấu $$D$$-module từ $$M$$ vào $$\mathcal{F}$$, tức $$\mathrm{Hom}_D(M, \mathcal{F})$$ Nhờ đóng gói hệ phương trình thành module $$M$$, toàn bộ kho vũ khí mạnh nhất của **đại số đồng điều** và **hình học** bỗng có thể phóng thẳng vào phương trình vi phân.
+Điểm đáng chú ý là: mọi nghiệm $$u$$ của phương trình $$P u = 0$$ (trong bất kỳ không gian hàm nào $$\mathcal{F}$$ ta muốn, hàm chỉnh hình, phân bố hay hyperfunction) đều tương ứng 1–1 với các đồng cấu $$D$$-module từ $$M$$ vào $$\mathcal{F}$$, tức $$\mathrm{Hom}_D(M, \mathcal{F})$$. Nhờ đóng gói hệ phương trình thành module $$M$$, toàn bộ kho vũ khí mạnh nhất của **đại số đồng điều** và **hình học** bỗng có thể phóng thẳng vào phương trình vi phân.
 
 ---
 
@@ -47,7 +47,7 @@ $$
 
 ### Cách nhìn vi địa phương (Microlocal Analysis)
 
-Khi một nghiệm PDE có kỳ dị (chẳng hạn một mặt sóng truyền đi), giải tích vi địa phương (Sato–Kashiwara–Kawai) không chỉ hỏi kỳ dị nằm ở *điểm $$x$$ nào*, mà còn hỏi nó lan truyền theo *hướng đối tiếp tuyến $$\xi$$ nào* trong không gian pha $$T^*X$$. Tập hợp các cặp $$(x, \xi)$$ đó tạo nên **đa tạp đặc trưng** (*characteristic variety*)—biến bản chất kỳ dị của PDE thành một đối tượng hình học tường minh.
+Khi một nghiệm PDE có kỳ dị (chẳng hạn một mặt sóng truyền đi), giải tích vi địa phương (Sato–Kashiwara–Kawai) không chỉ hỏi kỳ dị nằm ở *điểm $$x$$ nào*, mà còn hỏi nó lan truyền theo *hướng đối tiếp tuyến $$\xi$$ nào* trong không gian pha $$T^*X$$. Tập hợp các cặp $$(x, \xi)$$ đó tạo nên **đa tạp đặc trưng** (*characteristic variety*), biến bản chất kỳ dị của PDE thành một đối tượng hình học tường minh.
 
 ### Đại số đồng điều cho PDE và tính holonomic
 
@@ -55,11 +55,11 @@ Một lớp $$D$$-module đặc biệt đẹp gọi là **$$D$$-module holonomic
 
 ### Lý thuyết biểu diễn hình học
 
-Một trong những ứng dụng lừng danh nhất của $$D$$-module là **định lý địa phương hóa Beilinson–Bernstein** (đầu thập niên 1980), nối trực tiếp các biểu diễn của đại số Lie nửa đơn với $$D$$-module trên đa tạp cờ—từ đó giải quyết Giả thuyết Kazhdan–Lusztig, một cột mốc lớn của lý thuyết biểu diễn hiện đại.
+Một trong những ứng dụng lừng danh nhất của $$D$$-module là **định lý địa phương hóa Beilinson–Bernstein** (đầu thập niên 1980), nối trực tiếp các biểu diễn của đại số Lie nửa đơn với $$D$$-module trên đa tạp cờ, từ đó giải quyết Giả thuyết Kazhdan–Lusztig, một cột mốc lớn của lý thuyết biểu diễn hiện đại.
 
 ### Các tương ứng kiểu Riemann–Hilbert
 
-Riemann–Hilbert hiện đại nối dữ liệu giải tích của PDE với dữ liệu tôpô thuần túy của chùm, cụ thể là **chùm perverse (perverse sheaf)**—một lớp chùm có cấu trúc đối ngẫu tuyệt đẹp trên các không gian có kỳ dị. Giải tích trở thành tôpô của chùm.
+Riemann–Hilbert hiện đại nối dữ liệu giải tích của PDE với dữ liệu tôpô thuần túy của chùm, cụ thể là **chùm perverse (perverse sheaf)**, một lớp chùm có cấu trúc đối ngẫu trên các không gian có kỳ dị. Giải tích trở thành tôpô của chùm.
 
 ### Video ngắn: Đại số Weyl và hàm b Bernstein–Sato
 
@@ -73,7 +73,7 @@ Video dài khoảng 3 phút 22 giây. Nội dung: trên đơn thức $$x^n$$ ta 
 
 ## 3. Triết lý Riemann–Hilbert (bản đồ sâu hơn)
 
-Bài toán Riemann–Hilbert cổ điển (bài toán thứ 21 của Hilbert) hỏi: nếu ta biết **đơn đạo (monodromy)**—tức cách nghiệm của một phương trình vi phân biến đổi khi ta đi một vòng tròn quanh các điểm kỳ dị—liệu ta có dựng lại được phương trình vi phân ban đầu không? Như ta vừa tự kiểm tra ở Giải thích với nghiệm $$u(x) = \sqrt{x}$$, khi $$x$$ đi một vòng quanh $$0$$, nghiệm bị nhân thêm $$-1$$ (tổng quát với $$x^\alpha$$ là $$e^{2\pi i \alpha}$$).
+Bài toán Riemann–Hilbert cổ điển (bài toán thứ 21 của Hilbert) hỏi: nếu ta biết **đơn đạo (monodromy)**, tức cách nghiệm của một phương trình vi phân biến đổi khi ta đi một vòng tròn quanh các điểm kỳ dị, liệu ta có dựng lại được phương trình vi phân ban đầu không? Như ta vừa tự kiểm tra ở Giải thích với nghiệm $$u(x) = \sqrt{x}$$, khi $$x$$ đi một vòng quanh $$0$$, nghiệm bị nhân thêm $$-1$$ (tổng quát với $$x^\alpha$$ là $$e^{2\pi i \alpha}$$).
 
 Kashiwara (và Mebkhout độc lập) đã nâng cấp bài toán cổ điển ấy lên số chiều bất kỳ dưới dạng một **cuốn từ điển tương đương giữa hai phạm trù**:
 
@@ -91,7 +91,7 @@ $$
 
 ### Nhóm lượng tử
 
-Trong thập niên 1980, Drinfeld và Jimbo phát hiện ra **nhóm lượng tử** $$U_q(\mathfrak{g})$$—một phép biến dạng có tham số $$q$$ của đại số bao phổ dụng của đại số Lie $$\mathfrak{g}$$, xuất hiện tự nhiên trong các mô hình vật lý thống kê khả tích và lý thuyết nút thắt. Các biểu diễn của nhóm lượng tử rất giàu cấu trúc nhưng tính toán trực tiếp trên đa thức của $$q$$ vô cùng nặng nề.
+Trong thập niên 1980, Drinfeld và Jimbo phát hiện ra **nhóm lượng tử** $$U_q(\mathfrak{g})$$, một phép biến dạng có tham số $$q$$ của đại số bao phổ dụng của đại số Lie $$\mathfrak{g}$$, xuất hiện tự nhiên trong các mô hình vật lý thống kê khả tích và lý thuyết nút thắt. Các biểu diễn của nhóm lượng tử rất giàu cấu trúc nhưng tính toán trực tiếp trên đa thức của $$q$$ vô cùng nặng nề.
 
 ### Crystal như một bộ khung tổ hợp
 
@@ -116,7 +116,7 @@ Cả hai đều chứng minh một sự thật: toán học bước sang trang m
 
 ### Giải hạ tầng và giải bài toán
 
-Wiles và Định lý Fermat (Abel 2016) là câu chuyện chinh phục một ngọn núi có tên tuổi suốt 350 năm. Kashiwara (Abel 2025) là câu chuyện xây dựng mạng lưới xa lộ giúp hàng trăm nhà toán học chinh phục hàng loạt ngọn núi khác nhau. Đừng ép mọi chủ nhân Giải Abel vào cùng một khuôn mẫu "đã giải giả thuyết X"—hãy nhận ra sức mạnh bền bỉ của toán học hạ tầng.
+Wiles và Định lý Fermat (Abel 2016) là câu chuyện chinh phục một ngọn núi có tên tuổi suốt 350 năm. Kashiwara (Abel 2025) là câu chuyện xây dựng mạng lưới xa lộ giúp hàng trăm nhà toán học chinh phục hàng loạt ngọn núi khác nhau. Đừng ép mọi chủ nhân Giải Abel vào cùng một khuôn mẫu "đã giải giả thuyết X"; hãy nhận ra sức mạnh bền bỉ của toán học hạ tầng.
 
 ---
 
@@ -130,7 +130,7 @@ Wiles và Định lý Fermat (Abel 2016) là câu chuyện chinh phục một ng
 
 ### Cách đọc một citation của Abel
 
-Mở bản PDF citation 2025 trên [abelprize.no](https://abelprize.no/). Gạch chân các danh từ: $$D$$-module, holonomic, crystal base, biểu diễn, kỳ dị. Thử diễn đạt lại citation thành ba gạch đầu dòng bằng lời của riêng bạn thay vì chép lại—đó là cách tốt nhất để luyện kỹ năng đọc văn bản chuyên ngành cho cả chương 08.
+Mở bản PDF citation 2025 trên [abelprize.no](https://abelprize.no/). Gạch chân các danh từ: $$D$$-module, holonomic, crystal base, biểu diễn, kỳ dị. Thử diễn đạt lại citation thành ba gạch đầu dòng bằng lời của riêng ta thay vì chép lại—đó là cách tốt nhất để luyện kỹ năng đọc văn bản chuyên ngành cho cả chương 08.
 
 ---
 
@@ -150,7 +150,7 @@ Mở bản PDF citation 2025 trên [abelprize.no](https://abelprize.no/). Gạch
 
 Một số giải thưởng vinh danh những bài toán đã được giải. Giải Abel 2025 vinh danh **ngôn ngữ đã được xây dựng**: một khi $$D$$-module và crystal trở thành công cụ chuẩn, hàng trăm định lý trở nên có thể viết ra. Hãy so perfectoid (hạ tầng của thời Fields) với giải tích đại số (hạ tầng của thời Abel): khác thời đại, cùng một hiện tượng, đó là toán học tiến lên khi có một “tiếng mẹ đẻ” mới.
 
-**Gợi ý.** Nêu ba khái niệm “hạ tầng” bạn đã gặp trong tuyển tập (dạng modular, expander, hiện tượng tập trung, …) và với mỗi khái niệm, nêu một định lý phụ thuộc vào nó.
+**Gợi ý.** Nêu ba khái niệm “hạ tầng” ta đã gặp trong tuyển tập (dạng modular, expander, hiện tượng tập trung, …) và với mỗi khái niệm, nêu một định lý phụ thuộc vào nó.
 
 ---
 

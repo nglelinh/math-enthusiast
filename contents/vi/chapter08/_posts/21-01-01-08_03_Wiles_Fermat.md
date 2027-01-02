@@ -9,7 +9,7 @@ categories:
 lesson_type: required
 ---
 
-Thay vì tìm cách loại nghiệm của $$x^p + y^p = z^p$$ bằng số học trực tiếp, **Andrew Wiles** (cùng Richard Taylor) chứng minh **định lý nâng tính modular** (modularity lifting, viết gọn là $$R = T$$): nếu biểu diễn Galois modulo $$3$$ gắn với một đường cong elliptic nửa ổn định đã là modular, thì toàn bộ họ biến dạng $$p$$-adic của nó cũng modular. Hệ quả trực tiếp là mọi đường cong elliptic nửa ổn định trên $$\mathbb{Q}$$ đều modular — kéo theo đường cong Frey không thể tồn tại và Định lý cuối cùng của Fermat đúng (Giải Abel 2016).
+Thay vì tìm cách loại nghiệm của $$x^p + y^p = z^p$$ bằng số học trực tiếp, **Andrew Wiles** (cùng Richard Taylor) chứng minh **định lý nâng tính modular** (modularity lifting, viết gọn là $$R = T$$): nếu biểu diễn Galois modulo $$3$$ gắn với một đường cong elliptic nửa ổn định đã là modular, thì toàn bộ họ biến dạng $$p$$-adic của nó cũng modular. Hệ quả trực tiếp là mọi đường cong elliptic nửa ổn định trên $$\mathbb{Q}$$ đều modular, kéo theo đường cong Frey không thể tồn tại và Định lý cuối cùng của Fermat đúng (Giải Abel 2016).
 
 ## 1. Bài toán chờ hơn ba thế kỷ
 
@@ -37,15 +37,15 @@ $$
 y^2 = x^3 + Ax + B
 $$
 
-với $$A,B\in\mathbb{Q}$$ và biệt thức $$\Delta = -16(4A^3 + 27B^2) \neq 0$$. Các điểm hữu tỷ cùng với điểm ở vô cùng tạo thành một nhóm abel hữu hạn sinh—đó là **định lý Mordell–Weil**. Mỗi đường cong elliptic còn sở hữu một **hàm $$L$$**, ký hiệu $$L(E,s)$$, được lắp ghép từ dãy đếm điểm $$a_p$$ qua tất cả các số nguyên tố $$p$$.
+với $$A,B\in\mathbb{Q}$$ và biệt thức $$\Delta = -16(4A^3 + 27B^2) \neq 0$$. Các điểm hữu tỷ cùng với điểm ở vô cùng tạo thành một nhóm abel hữu hạn sinh; đó là **định lý Mordell–Weil**. Mỗi đường cong elliptic còn sở hữu một **hàm $$L$$**, ký hiệu $$L(E,s)$$, được lắp ghép từ dãy đếm điểm $$a_p$$ qua tất cả các số nguyên tố $$p$$.
 
-**Ý tưởng táo bạo của Gerhard Frey (thập niên 1980).** Giả sử Định lý Fermat *sai*, tức là tồn tại một phản ví dụ $$a^p + b^p = c^p$$ với số nguyên tố lẻ $$p \ge 5$$ và $$a, b, c$$ nguyên dương, đôi một nguyên tố cùng nhau. Thay vì nhìn mãi vào phương trình đó, Frey dùng chính bộ ba giả định $$(a, b, c)$$ để nặn ra một đường cong elliptic cụ thể—gọi là **đường cong Frey**:
+**Ý tưởng táo bạo của Gerhard Frey (thập niên 1980).** Giả sử Định lý Fermat *sai*, tức là tồn tại một phản ví dụ $$a^p + b^p = c^p$$ với số nguyên tố lẻ $$p \ge 5$$ và $$a, b, c$$ nguyên dương, đôi một nguyên tố cùng nhau. Thay vì nhìn mãi vào phương trình đó, Frey dùng chính bộ ba giả định $$(a, b, c)$$ để nặn ra một đường cong elliptic cụ thể, gọi là **đường cong Frey**:
 
 $$
 E_{a,b,c}:\quad y^2 = x(x - a^p)(x + b^p).
 $$
 
-Điểm kỳ dị nằm ở biệt thức của đường cong này: $$\Delta = 16 (abc)^{2p}$$, một lũy thừa bậc $$2p$$ gần như hoàn hảo. Trong thế giới các đường cong elliptic, sự "đẹp quá mức bất thường" của biệt thức ấy lại là một dấu hiệu bệnh lý. Frey linh cảm rằng một đường cong quái dị như vậy **không thể nào là modular**—nó không thể có "song sinh" trong thế giới dạng modular. Để biến linh cảm thiên tài ấy thành một định lý chặt chẽ cần đến công trình sâu sắc của Jean-Pierre Serre (giả thuyết epsilon) và chứng minh xuất sắc của Ken Ribet năm 1986.
+Điểm kỳ dị nằm ở biệt thức của đường cong này: $$\Delta = 16 (abc)^{2p}$$, một lũy thừa bậc $$2p$$ gần như hoàn hảo. Trong thế giới các đường cong elliptic, sự "đẹp quá mức bất thường" của biệt thức ấy lại là một dấu hiệu bệnh lý. Frey linh cảm rằng một đường cong quái dị như vậy **không thể nào là modular**: nó không thể có "song sinh" trong thế giới dạng modular. Để biến linh cảm thiên tài ấy thành một định lý chặt chẽ cần đến công trình sâu sắc của Jean-Pierre Serre (giả thuyết epsilon) và chứng minh xuất sắc của Ken Ribet năm 1986.
 
 Hãy dừng lại một nhịp để cảm nhận bước ngoặt tư duy ở đây: câu hỏi khô khan *"phương trình $$a^p + b^p = c^p$$ có nghiệm nguyên hay không?"* đã lột xác thành câu hỏi hình học số học: *"liệu một sinh vật bất thường như đường cong Frey có được phép tồn tại trong bảng phân loại modular hay không?"*.
 
@@ -54,7 +54,7 @@ Hãy dừng lại một nhịp để cảm nhận bước ngoặt tư duy ở đ
 ## 3. Tính modular là động lực chính
 
 <div class="textbook-theorem" markdown="1">
-**Định lý modular** (trước đây gọi là giả thuyết Taniyama–Shimura–Weil). Mọi đường cong elliptic $$E$$ định nghĩa trên $$\mathbb{Q}$$ đều tương ứng với một **dạng modular** $$f$$—tức một hàm giải tích trên nửa mặt phẳng trên
+**Định lý modular** (trước đây gọi là giả thuyết Taniyama–Shimura–Weil). Mọi đường cong elliptic $$E$$ định nghĩa trên $$\mathbb{Q}$$ đều tương ứng với một **dạng modular** $$f$$, tức một hàm giải tích trên nửa mặt phẳng trên
 
 $$
 \mathbb{H} = \{ z\in\mathbb{C} : \operatorname{Im}(z)>0 \}
@@ -65,7 +65,7 @@ thỏa mãn các quy luật đối xứng cực chặt dưới một nhóm con �
 
 ### Giải thích: Tự tay kiểm chứng "mã ADN trùng khớp" giữa đường cong elliptic và dạng modular
 
-Để thấy tính modular không phải là phép màu trừu tượng mà là một đẳng thức số học có thể **kiểm tra trực tiếp bằng giấy bút**, hãy xét đường cong elliptic nổi tiếng cấp $$N = 11$$:
+Để thấy tính modular không phải là điều trừu tượng mà là một đẳng thức số học có thể **kiểm tra trực tiếp bằng giấy bút**, hãy xét đường cong elliptic nổi tiếng cấp $$N = 11$$:
 
 $$
 E:\quad y^2 + y = x^3 - x^2.
@@ -106,10 +106,10 @@ f(q) &= q(1 - q)^2(1 - q^2)^2(1 - q^3)^2(1 - q^4)^2 \cdots \\
 $$
 
 #### Bước 3: Đối chiếu từng con số.
-Nhìn vào hệ số đứng trước $$q^2, q^3, q^5$$ của $$f(q)$$: chúng là **$$-2,\ -1,\ +1$$** — trùng khớp từng dấu một với $$a_2 = -2,\ a_3 = -1,\ a_5 = +1$$ mà bạn vừa tự tay đếm ở Bước 1. Và sự trùng khớp này tiếp diễn mãi mãi tới mọi số nguyên tố $$p$$
+Nhìn vào hệ số đứng trước $$q^2, q^3, q^5$$ của $$f(q)$$: chúng là **$$-2,\ -1,\ +1$$**, trùng khớp từng dấu một với $$a_2 = -2,\ a_3 = -1,\ a_5 = +1$$ mà ta vừa tự tay đếm ở Bước 1. Và sự trùng khớp này tiếp diễn mãi mãi tới mọi số nguyên tố $$p$$
 
 <div class="textbook-theorem" markdown="1">
-**Định lý hạ cấp (level-lowering) của Ken Ribet.** Ribet chứng minh rằng nếu đường cong Frey là modular ở một cấp $$N$$ nào đó, thì nhờ biệt thức của nó là lũy thừa bậc $$2p$$, ta có thể liên tục "lột bỏ" các ước nguyên tố khỏi cấp $$N$$ cho đến khi hạ xuống tận **cấp $$N = 2$$**. Thế nhưng một định lý cổ điển đã biết từ lâu: **không hề tồn tại dạng modular nào (loại cusp form trọng số 2) ở cấp $$N = 2$$** Không gian đó hoàn toàn trống rỗng. Từ đó ta có mũi tên sắc lẹm:
+**Định lý hạ cấp (level-lowering) của Ken Ribet.** Ribet chứng minh rằng nếu đường cong Frey là modular ở một cấp $$N$$ nào đó, thì nhờ biệt thức của nó là lũy thừa bậc $$2p$$, ta có thể liên tục "lột bỏ" các ước nguyên tố khỏi cấp $$N$$ cho đến khi hạ xuống tận **cấp $$N = 2$$**. Thế nhưng một định lý cổ điển đã biết từ lâu: **không hề tồn tại dạng modular nào (loại cusp form trọng số 2) ở cấp $$N = 2$$**. Không gian đó hoàn toàn trống rỗng. Từ đó ta có mũi tên sắc lẹm:
 
 > Nếu đường cong Frey là modular, ta sẽ suy ra một đối tượng không thể tồn tại. Vậy đường cong Frey **không thể là modular**.
 </div>
@@ -141,11 +141,11 @@ Toàn bộ kiến trúc chứng minh Định lý Cuối cùng của Fermat có t
 
 1. **Giả sử phản chứng:** tồn tại bộ ba số nguyên dương $$a, b, c$$ thỏa mãn $$a^p + b^p = c^p$$ với số nguyên tố lẻ $$p \ge 5$$ (các trường hợp $$n=3, 4$$ đã biết từ thế kỷ XVII–XVIII).  
 2. **Dựng đường cong Frey:** từ $$(a, b, c)$$ lập đường cong elliptic $$E: y^2 = x(x - a^p)(x + b^p)$$, một đường cong **nửa ổn định** có biệt thức bất thường.  
-3. **Định lý hạ cấp Ribet:** chứng minh rằng nếu $$E$$ là modular thì nó kéo theo sự tồn tại của một dạng modular cấp $$2$$—điều vô lý. Suy ra $$E$$ **không modular**.  
+3. **Định lý hạ cấp Ribet:** chứng minh rằng nếu $$E$$ là modular thì nó kéo theo sự tồn tại của một dạng modular cấp $$2$$, điều vô lý. Suy ra $$E$$ **không modular**.  
 4. **Định lý Wiles (và Taylor–Wiles):** mọi đường cong elliptic nửa ổn định trên $$\mathbb{Q}$$ đều **phải modular**. Suy ra $$E$$ **modular**.  
-5. **Mâu thuẫn:** hai kết luận đối nghịch nhau chứng tỏ giả thiết ban đầu sai—không tồn tại nghiệm $$(a, b, c)$$ nào cả.
+5. **Mâu thuẫn:** hai kết luận đối nghịch nhau chứng tỏ giả thiết ban đầu sai: không tồn tại nghiệm $$(a, b, c)$$ nào cả.
 
-Đó là **khung ý tưởng** thanh thoát ở tầm cao. Toàn bộ sức nặng kỹ thuật—hơn một trăm trang báo trên *Annals of Mathematics* năm 1995—dồn vào **Bước 4**: làm sao kiểm soát các biểu diễn Galois gắn với đường cong, "nâng" tính modular từ modulo một số nguyên tố nhỏ lên toàn bộ số học đặc số 0. Nắm vững năm bước này giúp bạn thật sự hiểu cấu trúc của chứng minh thay vì chỉ lặp lại một giai thoại lịch sử.
+Đó là **khung ý tưởng** thanh thoát ở tầm cao. Toàn bộ sức nặng kỹ thuật, hơn một trăm trang báo trên *Annals of Mathematics* năm 1995, dồn vào **Bước 4**: làm sao kiểm soát các biểu diễn Galois gắn với đường cong, "nâng" tính modular từ modulo một số nguyên tố nhỏ lên toàn bộ số học đặc số 0. Nắm vững năm bước này giúp người đọc thật sự hiểu cấu trúc của chứng minh thay vì chỉ lặp lại một giai thoại lịch sử.
 
 ---
 
@@ -153,7 +153,7 @@ Toàn bộ kiến trúc chứng minh Định lý Cuối cùng của Fermat có t
 
 Tại sao Wiles có thể chứng minh một đường cong elliptic là modular mà không cần mò mẫm tìm ra dạng modular tương ứng bằng tay? Bí quyết nằm ở việc dịch cả hai đối tượng sang một ngôn ngữ chung: **biểu diễn Galois**.
 
-Nhóm Galois tuyệt đối $$\operatorname{Gal}(\overline{\mathbb{Q}}/\mathbb{Q})$$ chứa toàn bộ các phép đối xứng của nghiệm các phương trình đa thức hữu tỷ—nó là đối tượng vừa khổng lồ vừa bí ẩn bậc nhất của lý thuyết số. Để "soi" nhóm này bằng đại số tuyến tính, ta cho nó tác động lên các điểm xoắn bậc $$\ell^k$$ của đường cong elliptic $$E$$, thu được một đồng cấu vào nhóm ma trận $$2 \times 2$$:
+Nhóm Galois tuyệt đối $$\operatorname{Gal}(\overline{\mathbb{Q}}/\mathbb{Q})$$ chứa toàn bộ các phép đối xứng của nghiệm các phương trình đa thức hữu tỷ; nó là đối tượng vừa khổng lồ vừa bí ẩn bậc nhất của lý thuyết số. Để "soi" nhóm này bằng đại số tuyến tính, ta cho nó tác động lên các điểm xoắn bậc $$\ell^k$$ của đường cong elliptic $$E$$, thu được một đồng cấu vào nhóm ma trận $$2 \times 2$$:
 
 $$
 \rho_{E,\ell} : \operatorname{Gal}(\overline{\mathbb{Q}}/\mathbb{Q}) \to \mathrm{GL}_2(\mathbb{Z}_\ell)
@@ -161,7 +161,7 @@ $$
 
 (cùng phiên bản rút gọn modulo $$\ell$$ là $$\bar{\rho}_{E,\ell} : \operatorname{Gal}(\overline{\mathbb{Q}}/\mathbb{Q}) \to \mathrm{GL}_2(\mathbb{F}_\ell)$$). Khi đó, câu hỏi "đường cong $$E$$ có modular không?" trở thành câu hỏi "biểu diễn ma trận $$\rho_{E,\ell}$$ có xuất phát từ một dạng modular hay không?".
 
-**Chiến lược nâng modular (*modularity lifting*, hay định lý $$R = \mathbb{T}$$):** Wiles bắt đầu từ một điểm tựa đã biết từ trước (định lý Langlands–Tunnell cho $$\ell = 3$$, kết hợp thủ thuật chuyển đổi sang $$\ell = 5$$): biểu diễn *rút gọn modulo 3* của $$E$$ đã là modular rồi. Từ đó ông so sánh hai cái vành: vành biến dạng phổ quát $$R$$ (đếm *tất cả* các cách nâng biểu diễn modulo 3 lên đặc số 0) và đại số Hecke $$\mathbb{T}$$ (chỉ đếm các cách nâng *đến từ dạng modular*). Bằng kỹ thuật ghép Taylor–Wiles, ông chứng minh $$R \cong \mathbb{T}$$—nghĩa là **không còn chỗ cho bất kỳ cách nâng phi-modular nào cả.**
+**Chiến lược nâng modular (*modularity lifting*, hay định lý $$R = \mathbb{T}$$):** Wiles bắt đầu từ một điểm tựa đã biết từ trước (định lý Langlands–Tunnell cho $$\ell = 3$$, kết hợp thủ thuật chuyển đổi sang $$\ell = 5$$): biểu diễn *rút gọn modulo 3* của $$E$$ đã là modular rồi. Từ đó ông so sánh hai cái vành: vành biến dạng phổ quát $$R$$ (đếm *tất cả* các cách nâng biểu diễn modulo 3 lên đặc số 0) và đại số Hecke $$\mathbb{T}$$ (chỉ đếm các cách nâng *đến từ dạng modular*). Bằng kỹ thuật ghép Taylor–Wiles, ông chứng minh $$R \cong \mathbb{T}$$, nghĩa là **không còn chỗ cho bất kỳ cách nâng phi-modular nào cả.**
 
 Nhìn ở tầng này, ta thấy chứng minh Định lý Fermat hiện đại thực chất là một kiệt tác của **lý thuyết biểu diễn**. Cụm *"opening a new era"* trong lời trao giải Abel chính là nói về cỗ máy $$R = \mathbb{T}$$ này, nền tảng cho phần lớn các bước tiến của Chương trình Langlands với $$\mathrm{GL}_2$$ và các nhóm bậc cao hơn. Về sau, định lý modular đầy đủ còn trực tiếp mở đường cho việc định nghĩa và nghiên cứu hàm $$L(E,s)$$ trên toàn mặt phẳng phức trong [Giả thuyết Birch và Swinnerton-Dyer (BSD)]({{ site.baseurl }}/contents/vi/chapter01/01_04_Birch_Swinnerton_Dyer/).
 
@@ -183,13 +183,13 @@ Có ba lý do thuyết phục cho nhận định ấy:
 
 Wiles công bố chứng minh lần đầu tại Viện Isaac Newton (Cambridge) vào tháng 6 năm 1993, tạo nên cơn địa chấn truyền thông hiếm thấy cho toán học thuần túy. Vài tháng sau, trong quá trình phản biện, một lỗ hổng nghiêm trọng được phát hiện. Suốt một năm đầy áp lực, Wiles đã mời Richard Taylor sang Princeton cùng tháo gỡ, và vào sáng ngày 19 tháng 9 năm 1994, ông nhận ra chính phần lý thuyết biến dạng cũ kết hợp với kỹ thuật ghép mới có thể vá kín hoàn toàn lỗ hổng. Hai bài báo kinh điển ra mắt trên *Annals of Mathematics* năm 1995.
 
-Sách báo phổ thông đôi khi lãng mạn hóa hình ảnh Wiles như một "nhà ẩn sĩ đơn độc". Thực tế đẹp hơn và trung thực hơn nhiều: dù Wiles thực sự làm việc trong bí mật để tránh phân tâm, ông đứng trên đôi vai của cả một thế hệ khổng lồ—từ Taniyama, Shimura, Weil, Langlands, Mazur cho đến Frey, Serre, Ribet, Tunnell và Taylor. Tài liệu của Giải Abel luôn nhấn mạnh chuỗi tiếp sức tập thể ấy.
+Sách báo phổ thông đôi khi lãng mạn hóa hình ảnh Wiles như một "nhà ẩn sĩ đơn độc". Thực tế đẹp hơn và trung thực hơn nhiều: dù Wiles thực sự làm việc trong bí mật để tránh phân tâm, ông đứng trên đôi vai của cả một thế hệ khổng lồ, từ Taniyama, Shimura, Weil, Langlands, Mazur cho đến Frey, Serre, Ribet, Tunnell và Taylor. Tài liệu của Giải Abel luôn nhấn mạnh chuỗi tiếp sức tập thể ấy.
 
 Cần lưu ý thêm: máy tính **không** đóng vai trò quan trọng trong chứng minh. Việc kiểm tra bằng máy tính cho hàng triệu số mũ có giá trị lịch sử, nhưng chứng minh của Wiles là một công trình lý thuyết thuần túy do trí tuệ con người kiến tạo.
 
 ### "Nửa ổn định" nghĩa là gì, nói ngắn gọn
 
-Khi bạn xét một đường cong elliptic trên $$\mathbb{Q}$$ theo modulo một số nguyên tố $$p$$, hình dạng của nó có thể vẫn mượt mà (**rút gọn tốt**), hoặc bị suy biến tại một điểm (**rút gọn xấu**). Có hai kiểu điểm kỳ dị khi rút gọn xấu: một là **điểm nút (node)**—nơi đường cong tự cắt nhau như hình số 8 với hai tiếp tuyến phân biệt; hai là **điểm lùi (cusp)**—nơi đường cong nhọn hoắt như đầu mũi tên $$y^2 = x^3$$. Một đường cong được gọi là **nửa ổn định** (*semistable*) nếu tại mọi số nguyên tố mà nó rút gọn xấu, nó chỉ có điểm nút nhẹ nhàng chứ không bao giờ có điểm lùi sắc nhọn.
+Khi ta xét một đường cong elliptic trên $$\mathbb{Q}$$ theo modulo một số nguyên tố $$p$$, hình dạng của nó có thể vẫn mượt mà (**rút gọn tốt**), hoặc bị suy biến tại một điểm (**rút gọn xấu**). Có hai kiểu điểm kỳ dị khi rút gọn xấu: một là **điểm nút (node)**, nơi đường cong tự cắt nhau như hình số 8 với hai tiếp tuyến phân biệt; hai là **điểm lùi (cusp)**, nơi đường cong nhọn hoắt như đầu mũi tên $$y^2 = x^3$$. Một đường cong được gọi là **nửa ổn định** (*semistable*) nếu tại mọi số nguyên tố mà nó rút gọn xấu, nó chỉ có điểm nút nhẹ nhàng chứ không bao giờ có điểm lùi sắc nhọn.
 
 Đường cong Frey dựng từ phản ví dụ của Định lý Fermat luôn là nửa ổn định; vì vậy chứng minh của Wiles cho lớp nửa ổn định đã khớp hoàn hảo với định lý Ribet để khép lại Định lý Fermat. Định lý modular đầy đủ (BCDT) về sau loại bỏ điều kiện này, áp dụng cho mọi đường cong elliptic trên $$\mathbb{Q}$$.
 

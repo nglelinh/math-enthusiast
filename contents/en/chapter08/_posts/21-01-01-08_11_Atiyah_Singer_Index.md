@@ -59,7 +59,7 @@ $$
 
 which depends only on dimensions of domain and codomain—not on the particular matrix, once ranks are free to vary (as we verified in Calculation 1 above). Elliptic operators on compact manifolds are infinite-dimensional analogues of Fredholm operators: kernel and cokernel are finite-dimensional, and the index is a robust integer invariant of a continuous family.
 
-The miracle on manifolds is that this integer can be rewritten as an **integral of characteristic classes**—a purely topological/cohomological expression. Analysis supplies Fredholmness; topology supplies the closed formula; the theorem is the bridge.
+The key fact on manifolds is that this integer can be rewritten as an **integral of characteristic classes**—a purely topological/cohomological expression. Analysis supplies Fredholmness; topology supplies the closed formula; the theorem is the bridge.
 
 ---
 

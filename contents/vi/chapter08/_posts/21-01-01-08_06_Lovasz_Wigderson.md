@@ -8,7 +8,7 @@ categories:
 - chapter08
 lesson_type: required
 ---
-Có một thời, trong những giảng đường toán học cổ điển, các bài toán về đồ thị, mạng lưới hay tốc độ thuật toán từng bị xem là "vùng ngoại ô"—hữu ích cho kỹ sư máy tính, nhưng kém phần uy nghi so với hình học đại số hay giải tích hàm. Thế nhưng chính từ vùng ngoại ô ấy lại nảy sinh một trong những câu hỏi sâu sắc nhất của nhân loại ($$P \text{ vs } NP$$), cùng những cấu trúc làm rung chuyển cả mật mã học, tối ưu hóa và chính toán học thuần túy: làm sao chứng minh một cấu hình tổ hợp tồn tại giữa hàng triệu ràng buộc chồng chéo? Và liệu việc tung đồng xu có thật sự giúp máy tính thông minh hơn không?
+Có một thời, trong những giảng đường toán học cổ điển, các bài toán về đồ thị, mạng lưới hay tốc độ thuật toán từng bị xem là "vùng ngoại ô", hữu ích cho kỹ sư máy tính, nhưng kém phần uy nghi so với hình học đại số hay giải tích hàm. Thế nhưng chính từ vùng ngoại ô ấy lại nảy sinh một trong những câu hỏi sâu sắc nhất của nhân loại ($$P \text{ vs } NP$$), cùng những cấu trúc làm rung chuyển cả mật mã học, tối ưu hóa và chính toán học thuần túy: làm sao chứng minh một cấu hình tổ hợp tồn tại giữa hàng triệu ràng buộc chồng chéo? Và liệu việc tung đồng xu có thật sự giúp máy tính thông minh hơn không?
 
 Năm **2021**, **Giải Abel** được trao chung cho **László Lovász** và **Avi Wigderson** như một tuyên ngôn lịch sử của cộng đồng toán học:
 
@@ -25,7 +25,7 @@ Từ bổ đề địa phương Lovász và thuật toán rút gọn mạng lư�
 
 Trong nhiều thập niên, đồ thị, thuật toán và độ phức tạp từng bị xem là địa hạt riêng của khoa Khoa học máy tính, tách khỏi "toán thuần túy chính thống". Giải Abel 2021 chính thức khép lại ranh giới nhân tạo ấy: toán rời rạc và TCS chứa **những định lý cấu trúc sâu sắc** và tương tác bình đẳng với hình học, đại số, giải tích và xác suất ở trình độ cao nhất.
 
-Hãy đọc kỹ vế thứ hai của lời tuyên dương: *"shaping them into central fields."* Đây là sự vinh danh dành cho những người **kiến tạo lĩnh vực**—qua hàng thập niên định lý nền tảng, những cuốn sách kinh điển, việc đào tạo thế hệ mới và dựng nên các cây cầu liên ngành. Cũng vì thế, đọc citation của Abel 2021 là một bài học về sự tỉnh táo: giải thưởng tôn vinh việc **định hình cả một ngành**, hoàn toàn khác với tin đồn rằng "bài toán P vs NP đã có lời giải".
+Hãy đọc kỹ vế thứ hai của lời tuyên dương: *"shaping them into central fields."* Đây là sự vinh danh dành cho những người **kiến tạo lĩnh vực**, qua hàng thập niên định lý nền tảng, những cuốn sách kinh điển, việc đào tạo thế hệ mới và dựng nên các cây cầu liên ngành. Cũng vì thế, đọc citation của Abel 2021 là một bài học về sự tỉnh táo: giải thưởng tôn vinh việc **định hình cả một ngành**, hoàn toàn khác với tin đồn rằng "bài toán P vs NP đã có lời giải".
 
 ---
 
@@ -33,13 +33,13 @@ Hãy đọc kỹ vế thứ hai của lời tuyên dương: *"shaping them into 
 
 ### Đồ thị, tối ưu, hình học và thuật toán LLL
 
-Sự nghiệp của László Lovász trải rộng từ lý thuyết đồ thị, tối ưu tổ hợp đến biểu diễn hình học của đồ thị. Một sợi chỉ đỏ xuyên suốt công trình của ông là đưa các công cụ liên tục vào giải quyết cấu trúc rời rạc: **hàm theta Lovász** (dùng lập trình nửa xác định dương để chặn dung lượng Shannon của đồ thị), **thuật toán LLL** (Lenstra–Lenstra–Lovász, tìm cơ sở ngắn cho lưới điểm nguyên—một công cụ lừng danh trong phân tích đa thức, phá mã RSA yếu và xây dựng mật mã hậu lượng tử), và lý thuyết **giới hạn của đồ thị (graphon)** giúp nhìn một đồ thị hàng tỷ đỉnh như một hàm giải tích liên tục.
+Sự nghiệp của László Lovász trải rộng từ lý thuyết đồ thị, tối ưu tổ hợp đến biểu diễn hình học của đồ thị. Một sợi chỉ đỏ xuyên suốt công trình của ông là đưa các công cụ liên tục vào giải quyết cấu trúc rời rạc: **hàm theta Lovász** (dùng lập trình nửa xác định dương để chặn dung lượng Shannon của đồ thị), **thuật toán LLL** (Lenstra–Lenstra–Lovász, tìm cơ sở ngắn cho lưới điểm nguyên), một công cụ lừng danh trong phân tích đa thức, phá mã RSA yếu và xây dựng mật mã hậu lượng tử), và lý thuyết **giới hạn của đồ thị (graphon)** giúp nhìn một đồ thị hàng tỷ đỉnh như một hàm giải tích liên tục.
 
 ### Bổ đề địa phương Lovász (Lovász Local Lemma)
 
 Trong tổ hợp, một vũ khí cực mạnh là **phương pháp xác suất** của Paul Erdős: muốn chứng minh tồn tại một cấu hình "tốt" (ví dụ một cách tô màu đồ thị không có tam giác đơn sắc), ta cứ tô màu ngẫu nhiên rồi chứng minh xác suất xảy ra "sự kiện xấu" nhỏ hơn 1. Nhưng phương pháp ngây thơ (dùng bất đẳng thức cộng xác suất—*union bound*) lập tức thất bại khi số sự kiện xấu lên đến hàng tỷ.
 
-Bổ đề địa phương Lovász (Erdős–Lovász, 1975) giải quyết ngoạn mục thế bế tắc này.
+Bổ đề địa phương Lovász (Erdős–Lovász, 1975) giải quyết thế bế tắc này.
 
 <div class="textbook-theorem" markdown="1">
 **Bổ đề địa phương Lovász.** Giả sử có rất nhiều "sự kiện xấu" $$A_1, A_2, \dots, A_m$$, mỗi sự kiện có xác suất xảy ra nhỏ ($$\le p$$) và chỉ phụ thuộc vào tối đa $$d$$ sự kiện xấu khác (tức là *phụ thuộc cục bộ*). Khi đó, miễn là $$e \cdot p \cdot (d + 1) \le 1$$, thì dù $$m$$ lớn đến hàng nghìn tỷ đi nữa, xác suất để **không một sự kiện xấu nào xảy ra** vẫn chắc chắn dương:
@@ -57,16 +57,16 @@ Xét một bài toán logic **$$10$$-SAT** khổng lồ gồm $$m = 1.000.000$$ 
   $$
   p = 2^{-10} = \frac{1}{1024} \approx 0.0009766.
   $$
-- **Thử dùng Union Bound cổ điển:** Tổng xác suất các sự kiện xấu là $$m \cdot p = 1\,000\,000 / 1024 \approx \mathbf{976.6 > 1}$$ — hoàn toàn vô dụng, không kết luận được gì.
+- **Thử dùng Union Bound cổ điển:** Tổng xác suất các sự kiện xấu là $$m \cdot p = 1\,000\,000 / 1024 \approx \mathbf{976.6 > 1}$$, hoàn toàn vô dụng, không kết luận được gì.
 - **Thử dùng Bổ đề địa phương Lovász:** Ta chỉ kiểm tra đại lượng cục bộ (hoàn toàn *không* phụ thuộc vào $$m = 1.000.000$$):
   $$
   e \cdot p \cdot (d + 1) \approx 2.7183 \times \frac{301}{1024} \approx \mathbf{0.799 \le 1}!
   $$
-  Điều kiện thỏa mãn. Bổ đề Lovász lập tức bảo đảm **chắc chắn tồn tại ít nhất một cách gán giá trị thỏa mãn đồng thời cả một triệu mệnh đề**—kể cả khi ta tăng $$m$$ lên một nghìn tỷ mệnh đề miễn là độ chồng lấn cục bộ $$d \le 300$$ Về sau, Moser và Tardos còn biến bổ đề tồn tại này thành một thuật toán cực kỳ đơn giản và nhanh chóng để tìm ra nghiệm thật sự.
+  Điều kiện thỏa mãn. Bổ đề Lovász lập tức bảo đảm **chắc chắn tồn tại ít nhất một cách gán giá trị thỏa mãn đồng thời cả một triệu mệnh đề**, kể cả khi ta tăng $$m$$ lên một nghìn tỷ mệnh đề miễn là độ chồng lấn cục bộ $$d \le 300$$. Về sau, Moser và Tardos còn biến bổ đề tồn tại này thành một thuật toán cực kỳ đơn giản và nhanh chóng để tìm ra nghiệm thật sự.
 
 #### Ví dụ 2: Cảm nhận "khoảng cách phổ" của đồ thị qua phép tính trị riêng
 Xét ma trận kề $$A$$ của một đồ thị $$d$$-chính quy (mọi đỉnh có bậc $$d$$). Trị riêng lớn nhất luôn bằng $$\lambda_1 = d$$. Trị riêng lớn thứ hai $$\lambda_2$$ càng nhỏ hơn $$d$$ nhiều thì đồ thị càng **giãn nở mạnh** (trộn nhanh):
-- Với **đồ thị vòng $$C_6$$** ($$6$$ đỉnh nối thành vòng tròn, bậc $$d = 2$$): các trị riêng là $$2\cos(2\pi k/6)$$ với $$k=0..5$$, tức $$2, 1, 1, -1, -1, -2$$. Khoảng cách phổ là $$d - \lambda_2 = 2 - 1 = 1$$ (nhưng khi $$n$$ tăng lên $$C_n$$, $$\lambda_2 = 2\cos(2\pi/n) \to 2$$ nên khoảng cách phổ sụp về $$0$$ — vòng tròn **không** phải expander.).
+- Với **đồ thị vòng $$C_6$$** ($$6$$ đỉnh nối thành vòng tròn, bậc $$d = 2$$): các trị riêng là $$2\cos(2\pi k/6)$$ với $$k=0..5$$, tức $$2, 1, 1, -1, -1, -2$$. Khoảng cách phổ là $$d - \lambda_2 = 2 - 1 = 1$$ (nhưng khi $$n$$ tăng lên $$C_n$$, $$\lambda_2 = 2\cos(2\pi/n) \to 2$$ nên khoảng cách phổ sụp về $$0$$: vòng tròn **không** phải expander).
 - Với **đồ thị đầy đủ $$K_4$$** ($$4$$ đỉnh nối hết với nhau, bậc $$d = 3$$): ma trận kề $$J - I$$ có trị riêng $$\lambda_1 = 3$$ và $$\lambda_2 = -1$$, khoảng cách phổ cực lớn. Nhiệm vụ khó của họ **expander** là giữ bậc $$d$$ nhỏ cố định (như $$d=4$$) ngay cả khi $$n \to \infty$$, nhưng vẫn giữ $$\lambda_2 \le d - c$$ tách xa khỏi $$d$$
 
 ### Xây dựng một lĩnh vực
@@ -87,25 +87,25 @@ Video dài khoảng 3 phút 23 giây. Nội dung: một lần dùng kênh có t�
 
 ### Tính ngẫu nhiên như một tài nguyên
 
-Câu hỏi lớn xuyên suốt sự nghiệp của Avi Wigderson nghe rất giản dị nhưng đầy thách thức: **liệu tung đồng xu có thật sự làm cho máy tính mạnh hơn không?** Nhiều thuật toán nổi tiếng trong thực tế dùng đến sự ngẫu nhiên—ví dụ kiểm tra xem một số 500 chữ số có phải số nguyên tố không (kiểu Miller–Rabin), kiểm tra hai đa thức khổng lồ có đồng nhất không bằng cách thay số ngẫu nhiên, hay băm dữ liệu (*hashing*). Lý thuyết độ phức tạp gọi lớp các bài toán giải nhanh bằng thuật toán ngẫu nhiên là **BPP**, và đặt câu hỏi: liệu $$\mathrm{BPP} = \mathrm{P}$$?
+Câu hỏi lớn xuyên suốt sự nghiệp của Avi Wigderson nghe rất giản dị nhưng đầy thách thức: **liệu tung đồng xu có thật sự làm cho máy tính mạnh hơn không?** Nhiều thuật toán nổi tiếng trong thực tế dùng đến sự ngẫu nhiên, ví dụ kiểm tra xem một số 500 chữ số có phải số nguyên tố không (kiểu Miller–Rabin), kiểm tra hai đa thức khổng lồ có đồng nhất không bằng cách thay số ngẫu nhiên, hay băm dữ liệu (*hashing*). Lý thuyết độ phức tạp gọi lớp các bài toán giải nhanh bằng thuật toán ngẫu nhiên là **BPP**, và đặt câu hỏi: liệu $$\mathrm{BPP} = \mathrm{P}$$?
 
 ### Khử ngẫu nhiên và nguyên lý "Độ khó đổi lấy Ngẫu nhiên"
 
 **Khử ngẫu nhiên (Derandomization)** là chương trình tìm cách thay thế đồng xu ngẫu nhiên thật bằng một **bộ sinh giả ngẫu nhiên (pseudorandom generator)** hoàn toàn tất định. Bước tiến lớn tư tưởng mang dấu ấn Wigderson (cùng Nisan, Impagliazzo và nhiều cộng sự) là nguyên lý **Hardness vs. Randomness**: *nếu tồn tại những bài toán thực sự khó tính toán (đòi hỏi mạch logic kích thước hàm mũ), ta có thể dùng chính độ khó đó để tạo ra các chuỗi bit giả ngẫu nhiên đủ tốt để đánh lừa mọi thuật toán thời gian đa thức.*
 
-Nói cách khác, dưới các giả thiết độ phức tạp rất tự nhiên, **mọi thuật toán ngẫu nhiên nhanh đều có thể chuyển thành thuật toán tất định nhanh** ($$\mathrm{BPP} = \mathrm{P}$$). Thật trớ trêu và tuyệt đẹp: "độ khó tính toán"—thứ tưởng như rào cản của khoa học máy tính—lại biến thành nguyên liệu để loại bỏ nhu cầu tung đồng xu.
+Nói cách khác, dưới các giả thiết độ phức tạp rất tự nhiên, **mọi thuật toán ngẫu nhiên nhanh đều có thể chuyển thành thuật toán tất định nhanh** ($$\mathrm{BPP} = \mathrm{P}$$). Thật trớ trêu: "độ khó tính toán", thứ tưởng như rào cản của khoa học máy tính, lại biến thành nguyên liệu để loại bỏ nhu cầu tung đồng xu.
 
 ### Expander, chứng minh tương tác và Zero-Knowledge
 
-Wigderson cùng cộng sự còn phát minh ra **tích zig-zag** cho đồ thị—một cách dựng hoàn toàn tổ hợp cho họ **đồ thị expander**, dẫn tới lời giải nổi tiếng về không gian bộ nhớ logarit cho bài toán liên thông đồ thị vô hướng ($$\mathrm{SL} = \mathrm{L}$$ của Reingold). Ông cũng là một trong những kiến trúc sư của **chứng minh tương tác** và **chứng minh không tiết lộ thông tin (Zero-Knowledge Proofs)**: chứng minh rằng mọi khẳng định trong lớp NP đều có thể thuyết phục người kiểm tra tin là đúng **mà không tiết lộ bất kỳ một bit bí mật nào về lời giải** (dưới giả thiết mật mã cơ bản)—ý tưởng ngày nay nằm ở trung tâm của mật mã học hiện đại và công nghệ bảo mật riêng tư. Cuốn sách *Mathematics and Computation* của ông là bản tuyên ngôn tuyệt đẹp giới thiệu TCS như một nhánh toán học thuần túy cho toàn thể cộng đồng toán học.
+Wigderson cùng cộng sự còn phát minh ra **tích zig-zag** cho đồ thị, một cách dựng hoàn toàn tổ hợp cho họ **đồ thị expander**, dẫn tới lời giải nổi tiếng về không gian bộ nhớ logarit cho bài toán liên thông đồ thị vô hướng ($$\mathrm{SL} = \mathrm{L}$$ của Reingold). Ông cũng là một trong những kiến trúc sư của **chứng minh tương tác** và **chứng minh không tiết lộ thông tin (Zero-Knowledge Proofs)**: chứng minh rằng mọi khẳng định trong lớp NP đều có thể thuyết phục người kiểm tra tin là đúng **mà không tiết lộ bất kỳ một bit bí mật nào về lời giải** (dưới giả thiết mật mã cơ bản); ý tưởng ngày nay nằm ở trung tâm của mật mã học hiện đại và công nghệ bảo mật riêng tư. Cuốn sách *Mathematics and Computation* của ông là bản tuyên ngôn giới thiệu TCS như một nhánh toán học thuần túy cho toàn thể cộng đồng toán học.
 
 ---
 
 ## 4. Expander: bản đồ các giao điểm
 
-Một họ vô hạn các đồ thị $$d$$-chính quy $$\{G_n\}$$ (mỗi đỉnh chỉ nối với đúng $$d$$ đỉnh khác, ví dụ $$d = 4$$, dù số đỉnh $$n$$ tăng lên hàng triệu) được gọi là **họ expander** nếu mọi tập con đỉnh nhỏ $$S$$ (chiếm không quá một nửa đồ thị) đều có số cạnh đi ra ngoài $$S$$ tỷ lệ thuận với kích thước $$\lvert S\rvert$$—tương đương với việc **khoảng cách phổ** giữa trị riêng lớn nhất và trị riêng lớn thứ hai của ma trận kề bị chặn dưới bởi một hằng số dương độc lập với $$n$$.
+Một họ vô hạn các đồ thị $$d$$-chính quy $$\{G_n\}$$ (mỗi đỉnh chỉ nối với đúng $$d$$ đỉnh khác, ví dụ $$d = 4$$, dù số đỉnh $$n$$ tăng lên hàng triệu) được gọi là **họ expander** nếu mọi tập con đỉnh nhỏ $$S$$ (chiếm không quá một nửa đồ thị) đều có số cạnh đi ra ngoài $$S$$ tỷ lệ thuận với kích thước $$\lvert S\rvert$$, tương đương với việc **khoảng cách phổ** giữa trị riêng lớn nhất và trị riêng lớn thứ hai của ma trận kề bị chặn dưới bởi một hằng số dương độc lập với $$n$$.
 
-Hãy tưởng tượng một mạng truyền thông gồm 1 triệu nút, nhưng mỗi nút chỉ có đúng 4 sợi dây cáp nối ra ngoài. Nếu là lưới vuông thông thường, chỉ cần cắt vài nghìn sợi dây là mạng bị chia đôi; nhưng nếu đó là một **đồ thị expander**, bạn phải cắt tới hàng trăm nghìn sợi dây mới cô lập được một nửa mạng, và một bước đi ngẫu nhiên chỉ cần khoảng $$O(\log n)$$ bước đã lan tỏa gần như đều khắp cả triệu nút.
+Hãy tưởng tượng một mạng truyền thông gồm 1 triệu nút, nhưng mỗi nút chỉ có đúng 4 sợi dây cáp nối ra ngoài. Nếu là lưới vuông thông thường, chỉ cần cắt vài nghìn sợi dây là mạng bị chia đôi; nhưng nếu đó là một **đồ thị expander**, ta phải cắt tới hàng trăm nghìn sợi dây mới cô lập được một nửa mạng, và một bước đi ngẫu nhiên chỉ cần khoảng $$O(\log n)$$ bước đã lan tỏa gần như đều khắp cả triệu nút.
 
 Hệ quả lan tỏa khắp nơi: bước đi ngẫu nhiên trộn cực nhanh; lý thuyết mã sửa lỗi và khử ngẫu nhiên có những công cụ tường minh; toán thuần túy có lý thuyết đồ thị phổ và các phép dựng từ lý thuyết nhóm. Đây chính là ngã tư nơi ba thế giới gặp nhau: **cấu trúc đồ thị (Lovász)**, **tính giả ngẫu nhiên (Wigderson)**, và **nhóm Lie / động lực học (Margulis, Abel 2020)**.
 
@@ -125,7 +125,7 @@ Dù P vs NP chưa ngã ngũ, lý thuyết độ phức tạp đối xử với *
 
 Hai sự nghiệp, một thông điệp chung: toán rời rạc và khoa học máy tính lý thuyết không phải công dân hạng hai của toán học. Chúng sở hữu những định lý cấu trúc sâu mang nội dung hình học và đại số; xuất khẩu công cụ sang các ngành toán cổ điển; đặt ra những câu hỏi tầm cỡ Hilbert (như P vs NP); và cung cấp hạ tầng thiết yếu (expander, LLL, bộ sinh giả ngẫu nhiên, zero-knowledge) cho toàn bộ thời đại số.
 
-Cụm từ *"central fields of modern mathematics"* trong lời trao giải không phải là sự "nâng hạng" cho khoa học máy tính—mà là sự **công nhận chính thức** cho vị thế trung tâm mà hai lĩnh vực này đã xác lập suốt nửa thế kỷ qua nhờ những người dẫn đường như Lovász và Wigderson.
+Cụm từ *"central fields of modern mathematics"* trong lời trao giải không phải là sự "nâng hạng" cho khoa học máy tính, mà là sự **công nhận chính thức** cho vị thế trung tâm mà hai lĩnh vực này đã xác lập suốt nửa thế kỷ qua nhờ những người dẫn đường như Lovász và Wigderson.
 
 ---
 

@@ -8,7 +8,7 @@ categories:
 - chapter08
 lesson_type: required
 ---
-Nếu một nhà toán học dành cả đời để cắt dán những không gian cong năm, sáu chiều trong tôpô hình học, bạn có ngờ rằng một ngày nọ ông sẽ bước sang thế giới của các bức hình fractal hỗn độn—tập Julia và tập Mandelbrot—và giải quyết gọn gàng một bài toán đã treo lơ lửng hơn nửa thế kỷ kể từ thời Pierre Fatou? Với hầu hết mọi người, phân loại hình dạng đa tạp nhiều chiều và nghiên cứu sự hỗn độn khi lặp một hàm số phức là hai chuyên ngành xa nhau nghìn trùng. Nhưng với **Dennis Parnell Sullivan**, cả hai chỉ là những phương ngữ khác nhau của cùng một ngôn ngữ về **hình dạng và sự biến đổi**.
+Nếu một nhà toán học dành cả đời để cắt dán những không gian cong năm, sáu chiều trong tôpô hình học, ta có ngờ rằng một ngày nọ ông sẽ bước sang thế giới của các bức hình fractal hỗn độn, tập Julia và tập Mandelbrot, và giải quyết gọn gàng một bài toán đã treo lơ lửng hơn nửa thế kỷ kể từ thời Pierre Fatou? Với hầu hết mọi người, phân loại hình dạng đa tạp nhiều chiều và nghiên cứu sự hỗn độn khi lặp một hàm số phức là hai chuyên ngành xa nhau nghìn trùng. Nhưng với **Dennis Parnell Sullivan**, cả hai chỉ là những phương ngữ khác nhau của cùng một ngôn ngữ về **hình dạng và sự biến đổi**.
 
 Năm **2022**, **Dennis Parnell Sullivan** (Đại học Stony Brook; CUNY Graduate Center) nhận **Giải Abel**:
 
@@ -49,7 +49,7 @@ Việc tính chính xác các nhóm đồng luân của một không gian (ngay 
 
 ### Ánh xạ tựa bảo giác và cấu trúc hình học
 
-Một ánh xạ **bảo giác** (*conformal*) biến hình tròn cực nhỏ thành hình tròn cực nhỏ (giữ nguyên mọi góc), nên nó rất "cứng". Một ánh xạ **tựa bảo giác** (*quasiconformal*) nới lỏng một chút: nó biến hình tròn cực nhỏ thành hình elip có tỷ lệ trục dài/trục ngắn bị chặn. Sự nới lỏng có kiểm soát ấy tạo ra phép màu: đủ mềm dẻo để ta tha hồ uốn nắn và biến dạng, nhưng vẫn đủ cứng để giữ lại các thông tin hình học và giải tích chính.
+Một ánh xạ **bảo giác** (*conformal*) biến hình tròn cực nhỏ thành hình tròn cực nhỏ (giữ nguyên mọi góc), nên nó rất "cứng". Một ánh xạ **tựa bảo giác** (*quasiconformal*) nới lỏng một chút: nó biến hình tròn cực nhỏ thành hình elip có tỷ lệ trục dài/trục ngắn bị chặn. Sự nới lỏng có kiểm soát ấy tạo ra một sự cân bằng: đủ mềm dẻo để ta tha hồ uốn nắn và biến dạng, nhưng vẫn đủ cứng để giữ lại các thông tin hình học và giải tích chính.
 
 ### Động lực học: không có miền lang thang
 
@@ -70,11 +70,11 @@ Video dài khoảng 3 phút 8 giây. Nội dung: mặt phẳng xạ ảnh: đĩa
 Hãy bắt đầu bằng một ví dụ cực kỳ đơn giản để thấy tập Fatou và tập Julia hoạt động ra sao: xét $$f(z) = z^2$$ trên mặt cầu Riemann $$\widehat{\mathbb{C}} = \mathbb{C} \cup \{\infty\}$$.
 - Nếu $$\lvert z\rvert < 1$$ (bên trong đĩa đơn vị), bình phương liên tiếp kéo $$z$$ về $$0$$.
 - Nếu $$\lvert z\rvert > 1$$ (bên ngoài đĩa đơn vị), bình phương liên tiếp đẩy $$z$$ ra $$\infty$$.
-- Còn ngay trên đường tròn đơn vị $$\lvert z\rvert = 1$$, mọi điểm ở lại trên đường tròn và bị khuếch đại góc gấp đôi sau mỗi bước—hỗn độn hoàn toàn.
+- Còn ngay trên đường tròn đơn vị $$\lvert z\rvert = 1$$, mọi điểm ở lại trên đường tròn và bị khuếch đại góc gấp đôi sau mỗi bước, hỗn độn hoàn toàn.
 
 Ở đây, tập Julia là đường tròn $$\lvert z\rvert = 1$$, còn **tập Fatou** gồm hai miền mở rời nhau: bên trong đĩa (hút về $$0$$) và bên ngoài đĩa (hút về $$\infty$$). Cả hai miền này đều *bất biến* ($$f(U) = U$$). Với các đa thức hay ánh xạ hữu tỉ phức tạp hơn, tập Fatou có thể vỡ thành vô số mảnh mở nhỏ (gọi là **thành phần Fatou**), và phép lặp $$f$$ nhảy từ mảnh này sang mảnh khác.
 
-Một câu hỏi tự nhiên suốt từ năm 1920 của Fatou: liệu có thể tồn tại một **miền lang thang (wandering domain)**—tức một thành phần Fatou $$U$$ sao cho các ảnh tiếp theo của nó
+Một câu hỏi tự nhiên suốt từ năm 1920 của Fatou: liệu có thể tồn tại một **miền lang thang (wandering domain)**, tức một thành phần Fatou $$U$$ sao cho các ảnh tiếp theo của nó
 
 $$
 U,\; f(U),\; f^{\circ 2}(U),\; f^{\circ 3}(U),\; \dots
@@ -90,7 +90,7 @@ $$
 
 #### Phần 1: Tự tay tính quỹ đạo của đa thức bậc 2 $$f(z) = z^2 - 1$$ (tập Julia "Vương cung thánh đường")
 Hãy thử vài điểm khởi đầu $$z_0$$ ngay bằng tay:
-- **Điểm $$z_0 = 0$$:** $$0 \mapsto -1 \mapsto 0 \mapsto -1 \mapsto \cdots$$ — rơi vào **chu kỳ tuần hoàn độ dài 2**. Hơn nữa, vì đạo hàm $$(f^{\circ 2})'(0) = f'(-1)\cdot f'(0) = (-2)\cdot 0 = 0$$, chu kỳ $$\{0, -1\}$$ là chu kỳ *siêu hút*.
+- **Điểm $$z_0 = 0$$:** $$0 \mapsto -1 \mapsto 0 \mapsto -1 \mapsto \cdots$$, rơi vào **chu kỳ tuần hoàn độ dài 2**. Hơn nữa, vì đạo hàm $$(f^{\circ 2})'(0) = f'(-1)\cdot f'(0) = (-2)\cdot 0 = 0$$, chu kỳ $$\{0, -1\}$$ là chu kỳ *siêu hút*.
 - **Điểm $$z_0 = 0.2$$ (nằm gần $$0$$):**
   $$
   0.2 \mapsto -0.96 \mapsto -0.0784 \mapsto -0.9939 \mapsto -0.0122 \mapsto -0.99985 \dots
@@ -107,7 +107,7 @@ Làm sao Sullivan chứng minh được rằng không bao giờ có một miền
    $$
    f(z) = \frac{a_d z^d + \cdots + a_1 z + a_0}{b_d z^d + \cdots + b_1 z + b_0}.
    $$
-   Tử số có $$d+1$$ hệ số, mẫu số có $$d+1$$ hệ số; chia cả tử và mẫu cho một hằng số khác 0 ta mất đi $$1$$ bậc tự do, còn lại đúng **$$2d + 1$$ tham số phức** (ví dụ với $$d = 2$$ chỉ có đúng $$5$$ chiều phức.).
+   Tử số có $$d+1$$ hệ số, mẫu số có $$d+1$$ hệ số; chia cả tử và mẫu cho một hằng số khác 0 ta mất đi $$1$$ bậc tự do, còn lại đúng **$$2d + 1$$ tham số phức** (ví dụ với $$d = 2$$ chỉ có đúng $$5$$ chiều phức).
 4. **Mâu thuẫn tuyệt đối:** Không thể nhét một họ biến dạng **vô hạn chiều** vào trong một không gian chỉ có **$$2d + 1$$ chiều** hữu hạn được. Vậy miền lang thang không thể tồn tại.
 
 Chứng minh ấy vừa thanh thoát vừa sâu sắc, và nó còn mở ra **Từ điển Sullivan**, nối liền hai thế giới tưởng chừng tách biệt: động lực học của ánh xạ hữu tỉ và hình học hyperbol của các nhóm Kleinian trong 3 chiều.
@@ -128,7 +128,7 @@ Trong tuyển tập này, ta nối hình ảnh tập Julia với [toán học đ
 
 ## 5. Vì sao đáng giải Abel: sự nghiệp của một bậc thầy
 
-Nếu câu chuyện Huy chương Fields thường tỏa sáng quanh một bước tiến lớn tập trung (như Perelman với Giả thuyết Poincaré), thì Giải Abel của Sullivan tôn vinh **một cung đường dài đầy sáng tạo**: ở mỗi lĩnh vực ông đi qua, ông đều mang theo một "máy dịch" giúp bài toán ở ngôn ngữ này được giải bằng công cụ của ngôn ngữ khác—mô hình đại số cho đồng luân, ánh xạ tựa bảo giác cho động lực phức, tôpô dây cho không gian vòng lặp.
+Nếu câu chuyện Huy chương Fields thường tỏa sáng quanh một bước tiến lớn tập trung (như Perelman với Giả thuyết Poincaré), thì Giải Abel của Sullivan tôn vinh **một cung đường dài đầy sáng tạo**: ở mỗi lĩnh vực ông đi qua, ông đều mang theo một "máy dịch" giúp bài toán ở ngôn ngữ này được giải bằng công cụ của ngôn ngữ khác: mô hình đại số cho đồng luân, ánh xạ tựa bảo giác cho động lực phức, tôpô dây cho không gian vòng lặp.
 
 Danh hiệu "nghệ sĩ bậc thầy" (*virtuoso*) ở đây mang nghĩa toán học rất cụ thể: không phải chỉ chơi thuần thục một nhạc cụ, mà là biết **chuyển điệu giữa nhiều thể loại** để tạo ra hòa âm mới.
 
@@ -136,7 +136,7 @@ Danh hiệu "nghệ sĩ bậc thầy" (*virtuoso*) ở đây mang nghĩa toán h
 
 Một khi miền lang thang bị loại trừ, mọi thành phần Fatou $$U$$ của ánh xạ hữu tỉ đều trở nên **tiền tuần hoàn**: sau hữu hạn bước, ảnh $$f^{\circ m}(U)$$ rơi vào một chu kỳ tuần hoàn. Mà theo phân loại cổ điển của Fatou–Julia–Siegel–Herman, một thành phần Fatou tuần hoàn chỉ có thể thuộc đúng bốn kiểu: lưu vực hút (*attracting basin*), lưu vực parabolic, đĩa Siegel hoặc vành Herman.
 
-Nhìn rộng ra toàn Chương 8, đây là một mô-típ kinh điển tầm cỡ Giải Abel: **tính cứng dọn sạch cảnh quan** để công việc phân loại trở nên khả thi—giống hệt cách tính siêu cứng của Margulis loại bỏ các đồng cấu hoang dại, hay tính modular của Wiles khóa chặt những đường cong elliptic được phép tồn tại.
+Nhìn rộng ra toàn Chương 8, đây là một mô-típ kinh điển tầm cỡ Giải Abel: **tính cứng dọn sạch cảnh quan** để công việc phân loại trở nên khả thi, giống hệt cách tính siêu cứng của Margulis loại bỏ các đồng cấu hoang dại, hay tính modular của Wiles khóa chặt những đường cong elliptic được phép tồn tại.
 
 ---
 
