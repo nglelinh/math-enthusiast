@@ -10,9 +10,9 @@ categories:
 > **Liên kết**  
 > [Thực hành: Collatz]({{ site.baseurl }}/contents/vi/chapter07/07_09_Explore_Iteration/) · [Thực hành: số nguyên tố]({{ site.baseurl }}/contents/vi/chapter07/07_04_Explore_Prime_Predictability/) · [Chiều thứ tư]({{ site.baseurl }}/contents/vi/chapter07/07_06_Explore_Fourth_Dimension/)
 
-Cuối thế kỷ XIX, trong lúc nhiều nhà toán học lừng danh vẫn coi "vô hạn" là thứ chỉ nên ngắm từ xa qua các phép lấy giới hạn, Georg Cantor đã làm một việc táo bạo chưa từng có: ông đặt vô hạn lên bàn cân để **so sánh kích thước** của chúng. Và ông phát hiện ra một sự thật khiến cả người thầy cũ Leopold Kronecker lẫn nhiều đồng nghiệp phải choáng váng: không chỉ có *một* vô hạn, mà có hẳn một **tháp vô tận các bậc vô hạn lớn nhỏ khác nhau** — tập số thực $$\mathbb{R}$$ thực sự "đông" hơn tập số tự nhiên $$\mathbb{N}$$ một cách không thể san lấp.
+Cuối thế kỷ XIX, trong lúc nhiều nhà toán học lừng danh vẫn coi "vô hạn" là thứ chỉ nên ngắm từ xa qua các phép lấy giới hạn, Georg Cantor đã làm một việc táo bạo chưa từng có: ông đặt vô hạn lên bàn cân để **so sánh kích thước** của chúng. Và ông phát hiện ra một sự thật khiến cả người thầy cũ Leopold Kronecker lẫn nhiều đồng nghiệp khó chấp nhận: không chỉ có *một* vô hạn, mà có hẳn một **tháp vô tận các bậc vô hạn lớn nhỏ khác nhau**: tập số thực $$\mathbb{R}$$ thực sự "đông" hơn tập số tự nhiên $$\mathbb{N}$$ một cách không thể san lấp.
 
-Khi đọc sách báo phổ thông, ta hay bắt gặp những câu đố gây hoang mang như *"vô hạn cộng một có lớn hơn vô hạn không?"* hay *"số chẵn chỉ bằng một nửa số tự nhiên hay nhiều bằng nhau?"*. Sự bối rối không đến từ việc vô hạn "phi logic", mà từ việc người nói đã trộn lẫn nhiều khái niệm khác nhau dưới cùng một chữ "vô hạn": vô hạn tiềm năng trong giải tích, bản số (cardinal) đo kích thước, số thứ tự (ordinal) đo cách xếp hàng, hay điểm vô cực trong hình học xạ ảnh. Bài thực hành này mời bạn tự tay **cầm thước đo của Cantor**: dựng các song ánh tường minh, tự viết chứng minh đường chéo để thấy vì sao số thực không đếm được, và giải mã những nghịch lý nổi tiếng bằng chính định nghĩa chính xác.
+Khi đọc sách báo phổ thông, ta hay bắt gặp những câu đố gây hoang mang như *"vô hạn cộng một có lớn hơn vô hạn không?"* hay *"số chẵn chỉ bằng một nửa số tự nhiên hay nhiều bằng nhau?"*. Sự bối rối không đến từ việc vô hạn "phi logic", mà từ việc người nói đã trộn lẫn nhiều khái niệm khác nhau dưới cùng một chữ "vô hạn": vô hạn tiềm năng trong giải tích, bản số (cardinal) đo kích thước, số thứ tự (ordinal) đo cách xếp hàng, hay điểm vô cực trong hình học xạ ảnh. Bài thực hành này mời người đọc tự tay **cầm thước đo của Cantor**: dựng các song ánh tường minh, tự viết chứng minh đường chéo để thấy vì sao số thực không đếm được, và giải mã những nghịch lý nổi tiếng bằng chính định nghĩa chính xác.
 
 **Mạch bài học:** Kiến thức cần nhớ (lý thuyết tập hợp, hệ tiên đề ZFC & bản số/số thứ tự) → Vô hạn tiềm năng vs. vô hạn thực → Giải thích: tự tay kiểm tra song ánh cặp Cantor $$\pi(i,j)$$ và bảng đường chéo $$5\times 5$$ → Khách sạn Hilbert & Giả thuyết Continuum → Thí nghiệm & nhật ký.
 
@@ -22,7 +22,7 @@ Khi đọc sách báo phổ thông, ta hay bắt gặp những câu đố gây h
 
 ### 1.1 Vô hạn tiềm năng và vô hạn thực
 
-**Vô hạn tiềm năng** (theo Aristotle) là một quá trình tiếp diễn không dừng: bạn luôn viết được một số tự nhiên lớn hơn, nhưng không nhất thiết phải chấp nhận "tập tất cả các số tự nhiên" như một đối tượng đã hoàn chỉnh. Giải tích hiện đại thường dùng cách nhìn tiềm năng: $$\lim_{n\to\infty}a_n=L$$ nghĩa là với mỗi $$\varepsilon > 0$$ cho trước, ta tìm được $$N$$ hữu hạn phù hợp. Không có số nào tên là $$\infty$$ trong $$\mathbb{R}$$.
+**Vô hạn tiềm năng** (theo Aristotle) là một quá trình tiếp diễn không dừng: ta luôn viết được một số tự nhiên lớn hơn, nhưng không nhất thiết phải chấp nhận "tập tất cả các số tự nhiên" như một đối tượng đã hoàn chỉnh. Giải tích hiện đại thường dùng cách nhìn tiềm năng: $$\lim_{n\to\infty}a_n=L$$ nghĩa là với mỗi $$\varepsilon > 0$$ cho trước, ta tìm được $$N$$ hữu hạn phù hợp. Không có số nào tên là $$\infty$$ trong $$\mathbb{R}$$.
 
 **Vô hạn thực** coi một tập vô hạn là một đối tượng hoàn chỉnh. Lý thuyết của Cantor gán cho mỗi tập một **lực lượng**: hai tập có cùng lực lượng nếu tồn tại một song ánh giữa chúng. Nhầm lẫn xảy ra khi ta chuyển giữa hai cách nhìn mà không nói ra.
 
@@ -46,7 +46,7 @@ Một tập là **vô hạn đếm được** nếu nó có cùng lực lượng
 
 #### Giải thích: Cầm tay kiểm tra song ánh cặp Cantor và bảng đường chéo $$5 \times 5$$
 
-Để cảm nhận sự chặt chẽ của Cantor như một phép tính đại số chứ không phải chuyện huyền bí, hãy tự kiểm tra hai bảng số nhỏ sau:
+Để cảm nhận sự chặt chẽ của Cantor như một phép tính đại số chứ không phải chuyện bí ẩn, hãy tự kiểm tra hai bảng số nhỏ sau:
 
 **Ví dụ 1 — Kiểm tra hàm cặp Cantor $$\pi(i, j) = \frac{(i+j)(i+j+1)}{2} + j$$ trên lưới $$3 \times 3$$:**
 Thay từng cặp $$(i, j) \in \{0, 1, 2\}^2$$ vào công thức:
@@ -56,7 +56,7 @@ Thay từng cặp $$(i, j) \in \{0, 1, 2\}^2$$ vào công thức:
 - Đường chéo $$i + j = 3$$: $$\pi(2,1) = 7$$; $$\pi(1,2) = 8$$.
 - Đường chéo $$i + j = 4$$: $$\pi(2,2) = \frac{4\cdot 5}{2} + 2 = 12$$.
 
-Nhìn bảng kết quả: mỗi số nguyên không âm xuất hiện **đúng một lần duy nhất**. Ta thậm chí giải ngược được ngay từ một số bất kỳ, ví dụ $$\pi(i,j) = 10$$: tìm số tam giác lớn nhất $$\le 10$$ là $$T_4 = \frac{4\cdot 5}{2} = 10$$, nên $$i+j = 4$$ và phần dư $$j = 10 - 10 = 0 \implies (i, j) = (4, 0)$$ Đó là chứng minh tường minh rằng $$\lvert\mathbb{N} \times \mathbb{N}\rvert = \lvert\mathbb{N}\rvert$$.
+Nhìn bảng kết quả: mỗi số nguyên không âm xuất hiện **đúng một lần duy nhất**. Ta thậm chí giải ngược được ngay từ một số bất kỳ, ví dụ $$\pi(i,j) = 10$$: tìm số tam giác lớn nhất $$\le 10$$ là $$T_4 = \frac{4\cdot 5}{2} = 10$$, nên $$i+j = 4$$ và phần dư $$j = 10 - 10 = 0 \implies (i, j) = (4, 0)$$. Đó là chứng minh tường minh rằng $$\lvert\mathbb{N} \times \mathbb{N}\rvert = \lvert\mathbb{N}\rvert$$.
 
 **Ví dụ 2 — Tự tay chạy phép đường chéo trên 5 dãy nhị phân đầu tiên:**
 Giả sử ai đó tuyên bố đã liệt kê hết mọi dãy nhị phân vô hạn, bắt đầu bằng 5 dòng sau (in đậm phần tử trên **đường chéo chính**):
@@ -64,13 +64,13 @@ Giả sử ai đó tuyên bố đã liệt kê hết mọi dãy nhị phân vô 
 - $$f(2) = (1,\; \mathbf{1},\; 0,\; 1,\; 0,\; \dots)$$
 - $$f(3) = (0,\; 0,\; \mathbf{0},\; 1,\; 1,\; \dots)$$
 - $$f(4) = (1,\; 1,\; 1,\; \mathbf{1},\; 0,\; \dots)$$
-- $$f(5) = (0,\; 1,\; 0,\; 0,\; \mathbf{0},\; \dots)$$
+- $$f(5) = (0,\; 1,\; 0,\; 0,\; \mathbf{0},\; \dots)$$.
 
 Đọc dọc đường chéo chính ta có $$(\mathbf{0}, \mathbf{1}, \mathbf{0}, \mathbf{1}, \mathbf{0}, \dots)$$. Bây giờ **đảo ngược từng bit** ($$0 \leftrightarrow 1$$) để tạo dãy mới $$s$$:
 $$
 s = (\mathbf{1},\; \mathbf{0},\; \mathbf{1},\; \mathbf{0},\; \mathbf{1},\; \dots).
 $$
-Kiểm tra trực tiếp: $$s \neq f(1)$$ (khác bit 1: $$1 \neq 0$$), $$s \neq f(2)$$ (khác bit 2: $$0 \neq 1$$), $$s \neq f(3)$$ (khác bit 3), $$s \neq f(4)$$ (khác bit 4), $$s \neq f(5)$$ (khác bit 5)… Tổng quát $$s \neq f(n)$$ với **mọi** $$n \in \mathbb{N}$$ Vì ta làm trên không gian dãy nhị phân $$\{0,1\}^{\mathbb{N}}$$, ta tránh luôn rắc rối hai cách viết số thực như $$0.1999\dots = 0.2000\dots$$. (Còn nếu muốn chứng minh trên số thực thập phân, chỉ cần chọn chữ số mới là `4` nếu chữ số đường chéo khác `4` và `5` nếu nó bằng `4`, thì dãy mới không bao giờ chứa chữ số `0` hay `9` lặp vô hạn.)
+Kiểm tra trực tiếp: $$s \neq f(1)$$ (khác bit 1: $$1 \neq 0$$), $$s \neq f(2)$$ (khác bit 2: $$0 \neq 1$$), $$s \neq f(3)$$ (khác bit 3), $$s \neq f(4)$$ (khác bit 4), $$s \neq f(5)$$ (khác bit 5)… Tổng quát $$s \neq f(n)$$ với **mọi** $$n \in \mathbb{N}$$. Vì ta làm trên không gian dãy nhị phân $$\{0,1\}^{\mathbb{N}}$$, ta tránh luôn rắc rối hai cách viết số thực như $$0.1999\dots = 0.2000\dots$$. (Còn nếu muốn chứng minh trên số thực thập phân, chỉ cần chọn chữ số mới là `4` nếu chữ số đường chéo khác `4` và `5` nếu nó bằng `4`, thì dãy mới không bao giờ chứa chữ số `0` hay `9` lặp vô hạn).
 
 Vậy vô hạn có **nhiều bậc**. Ta viết $$\lvert\mathbb{N}\rvert=\aleph_0$$ và $$\lvert\mathbb{R}\rvert=2^{\aleph_0}=\mathfrak{c}$$ (lực lượng continuum). Định lý Cantor: với mọi tập $$X$$ ta có $$\lvert X\rvert<\lvert\mathcal{P}(X)\rvert$$, từ đó sinh ra một dãy bậc vô hạn không dừng.
 
@@ -149,7 +149,7 @@ Viết một đoạn hội thoại hoặc một vở kịch ngắn: khách sạn
 2. Sơ đồ song ánh $$\mathbb{N}\times\mathbb{N}\to\mathbb{N}$$.  
 3. Không bắt buộc: $$(0,1)\sim\mathbb{R}$$ qua hàm tan hoặc một hàm tương tự.
 
-**Tiêu chí:** bạn cùng lớp kiểm tra được quy tắc mà không cần hỏi bạn.
+**Tiêu chí:** ta cùng lớp kiểm tra được quy tắc mà không cần hỏi ta.
 
 ### C. Đường chéo trên giấy (25–40 phút)
 
@@ -171,7 +171,7 @@ Chọn Collatz, số nguyên tố, hoặc Kakeya. Viết nửa trang: những l�
 
 ---
 
-## 5. Những hiểu lầm thường gặp
+## 5. Đối chiếu một số khẳng định
 
 1. "Vô hạn không phải là số nên toán học không nói gì được về nó." Sai: vô hạn không phải số thực, nhưng có nhiều đối tượng toán học chặt chẽ mô tả nó.  
 2. "$$\infty+1>\infty$$ luôn đúng." Không hẳn: với bản số, $$\aleph_0+1=\aleph_0$$; với số thứ tự, $$\omega+1>\omega$$.  

@@ -10,9 +10,9 @@ categories:
 > **Bài liên quan trong tuyển tập**  
 > [Giả thuyết Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/) · [Số nguyên tố sinh đôi]({{ site.baseurl }}/contents/vi/chapter01/01_06_Twin_Prime_Conjecture/) · [Green–Tao]({{ site.baseurl }}/contents/vi/chapter02/02_04_Green_Tao/) · [Maynard]({{ site.baseurl }}/contents/vi/chapter02/02_09_Maynard_Primes/)
 
-Nếu bạn bước dọc theo trục số nguyên dương và gõ một tiếng chuông mỗi khi gặp một số nguyên tố — $$2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37\dots$$ — âm thanh bạn nghe thấy sẽ vô cùng khó đoán. Có lúc hai tiếng chuông vang lên sát nhau chỉ cách 2 đơn vị (như $$101$$ và $$103$$), có lúc bạn phải bước qua hàng chục, thậm chí hàng triệu hợp số im ắng mới nghe thấy tiếng tiếp theo. Nhìn gần, các số nguyên tố hành xử bất kham chẳng khác nào trò tung đồng xu.
+Nếu ta bước dọc theo trục số nguyên dương và gõ một tiếng chuông mỗi khi gặp một số nguyên tố: $$2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37\dots$$, âm thanh ta nghe thấy sẽ vô cùng khó đoán. Có lúc hai tiếng chuông vang lên sát nhau chỉ cách 2 đơn vị (như $$101$$ và $$103$$), có lúc ta phải bước qua hàng chục, thậm chí hàng triệu hợp số im ắng mới nghe thấy tiếng tiếp theo. Nhìn gần, các số nguyên tố hành xử bất kham chẳng khác nào trò tung đồng xu.
 
-Nhưng hãy lùi thật xa ra và nhìn toàn cảnh: sự hỗn loạn bỗng nhường chỗ cho một đường cong mượt mà đến kinh ngạc. **Định lý số nguyên tố** mô tả chính xác mật độ của chúng; **giả thuyết Riemann** nhắm tới độ chính xác gần như tuyệt đối của sai số; **định lý khoảng cách bị chặn** (Zhang, Maynard) khẳng định chúng không bao giờ thôi đứng sát nhau; còn **định lý Green–Tao** chứng minh bên trong dãy số tưởng chừng ngẫu hứng ấy ẩn chứa những cấp số cộng đều tăm tắp dài tùy ý. Câu hỏi *"Số nguyên tố có dự đoán được không?"* vì thế không có câu trả lời Có hay Không đơn giản. Trong bài thực hành này, bạn sẽ tự tay **chạy thí nghiệm trên số nguyên tố**, xây dựng một **bảng phân tầng hiện tượng**, và rèn thói quen tỉnh táo nhất của người làm số học: không bao giờ đánh đồng một đồ thị khớp đẹp đến $$10^8$$ với một định lý đúng cho tới vô cùng.
+Nhưng hãy lùi thật xa ra và nhìn toàn cảnh: sự hỗn loạn bỗng nhường chỗ cho một đường cong mượt mà. **Định lý số nguyên tố** mô tả chính xác mật độ của chúng; **giả thuyết Riemann** nhắm tới độ chính xác gần như tuyệt đối của sai số; **định lý khoảng cách bị chặn** (Zhang, Maynard) khẳng định chúng không bao giờ thôi đứng sát nhau; còn **định lý Green–Tao** chứng minh bên trong dãy số tưởng chừng ngẫu hứng ấy ẩn chứa những cấp số cộng đều tăm tắp dài tùy ý. Câu hỏi *"Số nguyên tố có dự đoán được không?"* vì thế không có câu trả lời Có hay Không đơn giản. Trong bài thực hành này, ta sẽ tự tay **chạy thí nghiệm trên số nguyên tố**, xây dựng một **bảng phân tầng hiện tượng**, và rèn thói quen tỉnh táo nhất của người làm số học: không bao giờ đánh đồng một đồ thị khớp đẹp đến $$10^8$$ với một định lý đúng cho tới vô cùng.
 
 **Mạch bài học:** Kiến thức cần nhớ (lý thuyết số giải tích, sàng & tổ hợp cộng tính) → Đếm số nguyên tố, khoảng cách, cặp sinh đôi & Green–Tao → Giải thích: tự tay kiểm tra số nguyên tố $$\le 100$$ và chứng minh công sai cấp số cộng chia hết cho 30 → Bảng phân tầng hiện tượng → Thí nghiệm & nhật ký.
 
@@ -28,7 +28,7 @@ $$
 \pi(x)\sim\frac{x}{\log x}\qquad(x\to\infty),
 $$
 
-tương đương với $$p_n\sim n\log n$$. Một xấp xỉ cổ điển chính xác hơn là tích phân logarit $$\operatorname{li}(x) = \int_2^x \frac{dt}{\log t}$$. Chẳng hạn dưới $$x = 10^6$$, có chính xác $$\pi(10^6) = 78\,498$$ số nguyên tố; $$10^6/\log(10^6) \approx 72\,382$$, còn $$\operatorname{li}(10^6) \approx 78\,627{,}5$$ — sai lệch chỉ **130 số** trên một triệu.
+tương đương với $$p_n\sim n\log n$$. Một xấp xỉ cổ điển chính xác hơn là tích phân logarit $$\operatorname{li}(x) = \int_2^x \frac{dt}{\log t}$$. Chẳng hạn dưới $$x = 10^6$$, có chính xác $$\pi(10^6) = 78\,498$$ số nguyên tố; $$10^6/\log(10^6) \approx 72\,382$$, còn $$\operatorname{li}(10^6) \approx 78\,627{,}5$$, sai lệch chỉ **130 số** trên một triệu.
 
 ### 1.2 Khoảng cách và số nguyên tố sinh đôi
 
@@ -38,7 +38,7 @@ $$
 (n+1)!+2,\;(n+1)!+3,\;\ldots,\;(n+1)!+(n+1)
 $$
 
-là $$n$$ hợp số liên tiếp (vì số hạng thứ $$k$$ chia hết cho $$k+1$$). Chẳng hạn với $$n=4$$, ta có $$5!+2 = 122, 123, 124, 125$$ lần lượt chia hết cho $$2, 3, 4, 5$$ — dù thực tế trên trục số, khoảng trống 4 hợp số liên tiếp đã xuất hiện sớm hơn nhiều (ngay sau $$23$$ là $$24, 25, 26, 27, 28$$).
+là $$n$$ hợp số liên tiếp (vì số hạng thứ $$k$$ chia hết cho $$k+1$$). Chẳng hạn với $$n=4$$, ta có $$5!+2 = 122, 123, 124, 125$$ lần lượt chia hết cho $$2, 3, 4, 5$$, dù thực tế trên trục số, khoảng trống 4 hợp số liên tiếp đã xuất hiện sớm hơn nhiều (ngay sau $$23$$ là $$24, 25, 26, 27, 28$$).
 
 **Số nguyên tố sinh đôi** là cặp $$(p,p+2)$$ mà cả hai đều là số nguyên tố. Giả thuyết cho rằng có vô số cặp như vậy. Lập luận gần đúng của **Hardy–Littlewood** dự đoán
 
@@ -56,7 +56,7 @@ Trước khi viết mã cho $$X = 10^6$$, hãy dành 2 phút tự kiểm tra b�
    $$
    2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97.
    $$
-   - **Khoảng cách $$g_n$$:** Nhỏ nhất là $$1$$ (duy nhất $$3-2$$), sau đó là $$2$$ xuất hiện **8 lần** — đó là 8 cặp sinh đôi $$(3,5), (5,7), (11,13), (17,19), (29,31), (41,43), (59,61), (71,73)$$. Khoảng cách lớn nhất dưới 100 là $$8$$ (từ $$89$$ tới $$97$$), lớn gần gấp đôi giá trị trung bình $$\log(100) \approx 4.6$$
+   - **Khoảng cách $$g_n$$:** Nhỏ nhất là $$1$$ (duy nhất $$3-2$$), sau đó là $$2$$ xuất hiện **8 lần**, đó là 8 cặp sinh đôi $$(3,5), (5,7), (11,13), (17,19), (29,31), (41,43), (59,61), (71,73)$$. Khoảng cách lớn nhất dưới 100 là $$8$$ (từ $$89$$ tới $$97$$), lớn gần gấp đôi giá trị trung bình $$\log(100) \approx 4.6$$
    - **So với dự đoán Hardy–Littlewood:** Tích phân $$2(0.66016)\int_2^{100}\frac{dt}{(\log t)^2} \approx 13.5$$ (vì $$X=100$$ còn rất nhỏ nên sai số tương đối lớn; khi tăng lên $$X=10^5$$ có 1.224 cặp so với dự đoán $$\approx 1.249$$, sai lệch chỉ còn dưới $$2\%$$).
 
 2. **Chứng minh cầm tay vì sao công sai của cấp số cộng 6 số nguyên tố luôn chia hết cho 30:**
@@ -64,7 +64,7 @@ Trước khi viết mã cho $$X = 10^6$$, hãy dành 2 phút tự kiểm tra b�
    - *Chia hết cho 2:* Nếu $$d$$ lẻ thì $$a$$ và $$a+d$$ có một số chẵn lớn hơn 2 (hợp số) → vô lý. Vậy $$2 \mid d$$.
    - *Chia hết cho 3:* Nếu $$3 \nmid d$$ thì ba số $$a, a+d, a+2d$$ tạo thành đủ 3 số dư $$0, 1, 2 \pmod 3$$, nên chắc chắn có một số chia hết cho 3 (và $$> 3$$) → vô lý. Vậy $$3 \mid d$$.
    - *Chia hết cho 5:* Tương tự, nếu $$5 \nmid d$$ thì năm số đầu tiên quét đủ 5 số dư $$0, 1, 2, 3, 4 \pmod 5$$, chắc chắn có một bội của 5 lớn hơn 5 → vô lý. Vậy $$5 \mid d$$.
-   - Kết luận: $$d$$ **bắt buộc là bội của $$2 \times 3 \times 5 = 30$$**. Hãy kiểm tra ngay với bộ 6 nhỏ nhất: $$7, 37, 67, 97, 127, 157$$ — công sai đúng bằng $$d = 30$$
+   - Kết luận: $$d$$ **bắt buộc là bội của $$2 \times 3 \times 5 = 30$$**. Hãy kiểm tra ngay với bộ 6 nhỏ nhất: $$7, 37, 67, 97, 127, 157$$, công sai đúng bằng $$d = 30$$
 
 ### 1.3 Khoảng cách bị chặn và Maynard
 
@@ -131,7 +131,7 @@ $$
 
 **Ngày · Mục đích · Việc đã làm · Kết quả · Nhãn · Diễn giải · Bước tiếp theo.**
 
-Ghi rõ phần mềm (SymPy, Sage, sàng tự viết), cách kiểm tra tính nguyên tố và phạm vi $$X$$ chính xác. Nếu dùng phép thử xác suất Miller–Rabin cho số lớn, hãy nói rõ; trong phạm vi của bạn, nên ưu tiên phép kiểm tra tất định.
+Ghi rõ phần mềm (SymPy, Sage, sàng tự viết), cách kiểm tra tính nguyên tố và phạm vi $$X$$ chính xác. Nếu dùng phép thử xác suất Miller–Rabin cho số lớn, hãy nói rõ; trong phạm vi kiểm tra được, nên ưu tiên phép kiểm tra tất định.
 
 ---
 
@@ -221,7 +221,7 @@ Tra nguồn tin cậy: các cặp sinh đôi và khoảng cách đã được l�
 
 1. Các bài về giả thuyết Riemann, số nguyên tố sinh đôi, Green–Tao, Maynard (liên kết ở trên).  
 2. Lập luận Hardy–Littlewood (ở mức tổng quan).  
-3. Các bài viết phổ biến của Soundararajan hoặc Granville về số nguyên tố và khoảng cách (bản bạn tìm được).  
+3. Các bài viết phổ biến của Soundararajan hoặc Granville về số nguyên tố và khoảng cách (bản ta tìm được).  
 4. Bài thực hành [ngẫu nhiên và trật tự]({{ site.baseurl }}/contents/vi/chapter07/07_05_Explore_Randomness_Order/).
 
 ---

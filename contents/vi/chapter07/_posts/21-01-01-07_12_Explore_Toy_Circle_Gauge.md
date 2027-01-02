@@ -10,12 +10,12 @@ categories:
 > **Lộ trình: Hình học gauge (thực hành)**  
 > **1.** [Lý thuyết gauge như hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/)  
 > **2.** Không bắt buộc: [Phân bố]({{ site.baseurl }}/contents/vi/chapter03/03_12_Distributions_Dirac/) (để dùng thông lượng và định lý Stokes cho cẩn thận)  
-> **3. Bạn đang ở đây:** tính **holonomy** trong một mô hình đơn giản trên đường tròn  
+> **3. Đang ở đây:** tính **holonomy** trong một mô hình đơn giản trên đường tròn  
 > *Thời gian:* khoảng 60–120 phút; chỉ cần giải tích và số phức.
 
-Hãy hình dung một thí nghiệm giao thoa điện tử kỳ lạ mà Yakir Aharonov và David Bohm đề xuất năm 1959: ta đặt một ống dây điện (solenoid) cực dài, được che chắn hoàn hảo sao cho toàn bộ từ trường $$B$$ bị giam chặt bên trong ống; còn bên ngoài ống — nơi hai chùm điện tử bay vòng qua hai phía trái và phải — từ trường $$B$$ bằng đúng **0 tại mọi điểm**. Theo điện từ học cổ điển, một hạt mang điện chưa từng chạm vào từ trường thì lực Lorentz tác dụng lên nó bằng 0, nên hình ảnh vân giao thoa trên màn chắn không thể nào thay đổi.
+Hãy hình dung một thí nghiệm giao thoa điện tử mà Yakir Aharonov và David Bohm đề xuất năm 1959: ta đặt một ống dây điện (solenoid) cực dài, được che chắn hoàn hảo sao cho toàn bộ từ trường $$B$$ bị giam chặt bên trong ống; còn bên ngoài ống, nơi hai chùm điện tử bay vòng qua hai phía trái và phải, từ trường $$B$$ bằng đúng **0 tại mọi điểm**. Theo điện từ học cổ điển, một hạt mang điện chưa từng chạm vào từ trường thì lực Lorentz tác dụng lên nó bằng 0, nên hình ảnh vân giao thoa trên màn chắn không thể nào thay đổi.
 
-Vậy mà thực nghiệm lại cho thấy **vân giao thoa dịch chuyển rõ rệt** mỗi khi ta vặn dòng điện bên trong ống dây. Chẳng lẽ hạt điện tử "cảm nhận từ xa" được từ trường ở nơi nó không hề đi qua? Bí ẩn tưởng như siêu nhiên đó thực ra lại có một lời giải hình học vô cùng trong sáng. Trong bài thực hành này, bạn sẽ không cần đụng tới phương trình Yang–Mills phức tạp. Chỉ bằng một mô hình "đồ chơi" trên đường tròn $$S^1$$ cùng giải tích số phức cơ bản, bạn sẽ tự tay tính chuỗi khái niệm **liên thông → vận chuyển song song → holonomy**, và tận mắt thấy vì sao **độ cong $$F=0$$ tại mọi điểm dọc đường đi vẫn không ngăn được pha lượng tử bị xoay sau một vòng khép kín**.
+Vậy mà thực nghiệm lại cho thấy **vân giao thoa dịch chuyển rõ rệt** mỗi khi ta vặn dòng điện bên trong ống dây. Chẳng lẽ hạt điện tử "cảm nhận từ xa" được từ trường ở nơi nó không hề đi qua? Bí ẩn tưởng như siêu nhiên đó thực ra lại có một lời giải hình học vô cùng trong sáng. Trong bài thực hành này, ta sẽ không cần đụng tới phương trình Yang–Mills phức tạp. Chỉ bằng một mô hình "đồ chơi" trên đường tròn $$S^1$$ cùng giải tích số phức cơ bản, ta sẽ tự tay tính chuỗi khái niệm **liên thông → vận chuyển song song → holonomy**, và tận mắt thấy vì sao **độ cong $$F=0$$ tại mọi điểm dọc đường đi vẫn không ngăn được pha lượng tử bị xoay sau một vòng khép kín**.
 
 **Mạch bài học:** Kiến thức cần nhớ (hình học vi phân, liên thông–độ cong–holonomy & vai trò của tô pô lỗ thủng) → Thiết lập 1-dạng $$A = a\,d\theta$$ trên $$\mathbb{R}^2\setminus\{0\}$$ → Giải thích: tự tay giải phương trình vận chuyển song song và kiểm tra biến đổi gauge lớn → Nhiệm vụ tính holonomy & nhật ký.
 
@@ -61,13 +61,13 @@ Nếu $$a \neq 0$$, điều này chứng tỏ $$A$$ *không thể* viết dướ
    $$
 3. **Đi hết một vòng ($$\theta = 2\pi$$) và thay số với $$q = 1$$:**
    - Khi $$a = 0$$: $$\psi(2\pi) = e^{0} = 1$$ (không lệch pha).
-   - Khi $$a = 1/2$$: $$\psi(2\pi) = e^{i\pi} = \mathbf{-1}$$ Hạt quay lại đúng điểm xuất phát nhưng pha lượng tử đã **đảo dấu hoàn toàn** — hai chùm giao thoa vòng hai phía ống dây bị đảo từ cộng hưởng (vân sáng) thành triệt tiêu (vân tối).
-   - Khi $$a = 1$$: $$\psi(2\pi) = e^{2\pi i} = \mathbf{+1}$$ Dù từ thông $$\Phi = 2\pi$$ khác 0, sự xoay pha đúng một vòng trọn vẹn khiến vân giao thoa khớp lại như cũ (đây chính là hiện tượng **lượng tử hóa từ thông**.).
+   - Khi $$a = 1/2$$: $$\psi(2\pi) = e^{i\pi} = \mathbf{-1}$$. Hạt quay lại đúng điểm xuất phát nhưng pha lượng tử đã **đảo dấu hoàn toàn**, hai chùm giao thoa vòng hai phía ống dây bị đảo từ cộng hưởng (vân sáng) thành triệt tiêu (vân tối).
+   - Khi $$a = 1$$: $$\psi(2\pi) = e^{2\pi i} = \mathbf{+1}$$. Dù từ thông $$\Phi = 2\pi$$ khác 0, sự xoay pha đúng một vòng trọn vẹn khiến vân giao thoa khớp lại như cũ (đây chính là hiện tượng **lượng tử hóa từ thông**).
 4. **Kiểm tra phép biến đổi gauge lớn:** Nếu ta đổi pha theo hàm đơn trị $$g(\theta) = e^{i k \theta}$$ (với $$k \in \mathbb{Z}$$), liên thông mới dịch chuyển một lượng nguyên: $$A' = A + \frac{1}{q} k\,d\theta \implies a' = a + \frac{k}{q}$$. Tính lại holonomy mới:
    $$
    U' = e^{i q \cdot 2\pi (a + k/q)} = e^{i q \cdot 2\pi a} \cdot \underbrace{e^{2\pi i k}}_{=\,1} = U!
    $$
-   Hệ số thế $$a$$ thay đổi, nhưng **holonomy $$U$$ hoàn toàn bất biến** — đó là lý do chỉ $$U$$ (chứ không phải riêng $$A$$) mới là đại lượng đo được trong phòng thí nghiệm.
+   Hệ số thế $$a$$ thay đổi, nhưng **holonomy $$U$$ hoàn toàn bất biến**. Đó là lý do chỉ $$U$$ (chứ không phải riêng $$A$$) mới là đại lượng đo được trong phòng thí nghiệm.
 
 ---
 
@@ -87,13 +87,13 @@ cho $$a=0,\;1/2,\;1$$ (lấy $$q=1$$). Ghi rõ trường hợp nào $$U=1$$ và 
 
 ### Nhiệm vụ B: Phép biến đổi gauge (20 phút)
 
-Trên mặt phẳng bỏ gốc, xét $$A'=A+d\lambda$$ với $$\lambda$$ là hàm trơn, đơn trị. Chứng minh $$\oint_{S^1} A'=\oint_{S^1} A$$ (do $$\oint_{S^1} d\lambda = \lambda(2\pi) - \lambda(0) = 0$$), từ đó suy ra hệ số holonomy $$U$$ là **bất biến gauge** (tức là đại lượng có thể đo được bằng thực nghiệm.).
+Trên mặt phẳng bỏ gốc, xét $$A'=A+d\lambda$$ với $$\lambda$$ là hàm trơn, đơn trị. Chứng minh $$\oint_{S^1} A'=\oint_{S^1} A$$ (do $$\oint_{S^1} d\lambda = \lambda(2\pi) - \lambda(0) = 0$$), từ đó suy ra hệ số holonomy $$U$$ là **bất biến gauge** (tức là đại lượng có thể đo được bằng thực nghiệm).
 
-Thảo luận (định tính): điều gì thay đổi nếu $$\lambda(\theta) = k\theta$$ tăng thêm $$2\pi k$$ ($$k \in \mathbb{Z}$$) sau khi đi hết một vòng (hàm góc đa trị, nhưng $$g(\theta) = e^{i\lambda(\theta)}$$ vẫn đơn trị — còn gọi là **phép biến đổi gauge lớn**)?
+Thảo luận (định tính): điều gì thay đổi nếu $$\lambda(\theta) = k\theta$$ tăng thêm $$2\pi k$$ ($$k \in \mathbb{Z}$$) sau khi đi hết một vòng (hàm góc đa trị, nhưng $$g(\theta) = e^{i\lambda(\theta)}$$ vẫn đơn trị, còn gọi là **phép biến đổi gauge lớn**)?
 
 ### Nhiệm vụ C: Ý chính của hiệu ứng Aharonov–Bohm (20 phút)
 
-Viết không quá 120 chữ: vì sao vân giao thoa lại phụ thuộc vào thông lượng ở vùng mà hạt không hề đi qua, trong khi dọc đường đi thì $$B=0$$? (Gợi ý: hai đường đi vòng qua hai bên ống dây hợp lại thành một vòng kín bao quanh lỗ thủng, nên hiệu pha giữa hai nhánh chính bằng tích phân vòng $$\oint A$$.)
+Viết không quá 120 chữ: vì sao vân giao thoa lại phụ thuộc vào thông lượng ở vùng mà hạt không hề đi qua, trong khi dọc đường đi thì $$B=0$$? (Gợi ý: hai đường đi vòng qua hai bên ống dây hợp lại thành một vòng kín bao quanh lỗ thủng, nên hiệu pha giữa hai nhánh chính bằng tích phân vòng $$\oint A$$).
 
 ### Nhiệm vụ D: Thêm dòng vào từ điển (15 phút)
 
@@ -101,7 +101,7 @@ Thêm bốn dòng vào bảng vật lý ↔ toán: $$A$$, $$F$$, holonomy, phép
 
 ### Nhiệm vụ E: Nhật ký
 
-Ghi lại một lỗi bạn suýt mắc (ví dụ "$$F=0$$ ở mọi nơi nên $$A=0$$" hoặc nhầm lẫn giữa biến đổi gauge nhỏ và biến đổi gauge lớn).
+Ghi lại một lỗi ta suýt mắc (ví dụ "$$F=0$$ ở mọi nơi nên $$A=0$$" hoặc nhầm lẫn giữa biến đổi gauge nhỏ và biến đổi gauge lớn).
 
 ---
 

@@ -10,12 +10,12 @@ categories:
 > **Lộ trình: Nhánh đối ngẫu (bước thực hành)**  
 > **1.** [Đối ngẫu như một nguyên lý]({{ site.baseurl }}/contents/vi/chapter06/06_12_Duality_Principle/)  
 > **2.** Không bắt buộc, đọc sâu thêm: đối xứng gương, AdS/CFT, Langlands hình học  
-> **3. Bạn đang ở đây:** bài thực hành chương 7, **lập một từ điển đối ngẫu**  
+> **3. Đang ở đây:** bài thực hành chương 7, **lập một từ điển đối ngẫu**  
 > *Thời lượng gợi ý:* khoảng 90–150 phút (đây không phải bài học chứng minh).
 
-Năm 1799, đoàn thám hiểm Pháp tìm thấy phiến đá Rosetta ở Ai Cập. Nhờ cùng một sắc lệnh được khắc bằng hai hệ chữ khác nhau, các học giả đã giải mã được chữ tượng hình cổ đại vốn bị đóng băng suốt hơn một thiên niên kỷ. Trong toán học và vật lý hiện đại, những "phiến đá Rosetta" vĩ đại nhất được gọi là **đối ngẫu (duality)**: hai lý thuyết thoạt nhìn thuộc hai thế giới hoàn toàn xa lạ, nhưng lại mô tả cùng một thực tại toán học sâu xa — đến mức một bài toán cực khó ở phía bên này bỗng biến thành một phép tính gọn nhẹ ở phía bên kia.
+Năm 1799, đoàn thám hiểm Pháp tìm thấy phiến đá Rosetta ở Ai Cập. Nhờ cùng một sắc lệnh được khắc bằng hai hệ chữ khác nhau, các học giả đã giải mã được chữ tượng hình cổ đại vốn bị đóng băng suốt hơn một thiên niên kỷ. Trong toán học và vật lý hiện đại, những "phiến đá Rosetta" quan trọng nhất được gọi là **đối ngẫu (duality)**: hai lý thuyết thoạt nhìn thuộc hai thế giới hoàn toàn xa lạ, nhưng lại mô tả cùng một thực tại toán học sâu xa, đến mức một bài toán cực khó ở phía bên này bỗng biến thành một phép tính gọn nhẹ ở phía bên kia.
 
-Bạn không cần chứng minh tương ứng AdS/CFT hay giả thuyết đối xứng gương đồng điều (HMS) trong một buổi chiều. Thay vào đó, bài thực hành này mời bạn đóng vai một **nhà biên soạn từ điển**: chọn một cặp đối ngẫu, vẽ ra bảng dịch song ngữ hai cột, gắn nhãn trung thực xem dòng nào đã là **định lý** vững chắc và dòng nào mới là **chương trình nghiên cứu** hay **từ điển vật lý**, và giữ một cuốn nhật ký ghi lại cả những lần dịch nhầm cần sửa.
+Ta không cần chứng minh tương ứng AdS/CFT hay giả thuyết đối xứng gương đồng điều (HMS) trong một buổi chiều. Thay vào đó, bài thực hành này mời người đọc đóng vai một **nhà biên soạn từ điển**: chọn một cặp đối ngẫu, vẽ ra bảng dịch song ngữ hai cột, gắn nhãn trung thực xem dòng nào đã là **định lý** vững chắc và dòng nào mới là **chương trình nghiên cứu** hay **từ điển vật lý**, và giữ một cuốn nhật ký ghi lại cả những lần dịch nhầm cần sửa.
 
 **Mạch bài học:** Kiến thức cần nhớ (đối ngẫu tuyến tính, Fourier & các đại chương trình thế kỷ XXI) → Bảng tổng hợp các cặp đối ngẫu → Giải thích: tự tay tính toán hai cặp đối ngẫu (ánh xạ chuyển vị $$f^*$$ và tích chập DFT cỡ $$n=4$$) → Nhiệm vụ biên soạn từ điển & nhật ký.
 
@@ -29,7 +29,7 @@ Một từ điển đối ngẫu là một bảng như sau:
 |--------|--------|-----------------|
 | đối tượng / phát biểu | đối tượng tương ứng | định lý / … |
 
-Hãy xem một **ví dụ minh họa nhỏ** với cặp quen thuộc nhất — **Biến đổi Fourier trên $$\mathbb{R}$$** — để thấy một từ điển tốt trông như thế nào:
+Hãy xem một **ví dụ minh họa nhỏ** với cặp quen thuộc nhất, **Biến đổi Fourier trên $$\mathbb{R}$$**, để thấy một từ điển tốt trông như thế nào:
 
 | Phía A (Miền thời gian $$x$$) | Phía B (Miền tần số $$\xi$$) | Nhãn trạng thái |
 |-------------------------------|------------------------------|-----------------|
@@ -48,7 +48,7 @@ Một phép đo tuyến tính $$\alpha \in (\mathbb{R}^2)^*$$ có dạng $$\alph
 $$
 (f^*\alpha)(x, y) = c_1(x + 2y) + c_2(3x) = (c_1 + 3c_2)\, x + (2c_1)\, y.
 $$
-Vậy vector tọa độ mới của $$f^*\alpha$$ là $$(c_1 + 3c_2,\; 2c_1) = \begin{pmatrix} 1 & 3 \\ 2 & 0 \end{pmatrix}\begin{pmatrix} c_1 \\ c_2 \end{pmatrix}$$ — ma trận của $$f^*$$ chính xác là **$$A^T$$**.
+Vậy vector tọa độ mới của $$f^*\alpha$$ là $$(c_1 + 3c_2,\; 2c_1) = \begin{pmatrix} 1 & 3 \\ 2 & 0 \end{pmatrix}\begin{pmatrix} c_1 \\ c_2 \end{pmatrix}$$: ma trận của $$f^*$$ chính xác là **$$A^T$$**.
 
 **Ví dụ 2 — Tích chập vòng ↔ Tích từng điểm trên DFT cỡ $$n = 4$$:**
 Xét hai dãy độ dài 4 trên $$\mathbb{Z}/4\mathbb{Z}$$: $$x = (1, 1, 0, 0)$$ và $$y = (1, 0, 1, 0)$$.
@@ -61,9 +61,9 @@ Xét hai dãy độ dài 4 trên $$\mathbb{Z}/4\mathbb{Z}$$: $$x = (1, 1, 0, 0)$
 - **Cách 2 (Dịch sang miền tần số bằng DFT $$\hat u_k = \sum_{j=0}^{3} u_j (-i)^{jk}$$):**
   - $$\hat x = (1+1,\; 1-i,\; 1-1,\; 1+i) = (2,\; 1-i,\; 0,\; 1+i)$$;
   - $$\hat y = (1+1,\; 1-1,\; 1+1,\; 1-1) = (2,\; 0,\; 2,\; 0)$$.
-  Nhân từng tọa độ (phép nhân cực gọn.): $$\hat x \odot \hat y = (4,\; 0,\; 0,\; 0)$$. Biến đổi ngược $$\frac{1}{4}\sum_{k=0}^{3} (\hat x \odot \hat y)_k\, i^{mk} = \frac{1}{4}(4, 4, 4, 4) = (1, 1, 1, 1)$$ — **trùng khít từng con số.**
+  Nhân từng tọa độ (phép nhân cực gọn): $$\hat x \odot \hat y = (4,\; 0,\; 0,\; 0)$$. Biến đổi ngược $$\frac{1}{4}\sum_{k=0}^{3} (\hat x \odot \hat y)_k\, i^{mk} = \frac{1}{4}(4, 4, 4, 4) = (1, 1, 1, 1)$$, **trùng khít từng con số.**
 
-Các cặp lớn đã gặp trong tuyển tập để bạn lựa chọn:
+Các cặp lớn đã gặp trong tuyển tập để ta lựa chọn:
 
 | Cặp | Cái được hoán đổi | Lưu ý về trạng thái |
 |-----|--------------|----------------------|
@@ -75,7 +75,7 @@ Các cặp lớn đã gặp trong tuyển tập để bạn lựa chọn:
 | AdS / CFT | hấp dẫn trong khối ↔ lý thuyết trường lượng tử trên biên | Tương ứng đang nghiên cứu |
 | Langlands $$G$$ / $$G^\vee$$ | tự đẳng cấu (automorphic) ↔ Galois / phổ | Chương trình rộng; nhiều kết quả bộ phận là định lý |
 
-**Quy tắc của bài.** Nếu bạn chưa gắn được nhãn trạng thái cho một khẳng định, nghĩa là bạn chưa hiểu nó. Hãy đọc lại bài gốc, đừng tự gán mức độ chắc chắn.
+**Quy tắc của bài.** Nếu ta chưa gắn được nhãn trạng thái cho một khẳng định, nghĩa là ta chưa hiểu nó. Hãy đọc lại bài gốc, đừng tự gán mức độ chắc chắn.
 
 ---
 
@@ -88,7 +88,7 @@ Các cặp lớn đã gặp trong tuyển tập để bạn lựa chọn:
 | **Từ điển vật lý** | Được chấp nhận rộng rãi trong vật lý lý thuyết; trạng thái về mặt toán học có thể khác |
 | **Phép so sánh** | Chỉ để dễ hình dung khi giảng dạy, không được coi là định lý |
 
-Làm tốt bài này **không** có nghĩa là "chứng minh được kết quả Kapustin–Witten". Làm tốt nghĩa là sổ tay của bạn rõ ràng đến mức người khác kiểm tra lại được.
+Làm tốt bài này **không** có nghĩa là "chứng minh được kết quả Kapustin–Witten". Làm tốt nghĩa là sổ tay rõ ràng đến mức người khác kiểm tra lại được.
 
 ---
 
@@ -96,9 +96,9 @@ Làm tốt bài này **không** có nghĩa là "chứng minh được kết qu�
 
 ### A. Chọn cặp (15 phút)
 
-Chọn **đúng một** cặp chính trong bảng ở mục 1 (có thể chọn một biến thể nếu bạn cẩn thận). Tránh nhầm loại: "RSA và bài toán phân tích thừa số" **không** phải là một cặp đối ngẫu (đó là quan hệ quy dẫn độ phức tạp tính toán).
+Chọn **đúng một** cặp chính trong bảng ở mục 1 (có thể chọn một biến thể nếu ta cẩn thận). Tránh nhầm loại: "RSA và bài toán phân tích thừa số" **không** phải là một cặp đối ngẫu (đó là quan hệ quy dẫn độ phức tạp tính toán).
 
-Viết ba câu: (1) về phía A; (2) về phía B; (3) điều bạn **không** khẳng định.
+Viết ba câu: (1) về phía A; (2) về phía B; (3) điều ta **không** khẳng định.
 
 ### B. Lập từ điển (45–75 phút)
 
@@ -157,10 +157,10 @@ Mỗi mục gồm: dự định → việc đã làm → kết quả → nhãn �
 
 1. Nhánh đối ngẫu, chương 6, các bài 12–17.  
 2. nLab, mục duality (để định hướng).  
-3. Nhật ký của bạn là sản phẩm chính.
+3. Nhật ký là sản phẩm chính.
 
 ## Video tham khảo
 
 - **Xem trước:** [Prof. Edward Witten &#124; Duality, the Langlands Correspondence, and the Influence of Michael Atiyah](https://www.youtube.com/watch?v=fqHGe3acpC0) (INI Seminar Room 1, tiếng Anh). Witten nói về đối ngẫu và tương ứng Langlands, cùng ảnh hưởng của Atiyah. Xem trước khi chọn cặp đối ngẫu để có cái nhìn tổng quan.
-- [AdS/CFT Correspondence, Part 1 - Juan Maldacena](https://www.youtube.com/watch?v=sYqtGXN59uE) (Institute for Advanced Study, tiếng Anh). Bài giảng của người đề xuất tương ứng AdS/CFT. Nên xem sau khi đã nắm ý chính, nhất là nếu bạn chọn cặp AdS/CFT.
-- [Lecture 1: Geometric Langlands and S-duality in N = 4 SYM by Sergei Gukov](https://www.youtube.com/watch?v=bCpVL6flCxo) (International Centre for Theoretical Sciences, tiếng Anh). Bài giảng về mối liên hệ giữa Langlands hình học và đối ngẫu S. Xem thêm sau hai video trên nếu bạn chọn cặp Langlands.
+- [AdS/CFT Correspondence, Part 1 - Juan Maldacena](https://www.youtube.com/watch?v=sYqtGXN59uE) (Institute for Advanced Study, tiếng Anh). Bài giảng của người đề xuất tương ứng AdS/CFT. Nên xem sau khi đã nắm ý chính, nhất là nếu ta chọn cặp AdS/CFT.
+- [Lecture 1: Geometric Langlands and S-duality in N = 4 SYM by Sergei Gukov](https://www.youtube.com/watch?v=bCpVL6flCxo) (International Centre for Theoretical Sciences, tiếng Anh). Bài giảng về mối liên hệ giữa Langlands hình học và đối ngẫu S. Xem thêm sau hai video trên nếu ta chọn cặp Langlands.

@@ -7,9 +7,9 @@ lang: vi
 categories:
 - chapter07
 ---
-Hãy chọn một số nguyên dương bất kỳ. Nếu nó chẵn, hãy chia đôi; nếu nó lẻ, hãy nhân 3 rồi cộng 1. Lặp lại đúng hai dòng quy tắc học sinh tiểu học ấy mãi mãi. Thử với số $$6$$: $$6 \to 3 \to 10 \to 5 \to 16 \to 8 \to 4 \to 2 \to 1$$ — chỉ mất 8 bước là rơi gọn về $$1$$. Nhưng hãy thử với số $$27$$: thay vì giảm ngay, nó nhảy vọt như tàu lượn siêu tốc lên tới tận **9.232** và mất **111 bước** mới chịu đáp xuống $$1$$ Gần một thế kỷ qua, hàng loạt bộ óc lớn đã thử sức và Paul Erdős từng thốt lên: *"Toán học vẫn chưa sẵn sàng cho những bài toán kiểu này."*
+Hãy chọn một số nguyên dương bất kỳ. Nếu nó chẵn, hãy chia đôi; nếu nó lẻ, hãy nhân 3 rồi cộng 1. Lặp lại đúng hai dòng quy tắc học sinh tiểu học ấy mãi mãi. Thử với số $$6$$: $$6 \to 3 \to 10 \to 5 \to 16 \to 8 \to 4 \to 2 \to 1$$, chỉ mất 8 bước là rơi gọn về $$1$$. Nhưng hãy thử với số $$27$$: thay vì giảm ngay, nó nhảy vọt như tàu lượn siêu tốc lên tới tận **9.232** và mất **111 bước** mới chịu đáp xuống $$1$$. Gần một thế kỷ qua, hàng loạt bộ óc lớn đã thử sức và Paul Erdős từng thốt lên: *"Toán học vẫn chưa sẵn sàng cho những bài toán kiểu này."*
 
-Bài thực hành này khảo sát trực tiếp quỹ đạo Collatz bằng phép tính và đồ thị. Nhiệm vụ của bạn **không phải** là chứng minh giả thuyết Collatz. Thay vào đó, bạn sẽ bước vào xưởng thực nghiệm với một câu hỏi mở lớn: *Điều gì xảy ra khi ta lặp đi lặp lại một quy tắc tất định đơn giản?* Bạn sẽ **thiết kế thí nghiệm**, **viết nhật ký nghiên cứu có ngày tháng**, và **báo cáo trung thực** tất cả những gì mình khám phá được — kể cả những giả thuyết bị bác bỏ, những lần tràn số hay lỗi mã nguồn, và những ranh giới mà máy tính mạnh nhất cũng không thể vượt qua.
+Bài thực hành này khảo sát trực tiếp quỹ đạo Collatz bằng phép tính và đồ thị. Nhiệm vụ **không phải** là chứng minh giả thuyết Collatz. Thay vào đó, ta sẽ bước vào xưởng thực nghiệm với một câu hỏi mở lớn: *Điều gì xảy ra khi ta lặp đi lặp lại một quy tắc tất định đơn giản?* Ta sẽ **thiết kế thí nghiệm**, **viết nhật ký nghiên cứu có ngày tháng**, và **báo cáo trung thực** tất cả những gì mình khám phá được, kể cả những giả thuyết bị bác bỏ, những lần tràn số hay lỗi mã nguồn, và những ranh giới mà máy tính mạnh nhất cũng không thể vượt qua.
 
 **Mạch bài học:** Kiến thức cần nhớ (hệ động lực rời rạc, xung đột cộng–nhân & xác suất logarit) → Quy tắc Collatz & thời gian dừng → Giải thích: tính tay độ trôi logarit $$\log(3/4)$$ và cây ngược Collatz → Kết quả Tao (2019) & kiểm tra GPU → Hồ sơ thí nghiệm, nhật ký & báo cáo.
 
@@ -31,7 +31,7 @@ n/2 & \text{nếu }n\text{ chẵn},\\
 \end{cases}
 $$
 
-(Một số tài liệu gộp hai bước thành $$(3n+1)/2$$ khi $$n$$ lẻ. Hãy **chọn một quy ước** trong đề xuất và giữ nguyên, không trộn lẫn hai cách đếm bước.)
+(Một số tài liệu gộp hai bước thành $$(3n+1)/2$$ khi $$n$$ lẻ. Hãy **chọn một quy ước** trong đề xuất và giữ nguyên, không trộn lẫn hai cách đếm bước).
 
 Lặp lại: $$n,T(n),T(T(n)),\ldots$$. **Giả thuyết Collatz** nói rằng với mọi $$n$$ dương, dãy này sẽ đến 1 (tức là rơi vào chu trình $$4\to 2\to 1\to 4\to\cdots$$).
 
@@ -45,7 +45,7 @@ Lặp lại: $$n,T(n),T(T(n)),\ldots$$. **Giả thuyết Collatz** nói rằng v
 - **Thời gian dừng** $$\sigma(n)$$: số bước để đến một giá trị **nhỏ hơn hẳn** $$n$$. Với $$n=6$$, chỉ sau 1 bước ta đã được $$3 < 6$$ nên $$\sigma(6) = 1$$; nhưng với $$n=7$$ ($$7 \to 22 \to 11 \to 34 \to 17 \to 52 \to 26 \to 13 \to 40 \to 20 \to 10 \to 5 < 7$$), ta có $$\sigma(7) = 11$$ và $$\sigma_\infty(7) = 16$$.  
 - **Giá trị cực đại của quỹ đạo:** giá trị lớn nhất mà quỹ đạo đạt được trước khi về 1 (với $$n=7$$ là $$52$$; với $$n=27$$ vọt lên $$9232$$).
 
-Hãy ghi rõ định nghĩa bạn dùng trong mã nguồn và trong nhật ký.
+Hãy ghi rõ định nghĩa ta dùng trong mã nguồn và trong nhật ký.
 
 ### 1.3 Vì sao bài toán khó
 
@@ -64,8 +64,8 @@ Hãy tính **kỳ vọng độ thay đổi logarit** $$\mathbb{E}[\log(n'/n)]$$ 
 $$
 \mathbb{E}\!\left[\log\frac{n'}{n}\right] \approx \sum_{k=1}^{\infty} \frac{1}{2^k} \log\!\left(\frac{3}{2^k}\right) = \log 3 \underbrace{\sum_{k=1}^{\infty} \frac{1}{2^k}}_{=\,1} \;-\; \log 2 \underbrace{\sum_{k=1}^{\infty} \frac{k}{2^k}}_{=\,2} = \log 3 - 2\log 2 = \log\!\left(\frac{3}{4}\right) \approx -0.2877 < 0!
 $$
-(Mẹo kiểm tra nhanh $$\sum_{k=1}^\infty k/2^k = 2$$: đặt $$S = \frac{1}{2} + \frac{2}{4} + \frac{3}{8} + \dots$$, thì $$2S - S = 1 + \frac{1}{2} + \frac{1}{4} + \dots = 2$$.)
-Dấu **âm** ($$-0.2877$$) cho thấy theo trung bình hình học, mỗi chu kỳ lẻ → lẻ làm số $$n$$ thu nhỏ đi khoảng **$$3/4$$ lần**. Nhưng hãy nhớ đây chỉ là **lập luận gần đúng**: ta *giả sử* số dư theo lũy thừa của 2 là độc lập ở mỗi bước — điều chưa ai chứng minh được cho mọi quỹ đạo.
+(Mẹo kiểm tra nhanh $$\sum_{k=1}^\infty k/2^k = 2$$: đặt $$S = \frac{1}{2} + \frac{2}{4} + \frac{3}{8} + \dots$$, thì $$2S - S = 1 + \frac{1}{2} + \frac{1}{4} + \dots = 2$$).
+Dấu **âm** ($$-0.2877$$) cho thấy theo trung bình hình học, mỗi chu kỳ lẻ → lẻ làm số $$n$$ thu nhỏ đi khoảng **$$3/4$$ lần**. Nhưng hãy nhớ đây chỉ là **lập luận gần đúng**: ta *giả sử* số dư theo lũy thừa của 2 là độc lập ở mỗi bước, điều chưa ai chứng minh được cho mọi quỹ đạo.
 
 **Ví dụ 2 — Dựng bằng tay 6 tầng đầu của cây ngược Collatz:**
 Đi ngược từ $$1$$: mọi số $$m$$ luôn có tiền ảnh $$2m$$; ngoài ra nếu $$m \equiv 4 \pmod 6$$ (tức $$m-1$$ chia hết cho 3 và kết quả là số lẻ) thì $$m$$ còn có tiền ảnh lẻ là $$(m-1)/3$$:
@@ -83,7 +83,7 @@ Giả thuyết Collatz tương đương với câu hỏi: *liệu cái cây ngư
 
 - **$$\operatorname{Col}_{\min}(N)$$** là giá trị nhỏ nhất trên quỹ đạo xuất phát từ $$N$$. Giả thuyết Collatz đầy đủ nói rằng giá trị này $$=1$$ với mọi $$N$$ dương (**còn mở**).  
 - **Tao (2019):** với hầu hết $$N$$ (theo mật độ logarit), $$\operatorname{Col}_{\min}(N)<f(N)$$ với mọi hàm $$f\to\infty$$. Đây là **định lý về "hầu hết" các số**, không phải lời giải giả thuyết Collatz. Nếu nhắc đến, hãy trích [arXiv:1909.03562](https://arxiv.org/abs/1909.03562).  
-- **Ánh xạ Syracuse / ánh xạ tăng tốc** làm thay đổi cách đếm bước: trong đề xuất, hãy ghi rõ bạn dùng $$T$$ hay ánh xạ chỉ trên số lẻ.  
+- **Ánh xạ Syracuse / ánh xạ tăng tốc** làm thay đổi cách đếm bước: trong đề xuất, hãy ghi rõ ta dùng $$T$$ hay ánh xạ chỉ trên số lẻ.  
 - Hằng số $$\log 3/\log 4\approx 0.7925$$ (kết quả của Korec) là phần đọc thêm tùy chọn.
 
 ### 1.4 Cây ngược
@@ -108,7 +108,7 @@ Giả thuyết Collatz đã được kiểm tra cho mọi số đến một cậ
 | Nhật ký | W13 | Các mục có ngày tháng; thí nghiệm; các hướng bế tắc |
 | Báo cáo cuối | W15 | Khoảng 6–10 trang: kết quả + giới hạn + câu hỏi tiếp theo |
 
-**Về AI.** Được dùng AI hỗ trợ viết mã nếu khai báo rõ; nhưng **nhật ký thí nghiệm và phần diễn giải** phải do bạn tự viết.
+**Về AI.** Được dùng AI hỗ trợ viết mã nếu khai báo rõ; nhưng **nhật ký thí nghiệm và phần diễn giải** phải do ta tự viết.
 
 ---
 
@@ -177,7 +177,7 @@ Chia các số theo $$n\bmod 8$$ hoặc $$n\bmod 16$$. So sánh thời gian dừ
 
 Liệt kê mọi số về 1 sau đúng $$k$$ bước, với $$k\le K$$ (chọn $$K$$ vừa sức máy tính). Vẽ số lượng theo $$k$$. Những lớp đồng dư nào chiếm ưu thế ở các tầng đầu?
 
-**Tiêu chí thành công:** mô tả thuật toán + bảng đếm + một điều bất ngờ.
+**Tiêu chí thành công:** mô tả thuật toán + bảng đếm + một nhận xét.
 
 ### Thí nghiệm E — Tìm hiểu kết quả kiểm tra bằng máy tính (30–45 phút)
 
@@ -217,7 +217,7 @@ Nộp đề xuất trước khi viết mã lớn, để tránh việc nhìn đ�
 1. Giới thiệu: phát biểu giả thuyết Collatz; nói rõ điều gì không được chứng minh.  
 2. Định nghĩa và phương pháp.  
 3. Các thí nghiệm: thiết kế, kết quả, hình vẽ.  
-4. Các giả thuyết bằng số đúng hay sai theo *phép kiểm tra của bạn*.  
+4. Các giả thuyết bằng số đúng hay sai theo *phép kiểm tra*.  
 5. Giới hạn (phạm vi, sai lệch, lỗi).  
 6. Liên hệ với các chủ đề khác của tuyển tập.  
 7. Tài liệu tham khảo + khai báo việc dùng AI.
@@ -252,7 +252,7 @@ Nộp đề xuất trước khi viết mã lớn, để tránh việc nhìn đ�
 
 ## Bước tiếp theo
 
-Bài thực hành này có thể làm như một dự án kéo dài vài tuần. Hãy giữ lại các đồ thị và tự đánh giá theo phương pháp, không phải theo kết quả gây ấn tượng. Nếu bạn thấy mình bị cuốn vào Collatz quá mức, hãy đặt điểm dừng rõ ràng và viết về giới hạn của tính toán như một **nội dung** của dự án, không coi đó là thất bại cá nhân.
+Bài thực hành này có thể làm như một dự án kéo dài vài tuần. Hãy giữ lại các đồ thị và tự đánh giá theo phương pháp, không phải theo kết quả gây ấn tượng. Nếu ta thấy mình bị cuốn vào Collatz quá mức, hãy đặt điểm dừng rõ ràng và viết về giới hạn của tính toán như một **nội dung** của dự án, không coi đó là thất bại cá nhân.
 
 ## Video tham khảo
 

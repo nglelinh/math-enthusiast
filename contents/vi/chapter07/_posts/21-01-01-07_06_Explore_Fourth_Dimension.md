@@ -12,13 +12,13 @@ categories:
 
 Năm 1884, nhà văn kiêm giáo sĩ Edwin A. Abbott xuất bản cuốn tiểu thuyết ngắn nổi tiếng *Flatland* (Xứ Phẳng): một sinh vật hình Vuông sống trên mặt phẳng hai chiều bỗng một ngày gặp một Quả Cầu đến từ không gian ba chiều. Trong mắt Hình Vuông, Quả Cầu không hề có hình dáng trọn vẹn mà chỉ hiện ra như một chuỗi lát cắt tròn: thoạt đầu là một điểm, lớn dần thành đĩa tròn, rồi thu nhỏ lại và biến mất tăm. Nếu ta gặp một sinh vật đến từ **không gian bốn chiều**, chính chúng ta cũng sẽ là "Hình Vuông" của câu chuyện ấy.
 
-May mắn thay, toán học không bị trói buộc bởi đôi mắt sinh học của con người. Trong hình học hiện đại, chiều thứ tư không có gì huyền bí hay siêu nhiên: đó đơn giản là **$$\mathbb{R}^4$$** — tập các bộ bốn số thực có thứ tự, trang bị khoảng cách Euclid quen thuộc
+May mắn thay, toán học không bị trói buộc bởi đôi mắt sinh học của con người. Trong hình học hiện đại, chiều thứ tư không có gì bí ẩn hay siêu nhiên: đó đơn giản là **$$\mathbb{R}^4$$**, tập các bộ bốn số thực có thứ tự, trang bị khoảng cách Euclid quen thuộc
 
 $$
 \lVert x\rVert=\sqrt{x_1^2+x_2^2+x_3^2+x_4^2}.
 $$
 
-Nơi thị giác dừng lại, **tọa độ, đại số tuyến tính và phép đếm** lại bước tiếp một cách nhẹ nhàng. Bài thực hành này mời bạn xây dựng "đôi mắt đại số" cho không gian bốn chiều và nhiều chiều hơn nữa: từ việc đếm đỉnh, cạnh, mặt của siêu lập phương (tesseract), chiếu và cắt lát nó xuống 3D/2D, cho tới chứng kiến cú sốc khi thể tích quả cầu đơn vị biến mất về 0 ở số chiều cao — điều làm đảo lộn toàn bộ trực giác hình học 3D của ta.
+Nơi thị giác dừng lại, **tọa độ, đại số tuyến tính và phép đếm** lại bước tiếp một cách nhẹ nhàng. Bài thực hành này mời người đọc xây dựng "đôi mắt đại số" cho không gian bốn chiều và nhiều chiều hơn nữa: từ việc đếm đỉnh, cạnh, mặt của siêu lập phương (tesseract), chiếu và cắt lát nó xuống 3D/2D, cho tới chứng kiến cú sốc khi thể tích quả cầu đơn vị biến mất về 0 ở số chiều cao, điều làm đảo lộn toàn bộ trực giác hình học 3D của ta.
 
 **Mạch bài học:** Kiến thức cần nhớ (hình học nhiều chiều, xác suất hình học & tập trung độ đo) → Siêu lập phương $$I^n$$, phép chiếu và lát cắt → Giải thích: tính tay ma trận chiếu 4D→2D, vết cắt giả và nghịch lý quả cầu ở khe giữa → Thể tích quả cầu $$V_n \to 0$$ → Thí nghiệm & nhật ký.
 
@@ -48,7 +48,7 @@ Siêu lập phương đơn vị $$I^n=[0,1]^n$$ có:
 
 Giải thích số cạnh: mỗi đỉnh ứng với một chuỗi $$n$$ bit; đổi đúng một bit là đi dọc một cạnh. Mỗi đỉnh có $$n$$ cạnh, và khi cộng bậc của mọi đỉnh thì mỗi cạnh được đếm hai lần, nên $$E=\tfrac12\cdot 2^n\cdot n=n2^{n-1}$$. Giải thích số mặt $$k$$ chiều: chọn $$k$$ tọa độ được thay đổi trong $$[0,1]$$, và cố định mỗi tọa độ trong $$n-k$$ tọa độ còn lại bằng 0 hoặc 1.
 
-Với $$n=4$$ (**tesseract**): 16 đỉnh, 32 cạnh, 24 mặt vuông, 8 ô lập phương. Đường chéo dài nhất của $$I^n$$ nối $$(0,\dots,0)$$ với $$(1,\dots,1)$$ có độ dài $$\sqrt{n}$$: với $$n=4$$, đường chéo dài đúng bằng $$2$$ — gấp đôi cạnh của siêu lập phương.
+Với $$n=4$$ (**tesseract**): 16 đỉnh, 32 cạnh, 24 mặt vuông, 8 ô lập phương. Đường chéo dài nhất của $$I^n$$ nối $$(0,\dots,0)$$ với $$(1,\dots,1)$$ có độ dài $$\sqrt{n}$$: với $$n=4$$, đường chéo dài đúng bằng $$2$$, gấp đôi cạnh của siêu lập phương.
 
 ### 1.3 Phép chiếu, hình bóng và lát cắt
 
@@ -66,12 +66,12 @@ $$
 tức là mỗi điểm $$(x_1, x_2, x_3, x_4) \in \mathbb{R}^4$$ rơi xuống điểm $$(x_1 + 0.5x_3 + 0.3x_4,\; x_2 + 0.5x_3 - 0.4x_4)$$ trên tờ giấy.
 Hãy xét hai cạnh hoàn toàn **chéo nhau (không hề chạm nhau)** của tesseract $$I^4$$:
 - **Cạnh 1:** nối $$A(0,0,0,0)$$ với $$B(1,0,0,0)$$ → trên tờ giấy là đoạn ngang từ $$(0, 0)$$ đến $$(1, 0)$$.
-- **Cạnh 2:** nối $$C(0,0,1,1)$$ với $$D(0,1,1,1)$$ (chú ý cạnh này nằm hẳn ở tọa độ $$x_3=1, x_4=1$$ nên cách Cạnh 1 một khoảng lớn.). Qua ma trận $$P$$:
+- **Cạnh 2:** nối $$C(0,0,1,1)$$ với $$D(0,1,1,1)$$ (chú ý cạnh này nằm hẳn ở tọa độ $$x_3=1, x_4=1$$ nên cách Cạnh 1 một khoảng lớn). Qua ma trận $$P$$:
   - $$P(C) = (0.5 + 0.3,\; 0.5 - 0.4) = (0.8,\; 0.1)$$,
   - $$P(D) = (0.8,\; 1.1)$$.
   Còn nếu lấy **Cạnh 3** nối $$E(0,0,0,1)$$ đến $$F(0,1,0,1)$$:
-  - $$P(E) = (0.3,\; -0.4)$$, $$P(F) = (0.3,\; 0.6)$$
-  Trên mặt giấy 2D, đoạn thẳng đứng $$P(E)P(F)$$ cắt thẳng qua đoạn ngang $$P(A)P(B)$$ tại điểm $$(0.3,\; 0)$$ — nhưng trong $$\mathbb{R}^4$$, hai cạnh đó cách nhau đúng $$1$$ đơn vị theo trục $$x_4$$ Đó chính là lý do bản vẽ chiếu tesseract nhìn rối mắt: đa số điểm cắt chỉ là **giao điểm giả của hình bóng**.
+  - $$P(E) = (0.3,\; -0.4)$$, $$P(F) = (0.3,\; 0.6)$$.
+  Trên mặt giấy 2D, đoạn thẳng đứng $$P(E)P(F)$$ cắt thẳng qua đoạn ngang $$P(A)P(B)$$ tại điểm $$(0.3,\; 0)$$, nhưng trong $$\mathbb{R}^4$$, hai cạnh đó cách nhau đúng $$1$$ đơn vị theo trục $$x_4$$. Đó chính là lý do bản vẽ chiếu tesseract nhìn rối mắt: đa số điểm cắt chỉ là **giao điểm giả của hình bóng**.
 
 **Ví dụ 2 — Nghịch lý quả cầu nằm ở khe giữa khối lập phương $$[-1, 1]^n$$:**
 Trong hình vuông $$[-1, 1]^2$$, đặt $$2^2 = 4$$ hình tròn bán kính $$1/2$$ tại 4 tâm $$(\pm \tfrac{1}{2}, \pm \tfrac{1}{2})$$. Khoảng cách từ gốc $$(0,0)$$ đến mỗi tâm là $$\sqrt{(\tfrac{1}{2})^2 + (\tfrac{1}{2})^2} = \frac{\sqrt{2}}{2}$$, nên quả cầu nhỏ nhất đặt ở tâm vừa chạm cả 4 hình tròn có bán kính:
@@ -83,13 +83,13 @@ $$
 r_n = \frac{\sqrt{n} - 1}{2}.
 $$
 Hãy thay số từng chiều một:
-- $$n = 4$$: $$r_4 = \frac{\sqrt{4}-1}{2} = 0.5$$ (bằng đúng bán kính các quả cầu ở góc.).
+- $$n = 4$$: $$r_4 = \frac{\sqrt{4}-1}{2} = 0.5$$ (bằng đúng bán kính các quả cầu ở góc).
 - $$n = 9$$: $$r_9 = \frac{\sqrt{9}-1}{2} = 1.0$$ (chạm sát tất cả các mặt của khối hộp $$[-1, 1]^9$$).
-- $$n = 10$$: $$r_{10} = \frac{\sqrt{10}-1}{2} \approx 1.081 > 1$$ — quả cầu nằm lọt ở "khe hở trung tâm" lại **phình to chui thủng ra ngoài cả khối lập phương**.
+- $$n = 10$$: $$r_{10} = \frac{\sqrt{10}-1}{2} \approx 1.081 > 1$$: quả cầu nằm lọt ở "khe hở trung tâm" lại **phình to chui thủng ra ngoài cả khối lập phương**.
 
 ### 1.4 Lát cắt
 
-Cắt tesseract bằng siêu phẳng ba chiều $$\{x_4=t\}$$ ta được một khối lập phương, có thể thay đổi theo $$t$$. Với tesseract đơn vị đặt theo tọa độ chuẩn, với $$t\in[0,1]$$ lát cắt luôn là khối $$[0,1]^3$$; nhưng với siêu phẳng nghiêng $$x_1+x_2+x_3+x_4=t$$, lát cắt sẽ biến hóa kỳ thú từ một điểm ($$t=0$$) thành tứ diện đều, rồi **khối bát diện đều** tại $$t=2$$, rồi thu về tứ diện và biến mất tại $$t=4$$.
+Cắt tesseract bằng siêu phẳng ba chiều $$\{x_4=t\}$$ ta được một khối lập phương, có thể thay đổi theo $$t$$. Với tesseract đơn vị đặt theo tọa độ chuẩn, với $$t\in[0,1]$$ lát cắt luôn là khối $$[0,1]^3$$; nhưng với siêu phẳng nghiêng $$x_1+x_2+x_3+x_4=t$$, lát cắt sẽ biến đổi từ một điểm ($$t=0$$) thành tứ diện đều, rồi **khối bát diện đều** tại $$t=2$$, rồi thu về tứ diện và biến mất tại $$t=4$$.
 
 ### 1.5 Thể tích quả cầu đơn vị
 
@@ -99,7 +99,7 @@ $$
 V_n=\frac{\pi^{n/2}}{\Gamma\!\left(\frac{n}{2}+1\right)}.
 $$
 
-Các giá trị tính tay: $$V_1=2$$, $$V_2=\pi \approx 3.142$$, $$V_3=\frac{4}{3}\pi \approx 4.189$$, $$V_4=\frac{\pi^2}{2} \approx 4.935$$, đạt cực đại tại $$V_5 = \frac{8\pi^2}{15} \approx 5.264$$, rồi giảm dần về 0 khi $$n\to\infty$$ (chẳng hạn $$V_{10} \approx 2.550$$, $$V_{20} \approx 0.0258$$). Trong khi đó khối lập phương $$[-1,1]^n$$ có thể tích $$2^n\to\infty$$ (với $$n=20$$ đã hơn một triệu.). Như vậy quả cầu đơn vị chỉ chiếm một phần ngày càng nhỏ của khối lập phương ngoại tiếp: trong không gian nhiều chiều, thể tích tập trung ở các góc nhọn của khối lập phương và gần "đường xích đạo" của quả cầu.
+Các giá trị tính tay: $$V_1=2$$, $$V_2=\pi \approx 3.142$$, $$V_3=\frac{4}{3}\pi \approx 4.189$$, $$V_4=\frac{\pi^2}{2} \approx 4.935$$, đạt cực đại tại $$V_5 = \frac{8\pi^2}{15} \approx 5.264$$, rồi giảm dần về 0 khi $$n\to\infty$$ (chẳng hạn $$V_{10} \approx 2.550$$, $$V_{20} \approx 0.0258$$). Trong khi đó khối lập phương $$[-1,1]^n$$ có thể tích $$2^n\to\infty$$ (với $$n=20$$ đã hơn một triệu). Như vậy quả cầu đơn vị chỉ chiếm một phần ngày càng nhỏ của khối lập phương ngoại tiếp: trong không gian nhiều chiều, thể tích tập trung ở các góc nhọn của khối lập phương và gần "đường xích đạo" của quả cầu.
 
 ### 1.6 Hiện tượng tập trung và vector ngẫu nhiên
 
@@ -113,7 +113,7 @@ Trong 2D có vô số đa giác đều. Trong 3D có năm khối Platon. Trong 4
 
 ## 2. Giả thuyết, chứng minh và thí nghiệm
 
-Phần lớn các khẳng định bạn gặp trong bài là **định lý** (công thức đếm, công thức thể tích) hoặc **định nghĩa**. Phần "giả thuyết" thường là **trực giác** của chính bạn; hãy coi nó như một giả thuyết cần kiểm tra và có thể bác bỏ.
+Phần lớn các khẳng định ta gặp trong bài là **định lý** (công thức đếm, công thức thể tích) hoặc **định nghĩa**. Phần "giả thuyết" thường là **trực giác** của chính mình; hãy coi nó như một giả thuyết cần kiểm tra và có thể bác bỏ.
 
 | Nhãn | Ví dụ |
 |------|-------|

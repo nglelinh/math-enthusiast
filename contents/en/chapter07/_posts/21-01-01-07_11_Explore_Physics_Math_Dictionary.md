@@ -13,7 +13,7 @@ categories:
 > **3. You are here:** draw a **physics ↔ math dictionary** with status labels  
 > *Time guide:* ~90–150 min notebook work.
 
-In 1975, physicist C. N. Yang chatted with geometer Shiing-Shen Chern at Stony Brook, and both were floored by an astonishing coincidence: for twenty years, particle physicists had been talking about *"gauge potentials and Yang–Mills field strengths"* while differential geometers had been talking about *"connections and curvatures on principal bundles"*—and they had been describing the **exact same mathematical object in two different languages**. Right then and there, Yang drafted the famous Wu–Yang dictionary pairing terms across the two worlds.
+In 1975, physicist C. N. Yang chatted with geometer Shiing-Shen Chern at Stony Brook, and both noticed a striking coincidence: for twenty years, particle physicists had been talking about *"gauge potentials and Yang–Mills field strengths"* while differential geometers had been talking about *"connections and curvatures on principal bundles"*—and they had been describing the **exact same mathematical object in two different languages**. Right then and there, Yang drafted the famous Wu–Yang dictionary pairing terms across the two worlds.
 
 Yet not every row across the physics–math bridge is a settled theorem. Some rows are completely rigorous (like quantum observables as self-adjoint operators on Hilbert space), while others predict experimental numbers to ten decimal places even though mathematics still cannot rigorously construct the underlying measure (like 4D Feynman path integrals or the million-dollar Yang–Mills mass gap). This studio trains the core Bridge craft: **one mechanism, two languages, honest status labels.**
 

@@ -10,20 +10,20 @@ categories:
 > **Lộ trình: Nguyên lý bất định (thực hành)**  
 > **1.** [Fourier ứng dụng]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/), mục 8  
 > **2.** [Nguyên lý bất định]({{ site.baseurl }}/contents/vi/chapter06/06_29_Uncertainty_Principles/)  
-> **3. Bạn đang ở đây:** tính một cặp Fourier, quan sát sự đánh đổi trong phổ đồ (spectrogram), và kiểm tra một bất đẳng thức cho qubit  
+> **3. Đang ở đây:** tính một cặp Fourier, quan sát sự đánh đổi trong phổ đồ (spectrogram), và kiểm tra một bất đẳng thức cho qubit  
 > *Thời gian:* khoảng 60–120 phút; cần numpy/scipy (hoặc bất kỳ công cụ FFT nào) và giấy bút.
 
-Hãy lắng nghe hai âm thanh quen thuộc: một tiếng vỗ tay dứt khoát và một nốt kéo dài của cây đàn violin. Với tiếng vỗ tay, bạn chỉ ra được ngay *chính xác thời điểm* nó vang lên, nhưng lại không thể hát lại "cao độ" (tần số) của nó là nốt Đô hay nốt Son — vì một xung ngắn chứa đủ mọi tần số trải rộng. Ngược lại, với nốt đàn kéo dài, tai bạn nhận ra ngay cao độ chuẩn xác, nhưng lại chẳng thể nói nốt nhạc đó nằm tại một khoảnh khắc duy nhất nào.
+Hãy lắng nghe hai âm thanh quen thuộc: một tiếng vỗ tay dứt khoát và một nốt kéo dài của cây đàn violin. Với tiếng vỗ tay, ta chỉ ra được ngay *chính xác thời điểm* nó vang lên, nhưng lại không thể hát lại "cao độ" (tần số) của nó là nốt Đô hay nốt Son, vì một xung ngắn chứa đủ mọi tần số trải rộng. Ngược lại, với nốt đàn kéo dài, tai ta nhận ra ngay cao độ chuẩn xác, nhưng lại chẳng thể nói nốt nhạc đó nằm tại một khoảnh khắc duy nhất nào.
 
-Sự đánh đổi tưởng chừng rất đời thường ấy hóa ra lại là **cùng một định luật toán học sâu xa** với Nguyên lý Bất định Heisenberg trong cơ học lượng tử. Không phải do đồng hồ hay kính hiển vi của ta kém tinh xảo, mà là một giới hạn bất khả xâm phạm của cấu trúc sóng và không gian Hilbert. Trong bài thực hành này, bạn không cần chứng minh bất đẳng thức Pauli–Weyl bằng tay. Thay vào đó, bằng vài chục dòng mã FFT và vài phép nhân ma trận $$2\times 2$$, bạn sẽ **tận mắt chứng kiến** cả ba gương mặt của nguyên lý bất định: xung càng hẹp thì phổ càng rộng; độ dài cửa sổ phổ đồ luôn ép ta phải đánh đổi giữa thời gian và tần số; và hai toán tử không giao hoán (ma trận Pauli $$X, Z$$) không bao giờ có thể cùng lúc sắc nét.
+Sự đánh đổi tưởng chừng rất đời thường ấy hóa ra lại là **cùng một định luật toán học sâu xa** với Nguyên lý Bất định Heisenberg trong cơ học lượng tử. Không phải do đồng hồ hay kính hiển vi của ta kém tinh xảo, mà là một giới hạn bất khả xâm phạm của cấu trúc sóng và không gian Hilbert. Trong bài thực hành này, ta không cần chứng minh bất đẳng thức Pauli–Weyl bằng tay. Thay vào đó, bằng vài chục dòng mã FFT và vài phép nhân ma trận $$2\times 2$$, ta sẽ **tận mắt chứng kiến** cả ba gương mặt của nguyên lý bất định: xung càng hẹp thì phổ càng rộng; độ dài cửa sổ phổ đồ luôn ép ta phải đánh đổi giữa thời gian và tần số; và hai toán tử không giao hoán (ma trận Pauli $$X, Z$$) không bao giờ có thể cùng lúc sắc nét.
 
-**Mạch bài học:** Kiến thức cần nhớ (giải tích thời gian–tần số, cơ học lượng tử toán học & bất đẳng thức Robertson) → Giải thích: tự tay tính $$\sigma_X \sigma_Z$$ cho qubit thực và qubit phức (đạt dấu bằng.) → Chuẩn bị mã FFT → Các thí nghiệm phổ đồ, chirp & qubit.
+**Mạch bài học:** Kiến thức cần nhớ (giải tích thời gian–tần số, cơ học lượng tử toán học & bất đẳng thức Robertson) → Giải thích: tự tay tính $$\sigma_X \sigma_Z$$ cho qubit thực và qubit phức (đạt dấu bằng) → Chuẩn bị mã FFT → Các thí nghiệm phổ đồ, chirp & qubit.
 
 ---
 
 ## 1. Chuẩn bị
 
-Bạn có thể dùng ngôn ngữ lập trình bất kỳ. Đoạn Python dưới đây chỉ là gợi ý, không bắt buộc dùng thư viện nào.
+Ta có thể dùng ngôn ngữ lập trình bất kỳ. Đoạn Python dưới đây chỉ là gợi ý, không bắt buộc dùng thư viện nào.
 
 ```python
 import numpy as np
@@ -48,7 +48,7 @@ Quy ước chuẩn hóa trong `numpy.fft` **khác** quy ước unita có hệ s�
 
 Tạo ba tín hiệu thực trên cùng một lưới: hàm Gauss $$e^{-\pi x^2}$$, hàm hộp (hàm chỉ thị của $$[-0.4,0.4]$$), và tín hiệu hai tần số $$\cos(2\pi\cdot 1.2 x)+\cos(2\pi\cdot 2.3 x)$$ nhân với một đường bao Gauss rộng. Vẽ $$\lvert f \rvert$$ và $$\lvert \hat f \rvert$$.
 
-**Viết:** cặp nào gần nhất với trường hợp "cả hai phía đều tập trung tốt nhất có thể"? Cặp nào giống ví dụ tiếng trống (hoặc tiếng vỗ tay) và nốt nhạc trong bài giảng? Chú ý thêm: phổ của hàm hộp là hàm $$\operatorname{sinc}$$ có các "đuôi" dao động tắt rất chậm — vì sao cạnh cắt sắc nhọn trong thời gian lại đẻ ra đuôi tần số dài như vậy?
+**Viết:** cặp nào gần nhất với trường hợp "cả hai phía đều tập trung tốt nhất có thể"? Cặp nào giống ví dụ tiếng trống (hoặc tiếng vỗ tay) và nốt nhạc trong bài giảng? Chú ý thêm: phổ của hàm hộp là hàm $$\operatorname{sinc}$$ có các "đuôi" dao động tắt rất chậm, vì sao cạnh cắt sắc nhọn trong thời gian lại đẻ ra đuôi tần số dài như vậy?
 
 ### Việc B: Cửa sổ của phổ đồ (25 phút)
 
@@ -58,17 +58,17 @@ Tạo một chirp tuyến tính, ví dụ $$f(t)=\sin(2\pi(0.5 t + 0.15 t^2))$$.
 
 ### Việc C: Bất đẳng thức Robertson cho ma trận Pauli (20 phút)
 
-Cho $$X,Z$$ là các ma trận Pauli và $$\psi_\theta=(\cos(\theta/2),\,\sin(\theta/2))$$. Với khoảng mười hai góc trong $$[0,\pi]$$, tính $$\sigma_X$$, $$\sigma_Z$$, tích của chúng, và $$\tfrac12\bigl\lvert\langle\psi\vert [X,Z]\psi\rangle\bigr\rvert$$. (Khuyến khích thử thêm họ trạng thái phức $$\tilde\psi_\theta = (\cos(\theta/2),\, i\sin(\theta/2))$$ để thấy vế phải Robertson khác 0.)
+Cho $$X,Z$$ là các ma trận Pauli và $$\psi_\theta=(\cos(\theta/2),\,\sin(\theta/2))$$. Với khoảng mười hai góc trong $$[0,\pi]$$, tính $$\sigma_X$$, $$\sigma_Z$$, tích của chúng, và $$\tfrac12\bigl\lvert\langle\psi\vert [X,Z]\psi\rangle\bigr\rvert$$. (Khuyến khích thử thêm họ trạng thái phức $$\tilde\psi_\theta = (\cos(\theta/2),\, i\sin(\theta/2))$$ để thấy vế phải Robertson khác 0).
 
 **Viết:** bất đẳng thức trở thành đẳng thức ở đâu? Điều gì xảy ra tại các trạng thái riêng của $$Z$$?
 
 ### Việc D: DFT của tập Cantor (không bắt buộc, 15 phút)
 
-Tạo một vector độ dài $$N=3^5$$, bằng 1 trên tập Cantor rời rạc (lặp lại việc bỏ một phần ba ở giữa của các chỉ số còn lại) và bằng 0 ở các vị trí khác. Vẽ môđun của DFT. Bạn **không** chứng minh nguyên lý bất định fractal (FUP). Bạn chỉ quan sát: phổ có những "lỗ hổng" giống như tập ban đầu không?
+Tạo một vector độ dài $$N=3^5$$, bằng 1 trên tập Cantor rời rạc (lặp lại việc bỏ một phần ba ở giữa của các chỉ số còn lại) và bằng 0 ở các vị trí khác. Vẽ môđun của DFT. Ta **không** chứng minh nguyên lý bất định fractal (FUP). Ta chỉ quan sát: phổ có những "lỗ hổng" giống như tập ban đầu không?
 
 ### Việc E: Nhật ký
 
-Ghi lại một lỗi bạn suýt mắc, ví dụ coi hệ thức năng lượng–thời gian giống hệt bất đẳng thức Kennard, hoặc đổ lỗi "thư viện FFT bị sai" cho một độ trải phổ có thật.
+Ghi lại một lỗi ta suýt mắc, ví dụ coi hệ thức năng lượng–thời gian giống hệt bất đẳng thức Kennard, hoặc đổ lỗi "thư viện FFT bị sai" cho một độ trải phổ có thật.
 
 ---
 

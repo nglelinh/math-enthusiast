@@ -10,7 +10,7 @@ categories:
 
 > **Lộ trình B: Bốn màu (bước 2/2)**  
 > **1.** [Định lý bốn màu, chương 1]({{ site.baseurl }}/contents/vi/chapter01/01_09_Four_Color_Theorem/)  
-> **2. Bạn đang ở đây:** bài thực hành tô màu bản đồ, chương 7  
+> **2. Đang ở đây:** bài thực hành tô màu bản đồ, chương 7  
 > *Kiến thức cần có:* đồ thị đối ngẫu và phác thảo chứng minh định lý năm màu ở chương 1.
 
 Thử tô màu ba đồ thị phẳng nhỏ: đồ thị đầy đủ $$K_4$$ cần đúng $$4$$ màu (bỏ bất kỳ màu nào cũng trùng cạnh), đồ thị bánh xe $$W_5$$ (ngũ giác có một tâm nối với năm đỉnh) cũng cần $$4$$ màu, còn đồ thị hai phần phẳng bất kỳ chỉ cần $$2$$ màu. Bài thực hành này kiểm tra trực tiếp phép tô tham lam, thử tạo cấu hình ép dùng màu thứ năm, và quan sát vì sao trên mặt xuyến (không còn phẳng) ta cần tới $$7$$ màu.
@@ -19,7 +19,7 @@ Thử tô màu ba đồ thị phẳng nhỏ: đồ thị đầy đủ $$K_4$$ c�
 
 ### 1.1 Bản đồ, đồ thị đối ngẫu, sắc số
 
-Một **bản đồ** (theo nghĩa của bài toán bốn màu) là một cách chia mặt phẳng (hoặc mặt cầu) thành hữu hạn vùng liên thông, gọi là các "nước". Hai nước kề nhau nếu chúng có chung một đoạn biên có độ dài dương (chỉ chạm nhau tại một điểm như ngã tư biên giới thì không tính — nếu tính, một chiếc bánh pizza cắt thành 100 miếng gặp nhau ở tâm sẽ cần tới 100 màu.). Một cách **tô màu** là gán màu cho các nước sao cho hai nước kề nhau luôn khác màu.
+Một **bản đồ** (theo nghĩa của bài toán bốn màu) là một cách chia mặt phẳng (hoặc mặt cầu) thành hữu hạn vùng liên thông, gọi là các "nước". Hai nước kề nhau nếu chúng có chung một đoạn biên có độ dài dương (chỉ chạm nhau tại một điểm như ngã tư biên giới thì không tính; nếu tính, một chiếc bánh pizza cắt thành 100 miếng gặp nhau ở tâm sẽ cần tới 100 màu). Một cách **tô màu** là gán màu cho các nước sao cho hai nước kề nhau luôn khác màu.
 
 Ta dựng **đồ thị đối ngẫu** $$G$$: mỗi nước là một đỉnh; hai đỉnh nối với nhau khi hai nước có chung biên. Tô màu bản đồ chính là **tô màu đỉnh** của $$G$$. Với bản đồ hợp lệ, $$G$$ là đồ thị phẳng (và là đồ thị đơn dưới các giả thiết thông thường). **Sắc số** $$\chi(G)$$ là số màu ít nhất cần dùng.
 
@@ -38,13 +38,13 @@ Hãy tự kiểm tra hai phép tính ngắn gọn làm nền cho toàn bộ chư
 **Ví dụ 1 — Kiểm tra công thức Euler trên $$K_4$$, $$K_5$$ (mặt phẳng) và $$K_7$$ (mặt xuyến):**
 - **Đồ thị $$K_4$$ (4 nước đôi một giáp nhau):** $$v = 4$$, $$e = \binom{4}{2} = 6$$. Kiểm tra chặn phẳng: $$3v - 6 = 3(4) - 6 = 6 \ge e$$ → **thỏa mãn.** Thực tế, 3 nước $$A, B, C$$ xếp thành vòng tròn ôm lấy nước $$D$$ ở giữa cho ta đúng $$f = 4$$ mặt, và $$v - e + f = 4 - 6 + 4 = 2$$. Vì 4 đỉnh đôi một nối nhau, ta bắt buộc dùng đủ **4 màu**.
 - **Đồ thị $$K_5$$ trên mặt phẳng:** $$v = 5$$, $$e = \binom{5}{2} = 10$$. Nhưng chặn phẳng chỉ cho phép tối đa $$3v - 6 = 3(5) - 6 = 9 < 10$$ cạnh. Vậy **không thể vẽ $$K_5$$ phẳng** (không có bản đồ phẳng nào gồm 5 nước đôi một giáp nhau).
-- **Đồ thị $$K_7$$ trên mặt xuyến ($$g = 1$$):** Trên mặt xuyến, $$v - e + f = 2 - 2(1) = 0$$. Kết hợp $$2e \ge 3f \implies f \le \frac{2}{3}e$$, ta được $$e - v = f \le \frac{2}{3}e \implies \mathbf{e \le 3v}$$. Với $$K_7$$: $$v = 7$$, $$e = \binom{7}{2} = 21 = 3 \times 7$$ — **vừa khít dấu bằng.** Vì thế $$K_7$$ nhúng được hoàn hảo lên mặt bánh rán và đòi hỏi đúng **7 màu**.
+- **Đồ thị $$K_7$$ trên mặt xuyến ($$g = 1$$):** Trên mặt xuyến, $$v - e + f = 2 - 2(1) = 0$$. Kết hợp $$2e \ge 3f \implies f \le \frac{2}{3}e$$, ta được $$e - v = f \le \frac{2}{3}e \implies \mathbf{e \le 3v}$$. Với $$K_7$$: $$v = 7$$, $$e = \binom{7}{2} = 21 = 3 \times 7$$, **vừa khít dấu bằng.** Vì thế $$K_7$$ nhúng được hoàn hảo lên mặt bánh rán và đòi hỏi đúng **7 màu**.
 
 **Ví dụ 2 — Chạy từng bước xích Kempe trong chứng minh Định lý năm màu:**
 Giả sử mọi đồ thị phẳng có $$v-1$$ đỉnh đều tô được bằng 5 màu. Chọn đỉnh $$x$$ có bậc $$\le 5$$, tạm xóa $$x$$ và tô phần còn lại bằng 5 màu. Nếu 5 láng giềng xung quanh $$x$$ (theo chiều kim đồng hồ) mang đủ 5 màu khác nhau là $$u_1(\text{Đỏ}), u_2(\text{Xanh}), u_3(\text{Vàng}), u_4(\text{Lục}), u_5(\text{Tím})$$, ta làm đúng 2 bước:
 1. Xét tập hợp tất cả các đỉnh đi được từ $$u_1(\text{Đỏ})$$ chỉ bằng cách bước qua các đỉnh mang màu **Đỏ hoặc Vàng** (gọi là **xích Kempe Đỏ–Vàng**).
 2. **Trường hợp 1:** Xích này *không* chạm tới $$u_3(\text{Vàng})$$. Ta chỉ việc **đảo màu Đỏ ↔ Vàng** cho mọi đỉnh trong xích này. Khi đó $$u_1$$ biến thành Vàng, còn $$u_3$$ vẫn là Vàng → màu **Đỏ được giải phóng**, tô ngay cho $$x$$
-3. **Trường hợp 2:** Xích này *có* nối từ $$u_1$$ tới $$u_3$$. Đường đi Đỏ–Vàng đó nối với đỉnh $$x$$ tạo thành một **vòng khép kín** trên mặt phẳng. Theo Định lý đường cong Jordan, vòng kín này nhốt $$u_2(\text{Xanh})$$ ở một bên và $$u_4(\text{Lục})$$ ở bên kia. Do đó xích Kempe **Xanh–Lục** xuất phát từ $$u_2$$ *tuyệt đối không thể vượt tường Đỏ–Vàng* để chạm tới $$u_4$$ Ta đảo màu **Xanh ↔ Lục** trên nhánh của $$u_2$$ → giải phóng màu **Xanh** cho $$x$$
+3. **Trường hợp 2:** Xích này *có* nối từ $$u_1$$ tới $$u_3$$. Đường đi Đỏ–Vàng đó nối với đỉnh $$x$$ tạo thành một **vòng khép kín** trên mặt phẳng. Theo Định lý đường cong Jordan, vòng kín này nhốt $$u_2(\text{Xanh})$$ ở một bên và $$u_4(\text{Lục})$$ ở bên kia. Do đó xích Kempe **Xanh–Lục** xuất phát từ $$u_2$$ *tuyệt đối không thể vượt tường Đỏ–Vàng* để chạm tới $$u_4$$. Ta đảo màu **Xanh ↔ Lục** trên nhánh của $$u_2$$ → giải phóng màu **Xanh** cho $$x$$.
 
 Năm 1879, Kempe thử dùng **hai** xích Kempe cùng lúc để giảm xuống **4 màu**, nhưng Heawood (1890) chỉ ra rằng hai xích đó có thể cắt ngang và làm hỏng lẫn nhau khi đổi màu đồng thời. Lỗ hổng tinh vi ấy đã khiến bài toán bốn màu kéo dài thêm gần một thế kỷ.
 
@@ -52,7 +52,7 @@ Năm 1879, Kempe thử dùng **hai** xích Kempe cùng lúc để giảm xuống
 
 Chứng minh 4CT đưa bài toán về một tập hữu hạn (nhưng rất lớn) các **cấu hình không tránh được** (unavoidable) và **khử được** (reducible): không cấu hình nào trong số đó có thể xuất hiện trong một phản ví dụ nhỏ nhất. Không tránh được nghĩa là mọi phản ví dụ nhỏ nhất đều phải chứa ít nhất một cấu hình trong tập (thường chứng minh bằng phương pháp phóng điện, discharging: gán "điện tích" dựa trên công thức Euler rồi phân phối lại cho đến khi buộc phải có một cấu hình). Khử được nghĩa là mọi cách tô phần bên ngoài đều có thể mở rộng vào bên trong sau hữu hạn bước tô lại. Việc kiểm tra tính khử được dùng máy tính liệt kê các trường hợp (ban đầu là gần 1.936, sau giảm còn 1.476 cấu hình). Các công trình sau đó (Robertson, Sanders, Seymour, Thomas năm 1997 rút xuống 633 cấu hình) đơn giản hóa tập cấu hình và kiểm tra lại bằng chương trình độc lập; việc hình thức hóa chứng minh trên máy (Georges Gonthier bằng Coq năm 2005) càng tăng độ tin cậy. Dù vậy, chứng minh này vẫn khác hẳn chứng minh năm màu về độ dài và phương pháp: sinh viên có thể hiểu chứng minh năm màu trong một buổi chiều, còn chứng minh bốn màu vẫn là một phân tích trường hợp ở quy mô nghiên cứu, kể cả sau khi đã đơn giản hóa.
 
-**Câu hỏi cho nhật ký:** "có máy tính hỗ trợ" có nghĩa là "không phải chứng minh" không? Viết quan điểm của bạn trước và sau khi đọc phần thảo luận ở chương 1. Nhiều nhà toán học giữ quan điểm trung dung: chứng minh là thứ mà cộng đồng có thể kiểm tra được về nguyên tắc; máy tính là công cụ kiểm tra hợp lệ khi chương trình và đặc tả của nó có thể được kiểm tra lại.
+**Câu hỏi cho nhật ký:** "có máy tính hỗ trợ" có nghĩa là "không phải chứng minh" không? Viết quan điểm trước và sau khi đọc phần thảo luận ở chương 1. Nhiều nhà toán học giữ quan điểm trung dung: chứng minh là thứ mà cộng đồng có thể kiểm tra được về nguyên tắc; máy tính là công cụ kiểm tra hợp lệ khi chương trình và đặc tả của nó có thể được kiểm tra lại.
 
 ### 1.4 Các mặt và số Heawood
 
@@ -63,7 +63,7 @@ H(g)=\left\lfloor\frac{7+\sqrt{1+48g}}{2}\right\rfloor
 $$
 
 là chặn trên cho số màu cần để tô bản đồ trên mặt định hướng được có giống $$g$$. Hãy thử thay vài số nhỏ để thấy quy luật:
-- Mặt cầu / mặt phẳng ($$g=0$$): $$H(0) = \lfloor (7+1)/2 \rfloor = 4$$ — nhưng lập luận cổ điển của Heawood cho mặt cầu **không** chứng minh được 4CT; điểm này rất quan trọng về mặt lịch sử.
+- Mặt cầu / mặt phẳng ($$g=0$$): $$H(0) = \lfloor (7+1)/2 \rfloor = 4$$, nhưng lập luận cổ điển của Heawood cho mặt cầu **không** chứng minh được 4CT; điểm này rất quan trọng về mặt lịch sử.
 - **Mặt xuyến** ($$g=1$$, một lỗ): $$H(1) = \lfloor (7+\sqrt{49})/2 \rfloor = 7$$, và chặn này là đúng, tức là có bản đồ trên mặt xuyến cần đủ 7 màu.
 - Mặt hai lỗ ($$g=2$$): $$H(2) = \lfloor (7+\sqrt{97})/2 \rfloor = \lfloor (7+9.848\dots)/2 \rfloor = 8$$.
 
@@ -75,7 +75,7 @@ Nếu một nước được phép gồm **nhiều mảnh rời nhau** (các m�
 
 ### 1.6 Ngoài bản đồ (mở rộng)
 
-Tô màu đồ thị có phạm vi rộng hơn nhiều so với bản đồ. **Định lý Brooks:** đồ thị liên thông không phải đồ thị đầy đủ và không phải chu trình lẻ thì $$\chi(G)\le\Delta(G)$$. **Đa thức sắc độ** đếm số cách tô đúng bằng $$k$$ màu, và đó là một đa thức theo $$k$$. **Giả thuyết Hadwiger:** sắc số lớn buộc đồ thị phải chứa một đồ thị đầy đủ lớn làm minor. Đây là phần mở rộng tùy chọn khi bạn đã thành thạo đồ thị đối ngẫu, không bắt buộc để đạt yêu cầu.
+Tô màu đồ thị có phạm vi rộng hơn nhiều so với bản đồ. **Định lý Brooks:** đồ thị liên thông không phải đồ thị đầy đủ và không phải chu trình lẻ thì $$\chi(G)\le\Delta(G)$$. **Đa thức sắc độ** đếm số cách tô đúng bằng $$k$$ màu, và đó là một đa thức theo $$k$$. **Giả thuyết Hadwiger:** sắc số lớn buộc đồ thị phải chứa một đồ thị đầy đủ lớn làm minor. Đây là phần mở rộng tùy chọn khi ta đã thành thạo đồ thị đối ngẫu, không bắt buộc để đạt yêu cầu.
 
 ---
 
@@ -98,7 +98,7 @@ Video dài khoảng 1 phút 51 giây (có thuyết minh tiếng Việt): chuyể
 |------|-------|
 | **Định lý** | 4CT; năm màu; Heawood với $$g\ge 1$$ (Ringel–Youngs) |
 | **Lịch sử (suýt đúng)** | Lập luận bốn màu của Kempe có lỗ hổng |
-| **Cách dựng** | Bản đồ bạn vẽ cần 4 màu; đồ thị đối ngẫu |
+| **Cách dựng** | Bản đồ ta vẽ cần 4 màu; đồ thị đối ngẫu |
 | **Suy ngẫm** | Tiêu chuẩn cho chứng minh có máy tính hỗ trợ |
 
 **Tiêu chí:**
@@ -115,7 +115,7 @@ Video dài khoảng 1 phút 51 giây (có thuyết minh tiếng Việt): chuyể
 
 **Ngày · Dự định · Việc đã làm · Kết quả · Nhãn · Giải thích · Bước tiếp theo.**
 
-Chụp hoặc scan hình vẽ. Nếu dùng chương trình sinh bản đồ ngẫu nhiên, ghi lại tham số. Nếu dùng AI để vẽ, hãy ghi rõ; bạn vẫn phải tự kiểm tra quan hệ kề cho ví dụ cần đúng 4 màu.
+Chụp hoặc scan hình vẽ. Nếu dùng chương trình sinh bản đồ ngẫu nhiên, ghi lại tham số. Nếu dùng AI để vẽ, hãy ghi rõ; ta vẫn phải tự kiểm tra quan hệ kề cho ví dụ cần đúng 4 màu.
 
 ---
 
@@ -155,7 +155,7 @@ Sau khi đọc phần về Appel–Haken ở chương 1, viết 5–8 câu: Ch�
 
 ---
 
-## 5. Những hiểu lầm thường gặp
+## 5. Đối chiếu một số khẳng định
 
 1. "Luôn cần đủ 4 màu." Sai: nhiều bản đồ chỉ cần 2–3 màu; 4 là trường hợp xấu nhất của bản đồ phẳng.  
 2. "Định lý năm màu cần máy tính." Sai: chỉ chứng minh bốn màu mới cần máy tính hỗ trợ.  

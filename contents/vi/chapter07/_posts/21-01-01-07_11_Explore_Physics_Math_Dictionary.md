@@ -10,12 +10,12 @@ categories:
 > **Lộ trình: Liên kết Vật lý–Toán (bài thực hành)**  
 > **1.** Bài trung tâm: [Vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/)  
 > **2.** Đọc ít nhất một bài nền tảng (gauge, không gian Hilbert, tích phân đường, nhóm tái chuẩn hóa, Donaldson–Seiberg–Witten, …)  
-> **3. Bạn đang ở đây:** lập một **từ điển vật lý ↔ toán**, mỗi dòng có ghi rõ mức độ chắc chắn  
+> **3. Đang ở đây:** lập một **từ điển vật lý ↔ toán**, mỗi dòng có ghi rõ mức độ chắc chắn  
 > *Thời gian:* khoảng 90–150 phút làm trong sổ tay.
 
-Năm 1975, nhà vật lý Dương Chấn Ninh (C. N. Yang) tình cờ trò chuyện với nhà hình học Trần Tỉnh Thân (S. S. Chern) tại Stony Brook và cả hai cùng sững sờ nhận ra một sự trùng hợp kỳ lạ: suốt hai mươi năm, các nhà vật lý hạt nói về *"thế gauge và cường độ trường Yang–Mills"* còn các nhà toán học lại nói về *"liên thông và độ cong trên phân thớ chính"* — hóa ra họ đang mô tả **cùng một đối tượng duy nhất bằng hai thứ tiếng khác nhau**. Ngay lúc đó, Dương Chấn Ninh đã viết ra một bảng "từ điển Wu–Yang" nổi tiếng ghép đôi từng thuật ngữ giữa hai ngành.
+Năm 1975, nhà vật lý Dương Chấn Ninh (C. N. Yang) tình cờ trò chuyện với nhà hình học Trần Tỉnh Thân (S. S. Chern) tại Stony Brook và cả hai cùng nhận ra một sự trùng hợp: suốt hai mươi năm, các nhà vật lý hạt nói về *"thế gauge và cường độ trường Yang–Mills"* còn các nhà toán học lại nói về *"liên thông và độ cong trên phân thớ chính"*, hóa ra họ đang mô tả **cùng một đối tượng duy nhất bằng hai thứ tiếng khác nhau**. Ngay lúc đó, Dương Chấn Ninh đã viết ra một bảng "từ điển Wu–Yang" nổi tiếng ghép đôi từng thuật ngữ giữa hai ngành.
 
-Nhưng không phải dòng nào trong cây cầu vật lý–toán cũng đã là định lý hoàn chỉnh. Có những mục đã được chứng minh chặt chẽ (như cơ học lượng tử trên không gian Hilbert hay liên thông cổ điển), nhưng cũng có những mục mà vật lý tính ra kết quả khớp thực nghiệm đến 10 chữ số thập phân trong khi toán học vẫn chưa định nghĩa nổi độ đo (như tích phân đường Feynman ở 4 chiều hay bài toán khe khối lượng Yang–Mills trị giá một triệu đô la). Bài thực hành này mời bạn luyện tay nghề "phiên dịch song ngữ": **mô tả cùng một cơ chế bằng cả ngôn ngữ vật lý lẫn ngôn ngữ toán học**, đồng thời giữ sự trung thực tuyệt đối về mức độ chắc chắn của từng dòng.
+Nhưng không phải dòng nào trong cây cầu vật lý–toán cũng đã là định lý hoàn chỉnh. Có những mục đã được chứng minh chặt chẽ (như cơ học lượng tử trên không gian Hilbert hay liên thông cổ điển), nhưng cũng có những mục mà vật lý tính ra kết quả khớp thực nghiệm đến 10 chữ số thập phân trong khi toán học vẫn chưa định nghĩa nổi độ đo (như tích phân đường Feynman ở 4 chiều hay bài toán khe khối lượng Yang–Mills trị giá một triệu đô la). Bài thực hành này mời người đọc luyện tay nghề "phiên dịch song ngữ": **mô tả cùng một cơ chế bằng cả ngôn ngữ vật lý lẫn ngôn ngữ toán học**, đồng thời giữ sự trung thực tuyệt đối về mức độ chắc chắn của từng dòng.
 
 **Mạch bài học:** Kiến thức cần nhớ (vật lý toán 2 chiều: nền tảng chặt chẽ ↔ nguồn cảm hứng hình học) → Giải thích: đọc một cơ chế bằng hai thứ tiếng trên ma trận Hamilton $$2 \times 2$$ → Bảng cặp gợi ý Wu–Yang & QFT → Nhiệm vụ biên soạn từ điển & nhật ký.
 
@@ -42,7 +42,7 @@ Nhưng không phải dòng nào trong cây cầu vật lý–toán cũng đã l�
 
 ### Nhiệm vụ A: Chọn chủ đề (15 phút)
 
-Chọn **một nhóm** chủ đề, ví dụ "hình học gauge", "phổ trong cơ học lượng tử", "tỷ lệ và nhóm tái chuẩn hóa", "instanton và định lý chỉ số". Viết ba câu: một câu về phía vật lý, một câu về phía toán, và một câu nói rõ điều bạn **không** khẳng định.
+Chọn **một nhóm** chủ đề, ví dụ "hình học gauge", "phổ trong cơ học lượng tử", "tỷ lệ và nhóm tái chuẩn hóa", "instanton và định lý chỉ số". Viết ba câu: một câu về phía vật lý, một câu về phía toán, và một câu nói rõ điều ta **không** khẳng định.
 
 ### Nhiệm vụ B: Lập từ điển (45–60 phút)
 
@@ -52,7 +52,7 @@ Dùng bảng sau:
 |--------|------|------------|-----------|
 | … | … | định lý / vật lý chuẩn / mở / phép so sánh | … |
 
-Cần **ít nhất 8 dòng**. Nếu nhóm bạn chọn liên quan đến lý thuyết trường lượng tử, phải có ít nhất hai dòng ghi trạng thái **mở** hoặc **phép so sánh**.
+Cần **ít nhất 8 dòng**. Nếu nhóm ta chọn liên quan đến lý thuyết trường lượng tử, phải có ít nhất hai dòng ghi trạng thái **mở** hoặc **phép so sánh**.
 
 ### Nhiệm vụ C: Mô tả cơ chế (15 phút)
 
@@ -64,7 +64,7 @@ Chép một câu phổ biến nhưng nói không chính xác (tự đặt ra ho�
 
 ### Nhiệm vụ E: Nhật ký
 
-Ghi ngày, thời gian đã làm, và một lần đi sai hướng (ví dụ một dòng bạn phải xóa vì nhầm loại trạng thái).
+Ghi ngày, thời gian đã làm, và một lần đi sai hướng (ví dụ một dòng ta phải xóa vì nhầm loại trạng thái).
 
 ---
 

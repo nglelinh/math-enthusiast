@@ -10,9 +10,9 @@ categories:
 > **Liên kết**  
 > [Green–Tao]({{ site.baseurl }}/contents/vi/chapter02/02_04_Green_Tao/) · [Thực hành: số nguyên tố]({{ site.baseurl }}/contents/vi/chapter07/07_04_Explore_Prime_Predictability/) · [Hỗn độn]({{ site.baseurl }}/contents/vi/chapter04/04_05_Chaos/)
 
-Hãy thử tưởng tượng bạn rải ngẫu nhiên các hạt đậu lên một tờ giấy kẻ ô, hoặc tung một đồng xu công bằng để quyết định giữ hay bỏ từng số nguyên từ $$1$$ đến $$1000$$. Trực giác thường ngày mách bảo rằng ngẫu nhiên là kẻ thù của trật tự: tung đồng xu làm sao có thể tạo ra một hàng thẳng tắp hay một mô hình đều đặn? Ấy thế nhưng, năm 1947, Paul Erdős đã làm giới toán học sững sờ khi dùng chính hành động "tô màu ngẫu nhiên bằng tung đồng xu" để chứng minh sự tồn tại của những đồ thị có cấu trúc tinh vi mà không ai xây dựng nổi bằng tay suốt nhiều thập kỷ.
+Hãy thử tưởng tượng ta rải ngẫu nhiên các hạt đậu lên một tờ giấy kẻ ô, hoặc tung một đồng xu công bằng để quyết định giữ hay bỏ từng số nguyên từ $$1$$ đến $$1000$$. Trực giác thường ngày mách bảo rằng ngẫu nhiên là kẻ thù của trật tự: tung đồng xu làm sao có thể tạo ra một hàng thẳng tắp hay một mô hình đều đặn? Ấy thế nhưng, năm 1947, Paul Erdős đã làm giới toán học sững sờ khi dùng chính hành động "tô màu ngẫu nhiên bằng tung đồng xu" để chứng minh sự tồn tại của những đồ thị có cấu trúc tinh vi mà không ai xây dựng nổi bằng tay suốt nhiều thập kỷ.
 
-Toán học hiện đại còn đi xa hơn thế: giữa hai thái cực "trật tự tuyệt đối" và "hỗn loạn hoàn toàn" tồn tại một vùng đất cực kỳ thú vị mang tên **giả ngẫu nhiên (pseudorandomness)** — những đối tượng hoàn toàn tất định như tập số nguyên tố, nhưng lại vượt qua hàng loạt phép kiểm định thống kê giống hệt như thể chúng được tung đồng xu mà ra. Trong bài thực hành này, bạn sẽ bước vào phòng thí nghiệm mô phỏng để tự tay đo lường ranh giới giữa hai thái cực ấy: khi nào sự ngẫu nhiên phá hủy cấu trúc, khi nào mật độ buộc trật tự phải xuất hiện, và vì sao một câu khẩu hiệu như *"ngẫu nhiên tạo ra trật tự"* chỉ có ý nghĩa khi bạn chỉ rõ thang đo và phép kiểm định đi kèm.
+Toán học hiện đại còn đi xa hơn thế: giữa hai thái cực "trật tự tuyệt đối" và "hỗn loạn hoàn toàn" tồn tại một vùng đất cực kỳ thú vị mang tên **giả ngẫu nhiên (pseudorandomness)**, những đối tượng hoàn toàn tất định như tập số nguyên tố, nhưng lại vượt qua hàng loạt phép kiểm định thống kê giống hệt như thể chúng được tung đồng xu mà ra. Trong bài thực hành này, ta sẽ bước vào phòng thí nghiệm mô phỏng để tự tay đo lường ranh giới giữa hai thái cực ấy: khi nào sự ngẫu nhiên phá hủy cấu trúc, khi nào mật độ buộc trật tự phải xuất hiện, và vì sao một câu khẩu hiệu như *"ngẫu nhiên tạo ra trật tự"* chỉ có ý nghĩa khi ta chỉ rõ thang đo và phép kiểm định đi kèm.
 
 **Mạch bài học:** Kiến thức cần nhớ (phương pháp xác suất Erdős, tổ hợp cộng tính & giả ngẫu nhiên) → Khi ngẫu nhiên phá vỡ cấu trúc và khi xác suất chứng minh tồn tại → Giải thích: tính tay 3-AP trên $$\{1..10\}$$, tập cơ số 3 không có 3-AP và chặn Ramsey trên $$K_5$$ → Định lý Roth, Szemerédi & Green–Tao → Thí nghiệm & nhật ký.
 
@@ -41,7 +41,7 @@ Tương tự, đồ thị ngẫu nhiên $$G(n,1/2)$$ hầu chắc chắn không 
 
 **Phương pháp xác suất của Erdős:** để chứng minh có tồn tại một đối tượng có tính chất $$P$$, ta định nghĩa một đối tượng ngẫu nhiên và chứng minh $$\Pr[P]>0$$. Cách này có thể không chỉ ra cụ thể đối tượng đó, nhưng hoàn toàn chặt chẽ.
 
-#### Giải thích: Cầm tay kiểm tra hai phép màu — Tập không có 3-AP và Chặn Ramsey
+#### Giải thích: Cầm tay kiểm tra hai lập luận — Tập không có 3-AP và Chặn Ramsey
 
 Hãy tự tay làm hai phép tính ngắn để tận mắt thấy ranh giới giữa cấu trúc, ngẫu nhiên và phương pháp xác suất:
 
@@ -52,11 +52,11 @@ Hãy tự tay làm hai phép tính ngắn để tận mắt thấy ranh giới g
   - $$d = 3$$: $$(1,4,7), (2,5,8), (3,6,9), (4,7,10)$$ → **4** bộ;
   - $$d = 4$$: $$(1,5,9), (2,6,10)$$ → **2** bộ.
   Tổng cộng có đúng $$8 + 6 + 4 + 2 = \mathbf{20}$$ bộ 3-AP (khớp công thức $$\frac{N(N-2)}{4} = \frac{10\cdot 8}{4} = 20$$). Nếu chọn ngẫu nhiên mỗi số với xác suất $$p = 0.5$$ (trung bình 5 số), kỳ vọng số 3-AP còn lại là $$20 \times (0.5)^3 = 2.5$$ bộ.
-- Bây giờ hãy chọn một tập **có cấu trúc** gồm tới **6 số** (nhiều hơn trung bình 5 số.) trong $$\{0, 1, \dots, 10\}$$ bằng quy tắc: *chỉ giữ các số viết trong hệ cơ số 3 không dùng chữ số `2`*:
+- Bây giờ hãy chọn một tập **có cấu trúc** gồm tới **6 số** (nhiều hơn trung bình 5 số) trong $$\{0, 1, \dots, 10\}$$ bằng quy tắc: *chỉ giữ các số viết trong hệ cơ số 3 không dùng chữ số `2`*:
   $$
   S = \{0_{(3)}, 1_{(3)}, 10_{(3)}, 11_{(3)}, 100_{(3)}, 101_{(3)}\} = \{0, 1, 3, 4, 9, 10\}.
   $$
-  Hãy kiểm tra xem $$S$$ có bộ ba $$x < y < z$$ nào thỏa $$x + z = 2y$$ không. Vì mọi chữ số hệ cơ số 3 của $$x, y, z$$ chỉ thuộc $$\{0, 1\}$$, phép cộng $$x + z$$ **không bao giờ có nhớ** ($$0+0=0, 0+1=1, 1+1=2$$), còn $$2y$$ chỉ gồm chữ số `0` và `2`. Để $$x + z = 2y$$ ở từng hàng chữ số, hàng nào của $$2y$$ bằng `0` thì cả $$x$$ và $$z$$ phải bằng `0`; hàng nào bằng `2` thì cả $$x$$ và $$z$$ phải bằng `1` — tức là $$x = y = z$$ Vậy $$S$$ có **đúng 0 bộ 3-AP**. Kết quả cực kỳ ấn tượng: tập ngẫu nhiên lại *giàu* cấp số cộng hơn tập có cấu trúc đặc biệt.
+  Hãy kiểm tra xem $$S$$ có bộ ba $$x < y < z$$ nào thỏa $$x + z = 2y$$ không. Vì mọi chữ số hệ cơ số 3 của $$x, y, z$$ chỉ thuộc $$\{0, 1\}$$, phép cộng $$x + z$$ **không bao giờ có nhớ** ($$0+0=0, 0+1=1, 1+1=2$$), còn $$2y$$ chỉ gồm chữ số `0` và `2`. Để $$x + z = 2y$$ ở từng hàng chữ số, hàng nào của $$2y$$ bằng `0` thì cả $$x$$ và $$z$$ phải bằng `0`; hàng nào bằng `2` thì cả $$x$$ và $$z$$ phải bằng `1`, tức là $$x = y = z$$. Vậy $$S$$ có **đúng 0 bộ 3-AP**. Kết quả cực kỳ ấn tượng: tập ngẫu nhiên lại *giàu* cấp số cộng hơn tập có cấu trúc đặc biệt.
 
 **Ví dụ 2 — Dùng kỳ vọng chứng minh tồn tại cách tô màu không có $$K_4$$ đơn sắc trên $$K_6$$:**
 Tô ngẫu nhiên mỗi cạnh của đồ thị đầy đủ $$K_n$$ bằng Đỏ hoặc Xanh với xác suất $$1/2$$. Mỗi tập con $$k$$ đỉnh có $$\binom{k}{2}$$ cạnh, nên xác suất cả $$k$$ đỉnh cùng màu Đỏ hoặc cùng màu Xanh là $$2 \cdot 2^{-\binom{k}{2}} = 2^{1 - \binom{k}{2}}$$. Gọi $$X$$ là số clique $$K_k$$ đơn sắc; theo tính tuyến tính của kỳ vọng:
@@ -67,17 +67,17 @@ Thay thử $$k = 4$$ (mỗi $$K_4$$ có $$\binom{4}{2} = 6$$ cạnh) và $$n = 6
 $$
 \mathbb{E}[X] = \binom{6}{4} \cdot 2^{1-6} = \frac{15}{32} < 1.
 $$
-Vì $$X$$ là số nguyên không âm mà giá trị trung bình nhỏ hơn $$1$$, **chắc chắn tồn tại ít nhất một cách tô màu $$K_6$$ có $$X = 0$$** (không có $$K_4$$ đơn sắc nào), suy ra số Ramsey $$R(4,4) > 6$$ — hoàn toàn không cần vẽ thử một hình nào. Còn với $$k = 3, n = 5$$, bạn có thể tự vẽ $$K_5$$: tô 5 cạnh ngoài ngũ giác bằng Đỏ và 5 đường chéo hình sao bên trong bằng Xanh → **0 tam giác đơn sắc** ($$R(3,3) > 5$$).
+Vì $$X$$ là số nguyên không âm mà giá trị trung bình nhỏ hơn $$1$$, **chắc chắn tồn tại ít nhất một cách tô màu $$K_6$$ có $$X = 0$$** (không có $$K_4$$ đơn sắc nào), suy ra số Ramsey $$R(4,4) > 6$$, hoàn toàn không cần vẽ thử một hình nào. Còn với $$k = 3, n = 5$$, ta có thể tự vẽ $$K_5$$: tô 5 cạnh ngoài ngũ giác bằng Đỏ và 5 đường chéo hình sao bên trong bằng Xanh → **0 tam giác đơn sắc** ($$R(3,3) > 5$$).
 
 ### 1.4 Định lý cấu trúc: mật độ buộc phải có trật tự
 
 <div class="textbook-theorem" markdown="1">
-**Định lý Roth:** với mọi $$\delta>0$$, nếu $$N$$ đủ lớn (phụ thuộc $$\delta$$) thì mọi tập con của $$\{1,\ldots,N\}$$ có mật độ $$\ge \delta > 0$$ đều chứa một 3-AP. Chính mật độ, chứ không phải tính ngẫu nhiên, buộc phải có cấu trúc cộng. **Định lý Szemerédi** mở rộng kết quả này cho $$k$$-AP với mọi $$k$$ cố định. Câu hỏi định lượng "mật độ nhỏ đến mức nào thì vẫn buộc có 3-AP" vẫn đang được nghiên cứu sôi nổi (Bloom–Sisask, Kelley–Meka 2023 và nhiều người khác). Trong bài này, bạn chỉ cần ý định tính và cảm nhận về thang đo qua mô phỏng.
+**Định lý Roth:** với mọi $$\delta>0$$, nếu $$N$$ đủ lớn (phụ thuộc $$\delta$$) thì mọi tập con của $$\{1,\ldots,N\}$$ có mật độ $$\ge \delta > 0$$ đều chứa một 3-AP. Chính mật độ, chứ không phải tính ngẫu nhiên, buộc phải có cấu trúc cộng. **Định lý Szemerédi** mở rộng kết quả này cho $$k$$-AP với mọi $$k$$ cố định. Câu hỏi định lượng "mật độ nhỏ đến mức nào thì vẫn buộc có 3-AP" vẫn đang được nghiên cứu sôi nổi (Bloom–Sisask, Kelley–Meka 2023 và nhiều người khác). Trong bài này, ta chỉ cần ý định tính và cảm nhận về thang đo qua mô phỏng.
 </div>
 
 **Định lý Green–Tao** đưa ý tưởng này sang số nguyên tố. Dù số nguyên tố có mật độ bằng 0, chúng vẫn đủ dày *bên trong một hàm trội giả ngẫu nhiên* (pseudorandom majorant) để có các cấu hình kiểu Szemerédi. Ý tưởng sâu xa là sự phân đôi giữa cấu trúc và giả ngẫu nhiên: một tập hoặc có tính gần tuần hoàn (có cấu trúc), hoặc trông ngẫu nhiên khi đo bằng các chuẩn Gowers (giả ngẫu nhiên). Trong cả hai trường hợp đều có cấp số cộng, nhưng theo những cơ chế khác nhau.
 
-Một cách hình dung hữu ích là **nguyên lý chuyển** (transference): nếu một tập thưa trông giống một tập dày *khi đo bằng một trọng số chọn cẩn thận*, thì các cấu hình đã biết trong tập dày cũng chuyển sang được tập thưa. Hàm trội của Green–Tao đóng vai trò đó đối với số nguyên tố. Bạn không cần dựng hàm trội này. Bạn **mô phỏng** các trường hợp dày và thưa, rồi tự diễn đạt lại sự phân đôi bằng lời của mình. Nhờ vậy, khi chương 2 nhắc đến "giả ngẫu nhiên", bạn đã có trải nghiệm cụ thể.
+Một cách hình dung hữu ích là **nguyên lý chuyển** (transference): nếu một tập thưa trông giống một tập dày *khi đo bằng một trọng số chọn cẩn thận*, thì các cấu hình đã biết trong tập dày cũng chuyển sang được tập thưa. Hàm trội của Green–Tao đóng vai trò đó đối với số nguyên tố. Ta không cần dựng hàm trội này. Ta **mô phỏng** các trường hợp dày và thưa, rồi tự diễn đạt lại sự phân đôi bằng lời của mình. Nhờ vậy, khi chương 2 nhắc đến "giả ngẫu nhiên", ta đã có trải nghiệm cụ thể.
 
 **Đếm chính xác số 3-AP.** Số cặp $$(a,d)$$ với $$d\ge 1$$ và $$a+2d\le N$$ bằng
 
@@ -85,7 +85,7 @@ $$
 \sum_{d=1}^{\lfloor(N-1)/2\rfloor}(N-2d)=\Theta(N^2).
 $$
 
-Cụ thể, tổng này bằng $$\frac{N(N-2)}{4}$$ nếu $$N$$ chẵn và $$\frac{(N-1)^2}{4}$$ nếu $$N$$ lẻ (ví dụ $$N=100$$ cho đúng $$2450$$). Vậy trong mô hình Bernoulli, kỳ vọng số cấp số cộng là $$\Theta(p^3 N^2)$$. Chỉ một ước lượng tiệm cận này đã đủ để thiết kế thí nghiệm A và B hợp lý: bạn biết ngay ngưỡng $$p \approx (4/N^2)^{1/3}$$ nơi kỳ vọng bắt đầu rơi xuống dưới 1 khi giảm dần $$p$$.
+Cụ thể, tổng này bằng $$\frac{N(N-2)}{4}$$ nếu $$N$$ chẵn và $$\frac{(N-1)^2}{4}$$ nếu $$N$$ lẻ (ví dụ $$N=100$$ cho đúng $$2450$$). Vậy trong mô hình Bernoulli, kỳ vọng số cấp số cộng là $$\Theta(p^3 N^2)$$. Chỉ một ước lượng tiệm cận này đã đủ để thiết kế thí nghiệm A và B hợp lý: ta biết ngay ngưỡng $$p \approx (4/N^2)^{1/3}$$ nơi kỳ vọng bắt đầu rơi xuống dưới 1 khi giảm dần $$p$$.
 
 ### 1.5 Giả ngẫu nhiên: vùng ở giữa
 
@@ -95,7 +95,7 @@ Một dãy hoặc một tập được gọi là **giả ngẫu nhiên** (đối
 
 ### 1.6 Entropy, nhiễu và khôi phục tín hiệu (mở rộng, không bắt buộc)
 
-Trong lý thuyết mã và thống kê, nhiễu là thứ cần chống lại, nhưng mã ngẫu nhiên lại đạt được dung lượng kênh. Trong học máy, nhiễu của gradient ngẫu nhiên có thể giúp thuật toán thoát khỏi điểm yên ngựa. Chỉ nhắc đến những ý này nếu bạn muốn có đoạn về ứng dụng; phần toán chính vẫn là tổ hợp cộng tính.
+Trong lý thuyết mã và thống kê, nhiễu là thứ cần chống lại, nhưng mã ngẫu nhiên lại đạt được dung lượng kênh. Trong học máy, nhiễu của gradient ngẫu nhiên có thể giúp thuật toán thoát khỏi điểm yên ngựa. Chỉ nhắc đến những ý này nếu ta muốn có đoạn về ứng dụng; phần toán chính vẫn là tổ hợp cộng tính.
 
 ---
 
@@ -146,7 +146,7 @@ Cố định $$N=500$$. Giảm $$p$$ cho đến khi trung vị số AP qua các 
 
 ### C. Tập có cấu trúc (20–40 phút)
 
-Dựng một tập không chứa cấp số cộng mà bạn định nghĩa được (ví dụ cấp số nhân, hoặc các số chỉ dùng chữ số 0 và 1 trong hệ cơ số 3; các cách dựng của Behrend hay Salem–Spencer là nâng cao; với $$N$$ nhỏ, một tập lớn không chứa AP đơn giản cũng được). So sánh số AP với một tập ngẫu nhiên có cùng số phần tử.
+Dựng một tập không chứa cấp số cộng mà ta định nghĩa được (ví dụ cấp số nhân, hoặc các số chỉ dùng chữ số 0 và 1 trong hệ cơ số 3; các cách dựng của Behrend hay Salem–Spencer là nâng cao; với $$N$$ nhỏ, một tập lớn không chứa AP đơn giản cũng được). So sánh số AP với một tập ngẫu nhiên có cùng số phần tử.
 
 **Tiêu chí:** hai tập cùng kích thước, khác cấu trúc, số AP khác nhau, có số liệu cụ thể.
 
@@ -158,13 +158,13 @@ Làm lại chứng minh chặn dưới số Ramsey trong sách giáo khoa, hoặ
 
 ### E. Đọc hiểu Green–Tao (20–30 phút)
 
-Đọc đoạn về cấu trúc và ngẫu nhiên ở chương 2 (hoặc một bài phổ biến khoa học mà bạn trích dẫn). Viết lại sự phân đôi trong không quá 8 câu. Kể tên hai phép kiểm định dùng để gọi một tập là giả ngẫu nhiên.
+Đọc đoạn về cấu trúc và ngẫu nhiên ở chương 2 (hoặc một bài phổ biến khoa học mà ta trích dẫn). Viết lại sự phân đôi trong không quá 8 câu. Kể tên hai phép kiểm định dùng để gọi một tập là giả ngẫu nhiên.
 
 **Tiêu chí:** tự viết lại, không chép; nêu tên được hai phép kiểm định.
 
 ---
 
-## 5. Những hiểu lầm thường gặp
+## 5. Đối chiếu một số khẳng định
 
 1. "Tập ngẫu nhiên không bao giờ có mẫu." Sai: tập ngẫu nhiên đủ dày có rất nhiều AP với xác suất cao.  
 2. "Chứng minh bằng xác suất là không đầy đủ." Sai: chứng minh tồn tại qua $$\Pr>0$$ là hoàn toàn chặt chẽ, chỉ là có thể không cho thuật toán tìm ra đối tượng.  

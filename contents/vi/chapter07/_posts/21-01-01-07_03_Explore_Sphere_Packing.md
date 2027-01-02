@@ -9,13 +9,13 @@ categories:
 ---
 > **Lộ trình về xếp cầu**  
 > **Bài đọc kỹ:** [Viazovska (Chương 2)]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/)  
-> **Bạn đang ở đây:** Bài thực hành Chương 7 (thí nghiệm + nhật ký)  
+> **Đang ở đây:** Bài thực hành Chương 7 (thí nghiệm + nhật ký)  
 > *Tùy chọn:* số tiếp xúc (kissing number), xếp theo lưới và không theo lưới, những điều lạ trong không gian nhiều chiều.  
 > **Theo cách trình bày của Tao (Big Think):** từ cách xếp đạn đại bác → giả thuyết Kepler → xếp rời rạc trong không gian nhiều chiều để làm mã truyền tín hiệu vô tuyến — [Sáu Điều Cốt Yếu]({{ site.baseurl }}/contents/vi/chapter04/04_01_Six_Math_Essentials/) · [bài về Viazovska]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/) · [video](https://www.youtube.com/watch?v=OOMx2BHHWtE).
 
-Cuối thế kỷ XVI, nhà thám hiểm Sir Walter Raleigh nhờ trợ lý toán học Thomas Harriot tính xem trên boong tàu có thể xếp được bao nhiêu quả đạn đại bác trong một khoang cố định. Harriot gửi câu hỏi đó cho nhà thiên văn Johannes Kepler, và năm 1611, Kepler mạnh dạn phỏng đoán: không có cách xếp nào dày đặc hơn kiểu kim tự tháp mà người bán cam ngoài chợ vẫn dùng từ hàng nghìn năm nay. Nghe thật hiển nhiên, vậy mà nhân loại phải mất gần **400 năm** — tới tận công trình kết hợp máy tính của Thomas Hales — mới chứng minh xong cho không gian ba chiều.
+Cuối thế kỷ XVI, nhà thám hiểm Sir Walter Raleigh nhờ trợ lý toán học Thomas Harriot tính xem trên boong tàu có thể xếp được bao nhiêu quả đạn đại bác trong một khoang cố định. Harriot gửi câu hỏi đó cho nhà thiên văn Johannes Kepler, và năm 1611, Kepler mạnh dạn phỏng đoán: không có cách xếp nào dày đặc hơn kiểu kim tự tháp mà người bán cam ngoài chợ vẫn dùng từ hàng nghìn năm nay. Nghe thật hiển nhiên, vậy mà nhân loại phải mất gần **400 năm**, tới tận công trình kết hợp máy tính của Thomas Hales, mới chứng minh xong cho không gian ba chiều.
 
-Thế nhưng câu chuyện đáng chú ý nhất lại xảy ra ở những không gian ta không thể nhìn thấy: năm 2016, Maryna Viazovska gây chấn động giới toán học khi giải quyết trọn vẹn bài toán xếp cầu ở **chiều 8** (bằng lưới $$E_8$$) chỉ trong khoảng hai mươi trang giấy, rồi cùng các đồng tác giả chinh phục **chiều 24** (bằng lưới Leech) ngay tuần sau đó — trong khi chiều 4, 5, 6, 7 cho tới hôm nay vẫn đang bỏ ngỏ. Trong bài thực hành này, bạn không cần tự dựng "hàm kỳ diệu" của Viazovska. Thay vào đó, bạn sẽ **tự định nghĩa mật độ**, **trải đồng xu ra đo**, **viết mã so sánh các cấu hình**, và tập nhìn rõ ranh giới giữa định lý chính xác ở những số chiều đặc biệt với các cận số ở phần còn lại của không gian Euclid.
+Thế nhưng câu chuyện đáng chú ý nhất lại xảy ra ở những không gian ta không thể nhìn thấy: năm 2016, Maryna Viazovska giải quyết trọn vẹn bài toán xếp cầu ở **chiều 8** (bằng lưới $$E_8$$) chỉ trong khoảng hai mươi trang giấy, rồi cùng các đồng tác giả chinh phục **chiều 24** (bằng lưới Leech) ngay tuần sau đó, trong khi chiều 4, 5, 6, 7 cho tới hôm nay vẫn đang bỏ ngỏ. Trong bài thực hành này, ta không cần tự dựng "hàm kỳ diệu" của Viazovska. Thay vào đó, ta sẽ **tự định nghĩa mật độ**, **trải đồng xu ra đo**, **viết mã so sánh các cấu hình**, và tập nhìn rõ ranh giới giữa định lý chính xác ở những số chiều đặc biệt với các cận số ở phần còn lại của không gian Euclid.
 
 **Mạch bài học:** Kiến thức cần nhớ (hình học rời rạc & lưới, biến đổi Fourier/Poisson, dạng modula) → Mật độ xếp cầu → Giải thích: tính tay mật độ qua ma trận lưới 2D và công thức tổng Poisson → Chiều 3, 8, 24 & nghịch lý thể tích $$V_n \to 0$$ → Thí nghiệm & nhật ký.
 
@@ -63,7 +63,7 @@ Hãy tự tay kiểm tra công thức $$\delta(\Lambda) = \frac{\operatorname{Vo
    - $$\lVert v_1 \rVert = \sqrt{2^2 + 0^2} = 2$$;
    - $$\lVert v_2 \rVert = \sqrt{1^2 + (\sqrt{3})^2} = \sqrt{4} = 2$$;
    - $$\lVert v_1 - v_2 \rVert = \lVert (1, -\sqrt{3}) \rVert = \sqrt{1 + 3} = 2$$.
-   Cả sáu điểm $$\pm v_1, \pm v_2, \pm(v_1 - v_2)$$ đều cách gốc đúng bằng $$2$$ (số tiếp xúc bằng **6**.). Ma trận cơ sở là
+   Cả sáu điểm $$\pm v_1, \pm v_2, \pm(v_1 - v_2)$$ đều cách gốc đúng bằng $$2$$ (số tiếp xúc bằng **6**). Ma trận cơ sở là
    $$
    M_{\mathrm{hex}} = \begin{pmatrix} 2 & 1 \\ 0 & \sqrt{3} \end{pmatrix} \implies \lvert\det M_{\mathrm{hex}}\rvert = 2\sqrt{3} \approx 3.4641.
    $$
@@ -78,7 +78,7 @@ Hãy tự tay kiểm tra công thức $$\delta(\Lambda) = \frac{\operatorname{Vo
    - **Vế phải:** $$\frac{1}{\operatorname{Vol}(\mathbb{R}^n/\Lambda)} \Bigl(\hat f(0) + \sum_{\xi \neq 0} \underbrace{\hat f(\xi)}_{\ge 0}\Bigr) \ge \frac{1}{\operatorname{Vol}(\mathbb{R}^n/\Lambda)}$$.
    Ghép hai vế lập tức ta thu được **$$\operatorname{Vol}(\mathbb{R}^n/\Lambda) \ge 1$$**, tức là **mật độ bị chặn trên tức thì bởi $$\operatorname{Vol}(B(0,r))$$** Muốn đạt dấu bằng (chứng minh tối ưu tuyệt đối như Viazovska làm cho $$E_8$$), hàm $$f$$ phải khéo léo bằng $$0$$ đúng tại mọi bán kính $$\lVert x\rVert$$ của lưới $$E_8$$ và $$\hat f(\xi)$$ bằng $$0$$ đúng tại mọi bán kính của lưới đối ngẫu.
 
-Cách xếp lục giác là tối ưu trong mặt phẳng (kết quả cổ điển của Thue và Fejes Tóth). Thí nghiệm đầu tiên nên giúp bạn **tự thấy** sự chênh lệch giữa 0.785 và 0.907 trước khi dẫn định lý.
+Cách xếp lục giác là tối ưu trong mặt phẳng (kết quả cổ điển của Thue và Fejes Tóth). Thí nghiệm đầu tiên nên giúp người đọc **tự thấy** sự chênh lệch giữa 0.785 và 0.907 trước khi dẫn định lý.
 
 ### 1.3 Ba chiều và số tiếp xúc
 
@@ -92,7 +92,7 @@ $$
 
 Điều thú vị là có **vô số** cách xếp khác nhau cùng đạt mật độ tối ưu $$74.05\%$$ này: khi đặt từng lớp cam hình lục giác chồng lên nhau, tại mỗi lớp mới ta luôn có hai lựa chọn vị trí khe hở (kiểu `ABCABC...` cho FCC, kiểu `ABABAB...` cho HCP, hoặc trộn lẫn ngẫu nhiên).
 
-**Thomas Hales** đã chứng minh giả thuyết này (với sự hỗ trợ đáng kể của máy tính); kết quả sau đó đã được kiểm chứng hình thức bằng phần mềm chứng minh (dự án Flyspeck, 2014). **Số tiếp xúc** trong 3D bằng 12: một quả cầu ở giữa có thể chạm tối đa mười hai quả cầu bằng nó. (Các quả cầu xung quanh vẫn còn chỗ để xê dịch — cuộc tranh luận nổi tiếng năm 1694 giữa Isaac Newton và David Gregory chính là về việc liệu có nhét thêm được quả thứ 13 hay không; chỉ nhìn khối hai mươi mặt thì chưa đủ để kết luận, và phải đến năm 1953 Schütte và van der Waerden mới chứng minh chặt chẽ rằng 12 là tối đa.)
+**Thomas Hales** đã chứng minh giả thuyết này (với sự hỗ trợ đáng kể của máy tính); kết quả sau đó đã được kiểm chứng hình thức bằng phần mềm chứng minh (dự án Flyspeck, 2014). **Số tiếp xúc** trong 3D bằng 12: một quả cầu ở giữa có thể chạm tối đa mười hai quả cầu bằng nó. (Các quả cầu xung quanh vẫn còn chỗ để xê dịch; cuộc tranh luận nổi tiếng năm 1694 giữa Isaac Newton và David Gregory chính là về việc liệu có nhét thêm được quả thứ 13 hay không; chỉ nhìn khối hai mươi mặt thì chưa đủ để kết luận, và phải đến năm 1953 Schütte và van der Waerden mới chứng minh chặt chẽ rằng 12 là tối đa).
 
 ### 1.4 Hai chiều đặc biệt: 8 và 24
 
@@ -109,7 +109,7 @@ Lưới $$E_8$$ và lưới Leech có tính đối xứng đặc biệt: số ve
 
 ### 1.5 Ý tưởng Cohn–Elkies trong một đoạn
 
-Nói gọn lại: bài toán hình học "xếp quả cầu sao cho dày nhất" đã được dịch thành **bài toán thiết kế một hàm giải tích $$f$$** thỏa điều kiện dấu của $$f$$ và $$\hat f$$. Để cận này khớp khít với một lưới cho trước, $$f$$ cần triệt tiêu đúng tại các khoảng cách của lưới đó. Dạng modula cung cấp đúng những hàm kỳ diệu như vậy ở chiều 8 và chiều 24. Bạn không cần tự dựng $$f$$; điều chính cần nắm là **tư duy chuyển đổi ngôn ngữ** từ hình học rời rạc sang giải tích điều hòa.
+Nói gọn lại: bài toán hình học "xếp quả cầu sao cho dày nhất" đã được dịch thành **bài toán thiết kế một hàm giải tích $$f$$** thỏa điều kiện dấu của $$f$$ và $$\hat f$$. Để cận này khớp khít với một lưới cho trước, $$f$$ cần triệt tiêu đúng tại các khoảng cách của lưới đó. Dạng modula cung cấp đúng những hàm kỳ diệu như vậy ở chiều 8 và chiều 24. Ta không cần tự dựng $$f$$; điều chính cần nắm là **tư duy chuyển đổi ngôn ngữ** từ hình học rời rạc sang giải tích điều hòa.
 
 ### 1.6 Những điều lạ trong không gian nhiều chiều
 
@@ -119,7 +119,7 @@ $$
 V_n=\frac{\pi^{n/2}}{\Gamma(n/2+1)}
 $$
 
-tăng lên đến cực đại tại $$n=5$$ ($$V_5 \approx 5.264$$) rồi $$\to 0$$ khi $$n\to\infty$$ (chẳng hạn ở chiều 24, $$V_{24} \approx 0.000115$$ dù bán kính vẫn bằng 1.). Phần lớn thể tích của một khối lập phương nhiều chiều nằm gần các góc nhọn; quả cầu chiếm ngày càng ít không gian. Mật độ xếp tốt nhất, số tiếp xúc, và sự chênh lệch giữa cách xếp theo lưới và không theo lưới thay đổi không đều theo số chiều. Nếu bạn thích các nghịch lý về thể tích, hãy xem bài thực hành [chiều thứ tư]({{ site.baseurl }}/contents/vi/chapter07/07_06_Explore_Fourth_Dimension/).
+tăng lên đến cực đại tại $$n=5$$ ($$V_5 \approx 5.264$$) rồi $$\to 0$$ khi $$n\to\infty$$ (chẳng hạn ở chiều 24, $$V_{24} \approx 0.000115$$ dù bán kính vẫn bằng 1). Phần lớn thể tích của một khối lập phương nhiều chiều nằm gần các góc nhọn; quả cầu chiếm ngày càng ít không gian. Mật độ xếp tốt nhất, số tiếp xúc, và sự chênh lệch giữa cách xếp theo lưới và không theo lưới thay đổi không đều theo số chiều. Nếu ta thích các nghịch lý về thể tích, hãy xem bài thực hành [chiều thứ tư]({{ site.baseurl }}/contents/vi/chapter07/07_06_Explore_Fourth_Dimension/).
 
 ---
 
@@ -129,7 +129,7 @@ tăng lên đến cực đại tại $$n=5$$ ($$V_5 \approx 5.264$$) rồi $$\to
 |------|-------|-------|
 | **Định lý** | Đã được chứng minh | Lục giác trong 2D; $$E_8$$; lưới Leech |
 | **Còn mở** | Chưa biết giá trị tối ưu chính xác | Hầu hết $$n\notin\{1,2,3,8,24\}$$ |
-| **Cận dưới** | Một cách xếp cụ thể | Cách xếp đồng xu của bạn; bảng các lưới |
+| **Cận dưới** | Một cách xếp cụ thể | Cách xếp đồng xu; bảng các lưới |
 | **Cận trên** | Bằng giải tích hoặc quy hoạch tuyến tính | Các cận Cohn–Elkies tính bằng số |
 
 **Tiêu chí thành công (ghi trong đề xuất):**
@@ -148,7 +148,7 @@ tăng lên đến cực đại tại $$n=5$$ ($$V_5 \approx 5.264$$) rồi $$\to
 
 Ghi lại đường kính đồng xu, khoảng cách lưới, các tham số trong mã. Những lần xếp thất bại (bị chồng, phải gỡ ra) cũng cần ghi vào nhật ký.
 
-**Về AI.** Được dùng AI hỗ trợ viết mã nếu khai báo; mật độ *bạn* đo phải lặp lại được từ ghi chép của bạn.
+**Về AI.** Được dùng AI hỗ trợ viết mã nếu khai báo; mật độ *ta* đo phải lặp lại được từ ghi chép.
 
 ---
 
@@ -194,7 +194,7 @@ Sau khi đọc bài Viazovska ở Chương 2 (hoặc bảng tình trạng):
 
 ### E — Thể tích và phần "lãng phí" (mở rộng)
 
-Lập bảng hoặc vẽ đồ thị $$V_n$$ với $$n=1..20$$; liên hệ với trực giác về xếp cầu: nếu quả cầu có thể tích nhỏ so với khối lập phương, mật độ sẽ thay đổi thế nào? So sánh trực giác của bạn với bảng các cận đáng tin cậy (có trích dẫn).
+Lập bảng hoặc vẽ đồ thị $$V_n$$ với $$n=1..20$$; liên hệ với trực giác về xếp cầu: nếu quả cầu có thể tích nhỏ so với khối lập phương, mật độ sẽ thay đổi thế nào? So sánh trực giác với bảng các cận đáng tin cậy (có trích dẫn).
 
 **Tiêu chí:** bảng hoặc đồ thị + hai câu nối sự suy giảm thể tích với độ khó của bài toán xếp cầu.
 
@@ -203,7 +203,7 @@ Lập bảng hoặc vẽ đồ thị $$V_n$$ với $$n=1..20$$; liên hệ với
 ## 7. Danh sách kiểm tra theo tiêu chí chấm
 
 | ☐ | Mật độ lưới vuông và lục giác (bằng đồng xu hoặc mô phỏng) |
-| ☐ | Định nghĩa mật độ bằng lời của bạn |
+| ☐ | Định nghĩa mật độ bằng lời |
 | ☐ | Bảng cho chiều 2, 3, 8, 24 và các chiều khác |
 | ☐ | Một câu về hàm kỳ diệu / Cohn–Elkies |
 | ☐ | Nhật ký ít nhất 3 mục có ngày tháng |

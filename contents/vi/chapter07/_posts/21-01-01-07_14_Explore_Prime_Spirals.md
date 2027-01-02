@@ -9,7 +9,7 @@ categories:
 ---
 > **Lộ trình: Số nguyên tố và lớp đồng dư**  
 > **1.** [Số nguyên tố có dự đoán được không?]({{ site.baseurl }}/contents/vi/chapter07/07_04_Explore_Prime_Predictability/)  
-> **2. Bạn đang ở đây:** vẽ số nguyên tố trong toạ độ cực, giải thích 6 cánh, 44 cánh và 280 tia  
+> **2. Đang ở đây:** vẽ số nguyên tố trong toạ độ cực, giải thích 6 cánh, 44 cánh và 280 tia  
 > **3.** [Giả thuyết Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/)  
 > cần Python (numpy, matplotlib) và giấy bút.
 
@@ -169,7 +169,7 @@ for R in (400, 20_000, N):
     plt.axis("equal"); plt.axis("off"); plt.show()
 ```
 
-**B — Tìm phân số khác (20 phút).** Các phân số liên tục của $$2\pi$$ là $$6, \tfrac{19}{3}, \tfrac{25}{4}, \tfrac{44}{7}, \tfrac{333}{53}, \tfrac{710}{113}, \dots$$ Thử vẽ ở các mức thu phóng khác nhau. Mức nào cho thấy cấu trúc modulo 25 hay modulo 333? Tại sao các mẫu số $$3,4,53$$ ít khi thấy rõ?
+**B — Tìm phân số khác (20 phút).** Các phân số liên tục của $$2\pi$$ là $$6, \tfrac{19}{3}, \tfrac{25}{4}, \tfrac{44}{7}, \tfrac{333}{53}, \tfrac{710}{113}, \dots$$. Thử vẽ ở các mức thu phóng khác nhau. Mức nào cho thấy cấu trúc modulo 25 hay modulo 333? Tại sao các mẫu số $$3,4,53$$ ít khi thấy rõ?
 
 **C — Đếm theo lớp (15 phút).** Với $$m=44$$ và $$m=710$$, đếm $$\pi(x;m,a)$$ với $$x=10^4,10^5,6\cdot10^5$$. Tỷ lệ giữa cột cao nhất và thấp nhất thay đổi thế nào khi $$x$$ tăng?
 

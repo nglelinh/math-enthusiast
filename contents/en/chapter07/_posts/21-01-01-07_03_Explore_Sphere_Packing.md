@@ -101,7 +101,7 @@ $$
 | $$n=24$$ | Leech lattice — **Cohn–Kumar–Miller–Radchenko–Viazovska** |
 | generic $$n$$ | Mostly open; asymptotic bounds exist |
 
-The **$$E_8$$** and **Leech** lattices are miracles of symmetry: kissing numbers leap to **240** in dimension 8 and **196,560** in dimension 24. Viazovska constructed a radial “magic” function whose Fourier sign pattern matches the Cohn–Elkies linear programming bound *exactly* in dimension 8, proving optimality of $$E_8$$ among *all* packings (not only lattices).
+The **$$E_8$$** and **Leech** lattices are miracles of symmetry: kissing numbers leap to **240** in dimension 8 and **196,560** in dimension 24. Viazovska constructed a radial magic function whose Fourier sign pattern matches the Cohn–Elkies linear programming bound *exactly* in dimension 8, proving optimality of $$E_8$$ among *all* packings (not only lattices).
 
 ### 1.5 Cohn–Elkies in one paragraph
 

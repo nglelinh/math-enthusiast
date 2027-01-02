@@ -11,7 +11,7 @@ categories:
 > **Lộ trình học A — Kakeya (bước 3/3)**  
 > **1.** [Tổng quan ở Chương 1]({{ site.baseurl }}/contents/vi/chapter01/01_08_Kakeya_Conjecture/)  
 > **2.** [Bài Wang ở Chương 2]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/)  
-> **3. Bạn đang ở đây:** Bài thực hành Chương 7 (sổ thí nghiệm)  
+> **3. Đang ở đây:** Bài thực hành Chương 7 (sổ thí nghiệm)  
 > *Cần có trước:* đã học xong bước 1–2, hoặc ít nhất đã đọc bảng trạng thái ở Chương 1 và các mục 1–6 của bài Wang.
 
 Lấy một tam giác cân đáy $$b$$, chiều cao $$1$$ (diện tích $$b/2$$), cắt dọc theo đường trung tuyến thành hai tam giác nhỏ rồi trượt một nửa chồng lên nửa kia một đoạn: mọi đoạn thẳng độ dài $$1$$ nằm trong tam giác gốc vẫn được bảo toàn phương, nhưng diện tích hợp giảm mạnh. Lặp lại phép cắt–trượt này (cây Perron) làm diện tích tiến về $$0$$ dù tập hợp vẫn chứa một đoạn đơn vị theo mọi hướng trong một góc mở. Bài thực hành này tính trực tiếp diện tích qua từng bước cắt–trượt và đối chiếu độ đo Lebesgue với chiều Hausdorff.
@@ -24,7 +24,7 @@ Năm 1917, **Sōichi Kakeya** hỏi: vùng phẳng nhỏ nhất nào cho phép m
 
 Một **tập Kakeya (tập Besicovitch)** trong $$\mathbb{R}^n$$ chứa một đoạn thẳng dài 1 theo **mọi** hướng; đây là điều kiện **tĩnh**. **Abram Besicovitch** (khoảng 1919–1928) chứng minh rằng trong mặt phẳng tồn tại tập như vậy có **độ đo 0**: với mọi $$\varepsilon>0$$ có một tập diện tích $$<\varepsilon$$ vẫn chứa đủ mọi hướng, và qua giới hạn ta được tập có độ đo đúng bằng 0.
 
-Hai bài toán này liên quan nhưng không giống nhau. Có những vùng cho phép cây kim quay với diện tích **dương nhưng nhỏ tùy ý** (nhờ phép rút gọn của Pál và cách sắp xếp lại của Besicovitch — kỹ thuật trượt cây kim sang xa theo đường thẳng chỉ tốn diện tích nhỏ tùy ý rồi xoay một góc rất nhỏ). Tập Besicovitch có độ đo 0 là một đối tượng giới hạn, và không nhất thiết cho phép cây kim quay nửa vòng liên tục mà không ra khỏi tập. Trong mỗi thí nghiệm, hãy ghi rõ bạn đang trả lời câu hỏi nào.
+Hai bài toán này liên quan nhưng không giống nhau. Có những vùng cho phép cây kim quay với diện tích **dương nhưng nhỏ tùy ý** (nhờ phép rút gọn của Pál và cách sắp xếp lại của Besicovitch, kỹ thuật trượt cây kim sang xa theo đường thẳng chỉ tốn diện tích nhỏ tùy ý rồi xoay một góc rất nhỏ). Tập Besicovitch có độ đo 0 là một đối tượng giới hạn, và không nhất thiết cho phép cây kim quay nửa vòng liên tục mà không ra khỏi tập. Trong mỗi thí nghiệm, hãy ghi rõ ta đang trả lời câu hỏi nào.
 
 ### 1.2 Vì sao độ đo có thể bằng 0
 
@@ -40,10 +40,10 @@ Hai bài toán này liên quan nhưng không giống nhau. Có những vùng cho
 2. **Bước cắt đôi:** Cắt $$T$$ dọc theo đường cao $$x = 1$$ thành hai tam giác vuông bằng nhau:
    - $$T_1$$ có 3 đỉnh $$(0,0), (1,0), (1,1)$$, mô tả bởi bất đẳng thức $$0 \le y \le x \le 1$$, diện tích $$1/2$$.
    - $$T_2$$ có 3 đỉnh $$(1,0), (2,0), (1,1)$$, diện tích $$1/2$$.
-3. **Bước trượt chồng lấn:** Giữ nguyên $$T_1$$, và **trượt $$T_2$$ sang trái đúng 1 đơn vị** để đáy của nó nằm đè khít lên đoạn $$[0, 1]$$ Gọi tam giác mới là $$T_2'$$:
+3. **Bước trượt chồng lấn:** Giữ nguyên $$T_1$$, và **trượt $$T_2$$ sang trái đúng 1 đơn vị** để đáy của nó nằm đè khít lên đoạn $$[0, 1]$$. Gọi tam giác mới là $$T_2'$$:
    - 3 đỉnh của $$T_2'$$ là $$(0,0), (1,0), (0,1)$$, mô tả bởi $$0 \le y \le 1 - x$$ với $$0 \le x \le 1$$.
    - Vì phép tịnh tiến song song **không làm đổi hướng của bất kỳ đoạn thẳng nào**, tập hợp mới $$E_1 = T_1 \cup T_2'$$ vẫn chứa trọn vẹn mọi hướng từ $$-45^\circ$$ đến $$+45^\circ$$
-4. **Tính diện tích mới bằng tay:** Phần giao nhau $$T_1 \cap T_2'$$ là tập các điểm thỏa mãn đồng thời $$y \le x$$ và $$y \le 1 - x$$ trên $$[0, 1]$$ — đó chính là một tam giác cân có đáy $$[0, 1]$$ (độ dài $$1$$) và đỉnh giao nhau tại $$(1/2, 1/2)$$ (chiều cao $$1/2$$). Do đó:
+4. **Tính diện tích mới bằng tay:** Phần giao nhau $$T_1 \cap T_2'$$ là tập các điểm thỏa mãn đồng thời $$y \le x$$ và $$y \le 1 - x$$ trên $$[0, 1]$$. Đó chính là một tam giác cân có đáy $$[0, 1]$$ (độ dài $$1$$) và đỉnh giao nhau tại $$(1/2, 1/2)$$ (chiều cao $$1/2$$). Do đó:
    $$
    \operatorname{Area}(T_1 \cap T_2') = \frac{1}{2} \times 1 \times \frac{1}{2} = \frac{1}{4},
    $$
@@ -52,7 +52,7 @@ Hai bài toán này liên quan nhưng không giống nhau. Có những vùng cho
    \operatorname{Area}(T_1 \cup T_2') = \frac{1}{2} + \frac{1}{2} - \frac{1}{4} = \frac{3}{4} = 0.75.
    $$
 
-Chỉ sau **một nhát cắt và một cú trượt**, bạn đã giảm ngay **25% diện tích** mà không đánh mất một độ góc nào. Nếu tiếp tục chia nhỏ đáy thành $$2^k$$ tam giác mảnh và trượt chồng chúng theo quy tắc **cây Perron** (giống như xếp các nan mành sáo đan chéo nhau), tổng diện tích có thể co nhỏ hơn bất kỳ $$\varepsilon > 0$$ nào (giảm chậm theo cỡ $$1/\log k$$). Ghép ba cây Perron thành hình "con cá" để phủ đủ $$180^\circ$$, ta thu được vùng quay cây kim có diện tích nhỏ tùy ý.
+Chỉ sau **một nhát cắt và một cú trượt**, ta đã giảm ngay **25% diện tích** mà không đánh mất một độ góc nào. Nếu tiếp tục chia nhỏ đáy thành $$2^k$$ tam giác mảnh và trượt chồng chúng theo quy tắc **cây Perron** (giống như xếp các nan mành sáo đan chéo nhau), tổng diện tích có thể co nhỏ hơn bất kỳ $$\varepsilon > 0$$ nào (giảm chậm theo cỡ $$1/\log k$$). Ghép ba cây Perron thành hình "con cá" để phủ đủ $$180^\circ$$, ta thu được vùng quay cây kim có diện tích nhỏ tùy ý.
 
 <div class="textbook-statement" markdown="1">
 **Ý chính.** Chồng lấn không phải là lỗi; đó là cơ chế hình học để tiết kiệm diện tích.
@@ -66,7 +66,7 @@ $$
 \lvert E\rvert = 0 \quad\text{có thể, nhưng}\quad \dim_H(E) = 2.
 $$
 
-Đây là điều nghịch lý đầu tiên: **diện tích bằng 0 nhưng số chiều vẫn đầy đủ**. **Số chiều Minkowski** (đếm hộp) dễ ước lượng bằng thực nghiệm hơn: phủ tập bằng các hộp cạnh $$r$$ và xem số hộp $$N(r)$$ tăng theo quy luật nào khi $$r\to 0$$, cụ thể $$\dim_M(E) = \lim_{r\to 0} \frac{\log N(r)}{\log(1/r)}$$. Ví dụ, với một đoạn thẳng dài 1, $$N(r) \approx 1/r$$ nên số chiều là 1; với một hình vuông cạnh 1, $$N(r) \approx 1/r^2$$ nên số chiều là 2. Điều kỳ lạ của tập Kakeya trong mặt phẳng là dù tổng diện tích $$N(r)\cdot r^2$$ có thể nhỏ tùy ý (chẳng hạn giảm chậm như $$1/\log(1/r)$$), số hộp $$N(r)$$ vẫn phải lớn cỡ $$r^{-2}/\log(1/r)$$, khiến số mũ tiệm cận vẫn đúng bằng $$2$$ Số chiều Hausdorff là khái niệm tinh hơn, xây dựng từ lý thuyết độ đo. Với nhiều tập "đủ đẹp", hai số chiều này bằng nhau; lý thuyết Kakeya nghiên cứu cẩn thận cả hai.
+Đây là điều nghịch lý đầu tiên: **diện tích bằng 0 nhưng số chiều vẫn đầy đủ**. **Số chiều Minkowski** (đếm hộp) dễ ước lượng bằng thực nghiệm hơn: phủ tập bằng các hộp cạnh $$r$$ và xem số hộp $$N(r)$$ tăng theo quy luật nào khi $$r\to 0$$, cụ thể $$\dim_M(E) = \lim_{r\to 0} \frac{\log N(r)}{\log(1/r)}$$. Ví dụ, với một đoạn thẳng dài 1, $$N(r) \approx 1/r$$ nên số chiều là 1; với một hình vuông cạnh 1, $$N(r) \approx 1/r^2$$ nên số chiều là 2. Điểm đặc biệt của tập Kakeya trong mặt phẳng là dù tổng diện tích $$N(r)\cdot r^2$$ có thể nhỏ tùy ý (chẳng hạn giảm chậm như $$1/\log(1/r)$$), số hộp $$N(r)$$ vẫn phải lớn cỡ $$r^{-2}/\log(1/r)$$, khiến số mũ tiệm cận vẫn đúng bằng $$2$$. Số chiều Hausdorff là khái niệm tinh hơn, xây dựng từ lý thuyết độ đo. Với nhiều tập "đủ đẹp", hai số chiều này bằng nhau; lý thuyết Kakeya nghiên cứu cẩn thận cả hai.
 
 > **Thể tích bằng 0 không bắt buộc số chiều phải nhỏ hơn số chiều của không gian chứa nó.**  
 > Một tập trong $$\mathbb{R}^3$$ có thể có độ đo 0 nhưng vẫn có số chiều Minkowski bằng 3.
@@ -83,7 +83,7 @@ $$
 | $$n=3$$ | Đã chứng minh: **Wang–Zahl (2025)** |
 | $$n\ge 4$$ | Còn mở ở dạng đầy đủ; đã có một số cận dưới |
 
-Kết quả Wang–Zahl là bài chính về giải tích điều hòa ở Chương 2: các ước lượng **ống độ dày δ** ở nhiều tỷ lệ, các tính chất tụ cụm, tính "gần phẳng" và "dạng hạt", cùng kỹ thuật decoupling, buộc mọi cấu hình hướng cực đoan phải có số chiều cao. Bài thực hành không chứng minh định lý này; mục đích là để bạn **cảm nhận** được sự chênh lệch giữa độ đo và số chiều, và ghi đúng tình trạng hiện nay.
+Kết quả Wang–Zahl là bài chính về giải tích điều hòa ở Chương 2: các ước lượng **ống độ dày δ** ở nhiều tỷ lệ, các tính chất tụ cụm, tính "gần phẳng" và "dạng hạt", cùng kỹ thuật decoupling, buộc mọi cấu hình hướng cực đoan phải có số chiều cao. Bài thực hành không chứng minh định lý này; mục đích là để ta **cảm nhận** được sự chênh lệch giữa độ đo và số chiều, và ghi đúng tình trạng hiện nay.
 
 ---
 
@@ -94,7 +94,7 @@ Kết quả Wang–Zahl là bài chính về giải tích điều hòa ở Chư�
 | **Định lý** | Đã có chứng minh, có trích dẫn | Davies: số chiều 2 trong mặt phẳng |
 | **Giả thuyết** | Còn mở | Kakeya dạng đầy đủ cho $$n\ge 4$$ |
 | **Cách dựng** | Một đối tượng cụ thể | Mô phỏng lưới với 36 hướng |
-| **Quan sát** | Điều *bạn* thấy trong trường hợp hữu hạn | Số ô bị phủ tăng chậm hơn số hướng |
+| **Quan sát** | Điều *ta* thấy trong trường hợp hữu hạn | Số ô bị phủ tăng chậm hơn số hướng |
 
 Thành công của bài thực hành **không** phải là "chứng minh lại Wang–Zahl". Thành công là tạo ra sản phẩm và nhật ký mà người khác có thể kiểm tra lại.
 
@@ -102,7 +102,7 @@ Thành công của bài thực hành **không** phải là "chứng minh lại W
 
 1. Ít nhất một hình vẽ hoặc chương trình với từ 12 hướng trở lên, có đo lượng "mực" (diện tích hoặc số ô lưới).  
 2. Hai định nghĩa về "nhỏ" (bản 1 trước khi đọc, bản 2 sau khi đọc Besicovitch/Davies).  
-3. Bảng trạng thái cho chiều 2, 3 và ≥4 viết bằng lời của bạn.  
+3. Bảng trạng thái cho chiều 2, 3 và ≥4 viết bằng lời.  
 4. Một **trực giác sai** đã được sửa.  
 5. Một câu nối ống δ hoặc Fourier (dù còn mơ hồ) với lý do vì sao số chiều quan trọng.
 
@@ -114,7 +114,7 @@ Mỗi mục gồm: **Ngày · Ý định · Việc đã làm · Kết quả · N
 
 Thất bại cũng được tính. Ví dụ một mục nhật ký tốt: "Thử đặt các đoạn ngẫu nhiên thì phủ gần hết hình vuông; chuyển sang cách buộc các đoạn dùng chung vùng gần gốc."
 
-**Dùng AI.** Được phép dùng để hỗ trợ viết mã hoặc tìm tài liệu nếu ghi rõ; nhật ký thí nghiệm và phần diễn giải phải do bạn tự viết.
+**Dùng AI.** Được phép dùng để hỗ trợ viết mã hoặc tìm tài liệu nếu ghi rõ; nhật ký thí nghiệm và phần diễn giải phải do ta tự viết.
 
 ---
 
@@ -140,7 +140,7 @@ Viết nửa trang đối thoại giữa hai nhân vật:
 
 Sau đó trả lời: bài toán "diện tích nhỏ nhất để quay nửa vòng liên tục" có giống bài toán "tập Besicovitch có số chiều nhỏ nhất" không? Dẫn một câu từ Chương 1 hoặc Chương 2 để hỗ trợ.
 
-**Tiêu chí:** một bảng do bạn tự lập, tách rõ hai bài toán.
+**Tiêu chí:** một bảng do ta tự lập, tách rõ hai bài toán.
 
 ### C — Mô phỏng trên lưới (30–90 phút)
 
