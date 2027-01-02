@@ -147,7 +147,7 @@ Linear algebra, representation-ish structure of Fourier sampling over abelian gr
 
 ### Why mathematics
 
-Temporal logics, decision procedures, SMT solvers, abstract interpretation, and proof assistants (Coq, Lean, Isabelle, …) are logic and algorithms braided together. The math–CS border includes both undecidability barriers and spectacular successes on chips, compilers, and increasingly cryptographic protocols and distributed systems.
+Temporal logics, decision procedures, SMT solvers, abstract interpretation, and proof assistants (Coq, Lean, Isabelle, …) are logic and algorithms braided together. The math–CS border includes both undecidability barriers and major successes on chips, compilers, and increasingly cryptographic protocols and distributed systems.
 
 ### Links within the collection
 

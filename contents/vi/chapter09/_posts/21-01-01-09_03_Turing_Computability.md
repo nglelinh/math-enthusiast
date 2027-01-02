@@ -7,9 +7,9 @@ lang: vi
 categories:
 - chapter09
 ---
-Năm 1928, nhà toán học vĩ đại David Hilbert đứng trước Đại hội Toán học Quốc tế với một giấc mơ lạc quan: liệu có tồn tại một **thủ tục máy móc** — thứ mà bất kỳ ai làm theo từng bước mù quáng cũng thực hiện được — để nhập vào một phát biểu toán học bất kỳ rồi nhận ra câu trả lời dứt khoát *Đúng* hay *Sai* không? Người Đức gọi đó là **Entscheidungsproblem** (Bài toán Quyết định). Tám năm sau, năm **1936**, khi chưa có chiếc máy tính điện tử hiện đại nào ra đời, chàng trai 23 tuổi **Alan Turing** đã khép lại giấc mơ ấy bằng bài báo kinh điển *On Computable Numbers, with an Application to the Entscheidungsproblem*.
+Năm 1928, nhà toán học David Hilbert đứng trước Đại hội Toán học Quốc tế với một giấc mơ lạc quan: liệu có tồn tại một **thủ tục máy móc**, thứ mà bất kỳ ai làm theo từng bước mù quáng cũng thực hiện được, để nhập vào một phát biểu toán học bất kỳ rồi nhận ra câu trả lời dứt khoát *Đúng* hay *Sai* không? Người Đức gọi đó là **Entscheidungsproblem** (Bài toán Quyết định). Tám năm sau, năm **1936**, khi chưa có chiếc máy tính điện tử hiện đại nào ra đời, chàng trai 23 tuổi **Alan Turing** đã khép lại giấc mơ ấy bằng bài báo kinh điển *On Computable Numbers, with an Application to the Entscheidungsproblem*.
 
-Turing không ngồi chế tạo một chiếc máy tính xách tay. Ông làm một việc toán học táo bạo hơn nhiều: lần đầu tiên **định nghĩa chặt chẽ** thế nào là một "thủ tục tính toán hữu hạn bước" thông qua mô hình chiếc máy dùng băng giấy, xây dựng **máy phổ quát** (hạt nhân của khái niệm phần mềm ngày nay), rồi chứng minh bằng một cú lật đường chéo cực kỳ sắc bén rằng **Bài toán Dừng là không thể giải quyết được bằng bất kỳ thuật toán nào**. Cùng thời điểm đó, Alonzo Church (với phép tính lambda), Kleene và Post cũng đi tới đúng cùng một lớp hàm — hội tụ thành **Luận đề Church–Turing**. Bài học này đi theo dấu chân ý tưởng năm 1936 ấy, nối sang đường chéo Cantor, bất toàn Gödel và ranh giới với P vs NP. Liên kết: [Giải Turing là gì?]({{ site.baseurl }}/contents/vi/chapter09/09_02_What_Is_Turing_Award/), [Định lý bất toàn Gödel]({{ site.baseurl }}/contents/vi/chapter05/05_04_Godel_Incompleteness/), [Đường chéo Cantor]({{ site.baseurl }}/contents/vi/chapter05/05_03_Cantor_Diagonal/), [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/).
+Turing không ngồi chế tạo một chiếc máy tính xách tay. Ông làm một việc toán học táo bạo hơn nhiều: lần đầu tiên **định nghĩa chặt chẽ** thế nào là một "thủ tục tính toán hữu hạn bước" thông qua mô hình chiếc máy dùng băng giấy, xây dựng **máy phổ quát** (hạt nhân của khái niệm phần mềm ngày nay), rồi chứng minh bằng một cú lật đường chéo cực kỳ sắc bén rằng **Bài toán Dừng là không thể giải quyết được bằng bất kỳ thuật toán nào**. Cùng thời điểm đó, Alonzo Church (với phép tính lambda), Kleene và Post cũng đi tới đúng cùng một lớp hàm, hội tụ thành **Luận đề Church–Turing**. Bài học này đi theo dấu chân ý tưởng năm 1936 ấy, nối sang đường chéo Cantor, bất toàn Gödel và ranh giới với P vs NP. Liên kết: [Giải Turing là gì?]({{ site.baseurl }}/contents/vi/chapter09/09_02_What_Is_Turing_Award/), [Định lý bất toàn Gödel]({{ site.baseurl }}/contents/vi/chapter05/05_04_Godel_Incompleteness/), [Đường chéo Cantor]({{ site.baseurl }}/contents/vi/chapter05/05_03_Cantor_Diagonal/), [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/).
 
 ---
 
@@ -24,7 +24,7 @@ Turing chọn hình ảnh máy với:
 - **trạng thái hữu hạn** kiểm soát hành vi;  
 - **bảng chuyển** hữu hạn: từ (trạng thái, ký hiệu đang đọc) sang (ký hiệu viết, hướng dịch, trạng thái mới).
 
-Máy bắt đầu trên input hữu hạn, chạy theo bảng chuyển. Nó có thể **dừng** với output, hoặc **chạy mãi**. Một ngôn ngữ $$L\subseteq\{0,1\}^*$$ **quyết định được** nếu có máy luôn dừng và chấp nhận đúng các xâu thuộc $$L$$. Một hàm **tính được** nếu có máy, trên mọi input hợp lệ, dừng và in giá trị đúng.
+Máy bắt đầu trên đầu vào hữu hạn, chạy theo bảng chuyển. Nó có thể **dừng** với đầu ra, hoặc **chạy mãi**. Một ngôn ngữ $$L\subseteq\{0,1\}^*$$ **quyết định được** nếu có máy luôn dừng và chấp nhận đúng các xâu thuộc $$L$$. Một hàm **tính được** nếu có máy, trên mọi đầu vào hợp lệ, dừng và in giá trị đúng.
 
 ### Ví dụ làm từng bước 1: Tự chạy một Máy Turing cộng 1 vào số nhị phân `1011` ($$11 \to 12$$)
 
@@ -38,27 +38,27 @@ Hãy theo dõi từng nhịp đồng hồ trên dải băng chứa `1011_` (đ�
 3. Đọc `1` → ghi `0`, lùi trái: `1[0]00` (vẫn `CộngNhớ`).
 4. Đọc `0` → ghi `1`, dừng: `1100` ($$12_{10}$$) — **chính xác 100%.**
 
-Mô hình cố ý nghèo nàn về kỹ thuật — không cache, không GPU — nhưng giàu về nguyên lý: mọi thuật toán viết bằng Python hay C++ đều mô phỏng được bằng máy Turing. Đó là điểm mạnh toán học: tính **không quyết định được** là giới hạn bản chất, không phụ thuộc ngôn ngữ lập trình.
+Mô hình cố ý nghèo nàn về kỹ thuật, không cache, không GPU, nhưng giàu về nguyên lý: mọi thuật toán viết bằng Python hay C++ đều mô phỏng được bằng máy Turing. Đó là điểm mạnh toán học: tính **không quyết định được** là giới hạn bản chất, không phụ thuộc ngôn ngữ lập trình.
 
 ---
 
 ## 2. Máy phổ quát và ý tưởng phần mềm
 
-Turing chỉ ra tồn tại **máy phổ quát** $$U$$: khi được cung cấp mô tả mã hóa $$\langle M\rangle$$ của một máy $$M$$ cùng input $$x$$, $$U$$ mô phỏng hành vi của $$M$$ trên $$x$$. Nói không hình thức:
+Turing chỉ ra tồn tại **máy phổ quát** $$U$$: khi được cung cấp mô tả mã hóa $$\langle M\rangle$$ của một máy $$M$$ cùng đầu vào $$x$$, $$U$$ mô phỏng hành vi của $$M$$ trên $$x$$. Nói không hình thức:
 
 $$
 U\big(\langle M\rangle, x\big) \;\text{mô phỏng}\; M(x).
 $$
 
-Đây là hạt nhân khái niệm của **chương trình như dữ liệu**. Trước Turing, muốn giải một bài toán mới, người ta thường phải lắp ráp hoặc đấu dây lại một cỗ máy mới (giống máy cộng cơ khí chỉ biết cộng). Máy phổ quát đảo ngược tư duy đó: **phần cứng cố định; phần mềm chỉ là một chuỗi bit mô tả bảng chuyển; máy phổ quát đọc chuỗi bit đó và biến thân thành bất kỳ cỗ máy nào**. Lịch sử kỹ thuật sau này—kiến trúc von Neumann, hệ điều hành, trình thông dịch Python, máy ảo, container—đều là hiện thực hóa kỹ nghệ của ý tưởng đã có trong bài báo năm 1936.
+Đây là hạt nhân khái niệm của **chương trình như dữ liệu**. Trước Turing, muốn giải một bài toán mới, người ta thường phải lắp ráp hoặc đấu dây lại một cỗ máy mới (giống máy cộng cơ khí chỉ biết cộng). Máy phổ quát đảo ngược tư duy đó: **phần cứng cố định; phần mềm chỉ là một chuỗi bit mô tả bảng chuyển; máy phổ quát đọc chuỗi bit đó và biến thân thành bất kỳ cỗ máy nào**. Lịch sử kỹ thuật sau này, kiến trúc von Neumann, hệ điều hành, trình thông dịch Python, máy ảo, container, đều là hiện thực hóa kỹ nghệ của ý tưởng đã có trong bài báo năm 1936.
 
-Hệ quả triết học–toán: lớp hàm tính được **không** phụ thuộc việc ta “mua thêm opcode.” Thêm cú pháp ngôn ngữ lập trình không vượt ra ngoài lớp đệ quy (recursive functions) nếu vẫn trong khuôn khổ thuật toán chuẩn. Muốn vượt, phải đổi mô hình theo hướng khác (oracle, không tất định với tài nguyên, lượng tử với chi phí khác, v.v.)—và ngay cả khi đó, câu chuyện **bất khả quyết định** vẫn còn nhiều biến thể.
+Hệ quả triết học–toán: lớp hàm tính được **không** phụ thuộc việc ta “mua thêm opcode.” Thêm cú pháp ngôn ngữ lập trình không vượt ra ngoài lớp đệ quy (recursive functions) nếu vẫn trong khuôn khổ thuật toán chuẩn. Muốn vượt, phải đổi mô hình theo hướng khác (oracle, không tất định với tài nguyên, lượng tử với chi phí khác, v.v.), và ngay cả khi đó, câu chuyện **bất khả quyết định** vẫn còn nhiều biến thể.
 
 ---
 
 ## 3. Bài toán dừng
 
-**Bài toán dừng (halting problem).** Cho mô tả máy $$\langle M\rangle$$ và input $$x$$, hỏi: $$M$$ có dừng trên $$x$$ không?
+**Bài toán dừng (halting problem).** Cho mô tả máy $$\langle M\rangle$$ và đầu vào $$x$$, hỏi: $$M$$ có dừng trên $$x$$ không?
 
 <div class="textbook-theorem" markdown="1">
 **Định lý (Turing).** Không tồn tại máy Turing $$H$$ quyết định đúng bài toán dừng cho mọi cặp $$(\langle M\rangle, x)$$.
@@ -81,8 +81,8 @@ Dưới đây là mạch lập luận 4 bước khiến cỗ máy tiên tri $$H$
 1. **Giả sử phản chứng có tiên tri $$H$$:** giả sử tồn tại chương trình $$H(\langle M\rangle, x)$$ luôn dừng và in `1` nếu $$M(x)$$ dừng, in `0` nếu $$M(x)$$ lặp vô hạn (tức là $$H$$ điền được chính xác toàn bộ bảng trên).
 2. **Dựng máy nghịch đảo $$D$$ lật ngược đường chéo:** nhận đầu vào là mã nguồn $$\langle M\rangle$$, máy $$D$$ gọi $$H(\langle M\rangle, \langle M\rangle)$$ để xem ô trên đường chéo chính, rồi làm **ngược lại hoàn toàn**: nếu $$H$$ báo `Dừng` thì $$D$$ cố tình chạy vòng lặp vô hạn; nếu $$H$$ báo `Lặp` thì $$D$$ lập tức `Dừng`.
 3. **Đặt chính $$D$$ vào làm đầu vào cho $$D$$ (ô đường chéo $$D(\langle D\rangle)$$):** vì $$D$$ cũng là một chương trình hợp lệ, nó phải xuất hiện đâu đó ở một hàng trong bảng. Nhưng tại ô $$(D, \langle D\rangle)$$:
-   - Nếu $$D(\langle D\rangle)$$ **dừng**, thì theo định nghĩa, $$H$$ phải báo `Dừng` → buộc $$D$$ phải **lặp vô hạn** (mâu thuẫn.).
-   - Nếu $$D(\langle D\rangle)$$ **lặp vô hạn**, thì $$H$$ phải báo `Lặp` → buộc $$D$$ phải **dừng** (mâu thuẫn.).
+   - Nếu $$D(\langle D\rangle)$$ **dừng**, thì theo định nghĩa, $$H$$ phải báo `Dừng` → buộc $$D$$ phải **lặp vô hạn** (mâu thuẫn).
+   - Nếu $$D(\langle D\rangle)$$ **lặp vô hạn**, thì $$H$$ phải báo `Lặp` → buộc $$D$$ phải **dừng** (mâu thuẫn).
 4. **Kết luận:** mâu thuẫn chỉ có thể đến từ giả định ban đầu — chương trình tiên tri $$H$$ **tuyệt đối không tồn tại**.
 
 **Kiểm tra nhanh.** Chú ý sự giống nhau đáng chú ý với **đường chéo Cantor** (chứng minh số thực không đếm được) và **định lý bất toàn Gödel** (câu tự tham chiếu "tôi không chứng minh được"): cả ba đều dùng chung một động tác lật ngược trên đường chéo để thoát khỏi mọi danh sách bao trùm.
@@ -99,25 +99,25 @@ Video dài khoảng 2 phút 31 giây (có thuyết minh tiếng Việt giọng A
 
 ## 4. Họ hàng bất khả quyết định
 
-Một khi bài toán dừng không quyết định được, hàng loạt bài toán khác **quy về** nó (reduction theo nghĩa tính được): nếu ta quyết định được bài $$A$$ thì ta quyết định được bài dừng—do đó $$A$$ cũng không quyết định được. (Định lý Rice thậm chí còn khái quát hóa hiệu quả: *mọi* tính chất không tầm thường về hành vi vào–ra của chương trình đều không quyết định được.)
+Một khi bài toán dừng không quyết định được, hàng loạt bài toán khác **quy về** nó (reduction theo nghĩa tính được): nếu ta quyết định được bài $$A$$ thì ta quyết định được bài dừng, do đó $$A$$ cũng không quyết định được. (Định lý Rice thậm chí còn khái quát hóa hiệu quả: *mọi* tính chất không tầm thường về hành vi vào–ra của chương trình đều không quyết định được.)
 
 Một số ví dụ cổ điển (nêu ở mức ý tưởng):
 
-- **Bài toán trống (emptiness)** cho một số lớp máy/chương trình đủ mạnh: “chương trình có bao giờ chấp nhận input nào không?”  
-- **Bài toán tương đương** chương trình: “hai chương trình có cùng hành vi trên mọi input không?” (đây là lý do không thể có trình tối ưu hóa mã nguồn hoàn hảo tuyệt đối.).  
-- **Bài toán dừng với input rỗng.**  
+- **Bài toán trống (emptiness)** cho một số lớp máy/chương trình đủ mạnh: “chương trình có bao giờ chấp nhận đầu vào nào không?”  
+- **Bài toán tương đương** chương trình: “hai chương trình có cùng hành vi trên mọi đầu vào không?” (đây là lý do không thể có trình tối ưu hóa mã nguồn hoàn hảo tuyệt đối).  
+- **Bài toán dừng với đầu vào rỗng.**  
 - Trong logic: tính thỏa mãn của một số lớp công thức đủ biểu đạt (liên hệ Entscheidungsproblem).  
-- Trong hình học rời rạc: **lát Wang** toàn phẳng—Berger chứng minh bất khả quyết định bằng cách nhúng mô phỏng tính toán vào quy tắc màu cạnh; xem hương vị ở [Lát gạch]({{ site.baseurl }}/contents/vi/chapter04/04_10_Tilings/).
+- Trong hình học rời rạc: **lát Wang** toàn phẳng, Berger chứng minh bất khả quyết định bằng cách nhúng mô phỏng tính toán vào quy tắc màu cạnh; xem hương vị ở [Lát gạch]({{ site.baseurl }}/contents/vi/chapter04/04_10_Tilings/).
 
-Reduction ở tầng tính được khác reduction poly-time ở tầng NP-đầy đủ, nhưng **tinh thần** giống nhau: chuyển độ khó từ bài đã biết sang bài mới, bảo toàn câu trả lời có/không.
+Phép quy dẫn ở tầng tính được khác phép quy dẫn thời gian đa thức ở tầng NP-đầy đủ, nhưng **tinh thần** giống nhau: chuyển độ khó từ bài đã biết sang bài mới, bảo toàn câu trả lời có/không.
 
 ---
 
 ## 5. Số tính được và Church–Turing
 
-**Số thực tính được** có thủ tục in chữ số/xấp xỉ theo yêu cầu (như $$\pi, e, \sqrt{2}$$). Chỉ đếm được nhiều chương trình (vì mỗi chương trình là một chuỗi ký tự hữu hạn), trong khi $$\mathbb{R}$$ không đếm được—hầu hết số thực trên trục số là **không tính được** ([vô hạn]({{ site.baseurl }}/contents/vi/chapter04/04_02_Infinity/), [Cantor]({{ site.baseurl }}/contents/vi/chapter05/05_03_Cantor_Diagonal/)). Tồn tại cổ điển ≠ tồn tại **có thuật toán**.
+**Số thực tính được** có thủ tục in chữ số/xấp xỉ theo yêu cầu (như $$\pi, e, \sqrt{2}$$). Chỉ đếm được nhiều chương trình (vì mỗi chương trình là một chuỗi ký tự hữu hạn), trong khi $$\mathbb{R}$$ không đếm được, hầu hết số thực trên trục số là **không tính được** ([vô hạn]({{ site.baseurl }}/contents/vi/chapter04/04_02_Infinity/), [Cantor]({{ site.baseurl }}/contents/vi/chapter05/05_03_Cantor_Diagonal/)). Tồn tại cổ điển ≠ tồn tại **có thuật toán**.
 
-**Luận đề Church–Turing:** “thuật toán” trực giác trùng máy Turing / lambda / đệ quy mu—tuyên bố mô hình đã kiểm chứng bằng tương đương nhiều hình thức, không phải định lý ZFC thông thường. Máy lượng tử **không** phá luận đề về lớp hàm tính được; chúng nhắm tăng tốc (BQP), không tính hàm không đệ quy. Xem [thông tin lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_03_Quantum_Information/).
+**Luận đề Church–Turing:** “thuật toán” trực giác trùng máy Turing / lambda / đệ quy mu, tuyên bố mô hình đã kiểm chứng bằng tương đương nhiều hình thức, không phải định lý ZFC thông thường. Máy lượng tử **không** phá luận đề về lớp hàm tính được; chúng nhắm tăng tốc (BQP), không tính hàm không đệ quy. Xem [thông tin lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_03_Quantum_Information/).
 
 ---
 
@@ -129,7 +129,7 @@ Ba tầng hay bị trộn:
 |------|-------------------|--------|
 | **Logic / bất toàn** | Lý thuyết có chứng minh mọi chân lý không? | Gödel: hệ đủ mạnh nhất quán thì bất toàn |
 | **Tính được** | Có thuật toán nào (không giới hạn thời gian) không? | Bài toán dừng: không |
-| **Độ phức tạp** | Có thuật toán **hiệu quả** (poly-time, …) không? | P vs NP: mở |
+| **Độ phức tạp** | Có thuật toán **hiệu quả** (thời gian đa thức, …) không? | P vs NP: mở |
 
 Bài toán có thể **quyết định được** nhưng **không biết** có nằm trong P hay không; hoặc nằm ngoài P dưới giả thuyết chuẩn; hoặc quyết định được trong lý thuyết nhưng thời gian khổng lồ. Ngược lại, bất khả quyết định là chặn tuyệt đối trong mô hình: không phải “chờ máy nhanh hơn.”
 

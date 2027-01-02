@@ -39,7 +39,7 @@ $$
 
 with weight matrix $$W$$, bias $$b$$, and nonlinearity $$\sigma$$ applied coordinatewise (ReLU, GELU, sigmoid, …). A network of depth $$L$$ composes such maps (with architectural variants: residual links $$x\mapsto x+f_\theta(x)$$, normalizations, attention blocks).
 
-### Function class, not magic
+### A function class, not a mysterious force
 
 For fixed architecture, the net defines a parametric family $$f_\theta$$. Universal approximation theorems say shallow nets with enough width can approximate broad continuous function classes on compact sets—but existence of parameters is not efficient learnability. Depth can improve representation efficiency for some compositional target functions; proving *which* real tasks require depth remains a living theory problem.
 
@@ -67,7 +67,7 @@ $$
 
 ### Worked Example (Step by Step): Hand-Running One Backprop Step and One $$2\times 2$$ Convolution
 
-To see firsthand that neural networks contain zero magic, execute both core calculations by hand:
+To see firsthand that neural networks involve no mysterious ingredient, execute both core calculations by hand:
 
 **Part A — One training step of a 2-layer ReLU network via backpropagation.** Take input $$x = 2$$, target $$y = 1$$, initial weights $$w_1 = 0.5$$ and $$w_2 = 1.5$$ (omitting biases), hidden activation $$\mathrm{ReLU}(z) = \max(0, z)$$, and squared loss $$L = \tfrac{1}{2}(\hat{y} - y)^2$$:
 

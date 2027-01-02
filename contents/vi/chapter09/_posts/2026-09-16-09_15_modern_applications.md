@@ -8,7 +8,7 @@ categories:
 - chapter09
 lesson_type: optional
 ---
-Nếu một nhà khoa học máy tính từ năm 2018 — đúng năm bộ ba học sâu nhận Giải Turing — bước vào phòng thí nghiệm năm 2025, họ sẽ bất ngờ trước ba cảnh tượng diễn ra song song. Ở phòng thứ nhất, các kỹ sư không còn đua nhau bơm kích thước mô hình ngôn ngữ lớn nhất có thể, mà tính toán cực kỳ chi li cách chia một ngân sách phép tính (FLOPs) cố định giữa số tham số và lượng dữ liệu theo **quy luật Chinchilla**. Ở phòng thứ hai, một tác nhân học tăng cường mang tên **AlphaProof** ngồi viết chứng minh toán học cho đề thi Olympic Toán Quốc tế (IMO) bằng ngôn ngữ hình thức **Lean** — và từng dòng suy luận đều bị hạt nhân logic kiểm duyệt gắt gao không thể "ảo giác". Ở phòng thứ ba, kiến trúc **Transformer** không chỉ dự đoán từ tiếp theo mà còn đang học cách ước lượng kết quả *phản thực* cho bệnh nhân theo từng ngày điều trị, đưa tinh thần nhân quả của Pearl vào chuỗi thời gian sâu.
+Nếu một nhà khoa học máy tính từ năm 2018, đúng năm bộ ba học sâu nhận Giải Turing, bước vào phòng thí nghiệm năm 2025, họ sẽ thấy ba cảnh tượng diễn ra song song. Ở phòng thứ nhất, các kỹ sư không còn đua nhau bơm kích thước mô hình ngôn ngữ lớn nhất có thể, mà tính toán cực kỳ chi li cách chia một ngân sách phép tính (FLOPs) cố định giữa số tham số và lượng dữ liệu theo **quy luật Chinchilla**. Ở phòng thứ hai, một tác nhân học tăng cường mang tên **AlphaProof** ngồi viết chứng minh toán học cho đề thi Olympic Toán Quốc tế (IMO) bằng ngôn ngữ hình thức **Lean**, và từng dòng suy luận đều bị hạt nhân logic kiểm duyệt gắt gao không thể "ảo giác". Ở phòng thứ ba, kiến trúc **Transformer** không chỉ dự đoán từ tiếp theo mà còn đang học cách ước lượng kết quả *phản thực* cho bệnh nhân theo từng ngày điều trị, đưa tinh thần nhân quả của Pearl vào chuỗi thời gian sâu.
 
 Bài đọc thêm này đóng vai trò một **bản cập nhật giai đoạn 2022–2026** bổ sung trực tiếp vào tấm bản đồ ở bài [Chủ đề hiện đại]({{ site.baseurl }}/contents/vi/chapter09/09_14_Modern_Themes/): không lặp lại các chủ đề về quyền riêng tư vi phân, mã sửa lỗi hay lượng tử, mà soi kính lúp vào chính ba điểm giao cắt mới mẻ ấy giữa tối ưu hóa, kiểm chứng hình thức và suy luận nhân quả.
 
@@ -21,8 +21,8 @@ Hoffmann và cộng sự (2022) coi số phép tính (FLOPs) là một ngân sá
 Hãy tự tay thực hiện hai phép tính ngắn để thấy các thuật ngữ hiện đại 2022–2026 bám chặt vào đại số và tối ưu hóa sơ cấp như thế nào:
 
 **Phần A — Chia một ngân sách GPU cố định $$C = 6 \times 10^{23}$$ FLOPs.** Với công thức gần đúng $$C \approx 6ND$$, ngân sách cố định tương đương ràng buộc tích $$N \cdot D = 10^{23}$$. Hãy so sánh hai chiến lược phân bổ trên cùng một hóa đơn tiền điện GPU:
-- **Chiến lược A (kiểu Gopher — bơm to mô hình):** Chọn $$N_A = 280 \times 10^9$$ tham số (280 tỉ). Khi đó lượng dữ liệu tối đa còn lại chỉ là $$D_A = \dfrac{10^{23}}{2{,}8 \times 10^{11}} \approx \mathbf{357 \times 10^9}$$ token — tức chỉ khoảng $$1{,}28$$ token cho mỗi tham số (mô hình "đói dữ liệu" nghiêm trọng.).
-- **Chiến lược B (kiểu Chinchilla — giữ tỷ lệ vàng $$D \approx 20N$$):** Thế $$D = 20N$$ vào $$N \cdot D = 10^{23}$$:
+- **Chiến lược A (kiểu Gopher, bơm to mô hình):** Chọn $$N_A = 280 \times 10^9$$ tham số (280 tỉ). Khi đó lượng dữ liệu tối đa còn lại chỉ là $$D_A = \dfrac{10^{23}}{2{,}8 \times 10^{11}} \approx \mathbf{357 \times 10^9}$$ token, tức chỉ khoảng $$1{,}28$$ token cho mỗi tham số (mô hình "đói dữ liệu" nghiêm trọng).
+- **Chiến lược B (kiểu Chinchilla, giữ tỷ lệ vàng $$D \approx 20N$$):** Thế $$D = 20N$$ vào $$N \cdot D = 10^{23}$$:
 
 $$
 20 N_B^2 = 10^{23} \implies N_B = \sqrt{5 \times 10^{21}} \approx \mathbf{70{,}7 \times 10^9\text{ tham số}} \quad (\approx 70\text{B}),
@@ -46,7 +46,7 @@ $$
 \mathrm{softmax}(0,\; 0,\; -\infty) = \left(\frac{1}{1+1+0},\; \frac{1}{1+1+0},\; \frac{0}{2}\right) = \mathbf{(0{,}5,\; 0{,}5,\; 0)}.
 $$
 
-Dù điểm thô của tương lai $$S_{2,3} = 5$$ lớn áp đảo, mặt nạ nhân quả đã triệt tiêu hoàn toàn luồng thông tin ngược thời gian xuống đúng **0** — phần còn lại (triệt tiêu biến nhiễu từ quá khứ $$t=1, 2$$) được xử lý tiếp bởi hàm mất mát đối kháng để xấp xỉ phép can thiệp $$do(A_t)$$ của Pearl.
+Dù điểm thô của tương lai $$S_{2,3} = 5$$ lớn áp đảo, mặt nạ nhân quả đã triệt tiêu hoàn toàn luồng thông tin ngược thời gian xuống đúng **0**, phần còn lại (triệt tiêu biến nhiễu từ quá khứ $$t=1, 2$$) được xử lý tiếp bởi hàm mất mát đối kháng để xấp xỉ phép can thiệp $$do(A_t)$$ của Pearl.
 
 ### Giải thích: Vì sao giai đoạn 2022–2026 nối thẳng về di sản Giải Turing
 

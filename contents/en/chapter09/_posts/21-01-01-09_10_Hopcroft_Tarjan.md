@@ -7,7 +7,7 @@ lang: en
 categories:
 - chapter09
 ---
-In the early 1970s, as electronic circuit boards grew dense with thousands of tangled wires, engineers faced a make-or-break geometric-combinatorial puzzle: *how quickly can you test whether a circuit graph can be drawn flat on a plane with zero crossing wires?* Everyone knew Kuratowski's theorem forbidding $$K_5$$ and $$K_{3,3}$$ subdivisions, yet searching for forbidden subgraphs naively took $$O(n^6)$$ time—completely unusable on real chips. Then **John E. Hopcroft** and **Robert E. Tarjan** pulled off an algorithmic miracle: with a single clever **depth-first search (DFS)** pass, they tested planarity in **linear time $$O(n)$$**—barely slower than reading the input.
+In the early 1970s, as electronic circuit boards grew dense with thousands of tangled wires, engineers faced a make-or-break geometric-combinatorial puzzle: *how quickly can you test whether a circuit graph can be drawn flat on a plane with zero crossing wires?* Everyone knew Kuratowski's theorem forbidding $$K_5$$ and $$K_{3,3}$$ subdivisions, yet searching for forbidden subgraphs naively took $$O(n^6)$$ time—completely unusable on real chips. Then **John E. Hopcroft** and **Robert E. Tarjan** devised a compact algorithm: with a single clever **depth-first search (DFS)** pass, they tested planarity in **linear time $$O(n)$$**—barely slower than reading the input.
 
 Hopcroft and Tarjan shared the **A.M. Turing Award in 1986** for fundamental achievements in the design and analysis of algorithms and data structures. If complexity and cryptography essays feel like maps of *impossibility*, this essay is about the complementary craft: **making graph problems fast**, with implementations that scale, proofs that certify asymptotic bounds, and data structures that turn mathematical structure into linear or near-linear time. Cross-links: [graph theory & networks]({{ site.baseurl }}/contents/en/chapter03/03_06_Graph_Theory_Networks/), [four color]({{ site.baseurl }}/contents/en/chapter01/01_09_Four_Color_Theorem/), [four-color proof culture]({{ site.baseurl }}/contents/en/chapter05/05_07_Four_Color_Proof/), [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/). Official materials: [amturing.acm.org](https://amturing.acm.org/).
 
@@ -123,7 +123,7 @@ Without turning this lecture into a full CLRS chapter, name the landscape:
 | Planarity & embeddings | Linear-time classical results |
 | Hard problems | Hamiltonian cycle, clique, coloring for $$k\ge 3$$ often NP-complete |
 
-The gallery’s moral: **graphs are not one complexity**. Some of the most important graph problems are in **P** with beautiful linear algorithms; some are NP-complete; some admit approximation or parameterized algorithms. Turing 1986 celebrates the **P side’s depth**, not a claim that all graph problems are easy.
+The gallery’s moral: **graphs are not one complexity**. Some of the most important graph problems are in **P** with linear-time algorithms; some are NP-complete; some admit approximation or parameterized algorithms. Turing 1986 celebrates the **P side’s depth**, not a claim that all graph problems are easy.
 
 ---
 

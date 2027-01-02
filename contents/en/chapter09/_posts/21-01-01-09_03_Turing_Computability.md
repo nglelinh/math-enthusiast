@@ -46,7 +46,7 @@ Trace each tick of the clock on tape `1011_` (brackets mark the head's current c
 3. Reads `1` → writes `0`, moves left: `1[0]00` (still `AddCarry`).
 4. Reads `0` → writes `1`, halts: `1100` ($$12_{10}$$) — **exact.**
 
-Despite the model’s poverty of hardware, it is astonishingly expressive. With suitable encoding, Turing machines can simulate arithmetic, parse formulas, run any algorithm you can describe carefully, and even simulate other Turing machines. Variants (multi-tape, multi-head, nondeterministic) change constant factors and convenience, not the broad class of computable languages—up to standard equivalences taught in computability courses.
+Despite the model’s poverty of hardware, it is highly expressive. With suitable encoding, Turing machines can simulate arithmetic, parse formulas, run any algorithm you can describe carefully, and even simulate other Turing machines. Variants (multi-tape, multi-head, nondeterministic) change constant factors and convenience, not the broad class of computable languages—up to standard equivalences taught in computability courses.
 
 **Why mathematicians accept the model.** Anything that feels like a finite rulebook operating on finite inscriptions can be emulated by a TM. Conversely, a TM is clearly “mechanical.” That two-way fit is why the model stuck.
 

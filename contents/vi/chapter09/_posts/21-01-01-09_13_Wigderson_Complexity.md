@@ -7,7 +7,7 @@ lang: vi
 categories:
 - chapter09
 ---
-Có một câu hỏi tưởng chừng nghịch lý từng chia đôi giới khoa học máy tính suốt nhiều thập kỷ: *Việc tung một đồng xu công bằng có thực sự giúp máy tính giải bài toán nhanh hơn không?* Khi bạn muốn kiểm tra xem một số 1.000 chữ số có phải số nguyên tố hay không, thuật toán ngẫu nhiên (Miller–Rabin) chỉ cần chọn vài chục số thử ngẫu nhiên là kết luận trong chớp mắt với xác suất sai nhỏ hơn $$10^{-30}$$; trong khi phải mất gần 30 năm sau (2002) nhân loại mới tìm ra thuật toán tất định thời gian đa thức (AKS). Thế nhưng **Avi Wigderson** lại chứng minh một điều còn gây kinh ngạc hơn: dưới những giả thiết rất tự nhiên về độ cứng tính toán, **mọi thuật toán ngẫu nhiên hiệu quả đều có thể bị "khử ngẫu nhiên" thành thuật toán tất định** — đồng xu ngẫu nhiên, xét cho cùng, có thể được thay thế bằng chính *độ khó tính toán*.
+Có một câu hỏi tưởng chừng nghịch lý từng chia đôi giới khoa học máy tính suốt nhiều thập kỷ: *Việc tung một đồng xu công bằng có thực sự giúp máy tính giải bài toán nhanh hơn không?* Khi ta muốn kiểm tra xem một số 1.000 chữ số có phải số nguyên tố hay không, thuật toán ngẫu nhiên (Miller–Rabin) chỉ cần chọn vài chục số thử ngẫu nhiên là kết luận trong chớp mắt với xác suất sai nhỏ hơn $$10^{-30}$$; trong khi phải mất gần 30 năm sau (2002) nhân loại mới tìm ra thuật toán tất định thời gian đa thức (AKS). Thế nhưng **Avi Wigderson** lại chứng minh một điều còn mạnh hơn: dưới những giả thiết rất tự nhiên về độ cứng tính toán, **mọi thuật toán ngẫu nhiên hiệu quả đều có thể bị "khử ngẫu nhiên" thành thuật toán tất định**, đồng xu ngẫu nhiên, xét cho cùng, có thể được thay thế bằng chính *độ khó tính toán*.
 
 Với những đóng góp định hình toàn bộ ngành khoa học máy tính lý thuyết, Avi Wigderson làm nên lịch sử khi trở thành người đầu tiên nhận cả hai vinh dự đỉnh cao: **Giải Abel năm 2021** (cùng László Lovász, đỉnh cao của toán thuần túy) và **Giải A.M. Turing năm 2023** (đỉnh cao của khoa học máy tính). Bài học này mở ra bản đồ tư tưởng của Wigderson: tính ngẫu nhiên như một tài nguyên, mô hình “độ cứng đổi lấy tính ngẫu nhiên”, **chứng minh tương tác & không tiết lộ**, và **đồ thị giãn (expander)** — những viên ngọc tổ hợp tất định nhưng hành xử y hệt đồ thị ngẫu nhiên. Đọc song hành với [bài về giải Abel của Lovász và Wigderson]({{ site.baseurl }}/contents/vi/chapter08/08_06_Lovasz_Wigderson/). Tài liệu chính thức: [amturing.acm.org](https://amturing.acm.org/), [abelprize.no](https://abelprize.no/).
 
@@ -55,20 +55,20 @@ Ngược lại, việc khử ngẫu nhiên không tầm thường thường kéo
 
 Hãy tự tay tính hai ví dụ nhỏ để cảm nhận trực tiếp cả hai mặt của chương trình Wigderson: **sức mạnh của đồng xu ngẫu nhiên** và **cách thay đồng xu bằng đồ thị giãn tất định**.
 
-**Phần A — Kiểm tra đồng nhất thức đa thức (PIT) chỉ bằng 1 điểm ngẫu nhiên.** Giả sử bạn có một mạch số học tính đa thức bậc $$d = 2$$:
+**Phần A — Kiểm tra đồng nhất thức đa thức (PIT) chỉ bằng 1 điểm ngẫu nhiên.** Giả sử ta có một mạch số học tính đa thức bậc $$d = 2$$:
 
 $$
 P(x_1, x_2) = (x_1 + x_2)^2 - (x_1^2 + x_2^2).
 $$
 
-Thay vì khai triển biểu thức (với đa thức hàng trăm biến, số hạng có thể bùng nổ theo hàm mũ.), thuật toán ngẫu nhiên chỉ chọn đều $$(x_1, x_2)$$ trong tập hữu hạn $$S = \{0, 1, 2, 3, 4\}$$ ($$\vert S\vert = 5$$) rồi thế số vào mạch:
+Thay vì khai triển biểu thức (với đa thức hàng trăm biến, số hạng có thể bùng nổ theo hàm mũ), thuật toán ngẫu nhiên chỉ chọn đều $$(x_1, x_2)$$ trong tập hữu hạn $$S = \{0, 1, 2, 3, 4\}$$ ($$\vert S\vert = 5$$) rồi thế số vào mạch:
 - Theo **bổ đề Schwartz–Zippel**, nếu $$P \not\equiv 0$$ thì xác suất chọn trúng nghiệm không vượt quá $$\dfrac{d}{\vert S\vert} = \dfrac{2}{5} = \mathbf{40\%}$$.
 - Hãy đếm chính xác bằng tay để kiểm chứng. Vì $$P(x_1,x_2) = 2x_1 x_2$$, điểm $$(x_1,x_2) \in S \times S$$ (tổng 25 cặp) làm $$P=0$$ khi và chỉ khi $$x_1 = 0$$ (5 cặp) hoặc $$x_2 = 0$$ (5 cặp), trừ điểm $$(0,0)$$ bị đếm trùng: đúng $$5 + 5 - 1 = \mathbf{9}$$ cặp.
 - Xác suất báo nhầm thật sự là $$\dfrac{9}{25} = \mathbf{36\%} \le 40\%$$. Chỉ cần mở rộng $$S = \{0,1,\dots,99\}$$, xác suất sai rớt ngay xuống dưới $$2/100 = 2\%$$
 
-**Phần B — Tiết kiệm 20 lần số bit ngẫu nhiên nhờ bước đi trên đồ thị giãn.** Giả sử một thuật toán BPP mỗi lần chạy cần $$r = 100$$ bit ngẫu nhiên và có xác suất sai $$1/3$$. Bạn muốn chạy $$k = 50$$ lần rồi lấy biểu quyết đa số để dìm xác suất sai xuống cực nhỏ ($$2^{-\Omega(50)}$$):
+**Phần B — Tiết kiệm 20 lần số bit ngẫu nhiên nhờ bước đi trên đồ thị giãn.** Giả sử một thuật toán BPP mỗi lần chạy cần $$r = 100$$ bit ngẫu nhiên và có xác suất sai $$1/3$$. Ta muốn chạy $$k = 50$$ lần rồi lấy biểu quyết đa số để dìm xác suất sai xuống cực nhỏ ($$2^{-\Omega(50)}$$):
 - **Cách ngây thơ (50 lần chạy độc lập):** tốn $$50 \times 100 = \mathbf{5.000}$$ bit ngẫu nhiên.
-- **Cách Wigderson (đi bộ 50 bước trên đồ thị giãn $$8$$-chính quy gồm $$2^{100}$$ đỉnh):** bạn chỉ cần $$100$$ bit để chọn 1 đỉnh xuất phát, rồi từ đó đi tiếp $$49$$ bước ngẫu nhiên; ở mỗi đỉnh chỉ có $$d=8$$ hàng xóm nên mỗi bước chỉ tốn $$\log_2 8 = \mathbf{3}$$ bit. Tổng số bit ngẫu nhiên chỉ còn:
+- **Cách Wigderson (đi bộ 50 bước trên đồ thị giãn $$8$$-chính quy gồm $$2^{100}$$ đỉnh):** ta chỉ cần $$100$$ bit để chọn 1 đỉnh xuất phát, rồi từ đó đi tiếp $$49$$ bước ngẫu nhiên; ở mỗi đỉnh chỉ có $$d=8$$ hàng xóm nên mỗi bước chỉ tốn $$\log_2 8 = \mathbf{3}$$ bit. Tổng số bit ngẫu nhiên chỉ còn:
 
 $$
 100 + 49 \times 3 = \mathbf{247\text{ bit}} \quad (\text{tiết kiệm hơn } \mathbf{20\text{ lần}}\text{!})
@@ -78,14 +78,14 @@ Vì sao đồ thị giãn trộn nhanh đến vậy? Hãy kiểm tra phổ của
 
 ### Giải thích: Con đường biến "độ khó" thành "đồng xu giả ngẫu nhiên"
 
-Để nắm trọn triết lý **"Hardness vs. Randomness"** — viên ngọc vương miện của Giải Turing 2023 — hãy đi qua 4 bước suy luận sau:
+Để nắm trọn triết lý **"Hardness vs. Randomness"**, kết quả trung tâm của Giải Turing 2023, hãy đi qua 4 bước suy luận sau:
 
 1. **Bước 1 — Đảo ngược cách nhìn về bài toán khó:** Thông thường ta sợ bài toán khó (không có mạch nhỏ giải được). Wigderson nhìn ngược lại: nếu một hàm Boolean $$f$$ đủ khó đến mức không thuật toán thời gian đa thức nào đoán đúng giá trị của $$f$$ tốt hơn $$50\%$$, thì đầu ra của $$f$$ trông **không thể phân biệt nổi với tung đồng xu** đối với mọi thuật toán hiệu quả.
 2. **Bước 2 — Kéo dài hạt giống bằng PRG:** Bộ sinh Nisan–Wigderson dùng một hạt giống ngắn $$s$$ dài $$O(\log n)$$ bit, cắt thành nhiều tập con ít giao nhau rồi đưa qua hàm khó $$f$$ để tạo ra $$n$$ bit đầu ra giả ngẫu nhiên.
-3. **Bước 3 — Vét cạn mọi hạt giống để xóa sạch ngẫu nhiên:** Một khi chuỗi ngẫu nhiên $$n$$ bit đã được nén xuống chỉ còn $$c\log n$$ bit hạt giống, thuật toán tất định chỉ việc **chạy vòng lặp duyệt qua tất cả $$2^{c\log n} = n^c$$ hạt giống** (một số đa thức.) rồi lấy đa số kết quả. Đồng xu biến mất hoàn toàn: $$\mathbf{BPP} = \mathbf{P}$$.
+3. **Bước 3 — Vét cạn mọi hạt giống để xóa sạch ngẫu nhiên:** Một khi chuỗi ngẫu nhiên $$n$$ bit đã được nén xuống chỉ còn $$c\log n$$ bit hạt giống, thuật toán tất định chỉ việc **chạy vòng lặp duyệt qua tất cả $$2^{c\log n} = n^c$$ hạt giống** (một số đa thức) rồi lấy đa số kết quả. Đồng xu biến mất hoàn toàn: $$\mathbf{BPP} = \mathbf{P}$$.
 4. **Bước 4 — Tính đối ngẫu hai chiều:** Kabanets và Impagliazzo còn chứng minh chiều ngược lại: ngay cả việc khử ngẫu nhiên riêng bài toán PIT (ở Phần A) cũng *kéo theo* chứng minh chặn dưới cho mạch. Nghĩa là: hoặc ta chứng minh được chặn dưới độ phức tạp (toán thuần siêu khó), hoặc ta không bao giờ khử ngẫu nhiên hoàn toàn được.
 
-**Kiểm tra nhanh.** Nếu một bộ sinh PRG cần hạt giống dài $$s(n) = 3\log_2 n$$ bit, thì việc vét cạn toàn bộ hạt giống tốn bao nhiêu lần chạy thuật toán? Đúng $$2^{3\log_2 n} = n^3$$ lần — vẫn là thời gian đa thức. Ngược lại, nếu hạt giống dài $$\sqrt{n}$$ bit, số lần chạy là $$2^{\sqrt{n}}$$ (dưới mũ, chưa về tới **P**). Toàn bộ cuộc chiến khử ngẫu nhiên nằm ở việc ép độ dài hạt giống xuống tới $$O(\log n)$$.
+**Kiểm tra nhanh.** Nếu một bộ sinh PRG cần hạt giống dài $$s(n) = 3\log_2 n$$ bit, thì việc vét cạn toàn bộ hạt giống tốn bao nhiêu lần chạy thuật toán? Đúng $$2^{3\log_2 n} = n^3$$ lần, vẫn là thời gian đa thức. Ngược lại, nếu hạt giống dài $$\sqrt{n}$$ bit, số lần chạy là $$2^{\sqrt{n}}$$ (dưới mũ, chưa về tới **P**). Toàn bộ cuộc chiến khử ngẫu nhiên nằm ở việc ép độ dài hạt giống xuống tới $$O(\log n)$$.
 
 ---
 
@@ -93,7 +93,7 @@ Vì sao đồ thị giãn trộn nhanh đến vậy? Hãy kiểm tra phổ của
 
 ### Vượt ra ngoài chứng cứ của NP
 
-Trong **NP**, người chứng minh (prover) có sức mạnh lớn gửi một chứng cứ ngắn, còn người kiểm tra (verifier) chạy trong thời gian đa thức để kiểm chứng. **Hệ chứng minh tương tác** cho phép nhiều vòng trao đổi, thường kèm tính ngẫu nhiên ở phía người kiểm tra. Kết quả **IP = PSPACE** (Shamir, dựa trên dòng công trình của Lund–Fortnow–Karloff–Nisan) là một cột mốc: tương tác cộng ngẫu nhiên có thể kiểm chứng những ngôn ngữ được tin là khó hơn NP rất nhiều.
+Trong **NP**, người chứng minh có sức mạnh lớn gửi một chứng cứ ngắn, còn người kiểm tra chạy trong thời gian đa thức để kiểm chứng. **Hệ chứng minh tương tác** cho phép nhiều vòng trao đổi, thường kèm tính ngẫu nhiên ở phía người kiểm tra. Kết quả **IP = PSPACE** (Shamir, dựa trên dòng công trình của Lund–Fortnow–Karloff–Nisan) là một cột mốc: tương tác cộng ngẫu nhiên có thể kiểm chứng những ngôn ngữ được tin là khó hơn NP rất nhiều.
 
 ### Chứng minh không tiết lộ tri thức và văn hóa chứng minh
 
@@ -107,7 +107,7 @@ Trong khoa học máy tính lý thuyết, “chứng minh” không chỉ là m�
 
 ## 5. Đồ thị giãn và các đối tượng giả ngẫu nhiên
 
-Một họ vô hạn các đồ thị $$d$$-chính quy là **họ đồ thị giãn** (expander) nếu mọi tập đỉnh nhỏ đều giãn nở với một hệ số xác định. Điều này tương đương với việc khoảng cách phổ (spectral gap) bị chặn dưới, không phụ thuộc kích thước đồ thị. Đồ thị giãn làm bước đi ngẫu nhiên trộn rất nhanh dù đồ thị thưa. Chúng là những đối tượng tất định nhưng **cư xử như thể ngẫu nhiên**. (Cùng Omer Reingold và Salil Vadhan, Wigderson còn sáng chế ra **tích zig-zag** — một phép nhân đồ thị tổ hợp cực kỳ khéo léo cho phép xây dựng tường minh đồ thị giãn và chứng minh bài toán tìm đường trong đồ thị vô hướng chỉ cần bộ nhớ logarit: $$\mathbf{SL}=\mathbf{L}$$)
+Một họ vô hạn các đồ thị $$d$$-chính quy là **họ đồ thị giãn** (expander) nếu mọi tập đỉnh nhỏ đều giãn nở với một hệ số xác định. Điều này tương đương với việc khoảng cách phổ (spectral gap) bị chặn dưới, không phụ thuộc kích thước đồ thị. Đồ thị giãn làm bước đi ngẫu nhiên trộn rất nhanh dù đồ thị thưa. Chúng là những đối tượng tất định nhưng **cư xử như thể ngẫu nhiên**. (Cùng Omer Reingold và Salil Vadhan, Wigderson còn sáng chế ra **tích zig-zag**, một phép nhân đồ thị tổ hợp cực kỳ khéo léo cho phép xây dựng tường minh đồ thị giãn và chứng minh bài toán tìm đường trong đồ thị vô hướng chỉ cần bộ nhớ logarit: $$\mathbf{SL}=\mathbf{L}$$)
 
 Ứng dụng gồm:
 
@@ -148,7 +148,7 @@ Ngoài IP = PSPACE, **không tiết lộ tri thức** là cách hình thức hó
 
 ### Đọc Wigderson bên cạnh Yao
 
-[Yao]({{ site.baseurl }}/contents/vi/chapter09/09_08_Yao_Complexity/) nhấn mạnh các chặn dưới cho giao tiếp và nguyên lý minimax nối độ phức tạp ngẫu nhiên với độ phức tạp theo phân bố. Wigderson nhấn mạnh khi nào có thể **bỏ** tính ngẫu nhiên và khi nào tương tác làm tăng sức mạnh của chứng minh. Đặt hai hướng cạnh nhau, ta thấy hai đầu của vấn đề: đôi khi đồng xu là cần thiết, xét theo thông tin hoặc theo độ phức tạp trong một mô hình nào đó; đôi khi độ cứng lại tạo ra những “đồng xu” đủ tốt cho một thuật toán hiệu quả. Câu hỏi tổng hợp: chọn một bài toán, rồi lập luận xem bạn đang ở trường hợp “ngẫu nhiên có ích, và có chặn dưới” hay “khử ngẫu nhiên được nhờ độ cứng”.
+[Yao]({{ site.baseurl }}/contents/vi/chapter09/09_08_Yao_Complexity/) nhấn mạnh các chặn dưới cho giao tiếp và nguyên lý minimax nối độ phức tạp ngẫu nhiên với độ phức tạp theo phân bố. Wigderson nhấn mạnh khi nào có thể **bỏ** tính ngẫu nhiên và khi nào tương tác làm tăng sức mạnh của chứng minh. Đặt hai hướng cạnh nhau, ta thấy hai đầu của vấn đề: đôi khi đồng xu là cần thiết, xét theo thông tin hoặc theo độ phức tạp trong một mô hình nào đó; đôi khi độ cứng lại tạo ra những “đồng xu” đủ tốt cho một thuật toán hiệu quả. Câu hỏi tổng hợp: chọn một bài toán, rồi lập luận xem ta đang ở trường hợp “ngẫu nhiên có ích, và có chặn dưới” hay “khử ngẫu nhiên được nhờ độ cứng”.
 
 ---
 

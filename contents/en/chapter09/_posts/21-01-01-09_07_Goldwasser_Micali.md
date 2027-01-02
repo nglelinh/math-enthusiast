@@ -48,7 +48,7 @@ Choose $$p = 3,\ q = 5 \implies N = 15$$. The nonzero squares (quadratic residue
 2. **Encrypt two secret bits $$b_1 = 0$$ and $$b_2 = 1$$:**
    - Pick random $$r_1 = 2$$ for $$b_1 = 0$$: $$c_1 = 2^2 \cdot 2^0 \bmod 15 = 4$$. (Keyholder checks: $$4\equiv 1\pmod 3$$ and $$4\equiv 4\pmod 5$$ → square mod both → decrypts to `0`.)
    - Pick random $$r_2 = 4$$ for $$b_2 = 1$$: $$c_2 = 4^2 \cdot 2^1 \bmod 15 = 32 \bmod 15 = 2$$. (Keyholder checks: $$2$$ is not a square mod 3 → decrypts to `1`.)
-3. **Homomorphic XOR magic without decrypting:** multiply the two ciphertexts directly mod 15:
+3. **Homomorphic XOR without decrypting:** multiply the two ciphertexts directly mod 15:
    - $$c_1 \cdot c_2 \bmod 15 = 4 \times 2 = 8$$. Since $$8 \equiv 2 \pmod 3$$ (non-square), `8` decrypts to **`1`** — matching $$0 \oplus 1$$
    - $$c_2 \cdot c_2 \bmod 15 = 2 \times 2 = 4$$. Since `4` is a square, it decrypts to **`0`** — matching $$1 \oplus 1$$
 

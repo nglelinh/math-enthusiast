@@ -7,7 +7,7 @@ lang: vi
 categories:
 - chapter09
 ---
-Khi một đứa trẻ nhìn thấy vài chục bức ảnh về con mèo rồi tự nhận ra một con mèo hoàn toàn mới ngoài công viên, ta gọi đó là "học". Nhưng trong suốt nửa đầu thế kỷ XX, trí tuệ nhân tạo thiếu một định nghĩa toán học rõ ràng cho câu hỏi: **thế nào là một khái niệm "học được" một cách hiệu quả bằng máy tính?** Năm 1984, **Leslie G. Valiant** đã mở đường bằng mô hình **PAC** (*Probably Approximately Correct* — đúng xấp xỉ với xác suất cao), biến việc "học từ dữ liệu" thành một bài toán độ phức tạp tính toán chặt chẽ.
+Khi một đứa trẻ nhìn thấy vài chục bức ảnh về con mèo rồi tự nhận ra một con mèo hoàn toàn mới ngoài công viên, ta gọi đó là "học". Nhưng trong suốt nửa đầu thế kỷ XX, trí tuệ nhân tạo thiếu một định nghĩa toán học rõ ràng cho câu hỏi: **thế nào là một khái niệm "học được" một cách hiệu quả bằng máy tính?** Năm 1984, **Leslie G. Valiant** đã mở đường bằng mô hình **PAC** (*Probably Approximately Correct*, đúng xấp xỉ với xác suất cao), biến việc "học từ dữ liệu" thành một bài toán độ phức tạp tính toán chặt chẽ.
 
 Năm **2010**, Valiant nhận **Giải A.M. Turing** cho những đóng góp đa dạng hiếm thấy:
 
@@ -16,7 +16,7 @@ Năm **2010**, Valiant nhận **Giải A.M. Turing** cho những đóng góp đa
 
 (Tạm dịch: "vì những đóng góp mang tính thay đổi cho lý thuyết tính toán, gồm lý thuyết học PAC, độ phức tạp của bài toán đếm và của tính toán đại số, và lý thuyết tính toán song song và phân tán.")
 
-Không chỉ đặt khung cho học máy, chính Valiant cũng khai sinh lớp **#P** (độ khó của bài toán *đếm* số nghiệm) và chứng minh hàm **permanent** — người anh em song sinh của định thức chỉ khác đúng dấu cộng/trừ — lại khó ở cấp độ #P-đầy đủ. Bài này đi qua ba phần chính ấy và nối sang [lý thuyết học máy]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/) cùng [toán học của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/).
+Không chỉ đặt khung cho học máy, chính Valiant cũng khai sinh lớp **#P** (độ khó của bài toán *đếm* số nghiệm) và chứng minh hàm **permanent**, người anh em song sinh của định thức chỉ khác đúng dấu cộng/trừ, lại khó ở cấp độ #P-đầy đủ. Bài này đi qua ba phần chính ấy và nối sang [lý thuyết học máy]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/) cùng [toán học của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/).
 
 ---
 
@@ -49,10 +49,10 @@ Mô hình PAC cổ điển thường giả sử **khả thực** (realizable): $
 
 1. **Chấp nhận hai mức nới lỏng bắt buộc ($$\varepsilon, \delta$$):** vì dữ liệu chỉ là mẫu ngẫu nhiên hữu hạn, không bao giờ có thể cam kết sai số $$0\%$$ chắc chắn $$100\%$$; ta chỉ cam kết sai số $$\le \varepsilon$$ với độ tin cậy $$\ge 1-\delta$$.
 2. **Tách bạch hai cổ chai: số mẫu (thống kê) vs thời gian (thuật toán):** chiều VC hữu hạn bảo đảm *chỉ cần đủ mẫu* là ERM sẽ tổng quát hóa, nhưng tìm được nghiệm ERM trong thời gian đa thức lại là bài toán thuật toán có thể NP-khó.
-3. **Tính thử cỡ mẫu thực tế:** để học một khoảng bí mật $$[a,b]$$ trên trục số với sai số $$\varepsilon = 0{,}05$$ (5%) và độ tin cậy $$1-\delta = 99\%$$ ($$\delta = 0{,}01$$), công thức PAC cho $$m \ge \frac{2}{0{,}05}\ln(200) \approx 40 \times 5{,}30 = 212$$ mẫu — **không hề phụ thuộc vào phân phối $$\mathcal{D}$$ là gì.**
+3. **Tính thử cỡ mẫu thực tế:** để học một khoảng bí mật $$[a,b]$$ trên trục số với sai số $$\varepsilon = 0{,}05$$ (5%) và độ tin cậy $$1-\delta = 99\%$$ ($$\delta = 0{,}01$$), công thức PAC cho $$m \ge \frac{2}{0{,}05}\ln(200) \approx 40 \times 5{,}30 = 212$$ mẫu, **không hề phụ thuộc vào phân phối $$\mathcal{D}$$ là gì.**
 4. **Nhận rõ giới hạn trước Deep Learning:** PAC cổ điển đặt cận cho *mọi* phân phối xấu nhất dựa trên kích thước lớp giả thuyết $$\mathcal{H}$$, trong khi mạng sâu hàng tỉ tham số vẫn tổng quát hóa tốt nhờ thiên kiến quy nạp của SGD và cấu trúc dữ liệu thật.
 
-**Kiểm tra nhanh.** PAC không bị "lỗi thời" trước Deep Learning — nó cung cấp **ngôn ngữ đặc tả bài toán học** mà mọi lý thuyết tổng quát hóa hiện đại (PAC-Bayes, Rademacher) đều xây tiếp lên.
+**Kiểm tra nhanh.** PAC không bị "lỗi thời" trước Deep Learning, nó cung cấp **ngôn ngữ đặc tả bài toán học** mà mọi lý thuyết tổng quát hóa hiện đại (PAC-Bayes, Rademacher) đều xây tiếp lên.
 
 ---
 
@@ -100,7 +100,7 @@ Video dài khoảng 3 phút 9 giây. Nội dung: học một ngưỡng bí mật
 
 ### Từ quyết định sang đếm
 
-Lớp **NP** hỏi: có *tồn tại* lời chứng (witness) không? Lớp **#P** hỏi: có *bao nhiêu* lời chứng? Ví dụ: số cách gán giá trị thỏa mãn một công thức Boolean (#SAT). Hiển nhiên #SAT "ít nhất khó bằng" SAT: nếu đếm được thì biết có nghiệm hay không. Valiant chỉ ra một hệ thống các bài toán **#P-đầy đủ**: những bài toán đếm khó "đại diện" cho cả lớp.
+Lớp **NP** hỏi: có *tồn tại* lời chứng không? Lớp **#P** hỏi: có *bao nhiêu* lời chứng? Ví dụ: số cách gán giá trị thỏa mãn một công thức Boolean (#SAT). Hiển nhiên #SAT "ít nhất khó bằng" SAT: nếu đếm được thì biết có nghiệm hay không. Valiant chỉ ra một hệ thống các bài toán **#P-đầy đủ**: những bài toán đếm khó "đại diện" cho cả lớp.
 
 Hệ quả là nhiều bài toán "thống kê tổ hợp" (đếm cặp ghép, đếm số cách tô màu, hàm phân hoạch trong vật lý thống kê) đều khó về mặt đếm, ngay cả khi phiên bản quyết định nằm trong P. Ví dụ tiêu biểu nhất là **permanent**.
 
@@ -119,7 +119,7 @@ Trong $$3! = 6$$ hoán vị $$\sigma$$ của $$\{1, 2, 3\}$$, chỉ có đúng *
 
 Bây giờ so sánh hai đại lượng:
 - **Định thức (có dấu $$\operatorname{sgn}(\sigma)$$):** $$\det(A) = (+1) + (-1) + (-1) = -1$$. Nhờ tính chất đổi dấu khi hoán đổi hàng, ta khử Gauss trong $$O(n^3)$$ bước mà không cần duyệt $$n!$$ hoán vị.
-- **Permanent (bỏ dấu âm):** $$\mathrm{per}(A) = 1 + 1 + 1 = 3$$ — trả về đúng **3 cách ghép cặp hoàn hảo**. Nhưng chỉ vì thiếu dấu trừ, phép cộng hàng làm hỏng permanent, nên khử Gauss sụp đổ hoàn toàn và bài toán biến thành **#P-đầy đủ**.
+- **Permanent (bỏ dấu âm):** $$\mathrm{per}(A) = 1 + 1 + 1 = 3$$, trả về đúng **3 cách ghép cặp hoàn hảo**. Nhưng chỉ vì thiếu dấu trừ, phép cộng hàng làm hỏng permanent, nên khử Gauss sụp đổ hoàn toàn và bài toán biến thành **#P-đầy đủ**.
 
 ### Permanent và định thức
 

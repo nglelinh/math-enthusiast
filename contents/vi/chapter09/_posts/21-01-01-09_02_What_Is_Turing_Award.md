@@ -34,10 +34,10 @@ Các động từ hay gặp là *mở ra*, *tiên phong*, *định hình*, *đ�
 
 ### Ví dụ làm từng bước: "Giải phẫu" một lời trích dẫn Giải Turing thành phép tính cụ thể
 
-Khi đọc trích dẫn Giải Turing 2012 của Shafi Goldwasser và Silvio Micali (*"transformative work that laid the complexity-theoretic foundations for the science of cryptography"*), đừng chỉ đọc lướt qua các tính từ khen ngợi. Hãy bóc tách đúng một ý chính bên trong — **mã hóa xác suất** — bằng phép tính số nhỏ modulo $$N = 3 \times 5 = 15$$:
+Khi đọc trích dẫn Giải Turing 2012 của Shafi Goldwasser và Silvio Micali (*"transformative work that laid the complexity-theoretic foundations for the science of cryptography"*), đừng chỉ đọc lướt qua các tính từ khen ngợi. Hãy bóc tách đúng một ý chính bên trong, **mã hóa xác suất**, bằng phép tính số nhỏ modulo $$N = 3 \times 5 = 15$$:
 
-- Giả sử bạn muốn mã hóa một bit bí mật $$b \in \{0, 1\}$$ (ví dụ `0 = Mua`, `1 = Bán`).
-- Nếu dùng hàm tất định (như RSA thuần không phần đệm), lần nào mã hóa `0` cũng ra đúng một số cố định — kẻ nghe lén chỉ cần thấy hai bản mã giống nhau là biết ngay hôm nay bạn lặp lại lệnh hôm qua.
+- Giả sử ta muốn mã hóa một bit bí mật $$b \in \{0, 1\}$$ (ví dụ `0 = Mua`, `1 = Bán`).
+- Nếu dùng hàm tất định (như RSA thuần không phần đệm), lần nào mã hóa `0` cũng ra đúng một số cố định, kẻ nghe lén chỉ cần thấy hai bản mã giống nhau là biết ngay hôm nay ta lặp lại lệnh hôm qua.
 - Goldwasser–Micali đảo ngược cách làm bằng **thặng dư bậc hai modulo $$N = 15$$**: chọn ngẫu nhiên một số $$r$$ nguyên tố cùng nhau với 15 (tập $$\{1,2,4,7,8,11,13,14\}$$):
   - Để mã hóa bit `0`, gửi $$c = r^2 \bmod 15$$ (với $$r=2 \implies c=4$$; với $$r=4 \implies c=1$$).
   - Để mã hóa bit `1`, nhân thêm một số không phải bình phương $$z = 2$$: gửi $$c = 2r^2 \bmod 15$$ (với $$r=2 \implies c=8$$; với $$r=4 \implies c=2$$).
@@ -48,7 +48,7 @@ Khi đọc trích dẫn Giải Turing 2012 của Shafi Goldwasser và Silvio Mic
 1. **Gạch chân các danh từ kỹ thuật trong lời trích dẫn:** tách khỏi lời khen xã giao để tìm đúng đối tượng toán học (máy Turing, phép quy dẫn, mã hóa xác suất, đồ thị nhân quả, bộ sinh giả ngẫu nhiên).
 2. **Xác định tầng câu hỏi mà công trình trả lời:** nó thuộc tầng *tính được* (Turing), tầng *ranh giới P vs NP* (Cook–Karp), tầng *tối ưu bên trong P* (Knuth, Hopcroft–Tarjan), tầng *bảo mật/tương tác* (RSA, Goldwasser–Micali), hay tầng *học & nhân quả* (Valiant, Pearl)?
 3. **Thử trên một ví dụ cỡ nhỏ bằng tay:** tự chạy một đồ thị 4 đỉnh, một ma trận $$2\times 2$$ hay một phép chia dư modulo 15 để thấy cơ chế thực sự vận hành chứ không chỉ nhớ khẩu hiệu.
-4. **Kiểm tra giới hạn và câu hỏi còn mở:** mọi Giải Turing đều mở ra biên giới mới — hỏi xem giả định nào vẫn chưa chứng minh được (ví dụ $$\mathbf{P}\neq\mathbf{NP}$$, độ khó phân tích thừa số hay giả thiết khử ngẫu nhiên $$\mathbf{BPP}=\mathbf{P}$$).
+4. **Kiểm tra giới hạn và câu hỏi còn mở:** mọi Giải Turing đều mở ra biên giới mới, hỏi xem giả định nào vẫn chưa chứng minh được (ví dụ $$\mathbf{P}\neq\mathbf{NP}$$, độ khó phân tích thừa số hay giả thiết khử ngẫu nhiên $$\mathbf{BPP}=\mathbf{P}$$).
 
 **Kiểm tra nhanh.** Giải Turing vinh danh **nền tảng và ngôn ngữ làm việc mới của cả ngành**, không nhất thiết là lời giải của một bài toán Thiên niên kỷ (như Cook–Karp nhận giải dù P vs NP vẫn còn mở).
 
@@ -70,7 +70,7 @@ Thứ nhất, **giải Turing không phải "giải Abel của tin học"** theo
 
 Thứ hai, **Fields và giải Turing đo hai thứ khác nhau.** Fields bắt lấy những bước tiến lớn sớm trong toán thuần túy; giải Turing thường ghi nhận những ý tưởng đã trở thành **ngôn ngữ mặc định** của thuật toán, mật mã hoặc hệ thống, đôi khi sau nhiều thập kỷ lan rộng.
 
-Thứ ba, **giải của Clay không trao cho người.** P vs NP là một bài toán Thiên niên kỷ; còn Cook–Karp là câu chuyện về **phương pháp và các lớp bài toán** khiến câu hỏi đó trở thành trung tâm. Khi học chương này, bạn cần giữ cả hai: bài toán còn mở và hệ thống khái niệm xung quanh nó.
+Thứ ba, **giải của Clay không trao cho người.** P vs NP là một bài toán Thiên niên kỷ; còn Cook–Karp là câu chuyện về **phương pháp và các lớp bài toán** khiến câu hỏi đó trở thành trung tâm. Khi học chương này, ta cần giữ cả hai: bài toán còn mở và hệ thống khái niệm xung quanh nó.
 
 ---
 

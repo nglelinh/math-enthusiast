@@ -7,15 +7,15 @@ lang: vi
 categories:
 - chapter09
 ---
-Suốt hàng nghìn năm — từ mật mã Caesar của La Mã cổ đại cho tới cỗ máy Enigma thời Thế chiến II — mật mã học luôn vướng phải một nghịch lý tưởng chừng không thể tháo gỡ: muốn gửi thư mật cho nhau, hai người phải **gặp nhau trước** (hoặc cử giao liên xách va-li khóa) để thống nhất một điểm quyết định chung. Thế nhưng trong kỷ nguyên Internet, làm sao trình duyệt của bạn có thể gửi số thẻ tín dụng an toàn tới một cửa hàng ở nửa bên kia Trái Đất mà hai bên **chưa từng gặp mặt**, trong khi mọi gói tin truyền đi đều chạy qua đường dây công cộng có kẻ nghe lén?
+Suốt hàng nghìn năm, từ mật mã Caesar của La Mã cổ đại cho tới cỗ máy Enigma thời Thế chiến II, mật mã học luôn vướng phải một nghịch lý tưởng chừng không thể tháo gỡ: muốn gửi thư mật cho nhau, hai người phải **gặp nhau trước** (hoặc cử giao liên xách va-li khóa) để thống nhất một điểm quyết định chung. Thế nhưng trong kỷ nguyên Internet, làm sao trình duyệt có thể gửi số thẻ tín dụng an toàn tới một cửa hàng ở nửa bên kia Trái Đất mà hai bên **chưa từng gặp mặt**, trong khi mọi gói tin truyền đi đều chạy qua đường dây công cộng có kẻ nghe lén?
 
-Giữa thập niên 1970, hai bước ngoặt toán học đã đập tan nghịch lý ấy. Năm 1976, **Whitfield Diffie** và **Martin Hellman** (Giải Turing **2015**) công bố giao thức trao đổi khóa công khai — cho phép hai người hét to các con số qua một căn phòng đầy tai mắt mà cuối cùng vẫn tính ra được một bí mật chỉ riêng hai người biết. Một năm sau, **Ron Rivest, Adi Shamir và Leonard Adleman** (Giải Turing **2002**) dựng nên hệ mật **RSA** biến phép nhân hai số nguyên tố lớn thành một chiếc ổ khóa mở công khai cho cả thế giới khóa lại, nhưng chỉ chủ nhân mới có chìa mở ra. (Lịch sử sau này mới tiết lộ các nhà mật mã ở GCHQ của Anh từng tìm ra ý tưởng tương tự trước đó vài năm nhưng phải giữ bí mật tuyệt đối; Giải Turing tôn vinh những công trình công khai đã thay đổi cả nhân loại.) Bài này bổ sung cho [Lý thuyết số và mật mã]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/) cách nhìn về cơ chế cửa sập và giả định độ khó. Liên kết: [Cook–Karp]({{ site.baseurl }}/contents/vi/chapter09/09_04_Cook_Karp_NP/), [Goldwasser–Micali]({{ site.baseurl }}/contents/vi/chapter09/09_07_Goldwasser_Micali/), [Mật mã tương lai]({{ site.baseurl }}/contents/vi/chapter06/06_06_Future_Cryptography/).
+Giữa thập niên 1970, hai bước ngoặt toán học đã đập tan nghịch lý ấy. Năm 1976, **Whitfield Diffie** và **Martin Hellman** (Giải Turing **2015**) công bố giao thức trao đổi khóa công khai, cho phép hai người hét to các con số qua một căn phòng đầy tai mắt mà cuối cùng vẫn tính ra được một bí mật chỉ riêng hai người biết. Một năm sau, **Ron Rivest, Adi Shamir và Leonard Adleman** (Giải Turing **2002**) dựng nên hệ mật **RSA** biến phép nhân hai số nguyên tố lớn thành một chiếc ổ khóa mở công khai cho cả thế giới khóa lại, nhưng chỉ chủ nhân mới có chìa mở ra. (Lịch sử sau này mới tiết lộ các nhà mật mã ở GCHQ của Anh từng tìm ra ý tưởng tương tự trước đó vài năm nhưng phải giữ bí mật tuyệt đối; Giải Turing tôn vinh những công trình công khai đã thay đổi cả nhân loại.) Bài này bổ sung cho [Lý thuyết số và mật mã]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/) cách nhìn về cơ chế cửa sập và giả định độ khó. Liên kết: [Cook–Karp]({{ site.baseurl }}/contents/vi/chapter09/09_04_Cook_Karp_NP/), [Goldwasser–Micali]({{ site.baseurl }}/contents/vi/chapter09/09_07_Goldwasser_Micali/), [Mật mã tương lai]({{ site.baseurl }}/contents/vi/chapter06/06_06_Future_Cryptography/).
 
 ---
 
 ## 1. Đối xứng, Kerckhoffs và nghịch lý kênh công cộng
 
-**Mã đối xứng** (AES, …): cùng khóa $$k$$ để mã và giải. Hiệu quả tuyệt vời cho luồng dữ liệu lớn. Yếu điểm kiến trúc: phải có $$k$$ chung **trước** khi nói chuyện an toàn. Trên mạng mở, gửi $$k$$ thô qua kênh bị nghe lén là tự sát mật mã.
+**Mã đối xứng** (AES, …): cùng khóa $$k$$ để mã và giải. Hiệu quả cao cho luồng dữ liệu lớn. Yếu điểm kiến trúc: phải có $$k$$ chung **trước** khi nói chuyện an toàn. Trên mạng mở, gửi $$k$$ thô qua kênh bị nghe lén là tự sát mật mã.
 
 <div class="textbook-statement" markdown="1">
 **Nguyên lý Kerckhoffs:** an ninh dựa trên bí mật **khóa**, không dựa trên giấu thuật toán. Thuật toán công khai, peer-reviewed; chỉ key material là bí mật.
@@ -35,7 +35,7 @@ $$
 
 Kẻ nghe lén thấy $$g,g^a,g^b$$ (và $$p$$). **Bài toán log rời rạc (DLP):** cho $$g,g^a$$, tìm $$a$$. **Computational Diffie–Hellman (CDH):** cho $$g,g^a,g^b$$, tìm $$g^{ab}$$. Nếu CDH khó, kẻ nghe lén thụ động không tính được $$K$$ chỉ từ bản công khai (dưới mô hình chuẩn).
 
-**Cơ chế một câu.** *Lũy thừa nhóm dễ; “trộn” hai số mũ thành bí mật chung mà không gửi số mũ—kẻ ngoài thiếu ít nhất một số mũ.*
+**Cơ chế một câu.** *Lũy thừa nhóm dễ; “trộn” hai số mũ thành bí mật chung mà không gửi số mũ, kẻ ngoài thiếu ít nhất một số mũ.*
 
 **Lưu ý giao thức.** DH thuần dễ bị tấn công man-in-the-middle nếu không **xác thực**. Thực tế TLS dùng chữ ký/chứng chỉ (RSA hoặc ECDSA/EdDSA) neo danh tính, rồi ECDHE thỏa thuận khóa phiên. An ninh là **hệ** giao thức, không chỉ một công thức đẹp.
 
@@ -67,11 +67,11 @@ $$
    - $$13^4 \equiv 4^2 = 16$$,
    - $$13^8 \equiv 16^2 = 256 = 4\times 55 + 36 \equiv -19$$,
    - $$13^{16} \equiv (-19)^2 = 361 = 6\times 55 + 31 \equiv 31 \pmod{55}$$.
-   Nhân bốn thành phần lại: $$13^{27} \equiv 31 \cdot (-19) \cdot 4 \cdot 13$$. Gom cặp: $$31\cdot 4 = 124 \equiv 14$$ và $$(-19)\cdot 13 = -247 = -5\times 55 + 28 \equiv 28$$. Cuối cùng $$14 \cdot 28 = 392 = 7\times 55 + 7 \equiv 7 \pmod{55}$$ — **trả về chính xác bản gốc $$m = 7$$**
+   Nhân bốn thành phần lại: $$13^{27} \equiv 31 \cdot (-19) \cdot 4 \cdot 13$$. Gom cặp: $$31\cdot 4 = 124 \equiv 14$$ và $$(-19)\cdot 13 = -247 = -5\times 55 + 28 \equiv 28$$. Cuối cùng $$14 \cdot 28 = 392 = 7\times 55 + 7 \equiv 7 \pmod{55}$$, **trả về chính xác bản gốc $$m = 7$$**
 
 ### Giải thích: Bốn bước biến số học đồng dư thành ổ khóa HTTPS
 
-1. **Dùng chữ ký số xác thực danh tính máy chủ:** trình duyệt kiểm tra chứng chỉ số (ký bằng RSA/ECDSA) để chắc chắn bạn đang nói chuyện với đúng ngân hàng thật chứ không phải kẻ giả mạo xen giữa (MITM).
+1. **Dùng chữ ký số xác thực danh tính máy chủ:** trình duyệt kiểm tra chứng chỉ số (ký bằng RSA/ECDSA) để chắc chắn ta đang nói chuyện với đúng ngân hàng thật chứ không phải kẻ giả mạo xen giữa (MITM).
 2. **Dùng Diffie–Hellman / ECDHE thỏa thuận khóa phiên:** hai bên trao đổi công khai $$g^a, g^b$$ (trên đường cong elliptic, hoặc kèm chuẩn hậu lượng tử ML-KEM) để cùng tính ra khóa bí mật chung $$K$$ chỉ dùng một lần cho phiên hiện tại.
 3. **Chuyển sang mã hóa đối xứng tốc độ cao:** dùng khóa phiên $$K$$ đó cho AES-GCM hoặc ChaCha20 để mã hóa toàn bộ trang web, hình ảnh và dữ liệu thẻ tín dụng ở tốc độ gigabit/giây.
 4. **Hủy khóa phiên khi đóng tab (Forward Secrecy):** kể cả khi khóa dài hạn của máy chủ bị lộ 5 năm sau, toàn bộ phiên trò chuyện cũ vẫn không thể bị giải mã lại.
@@ -94,7 +94,7 @@ Video dài khoảng 3 phút 10 giây. Nội dung: luỹ thừa của $$3$$ theo 
 
 ## 4. ECC: cùng hình, nhóm khác
 
-**Mật mã đường cong elliptic** chuyển DH/DSA sang nhóm điểm trên đường cong over finite field. Nhân vô hướng $$P\mapsto aP$$ dễ; ECDLP được tin khó trên đường cong chọn tốt. Khóa ngắn hơn cho mức an ninh cổ điển tương đương khuyến nghị (chẳng hạn khóa ECC 256-bit tương đương khóa RSA 3072-bit)—lý do điện thoại ưu tiên ECDHE. Cơ chế cửa sập **cùng hình** Diffie–Hellman; chỉ thay “nhóm nào.”
+**Mật mã đường cong elliptic** chuyển DH/DSA sang nhóm điểm trên đường cong trên trường hữu hạn. Nhân vô hướng $$P\mapsto aP$$ dễ; ECDLP được tin khó trên đường cong chọn tốt. Khóa ngắn hơn cho mức an ninh cổ điển tương đương khuyến nghị (chẳng hạn khóa ECC 256-bit tương đương khóa RSA 3072-bit), lý do điện thoại ưu tiên ECDHE. Cơ chế cửa sập **cùng hình** Diffie–Hellman; chỉ thay “nhóm nào.”
 
 ---
 
@@ -102,27 +102,27 @@ Video dài khoảng 3 phút 10 giây. Nội dung: luỹ thừa của $$3$$ theo 
 
 Factoring và DLP nằm trong **NP ∩ coNP** dưới các formal hóa tự nhiên; chúng **không** được biết là NP-đầy đủ, và cộng đồng **không kỳ vọng** chúng NP-đầy đủ (vì hệ quả sụp đổ cấu trúc lớp). Mật mã cần:
 
-- độ khó **average-case** trên phân phối keygen;  
+- độ khó **trung bình** trên phân phối keygen;  
 - **one-wayness** / hardcore bits;  
 - đôi khi giả định mạnh hơn (DDH, RSA assumption, …).
 
-Cook–Karp cho ngôn ngữ worst-case tổ hợp; Diffie–Hellman–RSA cho **mỏ số học cụ thể**. Rút gọn từ worst-case lattice sang average-case LWE là thành tựu hiếm và quý—nền PQC hiện đại—không phải chuyện RSA 1978 đã có.
+Cook–Karp cho ngôn ngữ tổ hợp theo trường hợp xấu nhất; Diffie–Hellman–RSA cho **mỏ số học cụ thể**. Quy dẫn từ độ khó trường hợp xấu nhất của bài toán trên dàn sang độ khó trung bình của LWE là thành tựu hiếm và quý, nền PQC hiện đại, không phải chuyện RSA 1978 đã có.
 
 ---
 
 ## 6. Chữ ký, PKI, và internet
 
-**Chữ ký số** đảo trực giác mã hóa: ký bằng $$sk$$, kiểm bằng $$pk$$. RSA và các scheme dựa trên DLP/ECDSA cung cấp xác thực phần mềm, chứng chỉ TLS, và neo tin cậy (PKI)—dù PKI mang thêm bài toán thể chế (CA, revoke, UX).
+**Chữ ký số** đảo trực giác mã hóa: ký bằng $$sk$$, kiểm bằng $$pk$$. RSA và các lược đồ dựa trên DLP/ECDSA cung cấp xác thực phần mềm, chứng chỉ TLS, và neo tin cậy (PKI), dù PKI mang thêm bài toán thể chế (CA, revoke, UX).
 
-Mỗi lần trình duyệt hiển thị khóa: thường là bắt tay (EC)DHE + chữ ký chứng chỉ + mã đối xứng phiên (AES-GCM, …). Toán khóa công khai giải **bootstrap tin cậy và khóa**; đối xứng gánh **throughput**.
+Mỗi lần trình duyệt hiển thị khóa: thường là bắt tay (EC)DHE + chữ ký chứng chỉ + mã đối xứng phiên (AES-GCM, …). Toán khóa công khai giải **khởi tạo tin cậy và khóa**; đối xứng gánh **thông lượng**.
 
 ---
 
 ## 7. Lượng tử và hậu lượng tử
 
-Thuật toán **Shor** đặt factoring và DLP (gồm ECDLP trên nhóm dùng phổ biến) vào **BQP**—máy lượng tử đủ lớn, đủ ít lỗi sẽ phá RSA/DH/ECC cổ điển. Do đó lộ trình **PQC**: Kyber/Dilithium (nay được chuẩn hóa thành ML-KEM/ML-DSA) và họ lattice, code-based, hash-based, … Xem [mật mã tương lai]({{ site.baseurl }}/contents/vi/chapter06/06_06_Future_Cryptography/) và [thông tin lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_03_Quantum_Information/).
+Thuật toán **Shor** đặt factoring và DLP (gồm ECDLP trên nhóm dùng phổ biến) vào **BQP**, máy lượng tử đủ lớn, đủ ít lỗi sẽ phá RSA/DH/ECC cổ điển. Do đó lộ trình **PQC**: Kyber/Dilithium (nay được chuẩn hóa thành ML-KEM/ML-DSA) và họ lattice, dựa trên mã sửa lỗi, dựa trên hàm băm, … Xem [mật mã tương lai]({{ site.baseurl }}/contents/vi/chapter06/06_06_Future_Cryptography/) và [thông tin lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_03_Quantum_Information/).
 
-Cần phân biệt: “RSA vỡ ngày mai trên laptop” là sai; “RSA không phải primitive vĩnh cửu trước mô hình lượng tử” là đúng. Giải Turing vinh danh **mô hình khóa công khai**, không phải một modulus cụ thể vĩnh viễn.
+Cần phân biệt: “RSA vỡ ngày mai trên laptop” là sai; “RSA không phải nguyên thủy vĩnh cửu trước mô hình lượng tử” là đúng. Giải Turing vinh danh **mô hình khóa công khai**, không phải một modulus cụ thể vĩnh viễn.
 
 ---
 
@@ -130,12 +130,12 @@ Cần phân biệt: “RSA vỡ ngày mai trên laptop” là sai; “RSA không
 
 | Khẳng định | Chỉnh |
 |------------|-------|
-| “Khóa công khai ai cũng giải mã được.” | Ai cũng *mã* được tới bạn; chỉ bạn *giải*. |
+| “Khóa công khai ai cũng giải mã được.” | Ai cũng *mã* được tới ta; chỉ ta *giải*. |
 | “RSA an toàn vì giấu thuật toán.” | Thuật toán công khai; an ninh ở khóa + giả định + triển khai. |
 | “Factoring NP-đầy đủ.” | Không được biết; kỳ vọng không. |
 | “DH đủ xác thực.” | DH thuần không chống MITM; cần chữ ký/kênh tin cậy. |
 | “Số nguyên tố lớn ⇒ an toàn.” | Cần quy trình sinh đúng, modulus đủ bit, padding, side-channel hygiene. |
-| “PQC chỉ là QKD.” | PQC chủ yếu là primitive tính toán cổ điển (lattice, …); QKD là kênh vật lý khác. |
+| “PQC chỉ là QKD.” | PQC chủ yếu là nguyên thủy tính toán cổ điển (lattice, …); QKD là kênh vật lý khác. |
 
 ---
 
@@ -164,13 +164,13 @@ Các video gợi ý nằm ở phần *Video tham khảo* cuối bài. Hãy dùng
 
 ## Một mô hình tư duy, không phải một con số cụ thể
 
-Di sản được giải Turing ghi nhận ở đây là một **mô hình tư duy**: công khai hóa khả năng mã hóa/thỏa thuận mà không công khai cửa sập; biến giả định số học thành primitive mạng. Modulus 2048-bit cụ thể sẽ lỗi thời; ý tưởng cặp khóa và trao đổi khóa trên kênh công cộng thì đã viết lại kiến trúc tin cậy toàn cầu.
+Di sản được giải Turing ghi nhận ở đây là một **mô hình tư duy**: công khai hóa khả năng mã hóa/thỏa thuận mà không công khai cửa sập; biến giả định số học thành nguyên thủy dùng trong mạng. Modulus 2048-bit cụ thể sẽ lỗi thời; ý tưởng cặp khóa và trao đổi khóa trên kênh công cộng thì đã viết lại kiến trúc tin cậy toàn cầu.
 
 Khi viết bài luận, hãy ưu tiên câu *cơ chế một bước đúng* hơn khẩu hiệu “lý thuyết số dùng trong mật mã.” Hỏi: gì dễ? gì khó? cửa sập là gì? giả định tên gì? tấn công bị loại là thụ động hay chủ động? Bốn câu đó tách người học cơ chế khỏi người thuộc tên giải thưởng.
 
 ## Lũy thừa nhanh: chi tiết Knuth gặp mật mã
 
-Tính $$g^a\bmod p$$ bằng bình phương lặp: $$O(\log a)$$ nhân modulo. Đây là chỗ [phân tích thuật toán]({{ site.baseurl }}/contents/vi/chapter09/09_05_Knuth_Algorithms/) gặp mật mã: primitive chỉ khả thi vì lũy thừa **poly-time** trong khi đảo (DLP) được tin không. Hiệu quả và độ khó **đi cặp**—một chiều phải chạy trên điện thoại; chiều kia phải đứng trước adversary poly-time (cổ điển).
+Tính $$g^a\bmod p$$ bằng bình phương lặp: $$O(\log a)$$ nhân modulo. Đây là chỗ [phân tích thuật toán]({{ site.baseurl }}/contents/vi/chapter09/09_05_Knuth_Algorithms/) gặp mật mã: nguyên thủy này chỉ khả thi vì lũy thừa tính được trong **thời gian đa thức** trong khi đảo (DLP) được tin không. Hiệu quả và độ khó **đi cặp**, một chiều phải chạy trên điện thoại; chiều kia phải đứng trước kẻ tấn công chạy trong thời gian đa thức (cổ điển).
 
 ## Video tham khảo
 

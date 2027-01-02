@@ -71,7 +71,7 @@ Whenever someone claims “randomization must help,” Yao’s principle asks: h
 
 Two parties, Alice and Bob, hold inputs $$x\in\{0,1\}^n$$ and $$y\in\{0,1\}^n$$ respectively. They wish to compute a function $$f(x,y)$$ (often Boolean) by exchanging messages according to a **protocol**. The **communication complexity** is the number of bits exchanged in the worst case (or expected bits for randomized protocols), minimized over protocols that correctly compute $$f$$ (exactly, or with small error).
 
-No other resource is free magic: local computation can be unbounded in the classical model. The scarce resource is **bits across the cut**.
+No other resource is free: local computation can be unbounded in the classical model. The scarce resource is **bits across the cut**.
 
 ### Equality and disjointness (literacy examples)
 
@@ -97,7 +97,7 @@ Every deterministic $$c$$-bit protocol partitions $$M_f$$ into at most $$2^c$$ m
 $$
 M_{\mathrm{DISJ}} = \begin{pmatrix} 1 & 1 & 1 & 1 \\ 1 & 1 & 0 & 0 \\ 1 & 0 & 1 & 0 \\ 1 & 0 & 0 & 0 \end{pmatrix} \implies \det(M_{\mathrm{DISJ}}) = 1 \neq 0 \implies \operatorname{rank}(M_{\mathrm{DISJ}}) = 4.
 $$
-Remarkably, unlike Equality, even when coin flips are allowed, $$\mathrm{DISJ}$$ stays locked at $$\Theta(n)$$ bits—making it the basis reduction target for proving RAM lower bounds in streaming algorithms.
+Unlike Equality, even when coin flips are allowed, $$\mathrm{DISJ}$$ stays locked at $$\Theta(n)$$ bits—making it the basis reduction target for proving RAM lower bounds in streaming algorithms.
 
 ### Rectangles and lower-bound geometry
 
@@ -135,7 +135,7 @@ Pseudorandomness also links to derandomization themes you will meet again with [
 
 Yao’s name appears in the history of **quantum circuit models** and early complexity framing of quantum computation—work that helped standardize how theorists talk about quantum algorithms as circuits with unitary gates, measurement, and complexity classes. For this collection, treat that as **foundations awareness**:
 
-- quantum computation is a precise mathematical model, not magic;  
+- quantum computation is a precise mathematical model, not something mystical;  
 - complexity classes such as **BQP** live next to classical **BPP** and **P** ([complexity map]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/));  
 - quantum *communication* complexity is a natural extension of the classical two-party model.
 

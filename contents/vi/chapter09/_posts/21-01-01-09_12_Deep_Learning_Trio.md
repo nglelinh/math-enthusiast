@@ -7,9 +7,9 @@ lang: vi
 categories:
 - chapter09
 ---
-Giữa thập niên 1990, nếu bạn nộp một bài báo về mạng nơ-ron nhiều lớp tới các hội nghị học máy hàng đầu, rất có thể nó sẽ bị từ chối thẳng thừng với lời nhận xét: *"Hàm mất mát không lồi, không có định lý hội tụ đẹp như SVM, lại quá nặng để huấn luyện."* Giữa "mùa đông mạng nơ-ron" ấy, ba nhà khoa học **Yoshua Bengio**, **Geoffrey Hinton** và **Yann LeCun** vẫn bền bỉ giữ lửa cho một niềm tin tưởng chừng ngược dòng: thay vì con người tự thiết kế đặc trưng bằng tay, hãy xếp nhiều lớp biến đổi phi tuyến chồng lên nhau để cỗ máy **tự học biểu diễn phân tầng** từ dữ liệu thô.
+Giữa thập niên 1990, nếu ta nộp một bài báo về mạng nơ-ron nhiều lớp tới các hội nghị học máy hàng đầu, rất có thể nó sẽ bị từ chối thẳng thừng với lời nhận xét: *"Hàm mất mát không lồi, không có định lý hội tụ đẹp như SVM, lại quá nặng để huấn luyện."* Giữa "mùa đông mạng nơ-ron" ấy, ba nhà khoa học **Yoshua Bengio**, **Geoffrey Hinton** và **Yann LeCun** vẫn bền bỉ giữ lửa cho một niềm tin tưởng chừng ngược dòng: thay vì con người tự thiết kế đặc trưng bằng tay, hãy xếp nhiều lớp biến đổi phi tuyến chồng lên nhau để cỗ máy **tự học biểu diễn phân tầng** từ dữ liệu thô.
 
-Thế rồi năm 2012, khi dữ liệu quy mô lớn và card đồ họa GPU bắt kịp ý tưởng của họ, mạng tích chập sâu AlexNet tạo ra cú nhảy vọt ngoạn mục trên cuộc thi ImageNet và mở màn cuộc cách mạng AI hiện đại. Năm **2018**, bộ ba cùng nhận **Giải A.M. Turing**:
+Thế rồi năm 2012, khi dữ liệu quy mô lớn và card đồ họa GPU bắt kịp ý tưởng của họ, mạng tích chập sâu AlexNet tạo ra cú nhảy vọt trên cuộc thi ImageNet và mở màn cuộc cách mạng AI hiện đại. Năm **2018**, bộ ba cùng nhận **Giải A.M. Turing**:
 
 > “for conceptual and engineering breakthroughs that have made deep neural networks a critical component of computing.”  
 > — [ACM Turing Award](https://amturing.acm.org/)
@@ -48,7 +48,7 @@ Các thuật toán SGD và Adam cập nhật $$\theta$$ bằng gradient ước l
 
 ### Lan truyền ngược
 
-Đồ thị tính toán là một đồ thị có hướng. Mỗi nút có ma trận Jacobian cục bộ của riêng nó. Chế độ ngược của đạo hàm tự động (reverse-mode automatic differentiation) nhân các Jacobian này dọc theo chuỗi, đi từ hàm mất mát ngược về các tham số. Chi phí tính toán cùng bậc với một lượt tính xuôi, tức tỷ lệ với số cạnh của đồ thị. Đây là một **kỹ thuật tính đạo hàm tự động**, không phải phép màu tạo ra trí tuệ. Hinton cùng các đồng nghiệp đã phổ biến việc huấn luyện mạng nhiều lớp bằng cách này, còn phương pháp chế độ ngược có lịch sử rộng hơn nhiều, chẳng hạn trong lý thuyết điều khiển với phương pháp liên hợp (adjoint).
+Đồ thị tính toán là một đồ thị có hướng. Mỗi nút có ma trận Jacobian cục bộ của riêng nó. Chế độ ngược của đạo hàm tự động (reverse-mode automatic differentiation) nhân các Jacobian này dọc theo chuỗi, đi từ hàm mất mát ngược về các tham số. Chi phí tính toán cùng bậc với một lượt tính xuôi, tức tỷ lệ với số cạnh của đồ thị. Đây là một **kỹ thuật tính đạo hàm tự động**, không phải cơ chế tạo ra trí tuệ. Hinton cùng các đồng nghiệp đã phổ biến việc huấn luyện mạng nhiều lớp bằng cách này, còn phương pháp chế độ ngược có lịch sử rộng hơn nhiều, chẳng hạn trong lý thuyết điều khiển với phương pháp liên hợp (adjoint).
 
 ### Ví dụ làm từng bước: Chạy tay 1 bước lan truyền xuôi–ngược và 1 phép tích chập 2×2
 
@@ -68,7 +68,7 @@ Các thuật toán SGD và Adam cập nhật $$\theta$$ bằng gradient ước l
 3. **Cập nhật hạ gradient (tốc độ học $$\eta = 0{,}1$$):**
    - $$w_2^{\text{mới}} = 1{,}5 - 0{,}1 \times 0{,}5 = \mathbf{1{,}45}$$,
    - $$w_1^{\text{mới}} = 0{,}5 - 0{,}1 \times 1{,}5 = \mathbf{0{,}35}$$.
-4. **Kiểm tra lại lượt xuôi mới:** $$z_1^{\text{mới}} = 0{,}35 \times 2 = 0{,}7$$, $$\hat{y}^{\text{mới}} = 1{,}45 \times 0{,}7 = \mathbf{1{,}015}$$, mất mát mới $$L^{\text{mới}} = \tfrac{1}{2}(0{,}015)^2 = \mathbf{0{,}0001125}$$ — giảm hơn **1.100 lần** chỉ sau đúng một bước.
+4. **Kiểm tra lại lượt xuôi mới:** $$z_1^{\text{mới}} = 0{,}35 \times 2 = 0{,}7$$, $$\hat{y}^{\text{mới}} = 1{,}45 \times 0{,}7 = \mathbf{1{,}015}$$, mất mát mới $$L^{\text{mới}} = \tfrac{1}{2}(0{,}015)^2 = \mathbf{0{,}0001125}$$, giảm hơn **1.100 lần** chỉ sau đúng một bước.
 
 **Phần B — Phép tích chập 2×2 phát hiện cạnh đứng (tinh thần LeNet của LeCun).** Cho một mảng điểm ảnh $$3 \times 3$$ có nửa trái sáng (giá trị 10) và nửa phải tối (giá trị 0), cùng bộ lọc phát hiện cạnh đứng $$K$$ kích thước $$2 \times 2$$:
 
@@ -78,7 +78,7 @@ $$
 
 Trượt $$K$$ qua 4 vị trí $$2 \times 2$$ của ảnh $$X$$ rồi nhân từng phần tử cộng lại:
 - Góc trên–trái: $$10(1)+10(-1)+10(1)+10(-1) = 0$$ (vùng phẳng, không có cạnh).
-- Góc trên–phải: $$10(1)+0(-1)+10(1)+0(-1) = \mathbf{20}$$ (phát hiện mạnh cạnh đứng.).
+- Góc trên–phải: $$10(1)+0(-1)+10(1)+0(-1) = \mathbf{20}$$ (phát hiện mạnh cạnh đứng).
 - Góc dưới–trái: $$0$$; góc dưới–phải: $$\mathbf{20}$$.
 
 Bản đồ đặc trưng thu được là $$\begin{pmatrix} 0 & 20 \\ 0 & 20 \end{pmatrix}$$: chỉ dùng **4 trọng số dùng chung**, bộ lọc đã tự động khoanh đúng ranh giới sáng–tối bất kể nó nằm ở hàng trên hay hàng dưới.
@@ -92,7 +92,7 @@ Bản đồ đặc trưng thu được là $$\begin{pmatrix} 0 & 20 \\ 0 & 20 \e
 3. **Bước 3 — Kiến trúc là hình học được mã hóa sẵn:** Không gian tất cả các hàm từ ảnh sang nhãn là quá rộng để dữ liệu lấp đầy. Tích chập (CNN) thu hẹp không gian tìm kiếm về các hàm bất biến tịnh tiến; cơ chế chú ý (Attention) mở ra kết nối toàn cục giữa các token — mỗi kiến trúc là một giả thuyết hình học về dữ liệu.
 4. **Bước 4 — Khoảng trống lý thuyết vẫn rộng mở:** Ta vừa thấy SGD giảm mất mát 1.100 lần trên mạng 2 tham số. Nhưng khi mạng có hàng trăm tỉ tham số và đủ sức ghi nhớ cả nhãn nhiễu, vì sao nó vẫn tổng quát hóa tốt trên dữ liệu mới? Đó là nơi thực nghiệm của giải Turing 2018 trao lại bài toán mở cho thế hệ nhà toán học tiếp theo.
 
-**Kiểm tra nhanh.** Trong Phần A, chuyện gì xảy ra nếu ta khởi tạo $$w_1 = -0{,}5$$ với $$x = 2$$? Khi đó $$z_1 = -1 < 0$$, nên $$\mathrm{ReLU}(z_1) = 0$$ và đạo hàm $$\mathrm{ReLU}'(z_1) = 0$$ — toàn bộ gradient theo $$w_1$$ bằng **0** (hiện tượng *dying ReLU*). Chỉ một dấu trừ trong khởi tạo cũng đủ làm nơ-ron "chết" hoàn toàn, giải thích vì sao khởi tạo trọng số (He/Xavier) và kết nối phần dư (ResNet) lại mang tính quan trọng.
+**Kiểm tra nhanh.** Trong Phần A, chuyện gì xảy ra nếu ta khởi tạo $$w_1 = -0{,}5$$ với $$x = 2$$? Khi đó $$z_1 = -1 < 0$$, nên $$\mathrm{ReLU}(z_1) = 0$$ và đạo hàm $$\mathrm{ReLU}'(z_1) = 0$$, toàn bộ gradient theo $$w_1$$ bằng **0** (hiện tượng *dying ReLU*). Chỉ một dấu trừ trong khởi tạo cũng đủ làm nơ-ron "chết" hoàn toàn, giải thích vì sao khởi tạo trọng số (He/Xavier) và kết nối phần dư (ResNet) lại mang tính quan trọng.
 
 ---
 

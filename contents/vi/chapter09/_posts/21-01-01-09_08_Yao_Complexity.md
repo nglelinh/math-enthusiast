@@ -24,19 +24,19 @@ Cuối thập niên 1970–80, complexity không chỉ hỏi “bài này thuộ
 
 Citation Turing 2000 nhấn ba cột: pseudorandomness dựa hardness, cryptography, communication complexity. Bài này tập trung **minimax + communication**, vì chúng là “toán thuần” rõ nhất cho tuyển tập Math Enthusiast: định lý cấu trúc, chặn dưới thông tin, và một chuyển đổi maxim–min đẹp như lý thuyết trò chơi. Phần PRG/crypto sẽ chạm nhẹ và trỏ sang [mật mã]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/) cùng bài Wigderson.
 
-Hình ảnh hữu ích: nếu Knuth dạy ta *phân tích* thuật toán, Cook–Karp dạy ta *độ khó worst-case có điều kiện*, thì Yao dạy ta **tách mô hình tài nguyên** và **đổi thứ tự lượng tử hóa** (minimax) để chứng minh cái không thể.
+Hình ảnh hữu ích: nếu Knuth dạy ta *phân tích* thuật toán, Cook–Karp dạy ta *độ khó trường hợp xấu nhất có điều kiện*, thì Yao dạy ta **tách mô hình tài nguyên** và **đổi thứ tự lượng tử hóa** (minimax) để chứng minh cái không thể.
 
 ---
 
 ## 2. Nguyên lý Yao: minimax cho thuật toán ngẫu nhiên
 
-### Randomized worst-case vs distributional deterministic
+### Trường hợp xấu nhất của thuật toán ngẫu nhiên và trường hợp trung bình của thuật toán tất định
 
-Xét lớp thuật toán deterministic $$\mathcal{A}$$ cho bài toán, và lớp “tung xu” là phân phối trên $$\mathcal{A}$$ (mô hình Las Vegas/Monte Carlo tùy chuẩn lỗi). Với input $$x$$, cost $$C(A,x)$$ có thể là thời gian, số so sánh, số bit giao tiếp…
+Xét lớp thuật toán tất định $$\mathcal{A}$$ cho bài toán, và lớp “tung xu” là phân phối trên $$\mathcal{A}$$ (mô hình Las Vegas/Monte Carlo tùy chuẩn lỗi). Với đầu vào $$x$$, cost $$C(A,x)$$ có thể là thời gian, số so sánh, số bit giao tiếp…
 
-- **Chi phí randomized worst-case** của thuật toán ngẫu nhiên $$R$$ (phân phối trên $$A$$):  
+- **Chi phí trường hợp xấu nhất của thuật toán ngẫu nhiên** của thuật toán ngẫu nhiên $$R$$ (phân phối trên $$A$$):  
   $$\displaystyle \max_x \mathbb{E}_{A\sim R}[C(A,x)].$$
-- **Chi phí deterministic trung bình** trên phân phối input $$D$$:  
+- **Chi phí trung bình của thuật toán tất định** trên phân phối đầu vào $$D$$:  
   $$\displaystyle \mathbb{E}_{x\sim D}[C(A,x)].$$
 
 <div class="textbook-statement" markdown="1">
@@ -49,20 +49,20 @@ $$
 \max_D \min_A \mathbb{E}_{x\sim D} C(A,x).
 $$
 
-Khẩu hiệu đúng: **chi phí tối ưu của thuật toán ngẫu nhiên trong worst-case bằng chi phí deterministic tốt nhất khi input được chọn từ phân phối khó nhất**. Hệ quả phương pháp cực mạnh: để chặn dưới randomized complexity, chỉ cần dựng **một** phân phối $$D$$ khó cho *mọi* thuật toán deterministic, rồi lấy min–average. Không cần “đuổi” mọi protocol ngẫu nhiên.
+Khẩu hiệu đúng: **chi phí tối ưu của thuật toán ngẫu nhiên trong trường hợp xấu nhất bằng chi phí tốt nhất của thuật toán tất định khi đầu vào được chọn từ phân phối khó nhất**. Hệ quả phương pháp cực mạnh: để chặn dưới độ phức tạp ngẫu nhiên, chỉ cần dựng **một** phân phối $$D$$ khó cho *mọi* thuật toán tất định, rồi lấy min–average. Không cần “đuổi” mọi protocol ngẫu nhiên.
 
 ### Giải thích: Nguyên lý Minimax của Yao vận hành qua 4 bước nào?
 
 1. **Chuyển bài toán chặn dưới thành trò chơi tổng bằng 0:** người thiết kế chọn một thuật toán $$A \in \mathcal{A}$$, đối thủ chọn một đầu vào $$x \in \mathcal{X}$$, tiền phạt là chi phí $$C(A, x)$$.
 2. **Xem thuật toán ngẫu nhiên như một chiến lược hỗn hợp:** thay vì cố phân tích vô số cách gieo đồng xu nội bộ, ta coi một thuật toán ngẫu nhiên $$R$$ đơn giản là chọn ngẫu nhiên một thuật toán tất định $$A$$ theo phân phối $$R$$.
-3. **Đảo thứ tự min–max nhờ định lý von Neumann:** chi phí tốt nhất của thuật toán ngẫu nhiên trước đầu vào ác nhất luôn lớn hơn hoặc bằng chi phí trung bình tốt nhất của thuật toán **tất định** trên *bất kỳ* phân phối đầu vào $$D$$ nào bạn tự thiết kế.
+3. **Đảo thứ tự min–max nhờ định lý von Neumann:** chi phí tốt nhất của thuật toán ngẫu nhiên trước đầu vào ác nhất luôn lớn hơn hoặc bằng chi phí trung bình tốt nhất của thuật toán **tất định** trên *bất kỳ* phân phối đầu vào $$D$$ nào ta tự thiết kế.
 4. **Hạ gục bài toán bằng 1 phân phối duy nhất:** muốn chứng minh mọi thuật toán ngẫu nhiên đều tốn ít nhất $$L$$ bước, chỉ cần chọn khéo 1 phân phối đầu vào $$D$$ và chứng minh mọi thuật toán tất định đều tốn trung bình $$\ge L$$ trên $$D$$
 
-**Kiểm tra nhanh.** Nguyên lý Yao *không* nói "ngẫu nhiên là vô dụng" — ngược lại, với hàm Equality, ngẫu nhiên hạ số bit từ $$n$$ xuống $$O(\log n)$$; Yao là công cụ để **chứng minh giới hạn không thể vượt qua** của cả thuật toán ngẫu nhiên.
+**Kiểm tra nhanh.** Nguyên lý Yao *không* nói "ngẫu nhiên là vô dụng", ngược lại, với hàm Equality, ngẫu nhiên hạ số bit từ $$n$$ xuống $$O(\log n)$$; Yao là công cụ để **chứng minh giới hạn không thể vượt qua** của cả thuật toán ngẫu nhiên.
 
 ### Vì sao đây là toán, không chỉ mẹo chứng minh
 
-Minimax của von Neumann (và dạng của Yao cho độ phức tạp) nói rằng trong trò chơi zero-sum, thứ tự “ai đi trước” có thể đổi khi cho phép mixed strategy. Yao biến **algorithm designer vs adversary** thành trò chơi đó. Adversary chọn input (hoặc phân phối); designer chọn thuật toán (hoặc phân phối trên thuật toán). Giá trị trò chơi là complexity. Đây là cầu giữa [lý thuyết trò chơi]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/) (minimax, cân bằng) và chặn dưới thuật toán.
+Minimax của von Neumann (và dạng của Yao cho độ phức tạp) nói rằng trong trò chơi zero-sum, thứ tự “ai đi trước” có thể đổi khi cho phép mixed strategy. Yao biến **người thiết kế thuật toán đối đầu kẻ tấn công** thành trò chơi đó. Kẻ tấn công chọn đầu vào (hoặc phân phối); designer chọn thuật toán (hoặc phân phối trên thuật toán). Giá trị trò chơi là complexity. Đây là cầu giữa [lý thuyết trò chơi]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/) (minimax, cân bằng) và chặn dưới thuật toán.
 
 ---
 
@@ -70,9 +70,9 @@ Minimax của von Neumann (và dạng của Yao cho độ phức tạp) nói r�
 
 ### Mô hình Yao
 
-Hai bên **Alice** và **Bob** nhận lần lượt $$x,y\in\{0,1\}^n$$. Họ muốn tính $$f(x,y)$$ bằng cách gửi tin nhắn qua kênh; mỗi bên thấy input riêng, không thấy input kia. **Độ phức tạp giao tiếp** $$D(f)$$ (deterministic) là số bit tối thiểu trong protocol đúng mọi $$(x,y)$$. Phiên bản ngẫu nhiên $$R(f)$$ cho phép gieo đồng xu nội bộ và chấp nhận lỗi nhỏ. Multiparty, quantum, nondeterministic là biến thể.
+Hai bên **Alice** và **Bob** nhận lần lượt $$x,y\in\{0,1\}^n$$. Họ muốn tính $$f(x,y)$$ bằng cách gửi tin nhắn qua kênh; mỗi bên thấy đầu vào riêng, không thấy đầu vào kia. **Độ phức tạp giao tiếp** $$D(f)$$ (tất định) là số bit tối thiểu trong protocol đúng mọi $$(x,y)$$. Phiên bản ngẫu nhiên $$R(f)$$ cho phép gieo đồng xu nội bộ và chấp nhận lỗi nhỏ. Multiparty, quantum, nondeterministic là biến thể.
 
-Điểm khái niệm: đây **không** phải “mạng máy tính chậm”. Đây là **mô hình thông tin tối thiểu** cần để tính $$f$$ khi dữ liệu bị phân mảnh. Chặn dưới giao tiếp là định lý về *cấu trúc* $$f$$—thường qua ma trận truyền thông $$M_f[x,y]=f(x,y)$$, phân hoạch hình chữ nhật, rank, mutual information.
+Điểm khái niệm: đây **không** phải “mạng máy tính chậm”. Đây là **mô hình thông tin tối thiểu** cần để tính $$f$$ khi dữ liệu bị phân mảnh. Chặn dưới giao tiếp là định lý về *cấu trúc* $$f$$, thường qua ma trận truyền thông $$M_f[x,y]=f(x,y)$$, phân hoạch hình chữ nhật, rank, mutual information.
 
 ### Ví dụ làm từng bước: Ma trận truyền thông $$4\times 4$$ cho Equality và Set Disjointness ($$n = 2$$)
 
@@ -92,13 +92,13 @@ Mỗi giao thức tất định tốn $$c$$ bit chia ma trận thành tối đa 
 $$
 M_{\mathrm{DISJ}} = \begin{pmatrix} 1 & 1 & 1 & 1 \\ 1 & 1 & 0 & 0 \\ 1 & 0 & 1 & 0 \\ 1 & 0 & 0 & 0 \end{pmatrix} \implies \det(M_{\mathrm{DISJ}}) = 1 \neq 0 \implies \operatorname{rank}(M_{\mathrm{DISJ}}) = 4.
 $$
-Đáng kinh ngạc là khác với Equality, ngay cả khi cho phép tung đồng xu ngẫu nhiên, độ phức tạp giao tiếp của $$\mathrm{DISJ}$$ vẫn bị khóa cứng ở $$\Theta(n)$$ bit — trở thành "hòn đá tảng" chứng minh chặn dưới bộ nhớ cho hầu hết thuật toán luồng dữ liệu.
+Điểm đáng chú ý là, khác với Equality, ngay cả khi cho phép tung đồng xu ngẫu nhiên, độ phức tạp giao tiếp của $$\mathrm{DISJ}$$ vẫn bị khóa cứng ở $$\Theta(n)$$ bit, trở thành "hòn đá tảng" chứng minh chặn dưới bộ nhớ cho hầu hết thuật toán luồng dữ liệu.
 
 ### Equality và Set Disjointness: hai thái cực
 
 - Với **Equality**: ngẫu nhiên đổi độ phức tạp giao tiếp từ $$\Theta(n)$$ xuống $$O(\log n)$$.
 - Với **Set Disjointness**: ngay cả ngẫu nhiên cũng không thoát nổi $$\Theta(n)$$.
-- **Log-rank conjecture** (còn mở ở dạng đầy đủ) hỏi xem $$D(f)$$ có luôn bị chặn bởi đa thức của $$\log \operatorname{rank}(M_f)$$ hay không — một bài toán đại số tuyến tính – tổ hợp thuần túy sinh ra từ khoa học máy tính.
+- **Log-rank conjecture** (còn mở ở dạng đầy đủ) hỏi xem $$D(f)$$ có luôn bị chặn bởi đa thức của $$\log \operatorname{rank}(M_f)$$ hay không, một bài toán đại số tuyến tính – tổ hợp thuần túy sinh ra từ khoa học máy tính.
 
 ### Video ngắn: Hai chuỗi có bằng nhau? Dấu vân tay modulo số nguyên tố
 
@@ -126,7 +126,7 @@ Karchmer–Wigderson và các công trình sau đó nối communication complexi
 
 ### Multiparty number-on-forehead
 
-Mỗi bên thấy mọi input *trừ* input trán mình—mô hình lạ nhưng mạnh cho chặn dưới mạch AC$$^0$$ và tách lớp. Yao không “sở hữu” mọi định lý sau này; ông **mở sân** để các định lý đó có ngôn ngữ chung.
+Mỗi bên thấy mọi đầu vào *trừ* đầu vào trên trán mình, mô hình lạ nhưng mạnh cho chặn dưới mạch AC$$^0$$ và tách lớp. Yao không “sở hữu” mọi định lý sau này; ông **mở sân** để các định lý đó có ngôn ngữ chung.
 
 ---
 
@@ -134,17 +134,17 @@ Mỗi bên thấy mọi input *trừ* input trán mình—mô hình lạ nhưng 
 
 Yao còn gắn với quan điểm **computational indistinguishability**: hai phân phối “giống nhau” nếu mọi test hiệu quả không phân biệt được với lợi thế không đáng kể. Từ đó: định nghĩa modern của bit generator an toàn, và cầu “hardness ⇒ pseudorandomness” mà chương trình derandomization (Impagliazzo, Wigderson, …) khai thác.
 
-Khẩu hiệu: **hardness không chỉ là rào cản; hardness là nguyên liệu**. Hàm đủ khó có thể ép bit trông ngẫu nhiên với mọi observer poly-time. Xem [mật mã số học]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/) và [Wigderson]({{ site.baseurl }}/contents/vi/chapter09/09_13_Wigderson_Complexity/). Turing 2000 vinh danh đúng sự thống nhất đó—không chỉ một paper communication.
+Khẩu hiệu: **hardness không chỉ là rào cản; hardness là nguyên liệu**. Hàm đủ khó có thể ép bit trông ngẫu nhiên với mọi người quan sát chạy trong thời gian đa thức. Xem [mật mã số học]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/) và [Wigderson]({{ site.baseurl }}/contents/vi/chapter09/09_13_Wigderson_Complexity/). Turing 2000 vinh danh đúng sự thống nhất đó, không chỉ một paper communication.
 
 ### Yao’s millionaires và secure computation (bối cảnh)
 
-Giao thức “hai triệu phú” so sánh tài sản mà không lộ số—mầm của secure multiparty computation (MPC) và kỹ thuật mạch xáo trộn (*garbled circuits*). Ở đây complexity giao tiếp gặp mật mã: bao nhiêu bit, dưới giả thiết số học nào, leakage nào chấp nhận được. Bài học Math Enthusiast: cùng một người có thể vừa chứng minh *chặn dưới thông tin thuần*, vừa thiết kế *giao thức dương* dưới giả thiết crypto.
+Giao thức “hai triệu phú” so sánh tài sản mà không lộ số, mầm của secure multiparty computation (MPC) và kỹ thuật mạch xáo trộn (*garbled circuits*). Ở đây complexity giao tiếp gặp mật mã: bao nhiêu bit, dưới giả thiết số học nào, leakage nào chấp nhận được. Bài học Math Enthusiast: cùng một người có thể vừa chứng minh *chặn dưới thông tin thuần*, vừa thiết kế *giao thức dương* dưới giả thiết crypto.
 
 ---
 
 ## 6. Minimax trong learning và online algorithms (cầu ngang)
 
-Nguyên lý dạng Yao xuất hiện lại khi phân tích **online learning** và statistical decision: regret minimax, distributional hardness cho estimation. Không phải mọi minimax đều “định lý Yao 1977”, nhưng thói quen tư duy giống nhau: worst-case randomized = best response trên prior khó. [Lý thuyết ML]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/) dùng ngôn ngữ đó cho rates; bài này cho bạn gốc complexity.
+Nguyên lý dạng Yao xuất hiện lại khi phân tích **học trực tuyến** và statistical decision: regret minimax, distributional hardness cho estimation. Không phải mọi minimax đều “định lý Yao 1977”, nhưng thói quen tư duy giống nhau: chi phí trường hợp xấu nhất của thuật toán ngẫu nhiên bằng đáp ứng tốt nhất trên phân phối tiên nghiệm khó. [Lý thuyết ML]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/) dùng ngôn ngữ đó cho tốc độ hội tụ; bài này trình bày gốc rễ từ độ phức tạp.
 
 ---
 
@@ -153,13 +153,13 @@ Nguyên lý dạng Yao xuất hiện lại khi phân tích **online learning** v
 | Tuyên bố | Chỉnh |
 |----------|--------|
 | “Độ phức tạp giao tiếp = latency mạng.” | Mô hình tài nguyên *thông tin*; không phải kỹ thuật TCP. |
-| “Nguyên lý Yao ⇒ randomness vô dụng.” | Nói về *giá trị tối ưu* worst-case vs distributional; EQ randomized vẫn rẻ hơn deterministic. |
+| “Nguyên lý Yao ⇒ randomness vô dụng.” | Nói về *giá trị tối ưu* trong trường hợp xấu nhất so với theo phân phối; với EQ, thuật toán ngẫu nhiên vẫn rẻ hơn thuật toán tất định. |
 | “Communication complexity chỉ cho lý thuyết thuần.” | Nuôi streaming, data structure, circuit, crypto protocols. |
 | “Chặn dưới $$n$$ bit ⇒ bài NP-đầy đủ.” | Sai phạm trù; đây là mô hình khác P vs NP. |
-| “Rank ma trận = thời gian CPU.” | Rank là invariant đại số; conjecture nối với $$D(f)$$, không phải runtime Turing. |
+| “Rank ma trận = thời gian CPU.” | Rank là bất biến đại số; conjecture nối với $$D(f)$$, không phải thời gian chạy của máy Turing. |
 | “Yao chỉ communication.” | Citation còn PRG/crypto; communication là một trụ. |
 
-**Không nên tuyên bố.** “Đã derandomize mọi thứ vì có minimax.” Minimax là công cụ *chứng minh và so sánh*, không phải thuật toán biến Monte Carlo thành deterministic zero-error miễn phí.
+**Không nên tuyên bố.** “Đã derandomize mọi thứ vì có minimax.” Minimax là công cụ *chứng minh và so sánh*, không phải thuật toán biến Monte Carlo thành thuật toán tất định không sai miễn phí.
 
 ---
 

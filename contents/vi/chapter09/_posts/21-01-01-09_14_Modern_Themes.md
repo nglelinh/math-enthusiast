@@ -9,7 +9,7 @@ categories:
 ---
 Mỗi mùa xuân, khi Hội đồng ACM công bố tên người nhận Giải Turing mới, ánh đèn sân khấu thường chiếu rọi vào những ý tưởng đã được kiểm nghiệm suốt 20 hay 30 năm. Nhưng ở ngay ngoài rìa ánh đèn ấy, trong các phòng thí nghiệm và trên arXiv tuần này, biên giới giữa **Toán học** và **Khoa học máy tính** đang dịch chuyển với tốc độ chóng mặt: các nhà mật mã chạy đua chuẩn hóa thuật toán chống máy tính lượng tử; các nhà toán học dùng trợ lý chứng minh Lean để kiểm chứng những chứng minh dài hàng trăm trang; còn các nhà tối ưu hóa đang cố gắng giải mã vì sao mạng nơ-ron hàng trăm tỉ tham số lại không bị quá khớp.
 
-Bài kết Chương 9 này đóng vai trò một **tấm bản đồ hàng hải** cho vùng biên giới thập niên 2020. Sau khi đi qua các cột mốc của Yao, Valiant, Hopcroft–Tarjan, Pearl, bộ ba học sâu và Wigderson, bạn sẽ nhìn thấy những sợi chỉ đó đang đan xen vào đâu hôm nay — cùng một bộ câu hỏi phản biện sắc bén giúp bạn đọc tin tức công nghệ mà không bị cuốn theo các khẩu hiệu giật gân. Liên kết: [Chương 6]({{ site.baseurl }}/contents/vi/chapter06/06_00_Tong_quan/), [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/) và [Abel / Fields]({{ site.baseurl }}/contents/vi/chapter08/08_01_Tong_quan/).
+Bài kết Chương 9 này đóng vai trò một **tấm bản đồ hàng hải** cho vùng biên giới thập niên 2020. Sau khi đi qua các cột mốc của Yao, Valiant, Hopcroft–Tarjan, Pearl, bộ ba học sâu và Wigderson, ta sẽ nhìn thấy những sợi chỉ đó đang đan xen vào đâu hôm nay, cùng một bộ câu hỏi phản biện sắc bén giúp người đọc đọc tin tức công nghệ mà không bị cuốn theo các khẩu hiệu giật gân. Liên kết: [Chương 6]({{ site.baseurl }}/contents/vi/chapter06/06_00_Tong_quan/), [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/) và [Abel / Fields]({{ site.baseurl }}/contents/vi/chapter08/08_01_Tong_quan/).
 
 ---
 
@@ -48,11 +48,11 @@ Câu hỏi mở: các giả thuyết gốc đúng đến mức nào? Có những
 
 **Phép tính 1 — Vì sao $$O(n^2)$$ và $$O(n\log n)$$ cách nhau một trời một vực bên trong P.** Giả sử CPU thực hiện $$10^9$$ phép tính/giây trên hai chuỗi ADN độ dài $$n$$:
 - Với $$n = 10^6$$ (một triệu ký tự): $$n \log_2 n \approx 2 \times 10^7$$ phép tính (chạy trong **$$0{,}02$$ giây**), còn $$n^2 = 10^{12}$$ phép tính (chạy mất **$$1.000$$ giây $$\approx 16{,}7$$ phút**).
-- Tăng lên $$n = 10^7$$: $$n \log_2 n \approx 2{,}3 \times 10^8$$ phép tính (**$$0{,}23$$ giây**), trong khi $$n^2 = 10^{14}$$ phép tính (**$$27{,}8$$ giờ**.).
+- Tăng lên $$n = 10^7$$: $$n \log_2 n \approx 2{,}3 \times 10^8$$ phép tính (**$$0{,}23$$ giây**), trong khi $$n^2 = 10^{14}$$ phép tính (**$$27{,}8$$ giờ**).
 
-Cả hai đều là "thời gian đa thức" (thuộc P), nhưng trong thực tế kỹ thuật đó là ranh giới giữa *chạy tức thì* và *không thể chạy nổi* — đó là lý do ngành độ phức tạp chi tiết ra đời.
+Cả hai đều là "thời gian đa thức" (thuộc P), nhưng trong thực tế kỹ thuật đó là ranh giới giữa *chạy tức thì* và *không thể chạy nổi*; đó là lý do ngành độ phức tạp chi tiết ra đời.
 
-**Phép tính 2 — Quyền riêng tư vi phân (Differential Privacy) qua cơ chế tung xu (Randomized Response).** Bạn muốn khảo sát tỷ lệ sinh viên từng gian lận thi cử mà không ai bị lộ đáp án thật. Mỗi người làm theo quy tắc: tung đồng xu công bằng lần 1 — nếu Ngửa ($$50\%$$) thì trả lời thật; nếu Sấp ($$50\%$$) thì tung đồng xu lần 2 để trả lời Có/Không ngẫu nhiên ($$50\%/50\%$$). Hãy tính tỷ số xác suất đầu ra giữa hai trường hợp thật:
+**Phép tính 2 — Quyền riêng tư vi phân (Differential Privacy) qua cơ chế tung xu (Randomized Response).** Ta muốn khảo sát tỷ lệ sinh viên từng gian lận thi cử mà không ai bị lộ đáp án thật. Mỗi người làm theo quy tắc: tung đồng xu công bằng lần 1, nếu Ngửa ($$50\%$$) thì trả lời thật; nếu Sấp ($$50\%$$) thì tung đồng xu lần 2 để trả lời Có/Không ngẫu nhiên ($$50\%/50\%$$). Hãy tính tỷ số xác suất đầu ra giữa hai trường hợp thật:
 
 $$
 \Pr[\text{báo Có} \mid \text{thật = Có}] = 0{,}5 + 0{,}5 \times 0{,}5 = \mathbf{0{,}75}, \qquad \Pr[\text{báo Có} \mid \text{thật = Không}] = 0{,}5 \times 0{,}5 = \mathbf{0{,}25}.
@@ -60,7 +60,7 @@ $$
 
 Tỷ số giữa hai xác suất là $$\dfrac{0{,}75}{0{,}25} = 3 = e^{\ln 3}$$, nên cơ chế này đạt chuẩn **$$\varepsilon$$-Differential Privacy** với $$\varepsilon = \ln 3 \approx \mathbf{1{,}099}$$: kể cả khi kẻ tấn công nhìn thấy câu trả lời "Có", độ tin cậy của họ vẫn bị chặn chặt bởi yếu tố $$e^\varepsilon = 3$$. Trong khi đó, nhà thống kê vẫn khôi phục được tỷ lệ thật $$p$$ của đám đông từ tỷ lệ báo Có quan sát $$\hat{q}$$ nhờ phương trình $$\hat{q} = 0{,}5 p + 0{,}25 \implies \hat{p} = 2\hat{q} - 0{,}5$$ (ví dụ nếu $$40\%$$ người báo Có thì tỷ lệ thật xấp xỉ $$2(0{,}40) - 0{,}5 = \mathbf{30\%}$$).
 
-**Phép tính 3 — Lợi thế lượng tử của Grover là căn bậc hai, không phải xóa sổ NP.** Tìm một điểm quyết định trong kho $$N = 10^{12}$$ khóa không cấu trúc: tìm cổ điển cần trung bình $$N/2 = 5 \times 10^{11}$$ truy vấn; thuật toán lượng tử Grover cần khoảng $$\dfrac{\pi}{4}\sqrt{N} \approx \mathbf{7{,}85 \times 10^5}$$ truy vấn — nhanh hơn gần một triệu lần, nhưng nếu $$N = 2^{256}$$ (khóa AES-256), $$\sqrt{N} = 2^{128}$$ vẫn là con số bất khả thi về vật lý.
+**Phép tính 3 — Lợi thế lượng tử của Grover là căn bậc hai, không phải xóa sổ NP.** Tìm một điểm quyết định trong kho $$N = 10^{12}$$ khóa không cấu trúc: tìm cổ điển cần trung bình $$N/2 = 5 \times 10^{11}$$ truy vấn; thuật toán lượng tử Grover cần khoảng $$\dfrac{\pi}{4}\sqrt{N} \approx \mathbf{7{,}85 \times 10^5}$$ truy vấn, nhanh hơn gần một triệu lần, nhưng nếu $$N = 2^{256}$$ (khóa AES-256), $$\sqrt{N} = 2^{128}$$ vẫn là con số bất khả thi về vật lý.
 
 ### Giải thích: Cách đọc bản đồ vùng biên Toán–CS như một nhà nghiên cứu
 
@@ -71,7 +71,7 @@ Tỷ số giữa hai xác suất là $$\dfrac{0{,}75}{0{,}25} = 3 = e^{\ln 3}$$,
 3. **Bước 3 — Nhìn thấy cây cầu giữa toán thuần và hệ thống:** Cơ chế tung xu DP là bài toán xác suất sơ cấp, nhưng chính nó bảo vệ dữ liệu của hàng trăm triệu điện thoại (Apple, Google, Cục Điều tra Dân số Mỹ). Độ phức tạp giao tiếp của Yao quyết định cách thiết kế mạng nối giữa các cụm GPU huấn luyện LLM.
 4. **Bước 4 — Giữ thói quen kiểm chứng bằng ví dụ nhỏ:** Trước bất kỳ khẩu hiệu giật gân nào ("AI thay thế chứng minh toán học", "máy tính lượng tử phá mọi mật mã"), hãy thử thay một con số cụ thể như ba phép tính ở trên — phần lớn lời thổi phồng sẽ tự lộ ngay dưới phép thử số học đơn giản.
 
-**Kiểm tra nhanh.** Trong Phép tính 2 (Randomized Response), nếu ta đổi đồng xu lần 1 sao cho người tham gia trả lời thật với xác suất $$20\%$$ (thay vì $$50\%$$) và trả lời ngẫu nhiên $$80\%$$, quyền riêng tư $$\varepsilon$$ tăng hay giảm? Ta có $$\Pr[\text{báo Có}\mid \text{Có}] = 0{,}2 + 0{,}8\times 0{,}5 = 0{,}6$$ và $$\Pr[\text{báo Có}\mid \text{Không}] = 0{,}4$$, nên $$\varepsilon = \ln(0{,}6/0{,}4) = \ln(1{,}5) \approx 0{,}405$$ — riêng tư **mạnh hơn nhiều**, nhưng phương sai ước lượng $$\hat{p}$$ sẽ lớn hơn (cần mẫu đông hơn). Đó chính là đường đánh đổi *quyền riêng tư – độ chính xác* chính của DP.
+**Kiểm tra nhanh.** Trong Phép tính 2 (Randomized Response), nếu ta đổi đồng xu lần 1 sao cho người tham gia trả lời thật với xác suất $$20\%$$ (thay vì $$50\%$$) và trả lời ngẫu nhiên $$80\%$$, quyền riêng tư $$\varepsilon$$ tăng hay giảm? Ta có $$\Pr[\text{báo Có}\mid \text{Có}] = 0{,}2 + 0{,}8\times 0{,}5 = 0{,}6$$ và $$\Pr[\text{báo Có}\mid \text{Không}] = 0{,}4$$, nên $$\varepsilon = \ln(0{,}6/0{,}4) = \ln(1{,}5) \approx 0{,}405$$, riêng tư **mạnh hơn nhiều**, nhưng phương sai ước lượng $$\hat{p}$$ sẽ lớn hơn (cần mẫu đông hơn). Đó chính là đường đánh đổi *quyền riêng tư – độ chính xác* chính của DP.
 
 ### Video ngắn: Tung đồng xu để bảo vệ riêng tư
 
@@ -103,7 +103,7 @@ Valiant đưa ra cách đặc tả bài toán học, bộ ba học sâu đưa ra
 - Học nhân quả và học bền vững khi giả định các mẫu độc lập cùng phân bố (i.i.d.) không còn đúng: xem [Pearl]({{ site.baseurl }}/contents/vi/chapter09/09_11_Pearl_Causality/).  
 - Quy luật mở rộng quy mô tối ưu theo tài nguyên tính toán (các định luật rút ra từ thực nghiệm).
 
-Cần nhắc lại: **điểm số trên bộ đánh giá (benchmark) không phải là định lý**, và **định lý cho mô hình đơn giản hóa không phải là kết quả về GPT**. Đọc phần tóm tắt của một bài báo cho đúng là kỹ năng bạn cần có sau chương này.
+Cần nhắc lại: **điểm số trên bộ đánh giá (benchmark) không phải là định lý**, và **định lý cho mô hình đơn giản hóa không phải là kết quả về GPT**. Đọc phần tóm tắt của một bài báo cho đúng là kỹ năng ta cần có sau chương này.
 
 ---
 
@@ -178,7 +178,7 @@ Khi gặp một tin kiểu “X đạt bước tiến lớn”:
 6. **Có tái lập được không?** Mã nguồn, hạt giống ngẫu nhiên, ngân sách tính toán.  
 7. **Cổ điển đã biết chưa?** Có thuật toán khai thác cấu trúc với thời gian $$O(n+m)$$ mà bài báo bỏ qua không?
 
-Hãy in danh sách này ra. Chương 09 thành công nếu bạn *tự* chạy qua danh sách này trước khi chia sẻ một tin.
+Hãy in danh sách này ra. Chương 09 thành công nếu ta *tự* chạy qua danh sách này trước khi chia sẻ một tin.
 
 ---
 
