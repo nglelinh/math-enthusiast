@@ -13,52 +13,13 @@ categories:
 > **2. You are here:** Ch.7 map-colors studio  
 > *Prerequisite:* dual graphs + five-color outline from Ch.1.
 
-In October 1852, young student Francis Guthrie was coloring a map of the counties of England when a disarmingly simple question struck him: *Can every planar map—no matter how tangled its borders—be colored with at most four colors so that no two bordering regions share a color?* Passed through his brother Frederick to Augustus De Morgan, the puzzle became a **124-year** obsession. In 1879, lawyer and mathematician Alfred Kempe published a celebrated "proof," and the world applauded for eleven years—until Percy Heawood exposed a subtle flaw in Kempe's color-swapping chains.
-
-Only in 1976 did Kenneth Appel and Wolfgang Haken finally settle the **Four Color Theorem**, and they did so in a way that sparked decades of philosophical debate: by enlisting a computer to verify thousands of configurations. In this studio, you will not re-run that massive search. Instead, you will **draw maps and convert them into dual graphs**, watch 3 colors fail by hand, walk through the crisp human-readable **five-color proof**, jump onto a donut (torus) where **seven** colors are needed, and articulate your own standard for what counts as a proof in the age of machines.
-
-**Lesson roadmap:** Key ideas (graph theory, surface topology & computer-assisted proofs) → Dual graphs & the five-color theorem → Explanation: hand-checking Euler's bound on $$K_4, K_5, K_7$$ and stepping through a Kempe-chain swap → Appel–Haken & Heawood numbers $$H(g)$$ → Studio experiments & log.
-
----
-
-## Learning objectives
-
-After this studio you should be able to:
-
-- Convert a map to its **dual graph** and restate coloring as a graph vertex-coloring problem.
-- Exhibit a planar map (or planar graph) that needs four colors, and argue why three fail.
-- Outline the **five-color theorem** using Euler’s formula and the existence of a vertex of degree $$\le 5$$.
-- Compute Heawood’s number $$H(g)=\bigl\lfloor(7+\sqrt{1+48g})/2\bigr\rfloor$$ for small genus $$g$$ and interpret it.
-- Explain how **disconnected countries** (mutilated maps) can demand arbitrarily many colors.
-- Write a reflection separating: elementary five-color proof, four-color computer-assisted proof, and surface-color theorems.
-
-**Prerequisites.** Planar graphs, Euler’s formula $$v-e+f=2$$ for connected plane graphs, basic induction.
-
----
-
-## Key ideas: What Are Graph Theory and Surface Topology?
-
-Behind the childhood pastime of coloring maps stand three main parts of modern mathematics and computer science:
-
-### 1. Graph Theory and Chromatic Number
-
-Graph theory strips away irrelevant geometry (wiggly coastlines, country sizes) and keeps only **adjacency**: each country becomes a *vertex*, and two countries sharing a border segment are linked by an *edge*. Map coloring becomes finding the **chromatic number** $$\chi(G)$$ of the **dual graph** $$G$$. Beyond cartography, graph coloring directly models **exam timetabling** (courses sharing a student cannot share a time slot), **CPU register allocation** in compilers, and **cellular frequency assignment** to prevent signal interference.
-
-### 2. Surface Topology and Genus $$g$$
-
-Why does a flat map (or globe) need at most 4 colors while a map on a donut (torus) can demand **7**? Surface topology studies invariants unchanged by stretching without tearing. The key invariant is the **genus** $$g$$ (number of holes), linked to the **Euler characteristic** $$\chi = v - e + f = 2 - 2g$$. Extra holes let edges "tunnel through the handle" without crossing, letting denser complete graphs like $$K_7$$ embed cleanly on a torus.
-
-### 3. Computer-Assisted Proofs and Formal Verification
-
-The Four Color Theorem marked a cultural turning point: the first major theorem whose proof depended on machine-checked case analysis. Today, proof assistants like **Coq** (used by Georges Gonthier in 2005 to formally verify the entire Four Color Theorem) and **Lean** provide a small, auditable kernel that checks every single logical step with mechanical certainty.
-
----
+Color three small planar graphs by hand: the complete graph $$K_4$$ requires $$4$$ colors, the wheel graph $$W_5$$ (a 5-cycle joined to a central hub) also requires $$4$$ colors, whereas any planar bipartite graph needs only $$2$$. This studio tests greedy coloring, tries to force a fifth color, and checks why moving from the plane to the torus raises the required number of colors to $$7$$.
 
 ## 1. Background mathematics
 
 ### 1.1 Maps, duals, and chromatic number
 
-A **map** (for four-color purposes) is a division of the plane (or sphere) into finitely many connected regions (“countries”). Two countries are adjacent if they share a positive-length border (a point of contact does not count—otherwise a 100-slice pizza meeting at the center would need 100 colors!). Form the **dual graph** $$G$$: one vertex per country; an edge when countries share a border. Map coloring ≡ **vertex coloring** of $$G$$. The **chromatic number** $$\chi(G)$$ is the minimum colors needed.
+A **map** (for four-color purposes) is a division of the plane (or sphere) into finitely many connected regions (“countries”). Two countries are adjacent if they share a positive-length border (a point of contact does not count—otherwise a 100-slice pizza meeting at the center would need 100 colors.). Form the **dual graph** $$G$$: one vertex per country; an edge when countries share a border. Map coloring ≡ **vertex coloring** of $$G$$. The **chromatic number** $$\chi(G)$$ is the minimum colors needed.
 
 The **Four Color Theorem (4CT):** every planar graph is 4-colorable; equivalently, every planar map is 4-colorable.
 
@@ -71,15 +32,15 @@ From Euler’s formula for simple connected plane graphs, together with $$2e\ge 
 Walk through two short hand calculations that unlock the whole chapter:
 
 **Example 1 — Checking Euler's bound on $$K_4$$, $$K_5$$ (plane) and $$K_7$$ (torus):**
-- **$$K_4$$ (four mutually bordering countries):** $$v = 4$$, $$e = \binom{4}{2} = 6$$. Planar bound: $$3v - 6 = 3(4) - 6 = 6 \ge e$$ → **fits!** Draw three countries $$A, B, C$$ in a ring around a central country $$D$$: $$f = 4$$ faces, $$v - e + f = 4 - 6 + 4 = 2$$, and because all 4 vertices touch pairwise, you are forced to use **4 colors**.
-- **$$K_5$$ in the plane:** $$v = 5$$, $$e = \binom{5}{2} = 10$$. Planar bound allows at most $$3(5) - 6 = 9 < 10$$ edges → **impossible to draw $$K_5$$ flat!**
-- **$$K_7$$ on the torus ($$g = 1$$):** Here $$v - e + f = 2 - 2(1) = 0$$. With $$f \le \frac{2}{3}e$$, we get $$e - v = f \le \frac{2}{3}e \implies \mathbf{e \le 3v}$$. For $$K_7$$: $$v = 7$$ and $$e = \binom{7}{2} = 21 = 3 \times 7$$—**hitting exact equality!** Thus $$K_7$$ embeds cleanly on a donut and forces **7 colors**.
+- **$$K_4$$ (four mutually bordering countries):** $$v = 4$$, $$e = \binom{4}{2} = 6$$. Planar bound: $$3v - 6 = 3(4) - 6 = 6 \ge e$$ → **fits.** Draw three countries $$A, B, C$$ in a ring around a central country $$D$$: $$f = 4$$ faces, $$v - e + f = 4 - 6 + 4 = 2$$, and because all 4 vertices touch pairwise, you are forced to use **4 colors**.
+- **$$K_5$$ in the plane:** $$v = 5$$, $$e = \binom{5}{2} = 10$$. Planar bound allows at most $$3(5) - 6 = 9 < 10$$ edges → **impossible to draw $$K_5$$ flat.**
+- **$$K_7$$ on the torus ($$g = 1$$):** Here $$v - e + f = 2 - 2(1) = 0$$. With $$f \le \frac{2}{3}e$$, we get $$e - v = f \le \frac{2}{3}e \implies \mathbf{e \le 3v}$$. For $$K_7$$: $$v = 7$$ and $$e = \binom{7}{2} = 21 = 3 \times 7$$—**hitting exact equality.** Thus $$K_7$$ embeds cleanly on a donut and forces **7 colors**.
 
 **Example 2 — Stepping through a Kempe chain in the Five-Color Theorem:**
 By induction, delete a vertex $$x$$ of degree $$\le 5$$ and 5-color the remaining graph. Suppose its 5 clockwise neighbors use all 5 colors: $$u_1(\text{Red}), u_2(\text{Blue}), u_3(\text{Yellow}), u_4(\text{Green}), u_5(\text{Purple})$$.
 1. Follow all vertices reachable from $$u_1(\text{Red})$$ using only **Red and Yellow** vertices (the **Red–Yellow Kempe chain**).
-2. **Case 1:** This chain *misses* $$u_3(\text{Yellow})$$. Swap **Red ↔ Yellow** throughout the chain! Now $$u_1$$ becomes Yellow while $$u_3$$ stays Yellow → **Red is freed** for $$x$$!
-3. **Case 2:** The chain *connects* $$u_1$$ to $$u_3$$. Together with $$x$$, that Red–Yellow path forms a **closed loop** in the plane! By the Jordan Curve Theorem, this loop traps $$u_2(\text{Blue})$$ on one side and $$u_4(\text{Green})$$ on the other. Therefore the **Blue–Green** Kempe chain from $$u_2$$ *cannot cross the Red–Yellow wall* to reach $$u_4$$! Swap **Blue ↔ Green** on $$u_2$$'s component → **Blue is freed** for $$x$$!
+2. **Case 1:** This chain *misses* $$u_3(\text{Yellow})$$. Swap **Red ↔ Yellow** throughout the chain. Now $$u_1$$ becomes Yellow while $$u_3$$ stays Yellow → **Red is freed** for $$x$$
+3. **Case 2:** The chain *connects* $$u_1$$ to $$u_3$$. Together with $$x$$, that Red–Yellow path forms a **closed loop** in the plane. By the Jordan Curve Theorem, this loop traps $$u_2(\text{Blue})$$ on one side and $$u_4(\text{Green})$$ on the other. Therefore the **Blue–Green** Kempe chain from $$u_2$$ *cannot cross the Red–Yellow wall* to reach $$u_4$$ Swap **Blue ↔ Green** on $$u_2$$'s component → **Blue is freed** for $$x$$
 
 In 1879, Kempe tried running **two** Kempe chains simultaneously to drop from 5 colors to **4**, and Heawood (1890) proved those two chains can tangle and wreck each other when swapped together.
 
@@ -101,7 +62,7 @@ gives the chromatic upper bound: $$H(0) = 4$$ (plane/sphere—though Heawood's a
 
 ### 1.5 Rule changes that break four
 
-If countries may be **disconnected** (pieces of the same empire must share a color), one can force arbitrarily many colors already in the plane (if each empire has at most $$m \ge 2$$ pieces, the sharp bound jumps to $$6m$$!). Always freeze the rules in your proposal: connected countries? positive-length borders? finite maps? sphere or plane?
+If countries may be **disconnected** (pieces of the same empire must share a color), one can force arbitrarily many colors already in the plane (if each empire has at most $$m \ge 2$$ pieces, the sharp bound jumps to $$6m$$). Always freeze the rules in your proposal: connected countries? positive-length borders? finite maps? sphere or plane?
 
 ### 1.6 Beyond maps
 
@@ -116,7 +77,6 @@ Graph coloring generalizes far past cartography. **Brooks’ theorem** says that
 </div>
 
 2 min 04 sec video: map-to-dual reduction, why K₄ forces 4 colors, Euler’s bound e ≤ 3v − 6, both Kempe-chain cases in the five-color proof, Kempe’s 1879 pitfall, and Heawood numbers H(0) = 4 (plane) and H(1) = 7 (torus).
-
 
 <div class="interactive-demo" markdown="1">
 <div data-demo="fourcolor-explainer" data-preset="k4" data-lang="en"></div>
@@ -210,34 +170,9 @@ After Ch.1 on Appel–Haken, write 5–8 sentences answering: What is a proof? M
 
 ---
 
-
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as proof substitutes. Full ranking and notes: `research/video-research/explore-map-colors/`.
-
-**From the research pack (must-know slogans)**
-
-- **4CT:** every planar map is 4-colorable (Appel–Haken 1976; later simplifications / formal proofs).
-- **Five-color theorem** has a short human proof; four requires reducibility + discharging + case check.
-- Computer-assisted proof is still a proof if the method is finite and checkable in principle (Gonthier formalization culture).
-- Studio: dual graphs, Kempe chains, attempt small reductions; discuss “what counts as proof.”
-
-**Recommended order**
-
-1. **Orientation** — Numberphile — Four Color Map Theorem: [https://www.youtube.com/watch?v=NgbK43jB4rQ](https://www.youtube.com/watch?v=NgbK43jB4rQ).  
-2. **Intuition** — Numberphile — Four Color Theorem extra footage: [https://www.youtube.com/watch?v=laMkuPrad3s](https://www.youtube.com/watch?v=laMkuPrad3s).  
-
-**Official / primary written hubs**
-
-
-Complete URL bibliography: `research/video-research/explore-map-colors/references.md`.
-
 ## 8. References and related lessons
 
-
 ### Video research pack (all URLs)
-
-Complete list: `research/video-research/explore-map-colors/references.md`.
 
 1. Numberphile — Four Color Map Theorem — https://www.youtube.com/watch?v=NgbK43jB4rQ  
 2. Numberphile — Four Color Theorem extra footage — https://www.youtube.com/watch?v=laMkuPrad3s  
@@ -248,7 +183,6 @@ Complete list: `research/video-research/explore-map-colors/references.md`.
 7. Gonthier formal proof discussion (MathOverflow thread) — https://mathoverflow.net/questions/44673/human-checkable-proof-of-the-four-color-theorem  
 8. Wikipedia — Five color theorem — https://en.wikipedia.org/wiki/Five_color_theorem  
 9. Wikipedia — Graph coloring — https://en.wikipedia.org/wiki/Graph_coloring  
-10. Research pack folder: `research/video-research/explore-map-colors/`.
 
 1. Related lesson: [Four Color Theorem]({{ site.baseurl }}/contents/en/chapter01/01_09_Four_Color_Theorem/).  
 2. Wilson, *Four Colors Suffice* (history).  
@@ -257,24 +191,7 @@ Complete list: `research/video-research/explore-map-colors/references.md`.
 
 ---
 
-## Further directions
-
-**Path B complete** when the checkpoint rubric is filled and the dual-graph artifact is saved.
-
-Advanced directions if the dual-graph language feels fluent: **Hadwiger’s conjecture** relates chromatic number to clique minors; **list coloring** asks whether choice numbers can exceed chromatic numbers (for planar graphs, Thomassen’s 5-choosability is a gem); **Grötzsch’s theorem** says triangle-free planar graphs are 3-colorable—so “how many colors” depends on extra hypotheses. Complexity adds another meaning: deciding 3-colorability of planar graphs is NP-hard in general, which does not contradict 4CT (which asserts a *uniform* upper bound of four, not an efficient algorithm for three).
-
-**Synthesis prompt for the report.** In one page, contrast (i) five-color as a human induction, (ii) four-color as finite reducibility + machine check, (iii) Heawood/Ringel–Youngs as a surface story where the sharp number is sometimes easier to settle than the planar four. End with your personal standard for “what counts as a proof.”
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/explore-map-colors/transcripts/` · status: `research/video-research/explore-map-colors/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/explore-map-colors_NgbK43jB4rQ_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [The Four Color Map Theorem - Numberphile](https://www.youtube.com/watch?v=NgbK43jB4rQ) — Numberphile, English. Watch first. “The Four Color Map Theorem - Numberphile” orients the lesson’s aim: Convert a map to its dual graph and restate coloring as a graph vertex-coloring problem.
 - [The Map Coloring Puzzle That Changed Mathematics](https://www.youtube.com/watch?v=h7kqlYUV1l8) — Quanta Magazine, English. A second pass once the main claim is in view: Convert a map to its dual graph and restate coloring as a graph vertex-coloring problem.

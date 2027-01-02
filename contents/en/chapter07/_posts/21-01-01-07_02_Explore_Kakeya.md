@@ -14,52 +14,7 @@ categories:
 > **3. You are here:** Ch.7 studio (lab notebook)  
 > *Prerequisite:* finish steps 1–2, or at least the Ch.1 status table + Ch.2 §§1–6.
 
-In 1917, Japanese mathematician Sōichi Kakeya posed a question that sounded like a parlor puzzle: *Suppose you have a needle of length 1 lying on a tabletop. What is the smallest area of a mat on which you can continuously rotate the needle $$180^\circ$$ to reverse its direction without ever poking off the edge?* Spin it around its midpoint and you sweep a disk of radius $$1/2$$ (area $$\pi/4 \approx 0.785$$). Use a clever three-point turn—just like reversing a car in a narrow alley—and you can shrink the mat to a three-cusped deltoid of area $$\pi/8 \approx 0.393$$. For years, everyone assumed the minimum area had to be some fixed positive number.
-
-Then Abram Besicovitch shattered that intuition: in the plane, there exist sets containing a unit segment in **every** direction whose **area (Lebesgue measure) is literally zero**! Stranger still, even with zero area, such a set is so intricately woven that it must retain **full Hausdorff dimension 2**. This studio invites you inside that paradox—not to reproduce the hundred-page Wang–Zahl (2025) proof, but to **draw, simulate, measure, fail, and rebuild** your definition of "small," while keeping conjecture, construction, numerical observation, and theorem strictly separated.
-
-**Lesson roadmap:** Key ideas (geometric measure theory, Hausdorff/Minkowski dimension, harmonic analysis & $$\delta$$-tubes) → Needle motion vs. Besicovitch sets → Explanation: hand-computing one Perron-tree cut-and-slide → Dimension vs. measure & status in dimensions 2, 3, and $$\ge 4$$ → Studio experiments & log.
-
----
-
-## Learning objectives
-
-After this studio you should be able to:
-
-- State Kakeya’s needle problem and the definition of a Besicovitch (Kakeya) set in $$\mathbb{R}^n$$ in your own words.
-- Distinguish **continuous needle motion** (arbitrarily small positive area for a half-turn) from a **static set** containing a unit segment in every direction (which may have measure zero).
-- Explain why **measure zero** and **Hausdorff (or Minkowski) dimension** can diverge, with Davies’s theorem in the plane as the flagship example.
-- Design and record at least two **experiments** (drawing, grid simulation, or rearrangement cartoon) with explicit success criteria.
-- Keep a dated **research log** that separates hypothesis, result, and interpretation.
-- State the 2D / 3D / higher-$$D$$ status table after consulting Ch.1–Ch.2, including Wang–Zahl (2025) for dimension 3.
-
-**Prerequisites.** Euclidean space, basic area/volume, and the idea that fractals can have non-integer dimension. Fourier and δ-tube language from Ch.2 is optional but welcome in your log.
-
----
-
-## Key ideas: What Are Geometric Measure Theory and Harmonic Analysis?
-
-If you graduated in engineering, physics, or mathematics, you know how to measure length, area, and volume with Riemann or Lebesgue integrals. Yet when you meet razor-thin fractals like the Cantor set or a Besicovitch set, ordinary area simply outputs $$0$$ and shrugs. Three main parts of modern analysis step in where ordinary area stops:
-
-### 1. Geometric Measure Theory (GMT) and Fractal Dimension
-
-GMT studies how to measure the "size" and geometric structure of wildly irregular or measure-zero sets. Instead of asking only *"what is the area?"*, GMT asks: *if we cover a set $$E$$ by small boxes (or balls) of radius $$r$$, how fast does the minimum count $$N(r)$$ grow as $$r \to 0$$?* If $$N(r) \sim r^{-s}$$, that critical exponent $$s$$ defines the **Minkowski (box-counting) dimension** $$\dim_M(E) = \lim_{r \to 0} \frac{\log N(r)}{\log(1/r)}$$, and its refined measure-theoretic sibling is the **Hausdorff dimension** $$\dim_H(E)$$.
-
-**Quick check on the Cantor set:** Start with $$[0, 1]$$ and repeatedly remove the open middle third. At step $$k$$, there are $$2^k$$ tiny intervals of length $$r = 3^{-k}$$. Total length is $$(2/3)^k \to 0$$ (measure zero!), yet $$N(3^{-k}) = 2^k$$, giving
-$$
-\dim_M(\text{Cantor}) = \frac{\log(2^k)}{\log(3^k)} = \frac{\log 2}{\log 3} \approx 0.6309.
-$$
-A planar Kakeya set is far more extreme: area $$0$$, yet Hausdorff dimension a full $$2$$!
-
-### 2. Harmonic Analysis and the $$\delta$$-Tube Bridge
-
-Harmonic analysis decomposes waves and multivariable functions into superpositions of plane waves $$e^{2\pi i x \cdot \xi}$$ via the Fourier transform. Why does turning a needle matter to wave equations and Fourier analysis? By the uncertainty principle, a wave packet whose frequencies live in a tiny cap on the frequency sphere concentrates its spatial energy inside a thin **$$\delta$$-tube**—a cylinder of length $$1$$ and thickness $$\delta$$ pointing in the direction of propagation. Asking how intensely waves from all directions can constructively interfere translates directly into asking how tightly $$\delta$$-tubes pointing in all directions can overlap: the thickened Kakeya conjecture.
-
-### 3. From Besicovitch (1919) to Wang–Zahl (2025)
-
-After Davies (1971) settled dimension $$n = 2$$, generations of analysts (Bourgain, Wolff, Tao, Guth, and many others) pushed partial bounds in higher dimensions. In February 2025, **Hong Wang and Joshua Zahl** posted a landmark proof of the full 3D Kakeya set conjecture using multiscale tube analysis ("sticky," "planar," and "grainy" structures). Dimensions $$n \ge 4$$ remain wide open.
-
----
+Take an isosceles triangle of base $$b$$ and height $$1$$ (area $$b/2$$), slice it down the median into two triangles, and slide one over the other: every unit segment inside the original triangle keeps its direction, while the union area drops. Iterating this cut-and-slide (a Perron tree) drives the area toward $$0$$ even though the set still contains a unit segment in every direction of an open arc. This studio computes the area reduction step by step and contrasts Lebesgue measure with Hausdorff dimension.
 
 ## 1. Background mathematics
 
@@ -86,7 +41,7 @@ To convince yourself completely that cutting and sliding genuinely *shrinks area
    - $$T_1$$ has vertices $$(0,0), (1,0), (1,1)$$, described by $$0 \le y \le x \le 1$$.
    - $$T_2$$ has vertices $$(1,0), (2,0), (1,1)$$.
 3. **Slide $$T_2$$ left by 1 unit onto $$[0, 1]$$:** Call the translated triangle $$T_2'$$, with vertices $$(0,0), (1,0), (0,1)$$, described by $$0 \le y \le 1 - x$$ for $$0 \le x \le 1$$.
-   - Because parallel translation **never changes the direction of any line segment**, the union $$T_1 \cup T_2'$$ still contains a segment of length $$\ge 1$$ in **every** direction from $$-45^\circ$$ to $$+45^\circ$$!
+   - Because parallel translation **never changes the direction of any line segment**, the union $$T_1 \cup T_2'$$ still contains a segment of length $$\ge 1$$ in **every** direction from $$-45^\circ$$ to $$+45^\circ$$
 4. **Compute the new area by hand:** The overlap $$T_1 \cap T_2'$$ satisfies $$y \le x$$ and $$y \le 1-x$$ on $$[0,1]$$—an isosceles triangle with base $$[0,1]$$ (length $$1$$) and top vertex at $$(1/2, 1/2)$$ (height $$1/2$$). Therefore:
    $$
    \operatorname{Area}(T_1 \cap T_2') = \frac{1}{2} \times 1 \times \frac{1}{2} = \frac{1}{4},
@@ -96,7 +51,7 @@ To convince yourself completely that cutting and sliding genuinely *shrinks area
    \operatorname{Area}(T_1 \cup T_2') = \frac{1}{2} + \frac{1}{2} - \frac{1}{4} = \frac{3}{4} = 0.75.
    $$
 
-With **one cut and one slide**, you just shaved off **25% of the area** without losing a single degree of angles! Repeating this split-and-overlap $$k$$ times creates a **Perron tree** (like overlapping Venetian-blind slats) whose total area shrinks toward $$0$$ (roughly as $$1/\log k$$). Stitching three Perron trees into a "fish" covers all $$180^\circ$$ in arbitrarily small positive area.
+With **one cut and one slide**, you just shaved off **25% of the area** without losing a single degree of angles. Repeating this split-and-overlap $$k$$ times creates a **Perron tree** (like overlapping Venetian-blind slats) whose total area shrinks toward $$0$$ (roughly as $$1/\log k$$). Stitching three Perron trees into a "fish" covers all $$180^\circ$$ in arbitrarily small positive area.
 
 **Key geometric slogan.** Overlap is not a bug; it is the resource.
 
@@ -108,7 +63,7 @@ $$
 \lvert E\rvert = 0 \quad\text{is possible, yet}\quad \dim_H(E) = 2.
 $$
 
-First great paradox of Kakeya theory: **empty of area, full of dimension**. **Minkowski (box-counting) dimension** is often easiest to estimate experimentally: cover with boxes of side $$r$$ and read the scaling of the box count as $$r\to 0$$. Even when total covered area $$N(r)\cdot r^2$$ shrinks like $$1/\log(1/r) \to 0$$, the box count $$N(r) \approx r^{-2}/\log(1/r)$$ still scales with exponent $$2$$! Hausdorff dimension is a refined measure-theoretic cousin. For many “nice” sets they agree; Kakeya theory studies both carefully.
+First great paradox of Kakeya theory: **empty of area, full of dimension**. **Minkowski (box-counting) dimension** is often easiest to estimate experimentally: cover with boxes of side $$r$$ and read the scaling of the box count as $$r\to 0$$. Even when total covered area $$N(r)\cdot r^2$$ shrinks like $$1/\log(1/r) \to 0$$, the box count $$N(r) \approx r^{-2}/\log(1/r)$$ still scales with exponent $$2$$ Hausdorff dimension is a refined measure-theoretic cousin. For many “nice” sets they agree; Kakeya theory studies both carefully.
 
 > **Volume zero does not imply dimension less than the ambient dimension.**  
 > A set in $$\mathbb{R}^3$$ can have Lebesgue measure zero and still have Minkowski dimension 3.
@@ -261,41 +216,9 @@ Imagine tubes of length $$1$$ and radius $$\delta$$. Rough volume of one tube is
 
 ---
 
-
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as proof substitutes. Full ranking and notes: `research/video-research/explore-kakeya/`.
-
-**From the research pack (must-know slogans)**
-
-- **Besicovitch set / Kakeya set:** unit segment in every direction; measure zero possible in the plane.
-- **Davies (1971):** planar Kakeya sets have Hausdorff dimension 2 (measure zero ≠ dimension < 2).
-- **Wang–Zahl (2025):** Kakeya set conjecture in dimension 3 — [arXiv:2502.17655](https://arxiv.org/abs/2502.17655).
-- **Continuous needle motion** (arbitrarily small positive area) ≠ static measure-zero Besicovitch set.
-- Studio moral: minimize with a frozen definition of “small”; log failures; never claim to have reproduced Wang–Zahl.
-
-**Recommended order**
-
-1. **Orientation** — Quanta — Once-in-a-Century Proof: Kakeya: [https://www.youtube.com/watch?v=5J3tYU_-IZI](https://www.youtube.com/watch?v=5J3tYU_-IZI).  
-2. **Intuition** — Mathologer — Kakeya needle (squeegee): [https://www.youtube.com/watch?v=IM-n9c-ARHU](https://www.youtube.com/watch?v=IM-n9c-ARHU).  
-3. **Foundation** — CHALK — What is Hausdorff Dimension?: [https://www.youtube.com/watch?v=LJcWhcM4okQ](https://www.youtube.com/watch?v=LJcWhcM4okQ).  
-4. **Foundation** — CHALK — Estimating Hausdorff dim / MDP: [https://www.youtube.com/watch?v=FQXbRGmAbUY](https://www.youtube.com/watch?v=FQXbRGmAbUY).  
-5. **Orientation** — Pham Manh Tuyen — Giả thuyết Kakeya (VI): [https://www.youtube.com/watch?v=XUkfpgFakMQ](https://www.youtube.com/watch?v=XUkfpgFakMQ).  
-6. **Orientation** — TOÁN PRO — Phỏng đoán Kakeya (VI): [https://www.youtube.com/watch?v=pxVMKoZsVc8](https://www.youtube.com/watch?v=pxVMKoZsVc8).  
-
-**Official / primary written hubs**
-
-- Wang–Zahl Kakeya 3D (arXiv): https://arxiv.org/abs/2502.17655  
-- Wang–Zahl sticky Kakeya (arXiv): https://arxiv.org/abs/2210.09581  
-
-Complete URL bibliography: `research/video-research/explore-kakeya/references.md`.
-
 ## 8. References and related lessons
 
-
 ### Video research pack (all URLs)
-
-Complete list: `research/video-research/explore-kakeya/references.md`.
 
 1. Quanta — Once-in-a-Century Proof: Kakeya — https://www.youtube.com/watch?v=5J3tYU_-IZI  
 2. Mathologer — Kakeya needle (squeegee) — https://www.youtube.com/watch?v=IM-n9c-ARHU  
@@ -307,7 +230,6 @@ Complete list: `research/video-research/explore-kakeya/references.md`.
 8. Wang–Zahl sticky Kakeya (arXiv) — https://arxiv.org/abs/2210.09581  
 9. Quanta article Kakeya 2025 — https://www.quantamagazine.org/once-in-a-century-proof-settles-maths-kakeya-conjecture-20250314/  
 10. Wikipedia — Kakeya set — https://en.wikipedia.org/wiki/Kakeya_set  
-11. Research pack folder: `research/video-research/explore-kakeya/`.
 
 1. Related lesson: [Ch.1 Kakeya map]({{ site.baseurl }}/contents/en/chapter01/01_08_Kakeya_Conjecture/), [Ch.2 Wang]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/).  
 2. Besicovitch’s classical constructions; Davies on planar dimension (standard harmonic-analysis references).  
@@ -316,20 +238,7 @@ Complete list: `research/video-research/explore-kakeya/references.md`.
 
 ---
 
-## Further directions
-
-**Path A complete** when the checkpoint rubric is filled and linked to Ch.1/Ch.2 claims. Revisit Wang exercises if theory felt thin. Optional contrast: [Four Color path B]({{ site.baseurl }}/contents/en/chapter01/01_09_Four_Color_Theorem/) (solved, computer-assisted culture versus open analytic culture).
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/explore-kakeya/transcripts/` · status: `research/video-research/explore-kakeya/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/explore-kakeya_5J3tYU_-IZI_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [A Once-in-a-Century Proof: The Kakeya Conjecture](https://www.youtube.com/watch?v=5J3tYU_-IZI) — Quanta Magazine, English. Watch first. “A Once-in-a-Century Proof: The Kakeya Conjecture” orients the lesson’s aim: State Kakeya’s needle problem and the definition of a Besicovitch (Kakeya) set in $$\mathbb{R}^n$$ in your own words.
 - [What is Hausdorff Dimension? Intuition, Gauge Functions, and Hausdorff Measures](https://www.youtube.com/watch?v=LJcWhcM4okQ) — CHALK, English. A second pass once the main claim is in view: State Kakeya’s needle problem and the definition of a Besicovitch (Kakeya) set in $$\mathbb{R}^n$$ in your own words.

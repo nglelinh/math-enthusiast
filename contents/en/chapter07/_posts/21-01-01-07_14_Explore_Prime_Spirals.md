@@ -7,25 +7,15 @@ lang: en
 categories:
 - chapter07
 ---
-
 > **Path: primes and residue classes**  
 > **1.** [Are primes predictable?]({{ site.baseurl }}/contents/en/chapter07/07_04_Explore_Prime_Predictability/)  
 > **2. You are here:** plot primes in polar coordinates and explain the 6 arms, the 44 arms and the 280 rays  
 > **3.** [The Riemann Hypothesis]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/)  
-> *Time:* about 45–90 minutes; Python (numpy, matplotlib) and pen and paper.
+> Python (numpy, matplotlib) and pen and paper.
 
 Put each prime $$p$$ at the polar point with distance $$p$$ and angle $$p$$ radians. The first few dozen look random. A few thousand curl into spiral arms. Around fifty thousand primes, they straighten into exactly 280 rays.
 
 The explanation needs only two ingredients: a fraction close to $$2\pi$$, and the question of which residue classes contain primes. The idea is widely known from the 3Blue1Brown video "Why do prime numbers make these spirals?".
-
----
-
-## Learning goals
-
-- Plot $$(r,\theta)=(n,n)$$ and explain why numbers that differ by $$q$$ point in nearly the same direction when $$q$$ is close to a multiple of $$2\pi$$.
-- Explain why 6 arms, 44 arms and 710 rays appear at different zoom levels.
-- Compute Euler's totient $$\varphi(44)=20$$ and $$\varphi(710)=280$$, and explain why only those classes keep primes.
-- State Dirichlet's theorem on primes in arithmetic progressions, and describe the link to the generalized Riemann hypothesis accurately.
 
 ---
 

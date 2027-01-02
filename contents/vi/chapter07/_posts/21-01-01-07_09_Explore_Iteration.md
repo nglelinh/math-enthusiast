@@ -7,46 +7,13 @@ lang: vi
 categories:
 - chapter07
 ---
+Hãy chọn một số nguyên dương bất kỳ. Nếu nó chẵn, hãy chia đôi; nếu nó lẻ, hãy nhân 3 rồi cộng 1. Lặp lại đúng hai dòng quy tắc học sinh tiểu học ấy mãi mãi. Thử với số $$6$$: $$6 \to 3 \to 10 \to 5 \to 16 \to 8 \to 4 \to 2 \to 1$$ — chỉ mất 8 bước là rơi gọn về $$1$$. Nhưng hãy thử với số $$27$$: thay vì giảm ngay, nó nhảy vọt như tàu lượn siêu tốc lên tới tận **9.232** và mất **111 bước** mới chịu đáp xuống $$1$$ Gần một thế kỷ qua, hàng loạt bộ óc lớn đã thử sức và Paul Erdős từng thốt lên: *"Toán học vẫn chưa sẵn sàng cho những bài toán kiểu này."*
 
-Hãy chọn một số nguyên dương bất kỳ. Nếu nó chẵn, hãy chia đôi; nếu nó lẻ, hãy nhân 3 rồi cộng 1. Lặp lại đúng hai dòng quy tắc học sinh tiểu học ấy mãi mãi. Thử với số $$6$$: $$6 \to 3 \to 10 \to 5 \to 16 \to 8 \to 4 \to 2 \to 1$$ — chỉ mất 8 bước là rơi gọn về $$1$$. Nhưng hãy thử với số $$27$$: thay vì giảm ngay, nó nhảy vọt như tàu lượn siêu tốc lên tới tận **9.232** và mất **111 bước** mới chịu đáp xuống $$1$$! Gần một thế kỷ qua, hàng loạt bộ óc lớn đã thử sức và Paul Erdős từng thốt lên: *"Toán học vẫn chưa sẵn sàng cho những bài toán kiểu này."*
-
-Chào mừng bạn đến với **bài thực hành chính** của Chương 7. Nhiệm vụ của bạn **không phải** là chứng minh giả thuyết Collatz. Thay vào đó, bạn sẽ bước vào xưởng thực nghiệm với một câu hỏi mở lớn: *Điều gì xảy ra khi ta lặp đi lặp lại một quy tắc tất định đơn giản?* Bạn sẽ **thiết kế thí nghiệm**, **viết nhật ký nghiên cứu có ngày tháng**, và **báo cáo trung thực** tất cả những gì mình khám phá được — kể cả những giả thuyết bị bác bỏ, những lần tràn số hay lỗi mã nguồn, và những ranh giới mà máy tính mạnh nhất cũng không thể vượt qua.
+Bài thực hành này khảo sát trực tiếp quỹ đạo Collatz bằng phép tính và đồ thị. Nhiệm vụ của bạn **không phải** là chứng minh giả thuyết Collatz. Thay vào đó, bạn sẽ bước vào xưởng thực nghiệm với một câu hỏi mở lớn: *Điều gì xảy ra khi ta lặp đi lặp lại một quy tắc tất định đơn giản?* Bạn sẽ **thiết kế thí nghiệm**, **viết nhật ký nghiên cứu có ngày tháng**, và **báo cáo trung thực** tất cả những gì mình khám phá được — kể cả những giả thuyết bị bác bỏ, những lần tràn số hay lỗi mã nguồn, và những ranh giới mà máy tính mạnh nhất cũng không thể vượt qua.
 
 **Mạch bài học:** Kiến thức cần nhớ (hệ động lực rời rạc, xung đột cộng–nhân & xác suất logarit) → Quy tắc Collatz & thời gian dừng → Giải thích: tính tay độ trôi logarit $$\log(3/4)$$ và cây ngược Collatz → Kết quả Tao (2019) & kiểm tra GPU → Hồ sơ thí nghiệm, nhật ký & báo cáo.
 
 **Bài liên quan.** [Collatz (Chương 1)]({{ site.baseurl }}/contents/vi/chapter01/01_07_Collatz_Conjecture/) · [Hỗn độn]({{ site.baseurl }}/contents/vi/chapter04/04_05_Chaos/) · [Giả thuyết Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/) (kiểm tra bằng máy tính khác với chứng minh).
-
----
-
-## Mục tiêu học tập
-
-- Phát biểu chính xác quy tắc **Collatz ($$3n+1$$)** và giả thuyết Collatz.
-- Định nghĩa và tính **thời gian dừng toàn phần** (hoặc một biến thể được ghi rõ: số bước để về 1, số bước để xuống dưới giá trị ban đầu, v.v.).
-- Thiết kế ít nhất 2 thí nghiệm với các tham số cố định từ trước (phạm vi của $$n$$, đại lượng thống kê, loại đồ thị).
-- Ghi **nhật ký có ngày tháng** gồm giả thuyết, kết quả, điều bất ngờ, và nhãn phân loại (định lý / giả thuyết / quan sát / lập luận gần đúng).
-- Viết một báo cáo ngắn, phân biệt rõ **định lý**, **giả thuyết**, **quan sát bằng số** và **phỏng đoán**.
-- Giải thích vì sao kiểm tra bằng máy tính đến những số rất lớn vẫn không phải là chứng minh (Collatz và giả thuyết Riemann giống nhau ở điểm này).
-- Áp dụng cùng phương pháp cho một đề thực hành khác của Chương 7 nếu đổi đề (cần giảng viên đồng ý).
-
-**Kiến thức cần có.** Số nguyên, phép chia lấy dư, viết chương trình ngắn hoặc dùng phần mềm tính toán, vẽ đồ thị.
-
----
-
-## Kiến thức cần nhớ: Hệ động lực rời rạc và Lý thuyết số thực nghiệm là gì, nghiên cứu những gì?
-
-Tại sao một phép toán chỉ dùng phép nhân 3, cộng 1 và chia 2 lại thách thức cả nền toán học hiện đại? Bởi vì nó nằm đúng giao điểm khó nhằn nhất giữa ba lĩnh vực:
-
-### 1. Hệ động lực rời rạc và Động lực số học (Arithmetic Dynamics)
-
-Hệ động lực nghiên cứu quỹ đạo $$x, f(x), f(f(x)), \dots$$ khi áp dụng lặp đi lặp lại một ánh xạ $$f$$. Các câu hỏi chính luôn là: *Quỹ đạo có tiến ra vô cùng không? Có bị hút vào điểm cố định hay chu trình tuần hoàn không? Hai điểm sát nhau (như $$26$$ và $$27$$) có tách xa hỗn loạn không?* Khi $$f$$ tác động lên số thực (như ánh xạ logistic hay phương pháp Newton), ta có đạo hàm và giải tích để đo độ ổn định. Nhưng khi $$f$$ tác động lên **số nguyên** như Collatz, ta bước vào **động lực số học** — nơi không có đạo hàm liên tục thông thường!
-
-### 2. Xung đột giữa cấu trúc cộng và cấu trúc nhân của số nguyên
-
-Phép chia $$n/2$$ hoàn toàn "ngoan ngoãn" theo hệ nhị phân (nó chỉ xóa đi chữ số `0` ở cuối). Ngược lại, phép $$3n+1$$ lại cộng thêm $$1$$ — hành động tưởng nhỏ bé ấy **xáo trộn toàn bộ phân tích thừa số nguyên tố** của số $$n$$ theo cách cực kỳ khó lần theo. Chính sự xung đột cộng–nhân này cũng là gốc rễ khiến giả thuyết Goldbach và giả thuyết $$abc$$ vẫn còn mở.
-
-### 3. Lý thuyết số thực nghiệm và Mật độ logarit
-
-Trong các bài toán khó như Collatz, giới toán học vừa dùng mô phỏng máy tính quy mô lớn (tìm phản ví dụ và đo phân bố thống kê), vừa dùng **xác suất trên số nguyên** (như định lý năm 2019 của Terence Tao dùng mật độ logarit và bước đi ngẫu nhiên trên $$\mathbb{Z}_2$$) để chứng minh hành vi của "hầu hết mọi số" — ngay cả khi trường hợp "mọi số không ngoại lệ" vẫn còn vượt ngoài tầm với.
 
 ---
 
@@ -76,7 +43,7 @@ Lặp lại: $$n,T(n),T(T(n)),\ldots$$. **Giả thuyết Collatz** nói rằng v
 
 - **Thời gian dừng toàn phần** $$\sigma_\infty(n)$$: số lần áp dụng $$T$$ để đến 1. Ví dụ: với $$n=6$$, quỹ đạo là $$6 \to 3 \to 10 \to 5 \to 16 \to 8 \to 4 \to 2 \to 1$$ nên $$\sigma_\infty(6) = 8$$.  
 - **Thời gian dừng** $$\sigma(n)$$: số bước để đến một giá trị **nhỏ hơn hẳn** $$n$$. Với $$n=6$$, chỉ sau 1 bước ta đã được $$3 < 6$$ nên $$\sigma(6) = 1$$; nhưng với $$n=7$$ ($$7 \to 22 \to 11 \to 34 \to 17 \to 52 \to 26 \to 13 \to 40 \to 20 \to 10 \to 5 < 7$$), ta có $$\sigma(7) = 11$$ và $$\sigma_\infty(7) = 16$$.  
-- **Giá trị cực đại của quỹ đạo:** giá trị lớn nhất mà quỹ đạo đạt được trước khi về 1 (với $$n=7$$ là $$52$$; với $$n=27$$ vọt lên $$9232$$!).
+- **Giá trị cực đại của quỹ đạo:** giá trị lớn nhất mà quỹ đạo đạt được trước khi về 1 (với $$n=7$$ là $$52$$; với $$n=27$$ vọt lên $$9232$$).
 
 Hãy ghi rõ định nghĩa bạn dùng trong mã nguồn và trong nhật ký.
 
@@ -98,7 +65,7 @@ $$
 \mathbb{E}\!\left[\log\frac{n'}{n}\right] \approx \sum_{k=1}^{\infty} \frac{1}{2^k} \log\!\left(\frac{3}{2^k}\right) = \log 3 \underbrace{\sum_{k=1}^{\infty} \frac{1}{2^k}}_{=\,1} \;-\; \log 2 \underbrace{\sum_{k=1}^{\infty} \frac{k}{2^k}}_{=\,2} = \log 3 - 2\log 2 = \log\!\left(\frac{3}{4}\right) \approx -0.2877 < 0!
 $$
 (Mẹo kiểm tra nhanh $$\sum_{k=1}^\infty k/2^k = 2$$: đặt $$S = \frac{1}{2} + \frac{2}{4} + \frac{3}{8} + \dots$$, thì $$2S - S = 1 + \frac{1}{2} + \frac{1}{4} + \dots = 2$$.)
-Dấu **âm** ($$-0.2877$$) cho thấy theo trung bình hình học, mỗi chu kỳ lẻ → lẻ làm số $$n$$ thu nhỏ đi khoảng **$$3/4$$ lần**! Nhưng hãy nhớ đây chỉ là **lập luận gần đúng**: ta *giả sử* số dư theo lũy thừa của 2 là độc lập ở mỗi bước — điều chưa ai chứng minh được cho mọi quỹ đạo!
+Dấu **âm** ($$-0.2877$$) cho thấy theo trung bình hình học, mỗi chu kỳ lẻ → lẻ làm số $$n$$ thu nhỏ đi khoảng **$$3/4$$ lần**. Nhưng hãy nhớ đây chỉ là **lập luận gần đúng**: ta *giả sử* số dư theo lũy thừa của 2 là độc lập ở mỗi bước — điều chưa ai chứng minh được cho mọi quỹ đạo.
 
 **Ví dụ 2 — Dựng bằng tay 6 tầng đầu của cây ngược Collatz:**
 Đi ngược từ $$1$$: mọi số $$m$$ luôn có tiền ảnh $$2m$$; ngoài ra nếu $$m \equiv 4 \pmod 6$$ (tức $$m-1$$ chia hết cho 3 và kết quả là số lẻ) thì $$m$$ còn có tiền ảnh lẻ là $$(m-1)/3$$:
@@ -106,9 +73,9 @@ Dấu **âm** ($$-0.2877$$) cho thấy theo trung bình hình học, mỗi chu k
 - Tầng 1: $$2$$
 - Tầng 2: $$4$$ (chú ý $$4 \equiv 4 \pmod 6$$ nhưng cho tiền ảnh $$1$$ là chu trình cũ)
 - Tầng 3: $$8$$
-- Tầng 4: $$16$$ (vì $$16 \equiv 4 \pmod 6$$, **nhánh rẽ đầu tiên xuất hiện!**)
+- Tầng 4: $$16$$ (vì $$16 \equiv 4 \pmod 6$$, **nhánh rẽ đầu tiên xuất hiện.**)
 - Tầng 5: $$32$$ và $$(16-1)/3 = \mathbf{5}$$
-- Tầng 6: từ $$32 \to 64$$; từ $$5 \to 10$$ (vì $$10 \equiv 4 \pmod 6$$ nên tầng 7 lại tách thêm $$3$$!).
+- Tầng 6: từ $$32 \to 64$$; từ $$5 \to 10$$ (vì $$10 \equiv 4 \pmod 6$$ nên tầng 7 lại tách thêm $$3$$).
 
 Giả thuyết Collatz tương đương với câu hỏi: *liệu cái cây ngược mọc từ gốc $$1$$ này có chứa trọn vẹn mọi số nguyên dương không?*
 
@@ -118,8 +85,6 @@ Giả thuyết Collatz tương đương với câu hỏi: *liệu cái cây ngư
 - **Tao (2019):** với hầu hết $$N$$ (theo mật độ logarit), $$\operatorname{Col}_{\min}(N)<f(N)$$ với mọi hàm $$f\to\infty$$. Đây là **định lý về "hầu hết" các số**, không phải lời giải giả thuyết Collatz. Nếu nhắc đến, hãy trích [arXiv:1909.03562](https://arxiv.org/abs/1909.03562).  
 - **Ánh xạ Syracuse / ánh xạ tăng tốc** làm thay đổi cách đếm bước: trong đề xuất, hãy ghi rõ bạn dùng $$T$$ hay ánh xạ chỉ trên số lẻ.  
 - Hằng số $$\log 3/\log 4\approx 0.7925$$ (kết quả của Korec) là phần đọc thêm tùy chọn.
-
-Chi tiết: bài Collatz ở Chương 1, mục 4–5, và `research/video-research/collatz/analysis.md`.
 
 ### 1.4 Cây ngược
 
@@ -261,18 +226,6 @@ Nộp đề xuất trước khi viết mã lớn, để tránh việc nhìn đ�
 
 ---
 
-## 8. Hiểu lầm thường gặp
-
-1. "Đã kiểm tra đến $$10^{18}$$ nên Collatz đúng." Đó chỉ là bằng chứng trên một đoạn hữu hạn, không phải cho mọi $$n$$.  
-2. "Quy tắc này ngẫu nhiên." Quy tắc hoàn toàn tất định; chỉ có số liệu về quỹ đạo là trông thất thường.  
-3. "$$3n+1$$ làm số tăng mãi." Kết hợp với các bước chia 2, trung bình số thường giảm (theo lập luận gần đúng).  
-4. "Đã biết có chu trình khác 4–2–1 với số dương." Đừng khẳng định điều này khi không có trích dẫn.  
-5. "Khám phá thì không cần chặt chẽ." Bài thực hành đòi hỏi chặt chẽ hơn một bài tập tính toán.  
-6. "Có định nghĩa thời gian dừng chuẩn quốc tế." Không có; định nghĩa khác nhau dẫn đến những bất đồng không có thật.  
-7. "Tao đã giải xong Collatz." Kết quả của Tao năm 2019 là về "hầu hết" các số và quỹ đạo "gần như bị chặn" (theo mật độ logarit), không phải giả thuyết đầy đủ (xem Chương 1, mục 5).
-
----
-
 ## 10. Danh sách kiểm tra theo tiêu chí chấm
 
 | ☐ | Đề xuất + định nghĩa cố định + tiêu chí |
@@ -287,15 +240,12 @@ Nộp đề xuất trước khi viết mã lớn, để tránh việc nhìn đ�
 
 ## 11. Tài liệu và liên kết
 
-Danh sách URL đầy đủ: `research/video-research/collatz/references.md`. **Không** coi video phổ biến kiến thức là chứng minh.
-
 1. Lagarias overview: https://arxiv.org/abs/2111.02635 · PDF https://arxiv.org/pdf/2111.02635 · SFU http://www.cecm.sfu.ca/organics/papers/lagarias/  
 2. Tao almost-all: https://arxiv.org/abs/1909.03562 · PDF https://arxiv.org/pdf/1909.03562 · blog https://terrytao.wordpress.com/2019/09/10/almost-all-collatz-orbits-attain-almost-bounded-values/  
 3. Tao 2011: https://terrytao.wordpress.com/2011/08/25/the-collatz-conjecture-littlewood-offord-theory-and-powers-of-2-and-3/  
 4. Video chính: https://www.youtube.com/watch?v=094y1Z2wpJg · https://www.youtube.com/watch?v=5mFpVDpKX70 · https://www.youtube.com/watch?v=t1I9uHF9X5Y · https://mathtube.org/lecture/video/notorious-collatz-conjecture · https://www.youtube.com/watch?v=X2p5eMWyaFs · https://terrytao.files.wordpress.com/2020/02/collatz.pdf · https://www.youtube.com/watch?v=k-dtx8s2ehM · https://www.youtube.com/watch?v=Lr6qc_9M0Ks  
 5. Video phụ: https://www.youtube.com/watch?v=m4CjXk_b8zo · https://www.youtube.com/watch?v=LqKpkdRRLZw · https://www.youtube.com/watch?v=O2_h3z1YgEU · https://youtu.be/wH141HLD57o · https://www.youtube.com/watch?v=vT4VJyXWHlo · https://www.numberphile.com/videos/uncrackable-the-collatz-conjecture  
 6. Web: https://en.wikipedia.org/wiki/Collatz_conjecture · https://www.quantamagazine.org/mathematician-proves-huge-result-on-dangerous-problem-20191211/ · https://chamberland.math.grinnell.edu/3x.html · https://dmi.unibas.ch/en/news/details/lecture-in-basel-terence-tao-and-the-notorious-collatz-conjecture/ · https://mathematics.stanford.edu/events/kiddie-colloquium/almost-almost-collatz · https://www.mathematics.pitt.edu/content/note-collatz-conjecture · http://www.math.grinnell.edu/~chamberl/papers/3x_survey_eng.pdf · https://web.williams.edu/Mathematics/sjmiller/public_html/372Fa15/addcomments/Lagarias_3x+1AndItsGeneralizations.pdf · https://www.rism.it/rism-channel/2021/riemann-prize-week/the-notorious-collatz-conjecture-terence-tao  
-7. [Collatz (Chương 1)]({{ site.baseurl }}/contents/vi/chapter01/01_07_Collatz_Conjecture/), [Hỗn độn]({{ site.baseurl }}/contents/vi/chapter04/04_05_Chaos/), [Giả thuyết Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/). Bộ tư liệu: `research/video-research/collatz/`.  
 8. Các bài thực hành khác: dùng lại cấu trúc hồ sơ này.
 
 ---
@@ -303,66 +253,6 @@ Danh sách URL đầy đủ: `research/video-research/collatz/references.md`. **
 ## Bước tiếp theo
 
 Bài thực hành này có thể làm như một dự án kéo dài vài tuần. Hãy giữ lại các đồ thị và tự đánh giá theo phương pháp, không phải theo kết quả gây ấn tượng. Nếu bạn thấy mình bị cuốn vào Collatz quá mức, hãy đặt điểm dừng rõ ràng và viết về giới hạn của tính toán như một **nội dung** của dự án, không coi đó là thất bại cá nhân.
-
-## Nguồn video (bộ tư liệu nghiên cứu video)
-
-Video dùng để **định hướng và làm quen với cách làm nghiên cứu**, không thay thế chứng minh. Chi tiết: `research/video-research/collatz/`.
-
-**Những điểm chính từ bộ tư liệu**
-
-- Bộ tư liệu về Collatz: `research/video-research/collatz/`.
-- Kết quả "hầu hết" của Tao năm 2019 không phải lời giải giả thuyết Collatz (bài toán vẫn **còn mở** tính đến 2026).
-
-**Thứ tự xem gợi ý**
-
-1. **Định hướng** — Veritasium — Collatz: [https://www.youtube.com/watch?v=094y1Z2wpJg](https://www.youtube.com/watch?v=094y1Z2wpJg).  
-2. **Trực giác** — Numberphile — UNCRACKABLE Collatz: [https://www.youtube.com/watch?v=5mFpVDpKX70](https://www.youtube.com/watch?v=5mFpVDpKX70).  
-3. **Nền tảng** — Chamberland, tình hình bài toán 3x+1, phần 1: [https://www.youtube.com/watch?v=t1I9uHF9X5Y](https://www.youtube.com/watch?v=t1I9uHF9X5Y).  
-4. **Ý chính** — Tao, "The Notorious Collatz Conjecture" (mathtube): [https://mathtube.org/lecture/video/notorious-collatz-conjecture](https://mathtube.org/lecture/video/notorious-collatz-conjecture).  
-5. **Ý chính** — Tao, "The Notorious Collatz Conjecture" (YouTube): [https://www.youtube.com/watch?v=X2p5eMWyaFs](https://www.youtube.com/watch?v=X2p5eMWyaFs).  
-6. **Mới nhất** — Tao tại IAS về kết quả "hầu hết" cho Collatz: [https://www.youtube.com/watch?v=k-dtx8s2ehM](https://www.youtube.com/watch?v=k-dtx8s2ehM).  
-
-**Tài liệu gốc**
-
-- Tao, arXiv:1909.03562: https://arxiv.org/abs/1909.03562  
-- Lagarias, bài tổng quan arXiv:2111.02635: https://arxiv.org/abs/2111.02635  
-
-Danh sách URL đầy đủ: `research/video-research/collatz/references.md`.
-
-### Phụ đề và khung hình (bài chính)
-
-Phụ đề và các đoạn theo thời gian cho bộ tư liệu Collatz: `research/video-research/collatz/transcripts/` · trạng thái: `research/video-research/collatz/TRANSCRIPT_STATUS.md` · danh sách tổng: `research/video-research/FLAGSHIP_TRANSCRIPTS.md`.
-
-**Khung hình mẫu** (định hướng cho bài thực hành):
-
-![Frame mẫu video Collatz]({{ site.baseurl }}/img/video_research/collatz/5mFpVDpKX70_frame01.jpg)
-
-*Hình. Khung hình mẫu từ video định hướng chính về Collatz (xem bộ tư liệu để biết mốc thời gian).*
-
-### Bộ tư liệu video (mọi URL)
-
-Danh mục đầy đủ: `research/video-research/collatz/references.md`.
-
-1. Veritasium — Collatz — https://www.youtube.com/watch?v=094y1Z2wpJg  
-2. Numberphile — UNCRACKABLE Collatz — https://www.youtube.com/watch?v=5mFpVDpKX70  
-3. Chamberland 3x+1 status Part 1 — https://www.youtube.com/watch?v=t1I9uHF9X5Y  
-4. Tao Notorious Collatz (mathtube) — https://mathtube.org/lecture/video/notorious-collatz-conjecture  
-5. Tao Notorious Collatz (YouTube) — https://www.youtube.com/watch?v=X2p5eMWyaFs  
-6. Tao IAS almost-all Collatz — https://www.youtube.com/watch?v=k-dtx8s2ehM  
-7. Tao arXiv:1909.03562 — https://arxiv.org/abs/1909.03562  
-8. Lagarias overview arXiv:2111.02635 — https://arxiv.org/abs/2111.02635  
-9. Full bibliography (pack) — research/video-research/collatz/references.md  
-10. Quanta Tao Collatz — https://www.quantamagazine.org/mathematician-proves-huge-result-on-dangerous-problem-20191211/  
-11. Thư mục gói: `research/video-research/collatz/`.
-
-### Phụ đề và khung hình (trích xuất hàng loạt)
-
-Phụ đề và các đoạn theo thời gian: `research/video-research/explore-iteration/transcripts/` · trạng thái: `research/video-research/explore-iteration/TRANSCRIPT_STATUS.md` · tổng hợp: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Frame mẫu video]({{ site.baseurl }}/img/video_research/nonflagships/explore-iteration_094y1Z2wpJg_thumb.jpg)
-
-*Hình. Khung hình mẫu từ video chính (xem bộ tư liệu để biết mốc thời gian).*
-
 
 ## Video tham khảo
 

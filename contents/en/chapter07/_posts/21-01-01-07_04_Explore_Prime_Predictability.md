@@ -7,7 +7,6 @@ lang: en
 categories:
 - chapter07
 ---
-
 > **Related lessons**  
 > [Riemann Hypothesis]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/) · [Twin primes]({{ site.baseurl }}/contents/en/chapter01/01_06_Twin_Prime_Conjecture/) · [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/) · [Maynard]({{ site.baseurl }}/contents/en/chapter02/02_09_Maynard_Primes/)
 
@@ -16,43 +15,6 @@ Walk along the positive integers and strike a bell every time you land on a prim
 Now step far back. Suddenly the noise dissolves into an astonishingly smooth curve. The **Prime Number Theorem** nails their global density; the **Riemann Hypothesis** aims at the sharpest possible error term; **bounded gaps** (Zhang, Maynard) guarantee infinitely many close encounters; and **Green–Tao** uncovers evenly spaced arithmetic progressions of any finite length hiding inside them. So *"Are primes predictable?"* has no simple yes-or-no answer. This studio trains you to **separate phenomena into layers**, **run controlled experiments**, and never mistake a gorgeous plot up to $$10^8$$ for a proof valid to infinity.
 
 **Lesson roadmap:** Key ideas (analytic number theory, sieve methods & additive combinatorics) → Counting primes, gaps, twins & Green–Tao → Explanation: hand-checking all primes $$\le 100$$ and proving why a 6-prime AP must have step divisible by 30 → Layered status table → Studio experiments & log.
-
----
-
-## Learning objectives
-
-After this studio you should be able to:
-
-- State the Prime Number Theorem at slogan level: $$\pi(x)\sim x/\log x$$, and compute $$\pi(x)$$ for moderate $$x$$.
-- Plot or tabulate prime gaps $$g_n=p_{n+1}-p_n$$ and describe their qualitative behavior (typical size vs rare large gaps).
-- Separate, in a written table: PNT, RH, twin primes, bounded gaps (Zhang/Maynard), Green–Tao APs.
-- Design experiments with explicit ranges and success criteria; label results as observation, not proof.
-- Explain why verification up to a large $$X$$ is evidence for a range, not a proof for all integers.
-- Form at least one **falsifiable** numerical conjecture and attempt to kill it.
-
-**Prerequisites.** Divisibility, sieves at a cartoon level, logarithms, and willingness to write a short program (or use a CAS).
-
----
-
-## Key ideas: What Is Analytic Number Theory and What Does It Study?
-
-Prime numbers belong to discrete arithmetic, so university graduates are often surprised that the deepest breakthroughs about primes use integrals, complex variables, and waves. That bridge is **Analytic Number Theory**, built on three main main parts:
-
-### 1. From Discrete Primes to Complex Functions via the Zeta Function
-
-Leonhard Euler discovered the identity binding all integers to all primes:
-$$
-\zeta(s) = \sum_{n=1}^{\infty} n^{-s} = \prod_{p\text{ prime}} (1 - p^{-s})^{-1} \qquad (\operatorname{Re}(s) > 1).
-$$
-Bernhard Riemann extended $$\zeta(s)$$ to the complex plane and showed that the oscillations of the prime-counting function $$\pi(x)$$ are encoded by the nontrivial zeros of $$\zeta(s)$$—just as a musical waveform is assembled from harmonic frequencies.
-
-### 2. Sieve Theory
-
-Descending from the ancient Sieve of Eratosthenes (crossing off multiples of 2, 3, 5…), modern sieves (Selberg's sieve, the GPY sieve, and the multidimensional sieve of James Maynard and Terence Tao) estimate how many integers survive after filtering out small prime factors. That machinery proved there are infinitely many pairs of primes separated by at most **246**.
-
-### 3. Additive Combinatorics and Probabilistic Models (Cramér's Model)
-
-To predict additive patterns like twin primes $$(p, p+2)$$ or long arithmetic progressions, number theorists use **Cramér's heuristic**—imagining each integer $$n$$ flips a biased coin with probability $$1/\log n$$ to be "prime"—to guess asymptotic formulas, and then deploy Fourier analysis and structure theory (Green–Tao) to prove genuine theorems.
 
 ---
 
@@ -66,7 +28,7 @@ $$
 \pi(x)\sim\frac{x}{\log x}\qquad(x\to\infty),
 $$
 
-or equivalently $$p_n\sim n\log n$$. A sharper classical approximation is the logarithmic integral $$\operatorname{li}(x) = \int_2^x \frac{dt}{\log t}$$. For instance, up to $$x = 10^6$$, there are exactly $$\pi(10^6) = 78\,498$$ primes: $$10^6/\log(10^6) \approx 72\,382$$, while $$\operatorname{li}(10^6) \approx 78\,627.5$$—off by only **130 primes** out of a million!
+or equivalently $$p_n\sim n\log n$$. A sharper classical approximation is the logarithmic integral $$\operatorname{li}(x) = \int_2^x \frac{dt}{\log t}$$. For instance, up to $$x = 10^6$$, there are exactly $$\pi(10^6) = 78\,498$$ primes: $$10^6/\log(10^6) \approx 72\,382$$, while $$\operatorname{li}(10^6) \approx 78\,627.5$$—off by only **130 primes** out of a million.
 
 ### 1.2 Gaps and twins
 
@@ -76,7 +38,7 @@ $$
 (n+1)!+2,\;(n+1)!+3,\;\ldots,\;(n+1)!+(n+1)
 $$
 
-are $$n$$ consecutive composites (for $$n=4$$, $$122, 123, 124, 125$$ are divisible by $$2, 3, 4, 5$$—though in fact four consecutive composites already appear right after $$23$$!).
+are $$n$$ consecutive composites (for $$n=4$$, $$122, 123, 124, 125$$ are divisible by $$2, 3, 4, 5$$—though in fact four consecutive composites already appear right after $$23$$).
 
 **Twin primes** are pairs $$(p,p+2)$$ both prime. The twin prime conjecture asserts infinitely many. The **Hardy–Littlewood** heuristic predicts
 
@@ -95,14 +57,14 @@ Before running code up to $$10^6$$, spend two minutes with pencil and paper on $
    2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97.
    $$
    - **Gaps $$g_n$$:** The unique gap of $$1$$ is $$3 - 2$$; gap $$2$$ appears **8 times**, giving the 8 twin pairs $$(3,5), (5,7), (11,13), (17,19), (29,31), (41,43), (59,61), (71,73)$$. The largest gap below 100 is $$8$$ (between $$89$$ and $$97$$), nearly twice the typical scale $$\log(100) \approx 4.6$$.
-   - **Comparing with Hardy–Littlewood:** At $$X = 100$$, the integral gives $$\approx 13.5$$ (small-$$X$$ noise is large); by $$X = 10^5$$, there are 1,224 twin pairs versus the prediction $$\approx 1{,}249$$—within $$2\%$$!
+   - **Comparing with Hardy–Littlewood:** At $$X = 100$$, the integral gives $$\approx 13.5$$ (small-$$X$$ noise is large); by $$X = 10^5$$, there are 1,224 twin pairs versus the prediction $$\approx 1{,}249$$—within $$2\%$$
 
 2. **Hand proof that any 6-term prime AP starting above 5 has common difference $$d$$ divisible by 30:**
    Suppose $$a, a+d, a+2d, a+3d, a+4d, a+5d$$ are all prime with $$a > 5$$.
    - *Divisible by 2:* If $$d$$ were odd, one of $$a, a+d$$ would be an even number $$> 2$$ (composite) → contradiction. Hence $$2 \mid d$$.
    - *Divisible by 3:* If $$3 \nmid d$$, then $$a, a+d, a+2d$$ hit all three residues $$0, 1, 2 \pmod 3$$, forcing a multiple of 3 larger than 3 → contradiction. Hence $$3 \mid d$$.
    - *Divisible by 5:* Likewise, if $$5 \nmid d$$, the first five terms hit all five residues $$0, 1, 2, 3, 4 \pmod 5$$, forcing a multiple of 5 larger than 5 → contradiction. Hence $$5 \mid d$$.
-   - Conclusion: $$d$$ **must be a multiple of $$2 \times 3 \times 5 = 30$$**! Check the smallest 6-prime AP: $$7, 37, 67, 97, 127, 157$$—common difference literally $$d = 30$$!
+   - Conclusion: $$d$$ **must be a multiple of $$2 \times 3 \times 5 = 30$$**. Check the smallest 6-prime AP: $$7, 37, 67, 97, 127, 157$$—common difference literally $$d = 30$$
 
 ### 1.3 Bounded gaps and Maynard
 
@@ -258,38 +220,9 @@ Look up (reliable source) how far twin primes or prime gaps have been tabulated.
 
 ---
 
-
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as proof substitutes. Full ranking and notes: `research/video-research/explore-prime-predictability/`.
-
-**From the research pack (must-know slogans)**
-
-- **PNT:** π(x) ~ x/log x — density law, not a “formula for the n-th prime.”
-- **RH** refines error terms via zeros of ζ; open (as of 2026).
-- **Twin primes / bounded gaps:** Zhang, Maynard, Polymath — finite gaps infinitely often; twin prime conjecture still open.
-- **Green–Tao:** primes contain arbitrarily long arithmetic progressions.
-- Studio: plot gaps and π(x); never confuse verification with proof.
-
-**Recommended order**
-
-1. **Orientation** — Quanta — Riemann Hypothesis Explained: [https://www.youtube.com/watch?v=zlm1aajH6gY](https://www.youtube.com/watch?v=zlm1aajH6gY).  
-2. **Intuition** — Numberphile — Twin primes / prime gaps (search Numberphile primes): [https://www.youtube.com/watch?v=QKHKD8bRAro](https://www.youtube.com/watch?v=QKHKD8bRAro).  
-3. **Core** — Numberphile — Twin Prime Conjecture (Maynard): [https://en.wikipedia.org/wiki/Green%E2%80%93Tao_theorem](https://en.wikipedia.org/wiki/Green%E2%80%93Tao_theorem).  
-
-**Official / primary written hubs**
-
-- Green–Tao arXiv classic: https://arxiv.org/abs/math/0404188  
-- Maynard small gaps between primes: https://arxiv.org/abs/1311.4600  
-
-Complete URL bibliography: `research/video-research/explore-prime-predictability/references.md`.
-
 ## 8. References and related lessons
 
-
 ### Video research pack (all URLs)
-
-Complete list: `research/video-research/explore-prime-predictability/references.md`.
 
 1. Quanta — Riemann Hypothesis Explained — https://www.youtube.com/watch?v=zlm1aajH6gY  
 2. Numberphile — Twin primes / prime gaps (search Numberphile primes) — https://www.youtube.com/watch?v=QKHKD8bRAro  
@@ -301,7 +234,6 @@ Complete list: `research/video-research/explore-prime-predictability/references.
 8. Wikipedia — Twin prime — https://en.wikipedia.org/wiki/Twin_prime  
 9. Wikipedia — Green–Tao theorem — https://en.wikipedia.org/wiki/Green%E2%80%93Tao_theorem  
 10. Clay Math — Riemann Hypothesis — https://www.claymath.org/millennium/riemann-hypothesis/  
-11. Research pack folder: `research/video-research/explore-prime-predictability/`.
 
 1. Related: RH, twin primes, Green–Tao, Maynard lectures linked above.  
 2. Hardy–Littlewood circle method heuristics (survey level).  
@@ -310,20 +242,7 @@ Complete list: `research/video-research/explore-prime-predictability/references.
 
 ---
 
-## Further directions
-
-If you care about zeros more than gaps, pivot experiments to partial sums of the Möbius function or comparisons of $$\pi(x)$$ and $$\operatorname{li}(x)$$ (with careful trust of libraries). If you care about additive structure, deepen Green–Tao literacy and try small AP searches with modular constraints.
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/explore-prime-predictability/transcripts/` · status: `research/video-research/explore-prime-predictability/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/explore-prime-predictability_zlm1aajH6gY_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [The Riemann Hypothesis, Explained](https://www.youtube.com/watch?v=zlm1aajH6gY) — Quanta Magazine, English. Watch first. “The Riemann Hypothesis, Explained” orients the lesson’s aim: State the Prime Number Theorem at slogan level: \pi(x)\sim x/\log x, and compute \pi(x) for moderate x.
 - [Twin Prime Conjecture - Numberphile](https://www.youtube.com/watch?v=QKHKD8bRAro) — Numberphile, English. A second pass once the main claim is in view: State the Prime Number Theorem at slogan level: \pi(x)\sim x/\log x, and compute \pi(x) for moderate x.

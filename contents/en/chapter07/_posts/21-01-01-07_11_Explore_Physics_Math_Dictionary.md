@@ -7,74 +7,17 @@ lang: en
 categories:
 - chapter07
 ---
-
 > **Learning path — Physics–Math Bridge (studio)**  
 > **1.** Hub: [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/)  
 > **2.** Pick ≥1 spine essay (Gauge / Hilbert / Path integral / RG / Donaldson–SW / …)  
 > **3. You are here:** draw a **physics ↔ math dictionary** with status labels  
 > *Time guide:* ~90–150 min notebook work.
 
-In 1975, physicist C. N. Yang chatted with geometer Shiing-Shen Chern at Stony Brook, and both were floored by an astonishing coincidence: for twenty years, particle physicists had been talking about *"gauge potentials and Yang–Mills field strengths"* while differential geometers had been talking about *"connections and curvatures on principal bundles"*—and they had been describing the **exact same mathematical object in two different languages**! Right then and there, Yang drafted the famous Wu–Yang dictionary pairing terms across the two worlds.
+In 1975, physicist C. N. Yang chatted with geometer Shiing-Shen Chern at Stony Brook, and both were floored by an astonishing coincidence: for twenty years, particle physicists had been talking about *"gauge potentials and Yang–Mills field strengths"* while differential geometers had been talking about *"connections and curvatures on principal bundles"*—and they had been describing the **exact same mathematical object in two different languages**. Right then and there, Yang drafted the famous Wu–Yang dictionary pairing terms across the two worlds.
 
 Yet not every row across the physics–math bridge is a settled theorem. Some rows are completely rigorous (like quantum observables as self-adjoint operators on Hilbert space), while others predict experimental numbers to ten decimal places even though mathematics still cannot rigorously construct the underlying measure (like 4D Feynman path integrals or the million-dollar Yang–Mills mass gap). This studio trains the core Bridge craft: **one mechanism, two languages, honest status labels.**
 
 **Lesson roadmap:** Key ideas (two-way mathematical physics: rigorous foundations ↔ geometric inspiration) → Explanation: reading a $$2 \times 2$$ Hamiltonian matrix in both languages → Seed pairs table → Studio tasks & log.
-
----
-
-## Learning objectives
-
-After this studio you should be able to:
-
-- Choose one physics idea from the Bridge track and name its mathematical counterpart.
-- Build a dictionary with **≥8 rows** and status labels (theorem / standard physics / open / analogy).
-- Write a **one-step mechanism** sentence connecting a physical role to a mathematical object.
-- Record one confusion you fixed.
-- Keep a dated log suitable for portfolio evidence.
-
-**Prerequisites.** Any two Bridge essays (P0 or P1 recommended).
-
----
-
-## Key ideas: What Is Modern Mathematical Physics and What Does It Study?
-
-Many university graduates assume "mathematical physics" just means using calculus to solve physics homework. In reality, modern **Mathematical Physics** is a dramatic two-way conversation resting on three main parts:
-
-### 1. Mathematics Gives Physics Rigorous Foundations (Functional Analysis & Spectral Theory)
-
-Physicists frequently sprint ahead with brilliant formal tools (Dirac delta functions, quantum mechanics, renormalization). Mathematics catches up to build airtight definitions (Schwartz distributions, **self-adjoint operators** on Hilbert space) and pinpoint exactly where calculations converge or break down.
-
-### 2. Differential Geometry Speaks the Language of Forces (Gauge Theory)
-
-The electromagnetic potential $$\mathbf{A}$$ and fields $$\mathbf{E}, \mathbf{B}$$ turn out to be the simplest (abelian $$U(1)$$) case of a **connection** and **curvature** on a fiber bundle. Swapping $$U(1)$$ for non-abelian groups $$SU(2)$$ or $$SU(3)$$ yields Yang–Mills theory—the geometric backbone of the weak and strong nuclear forces.
-
-### 3. Physics Inspires Unexpected Pure Mathematics
-
-Since the 1980s (Edward Witten, Simon Donaldson, Nathan Seiberg…), traffic has surged in reverse: ideas from quantum field theory (instantons, supersymmetry, S-duality) have generated brand-new invariants that classify 4-dimensional manifolds and reshape algebraic geometry. Even so, physical intuition must always be labeled distinctly from a **proved mathematical theorem**.
-
----
-
-### Explanation: Reading One Mechanism in Two Languages on a $$2 \times 2$$ Matrix
-
-To see the difference between copying jargon and understanding a *mechanism*, check this 2-state quantum system (qubit) with energy operator (Hamiltonian):
-
-$$
-H = \begin{pmatrix} 1 & -i \\ i & 1 \end{pmatrix}.
-$$
-
-1. **Check self-adjointness (Hermitian):** Conjugate transpose gives $$H^\dagger = \overline{H}^T = \begin{pmatrix} 1 & -i \\ i & 1 \end{pmatrix} = H$$.
-2. **Find the energy levels (eigenvalues):** Solve
-   $$
-   \det(H - \lambda I) = (1 - \lambda)^2 - (-i)(i) = (1 - \lambda)^2 - 1 = \lambda(\lambda - 2) = 0 \implies \lambda_1 = 0,\quad \lambda_2 = 2.
-   $$
-   Both eigenvalues are guaranteed to be **real numbers**!
-3. **Find orthonormal eigenstates:**
-   - For $$\lambda_1 = 0$$: $$v_1 = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ -i \end{pmatrix}$$;
-   - For $$\lambda_2 = 2$$: $$v_2 = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ i \end{pmatrix}$$.
-   Check orthogonality: $$\langle v_1, v_2 \rangle = \frac{1}{2}\bigl(1\cdot 1 + (i)(i)\bigr) = \frac{1-1}{2} = 0$$!
-4. **Measure probabilities on $$\psi = \begin{pmatrix} 1 \\ 0 \end{pmatrix}$$:** Projecting onto the eigenbasis gives $$\lvert\langle v_1, \psi \rangle\rvert^2 = \frac{1}{2}$$ and $$\lvert\langle v_2, \psi \rangle\rvert^2 = \frac{1}{2}$$, summing cleanly to $$\frac{1}{2} + \frac{1}{2} = 1$$!
-
-**The bilingual mechanism:** *Physics* demands that measured energies are real and outcome probabilities sum to 1; *mathematics* guarantees both via the **Spectral Theorem** for self-adjoint operators $$H = H^\dagger$$ on Hilbert space (status: **Theorem**, with careful domain checks needed for unbounded operators in infinite dimensions).
 
 ---
 
@@ -147,4 +90,10 @@ Add a second mini-dictionary (4 rows) comparing **classical gauge geometry** vs 
 - [Gauge as geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/)  
 - [YM mass gap]({{ site.baseurl }}/contents/en/chapter01/01_10_Yang_Mills_Mass_Gap/)  
 - [Duality dictionary studio]({{ site.baseurl }}/contents/en/chapter07/07_10_Explore_Duality_Dictionary/) (sibling craft)  
-- [Toy circle gauge studio]({{ site.baseurl }}/contents/en/chapter07/07_12_Explore_Toy_Circle_Gauge/)  
+- [Toy circle gauge studio]({{ site.baseurl }}/contents/en/chapter07/07_12_Explore_Toy_Circle_Gauge/)
+
+## References
+
+- M. Nakahara, *Geometry, Topology and Physics*, 2nd ed., CRC Press (2003).
+- T. T. Wu, C. N. Yang, *Concept of nonintegrable phase factors and global formulation of gauge fields*, Physical Review D 12 (1975), 3845–3857.
+- J. C. Baez, J. P. Muniain, *Gauge Fields, Knots and Gravity*, World Scientific (1994).

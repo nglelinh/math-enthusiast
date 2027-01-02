@@ -7,7 +7,6 @@ lang: vi
 categories:
 - chapter07
 ---
-
 > **Lộ trình: Nhánh đối ngẫu (bước thực hành)**  
 > **1.** [Đối ngẫu như một nguyên lý]({{ site.baseurl }}/contents/vi/chapter06/06_12_Duality_Principle/)  
 > **2.** Không bắt buộc, đọc sâu thêm: đối xứng gương, AdS/CFT, Langlands hình học  
@@ -19,40 +18,6 @@ Năm 1799, đoàn thám hiểm Pháp tìm thấy phiến đá Rosetta ở Ai C�
 Bạn không cần chứng minh tương ứng AdS/CFT hay giả thuyết đối xứng gương đồng điều (HMS) trong một buổi chiều. Thay vào đó, bài thực hành này mời bạn đóng vai một **nhà biên soạn từ điển**: chọn một cặp đối ngẫu, vẽ ra bảng dịch song ngữ hai cột, gắn nhãn trung thực xem dòng nào đã là **định lý** vững chắc và dòng nào mới là **chương trình nghiên cứu** hay **từ điển vật lý**, và giữ một cuốn nhật ký ghi lại cả những lần dịch nhầm cần sửa.
 
 **Mạch bài học:** Kiến thức cần nhớ (đối ngẫu tuyến tính, Fourier & các đại chương trình thế kỷ XXI) → Bảng tổng hợp các cặp đối ngẫu → Giải thích: tự tay tính toán hai cặp đối ngẫu (ánh xạ chuyển vị $$f^*$$ và tích chập DFT cỡ $$n=4$$) → Nhiệm vụ biên soạn từ điển & nhật ký.
-
----
-
-## Mục tiêu học tập
-
-Sau bài này, bạn có thể:
-
-- Chọn một cặp đối ngẫu trong tuyển tập và nêu rõ **cái gì được hoán đổi**.
-- Lập một **từ điển hai cột** (ít nhất 6 dòng) gồm các đối tượng hoặc phát biểu tương ứng.
-- Gắn nhãn cho mỗi khẳng định quan trọng: **định lý / chương trình nghiên cứu / giả thuyết / từ điển vật lý / phép so sánh**.
-- Phân biệt **đối xứng của một lý thuyết** với **sự tương đương giữa hai lý thuyết**.
-- Giữ một nhật ký có ít nhất một dòng từ điển bị sai hoặc phải sửa lại.
-
-**Kiến thức cần có.** Bài [Đối ngẫu như một nguyên lý]({{ site.baseurl }}/contents/vi/chapter06/06_12_Duality_Principle/). Các bài đọc sâu là không bắt buộc.
-
----
-
-## Kiến thức cần nhớ: Nguyên lý đối ngẫu trong Toán học và Vật lý lý thuyết là gì, nghiên cứu những gì?
-
-Nếu bạn đã từng học đại số tuyến tính hoặc xử lý tín hiệu ở đại học, bạn thực ra đã dùng đối ngẫu hằng ngày mà có thể chưa gọi tên nó. Ba tầng đối ngẫu dưới đây mở đường từ đại học lên thẳng biên giới nghiên cứu hiện đại:
-
-### 1. Đối ngẫu đại số và hình học ($$V \leftrightarrow V^*$$ và Đối ngẫu Poincaré)
-
-Trong **đại số tuyến tính**, đối ngẫu nối không gian vector $$V$$ (các đối tượng hình học) với không gian các phép đo tuyến tính $$V^* = \mathrm{Hom}(V, \mathbb{R})$$ (vector cột ↔ vector hàng). Phép lấy chuyển vị $$A \mapsto A^T$$ chính là "cây cầu dịch" đảo ngược chiều mũi tên của ánh xạ tuyến tính! Trong **tô pô đại số**, **Đối ngẫu Poincaré** ghép đôi các lỗ bậc $$k$$ và bậc $$n-k$$ của một đa tạp đóng định hướng $$n$$ chiều ($$H^k(M) \cong H_{n-k}(M)$$).
-
-### 2. Đối ngẫu giải tích (Fourier / Pontryagin)
-
-Phép biến đổi Fourier dịch một tín hiệu từ *miền thời gian* sang *miền tần số*. Sức mạnh thực dụng nhất của một từ điển đối ngẫu hiện ra ở đây: một phép toán cực nặng ở miền thời gian như **tích chập** $$(f * g)(t)$$ hay **đạo hàm** $$f'(t)$$ lập tức biến thành phép **nhân đại số đơn giản** $$\hat f(\xi)\hat g(\xi)$$ và $$2\pi i \xi \hat f(\xi)$$ ở miền tần số!
-
-### 3. Các đại chương trình đối ngẫu của thế kỷ XXI (và phân biệt với Đối xứng)
-
-Ở biên giới toán – vật lý lý thuyết, nguyên lý này nở rộ thành những chương trình đồ sộ: **Đối xứng gương (Mirror Symmetry)** nối hình học symplectic (đo diện tích, đếm đường cong) với hình học đại số phức; **AdS/CFT** nối lực hấp dẫn trong không gian $$d+1$$ chiều với lý thuyết trường lượng tử trên biên $$d$$ chiều; còn **Chương trình Langlands** nối lý thuyết số (biểu diễn Galois) với giải tích điều hòa (dạng tự đẳng cấu).
-
-**Ranh giới dễ nhầm:** **Đối xứng (symmetry)** là phép biến đổi giữ nguyên *cùng một* lý thuyết (ví dụ xoay hình vuông $$90^\circ$$), còn **đối ngẫu (duality)** là cây cầu dịch giữa *hai* cách mô tả khác nhau (thậm chí một bên tương tác mạnh, một bên tương tác yếu) nhưng cho ra cùng một cấu trúc sâu bên dưới.
 
 ---
 
@@ -83,7 +48,7 @@ Một phép đo tuyến tính $$\alpha \in (\mathbb{R}^2)^*$$ có dạng $$\alph
 $$
 (f^*\alpha)(x, y) = c_1(x + 2y) + c_2(3x) = (c_1 + 3c_2)\, x + (2c_1)\, y.
 $$
-Vậy vector tọa độ mới của $$f^*\alpha$$ là $$(c_1 + 3c_2,\; 2c_1) = \begin{pmatrix} 1 & 3 \\ 2 & 0 \end{pmatrix}\begin{pmatrix} c_1 \\ c_2 \end{pmatrix}$$ — ma trận của $$f^*$$ chính xác là **$$A^T$$**!
+Vậy vector tọa độ mới của $$f^*\alpha$$ là $$(c_1 + 3c_2,\; 2c_1) = \begin{pmatrix} 1 & 3 \\ 2 & 0 \end{pmatrix}\begin{pmatrix} c_1 \\ c_2 \end{pmatrix}$$ — ma trận của $$f^*$$ chính xác là **$$A^T$$**.
 
 **Ví dụ 2 — Tích chập vòng ↔ Tích từng điểm trên DFT cỡ $$n = 4$$:**
 Xét hai dãy độ dài 4 trên $$\mathbb{Z}/4\mathbb{Z}$$: $$x = (1, 1, 0, 0)$$ và $$y = (1, 0, 1, 0)$$.
@@ -96,7 +61,7 @@ Xét hai dãy độ dài 4 trên $$\mathbb{Z}/4\mathbb{Z}$$: $$x = (1, 1, 0, 0)$
 - **Cách 2 (Dịch sang miền tần số bằng DFT $$\hat u_k = \sum_{j=0}^{3} u_j (-i)^{jk}$$):**
   - $$\hat x = (1+1,\; 1-i,\; 1-1,\; 1+i) = (2,\; 1-i,\; 0,\; 1+i)$$;
   - $$\hat y = (1+1,\; 1-1,\; 1+1,\; 1-1) = (2,\; 0,\; 2,\; 0)$$.
-  Nhân từng tọa độ (phép nhân cực gọn!): $$\hat x \odot \hat y = (4,\; 0,\; 0,\; 0)$$. Biến đổi ngược $$\frac{1}{4}\sum_{k=0}^{3} (\hat x \odot \hat y)_k\, i^{mk} = \frac{1}{4}(4, 4, 4, 4) = (1, 1, 1, 1)$$ — **trùng khít từng con số!**
+  Nhân từng tọa độ (phép nhân cực gọn.): $$\hat x \odot \hat y = (4,\; 0,\; 0,\; 0)$$. Biến đổi ngược $$\frac{1}{4}\sum_{k=0}^{3} (\hat x \odot \hat y)_k\, i^{mk} = \frac{1}{4}(4, 4, 4, 4) = (1, 1, 1, 1)$$ — **trùng khít từng con số.**
 
 Các cặp lớn đã gặp trong tuyển tập để bạn lựa chọn:
 

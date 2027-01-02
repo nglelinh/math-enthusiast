@@ -7,7 +7,6 @@ lang: vi
 categories:
 - chapter07
 ---
-
 > **Liên kết**  
 > [Green–Tao]({{ site.baseurl }}/contents/vi/chapter02/02_04_Green_Tao/) · [Thực hành: số nguyên tố]({{ site.baseurl }}/contents/vi/chapter07/07_04_Explore_Prime_Predictability/) · [Hỗn độn]({{ site.baseurl }}/contents/vi/chapter04/04_05_Chaos/)
 
@@ -16,39 +15,6 @@ Hãy thử tưởng tượng bạn rải ngẫu nhiên các hạt đậu lên m�
 Toán học hiện đại còn đi xa hơn thế: giữa hai thái cực "trật tự tuyệt đối" và "hỗn loạn hoàn toàn" tồn tại một vùng đất cực kỳ thú vị mang tên **giả ngẫu nhiên (pseudorandomness)** — những đối tượng hoàn toàn tất định như tập số nguyên tố, nhưng lại vượt qua hàng loạt phép kiểm định thống kê giống hệt như thể chúng được tung đồng xu mà ra. Trong bài thực hành này, bạn sẽ bước vào phòng thí nghiệm mô phỏng để tự tay đo lường ranh giới giữa hai thái cực ấy: khi nào sự ngẫu nhiên phá hủy cấu trúc, khi nào mật độ buộc trật tự phải xuất hiện, và vì sao một câu khẩu hiệu như *"ngẫu nhiên tạo ra trật tự"* chỉ có ý nghĩa khi bạn chỉ rõ thang đo và phép kiểm định đi kèm.
 
 **Mạch bài học:** Kiến thức cần nhớ (phương pháp xác suất Erdős, tổ hợp cộng tính & giả ngẫu nhiên) → Khi ngẫu nhiên phá vỡ cấu trúc và khi xác suất chứng minh tồn tại → Giải thích: tính tay 3-AP trên $$\{1..10\}$$, tập cơ số 3 không có 3-AP và chặn Ramsey trên $$K_5$$ → Định lý Roth, Szemerédi & Green–Tao → Thí nghiệm & nhật ký.
-
----
-
-## Mục tiêu học tập
-
-Sau bài này, bạn cần:
-
-- Nêu được ví dụ ngẫu nhiên **phá vỡ** cấu trúc và ví dụ xác suất giúp **chứng minh** sự tồn tại (hoặc tìm ra đối tượng đặc biệt).
-- Phát biểu ý chính của định lý Roth (tập đủ dày chứa cấp số cộng 3 số hạng, gọi tắt là 3-AP) và so sánh với tập thưa ngẫu nhiên.
-- Mô phỏng: lấy tập con ngẫu nhiên của $$\{1,\ldots,N\}$$ và đếm số 3-AP.
-- Hiểu giả ngẫu nhiên là: không phân biệt được với ngẫu nhiên bằng một số phép kiểm định thống kê; lấy số nguyên tố làm ví dụ.
-- Trong nhật ký, tách rõ đâu là định lý, đâu là lập luận trực quan, đâu là hiện tượng do mô phỏng sinh ra.
-- Viết một đoạn liên hệ thí nghiệm với ý tưởng của Green–Tao mà không cho rằng mình đã chứng minh định lý Green–Tao.
-
-**Kiến thức cần có.** Xác suất cơ bản (kỳ vọng, tính độc lập ở mức hiểu ý), đồng dư, đếm.
-
----
-
-## Kiến thức cần nhớ: Tổ hợp cộng tính và Phương pháp xác suất là gì, nghiên cứu những gì?
-
-Người vừa tốt nghiệp đại học thường học xác suất như một công cụ thống kê để phân tích dữ liệu nhiễu, và học tổ hợp như nghệ thuật đếm chỉnh hợp, hoán vị. Nhưng trong toán học hiện đại, sự kết hợp giữa chúng đã khai sinh ra ba phần chính sống động đứng sau bài học này:
-
-### 1. Phương pháp xác suất (The Probabilistic Method)
-
-Do Paul Erdős khởi xướng năm 1947, đây là nghệ thuật *dùng xác suất để chứng minh những định lý hoàn toàn tất định*. Thay vì vất vả vẽ ra một cấu hình thỏa mãn tính chất $$P$$, ta tạo ra một không gian cấu hình ngẫu nhiên và tính kỳ vọng số "lỗi" (số chỗ vi phạm tính chất $$P$$). Nếu kỳ vọng số lỗi $$\mathbb{E}[\text{lỗi}] < 1$$, thì chắc chắn phải tồn tại ít nhất một cấu hình có **0 lỗi** — dù ta chưa cần biết mặt mũi nó ra sao! Cách tư duy này ngày nay là phần chính của khoa học máy tính lý thuyết, lý thuyết đồ thị ngẫu nhiên và thiết kế thuật toán.
-
-### 2. Tổ hợp cộng tính (Additive Combinatorics)
-
-Ngành này nghiên cứu mối quan hệ giữa *kích thước (mật độ)* của một tập số nguyên và *cấu trúc cộng* ẩn trong nó (chẳng hạn tập tổng $$A + A$$ lớn cỡ nào, hay $$A$$ có bắt buộc chứa cấp số cộng $$a, a+d, a+2d$$ không?). Các định lý **Ramsey**, **Roth** và **Szemerédi** đều chia sẻ một triết lý sâu sắc: *"Hỗn loạn hoàn toàn là bất khả thi."* Chỉ cần một hệ thống đủ lớn hoặc một tập con đủ dày, những mẫu hình trật tự buộc phải xuất hiện.
-
-### 3. Sự phân đôi Cấu trúc – Giả ngẫu nhiên (Structure vs. Pseudorandomness)
-
-Trong khoa học máy tính và lý thuyết số hiện đại (đặc biệt là chứng minh **Định lý Green–Tao**), các nhà toán học nhận ra mọi tập hợp phức tạp đều có thể phân tách thành hai phần: một phần **có cấu trúc** (gần tuần hoàn, có hệ số Fourier lớn) và một phần **giả ngẫu nhiên** (trông giống nhiễu ngẫu nhiên dưới các phép kiểm định thống kê). Điều kỳ diệu là cả hai phần đều sinh ra cấp số cộng — phần cấu trúc sinh ra vì tính lặp lại, còn phần giả ngẫu nhiên sinh ra vì mật độ đồng đều!
 
 ---
 
@@ -86,11 +52,11 @@ Hãy tự tay làm hai phép tính ngắn để tận mắt thấy ranh giới g
   - $$d = 3$$: $$(1,4,7), (2,5,8), (3,6,9), (4,7,10)$$ → **4** bộ;
   - $$d = 4$$: $$(1,5,9), (2,6,10)$$ → **2** bộ.
   Tổng cộng có đúng $$8 + 6 + 4 + 2 = \mathbf{20}$$ bộ 3-AP (khớp công thức $$\frac{N(N-2)}{4} = \frac{10\cdot 8}{4} = 20$$). Nếu chọn ngẫu nhiên mỗi số với xác suất $$p = 0.5$$ (trung bình 5 số), kỳ vọng số 3-AP còn lại là $$20 \times (0.5)^3 = 2.5$$ bộ.
-- Bây giờ hãy chọn một tập **có cấu trúc** gồm tới **6 số** (nhiều hơn trung bình 5 số!) trong $$\{0, 1, \dots, 10\}$$ bằng quy tắc: *chỉ giữ các số viết trong hệ cơ số 3 không dùng chữ số `2`*:
+- Bây giờ hãy chọn một tập **có cấu trúc** gồm tới **6 số** (nhiều hơn trung bình 5 số.) trong $$\{0, 1, \dots, 10\}$$ bằng quy tắc: *chỉ giữ các số viết trong hệ cơ số 3 không dùng chữ số `2`*:
   $$
   S = \{0_{(3)}, 1_{(3)}, 10_{(3)}, 11_{(3)}, 100_{(3)}, 101_{(3)}\} = \{0, 1, 3, 4, 9, 10\}.
   $$
-  Hãy kiểm tra xem $$S$$ có bộ ba $$x < y < z$$ nào thỏa $$x + z = 2y$$ không! Vì mọi chữ số hệ cơ số 3 của $$x, y, z$$ chỉ thuộc $$\{0, 1\}$$, phép cộng $$x + z$$ **không bao giờ có nhớ** ($$0+0=0, 0+1=1, 1+1=2$$), còn $$2y$$ chỉ gồm chữ số `0` và `2`. Để $$x + z = 2y$$ ở từng hàng chữ số, hàng nào của $$2y$$ bằng `0` thì cả $$x$$ và $$z$$ phải bằng `0`; hàng nào bằng `2` thì cả $$x$$ và $$z$$ phải bằng `1` — tức là $$x = y = z$$! Vậy $$S$$ có **đúng 0 bộ 3-AP**! Kết quả cực kỳ ấn tượng: tập ngẫu nhiên lại *giàu* cấp số cộng hơn tập có cấu trúc đặc biệt!
+  Hãy kiểm tra xem $$S$$ có bộ ba $$x < y < z$$ nào thỏa $$x + z = 2y$$ không. Vì mọi chữ số hệ cơ số 3 của $$x, y, z$$ chỉ thuộc $$\{0, 1\}$$, phép cộng $$x + z$$ **không bao giờ có nhớ** ($$0+0=0, 0+1=1, 1+1=2$$), còn $$2y$$ chỉ gồm chữ số `0` và `2`. Để $$x + z = 2y$$ ở từng hàng chữ số, hàng nào của $$2y$$ bằng `0` thì cả $$x$$ và $$z$$ phải bằng `0`; hàng nào bằng `2` thì cả $$x$$ và $$z$$ phải bằng `1` — tức là $$x = y = z$$ Vậy $$S$$ có **đúng 0 bộ 3-AP**. Kết quả cực kỳ ấn tượng: tập ngẫu nhiên lại *giàu* cấp số cộng hơn tập có cấu trúc đặc biệt.
 
 **Ví dụ 2 — Dùng kỳ vọng chứng minh tồn tại cách tô màu không có $$K_4$$ đơn sắc trên $$K_6$$:**
 Tô ngẫu nhiên mỗi cạnh của đồ thị đầy đủ $$K_n$$ bằng Đỏ hoặc Xanh với xác suất $$1/2$$. Mỗi tập con $$k$$ đỉnh có $$\binom{k}{2}$$ cạnh, nên xác suất cả $$k$$ đỉnh cùng màu Đỏ hoặc cùng màu Xanh là $$2 \cdot 2^{-\binom{k}{2}} = 2^{1 - \binom{k}{2}}$$. Gọi $$X$$ là số clique $$K_k$$ đơn sắc; theo tính tuyến tính của kỳ vọng:
@@ -101,7 +67,7 @@ Thay thử $$k = 4$$ (mỗi $$K_4$$ có $$\binom{4}{2} = 6$$ cạnh) và $$n = 6
 $$
 \mathbb{E}[X] = \binom{6}{4} \cdot 2^{1-6} = \frac{15}{32} < 1.
 $$
-Vì $$X$$ là số nguyên không âm mà giá trị trung bình nhỏ hơn $$1$$, **chắc chắn tồn tại ít nhất một cách tô màu $$K_6$$ có $$X = 0$$** (không có $$K_4$$ đơn sắc nào), suy ra số Ramsey $$R(4,4) > 6$$ — hoàn toàn không cần vẽ thử một hình nào! Còn với $$k = 3, n = 5$$, bạn có thể tự vẽ $$K_5$$: tô 5 cạnh ngoài ngũ giác bằng Đỏ và 5 đường chéo hình sao bên trong bằng Xanh → **0 tam giác đơn sắc** ($$R(3,3) > 5$$).
+Vì $$X$$ là số nguyên không âm mà giá trị trung bình nhỏ hơn $$1$$, **chắc chắn tồn tại ít nhất một cách tô màu $$K_6$$ có $$X = 0$$** (không có $$K_4$$ đơn sắc nào), suy ra số Ramsey $$R(4,4) > 6$$ — hoàn toàn không cần vẽ thử một hình nào. Còn với $$k = 3, n = 5$$, bạn có thể tự vẽ $$K_5$$: tô 5 cạnh ngoài ngũ giác bằng Đỏ và 5 đường chéo hình sao bên trong bằng Xanh → **0 tam giác đơn sắc** ($$R(3,3) > 5$$).
 
 ### 1.4 Định lý cấu trúc: mật độ buộc phải có trật tự
 
@@ -219,34 +185,9 @@ Làm lại chứng minh chặn dưới số Ramsey trong sách giáo khoa, hoặ
 
 ---
 
-
-## Nguồn video (gói nghiên cứu video)
-
-Video dùng để **định hướng và hiểu thêm về văn hóa nghiên cứu**, không thay cho chứng minh. Chi tiết: `research/video-research/explore-randomness-order/`.
-
-**Ý chính rút ra từ gói nghiên cứu**
-
-- Một tập xác định vẫn có thể trông "ngẫu nhiên"; mật độ buộc phải có cấp số cộng (Roth, Szemerédi, Green–Tao).
-- Phương pháp xác suất: chứng minh tồn tại thông qua kỳ vọng.
-- Bài thực hành: phân biệt mô phỏng với chứng minh; luôn gắn nhãn.
-
-**Thứ tự xem gợi ý**
-
-1. **Định hướng:** Quanta, P vs NP (cấu trúc và tìm kiếm; văn hóa của lý thuyết độ phức tạp): [https://www.youtube.com/watch?v=pQsdygaYcE4](https://www.youtube.com/watch?v=pQsdygaYcE4).  
-
-**Trang chính thức / tài liệu**
-
-- Green–Tao (structure in primes): https://arxiv.org/abs/math/0404188  
-- Tao blog / notes on Szemerédi (expository entry): https://terrytao.wordpress.com/tag/szemeredi-theorem/  
-
-Danh mục URL đầy đủ: `research/video-research/explore-randomness-order/references.md`.
-
 ## 8. Tài liệu
 
-
 ### Gói nghiên cứu video (tất cả URL)
-
-Danh mục đầy đủ: `research/video-research/explore-randomness-order/references.md`.
 
 1. Quanta — P vs NP (structure vs search; complexity culture) — https://www.youtube.com/watch?v=pQsdygaYcE4  
 2. Green–Tao (structure in primes) — https://arxiv.org/abs/math/0404188  
@@ -257,7 +198,6 @@ Danh mục đầy đủ: `research/video-research/explore-randomness-order/refer
 7. Wikipedia — Pseudorandomness — https://en.wikipedia.org/wiki/Pseudorandomness  
 8. Alon–Spencer book info (probabilistic method) — https://en.wikipedia.org/wiki/The_Probabilistic_Method  
 9. Quanta — patterns in primes / structure — https://www.quantamagazine.org/tag/number-theory/  
-10. Thư mục gói: `research/video-research/explore-randomness-order/`.
 
 1. [Green–Tao, chương 2]({{ site.baseurl }}/contents/vi/chapter02/02_04_Green_Tao/); [thực hành: số nguyên tố]({{ site.baseurl }}/contents/vi/chapter07/07_04_Explore_Prime_Predictability/); [hỗn độn]({{ site.baseurl }}/contents/vi/chapter04/04_05_Chaos/).  
 2. Alon–Spencer, *The Probabilistic Method* (Phương pháp xác suất).  
@@ -265,21 +205,6 @@ Danh mục đầy đủ: `research/video-research/explore-randomness-order/refer
 4. Bài thực hành [Collatz và phép lặp]({{ site.baseurl }}/contents/vi/chapter07/07_09_Explore_Iteration/), về những quy tắc tất định nhưng cho kết quả trông "lộn xộn".
 
 ---
-
-## Hướng đi tiếp
-
-Nếu thích mô phỏng, hãy viết chương trình đo độ lệch Fourier của hàm chỉ thị một tập con của $$\mathbb{Z}/N\mathbb{Z}$$, rồi so sánh tập có cấu trúc với tập ngẫu nhiên. Tập có cấu trúc (cấp số cộng dài, tập Bohr) có độ lệch lớn ở một tần số nào đó; tập ngẫu nhiên có độ lệch nhỏ với xác suất cao. Nếu thích phần suy nghĩ, hãy viết một bài luận dài hơn về định nghĩa "trật tự" trong tổ hợp và trong hệ động lực, liên hệ sự phụ thuộc nhạy vào điều kiện ban đầu ở bài hỗn độn với việc quỹ đạo Collatz trông bất quy tắc về mặt thống kê. Nếu thích thí nghiệm D, hãy đẩy chặn Ramsey thêm vài bước và ghi lại lúc nào lập luận kỳ vọng cho kết quả vượt xa khả năng vét cạn.
-
-**Gợi ý bài tổng hợp một trang (nên làm).** Viết thành văn liền mạch: (i) khi nào ngẫu nhiên phá vỡ cấu trúc cộng trong dữ liệu của bạn; (ii) khi nào mật độ buộc phải có cấu trúc, theo định lý mà bạn trích dẫn; (iii) giả ngẫu nhiên nằm ở đâu giữa hai thái cực đó; (iv) mô phỏng *không thể* cho biết điều gì về số nguyên tố.
-
-### Bản ghi lời và khung hình (trích tự động)
-
-Bản ghi lời thoại và các đoạn theo thời gian: `research/video-research/explore-randomness-order/transcripts/` · trạng thái: `research/video-research/explore-randomness-order/TRANSCRIPT_STATUS.md` · tổng hợp: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Khung hình mẫu từ video]({{ site.baseurl }}/img/video_research/nonflagships/explore-randomness-order_pQsdygaYcE4_thumb.jpg)
-
-*Hình. Khung hình mẫu từ video chính của gói (xem gói nghiên cứu để biết mốc thời gian).*
-
 
 ## Video tham khảo
 

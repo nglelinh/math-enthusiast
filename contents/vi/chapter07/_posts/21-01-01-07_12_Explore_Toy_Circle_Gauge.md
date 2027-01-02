@@ -7,7 +7,6 @@ lang: vi
 categories:
 - chapter07
 ---
-
 > **Lộ trình: Hình học gauge (thực hành)**  
 > **1.** [Lý thuyết gauge như hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/)  
 > **2.** Không bắt buộc: [Phân bố]({{ site.baseurl }}/contents/vi/chapter03/03_12_Distributions_Dirac/) (để dùng thông lượng và định lý Stokes cho cẩn thận)  
@@ -16,43 +15,9 @@ categories:
 
 Hãy hình dung một thí nghiệm giao thoa điện tử kỳ lạ mà Yakir Aharonov và David Bohm đề xuất năm 1959: ta đặt một ống dây điện (solenoid) cực dài, được che chắn hoàn hảo sao cho toàn bộ từ trường $$B$$ bị giam chặt bên trong ống; còn bên ngoài ống — nơi hai chùm điện tử bay vòng qua hai phía trái và phải — từ trường $$B$$ bằng đúng **0 tại mọi điểm**. Theo điện từ học cổ điển, một hạt mang điện chưa từng chạm vào từ trường thì lực Lorentz tác dụng lên nó bằng 0, nên hình ảnh vân giao thoa trên màn chắn không thể nào thay đổi.
 
-Vậy mà thực nghiệm lại cho thấy **vân giao thoa dịch chuyển rõ rệt** mỗi khi ta vặn dòng điện bên trong ống dây! Chẳng lẽ hạt điện tử "cảm nhận từ xa" được từ trường ở nơi nó không hề đi qua? Bí ẩn tưởng như siêu nhiên đó thực ra lại có một lời giải hình học vô cùng trong sáng. Trong bài thực hành này, bạn sẽ không cần đụng tới phương trình Yang–Mills phức tạp. Chỉ bằng một mô hình "đồ chơi" trên đường tròn $$S^1$$ cùng giải tích số phức cơ bản, bạn sẽ tự tay tính chuỗi khái niệm **liên thông → vận chuyển song song → holonomy**, và tận mắt thấy vì sao **độ cong $$F=0$$ tại mọi điểm dọc đường đi vẫn không ngăn được pha lượng tử bị xoay sau một vòng khép kín**.
+Vậy mà thực nghiệm lại cho thấy **vân giao thoa dịch chuyển rõ rệt** mỗi khi ta vặn dòng điện bên trong ống dây. Chẳng lẽ hạt điện tử "cảm nhận từ xa" được từ trường ở nơi nó không hề đi qua? Bí ẩn tưởng như siêu nhiên đó thực ra lại có một lời giải hình học vô cùng trong sáng. Trong bài thực hành này, bạn sẽ không cần đụng tới phương trình Yang–Mills phức tạp. Chỉ bằng một mô hình "đồ chơi" trên đường tròn $$S^1$$ cùng giải tích số phức cơ bản, bạn sẽ tự tay tính chuỗi khái niệm **liên thông → vận chuyển song song → holonomy**, và tận mắt thấy vì sao **độ cong $$F=0$$ tại mọi điểm dọc đường đi vẫn không ngăn được pha lượng tử bị xoay sau một vòng khép kín**.
 
 **Mạch bài học:** Kiến thức cần nhớ (hình học vi phân, liên thông–độ cong–holonomy & vai trò của tô pô lỗ thủng) → Thiết lập 1-dạng $$A = a\,d\theta$$ trên $$\mathbb{R}^2\setminus\{0\}$$ → Giải thích: tự tay giải phương trình vận chuyển song song và kiểm tra biến đổi gauge lớn → Nhiệm vụ tính holonomy & nhật ký.
-
----
-
-## Mục tiêu học tập
-
-Sau bài này, bạn có thể:
-
-- Xem một liên thông $$U(1)$$ trên đường tròn như một 1-dạng $$A=a(\theta)\,d\theta$$ (hoặc $$A=a\,d\theta$$ với $$a$$ hằng).
-- Tính pha $$e^{iq\oint A}$$ mà một hạt mang điện thu được khi đi hết một vòng $$S^1$$.
-- Giải thích vì sao thông lượng qua một miền có thể bằng tích phân đường của $$A$$ (định lý Stokes), ngay cả khi đường đi tránh hoàn toàn vùng có từ trường $$B$$.
-- Phân biệt phần là **định lý giải tích** với phần là **diễn giải vật lý**.
-- Ghi lại một cách hiểu sai thường gặp, kiểu "thế chỉ là gauge thuần túy nên không có ý nghĩa vật lý".
-
-**Kiến thức nền.** Tích phân đường; số phức $$e^{i\phi}$$; mục holonomy trường hợp giao hoán trong bài [Lý thuyết gauge như hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/).
-
----
-
-## Kiến thức cần nhớ: Hình học vi phân và Lý thuyết Gauge là gì, nghiên cứu những gì?
-
-Khi nghe cụm từ "lý thuyết gauge" hay "holonomy", nhiều người tốt nghiệp đại học dễ thấy choáng ngợp vì thuật ngữ nghe trừu tượng. Nhưng trực giác chính đứng sau nó dựa trên ba ý tưởng rất gần gũi:
-
-### 1. Vận chuyển song song và Holonomy trong Hình học vi phân
-
-Hãy tưởng tượng bạn đứng ở Bắc Cực của Trái Đất, cầm một mũi tên chỉ thẳng xuống xích đạo dọc theo kinh tuyến $$0^\circ$$. Bạn đi thẳng xuống xích đạo, rẽ trái đi một phần tư vòng xích đạo ($$90^\circ$$), rồi đi ngược lên lại Bắc Cực — trong suốt chuyến đi, bạn luôn giữ mũi tên "song song với chính nó" (không hề tự xoay cổ tay). Khi về tới Bắc Cực, bạn sẽ ngỡ ngàng thấy mũi tên của mình đã **xoay đi đúng $$90^\circ$$** so với ban đầu! Góc xoay tích lũy được sau khi đi hết một vòng kín đó gọi là **holonomy**, và nguyên nhân của nó là độ cong của mặt cầu bên trong vòng đi.
-
-### 2. Lý thuyết Gauge: liên thông $$A$$ và độ cong $$F$$ cho pha lượng tử
-
-**Lý thuyết Gauge (Gauge Theory)** áp dụng chính ý tưởng đó cho **pha lượng tử** của hạt cơ bản: thay vì mũi tên tiếp tuyến trên mặt cầu, ta gắn một "mặt đồng hồ pha" $$U(1)$$ (đường tròn đơn vị trong $$\mathbb{C}$$) tại mỗi điểm của không gian:
-- **Liên thông (connection) $$A$$:** quy tắc cho biết mặt đồng hồ pha phải xoay thêm bao nhiêu khi hạt dịch chuyển một đoạn vô cùng nhỏ (trong điện từ học, chính là *thế vector từ* $$\mathbf{A}$$).
-- **Độ cong (curvature) $$F = dA$$:** đo tốc độ xoay pha quanh một vòng vuông nhỏ xíu tại chỗ (trong điện từ học, chính là *từ trường* $$\mathbf{B} = \nabla \times \mathbf{A}$$).
-
-### 3. Vai trò của Tô pô "lỗ thủng" (Đối đồng điều de Rham)
-
-Nếu không gian không có lỗ thủng (như toàn bộ $$\mathbb{R}^2$$), định lý Poincaré bảo đảm mọi 1-dạng đóng ($$dA = 0$$) đều là vi phân toàn phần ($$A = d\lambda$$) nên tích phân vòng luôn bằng 0. Nhưng khi không gian bị khoét một **lỗ thủng** ($$\mathbb{R}^2 \setminus \{0\}$$ nơi đặt ống dây solenoid), một liên thông có thể hoàn toàn "phẳng" ở mọi điểm bên ngoài ($$F = 0$$) mà vẫn có tích phân vòng **khác 0**! Giống như bề mặt bên của một chiếc nón lá: trải phẳng ra mặt bàn được (độ cong bằng 0 ở mọi điểm ngoài đỉnh), nhưng đi một vòng quanh đỉnh nhọn vẫn bị hụt góc!
 
 ---
 
@@ -96,13 +61,13 @@ Nếu $$a \neq 0$$, điều này chứng tỏ $$A$$ *không thể* viết dướ
    $$
 3. **Đi hết một vòng ($$\theta = 2\pi$$) và thay số với $$q = 1$$:**
    - Khi $$a = 0$$: $$\psi(2\pi) = e^{0} = 1$$ (không lệch pha).
-   - Khi $$a = 1/2$$: $$\psi(2\pi) = e^{i\pi} = \mathbf{-1}$$! Hạt quay lại đúng điểm xuất phát nhưng pha lượng tử đã **đảo dấu hoàn toàn** — hai chùm giao thoa vòng hai phía ống dây bị đảo từ cộng hưởng (vân sáng) thành triệt tiêu (vân tối)!
-   - Khi $$a = 1$$: $$\psi(2\pi) = e^{2\pi i} = \mathbf{+1}$$! Dù từ thông $$\Phi = 2\pi$$ khác 0, sự xoay pha đúng một vòng trọn vẹn khiến vân giao thoa khớp lại như cũ (đây chính là hiện tượng **lượng tử hóa từ thông**!).
+   - Khi $$a = 1/2$$: $$\psi(2\pi) = e^{i\pi} = \mathbf{-1}$$ Hạt quay lại đúng điểm xuất phát nhưng pha lượng tử đã **đảo dấu hoàn toàn** — hai chùm giao thoa vòng hai phía ống dây bị đảo từ cộng hưởng (vân sáng) thành triệt tiêu (vân tối).
+   - Khi $$a = 1$$: $$\psi(2\pi) = e^{2\pi i} = \mathbf{+1}$$ Dù từ thông $$\Phi = 2\pi$$ khác 0, sự xoay pha đúng một vòng trọn vẹn khiến vân giao thoa khớp lại như cũ (đây chính là hiện tượng **lượng tử hóa từ thông**.).
 4. **Kiểm tra phép biến đổi gauge lớn:** Nếu ta đổi pha theo hàm đơn trị $$g(\theta) = e^{i k \theta}$$ (với $$k \in \mathbb{Z}$$), liên thông mới dịch chuyển một lượng nguyên: $$A' = A + \frac{1}{q} k\,d\theta \implies a' = a + \frac{k}{q}$$. Tính lại holonomy mới:
    $$
    U' = e^{i q \cdot 2\pi (a + k/q)} = e^{i q \cdot 2\pi a} \cdot \underbrace{e^{2\pi i k}}_{=\,1} = U!
    $$
-   Hệ số thế $$a$$ thay đổi, nhưng **holonomy $$U$$ hoàn toàn bất biến** — đó là lý do chỉ $$U$$ (chứ không phải riêng $$A$$) mới là đại lượng đo được trong phòng thí nghiệm!
+   Hệ số thế $$a$$ thay đổi, nhưng **holonomy $$U$$ hoàn toàn bất biến** — đó là lý do chỉ $$U$$ (chứ không phải riêng $$A$$) mới là đại lượng đo được trong phòng thí nghiệm.
 
 ---
 
@@ -122,7 +87,7 @@ cho $$a=0,\;1/2,\;1$$ (lấy $$q=1$$). Ghi rõ trường hợp nào $$U=1$$ và 
 
 ### Nhiệm vụ B: Phép biến đổi gauge (20 phút)
 
-Trên mặt phẳng bỏ gốc, xét $$A'=A+d\lambda$$ với $$\lambda$$ là hàm trơn, đơn trị. Chứng minh $$\oint_{S^1} A'=\oint_{S^1} A$$ (do $$\oint_{S^1} d\lambda = \lambda(2\pi) - \lambda(0) = 0$$), từ đó suy ra hệ số holonomy $$U$$ là **bất biến gauge** (tức là đại lượng có thể đo được bằng thực nghiệm!).
+Trên mặt phẳng bỏ gốc, xét $$A'=A+d\lambda$$ với $$\lambda$$ là hàm trơn, đơn trị. Chứng minh $$\oint_{S^1} A'=\oint_{S^1} A$$ (do $$\oint_{S^1} d\lambda = \lambda(2\pi) - \lambda(0) = 0$$), từ đó suy ra hệ số holonomy $$U$$ là **bất biến gauge** (tức là đại lượng có thể đo được bằng thực nghiệm.).
 
 Thảo luận (định tính): điều gì thay đổi nếu $$\lambda(\theta) = k\theta$$ tăng thêm $$2\pi k$$ ($$k \in \mathbb{Z}$$) sau khi đi hết một vòng (hàm góc đa trị, nhưng $$g(\theta) = e^{i\lambda(\theta)}$$ vẫn đơn trị — còn gọi là **phép biến đổi gauge lớn**)?
 
@@ -161,4 +126,9 @@ Thay $$U(1)$$ bằng một liên thông ma trận $$SU(2)$$ hằng dọc theo v�
 
 - [Lý thuyết gauge như hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/)  
 - [Thực hành: từ điển vật lý ↔ toán]({{ site.baseurl }}/contents/vi/chapter07/07_11_Explore_Physics_Math_Dictionary/)  
-- [Nhóm Lie]({{ site.baseurl }}/contents/vi/chapter03/03_11_Lie_Groups_Particle_Physics/)  
+- [Nhóm Lie]({{ site.baseurl }}/contents/vi/chapter03/03_11_Lie_Groups_Particle_Physics/)
+
+## Tài liệu tham khảo
+
+- Y. Aharonov, D. Bohm, *Significance of electromagnetic potentials in the quantum theory*, Physical Review 115 (1959), 485–491.
+- J. C. Baez, J. P. Muniain, *Gauge Fields, Knots and Gravity*, World Scientific (1994).

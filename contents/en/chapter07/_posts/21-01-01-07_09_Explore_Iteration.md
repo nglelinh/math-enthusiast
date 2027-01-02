@@ -7,48 +7,13 @@ lang: en
 categories:
 - chapter07
 ---
+Pick any positive integer. If it is even, cut it in half; if it is odd, multiply by 3 and add 1. Repeat those two grade-school lines forever. Try $$6$$: $$6 \to 3 \to 10 \to 5 \to 16 \to 8 \to 4 \to 2 \to 1$$—just 8 gentle steps down to $$1$$. Now try $$27$$: instead of falling, it shoots like a roller coaster all the way up to **9,232** and takes **111 steps** before finally touching down at $$1$$ For nearly a century, some of the sharpest minds in mathematics have poked at this rule, prompting Paul Erdős's famous remark: *"Mathematics may not be ready for such problems."*
 
-Pick any positive integer. If it is even, cut it in half; if it is odd, multiply by 3 and add 1. Repeat those two grade-school lines forever. Try $$6$$: $$6 \to 3 \to 10 \to 5 \to 16 \to 8 \to 4 \to 2 \to 1$$—just 8 gentle steps down to $$1$$. Now try $$27$$: instead of falling, it shoots like a roller coaster all the way up to **9,232** and takes **111 steps** before finally touching down at $$1$$! For nearly a century, some of the sharpest minds in mathematics have poked at this rule, prompting Paul Erdős's famous remark: *"Mathematics may not be ready for such problems."*
-
-Welcome to the **Chapter 7 flagship exploration studio**. Your job is **not** to prove the Collatz conjecture. Instead, you step into a live mathematical workshop with one wide-open question: *What happens when a simple deterministic rule is iterated forever?* You will **design controlled experiments**, **keep a dated research log**, and **report honestly** everything you discover—including killed hypotheses, off-by-one bugs, and the fundamental boundary no supercomputer can cross.
+Your job is **not** to prove the Collatz conjecture. Instead, you step into a live mathematical workshop with one wide-open question: *What happens when a simple deterministic rule is iterated forever?* You will **design controlled experiments**, **keep a dated research log**, and **report honestly** everything you discover—including killed hypotheses, off-by-one bugs, and the fundamental boundary no supercomputer can cross.
 
 **Lesson roadmap:** Key ideas (discrete dynamical systems, additive–multiplicative friction & logarithmic density) → The Collatz map & stopping times → Explanation: hand-computing the $$\log(3/4)$$ logarithmic drift and 6 layers of the inverse Collatz tree → Tao (2019) & GPU verification → Portfolio structure, experiments & log.
 
 **Companion problem page.** [Collatz conjecture (Ch.1)]({{ site.baseurl }}/contents/en/chapter01/01_07_Collatz_Conjecture/) · Related: [Chaos]({{ site.baseurl }}/contents/en/chapter04/04_05_Chaos/) · [RH]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/) (verification vs proof).
-
----
-
-## Learning objectives
-
-After this studio you should be able to:
-
-- State the **Collatz ($$3n+1$$) rule** and the open conjecture in precise language.
-- Define and compute **total stopping time** (or a clearly documented variant: steps to 1, steps to a smaller value, etc.) for sample seeds.
-- Design at least two **controlled experiments** with frozen parameters (range of $$n$$, statistics, plots).
-- Keep a **dated research log** with hypotheses, results, surprises, and labels (theorem / conjecture / observation / heuristic).
-- Write a short report separating **theorem**, **conjecture**, **numerical observation**, and **speculation**.
-- Explain why enormous computational verification is not a proof, using Collatz and RH as parallel morals.
-- Transfer the studio method to another Section 7 prompt if you switch topics (with instructor approval).
-
-**Prerequisites.** Integer arithmetic, modular thinking, ability to write a short program (or use a CAS), and willingness to plot data.
-
----
-
-## Key ideas: What Are Discrete Dynamical Systems and Experimental Number Theory?
-
-How can a rule built out of multiplying by 3, adding 1, and dividing by 2 stump all of modern mathematics? It sits right at the hardest intersection of three domains:
-
-### 1. Discrete Dynamical Systems and Arithmetic Dynamics
-
-Dynamical systems track orbits $$x, f(x), f(f(x)), \dots$$ under repeated iteration, asking: *Do orbits escape to infinity? Settle into cycles? Separate chaotically from nearby seeds (like $$26$$ vs. $$27$$)?* Over the real numbers (like the logistic map or Newton's method), derivatives and calculus measure stability. Over the **integers**, Collatz lives in **arithmetic dynamics**, where ordinary continuous derivatives do not exist!
-
-### 2. Friction Between Additive and Multiplicative Structure
-
-Dividing by $$2$$ respects prime factorization cleanly—in binary, it simply deletes a trailing `0`. By contrast, $$3n+1$$ adds $$1$$, which **scrambles the entire prime factorization** of $$n$$ in ways we barely know how to track. This same clash between addition and multiplication lies behind the Goldbach conjecture and the $$abc$$ conjecture.
-
-### 3. Experimental Number Theory and Logarithmic Density
-
-When universal proofs remain out of reach, mathematicians combine massive computational checks (hunting for counterexamples and measuring statistical distributions) with **probabilistic number theory**—such as Terence Tao's 2019 breakthrough using logarithmic density and random walks on the 2-adic integers $$\mathbb{Z}_2$$ to control *almost all* Collatz orbits.
 
 ---
 
@@ -80,7 +45,7 @@ Common statistics (define carefully):
 
 - **Total stopping time** $$\sigma_\infty(n)$$: number of applications of $$T$$ needed to reach 1 (e.g., $$\sigma_\infty(6) = 8$$, $$\sigma_\infty(7) = 16$$).  
 - **Stopping time** $$\sigma(n)$$: number of steps to reach a value **strictly smaller** than $$n$$ ($$\sigma(6) = 1$$ since $$3<6$$, while $$\sigma(7) = 11$$ since the orbit first drops below $$7$$ at $$5$$).  
-- **Maximum excursion**: largest value appearing in the orbit before descent to 1 ($$52$$ for $$n=7$$; $$9{,}232$$ for $$n=27$$!).
+- **Maximum excursion**: largest value appearing in the orbit before descent to 1 ($$52$$ for $$n=7$$; $$9{,}232$$ for $$n=27$$).
 
 ### 1.3 Why the problem is hard (studio-level)
 
@@ -94,7 +59,7 @@ $$
 \mathbb{E}\!\left[\log\frac{n'}{n}\right] \approx \sum_{k=1}^{\infty} \frac{1}{2^k} \log\!\left(\frac{3}{2^k}\right) = \log 3 \underbrace{\sum_{k=1}^{\infty} \frac{1}{2^k}}_{=\,1} \;-\; \log 2 \underbrace{\sum_{k=1}^{\infty} \frac{k}{2^k}}_{=\,2} = \log 3 - 2\log 2 = \log\!\left(\frac{3}{4}\right) \approx -0.2877 < 0!
 $$
 *(Quick check of $$\sum k/2^k = 2$$: if $$S = \frac{1}{2} + \frac{2}{4} + \frac{3}{8} + \dots$$, then $$2S - S = 1 + \frac{1}{2} + \frac{1}{4} + \dots = 2$$.)*
-The negative drift $$-0.2877$$ means that in geometric mean, every odd-to-odd cycle shrinks $$n$$ by roughly a factor of **$$3/4$$**! Yet this remains a **heuristic**: we assumed powers of 2 stay independent across iterations, which no one knows how to prove for *every* starting integer.
+The negative drift $$-0.2877$$ means that in geometric mean, every odd-to-odd cycle shrinks $$n$$ by roughly a factor of **$$3/4$$**. Yet this remains a **heuristic**: we assumed powers of 2 stay independent across iterations, which no one knows how to prove for *every* starting integer.
 
 **Example 2 — Building the first 6 layers of the inverse Collatz tree by hand:**
 Running backward from $$1$$: every integer $$m$$ has preimage $$2m$$; additionally, whenever $$m \equiv 4 \pmod 6$$, $$(m-1)/3$$ is an odd positive preimage:
@@ -102,9 +67,9 @@ Running backward from $$1$$: every integer $$m$$ has preimage $$2m$$; additional
 - Depth 1: $$2$$
 - Depth 2: $$4$$ ($$4 \equiv 4 \pmod 6$$ gives $$1$$, the trivial cycle)
 - Depth 3: $$8$$
-- Depth 4: $$16$$ (since $$16 \equiv 4 \pmod 6$$, the **first real branch** appears!)
+- Depth 4: $$16$$ (since $$16 \equiv 4 \pmod 6$$, the **first real branch** appears.)
 - Depth 5: $$32$$ and $$(16-1)/3 = \mathbf{5}$$
-- Depth 6: $$32 \to 64$$; $$5 \to 10$$ (and since $$10 \equiv 4 \pmod 6$$, Depth 7 splits off $$3$$!).
+- Depth 6: $$32 \to 64$$; $$5 \to 10$$ (and since $$10 \equiv 4 \pmod 6$$, Depth 7 splits off $$3$$).
 
 The Collatz conjecture simply asks: *does this backward tree rooted at $$1$$ eventually swallow every positive integer?*
 
@@ -114,8 +79,6 @@ The Collatz conjecture simply asks: *does this backward tree rooted at $$1$$ eve
 - **Tao (2019):** for almost all $$N$$ (logarithmic density), $$\operatorname{Col}_{\min}(N)<f(N)$$ whenever $$f(N)\to\infty$$—no matter how slowly. This is a **theorem about almost all seeds**, not a proof of the full conjecture. Cite [arXiv:1909.03562](https://arxiv.org/abs/1909.03562) if you mention it.  
 - **Syracuse / accelerated maps** change step counts: freeze $$T$$ vs odd-only map in your proposal.  
 - **Critical constant** $$\log 3/\log 4\approx 0.7925$$ appears in classical almost-all power-saving results (Korec line)—optional reading, not required code.
-
-Full extraction: Ch.1 Collatz essay §6–7 and `research/video-research/collatz/analysis.md`.
 
 ### 1.4 Inverse tree
 
@@ -293,49 +256,9 @@ Submit the proposal before major coding so the question is not reverse-engineere
 
 ---
 
-
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as proof substitutes. Full ranking and notes: `research/video-research/collatz/`.
-
-**From the research pack (must-know slogans)**
-
-- Reuse full Collatz video pack: `research/video-research/collatz/`.
-- **Tao 2019** almost-all / almost-bounded ≠ full Collatz (still **open** as of 2026).
-- Freeze map $$T$$ vs Syracuse; log stopping times; computation ≠ proof.
-
-**Recommended order**
-
-1. **Orientation** — Veritasium — Collatz: [https://www.youtube.com/watch?v=094y1Z2wpJg](https://www.youtube.com/watch?v=094y1Z2wpJg).  
-2. **Intuition** — Numberphile — UNCRACKABLE Collatz: [https://www.youtube.com/watch?v=5mFpVDpKX70](https://www.youtube.com/watch?v=5mFpVDpKX70).  
-3. **Foundation** — Chamberland 3x+1 status Part 1: [https://www.youtube.com/watch?v=t1I9uHF9X5Y](https://www.youtube.com/watch?v=t1I9uHF9X5Y).  
-4. **Core** — Tao Notorious Collatz (mathtube): [https://mathtube.org/lecture/video/notorious-collatz-conjecture](https://mathtube.org/lecture/video/notorious-collatz-conjecture).  
-5. **Core** — Tao Notorious Collatz (YouTube): [https://www.youtube.com/watch?v=X2p5eMWyaFs](https://www.youtube.com/watch?v=X2p5eMWyaFs).  
-6. **Frontier** — Tao IAS almost-all Collatz: [https://www.youtube.com/watch?v=k-dtx8s2ehM](https://www.youtube.com/watch?v=k-dtx8s2ehM).  
-
-**Official / primary written hubs**
-
-- Tao arXiv:1909.03562: https://arxiv.org/abs/1909.03562  
-- Lagarias overview arXiv:2111.02635: https://arxiv.org/abs/2111.02635  
-
-Complete URL bibliography: `research/video-research/collatz/references.md`.
-
-### Transcript & frames (flagship extract)
-
-Caption transcripts and time-chunk units for Collatz pack videos: `research/video-research/collatz/transcripts/` · status: `research/video-research/collatz/TRANSCRIPT_STATUS.md` · master list: `research/video-research/FLAGSHIP_TRANSCRIPTS.md`.
-
-**Sample frames** (orientation stills for studio context):
-
-![Collatz video sample frame]({{ site.baseurl }}/img/video_research/collatz/5mFpVDpKX70_frame01.jpg)
-
-*Figure. Sample still from a primary Collatz orientation video (see pack for timestamps).*
-
 ## 11. References and related lessons
 
-
 ### Video research pack (all URLs)
-
-Complete list: `research/video-research/collatz/references.md`.
 
 1. Veritasium — Collatz — https://www.youtube.com/watch?v=094y1Z2wpJg  
 2. Numberphile — UNCRACKABLE Collatz — https://www.youtube.com/watch?v=5mFpVDpKX70  
@@ -345,11 +268,7 @@ Complete list: `research/video-research/collatz/references.md`.
 6. Tao IAS almost-all Collatz — https://www.youtube.com/watch?v=k-dtx8s2ehM  
 7. Tao arXiv:1909.03562 — https://arxiv.org/abs/1909.03562  
 8. Lagarias overview arXiv:2111.02635 — https://arxiv.org/abs/2111.02635  
-9. Full bibliography (pack) — research/video-research/collatz/references.md  
 10. Quanta Tao Collatz — https://www.quantamagazine.org/mathematician-proves-huge-result-on-dangerous-problem-20191211/  
-11. Research pack folder: `research/video-research/collatz/`.
-
-Complete URL list from Collatz video research: `research/video-research/collatz/references.md`. Do **not** treat popular videos as proofs.
 
 1. Lagarias overview: https://arxiv.org/abs/2111.02635 · PDF https://arxiv.org/pdf/2111.02635 · SFU mirror http://www.cecm.sfu.ca/organics/papers/lagarias/  
 2. Tao almost-all paper: https://arxiv.org/abs/1909.03562 · PDF https://arxiv.org/pdf/1909.03562 · blog https://terrytao.wordpress.com/2019/09/10/almost-all-collatz-orbits-attain-almost-bounded-values/  
@@ -357,25 +276,11 @@ Complete URL list from Collatz video research: `research/video-research/collatz/
 4. Primary videos: Veritasium https://www.youtube.com/watch?v=094y1Z2wpJg · Numberphile https://www.youtube.com/watch?v=5mFpVDpKX70 · Chamberland https://www.youtube.com/watch?v=t1I9uHF9X5Y · Tao mathtube https://mathtube.org/lecture/video/notorious-collatz-conjecture · Tao YT https://www.youtube.com/watch?v=X2p5eMWyaFs · slides https://terrytao.files.wordpress.com/2020/02/collatz.pdf · IAS https://www.youtube.com/watch?v=k-dtx8s2ehM · Easy Theory https://www.youtube.com/watch?v=Lr6qc_9M0Ks  
 5. Secondary videos: https://www.youtube.com/watch?v=m4CjXk_b8zo · https://www.youtube.com/watch?v=LqKpkdRRLZw · https://www.youtube.com/watch?v=O2_h3z1YgEU · https://youtu.be/wH141HLD57o · https://www.youtube.com/watch?v=vT4VJyXWHlo · https://www.numberphile.com/videos/uncrackable-the-collatz-conjecture  
 6. Web: Wikipedia https://en.wikipedia.org/wiki/Collatz_conjecture · Quanta https://www.quantamagazine.org/mathematician-proves-huge-result-on-dangerous-problem-20191211/ · Chamberland hub https://chamberland.math.grinnell.edu/3x.html · Basel https://dmi.unibas.ch/en/news/details/lecture-in-basel-terence-tao-and-the-notorious-collatz-conjecture/ · Stanford https://mathematics.stanford.edu/events/kiddie-colloquium/almost-almost-collatz · Pitt https://www.mathematics.pitt.edu/content/note-collatz-conjecture · Chamberland PDF http://www.math.grinnell.edu/~chamberl/papers/3x_survey_eng.pdf · Lagarias PDF https://web.williams.edu/Mathematics/sjmiller/public_html/372Fa15/addcomments/Lagarias_3x+1AndItsGeneralizations.pdf · RISM https://www.rism.it/rism-channel/2021/riemann-prize-week/the-notorious-collatz-conjecture-terence-tao  
-7. Related lesson: [Collatz problem page]({{ site.baseurl }}/contents/en/chapter01/01_07_Collatz_Conjecture/), [Chaos]({{ site.baseurl }}/contents/en/chapter04/04_05_Chaos/), [Riemann]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/). Pack: `research/video-research/collatz/`.  
 8. Optional alternate studios: Kakeya, packing, primes, randomness, fourth dimension, map colors, infinity—reuse this portfolio structure.
 
 ---
 
-## Further directions
-
-This studio works well as a project spread over a few weeks. Keep your plots and judge the work by its methods, not by bravado. If Collatz becomes psychologically sticky (perfectly normal), schedule a hard stop and write about limits of computation as a feature of the project, not a personal failure.
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/explore-iteration/transcripts/` · status: `research/video-research/explore-iteration/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/explore-iteration_094y1Z2wpJg_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [The Simplest Math Problem No One Can Solve - Collatz Conjecture](https://www.youtube.com/watch?v=094y1Z2wpJg) — Veritasium, English. Watch first. “The Simplest Math Problem No One Can Solve - Collatz Conjecture” orients the lesson’s aim: State the Collatz (3n+1) rule and the open conjecture in precise language.
 - [UNCRACKABLE? The Collatz Conjecture - Numberphile](https://www.youtube.com/watch?v=5mFpVDpKX70) — Numberphile, English. A second pass once the main claim is in view: State the Collatz (3n+1) rule and the open conjecture in precise language.

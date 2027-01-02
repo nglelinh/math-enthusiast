@@ -7,7 +7,6 @@ lang: en
 categories:
 - chapter07
 ---
-
 > **Learning path — Gauge geometry (hands-on)**  
 > **1.** [Gauge theory as geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/)  
 > **2.** Optional: [Distributions]({{ site.baseurl }}/contents/en/chapter03/03_12_Distributions_Dirac/) (flux / Stokes care)  
@@ -16,43 +15,9 @@ categories:
 
 Picture a bizarre electron-interference experiment proposed by Yakir Aharonov and David Bohm in 1959. Place an infinitely long, perfectly shielded solenoid in the middle of a double-slit apparatus so that the entire magnetic field $$B$$ is trapped strictly inside the cylinder. Outside the solenoid—everywhere the two electron beams actually travel as they pass to the left and right—the magnetic field $$B$$ is **identically zero**. Classical electromagnetism makes a blunt prediction: a charged particle that never touches a magnetic field experiences zero Lorentz force, so the interference fringes on the screen cannot possibly budge.
 
-Yet when physicists ran the experiment, **the interference fringes shifted unmistakably** as they dialed the current inside the shielded solenoid! Does an electron somehow "sense" a magnetic field from afar, in a region it never enters? What looks like spooky action at a distance actually has a remarkably clean geometric explanation. In this studio, you will not solve Yang–Mills. Using nothing more than a toy model on the circle $$S^1$$, calculus, and complex numbers, you will feel the chain **connection → parallel transport → holonomy** with your own hands—and see directly why **local $$F=0$$ everywhere along a path still allows a non-trivial global phase shift around a closed loop**.
+Yet when physicists ran the experiment, **the interference fringes shifted unmistakably** as they dialed the current inside the shielded solenoid. Does an electron somehow "sense" a magnetic field from afar, in a region it never enters? What looks like spooky action at a distance actually has a remarkably clean geometric explanation. In this studio, you will not solve Yang–Mills. Using nothing more than a toy model on the circle $$S^1$$, calculus, and complex numbers, you will feel the chain **connection → parallel transport → holonomy** with your own hands—and see directly why **local $$F=0$$ everywhere along a path still allows a non-trivial global phase shift around a closed loop**.
 
 **Lesson roadmap:** Key ideas (differential geometry, connection–curvature–holonomy & punctured-plane topology) → Setting up the 1-form $$A = a\,d\theta$$ on $$\mathbb{R}^2\setminus\{0\}$$ → Explanation: solving parallel transport by hand and checking large gauge invariance → Holonomy computation tasks & log.
-
----
-
-## Learning objectives
-
-After this studio you should be able to:
-
-- Treat a $$U(1)$$ connection on the circle as a 1-form $$A=a(\theta)\,d\theta$$ (or constant $$A=a\,d\theta$$).
-- Compute parallel transport / phase $$e^{iq\oint A}$$ for a charged particle going once around $$S^1$$.
-- Explain why flux through a region can equal line integral of $$A$$ (Stokes) even when you avoid the support of $$B$$.
-- Label what is **theorem (calculus)** vs **physics interpretation**.
-- Log one misconception you held about “potential is pure gauge, so unphysical.”
-
-**Prerequisites.** Line integrals; $$e^{i\phi}$$; [Gauge as geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/) § on abelian holonomy.
-
----
-
-## Key ideas: What Are Differential Geometry and Gauge Theory, and What Do They Study?
-
-Words like "gauge theory," "connection," and "holonomy" can sound intimidating to a fresh graduate, as if they belong solely to high-energy physics. In reality, the core intuition rests on three surprisingly concrete ideas:
-
-### 1. Parallel Transport and Holonomy in Differential Geometry
-
-Imagine standing at the Earth's North Pole holding an arrow pointing straight south along the $$0^\circ$$ meridian. You walk south to the equator, turn left and walk a quarter of the way around the equator ($$90^\circ$$), and then walk straight back north to the North Pole—all the while keeping your arrow "parallel to itself" without ever twisting your wrist. When you arrive back at the North Pole, you get a surprise: your arrow has **rotated by exactly $$90^\circ$$** compared with how it started! That net rotation accumulated around a closed loop is called **holonomy**, and it is caused by the curvature of the sphere enclosed by your path.
-
-### 2. Gauge Theory: Connection $$A$$ and Curvature $$F$$ for Quantum Phase
-
-**Gauge Theory** applies that exact geometric mechanism to the **quantum phase** of a fundamental particle. Instead of a tangent arrow on a sphere, imagine attaching a tiny "phase clock" $$U(1)$$ (the unit circle in $$\mathbb{C}$$) at every point of space:
-- **Connection $$A$$:** the rule telling you how much the phase clock turns when the particle moves an infinitesimal step (in electromagnetism, this is the *magnetic vector potential* $$\mathbf{A}$$).
-- **Curvature $$F = dA$$:** the rate of phase rotation around an infinitesimal square loop at a point (in electromagnetism, this is the *magnetic field* $$\mathbf{B} = \nabla \times \mathbf{A}$$).
-
-### 3. The Role of a Punctured Topology (de Rham Cohomology)
-
-If space has no holes (like the whole plane $$\mathbb{R}^2$$), the Poincaré lemma guarantees that every closed 1-form ($$dA = 0$$) is an exact differential ($$A = d\lambda$$), so every closed-loop integral vanishes. But punch a single **hole** out of the plane—$$\mathbb{R}^2 \setminus \{0\}$$, where the solenoid sits—and a connection can be completely "flat" everywhere outside ($$F = 0$$) yet still produce a **nonzero loop integral**! Think of the side of a paper cone: you can unroll it flat on a table (zero curvature everywhere away from the apex), yet walking once around the tip still reveals a missing angle deficit.
 
 ---
 
@@ -96,8 +61,8 @@ To see that the holonomy formula $$U = \exp(iq\oint A)$$ does not drop out of th
    $$
 3. **Go once around the loop ($$\theta = 2\pi$$) and plug in numbers at $$q = 1$$:**
    - When $$a = 0$$: $$\psi(2\pi) = e^{0} = 1$$ (no phase shift).
-   - When $$a = 1/2$$: $$\psi(2\pi) = e^{i\pi} = \mathbf{-1}$$! The particle returns to its exact starting point, yet its quantum phase has **flipped sign completely**—the two interfering beams passing on opposite sides of the solenoid switch from constructive (bright fringe) to destructive (dark fringe)!
-   - When $$a = 1$$: $$\psi(2\pi) = e^{2\pi i} = \mathbf{+1}$$! Even though the enclosed flux $$\Phi = 2\pi$$ is nonzero, a full $$2\pi$$ rotation brings the phase clock back to where it started, so the interference pattern returns to its original position (this is **flux quantization**!).
+   - When $$a = 1/2$$: $$\psi(2\pi) = e^{i\pi} = \mathbf{-1}$$ The particle returns to its exact starting point, yet its quantum phase has **flipped sign completely**—the two interfering beams passing on opposite sides of the solenoid switch from constructive (bright fringe) to destructive (dark fringe).
+   - When $$a = 1$$: $$\psi(2\pi) = e^{2\pi i} = \mathbf{+1}$$ Even though the enclosed flux $$\Phi = 2\pi$$ is nonzero, a full $$2\pi$$ rotation brings the phase clock back to where it started, so the interference pattern returns to its original position (this is **flux quantization**.).
 4. **Verify large gauge invariance:** Suppose we perform a single-valued phase transformation $$g(\theta) = e^{i k \theta}$$ (with $$k \in \mathbb{Z}$$). The connection shifts by an integer multiple of $$1/q$$: $$A' = A + \frac{1}{q} k\,d\theta \implies a' = a + \frac{k}{q}$$. Now recompute the holonomy:
    $$
    U' = e^{i q \cdot 2\pi (a + k/q)} = e^{i q \cdot 2\pi a} \cdot \underbrace{e^{2\pi i k}}_{=\,1} = U!
@@ -161,4 +126,9 @@ Replace $$U(1)$$ by a constant $$SU(2)$$ matrix connection along the circle (for
 
 - [Gauge as geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/)  
 - [Physics↔math dictionary studio]({{ site.baseurl }}/contents/en/chapter07/07_11_Explore_Physics_Math_Dictionary/)  
-- [Lie groups]({{ site.baseurl }}/contents/en/chapter03/03_11_Lie_Groups_Particle_Physics/)  
+- [Lie groups]({{ site.baseurl }}/contents/en/chapter03/03_11_Lie_Groups_Particle_Physics/)
+
+## References
+
+- Y. Aharonov, D. Bohm, *Significance of electromagnetic potentials in the quantum theory*, Physical Review 115 (1959), 485–491.
+- J. C. Baez, J. P. Muniain, *Gauge Fields, Knots and Gravity*, World Scientific (1994).

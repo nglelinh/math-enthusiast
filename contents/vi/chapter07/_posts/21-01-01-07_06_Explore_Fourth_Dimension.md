@@ -7,11 +7,10 @@ lang: vi
 categories:
 - chapter07
 ---
-
 > **Bài liên quan**  
 > [Viazovska / xếp cầu]({{ site.baseurl }}/contents/vi/chapter02/02_08_Viazovska_Sphere_Packing/) · [Thực hành xếp cầu]({{ site.baseurl }}/contents/vi/chapter07/07_03_Explore_Sphere_Packing/) · [Vô hạn]({{ site.baseurl }}/contents/vi/chapter07/07_08_Explore_Describe_Infinity/)
 
-Năm 1884, nhà văn kiêm giáo sĩ Edwin A. Abbott xuất bản cuốn tiểu thuyết ngắn nổi tiếng *Flatland* (Xứ Phẳng): một sinh vật hình Vuông sống trên mặt phẳng hai chiều bỗng một ngày gặp một Quả Cầu đến từ không gian ba chiều. Trong mắt Hình Vuông, Quả Cầu không hề có hình dáng trọn vẹn mà chỉ hiện ra như một chuỗi lát cắt tròn: thoạt đầu là một điểm, lớn dần thành đĩa tròn, rồi thu nhỏ lại và biến mất tăm! Nếu ta gặp một sinh vật đến từ **không gian bốn chiều**, chính chúng ta cũng sẽ là "Hình Vuông" của câu chuyện ấy.
+Năm 1884, nhà văn kiêm giáo sĩ Edwin A. Abbott xuất bản cuốn tiểu thuyết ngắn nổi tiếng *Flatland* (Xứ Phẳng): một sinh vật hình Vuông sống trên mặt phẳng hai chiều bỗng một ngày gặp một Quả Cầu đến từ không gian ba chiều. Trong mắt Hình Vuông, Quả Cầu không hề có hình dáng trọn vẹn mà chỉ hiện ra như một chuỗi lát cắt tròn: thoạt đầu là một điểm, lớn dần thành đĩa tròn, rồi thu nhỏ lại và biến mất tăm. Nếu ta gặp một sinh vật đến từ **không gian bốn chiều**, chính chúng ta cũng sẽ là "Hình Vuông" của câu chuyện ấy.
 
 May mắn thay, toán học không bị trói buộc bởi đôi mắt sinh học của con người. Trong hình học hiện đại, chiều thứ tư không có gì huyền bí hay siêu nhiên: đó đơn giản là **$$\mathbb{R}^4$$** — tập các bộ bốn số thực có thứ tự, trang bị khoảng cách Euclid quen thuộc
 
@@ -22,39 +21,6 @@ $$
 Nơi thị giác dừng lại, **tọa độ, đại số tuyến tính và phép đếm** lại bước tiếp một cách nhẹ nhàng. Bài thực hành này mời bạn xây dựng "đôi mắt đại số" cho không gian bốn chiều và nhiều chiều hơn nữa: từ việc đếm đỉnh, cạnh, mặt của siêu lập phương (tesseract), chiếu và cắt lát nó xuống 3D/2D, cho tới chứng kiến cú sốc khi thể tích quả cầu đơn vị biến mất về 0 ở số chiều cao — điều làm đảo lộn toàn bộ trực giác hình học 3D của ta.
 
 **Mạch bài học:** Kiến thức cần nhớ (hình học nhiều chiều, xác suất hình học & tập trung độ đo) → Siêu lập phương $$I^n$$, phép chiếu và lát cắt → Giải thích: tính tay ma trận chiếu 4D→2D, vết cắt giả và nghịch lý quả cầu ở khe giữa → Thể tích quả cầu $$V_n \to 0$$ → Thí nghiệm & nhật ký.
-
----
-
-## Mục tiêu học tập
-
-Sau bài thực hành, bạn có thể:
-
-- Dùng tọa độ để định nghĩa khoảng cách, siêu phẳng và quả cầu trong $$\mathbb{R}^n$$.
-- Lập bảng số đỉnh, cạnh, mặt, ô của siêu lập phương $$I^n=[0,1]^n$$ với $$n=1..4$$ (và công thức dùng hệ số nhị thức).
-- Giải thích phép chiếu siêu lập phương bốn chiều (tesseract) xuống 2D/3D là một ánh xạ cụ thể, không có gì huyền bí.
-- Tìm hiểu thể tích $$V_n$$ của quả cầu đơn vị và giải thích vì sao $$V_n\to 0$$ khi $$n\to\infty$$.
-- Nêu một phép so sánh hữu ích và một phép so sánh gây hiểu sai về "chiều thứ tư".
-- Giải thích ngắn gọn mối liên hệ giữa hiện tượng tập trung thể tích trong không gian nhiều chiều với bài toán xếp cầu và vector ngẫu nhiên.
-
-**Kiến thức cần có.** Vector, tích vô hướng, $$\binom{n}{k}$$, sẵn sàng vẽ hình.
-
----
-
-## Kiến thức cần nhớ: Hình học nhiều chiều và Xác suất hình học là gì, nghiên cứu những gì?
-
-Vì sao người vừa tốt nghiệp đại học ngành kỹ thuật, khoa học dữ liệu hay toán ứng dụng lại cần hiểu không gian 4 chiều, 100 chiều, hay 10.000 chiều khi ta sống trong thế giới 3D? Câu trả lời nằm ở ba phần chính hiện đại:
-
-### 1. Hình học nhiều chiều (High-Dimensional Geometry)
-
-Mỗi tham số độc lập của một hệ thống (nhiệt độ, áp suất, độ ẩm, tốc độ gió; hay giá trị của 1.000 điểm ảnh trong một tấm ảnh; hay 1.536 tọa độ *embedding* của một từ trong mô hình ngôn ngữ lớn) đều là **một chiều không gian**. Ngành này dùng đại số tuyến tính và giải tích lồi để nghiên cứu hình dạng của đa diện lồi (*polytope*), quả cầu, phép quay trực giao và thể tích trong $$\mathbb{R}^n$$. Điều gây ngạc nhiên nhất là hình học ở chiều lớn khác *về bản chất* chứ không chỉ khác về quy mô so với 2D và 3D.
-
-### 2. Xác suất hình học và Hiện tượng tập trung độ đo (Concentration of Measure)
-
-Khi chọn ngẫu nhiên hai vector độc lập trên mặt cầu đơn vị $$S^{n-1}$$ với $$n = 1000$$, tích vô hướng của chúng tập trung sát 0 — tức là **hai vector ngẫu nhiên gần như luôn vuông góc với nhau!** Và nếu bạn gọt đi chỉ $$1\%$$ lớp vỏ ngoài của một quả cam $$1000$$ chiều (giữ lại phần ruột bán kính $$0.99$$), tỷ lệ thể tích phần ruột chỉ còn $$(0.99)^{1000} \approx 0.000043$$ — hơn **$$99.995\%$$ thể tích quả cam nằm gọn trong lớp vỏ dày $$1\%$$ ngoài cùng**!
-
-### 3. Sự khác biệt giữa $$\mathbb{R}^4$$ Euclid và Không–thời gian Minkowski
-
-Trong vật lý tương đối hẹp, thời gian thường được gọi là "chiều thứ tư". Tuy nhiên, không–thời gian Minkowski dùng dạng toàn phương có dấu trộn $$\Delta s^2 = -c^2 \Delta t^2 + \Delta x^2 + \Delta y^2 + \Delta z^2$$ (khoảng cách dọc theo tia sáng bằng 0!), khác hẳn với khoảng cách Euclid xác định dương của $$\mathbb{R}^4$$. Phân biệt rạch ròi hai đối tượng này là dấu hiệu của tư duy toán học chuẩn xác.
 
 ---
 
@@ -82,7 +48,7 @@ Siêu lập phương đơn vị $$I^n=[0,1]^n$$ có:
 
 Giải thích số cạnh: mỗi đỉnh ứng với một chuỗi $$n$$ bit; đổi đúng một bit là đi dọc một cạnh. Mỗi đỉnh có $$n$$ cạnh, và khi cộng bậc của mọi đỉnh thì mỗi cạnh được đếm hai lần, nên $$E=\tfrac12\cdot 2^n\cdot n=n2^{n-1}$$. Giải thích số mặt $$k$$ chiều: chọn $$k$$ tọa độ được thay đổi trong $$[0,1]$$, và cố định mỗi tọa độ trong $$n-k$$ tọa độ còn lại bằng 0 hoặc 1.
 
-Với $$n=4$$ (**tesseract**): 16 đỉnh, 32 cạnh, 24 mặt vuông, 8 ô lập phương. Đường chéo dài nhất của $$I^n$$ nối $$(0,\dots,0)$$ với $$(1,\dots,1)$$ có độ dài $$\sqrt{n}$$: với $$n=4$$, đường chéo dài đúng bằng $$2$$ — gấp đôi cạnh của siêu lập phương!
+Với $$n=4$$ (**tesseract**): 16 đỉnh, 32 cạnh, 24 mặt vuông, 8 ô lập phương. Đường chéo dài nhất của $$I^n$$ nối $$(0,\dots,0)$$ với $$(1,\dots,1)$$ có độ dài $$\sqrt{n}$$: với $$n=4$$, đường chéo dài đúng bằng $$2$$ — gấp đôi cạnh của siêu lập phương.
 
 ### 1.3 Phép chiếu, hình bóng và lát cắt
 
@@ -100,12 +66,12 @@ $$
 tức là mỗi điểm $$(x_1, x_2, x_3, x_4) \in \mathbb{R}^4$$ rơi xuống điểm $$(x_1 + 0.5x_3 + 0.3x_4,\; x_2 + 0.5x_3 - 0.4x_4)$$ trên tờ giấy.
 Hãy xét hai cạnh hoàn toàn **chéo nhau (không hề chạm nhau)** của tesseract $$I^4$$:
 - **Cạnh 1:** nối $$A(0,0,0,0)$$ với $$B(1,0,0,0)$$ → trên tờ giấy là đoạn ngang từ $$(0, 0)$$ đến $$(1, 0)$$.
-- **Cạnh 2:** nối $$C(0,0,1,1)$$ với $$D(0,1,1,1)$$ (chú ý cạnh này nằm hẳn ở tọa độ $$x_3=1, x_4=1$$ nên cách Cạnh 1 một khoảng lớn!). Qua ma trận $$P$$:
+- **Cạnh 2:** nối $$C(0,0,1,1)$$ với $$D(0,1,1,1)$$ (chú ý cạnh này nằm hẳn ở tọa độ $$x_3=1, x_4=1$$ nên cách Cạnh 1 một khoảng lớn.). Qua ma trận $$P$$:
   - $$P(C) = (0.5 + 0.3,\; 0.5 - 0.4) = (0.8,\; 0.1)$$,
   - $$P(D) = (0.8,\; 1.1)$$.
   Còn nếu lấy **Cạnh 3** nối $$E(0,0,0,1)$$ đến $$F(0,1,0,1)$$:
-  - $$P(E) = (0.3,\; -0.4)$$, $$P(F) = (0.3,\; 0.6)$$!
-  Trên mặt giấy 2D, đoạn thẳng đứng $$P(E)P(F)$$ cắt thẳng qua đoạn ngang $$P(A)P(B)$$ tại điểm $$(0.3,\; 0)$$ — nhưng trong $$\mathbb{R}^4$$, hai cạnh đó cách nhau đúng $$1$$ đơn vị theo trục $$x_4$$! Đó chính là lý do bản vẽ chiếu tesseract nhìn rối mắt: đa số điểm cắt chỉ là **giao điểm giả của hình bóng**.
+  - $$P(E) = (0.3,\; -0.4)$$, $$P(F) = (0.3,\; 0.6)$$
+  Trên mặt giấy 2D, đoạn thẳng đứng $$P(E)P(F)$$ cắt thẳng qua đoạn ngang $$P(A)P(B)$$ tại điểm $$(0.3,\; 0)$$ — nhưng trong $$\mathbb{R}^4$$, hai cạnh đó cách nhau đúng $$1$$ đơn vị theo trục $$x_4$$ Đó chính là lý do bản vẽ chiếu tesseract nhìn rối mắt: đa số điểm cắt chỉ là **giao điểm giả của hình bóng**.
 
 **Ví dụ 2 — Nghịch lý quả cầu nằm ở khe giữa khối lập phương $$[-1, 1]^n$$:**
 Trong hình vuông $$[-1, 1]^2$$, đặt $$2^2 = 4$$ hình tròn bán kính $$1/2$$ tại 4 tâm $$(\pm \tfrac{1}{2}, \pm \tfrac{1}{2})$$. Khoảng cách từ gốc $$(0,0)$$ đến mỗi tâm là $$\sqrt{(\tfrac{1}{2})^2 + (\tfrac{1}{2})^2} = \frac{\sqrt{2}}{2}$$, nên quả cầu nhỏ nhất đặt ở tâm vừa chạm cả 4 hình tròn có bán kính:
@@ -117,9 +83,9 @@ $$
 r_n = \frac{\sqrt{n} - 1}{2}.
 $$
 Hãy thay số từng chiều một:
-- $$n = 4$$: $$r_4 = \frac{\sqrt{4}-1}{2} = 0.5$$ (bằng đúng bán kính các quả cầu ở góc!).
-- $$n = 9$$: $$r_9 = \frac{\sqrt{9}-1}{2} = 1.0$$ (chạm sát tất cả các mặt của khối hộp $$[-1, 1]^9$$!).
-- $$n = 10$$: $$r_{10} = \frac{\sqrt{10}-1}{2} \approx 1.081 > 1$$ — quả cầu nằm lọt ở "khe hở trung tâm" lại **phình to chui thủng ra ngoài cả khối lập phương**!!
+- $$n = 4$$: $$r_4 = \frac{\sqrt{4}-1}{2} = 0.5$$ (bằng đúng bán kính các quả cầu ở góc.).
+- $$n = 9$$: $$r_9 = \frac{\sqrt{9}-1}{2} = 1.0$$ (chạm sát tất cả các mặt của khối hộp $$[-1, 1]^9$$).
+- $$n = 10$$: $$r_{10} = \frac{\sqrt{10}-1}{2} \approx 1.081 > 1$$ — quả cầu nằm lọt ở "khe hở trung tâm" lại **phình to chui thủng ra ngoài cả khối lập phương**.
 
 ### 1.4 Lát cắt
 
@@ -133,7 +99,7 @@ $$
 V_n=\frac{\pi^{n/2}}{\Gamma\!\left(\frac{n}{2}+1\right)}.
 $$
 
-Các giá trị tính tay: $$V_1=2$$, $$V_2=\pi \approx 3.142$$, $$V_3=\frac{4}{3}\pi \approx 4.189$$, $$V_4=\frac{\pi^2}{2} \approx 4.935$$, đạt cực đại tại $$V_5 = \frac{8\pi^2}{15} \approx 5.264$$, rồi giảm dần về 0 khi $$n\to\infty$$ (chẳng hạn $$V_{10} \approx 2.550$$, $$V_{20} \approx 0.0258$$). Trong khi đó khối lập phương $$[-1,1]^n$$ có thể tích $$2^n\to\infty$$ (với $$n=20$$ đã hơn một triệu!). Như vậy quả cầu đơn vị chỉ chiếm một phần ngày càng nhỏ của khối lập phương ngoại tiếp: trong không gian nhiều chiều, thể tích tập trung ở các góc nhọn của khối lập phương và gần "đường xích đạo" của quả cầu.
+Các giá trị tính tay: $$V_1=2$$, $$V_2=\pi \approx 3.142$$, $$V_3=\frac{4}{3}\pi \approx 4.189$$, $$V_4=\frac{\pi^2}{2} \approx 4.935$$, đạt cực đại tại $$V_5 = \frac{8\pi^2}{15} \approx 5.264$$, rồi giảm dần về 0 khi $$n\to\infty$$ (chẳng hạn $$V_{10} \approx 2.550$$, $$V_{20} \approx 0.0258$$). Trong khi đó khối lập phương $$[-1,1]^n$$ có thể tích $$2^n\to\infty$$ (với $$n=20$$ đã hơn một triệu.). Như vậy quả cầu đơn vị chỉ chiếm một phần ngày càng nhỏ của khối lập phương ngoại tiếp: trong không gian nhiều chiều, thể tích tập trung ở các góc nhọn của khối lập phương và gần "đường xích đạo" của quả cầu.
 
 ### 1.6 Hiện tượng tập trung và vector ngẫu nhiên
 
@@ -207,7 +173,7 @@ Với $$t\in\{0,0.25,0.5,0.75,1\}$$, mô tả $$I^4\cap\{x_4=t\}$$. Lát cắt b
 
 ### D — Cực đại của thể tích (30–45 phút)
 
-Tính giá trị số của $$V_n$$ với $$n=1,\ldots,20$$. Vẽ đồ thị. Cực đại nằm ở đâu? Xác nhận $$V_n\to 0$$. So sánh tỉ số $$V_n/2^n$$ (quả cầu so với khối $$[-1,1]^n$$).
+Tính giá trị số của $$V_n$$ với $$n=1,\ldots,20$$. Vẽ đồ thị. Cực đại nằm ở đâu? Xác nhận $$V_n\to 0$$. So sánh tỷ số $$V_n/2^n$$ (quả cầu so với khối $$[-1,1]^n$$).
 
 **Tiêu chí:** đồ thị hoặc bảng + hai câu rút ra về hiện tượng tập trung.
 
@@ -224,16 +190,6 @@ Giải thích vì sao phép so sánh thứ hai dẫn đến hiểu sai.
 
 ---
 
-## 5. Hiểu lầm thường gặp
-
-1. "Chiều thứ tư chính là thời gian." Không-thời gian có metric khác; không gian Euclid $$\mathbb{R}^4$$ là một đối tượng riêng.  
-2. "Không hình dung được thì không chặt chẽ." Chính tọa độ mang lại sự chặt chẽ.  
-3. "Phép chiếu cho thấy giao điểm thật." Đó thường chỉ là chỗ cắt giả trên hình vẽ.  
-4. "$$V_n$$ tăng mãi." Thực ra nó tăng rồi giảm.  
-5. "Không gian nhiều chiều chỉ là 3D thêm một chút." Hiện tượng tập trung làm thay đổi bản chất của hình học và xác suất.
-
----
-
 ## 7. Danh sách kiểm tra theo tiêu chí chấm
 
 | ☐ | Bảng siêu lập phương $$n=1..4$$ |
@@ -245,33 +201,9 @@ Giải thích vì sao phép so sánh thứ hai dẫn đến hiểu sai.
 
 ---
 
-
-## Nguồn video (bộ tư liệu nghiên cứu video)
-
-Video dùng để **định hướng và làm quen với cách làm nghiên cứu**, không thay thế chứng minh. Chi tiết: `research/video-research/explore-fourth-dimension/`.
-
-**Những điểm chính từ bộ tư liệu**
-
-- Một điểm trong $$\mathbb{R}^4$$ là bộ bốn tọa độ; tesseract và mặt cầu $$S^3$$ là hai ví dụ hình học chính.
-- Mật độ xếp cầu thay đổi rất khác nhau theo số chiều; trong bài thực hành về không gian Euclid, tránh định nghĩa "thời gian là chiều thứ tư".
-
-**Thứ tự xem gợi ý**
-
-1. **Trực giác** — Numberphile — các hình đặc biệt trong không gian nhiều chiều (liên quan đến xếp cầu): [https://www.youtube.com/watch?v=mceaM2_zQd8](https://www.youtube.com/watch?v=mceaM2_zQd8).  
-2. **Ý chính** — Viazovska nói về xếp cầu (mật độ trong không gian nhiều chiều): [https://www.youtube.com/watch?v=fH6KNlUJux0](https://www.youtube.com/watch?v=fH6KNlUJux0).  
-
-**Tài liệu gốc**
-
-- Viazovska, xếp cầu trong chiều 8 với lưới E8: https://arxiv.org/abs/1603.04246  
-
-Danh sách URL đầy đủ: `research/video-research/explore-fourth-dimension/references.md`.
-
 ## 8. Tài liệu
 
-
 ### Bộ tư liệu video (mọi URL)
-
-Danh mục đầy đủ: `research/video-research/explore-fourth-dimension/references.md`.
 
 1. Numberphile — Perfect Shapes in Higher Dimensions (packing link) — https://www.youtube.com/watch?v=mceaM2_zQd8  
 2. Viazovska sphere packing (high-D density culture) — https://www.youtube.com/watch?v=fH6KNlUJux0  
@@ -282,7 +214,6 @@ Danh mục đầy đủ: `research/video-research/explore-fourth-dimension/refer
 7. Viazovska E8 (high-D packing theorem) — https://arxiv.org/abs/1603.04246  
 8. 3Blue1Brown essence of linear algebra (basis for coordinates) — https://www.3blue1brown.com/topics/linear-algebra  
 9. Quanta high-dimensional geometry tag — https://www.quantamagazine.org/tag/geometry/  
-10. Thư mục gói: `research/video-research/explore-fourth-dimension/`.
 
 1. Bài về xếp cầu và bài thực hành xếp cầu, cho phần mật độ trong không gian nhiều chiều.  
 2. Coxeter, *Regular Polytopes* (sách kinh điển).  
@@ -290,21 +221,6 @@ Danh mục đầy đủ: `research/video-research/explore-fourth-dimension/refer
 4. Bài thực hành [vô hạn]({{ site.baseurl }}/contents/vi/chapter07/07_08_Explore_Describe_Infinity/) cho một kiểu "vô hạn chiều" khác (không gian hàm). Lưu ý không nhầm lẫn hai khái niệm.
 
 ---
-
-## Hướng đi tiếp
-
-Viết mã thực hiện phép quay 4D bằng ma trận trực giao dạng khối chéo và tạo hình động cho phép chiếu. Hoặc tìm hiểu cấu hình các quả cầu tiếp xúc trong không gian bốn chiều và so sánh với số tiếp xúc (kissing number) đã biết là 24. Hãy chuyển sang [bài thực hành xếp cầu]({{ site.baseurl }}/contents/vi/chapter07/07_03_Explore_Sphere_Packing/) khi kết quả $$V_n/2^n\to 0$$ khiến bạn tự hỏi "xếp cầu trong không gian nhiều chiều có nghĩa là gì".
-
-**Gợi ý viết bản tổng hợp một trang.** (i) bảng số liệu siêu lập phương đã kiểm tra; (ii) phép chiếu hoặc lát cắt cho bạn thấy gì về các chỗ cắt giả; (iii) cực đại và sự suy giảm của $$V_n$$; (iv) phép so sánh tốt và phép so sánh gây hiểu sai; (v) một câu nối với bài toán xếp cầu hoặc vector ngẫu nhiên.
-
-### Phụ đề và khung hình (trích xuất hàng loạt)
-
-Phụ đề và các đoạn theo thời gian: `research/video-research/explore-fourth-dimension/transcripts/` · trạng thái: `research/video-research/explore-fourth-dimension/TRANSCRIPT_STATUS.md` · tổng hợp: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Frame mẫu video]({{ site.baseurl }}/img/video_research/nonflagships/explore-fourth-dimension_mceaM2_zQd8_thumb.jpg)
-
-*Hình. Khung hình mẫu từ video chính (xem bộ tư liệu để biết mốc thời gian).*
-
 
 ## Video tham khảo
 

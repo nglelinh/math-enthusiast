@@ -13,52 +13,13 @@ categories:
 > **2. Bạn đang ở đây:** bài thực hành tô màu bản đồ, chương 7  
 > *Kiến thức cần có:* đồ thị đối ngẫu và phác thảo chứng minh định lý năm màu ở chương 1.
 
-Tháng 10 năm 1852, chàng sinh viên trẻ Francis Guthrie ngồi tô màu bản đồ các hạt của nước Anh và bỗng nảy ra một câu hỏi tưởng chừng ngây thơ: *Liệu có phải mọi bản đồ phẳng — bất kể rắc rối, ngoằn ngoèo đến đâu — đều chỉ cần tối đa bốn màu để không có hai vùng giáp biên nào trùng màu?* Câu hỏi ấy truyền từ cậu em Frederick tới giáo sư Augustus De Morgan, rồi trở thành cơn ám ảnh kéo dài suốt **124 năm**. Năm 1879, luật sư kiêm nhà toán học Alfred Kempe công bố lời giải và cả thế giới đã reo mừng suốt 11 năm — cho đến khi Percy Heawood vạch ra một lỗ hổng cực kỳ tinh vi trong lập luận đổi màu của ông.
-
-Phải đến năm 1976, Kenneth Appel và Wolfgang Haken mới chốt hạ **Định lý bốn màu**, nhưng lại theo một cách chưa từng có tiền lệ: họ dùng máy tính kiểm tra hàng nghìn cấu hình, làm bùng nổ cuộc tranh luận triết học kéo dài hàng thập kỷ về việc *"thế nào mới được gọi là một chứng minh?"*. Trong bài thực hành này, bạn sẽ không chạy lại chương trình kiểm tra hàng nghìn trường hợp ấy. Thay vào đó, bạn sẽ **tự vẽ bản đồ, biến nó thành đồ thị đối ngẫu**, tận tay trải nghiệm vì sao 3 màu thất bại, tự tay giải chứng minh 5 màu gọn đẹp, bước sang mặt bánh rán (mặt xuyến) nơi cần tới 7 màu, và tự trả lời cho riêng mình câu hỏi về ranh giới của chứng minh toán học trong kỷ nguyên máy tính.
-
-**Mạch bài học:** Kiến thức cần nhớ (lý thuyết đồ thị, tô pô bề mặt & chứng minh có máy tính hỗ trợ) → Đồ thị đối ngẫu & Định lý năm màu → Giải thích: kiểm tra công thức Euler trên $$K_4, K_5, K_7$$ và chạy tay xích Kempe → Appel–Haken & số Heawood $$H(g)$$ → Thí nghiệm & nhật ký.
-
----
-
-## Mục tiêu học tập
-
-Sau bài này, bạn cần:
-
-- Chuyển một bản đồ thành **đồ thị đối ngẫu**; tô màu bản đồ tương đương với tô màu các đỉnh của đồ thị.
-- Chỉ ra một bản đồ (hay đồ thị phẳng) cần đúng 4 màu và giải thích vì sao 3 màu không đủ.
-- Phác thảo chứng minh **định lý năm màu** dựa vào công thức Euler và sự tồn tại đỉnh bậc $$\le 5$$.
-- Tính $$H(g)=\bigl\lfloor(7+\sqrt{1+48g})/2\bigr\rfloor$$ cho các giống nhỏ và giải thích ý nghĩa.
-- Giải thích vì sao nếu cho phép **một nước gồm nhiều mảnh rời nhau** (bài toán "đế quốc") thì có thể cần nhiều màu tùy ý.
-- Viết một đoạn phân biệt: chứng minh năm màu sơ cấp, chứng minh bốn màu có máy tính hỗ trợ, và định lý tô màu trên các mặt.
-
-**Kiến thức cần có.** Đồ thị phẳng, công thức Euler $$v-e+f=2$$, quy nạp cơ bản.
-
----
-
-## Kiến thức cần nhớ: Lý thuyết đồ thị và Tô pô bề mặt là gì, nghiên cứu những gì?
-
-Đằng sau trò chơi tô màu bản đồ là ba phần chính toán học cực kỳ quen thuộc với sinh viên đại học ngành toán và khoa học máy tính:
-
-### 1. Lý thuyết đồ thị (Graph Theory)
-
-Ngành này tước bỏ mọi chi tiết hình học không cần thiết (độ dài đường biên, hình dáng ngoằn ngoèo của các quốc gia) và chỉ giữ lại duy nhất **quan hệ kết nối**: mỗi nước trở thành một *đỉnh*, hai nước chung đường biên nối với nhau bằng một *cạnh*. Khi đã chuyển sang **đồ thị đối ngẫu**, bài toán tô màu bản đồ biến thành bài toán tìm **sắc số** $$\chi(G)$$ — số màu ít nhất để tô các đỉnh sao cho hai đỉnh kề nhau luôn khác màu. Trong công nghiệp, tô màu đồ thị là mô hình trực tiếp cho **xếp lịch thi** (hai môn có chung sinh viên không thể thi cùng ca), **cấp phát thanh ghi trong trình biên dịch** (hai biến sống cùng lúc không thể dùng chung thanh ghi CPU), và **phân bổ tần số trạm phát sóng di động** để tránh nhiễu.
-
-### 2. Tô pô bề mặt (Surface Topology) và Giống $$g$$
-
-Tại sao trên mặt phẳng (hoặc mặt cầu) chỉ cần 4 màu, nhưng vẽ lên bề mặt một chiếc bánh rán (mặt xuyến — torus) lại cần tới **7 màu**? Tô pô học nghiên cứu những bất biến không đổi khi ta co giãn, uốn cong bề mặt mà không xé rách. Bất biến quyết định ở đây là **giống (genus)** $$g$$ — số "lỗ thủng" của bề mặt — liên hệ trực tiếp với **đặc trưng Euler** $$\chi = v - e + f = 2 - 2g$$. Khi $$g$$ tăng lên, các cạnh có thể "chui qua lỗ" để nối nhau mà không cắt nhau, cho phép nhúng những đồ thị đầy đủ lớn hơn (như $$K_7$$ trên mặt xuyến).
-
-### 3. Chứng minh có máy tính hỗ trợ và Kiểm chứng hình thức
-
-Định lý bốn màu đánh dấu bước ngoặt lịch sử của khoa học: lần đầu tiên một định lý lớn đòi hỏi máy tính kiểm tra hàng trăm đến hàng nghìn cấu hình. Ngày nay, với các trợ lý chứng minh hình thức như **Coq** hay **Lean** (Georges Gonthier đã hình thức hóa hoàn toàn 4CT bằng Coq năm 2005), toán học đạt tới chuẩn mực mới: một nhân kiểm chứng nhỏ gọn có thể xác thực từng suy luận logic ở mức tuyệt đối.
-
----
+Thử tô màu ba đồ thị phẳng nhỏ: đồ thị đầy đủ $$K_4$$ cần đúng $$4$$ màu (bỏ bất kỳ màu nào cũng trùng cạnh), đồ thị bánh xe $$W_5$$ (ngũ giác có một tâm nối với năm đỉnh) cũng cần $$4$$ màu, còn đồ thị hai phần phẳng bất kỳ chỉ cần $$2$$ màu. Bài thực hành này kiểm tra trực tiếp phép tô tham lam, thử tạo cấu hình ép dùng màu thứ năm, và quan sát vì sao trên mặt xuyến (không còn phẳng) ta cần tới $$7$$ màu.
 
 ## 1. Kiến thức toán nền
 
 ### 1.1 Bản đồ, đồ thị đối ngẫu, sắc số
 
-Một **bản đồ** (theo nghĩa của bài toán bốn màu) là một cách chia mặt phẳng (hoặc mặt cầu) thành hữu hạn vùng liên thông, gọi là các "nước". Hai nước kề nhau nếu chúng có chung một đoạn biên có độ dài dương (chỉ chạm nhau tại một điểm như ngã tư biên giới thì không tính — nếu tính, một chiếc bánh pizza cắt thành 100 miếng gặp nhau ở tâm sẽ cần tới 100 màu!). Một cách **tô màu** là gán màu cho các nước sao cho hai nước kề nhau luôn khác màu.
+Một **bản đồ** (theo nghĩa của bài toán bốn màu) là một cách chia mặt phẳng (hoặc mặt cầu) thành hữu hạn vùng liên thông, gọi là các "nước". Hai nước kề nhau nếu chúng có chung một đoạn biên có độ dài dương (chỉ chạm nhau tại một điểm như ngã tư biên giới thì không tính — nếu tính, một chiếc bánh pizza cắt thành 100 miếng gặp nhau ở tâm sẽ cần tới 100 màu.). Một cách **tô màu** là gán màu cho các nước sao cho hai nước kề nhau luôn khác màu.
 
 Ta dựng **đồ thị đối ngẫu** $$G$$: mỗi nước là một đỉnh; hai đỉnh nối với nhau khi hai nước có chung biên. Tô màu bản đồ chính là **tô màu đỉnh** của $$G$$. Với bản đồ hợp lệ, $$G$$ là đồ thị phẳng (và là đồ thị đơn dưới các giả thiết thông thường). **Sắc số** $$\chi(G)$$ là số màu ít nhất cần dùng.
 
@@ -75,15 +36,15 @@ Với đồ thị phẳng đơn, liên thông, từ công thức Euler kết h�
 Hãy tự kiểm tra hai phép tính ngắn gọn làm nền cho toàn bộ chương này:
 
 **Ví dụ 1 — Kiểm tra công thức Euler trên $$K_4$$, $$K_5$$ (mặt phẳng) và $$K_7$$ (mặt xuyến):**
-- **Đồ thị $$K_4$$ (4 nước đôi một giáp nhau):** $$v = 4$$, $$e = \binom{4}{2} = 6$$. Kiểm tra chặn phẳng: $$3v - 6 = 3(4) - 6 = 6 \ge e$$ → **thỏa mãn!** Thực tế, 3 nước $$A, B, C$$ xếp thành vòng tròn ôm lấy nước $$D$$ ở giữa cho ta đúng $$f = 4$$ mặt, và $$v - e + f = 4 - 6 + 4 = 2$$. Vì 4 đỉnh đôi một nối nhau, ta bắt buộc dùng đủ **4 màu**.
-- **Đồ thị $$K_5$$ trên mặt phẳng:** $$v = 5$$, $$e = \binom{5}{2} = 10$$. Nhưng chặn phẳng chỉ cho phép tối đa $$3v - 6 = 3(5) - 6 = 9 < 10$$ cạnh! Vậy **không thể vẽ $$K_5$$ phẳng** (không có bản đồ phẳng nào gồm 5 nước đôi một giáp nhau).
-- **Đồ thị $$K_7$$ trên mặt xuyến ($$g = 1$$):** Trên mặt xuyến, $$v - e + f = 2 - 2(1) = 0$$. Kết hợp $$2e \ge 3f \implies f \le \frac{2}{3}e$$, ta được $$e - v = f \le \frac{2}{3}e \implies \mathbf{e \le 3v}$$. Với $$K_7$$: $$v = 7$$, $$e = \binom{7}{2} = 21 = 3 \times 7$$ — **vừa khít dấu bằng!** Vì thế $$K_7$$ nhúng được hoàn hảo lên mặt bánh rán và đòi hỏi đúng **7 màu**!
+- **Đồ thị $$K_4$$ (4 nước đôi một giáp nhau):** $$v = 4$$, $$e = \binom{4}{2} = 6$$. Kiểm tra chặn phẳng: $$3v - 6 = 3(4) - 6 = 6 \ge e$$ → **thỏa mãn.** Thực tế, 3 nước $$A, B, C$$ xếp thành vòng tròn ôm lấy nước $$D$$ ở giữa cho ta đúng $$f = 4$$ mặt, và $$v - e + f = 4 - 6 + 4 = 2$$. Vì 4 đỉnh đôi một nối nhau, ta bắt buộc dùng đủ **4 màu**.
+- **Đồ thị $$K_5$$ trên mặt phẳng:** $$v = 5$$, $$e = \binom{5}{2} = 10$$. Nhưng chặn phẳng chỉ cho phép tối đa $$3v - 6 = 3(5) - 6 = 9 < 10$$ cạnh. Vậy **không thể vẽ $$K_5$$ phẳng** (không có bản đồ phẳng nào gồm 5 nước đôi một giáp nhau).
+- **Đồ thị $$K_7$$ trên mặt xuyến ($$g = 1$$):** Trên mặt xuyến, $$v - e + f = 2 - 2(1) = 0$$. Kết hợp $$2e \ge 3f \implies f \le \frac{2}{3}e$$, ta được $$e - v = f \le \frac{2}{3}e \implies \mathbf{e \le 3v}$$. Với $$K_7$$: $$v = 7$$, $$e = \binom{7}{2} = 21 = 3 \times 7$$ — **vừa khít dấu bằng.** Vì thế $$K_7$$ nhúng được hoàn hảo lên mặt bánh rán và đòi hỏi đúng **7 màu**.
 
 **Ví dụ 2 — Chạy từng bước xích Kempe trong chứng minh Định lý năm màu:**
 Giả sử mọi đồ thị phẳng có $$v-1$$ đỉnh đều tô được bằng 5 màu. Chọn đỉnh $$x$$ có bậc $$\le 5$$, tạm xóa $$x$$ và tô phần còn lại bằng 5 màu. Nếu 5 láng giềng xung quanh $$x$$ (theo chiều kim đồng hồ) mang đủ 5 màu khác nhau là $$u_1(\text{Đỏ}), u_2(\text{Xanh}), u_3(\text{Vàng}), u_4(\text{Lục}), u_5(\text{Tím})$$, ta làm đúng 2 bước:
 1. Xét tập hợp tất cả các đỉnh đi được từ $$u_1(\text{Đỏ})$$ chỉ bằng cách bước qua các đỉnh mang màu **Đỏ hoặc Vàng** (gọi là **xích Kempe Đỏ–Vàng**).
-2. **Trường hợp 1:** Xích này *không* chạm tới $$u_3(\text{Vàng})$$. Ta chỉ việc **đảo màu Đỏ ↔ Vàng** cho mọi đỉnh trong xích này! Khi đó $$u_1$$ biến thành Vàng, còn $$u_3$$ vẫn là Vàng → màu **Đỏ được giải phóng**, tô ngay cho $$x$$!
-3. **Trường hợp 2:** Xích này *có* nối từ $$u_1$$ tới $$u_3$$. Đường đi Đỏ–Vàng đó nối với đỉnh $$x$$ tạo thành một **vòng khép kín** trên mặt phẳng. Theo Định lý đường cong Jordan, vòng kín này nhốt $$u_2(\text{Xanh})$$ ở một bên và $$u_4(\text{Lục})$$ ở bên kia! Do đó xích Kempe **Xanh–Lục** xuất phát từ $$u_2$$ *tuyệt đối không thể vượt tường Đỏ–Vàng* để chạm tới $$u_4$$! Ta đảo màu **Xanh ↔ Lục** trên nhánh của $$u_2$$ → giải phóng màu **Xanh** cho $$x$$!
+2. **Trường hợp 1:** Xích này *không* chạm tới $$u_3(\text{Vàng})$$. Ta chỉ việc **đảo màu Đỏ ↔ Vàng** cho mọi đỉnh trong xích này. Khi đó $$u_1$$ biến thành Vàng, còn $$u_3$$ vẫn là Vàng → màu **Đỏ được giải phóng**, tô ngay cho $$x$$
+3. **Trường hợp 2:** Xích này *có* nối từ $$u_1$$ tới $$u_3$$. Đường đi Đỏ–Vàng đó nối với đỉnh $$x$$ tạo thành một **vòng khép kín** trên mặt phẳng. Theo Định lý đường cong Jordan, vòng kín này nhốt $$u_2(\text{Xanh})$$ ở một bên và $$u_4(\text{Lục})$$ ở bên kia. Do đó xích Kempe **Xanh–Lục** xuất phát từ $$u_2$$ *tuyệt đối không thể vượt tường Đỏ–Vàng* để chạm tới $$u_4$$ Ta đảo màu **Xanh ↔ Lục** trên nhánh của $$u_2$$ → giải phóng màu **Xanh** cho $$x$$
 
 Năm 1879, Kempe thử dùng **hai** xích Kempe cùng lúc để giảm xuống **4 màu**, nhưng Heawood (1890) chỉ ra rằng hai xích đó có thể cắt ngang và làm hỏng lẫn nhau khi đổi màu đồng thời. Lỗ hổng tinh vi ấy đã khiến bài toán bốn màu kéo dài thêm gần một thế kỷ.
 
@@ -110,7 +71,7 @@ là chặn trên cho số màu cần để tô bản đồ trên mặt định h
 
 ### 1.5 Đổi quy tắc thì con số bốn không còn đúng
 
-Nếu một nước được phép gồm **nhiều mảnh rời nhau** (các mảnh của cùng một "đế quốc" — chẳng hạn lục địa chính và thuộc địa hải ngoại — phải cùng màu), thì có thể buộc phải dùng nhiều màu tùy ý ngay trên mặt phẳng. Khi đó đồ thị đối ngẫu phải gộp các mảnh lại để thể hiện ràng buộc nhiều thành phần. Ý tưởng dựng chuẩn: lấy nhiều nhóm vùng bắt buộc cùng màu và sắp xếp chúng kề nhau sao cho các "siêu đỉnh" tạo thành một clique lớn trong đồ thị xung đột (ví dụ: nếu mỗi đế quốc có tối đa $$m$$ mảnh rời nhau, chặn màu tăng vọt lên tới $$6m$$ khi $$m \ge 2$$!). Nếu biên giới có hình dạng quá bất thường, hoặc bản đồ có vô hạn nước, phát biểu cũng thay đổi. Vì vậy luôn cố định quy tắc trong đề xuất: các nước có liên thông không? biên chung có độ dài dương không? bản đồ có hữu hạn không? trên mặt cầu hay mặt phẳng?
+Nếu một nước được phép gồm **nhiều mảnh rời nhau** (các mảnh của cùng một "đế quốc" — chẳng hạn lục địa chính và thuộc địa hải ngoại — phải cùng màu), thì có thể buộc phải dùng nhiều màu tùy ý ngay trên mặt phẳng. Khi đó đồ thị đối ngẫu phải gộp các mảnh lại để thể hiện ràng buộc nhiều thành phần. Ý tưởng dựng chuẩn: lấy nhiều nhóm vùng bắt buộc cùng màu và sắp xếp chúng kề nhau sao cho các "siêu đỉnh" tạo thành một clique lớn trong đồ thị xung đột (ví dụ: nếu mỗi đế quốc có tối đa $$m$$ mảnh rời nhau, chặn màu tăng vọt lên tới $$6m$$ khi $$m \ge 2$$). Nếu biên giới có hình dạng quá bất thường, hoặc bản đồ có vô hạn nước, phát biểu cũng thay đổi. Vì vậy luôn cố định quy tắc trong đề xuất: các nước có liên thông không? biên chung có độ dài dương không? bản đồ có hữu hạn không? trên mặt cầu hay mặt phẳng?
 
 ### 1.6 Ngoài bản đồ (mở rộng)
 
@@ -125,7 +86,6 @@ Tô màu đồ thị có phạm vi rộng hơn nhiều so với bản đồ. **�
 </div>
 
 Video dài khoảng 1 phút 51 giây (có thuyết minh tiếng Việt): chuyển bản đồ sang đồ thị đối ngẫu, vì sao K₄ buộc dùng 4 màu, chặn Euler e ≤ 3v − 6, hai trường hợp xích Kempe trong định lý năm màu, bẫy lịch sử 1879 và số Heawood H(g) trên mặt phẳng (4) và mặt xuyến (7).
-
 
 <div class="interactive-demo" markdown="1">
 <div data-demo="fourcolor-explainer" data-preset="k4" data-lang="vi"></div>
@@ -217,33 +177,9 @@ Sau khi đọc phần về Appel–Haken ở chương 1, viết 5–8 câu: Ch�
 
 ---
 
-
-## Nguồn video (gói nghiên cứu video)
-
-Video dùng để **định hướng và hiểu thêm về văn hóa nghiên cứu**, không thay cho chứng minh. Chi tiết: `research/video-research/explore-map-colors/`.
-
-**Ý chính rút ra từ gói nghiên cứu**
-
-- **4CT:** mọi bản đồ phẳng tô được bằng 4 màu (Appel–Haken 1976).
-- Định lý 5 màu có chứng minh tay ngắn gọn; định lý 4 màu cần máy tính kiểm tra các trường hợp.
-- Bài thực hành: đồ thị đối ngẫu, xích Kempe; thảo luận "thế nào là chứng minh".
-
-**Thứ tự xem gợi ý**
-
-1. **Định hướng:** Numberphile, Four Color Map Theorem (định lý bốn màu): [https://www.youtube.com/watch?v=NgbK43jB4rQ](https://www.youtube.com/watch?v=NgbK43jB4rQ).  
-2. **Trực giác:** Numberphile, Four Color Theorem extra footage (phần quay thêm): [https://www.youtube.com/watch?v=laMkuPrad3s](https://www.youtube.com/watch?v=laMkuPrad3s).  
-
-**Trang chính thức / tài liệu**
-
-
-Danh mục URL đầy đủ: `research/video-research/explore-map-colors/references.md`.
-
 ## 8. Tài liệu
 
-
 ### Gói nghiên cứu video (tất cả URL)
-
-Danh mục đầy đủ: `research/video-research/explore-map-colors/references.md`.
 
 1. Numberphile — Four Color Map Theorem — https://www.youtube.com/watch?v=NgbK43jB4rQ  
 2. Numberphile — Four Color Theorem extra footage — https://www.youtube.com/watch?v=laMkuPrad3s  
@@ -254,7 +190,6 @@ Danh mục đầy đủ: `research/video-research/explore-map-colors/references.
 7. Gonthier formal proof discussion (MathOverflow thread) — https://mathoverflow.net/questions/44673/human-checkable-proof-of-the-four-color-theorem  
 8. Wikipedia — Five color theorem — https://en.wikipedia.org/wiki/Five_color_theorem  
 9. Wikipedia — Graph coloring — https://en.wikipedia.org/wiki/Graph_coloring  
-10. Thư mục gói: `research/video-research/explore-map-colors/`.
 
 1. [Định lý bốn màu, chương 1]({{ site.baseurl }}/contents/vi/chapter01/01_09_Four_Color_Theorem/).  
 2. Wilson, *Four Colors Suffice* (Bốn màu là đủ; sách lịch sử).  
@@ -262,23 +197,6 @@ Danh mục đầy đủ: `research/video-research/explore-map-colors/references.
 4. Để đối chiếu: [Kakeya]({{ site.baseurl }}/contents/vi/chapter01/01_08_Kakeya_Conjecture/) (một bài toán giải tích còn mở, khác với chứng minh bằng máy).
 
 ---
-
-## Hướng đi tiếp
-
-**Hoàn thành lộ trình B** khi bạn đã đánh dấu đủ bảng tự đánh giá và lưu lại đồ thị đối ngẫu đã vẽ.
-
-Hướng nâng cao khi đã thành thạo đồ thị đối ngẫu: **giả thuyết Hadwiger**; **tô màu theo danh sách** (định lý của Thomassen rằng đồ thị phẳng tô được theo danh sách 5 màu là một kết quả rất đẹp); **định lý Grötzsch** (đồ thị phẳng không có tam giác tô được bằng 3 màu). Như vậy, câu hỏi "cần bao nhiêu màu" phụ thuộc vào các giả thiết thêm. Độ phức tạp tính toán cho thêm một cách nhìn: bài toán quyết định một đồ thị phẳng có tô được bằng 3 màu hay không là NP-đầy đủ. Điều này không mâu thuẫn với 4CT, vì 4CT chỉ khẳng định chặn trên bốn màu cho mọi đồ thị phẳng, không cho thuật toán hiệu quả để kiểm tra ba màu.
-
-**Gợi ý bài tổng hợp một trang.** So sánh (i) chứng minh năm màu như một phép quy nạp con người làm được; (ii) chứng minh bốn màu như tập cấu hình khử được hữu hạn cộng với kiểm tra bằng máy; (iii) Heawood và Ringel–Youngs, câu chuyện trên các mặt mà ở đó sắc số đôi khi dễ xác định hơn con số bốn trên mặt phẳng. Kết thúc bằng quan điểm cá nhân về "thế nào là chứng minh".
-
-### Bản ghi lời và khung hình (trích tự động)
-
-Bản ghi lời thoại và các đoạn theo thời gian: `research/video-research/explore-map-colors/transcripts/` · trạng thái: `research/video-research/explore-map-colors/TRANSCRIPT_STATUS.md` · tổng hợp: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Khung hình mẫu từ video]({{ site.baseurl }}/img/video_research/nonflagships/explore-map-colors_NgbK43jB4rQ_thumb.jpg)
-
-*Hình. Khung hình mẫu từ video chính của gói (xem gói nghiên cứu để biết mốc thời gian).*
-
 
 ## Video tham khảo
 

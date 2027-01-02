@@ -7,7 +7,6 @@ lang: en
 categories:
 - chapter07
 ---
-
 > **Context path — packing**  
 > **Deep read:** [Ch.2 Viazovska]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/)  
 > **You are here:** Ch.7 packing studio (experiments + log)  
@@ -16,48 +15,9 @@ categories:
 
 In the late sixteenth century, explorer Sir Walter Raleigh asked his mathematical assistant Thomas Harriot how many cannonballs could fit in a ship's hold. Harriot forwarded the puzzle to astronomer Johannes Kepler, who conjectured in 1611 that nothing beats the pyramid stack grocers have used for oranges since antiquity. It looked completely obvious—yet humanity needed nearly **400 years**, culminating in Thomas Hales's computer-assisted proof, to settle three dimensions.
 
-The real shock, however, lives in spaces our eyes cannot see: in 2016, Maryna Viazovska stunned the mathematical world by solving sphere packing in **dimension 8** (the $$E_8$$ lattice) in roughly twenty pages, and with coauthors settled **dimension 24** (the Leech lattice) the very next week—while dimensions 4, 5, 6, and 7 remain wide open! Your goal in this studio is not to construct Viazovska’s magic function. It is to **define density carefully**, **measure real packings**, **compare lattice matrices**, and see sharply where exact theorems stop and numerical bounds begin.
+The real shock, however, lives in spaces our eyes cannot see: in 2016, Maryna Viazovska stunned the mathematical world by solving sphere packing in **dimension 8** (the $$E_8$$ lattice) in roughly twenty pages, and with coauthors settled **dimension 24** (the Leech lattice) the very next week—while dimensions 4, 5, 6, and 7 remain wide open. Your goal in this studio is not to construct Viazovska’s magic function. It is to **define density carefully**, **measure real packings**, **compare lattice matrices**, and see sharply where exact theorems stop and numerical bounds begin.
 
 **Lesson roadmap:** Key ideas (discrete geometry & lattices, Fourier/Poisson summation, modular forms) → Packing density → Explanation: hand-computing 2D lattice matrices and watching Poisson summation lock down density → Dimensions 3, 8, 24 & volume decay $$V_n \to 0$$ → Studio experiments & log.
-
----
-
-## Learning objectives
-
-After this studio you should be able to:
-
-- Define packing density as a limit of covered volume fraction, and compute it exactly for the square and hexagonal lattice packings in 2D.
-- Explain the kissing number problem and state classical values in dimensions 2 and 3 (and the qualitative jump in higher dimensions).
-- Distinguish **lattice packings** from general packings, and say why nonlattice configurations might win in some dimensions.
-- Summarize the status table: hexagonal (2D), Kepler/Hales (3D), $$E_8$$ (8), Leech (24), generic $$n$$ open.
-- Design at least two experiments with success criteria and log them with conjecture/observation labels.
-- State the Cohn–Elkies idea at slogan level: upper bounds via special radial functions and their Fourier transforms.
-
-**Prerequisites.** Area and volume of balls; vectors in $$\mathbb{R}^2$$ and $$\mathbb{R}^3$$; the idea of a lattice as a discrete subgroup spanning space.
-
----
-
-## Key ideas: What Are Discrete Geometry, Lattice Theory, and Fourier Bounds?
-
-Stacking oranges sounds like carpentry, yet in $$\mathbb{R}^n$$ sphere packing sits at the crossroads of three deep mathematical and engineering disciplines:
-
-### 1. Discrete Geometry and Lattice Theory
-
-A **lattice** $$\Lambda \subset \mathbb{R}^n$$ is the set of all integer combinations $$k_1 v_1 + \dots + k_n v_n$$ ($$k_i \in \mathbb{Z}$$) of $$n$$ linearly independent basis vectors—picture a crystal grid extended into $$n$$ dimensions. Discrete geometry studies how to optimize density, minimum spacing, kissing numbers, and symmetry of such point configurations.
-
-Its most surprising real-world home is **error-correcting codes and wireless communication**: every digital message transmitted over a noisy channel (5G, Wi-Fi, or deep-space probes) is a point in $$\mathbb{R}^n$$, and random noise blurs it into an error ball around that point. Packing more non-overlapping spheres into space means sending more bits reliably without decoding collisions!
-
-### 2. Fourier Analysis and the Poisson Summation Formula
-
-How can anyone prove that *no* infinite packing in $$\mathbb{R}^8$$ beats $$E_8$$ when you cannot possibly list infinitely many arrangements? Henry Cohn and Noam Elkies (2003) moved the problem into **harmonic analysis** via the **Poisson summation formula**:
-$$
-\sum_{x \in \Lambda} f(x) = \frac{1}{\operatorname{Vol}(\mathbb{R}^n/\Lambda)} \sum_{\xi \in \Lambda^*} \hat f(\xi),
-$$
-turning geometric non-overlap constraints into sign constraints on a radial test function $$f$$ and its Fourier transform $$\hat f$$.
-
-### 3. Modular Forms
-
-Modular forms are analytic functions on the upper half-plane possessing extraordinary symmetries under $$\mathrm{SL}_2(\mathbb{Z})$$. Maryna Viazovska's Fields Medal breakthrough was realizing that modular forms can tailor-make the exact auxiliary function $$f$$ whose zeros line up with every shell radius of the $$E_8$$ lattice (dimension 8) and the Leech lattice (dimension 24).
 
 ---
 
@@ -101,7 +61,7 @@ Let us check the exact formula $$\delta(\Lambda) = \frac{\operatorname{Vol}(B(0,
    - $$\lVert v_1 \rVert = \sqrt{2^2 + 0^2} = 2$$;
    - $$\lVert v_2 \rVert = \sqrt{1^2 + (\sqrt{3})^2} = \sqrt{4} = 2$$;
    - $$\lVert v_1 - v_2 \rVert = \lVert (1, -\sqrt{3}) \rVert = \sqrt{1 + 3} = 2$$.
-   All six neighbors $$\pm v_1, \pm v_2, \pm(v_1 - v_2)$$ sit at distance $$2$$ (giving **kissing number 6**!). Now take the determinant:
+   All six neighbors $$\pm v_1, \pm v_2, \pm(v_1 - v_2)$$ sit at distance $$2$$ (giving **kissing number 6**.). Now take the determinant:
    $$
    M_{\mathrm{hex}} = \begin{pmatrix} 2 & 1 \\ 0 & \sqrt{3} \end{pmatrix} \implies \lvert\det M_{\mathrm{hex}}\rvert = 2\sqrt{3} \approx 3.4641,
    $$
@@ -109,12 +69,12 @@ Let us check the exact formula $$\delta(\Lambda) = \frac{\operatorname{Vol}(B(0,
    $$
    \delta_{\mathrm{hex}} = \frac{\pi}{2\sqrt{3}} \approx 0.9069.
    $$
-   Empty space drops by more than half—down to just $$9.31\%$$!
+   Empty space drops by more than half—down to just $$9.31\%$$
 
 3. **How Poisson summation locks down density in three lines:** Suppose we find a radial Schwartz function $$f$$ on $$\mathbb{R}^n$$ with $$f(0) = \hat f(0) = 1$$, $$f(x) \le 0$$ whenever $$\lVert x\rVert \ge 2r$$, and $$\hat f(\xi) \ge 0$$ everywhere. Plug any lattice $$\Lambda$$ with minimal spacing $$\ge 2r$$ into Poisson summation:
    - **Left-hand side:** $$\sum_{x \in \Lambda} f(x) = f(0) + \sum_{x \neq 0} \underbrace{f(x)}_{\le 0} \le f(0) = 1$$.
    - **Right-hand side:** $$\frac{1}{\operatorname{Vol}(\mathbb{R}^n/\Lambda)}\Bigl(\hat f(0) + \sum_{\xi \neq 0} \underbrace{\hat f(\xi)}_{\ge 0}\Bigr) \ge \frac{1}{\operatorname{Vol}(\mathbb{R}^n/\Lambda)}$$.
-   Comparing both sides yields **$$\operatorname{Vol}(\mathbb{R}^n/\Lambda) \ge 1$$**—an instant, airtight upper bound $$\delta(\Lambda) \le \operatorname{Vol}(B(0,r))$$! To achieve *exact* equality (as Viazovska did for $$E_8$$), $$f$$ must vanish at every shell radius of $$E_8$$ and $$\hat f$$ must vanish at every dual shell radius.
+   Comparing both sides yields **$$\operatorname{Vol}(\mathbb{R}^n/\Lambda) \ge 1$$**—an instant, airtight upper bound $$\delta(\Lambda) \le \operatorname{Vol}(B(0,r))$$ To achieve *exact* equality (as Viazovska did for $$E_8$$), $$f$$ must vanish at every shell radius of $$E_8$$ and $$\hat f$$ must vanish at every dual shell radius.
 
 Hexagonal packing is globally optimal in the plane (classical). Your first experiment should *feel* this 0.785 vs. 0.907 gap before you quote the theorem.
 
@@ -155,7 +115,7 @@ $$
 V_n=\frac{\pi^{n/2}}{\Gamma(n/2+1)}
 $$
 
-peaks at $$n = 5$$ ($$V_5 \approx 5.264$$) and then plunges toward 0 as $$n\to\infty$$ (at $$n=24$$, $$V_{24} \approx 0.000115$$!). Most of the volume of a high-dimensional cube hides near its corners; spheres become poor at filling space in naive coordinates. Link this studio to the [fourth-dimension exploration]({{ site.baseurl }}/contents/en/chapter07/07_06_Explore_Fourth_Dimension/) if you enjoy volume paradoxes.
+peaks at $$n = 5$$ ($$V_5 \approx 5.264$$) and then plunges toward 0 as $$n\to\infty$$ (at $$n=24$$, $$V_{24} \approx 0.000115$$). Most of the volume of a high-dimensional cube hides near its corners; spheres become poor at filling space in naive coordinates. Link this studio to the [fourth-dimension exploration]({{ site.baseurl }}/contents/en/chapter07/07_06_Explore_Fourth_Dimension/) if you enjoy volume paradoxes.
 
 ---
 
@@ -259,40 +219,9 @@ Using the formula for $$V_n$$, plot or tabulate unit-ball volume for $$n=1,\ldot
 
 ---
 
-
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as proof substitutes. Full ranking and notes: `research/video-research/explore-sphere-packing/`.
-
-**From the research pack (must-know slogans)**
-
-- **Density** is a limit of volume ratios in large regions; boundary effects matter in finite boxes.
-- **Hexagonal packing** maximizes density in 2D (Thue / Hales line of results); Kepler conjecture (3D) settled by Hales.
-- **Viazovska (2016+):** optimal packing in dimensions 8 (E₈) and 24 (Leech) via modular-form “magic functions” and Cohn–Elkies LP bounds.
-- Fourier / linear-programming upper bounds can rule out denser packings without listing them.
-- Studio: measure densities carefully; separate theorem / conjecture / numerical observation.
-
-**Recommended order**
-
-1. **Core** — Viazovska — Einstein Lectures sphere packing: [https://www.youtube.com/watch?v=fH6KNlUJux0](https://www.youtube.com/watch?v=fH6KNlUJux0).  
-2. **Core** — Viazovska — Sphere packing intro (ICMU): [https://www.youtube.com/watch?v=VR3Ezxo5wo8](https://www.youtube.com/watch?v=VR3Ezxo5wo8).  
-3. **Research** — Viazovska — Simons Lecture Day 1 (MIT): [https://www.youtube.com/watch?v=mf_XOB7594c](https://www.youtube.com/watch?v=mf_XOB7594c).  
-4. **Intuition** — Numberphile — Best Way to Pack Spheres: [https://www.youtube.com/watch?v=mceaM2_zQd8](https://www.youtube.com/watch?v=mceaM2_zQd8).  
-
-**Official / primary written hubs**
-
-- Viazovska E8 packing (arXiv:1603.04246): https://arxiv.org/abs/1603.04246  
-- Cohn et al. dimension 24 (arXiv:1603.06518): https://arxiv.org/abs/1603.06518  
-- Cohn–Elkies LP bounds (arXiv survey lineage): https://arxiv.org/abs/math/0110009  
-
-Complete URL bibliography: `research/video-research/explore-sphere-packing/references.md`.
-
 ## 8. References and related lessons
 
-
 ### Video research pack (all URLs)
-
-Complete list: `research/video-research/explore-sphere-packing/references.md`.
 
 1. Viazovska — Einstein Lectures sphere packing — https://www.youtube.com/watch?v=fH6KNlUJux0  
 2. Viazovska — Sphere packing intro (ICMU) — https://www.youtube.com/watch?v=VR3Ezxo5wo8  
@@ -305,7 +234,6 @@ Complete list: `research/video-research/explore-sphere-packing/references.md`.
 9. Quanta — Viazovska Fields profile — https://www.quantamagazine.org/ukrainian-mathematician-maryna-viazovska-wins-fields-medal-20220705/  
 10. Wikipedia — Sphere packing — https://en.wikipedia.org/wiki/Sphere_packing  
 11. Simons Foundation Fields video page (Viazovska) — https://www.simonsfoundation.org/2022/07/05/fields-medal-video-maryna-viazovska/  
-12. Research pack folder: `research/video-research/explore-sphere-packing/`.
 
 1. Related lesson: [Viazovska essay]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/).  
 2. Conway–Sloane, *Sphere Packings, Lattices and Groups* (classical handbook).  
@@ -314,20 +242,7 @@ Complete list: `research/video-research/explore-sphere-packing/references.md`.
 
 ---
 
-## Further directions
-
-If density formulas felt easy but Fourier bounds felt opaque, re-read the Cohn–Elkies section of Ch.2 slowly and rewrite it as a five-sentence story for a friend who knows only integrals. If you enjoy discrete geometry more than analysis, pivot experiments toward kissing numbers and root lattices.
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/explore-sphere-packing/transcripts/` · status: `research/video-research/explore-sphere-packing/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/explore-sphere-packing_fH6KNlUJux0_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Einstein Lectures: Maryna Viazovska - The sphere packing problem](https://www.youtube.com/watch?v=fH6KNlUJux0) — Universität Bern, English. Watch first. “Einstein Lectures: Maryna Viazovska - The sphere packing problem” orients the lesson’s aim: Define packing density as a limit of covered volume fraction, and compute it exactly for the square and hexagonal lattice packings in 2D.
 - [Introduction to the sphere packing problem, Maryna Viazovska, 1/4.](https://www.youtube.com/watch?v=VR3Ezxo5wo8) — ICMU, English. A second pass once the main claim is in view: Define packing density as a limit of covered volume fraction, and compute it exactly for the square and hexagonal lattice packings in 2D.

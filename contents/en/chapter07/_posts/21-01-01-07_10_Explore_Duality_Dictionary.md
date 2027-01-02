@@ -7,7 +7,6 @@ lang: en
 categories:
 - chapter07
 ---
-
 > **Learning path — Duality track (studio step)**  
 > **1.** [Duality as a principle]({{ site.baseurl }}/contents/en/chapter06/06_12_Duality_Principle/)  
 > **2.** Optional deep dive: Mirror / AdS–CFT / Geometric Langlands  
@@ -19,40 +18,6 @@ In 1799, a French expedition in Egypt unearthed the Rosetta Stone. Because the e
 You do not need to prove AdS/CFT or Homological Mirror Symmetry in an afternoon. Instead, this studio invites you to work as a **lexicographer**: pick one dual pair, construct a clean two-column translation table, label honestly which rows are rock-solid **theorems** and which are **research programs** or **physics dictionaries**, and keep a log that records even the rows you had to revise.
 
 **Lesson roadmap:** Key ideas (linear duality, Fourier duality & 21st-century duality programs) → Sample dictionary & master pairs table → Explanation: hand-verifying two classic dualities (matrix transpose $$f^*$$ and size-4 DFT circular convolution) → Studio tasks & log.
-
----
-
-## Learning objectives
-
-After this studio you should be able to:
-
-- Choose one dual pair from the collection map and state **what is swapped**.
-- Produce a **two-column dictionary** (≥6 rows) of corresponding objects or slogans.
-- Mark each major claim as **theorem / program / conjecture / physics dictionary / analogy**.
-- Separate **ordinary symmetry of one theory** from **equivalence of two theories**.
-- Keep a dated log with at least one failed or revised dictionary row.
-
-**Prerequisites.** [Duality as a principle]({{ site.baseurl }}/contents/en/chapter06/06_12_Duality_Principle/). Deep dives optional.
-
----
-
-## Key ideas: What Is Duality in Mathematics and Theoretical Physics?
-
-If you took undergraduate linear algebra or signal processing, you have already used duality without necessarily calling it by name. Three escalating levels bridge undergrad math to frontier research:
-
-### 1. Algebraic and Topological Duality ($$V \leftrightarrow V^*$$ and Poincaré Duality)
-
-In **linear algebra**, duality pairs a vector space $$V$$ with its space of linear measurements $$V^* = \mathrm{Hom}(V, \mathbb{R})$$ (column vectors ↔ row vectors), and the matrix transpose $$A \mapsto A^T$$ reverses arrows across the bridge. In **algebraic topology**, **Poincaré duality** pairs $$k$$-dimensional holes with $$(n-k)$$-dimensional holes on a closed orientable $$n$$-manifold ($$H^k(M) \cong H_{n-k}(M)$$).
-
-### 2. Analytic Duality (Fourier and Pontryagin)
-
-The Fourier transform translates signals between *time* and *frequency*. Here duality shows its real strength: heavy time-domain operations like **convolution** $$(f*g)(t)$$ and **differentiation** $$f'(t)$$ collapse into simple **pointwise multiplication** $$\hat f(\xi)\hat g(\xi)$$ and $$2\pi i \xi \hat f(\xi)$$ on the frequency side!
-
-### 3. Twenty-First-Century Duality Programs (and Symmetry vs. Duality)
-
-At the frontier, duality powers entire research landscapes: **Mirror Symmetry** connects symplectic geometry (measuring areas, counting curves) to complex algebraic geometry; **AdS/CFT** connects gravity in $$(d+1)$$-dimensional bulk space to a quantum field theory without gravity on its $$d$$-dimensional boundary; and the **Langlands Program** links number theory (Galois representations) to harmonic analysis (automorphic forms).
-
-**Key distinction:** A **symmetry** maps a theory back to *itself* (like rotating a square by $$90^\circ$$). A **duality** bridges *two different descriptions* (often swapping strong coupling with weak coupling) that produce identical mathematical or physical answers.
 
 ---
 
@@ -83,7 +48,7 @@ Any linear functional $$\alpha \in (\mathbb{R}^2)^*$$ has the form $$\alpha(u, v
 $$
 (f^*\alpha)(x, y) = c_1(x + 2y) + c_2(3x) = (c_1 + 3c_2)\,x + (2c_1)\,y.
 $$
-Reading off the new coefficients gives $$(c_1 + 3c_2,\; 2c_1) = \begin{pmatrix} 1 & 3 \\ 2 & 0 \end{pmatrix}\begin{pmatrix} c_1 \\ c_2 \end{pmatrix}$$—the matrix of $$f^*$$ is literally **$$A^T$$**!
+Reading off the new coefficients gives $$(c_1 + 3c_2,\; 2c_1) = \begin{pmatrix} 1 & 3 \\ 2 & 0 \end{pmatrix}\begin{pmatrix} c_1 \\ c_2 \end{pmatrix}$$—the matrix of $$f^*$$ is literally **$$A^T$$**.
 
 **Example 2 — Circular convolution ↔ Pointwise product on a 4-point DFT:**
 Let $$x = (1, 1, 0, 0)$$ and $$y = (1, 0, 1, 0)$$ on $$\mathbb{Z}/4\mathbb{Z}$$.
@@ -93,7 +58,7 @@ Let $$x = (1, 1, 0, 0)$$ and $$y = (1, 0, 1, 0)$$ on $$\mathbb{Z}/4\mathbb{Z}$$.
 - **Side B (4-point DFT $$\hat u_k = \sum_{j=0}^{3} u_j (-i)^{jk}$$):**
   - $$\hat x = (2,\; 1-i,\; 0,\; 1+i)$$,
   - $$\hat y = (2,\; 0,\; 2,\; 0)$$.
-  Multiply entry by entry: $$\hat x \odot \hat y = (4,\; 0,\; 0,\; 0)$$. Take the inverse DFT $$\frac{1}{4}\sum_{k=0}^{3} (\hat x \odot \hat y)_k\, i^{mk} = \frac{1}{4}(4, 4, 4, 4) = (1, 1, 1, 1)$$—**an exact match!**
+  Multiply entry by entry: $$\hat x \odot \hat y = (4,\; 0,\; 0,\; 0)$$. Take the inverse DFT $$\frac{1}{4}\sum_{k=0}^{3} (\hat x \odot \hat y)_k\, i^{mk} = \frac{1}{4}(4, 4, 4, 4) = (1, 1, 1, 1)$$—**an exact match.**
 
 Examples already in the collection:
 
@@ -191,7 +156,7 @@ Intent → action → result → label → next step. Include at least one **rev
 2. nLab — duality (orientation only).  
 3. Your log is the primary artifact.
 
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Prof. Edward Witten &#124; Duality, the Langlands Correspondence, and the Influence of Michael Atiyah](https://www.youtube.com/watch?v=fqHGe3acpC0) — INI Seminar Room 1, English. Watch first. “Prof. Edward Witten &#124; Duality, the Langlands Correspondence, and the Influence of Micha…” orients the lesson’s aim: Choose one dual pair from the collection map and state what is swapped.
 - [AdS/CFT Correspondence, Part 1 - Juan Maldacena](https://www.youtube.com/watch?v=sYqtGXN59uE) — Institute for Advanced Study, English. A second pass once the main claim is in view: Choose one dual pair from the collection map and state what is swapped.

@@ -7,50 +7,14 @@ lang: vi
 categories:
 - chapter07
 ---
-
 > **Liên kết**  
 > [Thực hành: Collatz]({{ site.baseurl }}/contents/vi/chapter07/07_09_Explore_Iteration/) · [Thực hành: số nguyên tố]({{ site.baseurl }}/contents/vi/chapter07/07_04_Explore_Prime_Predictability/) · [Chiều thứ tư]({{ site.baseurl }}/contents/vi/chapter07/07_06_Explore_Fourth_Dimension/)
 
-Cuối thế kỷ XIX, trong lúc nhiều nhà toán học lừng danh vẫn coi "vô hạn" là thứ chỉ nên ngắm từ xa qua các phép lấy giới hạn, Georg Cantor đã làm một việc táo bạo chưa từng có: ông đặt vô hạn lên bàn cân để **so sánh kích thước** của chúng. Và ông phát hiện ra một sự thật khiến cả người thầy cũ Leopold Kronecker lẫn nhiều đồng nghiệp phải choáng váng: không chỉ có *một* vô hạn, mà có hẳn một **tháp vô tận các bậc vô hạn lớn nhỏ khác nhau** — tập số thực $$\mathbb{R}$$ thực sự "đông" hơn tập số tự nhiên $$\mathbb{N}$$ một cách không thể san lấp!
+Cuối thế kỷ XIX, trong lúc nhiều nhà toán học lừng danh vẫn coi "vô hạn" là thứ chỉ nên ngắm từ xa qua các phép lấy giới hạn, Georg Cantor đã làm một việc táo bạo chưa từng có: ông đặt vô hạn lên bàn cân để **so sánh kích thước** của chúng. Và ông phát hiện ra một sự thật khiến cả người thầy cũ Leopold Kronecker lẫn nhiều đồng nghiệp phải choáng váng: không chỉ có *một* vô hạn, mà có hẳn một **tháp vô tận các bậc vô hạn lớn nhỏ khác nhau** — tập số thực $$\mathbb{R}$$ thực sự "đông" hơn tập số tự nhiên $$\mathbb{N}$$ một cách không thể san lấp.
 
 Khi đọc sách báo phổ thông, ta hay bắt gặp những câu đố gây hoang mang như *"vô hạn cộng một có lớn hơn vô hạn không?"* hay *"số chẵn chỉ bằng một nửa số tự nhiên hay nhiều bằng nhau?"*. Sự bối rối không đến từ việc vô hạn "phi logic", mà từ việc người nói đã trộn lẫn nhiều khái niệm khác nhau dưới cùng một chữ "vô hạn": vô hạn tiềm năng trong giải tích, bản số (cardinal) đo kích thước, số thứ tự (ordinal) đo cách xếp hàng, hay điểm vô cực trong hình học xạ ảnh. Bài thực hành này mời bạn tự tay **cầm thước đo của Cantor**: dựng các song ánh tường minh, tự viết chứng minh đường chéo để thấy vì sao số thực không đếm được, và giải mã những nghịch lý nổi tiếng bằng chính định nghĩa chính xác.
 
 **Mạch bài học:** Kiến thức cần nhớ (lý thuyết tập hợp, hệ tiên đề ZFC & bản số/số thứ tự) → Vô hạn tiềm năng vs. vô hạn thực → Giải thích: tự tay kiểm tra song ánh cặp Cantor $$\pi(i,j)$$ và bảng đường chéo $$5\times 5$$ → Khách sạn Hilbert & Giả thuyết Continuum → Thí nghiệm & nhật ký.
-
----
-
-## Mục tiêu học tập
-
-Sau bài này, bạn cần:
-
-- Phân biệt vô hạn **tiềm năng** (một quá trình không bao giờ dừng) với vô hạn **thực** (một tập hoàn chỉnh như $$\mathbb{N}$$).
-- Dựng song ánh để chứng minh $$\lvert\mathbb{N}\rvert=\lvert\mathbb{Z}\rvert=\lvert\mathbb{N}\times\mathbb{N}\rvert$$.
-- Trình bày phương pháp đường chéo Cantor: $$\mathbb{R}$$ (hoặc $$\{0,1\}^{\mathbb{N}}$$) không đếm được.
-- Giải thích nghịch lý khách sạn Hilbert: một tập đếm được vẫn "chứa thêm" được hữu hạn hoặc đếm được phần tử nữa.
-- Chỉ ra chỗ giải tích "giấu" vô hạn (định nghĩa $$\varepsilon$$-$$N$$, chuỗi, tích phân suy rộng) mà không coi $$\infty$$ là một số thực.
-- Với mỗi nghịch lý, chỉ ra **định nghĩa nào giúp giải thích nó**.
-
-**Kiến thức cần có.** Hàm số, đơn ánh, toàn ánh, song ánh, viết chứng minh cơ bản, dãy và chuỗi ở mức giải tích một biến.
-
----
-
-## Kiến thức cần nhớ: Lý thuyết tập hợp và Nền tảng toán học là gì, nghiên cứu những gì?
-
-Mọi ngành toán học bạn từng học ở đại học — từ giải tích, đại số tuyến tính đến xác suất — đều đứng trên cùng một cơ sở: **Lý thuyết tập hợp (Set Theory)** và **Logic toán / Nền tảng toán học (Foundations of Mathematics)**. Ngành này đứng trên ba phần chính lớn:
-
-### 1. Đo đạc vô hạn bằng song ánh: Bản số (Cardinal) và Số thứ tự (Ordinal)
-
-Với tập hữu hạn, ta đếm $$1, 2, 3\dots$$ Với tập vô hạn, Cantor đề xuất nguyên tắc ghép cặp 1–1 (**song ánh**): nếu mỗi vị khách trong rạp ngồi vừa khít một ghế và không còn ghế trống, ta biết số khách bằng số ghế mà *chẳng cần đếm*. Từ đó nảy sinh hai thước đo khác nhau:
-- **Bản số (Cardinal — đo kích thước):** $$\aleph_0 = \lvert\mathbb{N}\rvert$$, $$\mathfrak{c} = 2^{\aleph_0} = \lvert\mathbb{R}\rvert$$. Với bản số, $$\aleph_0 + 1 = \aleph_0$$.
-- **Số thứ tự (Ordinal — đo cách xếp hàng):** xét dãy $$1, 2, 3, \dots$$ (kiểu thứ tự $$\omega$$) và dãy $$2, 3, 4, \dots; 1$$ — đẩy số $$1$$ xuống đứng sau tất cả (kiểu thứ tự $$\omega + 1$$). Hai tập có cùng *kích thước* $$\aleph_0$$, nhưng khác *kiểu thứ tự*: tập sau có phần tử lớn nhất (số $$1$$), còn tập đầu thì không!
-
-### 2. Hệ tiên đề ZFC (Zermelo–Fraenkel cùng Tiên đề Chọn)
-
-Đầu thế kỷ XX, nghịch lý Russell (*"tập hợp $$R = \{x : x \notin x\}$$ có chứa chính nó không?"*) cho thấy khái niệm tập hợp ngây thơ có thể tự mâu thuẫn. Các nhà toán học bèn xây dựng hệ tiên đề chặt chẽ **ZFC** làm "hiến pháp" cho toán học hiện đại, quy định rõ cách dựng tập hợp hợp lệ mà không sinh nghịch lý.
-
-### 3. Tính độc lập và giới hạn của chứng minh hình thức
-
-Kurt Gödel (1940) và Paul Cohen (1963) đã chứng minh một kết quả làm rung chuyển triết học toán học: **Giả thuyết Continuum (CH)** — câu hỏi liệu có bậc vô hạn nào chen giữa $$\aleph_0$$ và $$2^{\aleph_0}$$ không — hoàn toàn **độc lập** với ZFC. Tức là từ các tiên đề chuẩn của toán học, ta không thể chứng minh CH đúng, mà cũng không thể chứng minh CH sai!
 
 ---
 
@@ -74,7 +38,7 @@ Một tập là **vô hạn đếm được** nếu nó có cùng lực lượng
 - $$\mathbb{N}\leftrightarrow\mathbb{N}\times\mathbb{N}$$: hàm cặp Cantor $$\pi(i,j) = \frac{(i+j)(i+j+1)}{2} + j$$.
 - $$\mathbb{N}\leftrightarrow\mathbb{Q}$$: liệt kê phân số $$p/q$$ theo đường chéo và bỏ các phân số trùng nhau.
 
-**Khách sạn Hilbert.** Một khách sạn có các phòng đánh số theo $$\mathbb{N}$$, đã kín phòng, nhưng vẫn nhận thêm được 1 khách ($$n\mapsto n+1$$), hay vô hạn đếm được khách mới ($$n\mapsto 2n$$, để trống mọi phòng lẻ). Thậm chí nếu có *vô hạn đếm được* xe buýt, mỗi xe chở vô hạn đếm được khách, người lễ tân vẫn xếp được hết bằng lũy thừa số nguyên tố: khách cũ ở phòng $$n$$ chuyển sang phòng $$2^n$$, còn khách thứ $$k$$ trên xe buýt thứ $$b$$ vào phòng $$p_{b+1}^k$$ (với $$p_2=3, p_3=5, p_4=7,\dots$$)! Nhờ phân tích thừa số nguyên tố duy nhất, không bao giờ có hai người vào trùng một phòng!
+**Khách sạn Hilbert.** Một khách sạn có các phòng đánh số theo $$\mathbb{N}$$, đã kín phòng, nhưng vẫn nhận thêm được 1 khách ($$n\mapsto n+1$$), hay vô hạn đếm được khách mới ($$n\mapsto 2n$$, để trống mọi phòng lẻ). Thậm chí nếu có *vô hạn đếm được* xe buýt, mỗi xe chở vô hạn đếm được khách, người lễ tân vẫn xếp được hết bằng lũy thừa số nguyên tố: khách cũ ở phòng $$n$$ chuyển sang phòng $$2^n$$, còn khách thứ $$k$$ trên xe buýt thứ $$b$$ vào phòng $$p_{b+1}^k$$ (với $$p_2=3, p_3=5, p_4=7,\dots$$). Nhờ phân tích thừa số nguyên tố duy nhất, không bao giờ có hai người vào trùng một phòng.
 
 ### 1.3 Không đếm được
 
@@ -92,7 +56,7 @@ Thay từng cặp $$(i, j) \in \{0, 1, 2\}^2$$ vào công thức:
 - Đường chéo $$i + j = 3$$: $$\pi(2,1) = 7$$; $$\pi(1,2) = 8$$.
 - Đường chéo $$i + j = 4$$: $$\pi(2,2) = \frac{4\cdot 5}{2} + 2 = 12$$.
 
-Nhìn bảng kết quả: mỗi số nguyên không âm xuất hiện **đúng một lần duy nhất**! Ta thậm chí giải ngược được ngay từ một số bất kỳ, ví dụ $$\pi(i,j) = 10$$: tìm số tam giác lớn nhất $$\le 10$$ là $$T_4 = \frac{4\cdot 5}{2} = 10$$, nên $$i+j = 4$$ và phần dư $$j = 10 - 10 = 0 \implies (i, j) = (4, 0)$$! Đó là chứng minh tường minh rằng $$\lvert\mathbb{N} \times \mathbb{N}\rvert = \lvert\mathbb{N}\rvert$$.
+Nhìn bảng kết quả: mỗi số nguyên không âm xuất hiện **đúng một lần duy nhất**. Ta thậm chí giải ngược được ngay từ một số bất kỳ, ví dụ $$\pi(i,j) = 10$$: tìm số tam giác lớn nhất $$\le 10$$ là $$T_4 = \frac{4\cdot 5}{2} = 10$$, nên $$i+j = 4$$ và phần dư $$j = 10 - 10 = 0 \implies (i, j) = (4, 0)$$ Đó là chứng minh tường minh rằng $$\lvert\mathbb{N} \times \mathbb{N}\rvert = \lvert\mathbb{N}\rvert$$.
 
 **Ví dụ 2 — Tự tay chạy phép đường chéo trên 5 dãy nhị phân đầu tiên:**
 Giả sử ai đó tuyên bố đã liệt kê hết mọi dãy nhị phân vô hạn, bắt đầu bằng 5 dòng sau (in đậm phần tử trên **đường chéo chính**):
@@ -106,7 +70,7 @@ Giả sử ai đó tuyên bố đã liệt kê hết mọi dãy nhị phân vô 
 $$
 s = (\mathbf{1},\; \mathbf{0},\; \mathbf{1},\; \mathbf{0},\; \mathbf{1},\; \dots).
 $$
-Kiểm tra trực tiếp: $$s \neq f(1)$$ (khác bit 1: $$1 \neq 0$$), $$s \neq f(2)$$ (khác bit 2: $$0 \neq 1$$), $$s \neq f(3)$$ (khác bit 3), $$s \neq f(4)$$ (khác bit 4), $$s \neq f(5)$$ (khác bit 5)… Tổng quát $$s \neq f(n)$$ với **mọi** $$n \in \mathbb{N}$$! Vì ta làm trên không gian dãy nhị phân $$\{0,1\}^{\mathbb{N}}$$, ta tránh luôn rắc rối hai cách viết số thực như $$0.1999\dots = 0.2000\dots$$. (Còn nếu muốn chứng minh trên số thực thập phân, chỉ cần chọn chữ số mới là `4` nếu chữ số đường chéo khác `4` và `5` nếu nó bằng `4`, thì dãy mới không bao giờ chứa chữ số `0` hay `9` lặp vô hạn!)
+Kiểm tra trực tiếp: $$s \neq f(1)$$ (khác bit 1: $$1 \neq 0$$), $$s \neq f(2)$$ (khác bit 2: $$0 \neq 1$$), $$s \neq f(3)$$ (khác bit 3), $$s \neq f(4)$$ (khác bit 4), $$s \neq f(5)$$ (khác bit 5)… Tổng quát $$s \neq f(n)$$ với **mọi** $$n \in \mathbb{N}$$ Vì ta làm trên không gian dãy nhị phân $$\{0,1\}^{\mathbb{N}}$$, ta tránh luôn rắc rối hai cách viết số thực như $$0.1999\dots = 0.2000\dots$$. (Còn nếu muốn chứng minh trên số thực thập phân, chỉ cần chọn chữ số mới là `4` nếu chữ số đường chéo khác `4` và `5` nếu nó bằng `4`, thì dãy mới không bao giờ chứa chữ số `0` hay `9` lặp vô hạn.)
 
 Vậy vô hạn có **nhiều bậc**. Ta viết $$\lvert\mathbb{N}\rvert=\aleph_0$$ và $$\lvert\mathbb{R}\rvert=2^{\aleph_0}=\mathfrak{c}$$ (lực lượng continuum). Định lý Cantor: với mọi tập $$X$$ ta có $$\lvert X\rvert<\lvert\mathcal{P}(X)\rvert$$, từ đó sinh ra một dãy bậc vô hạn không dừng.
 
@@ -149,7 +113,7 @@ Vô hạn có mặt, dù không được nói ra, trong gần như mọi bài kh
 | **Định lý** | Có vô hạn số nguyên tố; $$\mathbb{R}$$ không đếm được; các song ánh trong khách sạn Hilbert |
 | **Độc lập** | CH (đối với ZFC) |
 | **Nghịch lý (đã giải thích)** | Galileo và số chẵn; khách sạn kín phòng vẫn còn chỗ |
-| **Phép so sánh** | "Vô hạn là một hành trình": cách nói hình ảnh theo nghĩa tiềm năng, không phải chứng minh |
+| **Phép so sánh** | "Vô hạn là một quá trình": cách nói hình ảnh theo nghĩa tiềm năng, không phải chứng minh |
 
 **Tiêu chí:**
 
@@ -229,33 +193,9 @@ Chọn Collatz, số nguyên tố, hoặc Kakeya. Viết nửa trang: những l�
 
 ---
 
-
-## Nguồn video (gói nghiên cứu video)
-
-Video dùng để **định hướng và hiểu thêm về văn hóa nghiên cứu**, không thay cho chứng minh. Chi tiết: `research/video-research/explore-describe-infinity/`.
-
-**Ý chính rút ra từ gói nghiên cứu**
-
-- Vô hạn tiềm năng và vô hạn thực; khách sạn Hilbert; đường chéo Cantor; CH độc lập với ZFC.
-- Bài thực hành: viết song ánh tường minh; tách nghịch lý kiểu văn chương khỏi định lý.
-
-**Thứ tự xem gợi ý**
-
-1. **Định hướng:** Numberphile, Infinity Paradoxes (các nghịch lý vô hạn, khách sạn Hilbert): [https://www.youtube.com/watch?v=dDl7g_2x74Q](https://www.youtube.com/watch?v=dDl7g_2x74Q).  
-2. **Nền tảng:** Wi-Phi / Rayo, Sizes of Infinity Part 1 (các cỡ vô hạn, phần 1): [https://www.youtube.com/watch?v=p1KkXA0vKsQ](https://www.youtube.com/watch?v=p1KkXA0vKsQ).  
-3. **Trực giác:** Numberphile, Infinite hotel keys problem (bài toán chìa khóa khách sạn vô hạn): [https://www.youtube.com/watch?v=uezOrcmHzrQ](https://www.youtube.com/watch?v=uezOrcmHzrQ).  
-
-**Trang chính thức / tài liệu**
-
-
-Danh mục URL đầy đủ: `research/video-research/explore-describe-infinity/references.md`.
-
 ## 8. Tài liệu
 
-
 ### Gói nghiên cứu video (tất cả URL)
-
-Danh mục đầy đủ: `research/video-research/explore-describe-infinity/references.md`.
 
 1. Numberphile — Infinity Paradoxes (Hilbert hotel) — https://www.youtube.com/watch?v=dDl7g_2x74Q  
 2. Wi-Phi / Rayo — Sizes of Infinity Part 1 (Hilbert) — https://www.youtube.com/watch?v=p1KkXA0vKsQ  
@@ -266,7 +206,6 @@ Danh mục đầy đủ: `research/video-research/explore-describe-infinity/refe
 7. Wikipedia — Continuum hypothesis — https://en.wikipedia.org/wiki/Continuum_hypothesis  
 8. Wikipedia — Cardinality — https://en.wikipedia.org/wiki/Cardinality  
 9. Stanford Encyclopedia — Continuum Hypothesis (survey) — https://plato.stanford.edu/entries/continuum-hypothesis/  
-10. Thư mục gói: `research/video-research/explore-describe-infinity/`.
 
 1. Giáo trình giải tích chặt chẽ (phần giới hạn); tài liệu nhập môn về lực lượng.  
 2. Các bài viết về khách sạn Hilbert (phổ thông và sách).  
@@ -275,25 +214,8 @@ Danh mục đầy đủ: `research/video-research/explore-describe-infinity/refe
 
 ---
 
-## Hướng đi tiếp
-
-Nếu thấy phương pháp đường chéo dễ, hãy thử chứng minh $$\lvert\mathbb{R}\rvert=\lvert\mathbb{R}\times\mathbb{R}\rvert$$. Nếu thích triết học, hãy so sánh cẩn thận quan điểm chỉ chấp nhận vô hạn tiềm năng với lý thuyết tập hợp cổ điển, nhưng vẫn giữ sự rõ ràng về mặt hình thức. Nếu thích tin học, hãy tìm hiểu cách biểu diễn đối tượng vô hạn bằng dữ liệu hữu hạn trong lập trình (generator, oracle, stream).
-
-Liên hệ với bài [chiều thứ tư]({{ site.baseurl }}/contents/vi/chapter07/07_06_Explore_Fourth_Dimension/) khi phân biệt "vô hạn chiều" (không gian hàm, không gian dãy) với "bốn chiều" (vẫn hữu hạn). Liên hệ với bài [số nguyên tố]({{ site.baseurl }}/contents/vi/chapter07/07_04_Explore_Prime_Predictability/): "có vô hạn cặp số nguyên tố sinh đôi" là giả thuyết, khác với định lý của Euclid.
-
-**Gợi ý bài tổng hợp một trang.** (i) vô hạn tiềm năng và vô hạn thực qua ví dụ của bạn; (ii) khách sạn Hilbert và các song ánh đã viết; (iii) phép đường chéo và vấn đề hai biểu diễn; (iv) một nghịch lý và cách giải thích; (v) một bài thực hành khác dùng vô hạn như thế nào.
-
-### Bản ghi lời và khung hình (trích tự động)
-
-Bản ghi lời thoại và các đoạn theo thời gian: `research/video-research/explore-describe-infinity/transcripts/` · trạng thái: `research/video-research/explore-describe-infinity/TRANSCRIPT_STATUS.md` · tổng hợp: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Khung hình mẫu từ video]({{ site.baseurl }}/img/video_research/nonflagships/explore-describe-infinity_dDl7g_2x74Q_thumb.jpg)
-
-*Hình. Khung hình mẫu từ video chính của gói (xem gói nghiên cứu để biết mốc thời gian).*
-
-
 ## Video tham khảo
 
 - **Xem trước:** [Infinity Paradoxes - Numberphile](https://www.youtube.com/watch?v=dDl7g_2x74Q) (Numberphile, tiếng Anh). Giới thiệu các nghịch lý về vô hạn, trong đó có khách sạn Hilbert. Nên xem trước khi làm thí nghiệm A.
-- [PHILOSOPHY - Mathematics: Sizes of Infinity, Part 1 (Hilbert's Hotel) (HD)](https://www.youtube.com/watch?v=p1KkXA0vKsQ) (Wireless Philosophy, tiếng Anh). Giải thích khách sạn Hilbert và ý tưởng các cỡ vô hạn từ góc nhìn triết học. Xem sau khi đã nắm ý chính.
-- [A Problem with Infinite Hotel Keys - Numberphile](https://www.youtube.com/watch?v=uezOrcmHzrQ) (Numberphile, tiếng Anh). Một biến thể của khách sạn Hilbert với bài toán chìa khóa phòng. Xem thêm để luyện tư duy về song ánh.
+- [PHILOSOPHY - Mathematics: Sizes of Infinity, Part 1 (Hilbert's Hotel) (HD)](https://www.youtube.com/watch?v=p1KkXA0vKsQ) (Wireless Philosophy, tiếng Anh). Giải thích khách sạn Hilbert và ý tưởng các cỡ vô hạn từ cách tiếp cận triết học. Xem sau khi đã nắm ý chính.
+- [A Problem with Infinite Hotel Keys - Numberphile](https://www.youtube.com/watch?v=uezOrcmHzrQ) (Numberphile, tiếng Anh). Một biến thể của khách sạn Hilbert với bài toán điểm quyết định phòng. Xem thêm để luyện tư duy về song ánh.

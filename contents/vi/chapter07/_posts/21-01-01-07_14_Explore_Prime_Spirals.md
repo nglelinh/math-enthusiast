@@ -7,29 +7,17 @@ lang: vi
 categories:
 - chapter07
 ---
-
 > **Lộ trình: Số nguyên tố và lớp đồng dư**  
 > **1.** [Số nguyên tố có dự đoán được không?]({{ site.baseurl }}/contents/vi/chapter07/07_04_Explore_Prime_Predictability/)  
 > **2. Bạn đang ở đây:** vẽ số nguyên tố trong toạ độ cực, giải thích 6 cánh, 44 cánh và 280 tia  
 > **3.** [Giả thuyết Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/)  
-> *Thời gian:* khoảng 45–90 phút; cần Python (numpy, matplotlib) và giấy bút.
+> cần Python (numpy, matplotlib) và giấy bút.
 
 Lấy mỗi số nguyên tố $$p$$ và đặt nó thành một điểm trong toạ độ cực: khoảng cách tới tâm là $$p$$, góc quay là $$p$$ radian. Với vài chục số đầu, các điểm trông lộn xộn. Khi vẽ tới vài nghìn số, chúng cuộn thành các cánh xoắn ốc. Khi vẽ tới khoảng năm mươi nghìn số, chúng duỗi thẳng thành đúng 280 tia.
 
 Hình này trông bí ẩn, nhưng lời giải thích lại khá đơn giản. Nó chỉ cần hai thứ: một phân số gần bằng $$2\pi$$, và câu hỏi số nguyên tố rơi vào những lớp đồng dư nào. Ý tưởng này được nhiều người biết đến qua video "Why do prime numbers make these spirals?" của 3Blue1Brown.
 
 **Mạch bài học:** vẽ mọi số nguyên → vì sao có 6 cánh → thu nhỏ tới 44 cánh → thu nhỏ tới 710 tia → hàm phi Euler và con số 280 → định lý Dirichlet → liên hệ gián tiếp với giả thuyết Riemann mở rộng.
-
----
-
-## Mục tiêu học tập
-
-Sau bài này, bạn có thể:
-
-- Vẽ các điểm $$(r,\theta)=(n,n)$$ và giải thích vì sao các số cách nhau $$q$$ nằm gần cùng một hướng khi $$q$$ gần một bội của $$2\pi$$.
-- Giải thích vì sao 6 cánh, 44 cánh và 710 tia xuất hiện ở các mức thu phóng khác nhau.
-- Tính hàm phi Euler $$\varphi(44)=20$$ và $$\varphi(710)=280$$, và giải thích vì sao chỉ các lớp đó còn chứa số nguyên tố.
-- Phát biểu định lý Dirichlet về số nguyên tố trong cấp số cộng, và nói đúng mức về liên hệ với giả thuyết Riemann mở rộng.
 
 ---
 
@@ -184,16 +172,6 @@ for R in (400, 20_000, N):
 **B — Tìm phân số khác (20 phút).** Các phân số liên tục của $$2\pi$$ là $$6, \tfrac{19}{3}, \tfrac{25}{4}, \tfrac{44}{7}, \tfrac{333}{53}, \tfrac{710}{113}, \dots$$ Thử vẽ ở các mức thu phóng khác nhau. Mức nào cho thấy cấu trúc modulo 25 hay modulo 333? Tại sao các mẫu số $$3,4,53$$ ít khi thấy rõ?
 
 **C — Đếm theo lớp (15 phút).** Với $$m=44$$ và $$m=710$$, đếm $$\pi(x;m,a)$$ với $$x=10^4,10^5,6\cdot10^5$$. Tỷ lệ giữa cột cao nhất và thấp nhất thay đổi thế nào khi $$x$$ tăng?
-
----
-
-## Hiểu lầm thường gặp
-
-| Hiểu lầm | Thực tế |
-|---|---|
-| "Số nguyên tố có cấu trúc xoắn ốc." | Cấu trúc đến từ cách vẽ (góc $$n$$ radian) và từ $$44/7$$, $$710/113$$ gần $$2\pi$$. Vẽ mọi số nguyên cũng thấy cánh và tia. |
-| "280 tia là một tính chất bí ẩn của số nguyên tố." | $$280=\varphi(710)$$: chỉ là số lớp đồng dư không chia hết cho 2, 5, 71. |
-| "Hình này là bằng chứng cho giả thuyết Riemann." | Không. GRH chỉ liên quan tới độ đều giữa các lớp, không tới hình dạng cánh. |
 
 ---
 

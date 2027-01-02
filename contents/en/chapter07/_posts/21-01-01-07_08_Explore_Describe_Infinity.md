@@ -7,50 +7,14 @@ lang: en
 categories:
 - chapter07
 ---
-
 > **Related lessons**  
 > [Beautiful infinity / Cantor themes in Ch.4–5 if present]({{ site.baseurl }}/contents/en/) · [Collatz studio]({{ site.baseurl }}/contents/en/chapter07/07_09_Explore_Iteration/) · [Prime studio]({{ site.baseurl }}/contents/en/chapter07/07_04_Explore_Prime_Predictability/) · [Fourth dimension]({{ site.baseurl }}/contents/en/chapter07/07_06_Explore_Fourth_Dimension/)
 
-In the late nineteenth century, when most mathematicians still treated "infinity" as something to admire only from afar through limits, Georg Cantor dared to put infinity on a balance scale and **weigh one infinity against another**. What he discovered startled even his own former teacher, Leopold Kronecker: there is not just *one* infinity, but an **endless tower of strictly larger infinities**—the real numbers $$\mathbb{R}$$ genuinely outnumber the natural numbers $$\mathbb{N}$$ by an unbridgeable gulf!
+In the late nineteenth century, when most mathematicians still treated "infinity" as something to admire only from afar through limits, Georg Cantor dared to put infinity on a balance scale and **weigh one infinity against another**. What he discovered startled even his own former teacher, Leopold Kronecker: there is not just *one* infinity, but an **endless tower of strictly larger infinities**—the real numbers $$\mathbb{R}$$ genuinely outnumber the natural numbers $$\mathbb{N}$$ by an unbridgeable gulf.
 
 Popular-science riddles like *"Is infinity plus one bigger than infinity?"* or *"Are there half as many even numbers as integers?"* sound paradoxical only because one word—"infinity"—is doing four different jobs at once: potential infinity in calculus, cardinals for size, ordinals for order, and points at infinity in projective geometry. This studio puts Cantor's measuring stick directly in your hands: you will build explicit bijections, run the diagonal argument on paper, and dissolve famous paradoxes with exact definitions.
 
 **Lesson roadmap:** Key ideas (set theory, ZFC axioms & cardinals vs. ordinals) → Potential vs. actual infinity → Explanation: hand-checking Cantor's pairing function $$\pi(i,j)$$ and a $$5\times 5$$ binary diagonal table → Hilbert's Hotel & the Continuum Hypothesis → Studio experiments & log.
-
----
-
-## Learning objectives
-
-After this studio you should be able to:
-
-- Distinguish **potential** infinity (unending process) from **actual** infinity (a completed set such as $$\mathbb{N}$$).
-- Construct explicit bijections showing $$\lvert\mathbb{N}\rvert=\lvert\mathbb{Z}\rvert=\lvert\mathbb{N}\times\mathbb{N}\rvert$$ (countable infinity).
-- Present Cantor’s diagonal argument that $$\mathbb{R}$$ (or $$\{0,1\}^{\mathbb{N}}$$) is uncountable.
-- Explain Hilbert’s hotel as a story about countably infinite sets absorbing additions and even countable unions of countable sets.
-- Point to where calculus “hides” infinity (limits, series, improper integrals) without treating $$\infty$$ as a real number.
-- Keep paradoxes (Zeno, hotel, Galileo’s squares) in a **resolution box**: which definition dissolves the paradox?
-
-**Prerequisites.** Functions, injections/surjections/bijections, basic proof writing, sequences and series at calculus level.
-
----
-
-## Key ideas: What Are Set Theory and the Foundations of Mathematics?
-
-Every branch of university mathematics—analysis, linear algebra, probability—rests on a single basement floor: **Set Theory** and **Mathematical Logic**. This field is built on three major main parts:
-
-### 1. Measuring Infinity via Bijections: Cardinals vs. Ordinals
-
-For finite sets, we count $$1, 2, 3\dots$$ For infinite sets, Cantor replaced counting with **one-to-one pairing (bijection)**: if every guest sits in one chair and no chair is empty, there are as many guests as chairs without counting either! This splits infinity into two distinct arithmetics:
-- **Cardinals (pure size):** $$\aleph_0 = \lvert\mathbb{N}\rvert$$, $$\mathfrak{c} = 2^{\aleph_0} = \lvert\mathbb{R}\rvert$$. For cardinals, $$\aleph_0 + 1 = \aleph_0$$.
-- **Ordinals (order type):** Compare $$1, 2, 3, \dots$$ (order type $$\omega$$) with $$2, 3, 4, \dots; 1$$—the same natural numbers with $$1$$ pushed behind all the others (order type $$\omega + 1$$). As bare sets they have the exact same *cardinality* ($$\aleph_0$$), yet as *ordered* sets they differ: the second has a largest element ($$1$$) while the first does not!
-
-### 2. The ZFC Axioms (Zermelo–Fraenkel with Choice)
-
-In the early twentieth century, Russell's paradox (*"Does the set $$R = \{x : x \notin x\}$$ contain itself?"*) showed that naive set theory can self-destruct. Mathematicians built the axiomatic system **ZFC** as a precise constitution governing which sets exist without generating contradictions.
-
-### 3. Independence and the Limits of Formal Proof
-
-Kurt Gödel (1940) and Paul Cohen (1963) proved a landmark result: the **Continuum Hypothesis (CH)**—asking whether any infinite size sits strictly between $$\aleph_0$$ and $$2^{\aleph_0}$$—is **independent** of ZFC. Neither CH nor its negation can be proved from the standard axioms of mathematics!
 
 ---
 
@@ -74,7 +38,7 @@ A set is **countably infinite** if it is equinumerous with $$\mathbb{N}=\{0,1,2,
 - $$\mathbb{N}\leftrightarrow\mathbb{N}\times\mathbb{N}$$: Cantor's pairing function $$\pi(i,j) = \frac{(i+j)(i+j+1)}{2} + j$$.
 - $$\mathbb{N}\leftrightarrow\mathbb{Q}$$: diagonal listing of fractions $$p/q$$ skipping duplicates.
 
-**Hilbert’s hotel.** A hotel with rooms numbered by $$\mathbb{N}$$, all full, can still accommodate one new guest ($$n\mapsto n+1$$) or countably many new guests ($$n\mapsto 2n$$, freeing all odd rooms). Even if *countably many* buses each carrying countably many guests pull up at once, prime powers solve it cleanly: move existing guest $$n$$ to room $$2^n$$, and send guest $$k$$ from bus $$b$$ to room $$p_{b+1}^k$$ (where $$p_2=3, p_3=5, p_4=7,\dots$$)! Unique prime factorization guarantees zero collisions, illustrating $$\aleph_0 \cdot \aleph_0 = \aleph_0$$.
+**Hilbert’s hotel.** A hotel with rooms numbered by $$\mathbb{N}$$, all full, can still accommodate one new guest ($$n\mapsto n+1$$) or countably many new guests ($$n\mapsto 2n$$, freeing all odd rooms). Even if *countably many* buses each carrying countably many guests pull up at once, prime powers solve it cleanly: move existing guest $$n$$ to room $$2^n$$, and send guest $$k$$ from bus $$b$$ to room $$p_{b+1}^k$$ (where $$p_2=3, p_3=5, p_4=7,\dots$$). Unique prime factorization guarantees zero collisions, illustrating $$\aleph_0 \cdot \aleph_0 = \aleph_0$$.
 
 ### 1.3 Uncountable infinity
 
@@ -91,7 +55,7 @@ Make Cantor's arguments completely tangible with two quick hand checks:
 - Diagonal $$i+j=3$$: $$\pi(2,1) = 7$$; $$\pi(1,2) = 8$$.
 - Diagonal $$i+j=4$$: $$\pi(2,2) = \frac{4\cdot 5}{2}+2 = 12$$.
 
-Every non-negative integer appears **exactly once**! You can even invert any output by hand: for $$\pi(i,j) = 10$$, the largest triangular number $$\le 10$$ is $$T_4 = \frac{4\cdot 5}{2} = 10$$, so $$i+j = 4$$ and $$j = 10 - 10 = 0 \implies (i,j) = (4,0)$$.
+Every non-negative integer appears **exactly once**. You can even invert any output by hand: for $$\pi(i,j) = 10$$, the largest triangular number $$\le 10$$ is $$T_4 = \frac{4\cdot 5}{2} = 10$$, so $$i+j = 4$$ and $$j = 10 - 10 = 0 \implies (i,j) = (4,0)$$.
 
 **Example 2 — Running diagonalization bit by bit on 5 binary sequences:**
 Suppose someone claims to list every infinite binary sequence, starting with these five rows (diagonal bits in bold):
@@ -105,7 +69,7 @@ Read the diagonal $$(\mathbf{0}, \mathbf{1}, \mathbf{0}, \mathbf{1}, \mathbf{0},
 $$
 s = (\mathbf{1},\; \mathbf{0},\; \mathbf{1},\; \mathbf{0},\; \mathbf{1},\; \dots).
 $$
-Check directly: $$s$$ differs from $$f(1)$$ at bit 1 ($$1 \neq 0$$), from $$f(2)$$ at bit 2 ($$0 \neq 1$$), from $$f(3)$$ at bit 3, and in general $$s \neq f(n)$$ for **every** $$n \in \mathbb{N}$$! Working in $$\{0,1\}^{\mathbb{N}}$$ sidesteps the decimal dual-representation quibble $$0.1999\dots = 0.2000\dots$$ completely. (And for decimal reals, simply pick digit `4` when the diagonal digit is not `4`, and `5` when it is `4`—no trailing `0`s or `9`s can ever appear!)
+Check directly: $$s$$ differs from $$f(1)$$ at bit 1 ($$1 \neq 0$$), from $$f(2)$$ at bit 2 ($$0 \neq 1$$), from $$f(3)$$ at bit 3, and in general $$s \neq f(n)$$ for **every** $$n \in \mathbb{N}$$ Working in $$\{0,1\}^{\mathbb{N}}$$ sidesteps the decimal dual-representation quibble $$0.1999\dots = 0.2000\dots$$ completely. (And for decimal reals, simply pick digit `4` when the diagonal digit is not `4`, and `5` when it is `4`—no trailing `0`s or `9`s can ever appear.)
 
 So infinity has **scales**: $$\lvert\mathbb{N}\rvert=\aleph_0$$ and $$\lvert\mathbb{R}\rvert=2^{\aleph_0}=\mathfrak{c}$$. Cantor’s theorem $$\lvert X\rvert<\lvert\mathcal{P}(X)\rvert$$ generates an endless hierarchy of infinities.
 
@@ -230,36 +194,9 @@ Choose Collatz, primes, or Kakeya. Write a half page: which infinite quantifiers
 
 ---
 
-
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as proof substitutes. Full ranking and notes: `research/video-research/explore-describe-infinity/`.
-
-**From the research pack (must-know slogans)**
-
-- **Potential vs actual infinity:** process vs completed set.
-- **Hilbert hotel:** countable infinity $$\aleph_0$$ rebookings; bijections $$\mathbb{N}\leftrightarrow\mathbb{Z}$$.
-- **Cantor diagonal:** $$\lvert\mathbb{R}\rvert > \lvert\mathbb{N}\rvert$$; continuum size.
-- **CH** independent of ZFC — not “open like RH.”
-- Studio: write explicit bijections; separate paradox rhetoric from theorems.
-
-**Recommended order**
-
-1. **Orientation** — Numberphile — Infinity Paradoxes (Hilbert hotel): [https://www.youtube.com/watch?v=dDl7g_2x74Q](https://www.youtube.com/watch?v=dDl7g_2x74Q).  
-2. **Foundation** — Wi-Phi / Rayo — Sizes of Infinity Part 1 (Hilbert): [https://www.youtube.com/watch?v=p1KkXA0vKsQ](https://www.youtube.com/watch?v=p1KkXA0vKsQ).  
-3. **Intuition** — Numberphile — Infinite hotel keys problem: [https://www.youtube.com/watch?v=uezOrcmHzrQ](https://www.youtube.com/watch?v=uezOrcmHzrQ).  
-
-**Official / primary written hubs**
-
-
-Complete URL bibliography: `research/video-research/explore-describe-infinity/references.md`.
-
 ## 8. References and related lessons
 
-
 ### Video research pack (all URLs)
-
-Complete list: `research/video-research/explore-describe-infinity/references.md`.
 
 1. Numberphile — Infinity Paradoxes (Hilbert hotel) — https://www.youtube.com/watch?v=dDl7g_2x74Q  
 2. Wi-Phi / Rayo — Sizes of Infinity Part 1 (Hilbert) — https://www.youtube.com/watch?v=p1KkXA0vKsQ  
@@ -270,7 +207,6 @@ Complete list: `research/video-research/explore-describe-infinity/references.md`
 7. Wikipedia — Continuum hypothesis — https://en.wikipedia.org/wiki/Continuum_hypothesis  
 8. Wikipedia — Cardinality — https://en.wikipedia.org/wiki/Cardinality  
 9. Stanford Encyclopedia — Continuum Hypothesis (survey) — https://plato.stanford.edu/entries/continuum-hypothesis/  
-10. Research pack folder: `research/video-research/explore-describe-infinity/`.
 
 1. Any rigorous intro analysis for limits; any set theory primer for cardinality.  
 2. Hilbert’s hotel expositions (popular and textbook).  
@@ -279,20 +215,7 @@ Complete list: `research/video-research/explore-describe-infinity/references.md`
 
 ---
 
-## Further directions
-
-If diagonalization felt easy, try proving $$\lvert\mathbb{R}\rvert=\lvert\mathbb{R}\times\mathbb{R}\rvert$$. If philosophy appeals, write a careful comparison of potentialism vs classical set theory—without abandoning formal clarity. If computation appeals, discuss how infinite objects are represented finitely (generators, oracles, streams) in programming.
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/explore-describe-infinity/transcripts/` · status: `research/video-research/explore-describe-infinity/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/explore-describe-infinity_dDl7g_2x74Q_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Infinity Paradoxes - Numberphile](https://www.youtube.com/watch?v=dDl7g_2x74Q) — Numberphile, English. Watch first. “Infinity Paradoxes - Numberphile” orients the lesson’s aim: Distinguish potential infinity (unending process) from actual infinity (a completed set such as $$\mathbb{N}$$).
 - [PHILOSOPHY - Mathematics: Sizes of Infinity, Part 1 (Hilbert's Hotel) (HD)](https://www.youtube.com/watch?v=p1KkXA0vKsQ) — Wireless Philosophy, English. A second pass once the main claim is in view: Distinguish potential infinity (unending process) from actual infinity (a completed set such as $$\mathbb{N}$$).
