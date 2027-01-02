@@ -10,7 +10,7 @@ lesson_type: required
 ---
 When a pianist strikes a C–E–G chord, the speaker cone vibrates along **one single** wiggly pressure curve. Yet your ear—and a smartphone running Shazam—effortlessly pulls the three individual notes back out of that tangled waveform.
 
-That “un-blending a smoothie back into separate fruits” magic is **Fourier Analysis**. Born in the early nineteenth century from Joseph Fourier’s study of heat conduction in a metal bar, the idea of decomposing signals into pure sines and cosines now runs quietly beneath nearly all digital technology: JPEG images, MP3 audio, 4G/5G/Wi-Fi wireless links, and hospital MRI scanners.
+That “un-blending a smoothie back into separate fruits” is **Fourier Analysis**. Born in the early nineteenth century from Joseph Fourier’s study of heat conduction in a metal bar, the idea of decomposing signals into pure sines and cosines now runs quietly beneath nearly all digital technology: JPEG images, MP3 audio, 4G/5G/Wi-Fi wireless links, and hospital MRI scanners.
 
 ---
 
@@ -96,7 +96,7 @@ $$
 Naive evaluation is $$O(N^2)$$. The **Fast Fourier Transform (FFT)** family computes the DFT in $$O(N\log N)$$—one of the most important algorithmic facts of the twentieth century. Real-time audio, broadband communications, large integer multiplication, and scientific computing all ride FFT performance.
 
 **Mechanism.**  
-*Digital signal processing became ubiquitous because frequency-domain algorithms are not only beautiful but cheap enough at scale via the FFT.*
+*Digital signal processing became ubiquitous because frequency-domain algorithms are not only elegant but cheap enough at scale via the FFT.*
 
 **Communications sketch.** Orthogonal frequency-division multiplexing (OFDM)—the workhorse of Wi-Fi and modern cellular physical layers—sends data on many carefully spaced subcarriers that are orthogonal over a symbol period. At the receiver, an FFT separates the subcarriers. Again: industrial RF is Fourier analysis wearing standards documents.
 
@@ -122,7 +122,7 @@ Modern compressed sensing weakens classical sampling under sparsity assumptions�
 
 ### Explanation: From Continuous Sound to MP3/5G—Plus a 4-Point DFT by Hand
 
-Every modern signal pipeline (MP3, JPEG, 5G OFDM, MRI) follows four steps—and you can watch the frequency-domain magic happen by hand on a 4-sample signal $$x = (2, 0, -2, 0)$$:
+Every modern signal pipeline (MP3, JPEG, 5G OFDM, MRI) follows four steps—and you can watch the frequency-domain computation by hand on a 4-sample signal $$x = (2, 0, -2, 0)$$:
 
 1. **Sample above the Nyquist rate:** Sample continuous sound at $$f_s > 2B$$ (e.g., 44.1 kHz for 20 kHz human hearing) so high frequencies do not alias onto low ones.
 2. **Compute the 4-point DFT by hand:** Using $$\omega = e^{-2\pi i/4} = -i$$, the formula $$X_k = \sum_{n=0}^3 x_n (-i)^{kn}$$ gives:

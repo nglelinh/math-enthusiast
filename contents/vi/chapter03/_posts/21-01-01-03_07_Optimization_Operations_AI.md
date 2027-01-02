@@ -12,7 +12,7 @@ Mỗi sáng, một hãng hàng không lớn phải xếp lịch cho hàng trăm 
 
 Nhìn bề ngoài, xếp lịch bay, chia ca trực bệnh viện, điều phối xe giao hàng và huấn luyện trí tuệ nhân tạo có vẻ thuộc về những thế giới hoàn toàn khác nhau. Nhưng dưới con mắt toán học, tất cả chỉ là những chiếc áo khoác khác nhau của **một câu hỏi duy nhất**: *giữa vô vàn phương án hợp lệ thỏa mãn các ràng buộc thực tế, đâu là phương án tốt nhất?*
 
-Bài học này nối tối ưu hóa toán học với vận trù học công nghiệp và việc huấn luyện AI. Chúng ta không đi hết từng thuật toán chi tiết, mà tập trung mở rõ bức tranh để bạn hiểu các bộ giải công nghiệp (LP/MIP solver) và các thuật toán như SGD, Adam thực sự đang làm gì bên trong.
+Bài học này nối tối ưu hóa toán học với vận trù học công nghiệp và việc huấn luyện AI. Chúng ta không đi hết từng thuật toán chi tiết, mà tập trung mở rõ bức tranh để ta hiểu các bộ giải công nghiệp (LP/MIP solver) và các thuật toán như SGD, Adam thực sự đang làm gì bên trong.
 
 **Lộ trình:** bản đồ ngành tối ưu hóa → khuôn mẫu chung → tính lồi → gradient và phương pháp bậc nhất → ràng buộc, nhân tử Lagrange và KKT → quy hoạch tuyến tính (LP) và quy hoạch nguyên (IP) → đối ngẫu → bề mặt không lồi trong học sâu → nhầm lẫn thường gặp.
 
@@ -44,7 +44,7 @@ $$
 
 Với hàm khả vi, điều này tương đương với việc mọi mặt phẳng tiếp tuyến đều nằm dưới đồ thị: $$f(y)\ge f(x)+\langle\nabla f(x),y-x\rangle$$.
 
-**Vì sao tính lồi lại là "điểm mạnh" trong tối ưu?** Hãy tưởng tượng bạn bị bịt mắt thả xuống một vùng núi và chỉ được phép sờ độ dốc dưới chân để bước xuống. Nếu đó là một **chiếc bát lồi**, cứ đi xuống dốc thì *chắc chắn* bạn sẽ tới đúng đáy thấp nhất của cả chiếc bát — **mọi cực tiểu địa phương đều là cực tiểu toàn cục**. Ngược lại, trên một dãy núi không lồi đầy hố nhỏ, bạn rất dễ mắc kẹt ở một thung lũng lưng chừng núi mà tưởng mình đã xuống tới chân núi. Quy hoạch tuyến tính, bình phương tối thiểu, hồi quy logistic và SVM đều là bài toán lồi — đó là lý do chúng chạy cực kỳ ổn định và đáng tin cậy.
+**Vì sao tính lồi lại là "điểm mạnh" trong tối ưu?** Hãy tưởng tượng ta bị bịt mắt thả xuống một vùng núi và chỉ được phép sờ độ dốc dưới chân để bước xuống. Nếu đó là một **chiếc bát lồi**, cứ đi xuống dốc thì *chắc chắn* ta sẽ tới đúng đáy thấp nhất của cả chiếc bát — **mọi cực tiểu địa phương đều là cực tiểu toàn cục**. Ngược lại, trên một dãy núi không lồi đầy hố nhỏ, ta rất dễ mắc kẹt ở một thung lũng lưng chừng núi mà tưởng mình đã xuống tới chân núi. Quy hoạch tuyến tính, bình phương tối thiểu, hồi quy logistic và SVM đều là bài toán lồi — đó là lý do chúng chạy cực kỳ ổn định và đáng tin cậy.
 
 ---
 
@@ -60,7 +60,7 @@ Hướng ngược với gradient là hướng giảm nhanh nhất tại chỗ.
 
 **Ví dụ số về chiếc thung lũng hẹp (tại sao cần Momentum và Adam).** Xét hàm lồi rất đơn giản $$f(x,y) = x^2 + 10y^2$$ (một thung lũng dốc gấp 10 lần theo phương $$y$$ so với phương $$x$$), bắt đầu từ $$(1,1)$$ với $$\nabla f = (2x, 20y) = (2, 20)$$:
 - Nếu chọn bước nhảy hơi lớn $$\eta = 0{,}11$$: tọa độ $$y$$ nhảy từ $$1 \to 1 - 0{,}11(20) = -1{,}2$$ — văng qua bờ bên kia và nổ tung ra vô cực.
-- Nếu chọn bước nhảy nhỏ $$\eta = 0{,}05$$ để $$y$$ không nổ: $$y$$ nhảy về $$0$$ ngay lập tức, nhưng $$x$$ chỉ nhích chậm chạp từ $$1 \to 0{,}9 \to 0{,}81 \dots$$
+- Nếu chọn bước nhảy nhỏ $$\eta = 0{,}05$$ để $$y$$ không nổ: $$y$$ nhảy về $$0$$ ngay lập tức, nhưng $$x$$ chỉ nhích chậm chạp từ $$1 \to 0{,}9 \to 0{,}81 \dots$$.
 
 Các biến thể như **Momentum** (tích lũy quán tính như hòn bi lăn để giảm dao động zíc-zắc) và **Adam** (tự động điều chỉnh bước nhảy riêng cho từng tọa độ dựa trên độ lớn gradient quá khứ) ra đời chính để trị những thung lũng méo mó như vậy.
 
@@ -124,13 +124,13 @@ Cận trên bằng **đúng tuyệt đối** lợi nhuận tại $$(40, 20)$$ �
 
 Trong không gian hàng chục nghìn biến, **phương pháp đơn hình (Simplex)** đi nhảy cóc từ đỉnh này sang đỉnh tốt hơn dọc theo các cạnh đa diện; còn **phương pháp điểm trong (Interior-Point)** đi xuyên thẳng qua ruột đa diện với bảo đảm thời gian đa thức.
 
-**Ứng dụng.** Pha trộn nhiên liệu, lập kế hoạch sản xuất, vận tải, và đặc biệt là bài toán **luồng mạng** trong bài [đồ thị]({{ site.baseurl }}/contents/vi/chapter03/03_06_Graph_Theory_Networks/): ma trận ràng buộc của luồng mạng có tính chất *unimodular hoàn toàn*, khiến mọi đỉnh của đa diện đều tự động có tọa độ nguyên — một món quà cấu trúc tuyệt đẹp.
+**Ứng dụng.** Pha trộn nhiên liệu, lập kế hoạch sản xuất, vận tải, và đặc biệt là bài toán **luồng mạng** trong bài [đồ thị]({{ site.baseurl }}/contents/vi/chapter03/03_06_Graph_Theory_Networks/): ma trận ràng buộc của luồng mạng có tính chất *unimodular hoàn toàn*, khiến mọi đỉnh của đa diện đều tự động có tọa độ nguyên — một tính chất cấu trúc quan trọng.
 
 ---
 
 ## 6. Quy hoạch nguyên: các quyết định rời rạc
 
-Rất nhiều quyết định vận hành không thể chia lẻ: bạn không thể xây $$0{,}6$$ nhà kho hay phân công $$1{,}3$$ tổ bay. Khi biến bị ép là số nguyên hoặc nhị phân $$0/1$$, ta có **quy hoạch nguyên (IP)** hay **quy hoạch nguyên hỗn hợp (MIP)**:
+Rất nhiều quyết định vận hành không thể chia lẻ: ta không thể xây $$0{,}6$$ nhà kho hay phân công $$1{,}3$$ tổ bay. Khi biến bị ép là số nguyên hoặc nhị phân $$0/1$$, ta có **quy hoạch nguyên (IP)** hay **quy hoạch nguyên hỗn hợp (MIP)**:
 
 $$
 \min c^\top x \quad\text{s.t.}\quad Ax\le b,\quad x\in\mathbb{Z}^n.
@@ -150,7 +150,7 @@ Dù MIP tổng quát là NP-khó, các bộ giải công nghiệp hiện đại 
 
 Một trong những ý tưởng đẹp nhất của toán học ứng dụng là **đối ngẫu (duality)**: mọi bài toán tối ưu gốc (ví dụ *tìm cách vận chuyển chi phí thấp nhất*) đều có một "chiếc bóng phản chiếu" gọi là **bài toán đối ngẫu** (*tìm bảng giá cước cao nhất mà đối thủ không thể ép giá thấp hơn*).
 
-- **Đối ngẫu yếu:** mọi nghiệm hợp lệ của bài đối ngẫu đều tạo ra một **cận dưới** cứng rắn cho bài toán cực tiểu gốc. Nếu bài gốc tìm được phương án tốn 10 tỷ, còn bài đối ngẫu chứng minh không phương án nào tốn dưới 9,8 tỷ, bạn biết ngay mình đã sát tối ưu tối đa 2%.
+- **Đối ngẫu yếu:** mọi nghiệm hợp lệ của bài đối ngẫu đều tạo ra một **cận dưới** cứng rắn cho bài toán cực tiểu gốc. Nếu bài gốc tìm được phương án tốn 10 tỷ, còn bài đối ngẫu chứng minh không phương án nào tốn dưới 9,8 tỷ, ta biết ngay mình đã sát tối ưu tối đa 2%.
 - **Đối ngẫu mạnh** (đúng với LP chấp nhận được và bị chặn, cũng như bài toán lồi thỏa điều kiện Slater): hai giá trị tối ưu **bằng nhau tuyệt đối**. Nghiệm đối ngẫu chính là **tờ giấy chứng nhận toán học** khẳng định không ai trên đời tìm được phương án rẻ hơn nữa.
 
 Với bài toán luồng mạng, định lý luồng cực đại – lát cắt cực tiểu chính là đối ngẫu mạnh dưới lớp áo tổ hợp.
@@ -158,7 +158,7 @@ Với bài toán luồng mạng, định lý luồng cực đại – lát cắt
 ### Giải thích: Quy trình 4 bước chọn vũ khí cho một bài toán tối ưu
 
 1. **Dịch bài toán thực tế thành bộ ba $$(x, f, \mathcal{X})$$:** xác định biến quyết định liên tục hay rời rạc $$0/1$$, hàm mục tiêu cần tối tiểu/tối đại, và danh sách ràng buộc cứng.
-2. **Kiểm tra tính lồi của địa hình:** nếu cả $$f$$ và $$\mathcal{X}$$ đều lồi (LP, QP, bình phương tối thiểu, SVM), bạn có bảo đảm mọi cực tiểu địa phương đều là toàn cục và có chứng nhận đối ngẫu.
+2. **Kiểm tra tính lồi của địa hình:** nếu cả $$f$$ và $$\mathcal{X}$$ đều lồi (LP, QP, bình phương tối thiểu, SVM), ta có bảo đảm mọi cực tiểu địa phương đều là toàn cục và có chứng nhận đối ngẫu.
 3. **Chọn thuật toán theo kích thước và cấu trúc:** bài toán vận hành rời rạc hàng trăm nghìn biến → dùng bộ giải LP/MIP (điểm trong + nhánh cận); bài toán học sâu không lồi hàng tỷ tham số → dùng phương pháp bậc nhất ngẫu nhiên (SGD, Momentum, Adam).
 4. **Đọc kết quả vượt ra ngoài con số $$x^*$$:** với LP/lồi, đọc thêm **giá bóng (biến đối ngẫu)** để biết tài nguyên nào đang là nút thắt cổ chai; với học sâu, luôn kiểm chứng nghiệm trên tập validation để tách tối ưu hóa khỏi tổng quát hóa.
 
@@ -170,7 +170,7 @@ Với bài toán luồng mạng, định lý luồng cực đại – lát cắt
 
 Hàm mất mát của mạng nơ-ron sâu là một địa hình **không lồi** cực kỳ phức tạp trong không gian hàng tỷ chiều: đầy điểm yên ngựa (saddle points) và vô số cực tiểu tương đương nhau do hoán vị nơ-ron. Lý thuyết không còn hứa hẹn SGD sẽ tìm ra cực tiểu toàn cục.
 
-Thế nhưng thực nghiệm lại cho thấy một bất ngờ thú vị: trong không gian cực nhiều chiều của các mạng dư thừa tham số (overparameterized), hầu hết điểm dừng cục bộ đều là điểm yên ngựa (có hướng đi xuống để SGD dễ thoát ra) chứ không phải đáy cạn bị kẹt, và những thung lũng phẳng mà SGD tìm được thường tổng quát hóa rất tốt ([Lý thuyết ML]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/), [Toán AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/)). Các kỹ thuật kiến trúc hiện đại như kết nối tắt (**residual connections**) hay chuẩn hóa lớp (**LayerNorm**) thực chất đóng vai trò "làm phẳng bề mặt tối ưu" giúp gradient chảy thông suốt.
+Thế nhưng thực nghiệm lại cho thấy một điều đáng chú ý: trong không gian cực nhiều chiều của các mạng dư thừa tham số (overparameterized), hầu hết điểm dừng cục bộ đều là điểm yên ngựa (có hướng đi xuống để SGD dễ thoát ra) chứ không phải đáy cạn bị kẹt, và những thung lũng phẳng mà SGD tìm được thường tổng quát hóa rất tốt ([Lý thuyết ML]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/), [Toán AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/)). Các kỹ thuật kiến trúc hiện đại như kết nối tắt (**residual connections**) hay chuẩn hóa lớp (**LayerNorm**) thực chất đóng vai trò "làm phẳng bề mặt tối ưu" giúp gradient chảy thông suốt.
 
 **Nói thật.** "Huấn luyện bằng Adam" không phải một chứng minh tối ưu. Đó là một quy trình kỹ thuật hiệu quả để hạ rủi ro thực nghiệm, luôn cần đi kèm kiểm tra trên tập validation độc lập.
 

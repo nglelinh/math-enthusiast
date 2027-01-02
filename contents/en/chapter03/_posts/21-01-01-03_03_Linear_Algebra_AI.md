@@ -49,7 +49,7 @@ still a single affine map. **With** $$\sigma$$, composition becomes highly expre
 
 ## 3. Depth, features, and representation
 
-Early layers in vision models respond to edges and textures; later layers respond to parts and objects—empirically, not by magic. Algebraically, each layer re-embeds the previous representation:
+Early layers in vision models respond to edges and textures; later layers respond to parts and objects—empirically, not by design. Algebraically, each layer re-embeds the previous representation:
 
 $$
 h^{(\ell+1)} = \sigma\bigl(W^{(\ell)} h^{(\ell)} + b^{(\ell)}\bigr).
@@ -81,7 +81,7 @@ Why can a 2-layer neural network separate patterns that no single straight line 
    - $$x = (1,0) \;\mapsto\; W_1 x + b_1 = (1, 0) \;\xrightarrow{\mathrm{ReLU}}\; h = (1, 0)$$.
    - $$x = (0,1) \;\mapsto\; W_1 x + b_1 = (1, 0) \;\xrightarrow{\mathrm{ReLU}}\; h = (1, 0)$$.
    - $$x = (1,1) \;\mapsto\; W_1 x + b_1 = (2, 1) \;\xrightarrow{\mathrm{ReLU}}\; h = (2, 1)$$.
-   Notice the geometric miracle: **ReLU collapsed the two class-1 points $$(1,0)$$ and $$(0,1)$$ onto the exact same point $$(1,0)$$, while lifting $$(1,1)$$ off the horizontal axis to $$(2,1)$$**
+   Notice the geometric effect: **ReLU collapsed the two class-1 points $$(1,0)$$ and $$(0,1)$$ onto the exact same point $$(1,0)$$, while lifting $$(1,1)$$ off the horizontal axis to $$(2,1)$$**
 3. **Layer 2 — A single linear readout now solves it cleanly:** Take $$w_2 = (1, -2)$$ (zero bias) and compute $$y = w_2 h$$:
    - At $$(0,0)$$: $$1(0) - 2(0) = 0$$.
    - At $$(1,0)$$ and $$(0,1)$$: $$1(1) - 2(0) = 1$$.

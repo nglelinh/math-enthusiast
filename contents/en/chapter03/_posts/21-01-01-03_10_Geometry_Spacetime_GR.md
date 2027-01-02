@@ -68,7 +68,7 @@ where $$G_{\mu\nu}$$ is the Einstein tensor built from the metric’s curvature,
 
 In vacuum ($$T=0$$), one studies Ricci-flat metrics; Schwarzschild and Kerr black-hole solutions live in this world (with suitable asymptotics and symmetry).
 
-**PDE character.** Einstein’s equation is a nonlinear system for the metric. Well-posedness of the Cauchy problem, stability of black holes, and cosmic censorship are major mathematical GR programs—some with spectacular recent progress, some still open.
+**PDE character.** Einstein’s equation is a nonlinear system for the metric. Well-posedness of the Cauchy problem, stability of black holes, and cosmic censorship are major mathematical GR programs—some with major recent progress, some still open.
 
 ---
 

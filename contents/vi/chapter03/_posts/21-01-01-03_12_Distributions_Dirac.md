@@ -7,11 +7,11 @@ lang: vi
 categories:
 - chapter03
 ---
-Năm 1930, khi viết cuốn sách kinh điển về cơ học lượng tử, nhà vật lý Paul Dirac thản nhiên giới thiệu một "hàm số" kỳ quái ký hiệu là $$\delta(x)$$: nó bằng $$0$$ ở mọi điểm khác $$0$$, vọt lên $$+\infty$$ ngay tại $$x=0$$, thế nhưng diện tích nằm dưới chiếc gai nhọn vô hạn ấy lại bằng đúng $$1$$
+Năm 1930, khi viết cuốn sách kinh điển về cơ học lượng tử, nhà vật lý Paul Dirac thản nhiên giới thiệu một "hàm số" kỳ quái ký hiệu là $$\delta(x)$$: nó bằng $$0$$ ở mọi điểm khác $$0$$, vọt lên $$+\infty$$ ngay tại $$x=0$$, thế nhưng diện tích nằm dưới chiếc gai nhọn vô hạn ấy lại bằng đúng $$1$$.
 
-Các nhà toán học giải tích cổ điển lập tức phản đối kịch liệt: theo lý thuyết tích phân Lebesgue chặt chẽ, một hàm số bằng $$0$$ khắp nơi trừ đúng một điểm *bắt buộc* phải có tích phân bằng $$0$$, tuyệt đối không thể bằng $$1$$ Thế nhưng trớ trêu thay, "hàm bất hợp lệ" của Dirac lại hoạt động mượt mà đến kinh ngạc — không chỉ trong cơ học lượng tử mà còn trong toàn bộ kỹ thuật điện, xử lý tín hiệu và điện từ học.
+Các nhà toán học giải tích cổ điển lập tức phản đối kịch liệt: theo lý thuyết tích phân Lebesgue chặt chẽ, một hàm số bằng $$0$$ khắp nơi trừ đúng một điểm *bắt buộc* phải có tích phân bằng $$0$$, tuyệt đối không thể bằng $$1$$. Thế nhưng trớ trêu thay, "hàm bất hợp lệ" của Dirac lại hoạt động rất nhất quán, không chỉ trong cơ học lượng tử mà còn trong toàn bộ kỹ thuật điện, xử lý tín hiệu và điện từ học.
 
-Hai mươi năm sau, nhà toán học Pháp Laurent Schwartz đã giành Huy chương Fields (1950) khi chứng minh rằng Dirac không hề phá vỡ toán học — ông chỉ vô tình mở cánh cửa bước vào một thế giới rộng lớn hơn hàm số thông thường: **Lý thuyết phân bố (hay hàm suy rộng)**. Trong thế giới mới ấy, mọi hàm khả tích địa phương đều có đạo hàm đến vô hạn cấp, xung Dirac $$\delta$$ trở thành một đối tượng hoàn toàn hợp pháp, và biến đổi Fourier được giải phóng khỏi những điều kiện hội tụ chật hẹp.
+Hai mươi năm sau, nhà toán học Pháp Laurent Schwartz đã giành Huy chương Fields (1950) khi chứng minh rằng Dirac không hề phá vỡ toán học: ông chỉ vô tình mở cánh cửa bước vào một thế giới rộng lớn hơn hàm số thông thường: **Lý thuyết phân bố (hay hàm suy rộng)**. Trong thế giới mới ấy, mọi hàm khả tích địa phương đều có đạo hàm đến vô hạn cấp, xung Dirac $$\delta$$ trở thành một đối tượng hoàn toàn hợp pháp, và biến đổi Fourier được giải phóng khỏi những điều kiện hội tụ chật hẹp.
 
 Đây là bài mở đầu cho mạch Liên kết về chủ đề "kiểm soát cái vô hạn": **vật lý cần gì, toán học cung cấp gì, và đâu là ranh giới an toàn khi tính toán**. Nên đọc kèm [Fourier]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/), [Hilbert / cơ học lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/), và [bài tổng quan về vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).
 
@@ -21,15 +21,15 @@ Hai mươi năm sau, nhà toán học Pháp Laurent Schwartz đã giành Huy ch�
 
 Lực xung khi vợt tennis đập vào bóng, mật độ điện tích của một hạt điểm, **hàm Green**, hay "trạng thái riêng của vị trí" trong cơ học lượng tử đều vượt khỏi phạm vi hàm số cổ điển.
 
-**Ví dụ trực quan trong kỹ thuật âm thanh (Đáp ứng xung).** Làm sao một kỹ sư âm thanh đo được đặc tính vang dội của một nhà hát lớn để giả lập nó trong phần mềm? Họ nổ một quả bóng bay (một tiếng nổ cực ngắn xấp xỉ xung Dirac $$\delta(t)$$) rồi ghi âm lại tiếng vọng — đó chính là **đáp ứng xung** $$h(t)$$ (hay hàm Green của hệ). Vì mọi bản nhạc $$u(t)$$ đều có thể xem là tổng của vô số xung $$\delta$$ dịch chuyển nối tiếp nhau, âm thanh phát ra trong nhà hát chỉ đơn giản là phép **tích chập** $$u * h$$ Tương tự trong PDE, nếu tìm được hàm Green $$G$$ thỏa mãn $$-\Delta G = \delta$$, ta giải được phương trình Poisson $$-\Delta u = f$$ cho *mọi* nguồn $$f$$ chỉ bằng tích chập $$u = G * f$$.
+**Ví dụ trực quan trong kỹ thuật âm thanh (Đáp ứng xung).** Làm sao một kỹ sư âm thanh đo được đặc tính vang dội của một nhà hát lớn để giả lập nó trong phần mềm? Họ nổ một quả bóng bay (một tiếng nổ cực ngắn xấp xỉ xung Dirac $$\delta(t)$$) rồi ghi âm lại tiếng vọng. Đó chính là **đáp ứng xung** $$h(t)$$ (hay hàm Green của hệ). Vì mọi bản nhạc $$u(t)$$ đều có thể xem là tổng của vô số xung $$\delta$$ dịch chuyển nối tiếp nhau, âm thanh phát ra trong nhà hát chỉ đơn giản là phép **tích chập** $$u * h$$. Tương tự trong PDE, nếu tìm được hàm Green $$G$$ thỏa mãn $$-\Delta G = \delta$$, ta giải được phương trình Poisson $$-\Delta u = f$$ cho *mọi* nguồn $$f$$ chỉ bằng tích chập $$u = G * f$$.
 
-Ký hiệu Dirac giúp viết gọn những điều đó một cách thần kỳ. Cái giá phải trả là câu "$$\delta$$ là một hàm số" bị sai về mặt logic cổ điển. Cách giải quyết của toán học là **nâng cấp khái niệm đối tượng**, chứ không cố ép $$\delta$$ vào $$L^1$$.
+Ký hiệu Dirac giúp viết gọn những điều đó một cách gọn gàng. Cái giá phải trả là câu "$$\delta$$ là một hàm số" bị sai về mặt logic cổ điển. Cách giải quyết của toán học là **nâng cấp khái niệm đối tượng**, chứ không cố ép $$\delta$$ vào $$L^1$$.
 
 ---
 
 ## 2. Hàm thử và phân bố
 
-Cố định một tập mở $$\Omega\subset\mathbb{R}^n$$. **Không gian hàm thử** $$\mathcal{D}(\Omega)=C_c^\infty(\Omega)$$ gồm tất cả các hàm trơn vô hạn lần và bằng $$0$$ ở bên ngoài một tập đóng bị chặn (giá compact) — bạn có thể xem mỗi $$\varphi\in\mathcal{D}(\Omega)$$ như một "cảm biến đo đạc cực kỳ êm dịu" tắt hẳn ở xa.
+Cố định một tập mở $$\Omega\subset\mathbb{R}^n$$. **Không gian hàm thử** $$\mathcal{D}(\Omega)=C_c^\infty(\Omega)$$ gồm tất cả các hàm trơn vô hạn lần và bằng $$0$$ ở bên ngoài một tập đóng bị chặn (giá compact). Ta có thể xem mỗi $$\varphi\in\mathcal{D}(\Omega)$$ như một "cảm biến đo đạc cực kỳ êm dịu" tắt hẳn ở xa.
 
 Một **phân bố** $$T\in\mathcal{D}'(\Omega)$$ là một phiếm hàm tuyến tính liên tục $$T:\mathcal{D}(\Omega)\to\mathbb{C}$$.
 
@@ -82,7 +82,7 @@ Vậy $$(\lvert x \rvert)' = \mathrm{sgn}(x) = 2H(x) - 1$$ (hàm dấu nhảy b�
 $$
 (\lvert x \rvert)'' = \bigl(2H(x) - 1\bigr)' = 2\delta_0!
 $$
-Hệ quả tuyệt đẹp: hàm $$G(x) = -\frac{1}{2}\lvert x \rvert$$ chính là nghiệm cơ bản (hàm Green) của phương trình $$-u'' = \delta_0$$ trên trục số — một hàm gãy góc hoàn toàn hợp lệ theo nghĩa phân bố.
+Hệ quả: hàm $$G(x) = -\frac{1}{2}\lvert x \rvert$$ chính là nghiệm cơ bản (hàm Green) của phương trình $$-u'' = \delta_0$$ trên trục số, một hàm gãy góc hoàn toàn hợp lệ theo nghĩa phân bố.
 
 ### Giải thích: Lý thuyết phân bố "cứu" phép tính của Dirac theo 4 bước nào?
 
@@ -91,7 +91,7 @@ Hệ quả tuyệt đẹp: hàm $$G(x) = -\frac{1}{2}\lvert x \rvert$$ chính l�
 3. **Mở rộng biến đổi Fourier sang không gian đối ngẫu $$\mathcal{S}'$$:** nhờ chọn hàm thử giảm nhanh (không gian Schwartz $$\mathcal{S}$$), ta tính được biến đổi Fourier của cả xung $$\delta$$ ($$\widehat{\delta_0}=1$$) lẫn sóng thuần túy.
 4. **Vạch rõ ranh giới an toàn:** mọi phép toán **tuyến tính** với hệ số trơn đều hợp lệ 100%; nhưng **nhân hai phân bố kỳ dị** (như $$\delta^2$$) là vùng cấm trừ khi có thêm điều kiện giải tích vi địa phương hoặc tái chuẩn hóa.
 
-**Kiểm tra nhanh.** Nghiệm yếu trong $$\mathcal{D}'$$ không phải là "nghiệm gần đúng kém chất lượng" — đó là ngôn ngữ chính xác làm nền cho phương pháp phần tử hữu hạn (FEM) và bài toán Thiên niên kỷ [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/).
+**Kiểm tra nhanh.** Nghiệm yếu trong $$\mathcal{D}'$$ không phải là "nghiệm gần đúng kém chất lượng"; đó là ngôn ngữ chính xác làm nền cho phương pháp phần tử hữu hạn (FEM) và bài toán Thiên niên kỷ [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/).
 
 ### Video ngắn: Xung Dirac: giới hạn của hình chuông
 
@@ -117,9 +117,9 @@ Giải tích vi địa phương (khái niệm **tập sóng trước — wavefro
 
 ## 5. Phân bố tăng chậm và biến đổi Fourier
 
-Trong giải tích cổ điển, biến đổi Fourier đòi hỏi hàm phải khả tích ($$f \in L^1$$) — nên thậm chí một hàm hằng $$f(x)=1$$ hay sóng sin $$\cos(x)$$ thuần túy cũng không có biến đổi Fourier cổ điển.
+Trong giải tích cổ điển, biến đổi Fourier đòi hỏi hàm phải khả tích ($$f \in L^1$$), nên thậm chí một hàm hằng $$f(x)=1$$ hay sóng sin $$\cos(x)$$ thuần túy cũng không có biến đổi Fourier cổ điển.
 
-Giải pháp của Schwartz là chọn không gian hàm thử rộng hơn một chút gọi là **không gian Schwartz $$\mathcal{S}$$** (các hàm trơn giảm nhanh hơn mọi lũy thừa khi $$\lvert x\rvert \to \infty$$, như hàm Gauss $$e^{-x^2}$$). Biến đổi Fourier biến $$\mathcal{S}$$ thành chính $$\mathcal{S}$$. Không gian đối ngẫu $$\mathcal{S}'$$ gồm các **phân bố tăng chậm (tempered distributions)** — bao trùm cả đa thức, sóng sin/cosin lẫn xung $$\delta$$
+Giải pháp của Schwartz là chọn không gian hàm thử rộng hơn một chút gọi là **không gian Schwartz $$\mathcal{S}$$** (các hàm trơn giảm nhanh hơn mọi lũy thừa khi $$\lvert x\rvert \to \infty$$, như hàm Gauss $$e^{-x^2}$$). Biến đổi Fourier biến $$\mathcal{S}$$ thành chính $$\mathcal{S}$$. Không gian đối ngẫu $$\mathcal{S}'$$ gồm các **phân bố tăng chậm (tempered distributions)**, bao trùm cả đa thức, sóng sin/cosin lẫn xung $$\delta$$.
 
 Bằng định nghĩa đối ngẫu $$\langle \widehat{T}, \varphi \rangle = \langle T, \widehat{\varphi} \rangle$$, ta thu ngay đẳng thức kinh điển của kỹ thuật tín hiệu:
 
@@ -127,7 +127,7 @@ $$
 \widehat{\delta_0}(\xi) = 1 \qquad \text{và} \qquad \widehat{1}(\xi) = \delta_0(\xi).
 $$
 
-Ý nghĩa vật lý tuyệt đẹp: một tiếng nổ siêu ngắn $$\delta(t)$$ chứa **đều tất cả mọi tần số** với biên độ bằng $$1$$; ngược lại một tín hiệu hằng bất biến theo thời gian chỉ tập trung toàn bộ năng lượng tại đúng tần số $$0$$ ([Fourier]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/)).
+Ý nghĩa vật lý: một tiếng nổ siêu ngắn $$\delta(t)$$ chứa **đều tất cả mọi tần số** với biên độ bằng $$1$$; ngược lại một tín hiệu hằng bất biến theo thời gian chỉ tập trung toàn bộ năng lượng tại đúng tần số $$0$$ ([Fourier]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/)).
 
 ---
 

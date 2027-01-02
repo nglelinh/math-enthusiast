@@ -27,7 +27,7 @@ Một đồ thị $$G=(V,E)$$ gồm tập đỉnh $$V$$ và tập cạnh $$E$$ (
 **Ý chính.** *Khi câu hỏi "cái gì nối với cái gì" quan trọng hơn câu hỏi "nằm ở đâu trong không gian", ngôn ngữ đồ thị là hệ tọa độ phù hợp.*
 </div>
 
-Biểu diễn đồ thị bằng **ma trận kề** $$A$$ ($$A_{ij}=1$$ nếu có cạnh nối $$i$$ tới $$j$$) mở ra một phép màu đại số: phần tử $$(i,j)$$ của lũy thừa $$A^k$$ đếm *chính xác* số đường đi có độ dài $$k$$ bước từ $$i$$ tới $$j$$
+Biểu diễn đồ thị bằng **ma trận kề** $$A$$ ($$A_{ij}=1$$ nếu có cạnh nối $$i$$ tới $$j$$) mở ra một tính chất đại số: phần tử $$(i,j)$$ của lũy thừa $$A^k$$ đếm *chính xác* số đường đi có độ dài $$k$$ bước từ $$i$$ tới $$j$$
 
 ---
 
@@ -35,7 +35,7 @@ Biểu diễn đồ thị bằng **ma trận kề** $$A$$ ($$A_{ij}=1$$ nếu c�
 
 **Khoảng cách** $$d(u,v)$$ là tổng trọng số nhỏ nhất của đường đi từ $$u$$ đến $$v$$. **Tính liên thông** hỏi mọi cặp đỉnh có thể đi tới nhau hay không. Những cạnh hay đỉnh mà chỉ cần cắt bỏ là đồ thị bị đứt đôi gọi là **cầu (bridge)** và **đỉnh khớp (articulation point)** — trong kỹ thuật viễn thông và điện lực, đây chính là các điểm lỗi đơn (single points of failure) bắt buộc phải có phương án dự phòng.
 
-**Vì sao không thể chỉ đếm số bước?** Hãy tưởng tượng bạn đi từ nhà tới sân bay: tuyến đường thẳng xuyên trung tâm chỉ qua 1 giao lộ nhưng kẹt xe mất 45 phút; tuyến đường vành đai qua 3 giao lộ nhưng chạy thông thoáng chỉ mất 20 phút. Nếu không có trọng số, tìm kiếm theo chiều rộng (**BFS**) chọn tuyến 1 bước. Khi gắn trọng số thời gian, **thuật toán Dijkstra** (lõi của Google Maps và giao thức định tuyến OSPF trên Internet) và **A\*** (kết hợp thêm ước lượng khoảng cách chim bay để tìm nhanh hơn nhiều lần) luôn chọn tuyến 20 phút. Với mạng có trọng số âm (như chênh lệch tỉ giá tiền tệ để tìm cơ hội kinh doanh chênh lệch giá), ta dùng **Bellman–Ford**.
+**Vì sao không thể chỉ đếm số bước?** Hãy tưởng tượng ta đi từ nhà tới sân bay: tuyến đường thẳng xuyên trung tâm chỉ qua 1 giao lộ nhưng kẹt xe mất 45 phút; tuyến đường vành đai qua 3 giao lộ nhưng chạy thông thoáng chỉ mất 20 phút. Nếu không có trọng số, tìm kiếm theo chiều rộng (**BFS**) chọn tuyến 1 bước. Khi gắn trọng số thời gian, **thuật toán Dijkstra** (lõi của Google Maps và giao thức định tuyến OSPF trên Internet) và **A\*** (kết hợp thêm ước lượng khoảng cách chim bay để tìm nhanh hơn nhiều lần) luôn chọn tuyến 20 phút. Với mạng có trọng số âm (như chênh lệch tỉ giá tiền tệ để tìm cơ hội kinh doanh chênh lệch giá), ta dùng **Bellman–Ford**.
 
 <div class="textbook-statement" markdown="1">
 **Ý chính.** *Định tuyến là tìm kiếm tối ưu trên đồ thị; "đường tốt nhất" là một bài toán tối ưu tổ hợp được đặt đúng, không phải chuyện nhìn bản đồ cho đẹp.*
@@ -73,7 +73,7 @@ $$
 $$
 </div>
 
-**Ví dụ số trực quan.** Giả sử bạn chuyển hàng từ kho $$s$$ đến cảng $$t$$ qua hai trạm trung chuyển $$A, B$$: đường $$s\to A$$ chở tối đa 10 tấn/ngày, $$s\to B$$ chở tối đa 10 tấn/ngày, nhưng từ $$A\to t$$ cầu yếu chỉ chịu 3 tấn/ngày và $$B\to t$$ chịu 2 tấn/ngày. Dù hai đường đầu rất rộng, lát cắt tách $$\{s,A,B\}$$ khỏi $$\{t\}$$ có tổng dung lượng chỉ là $$3+2=5$$ tấn/ngày. Vì vậy không tài nào chuyển quá 5 tấn/ngày — và lát cắt cực tiểu chính là **chứng nhận toán học** chỉ đích danh nút thắt cổ chai cần nâng cấp.
+**Ví dụ số trực quan.** Giả sử ta chuyển hàng từ kho $$s$$ đến cảng $$t$$ qua hai trạm trung chuyển $$A, B$$: đường $$s\to A$$ chở tối đa 10 tấn/ngày, $$s\to B$$ chở tối đa 10 tấn/ngày, nhưng từ $$A\to t$$ cầu yếu chỉ chịu 3 tấn/ngày và $$B\to t$$ chịu 2 tấn/ngày. Dù hai đường đầu rất rộng, lát cắt tách $$\{s,A,B\}$$ khỏi $$\{t\}$$ có tổng dung lượng chỉ là $$3+2=5$$ tấn/ngày. Vì vậy không tài nào chuyển quá 5 tấn/ngày — và lát cắt cực tiểu chính là **chứng nhận toán học** chỉ đích danh nút thắt cổ chai cần nâng cấp.
 
 Định lý này không chỉ dành cho đường ống: bài toán **ghép cặp tối ưu** trên đồ thị hai phía (ghép tài xế với hành khách, ghép sinh viên với ký túc xá) và **phân tách nền/vật thể trong ảnh (graph cut)** đều quy gọn về tìm luồng cực đại. Nó mang đúng tinh thần đối ngẫu trong bài [tối ưu hóa]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/).
 
@@ -133,7 +133,7 @@ Lặp tiếp vài chục vòng, vector hội tụ về điểm cố định $$\p
 **Ý chính.** *Mức độ quan trọng toàn cục nảy sinh tự nhiên từ cấu trúc liên kết cục bộ, thông qua vector riêng trội của một ma trận thưa khổng lồ, chứ không cần con người chấm điểm bằng tay.*
 </div>
 
-Các biến thể như **PageRank cá nhân hóa** (teleport ưu tiên về tập nút bạn thích) ngày nay vẫn được dùng rộng rãi trong gợi ý bạn bè và sản phẩm.
+Các biến thể như **PageRank cá nhân hóa** (teleport ưu tiên về tập nút ta thích) ngày nay vẫn được dùng rộng rãi trong gợi ý bạn bè và sản phẩm.
 
 ---
 
@@ -147,7 +147,7 @@ $$
 L = \begin{pmatrix} 1 & -1 & 0 \\ -1 & 2 & -1 \\ 0 & -1 & 1 \end{pmatrix}.
 $$
 
-Với bất kỳ hàm gán giá trị $$x = (x_1, x_2, x_3)$$ lên các đỉnh, dạng toàn phương của $$L$$ có công thức cực kỳ đẹp mắt:
+Với bất kỳ hàm gán giá trị $$x = (x_1, x_2, x_3)$$ lên các đỉnh, dạng toàn phương của $$L$$ có công thức gọn:
 
 $$
 x^\top Lx=\sum_{ij\in E}(x_i-x_j)^2.

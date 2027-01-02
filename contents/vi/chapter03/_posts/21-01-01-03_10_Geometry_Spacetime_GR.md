@@ -7,7 +7,7 @@ lang: vi
 categories:
 - chapter03
 ---
-Ngay lúc này, ở độ cao hơn 20.000 km phía trên đầu bạn, hàng chục vệ tinh GPS đang bay quanh Trái Đất với vận tốc khoảng 14.000 km/giờ. Mỗi vệ tinh mang theo một đồng hồ nguyên tử siêu chính xác để phát tín hiệu định vị xuống điện thoại của bạn. Một sự thật ít người ngờ tới: nếu các kỹ sư không lập trình **phương trình không–thời gian cong của Einstein** vào hệ thống GPS, đồng hồ trên vệ tinh sẽ chạy nhanh hơn đồng hồ dưới mặt đất khoảng 38 micro-giây mỗi ngày — và chỉ sau 24 giờ, bản đồ trên điện thoại bạn sẽ định vị **sai lệch tới hơn 11 kilômét**.
+Ngay lúc này, ở độ cao hơn 20.000 km phía trên đầu ta, hàng chục vệ tinh GPS đang bay quanh Trái Đất với vận tốc khoảng 14.000 km/giờ. Mỗi vệ tinh mang theo một đồng hồ nguyên tử siêu chính xác để phát tín hiệu định vị xuống điện thoại. Một sự thật ít người ngờ tới: nếu các kỹ sư không lập trình **phương trình không–thời gian cong của Einstein** vào hệ thống GPS, đồng hồ trên vệ tinh sẽ chạy nhanh hơn đồng hồ dưới mặt đất khoảng 38 micro-giây mỗi ngày — và chỉ sau 24 giờ, bản đồ trên điện thoại sẽ định vị **sai lệch tới hơn 11 kilômét**.
 
 Trước năm 1915, Isaac Newton xem hấp dẫn là một "lực kéo vô hình" truyền tức thời xuyên qua không gian phẳng tuyệt đối. **Thuyết tương đối rộng (GR)** của Albert Einstein đã đảo lộn hoàn toàn bức tranh đó bằng một cú nhảy hình học táo bạo: không có "sợi dây vô hình" nào kéo Trái Đất quanh Mặt Trời cả. Vật chất và năng lượng làm **cong chính tấm vải không–thời gian**, còn hành tinh, quả táo rơi hay tia sáng chỉ đơn giản đang đi theo con đường "thẳng nhất có thể" (**đường trắc địa**) trong hình học cong ấy.
 
@@ -39,7 +39,7 @@ Năm 1907, Einstein có cái ông gọi là "ý nghĩ hạnh phúc nhất đời
 
 Từ **nguyên lý tương đương** đó, Einstein rút ra bước ngoặt: *tại một vùng đủ nhỏ, ta không thể phân biệt rơi tự do trong trường hấp dẫn với việc trôi lơ lửng trong không gian phẳng.* Vậy thì dấu vết thật sự, không thể xóa nhòa của hấp dẫn nằm ở đâu?
 
-**Trực giác về lực thủy triều = Độ cong.** Hãy thả hai quả táo cách nhau 1 mét rơi tự do về phía Trái Đất. Vì cả hai đều hướng về **tâm Trái Đất**, quỹ đạo của chúng không song song mãi mà sẽ **xích lại gần nhau dần** (tương tự hai người đi thẳng từ Xích Đạo về Bắc Cực.). Hiện tượng các quỹ đạo rơi tự do lân cận tự kéo sát vào nhau hoặc tách xa nhau đó gọi là **lực thủy triều** — và trong ngôn ngữ hình học, đó chính là định nghĩa của **độ cong không–thời gian**.
+**Trực giác về lực thủy triều = Độ cong.** Hãy thả hai quả táo cách nhau 1 mét rơi tự do về phía Trái Đất. Vì cả hai đều hướng về **tâm Trái Đất**, quỹ đạo của chúng không song song mãi mà sẽ **xích lại gần nhau dần** (tương tự hai người đi thẳng từ Xích Đạo về Bắc Cực). Hiện tượng các quỹ đạo rơi tự do lân cận tự kéo sát vào nhau hoặc tách xa nhau đó gọi là **lực thủy triều** — và trong ngôn ngữ hình học, đó chính là định nghĩa của **độ cong không–thời gian**.
 
 ---
 
@@ -105,7 +105,7 @@ trong đó $$r_s = \frac{2GM}{c^2}$$ là bán kính Schwarzschild. Hãy tính ta
 $$
 r_s = \frac{2 \times (6{,}67\times 10^{-11}) \times (6\times 10^{24})}{(3\times 10^8)^2} \approx 0{,}0089\text{ m} \approx 9\text{ mm}
 $$
-(nếu ép toàn bộ Trái Đất nhỏ bằng một viên bi đường kính 1,8 cm, nó sẽ trở thành lỗ đen.).
+(nếu ép toàn bộ Trái Đất nhỏ bằng một viên bi đường kính 1,8 cm, nó sẽ trở thành lỗ đen).
 2. **Đọc nhịp đồng hồ tại độ cao $$r$$:** với đồng hồ đứng yên ($$dr=d\theta=d\phi=0$$), thành phần thời gian của metric cho:
 $$
 d\tau = \sqrt{1 - \frac{r_s}{r}}\,dt \approx \left(1 - \frac{r_s}{2r}\right)dt.
@@ -120,7 +120,7 @@ $$
 Trừ đi hiệu ứng chạy chậm $$-7\text{ }\mu\text{s/ngày}$$ do tốc độ bay ~14.000 km/h của thuyết tương đối hẹp, đồng hồ GPS chạy nhanh hơn mặt đất **$$+38\text{ }\mu\text{s/ngày}$$**. Nhân với tốc độ ánh sáng $$c \approx 300\text{ m}/\mu\text{s}$$, nếu không hiệu chỉnh GR, bản đồ sẽ trôi **$$38 \times 300 \approx 11{,}4\text{ km}$$ mỗi ngày**.
 
 - **Ánh sáng bị lệch & Thấu kính hấp dẫn:** tia sáng đi theo đường trắc địa không ($$ds^2=0$$) nên tự uốn cong khi lướt qua gần Mặt Trời hay một cụm thiên hà — được Eddington xác nhận năm 1919 và nay trở thành "kính thiên văn tự nhiên" giúp kính James Webb quan sát các thiên hà sơ khai.
-- **Sóng hấp dẫn:** những gợn sóng nhỏ của chính metric $$g_{\mu\nu}$$ lan truyền với tốc độ ánh sáng $$c$$. Năm 2015, đài quan sát LIGO lần đầu đo được sóng hấp dẫn từ hai lỗ đen sáp nhập cách Trái Đất 1,3 tỷ năm ánh sáng, với độ co giãn cực nhỏ cỡ $$10^{-21}$$ (tương đương đo sự thay đổi chiều dài nhỏ hơn 1/1.000 đường kính một hạt proton trên cánh tay laser dài 4 km.).
+- **Sóng hấp dẫn:** những gợn sóng nhỏ của chính metric $$g_{\mu\nu}$$ lan truyền với tốc độ ánh sáng $$c$$. Năm 2015, đài quan sát LIGO lần đầu đo được sóng hấp dẫn từ hai lỗ đen sáp nhập cách Trái Đất 1,3 tỷ năm ánh sáng, với độ co giãn cực nhỏ cỡ $$10^{-21}$$ (tương đương đo sự thay đổi chiều dài nhỏ hơn 1/1.000 đường kính một hạt proton trên cánh tay laser dài 4 km).
 - **Vũ trụ học:** áp dụng phương trình Einstein cho vũ trụ đồng nhất và đẳng hướng (metric FLRW), toàn bộ hệ PDE rút gọn thành các ODE Friedmann mô tả sự giãn nở của vũ trụ từ Big Bang.
 
 Mỗi hiện tượng trên đều là một **cơ chế định lượng** đi thẳng từ hình học đến con số đo đạc được, không phải phép ví von văn chương.
@@ -137,7 +137,7 @@ Mỗi hiện tượng trên đều là một **cơ chế định lượng** đi 
 | Tôpô vi phân | Tôpô của chân trời sự kiện, định lý khối lượng dương |
 | Giải tích hình học | Tính ổn định của nghiệm Kerr, sóng phi tuyến trên nền lỗ đen |
 
-GR vừa là một **ứng dụng của hình học làm thay đổi tận gốc vật lý**, vừa **nuôi dưỡng những chương trình nghiên cứu toán học thuần túy** đồ sộ (như chứng minh Định lý Khối lượng Dương của Schoen–Yau và Witten). Đây chính là tương tác hai chiều tuyệt đẹp mà Chương 3 nhấn mạnh.
+GR vừa là một **ứng dụng của hình học làm thay đổi tận gốc vật lý**, vừa **nuôi dưỡng những chương trình nghiên cứu toán học thuần túy** đồ sộ (như chứng minh Định lý Khối lượng Dương của Schoen–Yau và Witten). Đây chính là tương tác hai chiều mà Chương 3 nhấn mạnh.
 
 ---
 

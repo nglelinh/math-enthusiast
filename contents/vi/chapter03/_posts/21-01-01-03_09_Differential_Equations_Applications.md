@@ -107,7 +107,7 @@ Video dài khoảng 3 phút 25 giây. Nội dung: tách biến $$\dfrac{dP}{P(1-
 
 ## 6. Phi tuyến: vì sao hiếm khi có nghiệm tường minh
 
-Khi phương trình trở nên phi tuyến, nguyên lý chồng chất biến mất — tổng hai nghiệm không còn là nghiệm nữa, và những hiện tượng kỳ thú bậc nhất của tự nhiên lập tức xuất hiện: **rẽ nhánh** (thay đổi nhẹ một tham số làm hành vi hệ đổi đột ngột), **chu trình giới hạn** (nhịp tim tự duy trì ổn định), **hoa văn Turing** (vằn ngựa vằn từ phương trình phản ứng – khuếch tán), **sóng xung kích** (tắc đường cao tốc hay sóng nổ máy bay), và **hỗn loạn tất định (chaos)**.
+Khi phương trình trở nên phi tuyến, nguyên lý chồng chất biến mất — tổng hai nghiệm không còn là nghiệm nữa, và những hiện tượng quan trọng của tự nhiên lập tức xuất hiện: **rẽ nhánh** (thay đổi nhẹ một tham số làm hành vi hệ đổi đột ngột), **chu trình giới hạn** (nhịp tim tự duy trì ổn định), **hoa văn Turing** (vằn ngựa vằn từ phương trình phản ứng – khuếch tán), **sóng xung kích** (tắc đường cao tốc hay sóng nổ máy bay), và **hỗn loạn tất định (chaos)**.
 
 **Ví dụ về hỗn loạn (Hệ Lorenz và giới hạn dự báo thời tiết).** Năm 1963, Edward Lorenz rút gọn mô hình đối lưu khí quyển xuống chỉ còn **3 ODE phi tuyến** hoàn toàn tất định. Ấy vậy mà chỉ cần làm tròn điều kiện ban đầu ở chữ số thập phân thứ 6 ($$0{,}506127$$ thành $$0{,}506$$), hai quỹ đạo chỉ sau vài ngày đã tách nhau ra hoàn toàn khác biệt. Đó là lý do toán học sâu xa khiến dự báo thời tiết chi tiết từng giờ gặp trần giới hạn khoảng 2 tuần, bất kể siêu máy tính có mạnh gấp bao nhiêu lần.
 
@@ -139,7 +139,7 @@ Dù dùng đúng bước $$\Delta t = 0{,}25$$ lớn như nhau, Euler ẩn vẫn
 ### Giải thích: Tại sao một mô phỏng PDE trên siêu máy tính vẫn có thể sai?
 
 1. **Sai tầng mô hình & loại phương trình:** chọn sai định luật vật lý hoặc nhầm điều kiện biên thì lời giải có hội tụ mượt đến mấy vẫn mô tả một thế giới không có thật.
-2. **Bỏ qua tính đặt chỉnh Hadamard:** với bài toán ngược không đặt chỉnh (như chạy ngược phương trình nhiệt), lưới càng mịn thì nhiễu đo đạc càng bị khuếch đại khủng khiếp nếu không có chính quy hóa.
+2. **Bỏ qua tính đặt chỉnh Hadamard:** với bài toán ngược không đặt chỉnh (như chạy ngược phương trình nhiệt), lưới càng mịn thì nhiễu đo đạc càng bị khuếch đại mạnh nếu không có chính quy hóa.
 3. **Vi phạm điều kiện ổn định số (CFL / hệ cứng):** bước thời gian $$\Delta t$$ quá lớn so với tốc độ sóng hoặc độ cứng của hệ sẽ làm sai số làm tròn bùng nổ theo hàm mũ như ví dụ Euler hiện ở trên.
 4. **Đánh đồng Kiểm chứng (Verification) với Thẩm định (Validation):** kiểm chứng chỉ xác nhận *"code giải đúng phương trình đã viết"*; còn thẩm định mới xác nhận *"phương trình đó khớp với thí nghiệm ngoài đời thật"*.
 

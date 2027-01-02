@@ -29,7 +29,7 @@ $$
 
 Vành $$\mathbb{Z}/n\mathbb{Z}$$ là cấu trúc đại số cơ bản trong mật mã. Khi $$n=p$$ là số nguyên tố, mọi số dư khác 0 đều có nghịch đảo theo phép nhân, nên $$\mathbb{Z}/p\mathbb{Z}$$ là một **trường hữu hạn** $$\mathbb{F}_p$$. Nhờ đó ta có thể chia và làm đại số tuyến tính gọn gàng không hề có sai số làm tròn (AES và đường cong elliptic đều chạy trên các trường hữu hạn).
 
-**Lũy thừa nhanh (bình phương liên tiếp).** Muốn tính $$3^{13} \bmod 17$$, bạn không cần nhân 12 lần. Viết $$13 = 8 + 4 + 1$$ (nhị phân `1101`), rồi bình phương liên tiếp:
+**Lũy thừa nhanh (bình phương liên tiếp).** Muốn tính $$3^{13} \bmod 17$$, ta không cần nhân 12 lần. Viết $$13 = 8 + 4 + 1$$ (nhị phân `1101`), rồi bình phương liên tiếp:
 - $$3^1 \equiv 3$$
 - $$3^2 \equiv 9$$
 - $$3^4 \equiv 9^2 = 81 \equiv 13 \pmod{17}$$
@@ -48,9 +48,9 @@ Với số mũ $$e$$ có 2.048 bit, phương pháp này chỉ cần khoảng $$O
 
 ## 2. Mật mã đối xứng và mật mã khóa công khai
 
-**Mật mã đối xứng:** Alice và Bob có chung một khóa bí mật từ trước; mã hóa và giải mã dùng cùng một khóa (AES-GCM, ChaCha20-Poly1305…). Cách này siêu nhanh, thích hợp mã hóa hàng gigabyte dữ liệu. Nhưng nó vướng phải **bài toán phân phối khóa**: *nếu bạn lần đầu mua hàng trên một trang web ở nửa kia Trái Đất và toàn bộ đường truyền Internet có thể bị nghe lén, làm sao hai bên thống nhất được khóa bí mật chung?*
+**Mật mã đối xứng:** Alice và Bob có chung một khóa bí mật từ trước; mã hóa và giải mã dùng cùng một khóa (AES-GCM, ChaCha20-Poly1305…). Cách này siêu nhanh, thích hợp mã hóa hàng gigabyte dữ liệu. Nhưng nó vướng phải **bài toán phân phối khóa**: *nếu ta lần đầu mua hàng trên một trang web ở nửa kia Trái Đất và toàn bộ đường truyền Internet có thể bị nghe lén, làm sao hai bên thống nhất được khóa bí mật chung?*
 
-**Mật mã khóa công khai** (Diffie–Hellman 1976; RSA 1978; sau này là đường cong elliptic) giải quyết ngoạn mục bài toán đó: mỗi người công bố một **khóa công khai** (giống như một chiếc ổ khóa bấm đang mở, ai cũng lấy dùng được) và giữ riêng **khóa bí mật** (chiếc chìa duy nhất mở được ổ khóa ấy). Ai cũng có thể khóa tin nhắn gửi cho bạn, nhưng chỉ bạn mới mở được. Chữ ký số thì đảo ngược lại: chỉ bạn mới ký được bằng khóa bí mật, còn cả thế giới đều kiểm tra được bằng khóa công khai của bạn.
+**Mật mã khóa công khai** (Diffie–Hellman 1976; RSA 1978; sau này là đường cong elliptic) giải quyết bài toán đó: mỗi người công bố một **khóa công khai** (giống như một chiếc ổ khóa bấm đang mở, ai cũng lấy dùng được) và giữ riêng **khóa bí mật** (chiếc chìa duy nhất mở được ổ khóa ấy). Ai cũng có thể khóa tin nhắn gửi cho ta, nhưng chỉ ta mới mở được. Chữ ký số thì đảo ngược lại: chỉ ta mới ký được bằng khóa bí mật, còn cả thế giới đều kiểm tra được bằng khóa công khai.
 
 Ý tưởng toán học chính là **hàm một chiều có cửa sập**: dễ tính xuôi, bất khả thi tính ngược nếu chỉ biết thông tin công khai, nhưng lại dễ tính ngược nếu nắm giữ bí mật "cửa sập".
 
@@ -152,7 +152,7 @@ $$
 y^2 = x^3 + Ax + B
 $$
 
-với điều kiện không suy biến $$4A^3 + 27B^2 \neq 0$$. Điểm tuyệt vời của hình học đại số là tập các điểm $$(x,y)$$ trên đường cong, thêm một "điểm ở vô cực" $$\mathcal{O}$$ làm phần tử đơn vị, lập thành một **nhóm abel** với phép cộng định nghĩa trực quan bằng kẻ đường thẳng (cát tuyến cắt đường cong tại điểm thứ ba rồi lấy đối xứng qua trục hoành).
+với điều kiện không suy biến $$4A^3 + 27B^2 \neq 0$$. Điểm đáng chú ý của hình học đại số là tập các điểm $$(x,y)$$ trên đường cong, thêm một "điểm ở vô cực" $$\mathcal{O}$$ làm phần tử đơn vị, lập thành một **nhóm abel** với phép cộng định nghĩa trực quan bằng kẻ đường thẳng (cát tuyến cắt đường cong tại điểm thứ ba rồi lấy đối xứng qua trục hoành).
 
 Phép nhân vô hướng $$P \mapsto aP = \underbrace{P + P + \dots + P}_{a\text{ lần}}$$ tính cực nhanh nhờ phương pháp nhân đôi liên tiếp (tương tự bình phương liên tiếp). Ngược lại, biết $$P$$ và $$Q=aP$$ mà tìm lại số nguyên $$a$$ (bài toán **ECDLP**) lại chưa có thuật toán cận hàm mũ nào hiệu quả như index-calculus trên trường hữu hạn.
 
@@ -161,9 +161,9 @@ Phép nhân vô hướng $$P \mapsto aP = \underbrace{P + P + \dots + P}_{a\text
 | Hệ mật | Độ dài khóa công khai (mức an toàn 128-bit) | Tốc độ & băng thông |
 |---|---|---|
 | RSA / Diffie–Hellman cổ điển | ~3.072 bit | Chậm hơn, gói tin bắt tay lớn |
-| Đường cong elliptic (ECC, ví dụ Curve25519 / P-256) | **256 bit** (ngắn hơn 12 lần.) | Rất nhanh, lý tưởng cho điện thoại và IoT |
+| Đường cong elliptic (ECC, ví dụ Curve25519 / P-256) | **256 bit** (ngắn hơn 12 lần) | Rất nhanh, lý tưởng cho điện thoại và IoT |
 
-Điện thoại của bạn khi kết nối HTTPS (TLS 1.3) ngày nay gần như chắc chắn đang dùng **ECDHE** (Diffie–Hellman tạm thời trên đường cong elliptic).
+Điện thoại khi kết nối HTTPS (TLS 1.3) ngày nay gần như chắc chắn đang dùng **ECDHE** (Diffie–Hellman tạm thời trên đường cong elliptic).
 
 <div class="textbook-statement" markdown="1">
 **Ý chính.**  
@@ -201,11 +201,11 @@ Mật mã học cần những bài toán thỏa mãn đồng thời ba yêu cầ
 
 ## 8. Mối đe dọa lượng tử và mật mã hậu lượng tử
 
-Năm 1994, Peter Shor phát hiện ra **thuật toán Shor** chạy trên máy tính lượng tử có thể phân tích thừa số nguyên tố và giải logarit rời rạc (cả trên trường hữu hạn lẫn đường cong elliptic.) trong **thời gian đa thức**. Nếu một ngày máy tính lượng tử chịu lỗi đủ lớn ra đời, cả RSA, Diffie–Hellman lẫn ECC đều sẽ sụp đổ. Trong khi đó, thuật toán Grover chỉ tăng tốc theo căn bậc hai cho tìm kiếm vét cạn — nghĩa là mã hóa đối xứng như AES chỉ cần tăng gấp đôi độ dài khóa (từ 128 lên 256 bit) là vẫn đứng vững.
+Năm 1994, Peter Shor phát hiện ra **thuật toán Shor** chạy trên máy tính lượng tử có thể phân tích thừa số nguyên tố và giải logarit rời rạc (cả trên trường hữu hạn lẫn đường cong elliptic) trong **thời gian đa thức**. Nếu một ngày máy tính lượng tử chịu lỗi đủ lớn ra đời, cả RSA, Diffie–Hellman lẫn ECC đều sẽ sụp đổ. Trong khi đó, thuật toán Grover chỉ tăng tốc theo căn bậc hai cho tìm kiếm vét cạn — nghĩa là mã hóa đối xứng như AES chỉ cần tăng gấp đôi độ dài khóa (từ 128 lên 256 bit) là vẫn đứng vững.
 
 Để chuẩn bị từ sớm (chống cả trường hợp *"thu thập hôm nay, giải mã tương lai"*), **Mật mã hậu lượng tử (PQC)** chuyển sang các bài toán toán học mà ngay cả máy tính lượng tử cũng chưa biết cách phá nhanh:
 
-- **Mật mã dựa trên lưới (Lattice-based — bài toán LWE):** trực giác cực kỳ thú vị. Giải một hệ phương trình tuyến tính $$A\mathbf{s} = \mathbf{b} \pmod q$$ cực dễ bằng khử Gauss. Nhưng chỉ cần cộng thêm một chút **nhiễu ngẫu nhiên nhỏ** $$\mathbf{e}$$ vào vế phải ($$\mathbf{b} = A\mathbf{s} + \mathbf{e} \pmod q$$), phép khử Gauss lập tức khuếch đại nhiễu lên hỗn loạn, biến bài toán thành việc tìm điểm lưới gần nhất trong không gian hàng trăm chiều — bài toán khó với cả máy tính cổ điển lẫn lượng tử.
+- **Mật mã dựa trên lưới (Lattice-based — bài toán LWE):** trực giác như sau. Giải một hệ phương trình tuyến tính $$A\mathbf{s} = \mathbf{b} \pmod q$$ cực dễ bằng khử Gauss. Nhưng chỉ cần cộng thêm một chút **nhiễu ngẫu nhiên nhỏ** $$\mathbf{e}$$ vào vế phải ($$\mathbf{b} = A\mathbf{s} + \mathbf{e} \pmod q$$), phép khử Gauss lập tức khuếch đại nhiễu lên hỗn loạn, biến bài toán thành việc tìm điểm lưới gần nhất trong không gian hàng trăm chiều — bài toán khó với cả máy tính cổ điển lẫn lượng tử.
 - **Mã sửa sai** (kiểu McEliece),  
 - **Chữ ký dựa trên hàm băm** (như SPHINCS+ / SLH-DSA, độ an toàn chỉ dựa vào tính một chiều của hàm băm),  
 - Các hướng nghiên cứu khác (đa thức nhiều biến, isogeny — một số đề xuất isogeny đã bị phá, cho thấy phân tích mã vẫn luôn sôi động).
@@ -221,7 +221,7 @@ Viện Tiêu chuẩn và Công nghệ Quốc gia Mỹ (NIST) đã chính thức 
 
 Kiểm tra tính nguyên tố, nghịch đảo modulo, định lý Euler, cấu trúc nhóm và đường cong elliptic đều đã được các nhà toán học mài giũa hàng thế kỷ trước khi có mạng Internet. Khi Diffie, Hellman, Rivest, Shamir và Adleman đi tìm một hàm cửa sập, cả một kho vũ khí toán học đã nằm sẵn trên kệ. Bước tiến lớn không nằm ở việc đổi tên ngành học, mà ở việc nhận ra rằng **một bài toán khó giải cũng hữu ích ngang bằng một công thức giải được**.
 
-Giả thuyết Riemann ([Ch.1]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/)) vẫn là câu hỏi thuần túy hàng đầu về sự phân bố của số nguyên tố. Mật mã tiếp cận số nguyên từ góc độ tính toán, nhưng cả hai cùng chứng minh rằng thế giới của những con số nguyên chưa bao giờ cạn kiệt bất ngờ.
+Giả thuyết Riemann ([Ch.1]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/)) vẫn là câu hỏi thuần túy hàng đầu về sự phân bố của số nguyên tố. Mật mã tiếp cận số nguyên từ góc độ tính toán, nhưng cả hai cùng chứng minh rằng thế giới của những con số nguyên chưa bao giờ hết điều để khám phá.
 
 ---
 

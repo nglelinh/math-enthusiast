@@ -7,7 +7,7 @@ lang: vi
 categories:
 - chapter03
 ---
-Hãy hình dung bạn đang lái xe qua một cây cầu dây văng dài hàng cây số giữa cơn gió giật mạnh. Hàng trăm nghìn tấn bê tông và thép đang rung nhẹ dưới bánh xe bạn, từng sợi cáp kéo căng lên rồi chùng xuống theo từng nhịp gió. Vì sao cây cầu không cộng hưởng rồi sụp đổ như cầu Tacoma Narrows năm 1940? Không phải vì kỹ sư chỉ "áp vài công thức có sẵn". Nó đứng vững vì tại **mỗi milimét thép và từng phần nghìn giây**, tốc độ biến thiên cục bộ của ứng suất và chuyển vị phải tuân theo các định luật cân bằng — và các kỹ sư đã tích phân những phương trình vi phân đó để biết trước cây cầu sẽ uốn cong bao nhiêu trước khi đổ viên bê tông đầu tiên.
+Hãy hình dung ta đang lái xe qua một cây cầu dây văng dài hàng cây số giữa cơn gió giật mạnh. Hàng trăm nghìn tấn bê tông và thép đang rung nhẹ dưới bánh xe, từng sợi cáp kéo căng lên rồi chùng xuống theo từng nhịp gió. Vì sao cây cầu không cộng hưởng rồi sụp đổ như cầu Tacoma Narrows năm 1940? Không phải vì kỹ sư chỉ "áp vài công thức có sẵn". Nó đứng vững vì tại **mỗi milimét thép và từng phần nghìn giây**, tốc độ biến thiên cục bộ của ứng suất và chuyển vị phải tuân theo các định luật cân bằng, và các kỹ sư đã tích phân những phương trình vi phân đó để biết trước cây cầu sẽ uốn cong bao nhiêu trước khi đổ viên bê tông đầu tiên.
 
 Theo nghĩa đó, giải tích không nằm trên trang giấy thi đại học; giải tích chính là phần khung xương vô hình nâng đỡ mọi cây cầu, máy bay, mạch điện và nhà máy điện quanh ta.
 
@@ -35,7 +35,7 @@ $$
 $$
 </div>
 
-**Vì sao định lý này lại hữu ích đến thế?** Vì trước Newton và Leibniz, muốn tính diện tích một hình cong hay thể tích một thùng rượu, người ta phải nghĩ ra một mẹo hình học riêng cho từng hình. Định lý cơ bản biến bài toán cộng dồn vô hạn cực khó thành bài toán tìm ngược đạo hàm — và mở đường cho toàn bộ vật lý hiện đại.
+**Vì sao định lý này lại hữu ích đến thế?** Vì trước Newton và Leibniz, muốn tính diện tích một hình cong hay thể tích một thùng rượu, người ta phải nghĩ ra một mẹo hình học riêng cho từng hình. Định lý cơ bản biến bài toán cộng dồn vô hạn cực khó thành bài toán tìm ngược đạo hàm, và mở đường cho toàn bộ vật lý hiện đại.
 
 Tóm lại: **giải tích là ngôn ngữ toán học của sự thay đổi liên tục.**
 
@@ -94,7 +94,7 @@ $$
 \partial_t u = \kappa \Delta u.
 $$
 
-**Trực giác của toán tử Laplace $$\Delta u$$.** Trong một chiều, $$\Delta u = \frac{\partial^2 u}{\partial x^2}$$ đo *độ cong* của đồ thị nhiệt độ — nói cách khác, nó đo xem điểm $$x$$ đang nóng hơn hay lạnh hơn trung bình hai điểm lân cận. Nếu điểm $$x$$ là một "đỉnh nóng" (nóng hơn xung quanh), độ cong âm ($$\Delta u < 0$$), nên $$\partial_t u < 0$$: nhiệt độ tại đó lập tức giảm xuống. Ngược lại, ở "thung lũng lạnh", độ cong dương nên nhiệt độ tăng lên. Phương trình nhiệt nói một điều cực kỳ tự nhiên: **nhiệt luôn tự san phẳng các đỉnh và lấp đầy các hõm**.
+**Trực giác của toán tử Laplace $$\Delta u$$.** Trong một chiều, $$\Delta u = \frac{\partial^2 u}{\partial x^2}$$ đo *độ cong* của đồ thị nhiệt độ; nói cách khác, nó đo xem điểm $$x$$ đang nóng hơn hay lạnh hơn trung bình hai điểm lân cận. Nếu điểm $$x$$ là một "đỉnh nóng" (nóng hơn xung quanh), độ cong âm ($$\Delta u < 0$$), nên $$\partial_t u < 0$$: nhiệt độ tại đó lập tức giảm xuống. Ngược lại, ở "thung lũng lạnh", độ cong dương nên nhiệt độ tăng lên. Phương trình nhiệt nói một điều cực kỳ tự nhiên: **nhiệt luôn tự san phẳng các đỉnh và lấp đầy các hõm**.
 
 Tương tự, phương trình sóng $$\partial_{tt}u=c^2\Delta u$$ truyền nhiễu động (âm thanh, rung động dây đàn, sóng điện từ) đi với tốc độ hữu hạn $$c$$. Còn phương trình Laplace $$\Delta u=0$$ mô tả trạng thái cân bằng tĩnh, khi mọi thứ đã ngừng thay đổi theo thời gian.
 
@@ -140,7 +140,7 @@ $$
 \nabla f = \Bigl(\frac{\partial f}{\partial x},\frac{\partial f}{\partial y},\ldots\Bigr).
 $$
 
-**Trực giác.** Hãy tưởng tượng bạn đang đứng trên một sườn núi có bản đồ độ cao $$f(x,y)$$. Vector $$\nabla f$$ chỉ theo hướng bạn phải bước để **leo lên dốc nhanh nhất**, và độ dài của nó cho biết con dốc đứng đến mức nào. Quả bóng thả tay sẽ tự lăn theo hướng ngược lại $$-\nabla f$$ (xuống dốc nhanh nhất — đây cũng chính là ý tưởng của thuật toán gradient descent trong AI).  
+**Trực giác.** Hãy tưởng tượng ta đang đứng trên một sườn núi có bản đồ độ cao $$f(x,y)$$. Vector $$\nabla f$$ chỉ theo hướng ta phải bước để **leo lên dốc nhanh nhất**, và độ dài của nó cho biết con dốc đứng đến mức nào. Quả bóng thả tay sẽ tự lăn theo hướng ngược lại $$-\nabla f$$ (xuống dốc nhanh nhất — đây cũng chính là ý tưởng của thuật toán gradient descent trong AI).  
 **Ví dụ.** Với mặt paraboloid $$f(x,y)=x^2+y^2$$, tại điểm $$(1,2)$$ ta có $$\nabla f=(2,4)$$. Nghĩa là đi theo hướng $$(2,4)$$ sẽ làm độ cao tăng nhanh nhất, với độ dốc bằng $$\sqrt{2^2+4^2}=\sqrt{20}\approx 4{,}47$$.
 
 ![Gradient lên dốc]({{ site.baseurl }}/img/chapter_img/veccalc_gradient_uphill_bs.jpg)
@@ -197,9 +197,9 @@ Curl là **tích có hướng** $$\nabla\times\mathbf{v}$$, kết quả là mộ
 
 ## 6. Nguyên lý biến phân
 
-Thay vì viết cân bằng lực tại từng điểm, tự nhiên còn có một cách nhìn thanh lịch đến kinh ngạc: **nguyên lý biến phân**. Cấu hình vật lý thực tế chính là cấu hình làm cực tiểu (hoặc làm dừng) một đại lượng tổng thể gọi là *năng lượng* hay *tác dụng (action)*.
+Thay vì viết cân bằng lực tại từng điểm, tự nhiên còn có một cách nhìn khác, rất thanh lịch: **nguyên lý biến phân**. Cấu hình vật lý thực tế chính là cấu hình làm cực tiểu (hoặc làm dừng) một đại lượng tổng thể gọi là *năng lượng* hay *tác dụng (action)*.
 
-Hãy tưởng tượng bạn nhúng một khung dây uốn lượn vào nước xà phòng. Màng xà phòng tự căng ra thành một bề mặt mượt mà sao cho diện tích (năng lượng bề mặt) nhỏ nhất có thể. Theo nguyên lý Dirichlet, trong số tất cả các hàm $$u$$ khớp với độ cao của khung dây ở biên, hàm làm cực tiểu năng lượng đàn hồi
+Hãy tưởng tượng ta nhúng một khung dây uốn lượn vào nước xà phòng. Màng xà phòng tự căng ra thành một bề mặt mượt mà sao cho diện tích (năng lượng bề mặt) nhỏ nhất có thể. Theo nguyên lý Dirichlet, trong số tất cả các hàm $$u$$ khớp với độ cao của khung dây ở biên, hàm làm cực tiểu năng lượng đàn hồi
 
 $$
 E[u]=\frac12\int_\Omega\lvert\nabla u\rvert^2\,dx
@@ -240,9 +240,9 @@ $$
 =
 \begin{pmatrix} 0 \\ 20 \end{pmatrix}.
 $$
-Từ hàng 1: $$20u_1 - 10u_2 = 0 \implies u_2 = 2u_1$$. Thay vào hàng 2: $$-10u_1 + 10(2u_1) = 10u_1 = 20 \implies u_1 = 2,\ u_2 = 4$$ Thay ngược lại hàng 1 của hệ $$3\times 3$$ ta còn biết luôn phản lực tường $$R_0 = -10u_1 = -20\text{ N}$$ (cân bằng đúng với lực kéo $$+20\text{ N}$$). Kiểm chứng bằng giải tích: $$u(x) = \frac{F}{EA}x = 2x$$ cho đúng $$u(1)=2,\ u(2)=4$$
+Từ hàng 1: $$20u_1 - 10u_2 = 0 \implies u_2 = 2u_1$$. Thay vào hàng 2: $$-10u_1 + 10(2u_1) = 10u_1 = 20 \implies u_1 = 2,\ u_2 = 4$$. Thay ngược lại hàng 1 của hệ $$3\times 3$$ ta còn biết luôn phản lực tường $$R_0 = -10u_1 = -20\text{ N}$$ (cân bằng đúng với lực kéo $$+20\text{ N}$$). Kiểm chứng bằng giải tích: $$u(x) = \frac{F}{EA}x = 2x$$ cho đúng $$u(1)=2,\ u(2)=4$$.
 
-Trong công nghiệp, thay vì 3 nút, phần mềm dùng 3 triệu nút tứ diện 3D — nhưng quy trình lắp ráp ma trận thưa $$KU=F$$ thì giống hệt ví dụ 4 bước trên.
+Trong công nghiệp, thay vì 3 nút, phần mềm dùng 3 triệu nút tứ diện 3D, nhưng quy trình lắp ráp ma trận thưa $$KU=F$$ thì giống hệt ví dụ 4 bước trên.
 
 ### Giải thích: Từ định luật vật lý liên tục đến phần mềm mô phỏng FEM
 
@@ -268,13 +268,13 @@ Các phương pháp cùng họ: sai phân hữu hạn (lưới đều, dễ hìn
 | Nhiệt – hóa | Truyền nhiệt và truyền khối; phản ứng – khuếch tán |
 | Điều khiển | Tuyến tính hóa; tính ổn định; biến đổi Laplace |
 
-**Điều khiển tự động (ví dụ về tên lửa giữ thăng bằng):** một hệ phi tuyến $$\dot{x}=f(x,u)$$ (như tên lửa SpaceX hạ cánh thẳng đứng) được tuyến tính hóa quanh điểm cân bằng để thu được $$\dot{\xi}=A\xi+B\mu$$. Phần thực của các giá trị riêng của ma trận $$A$$ quyết định hệ tự ổn định (phần thực âm → sai lệch tắt dần theo hàm mũ $$e^{\lambda t}$$) hay lật nhào (phần thực dương → sai lệch phình to). Bộ điều khiển phản hồi dùng luật $$u=-K\xi$$ để dịch toàn bộ giá trị riêng sang nửa trái mặt phẳng phức. Đó là đại số tuyến tính cộng với ODE — và vẫn là giải tích.
+**Điều khiển tự động (ví dụ về tên lửa giữ thăng bằng):** một hệ phi tuyến $$\dot{x}=f(x,u)$$ (như tên lửa SpaceX hạ cánh thẳng đứng) được tuyến tính hóa quanh điểm cân bằng để thu được $$\dot{\xi}=A\xi+B\mu$$. Phần thực của các giá trị riêng của ma trận $$A$$ quyết định hệ tự ổn định (phần thực âm → sai lệch tắt dần theo hàm mũ $$e^{\lambda t}$$) hay lật nhào (phần thực dương → sai lệch phình to). Bộ điều khiển phản hồi dùng luật $$u=-K\xi$$ để dịch toàn bộ giá trị riêng sang nửa trái mặt phẳng phức. Đó là đại số tuyến tính cộng với ODE, và vẫn là giải tích.
 
 ---
 
 ## 9. Mô hình liên tục và "bản sao số" (digital twin)
 
-Kỹ thuật hiện đại kết hợp cảm biến, mô hình giải tích và tối ưu hóa thành một vòng lặp khép kín: mô hình ODE/PDE → ước lượng trạng thái thực từ số liệu cảm biến (như bộ lọc Kalman) → tối ưu đầu vào hoặc cảnh báo bảo trì trước khi hỏng hóc. **Bản sao số (digital twin)** của một tua-bin gió hay một cây cầu lớn thực chất là một mô hình giải tích (hoặc mô hình thay thế rút gọn) được liên tục hiệu chỉnh bằng dữ liệu thật. Nó không phải phép màu tách rời khỏi PDE.
+Kỹ thuật hiện đại kết hợp cảm biến, mô hình giải tích và tối ưu hóa thành một vòng lặp khép kín: mô hình ODE/PDE → ước lượng trạng thái thực từ số liệu cảm biến (như bộ lọc Kalman) → tối ưu đầu vào hoặc cảnh báo bảo trì trước khi hỏng hóc. **Bản sao số (digital twin)** của một tua-bin gió hay một cây cầu lớn thực chất là một mô hình giải tích (hoặc mô hình thay thế rút gọn) được liên tục hiệu chỉnh bằng dữ liệu thật. Nó không phải công cụ tách rời khỏi PDE.
 
 Giới hạn thực tế: dòng rối (turbulence), tiếp xúc cơ học, sự lan truyền vết nứt, dòng nhiều pha và các hiện tượng nhiều thang đo vẫn là thách thức hàng đầu cho cả lý thuyết lẫn siêu máy tính. **Tính đặt chỉnh (well-posedness)** — nghiệm có tồn tại, duy nhất và thay đổi liên tục khi dữ liệu nhiễu nhẹ hay không — là một khái niệm giải tích có hậu quả kỹ thuật quan trọng: với một bài toán không đặt chỉnh (như bài toán ngược tìm nguồn nhiệt từ đo đạc mờ nhiễu), chia lưới mịn hơn không những không giúp ích mà còn làm nhiễu nổ tung.
 
@@ -283,7 +283,7 @@ Giới hạn thực tế: dòng rối (turbulence), tiếp xúc cơ học, sự 
 ## 10. Vì sao vẫn cần hiểu, khi phần mềm "tự giải"
 
 1. Sai số do **chọn sai mô hình vật lý** thường lớn hơn rất nhiều so với sai số do rời rạc hóa.  
-2. **Điều kiện biên** (ngàm cứng hay gối trượt? cách nhiệt hay đối lưu?) thể hiện giả định vật lý của bạn; phần mềm không thể đoán thay bạn.  
+2. **Điều kiện biên** (ngàm cứng hay gối trượt? cách nhiệt hay đối lưu?) thể hiện giả định vật lý; phần mềm không thể đoán thay ta.  
 3. **Đưa về dạng không thứ nguyên** giúp lộ ra các con số quyết định bản chất dòng chảy hay truyền nhiệt (số Reynolds, số Fourier, số Mach…).  
 4. Tính ổn định và tính "cứng" (stiff) khi tích phân theo thời gian là các khái niệm giải tích (chọn bước thời gian, dùng phương pháp ẩn hay hiện để nghiệm không bị nổ số học).  
 5. Muốn kiểm chứng và thẩm định kết quả, kỹ sư phải ước lượng được bài toán liên tục *đáng lẽ* cho đáp án cỡ nào trước khi tin vào những bức ảnh màu rực rỡ trên màn hình.

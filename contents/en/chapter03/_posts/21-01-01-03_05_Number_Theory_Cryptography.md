@@ -43,7 +43,7 @@ The ring $$\mathbb{Z}/n\mathbb{Z}$$ is the algebraic home of textbook crypto. Wh
 
 **Public-key** cryptography (Diffie–Hellman 1976; RSA 1978; elliptic-curve variants thereafter): each party publishes a **public** key and keeps a **private** key. Anyone can encrypt to you with your public key; only you can decrypt. Digital signatures reverse the intuition: only you can sign; anyone can verify with your public key.
 
-The mathematical miracle is a **trapdoor one-way function**: easy to compute, hard to invert without secret structure, easy to invert with the trapdoor.
+The key mathematical idea is a **trapdoor one-way function**: easy to compute, hard to invert without secret structure, easy to invert with the trapdoor.
 
 **Kerckhoffs’s principle.** Security should rest on key secrecy, not on hiding the algorithm. Modern crypto assumes algorithms are public and under attack by experts.
 

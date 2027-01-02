@@ -240,7 +240,7 @@ Related industrial cousins: finite difference methods (grid stencils for derivat
 
 ### Explanation: From a Continuous Physical Law to a $$2\times 2$$ Finite Element System by Hand
 
-Engineering software like ANSYS or COMSOL feels magical until you watch how a continuous differential equation becomes a concrete matrix equation $$KU = F$$ in four steps—which we can check by hand on a tiny elastic rod of length $$L = 2$$ (with stiffness $$EA = 1$$), fixed at both ends $$u(0) = u(2) = 0$$ under a uniform load $$f(x) = 1$$.
+Engineering software like ANSYS or COMSOL can look mysterious until you watch how a continuous differential equation becomes a concrete matrix equation $$KU = F$$ in four steps—which we can check by hand on a tiny elastic rod of length $$L = 2$$ (with stiffness $$EA = 1$$), fixed at both ends $$u(0) = u(2) = 0$$ under a uniform load $$f(x) = 1$$.
 
 1. **Strong form (continuous ODE):** Force balance along the rod reads $$-u''(x) = 1$$ for $$x \in (0, 2)$$, with exact solution $$u(x) = \frac{1}{2}x(2 - x)$$ (so the midpoint deflection at $$x = 1$$ is $$u(1) = 0.5$$).
 2. **Weak form (integration by parts):** Multiply by any smooth test function $$v$$ vanishing at the ends and integrate by parts to drop the second derivative to a first derivative:
@@ -280,7 +280,7 @@ Modern engineering often couples sensors, models, and optimization:
 - **Estimate:** assimilate measurements (filters, inverse problems—again derivatives and integrals).
 - **Act:** optimize inputs under constraints (link to [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/)).
 
-A “digital twin” of a turbine or a bridge is not magic; it is calibrated calculus plus data. Uncertainty quantification asks how noise in coefficients or loads propagates to predictions—probability enters (next lectures), but the skeleton remains differential.
+A “digital twin” of a turbine or a bridge is not a black box; it is calibrated calculus plus data. Uncertainty quantification asks how noise in coefficients or loads propagates to predictions—probability enters (next lectures), but the skeleton remains differential.
 
 **Honesty about limits.** Continuous models idealize. Turbulence, contact, fracture, and multiphase flow stress both analysis and numerics. Existence, uniqueness, and stability of PDE solutions are not automatic; well-posedness is a mathematical property with engineering consequences (garbage in, garbage out—and sometimes the continuous problem itself is delicate).
 
@@ -291,7 +291,7 @@ A “digital twin” of a turbine or a bridge is not magic; it is calibrated cal
 It is tempting to treat commercial solvers as black boxes. Understanding calculus still pays:
 
 1. **Modeling errors** dominate discretization errors when the constitutive law is wrong.
-2. **Boundary conditions** encode the physics you chose; wrong BCs produce beautiful nonsense.
+2. **Boundary conditions** encode the physics you chose; wrong BCs produce plausible-looking nonsense.
 3. **Nondimensionalization** reveals which terms matter (Reynolds, Mach, Fourier numbers).
 4. **Stability and stiffness** of time integrators are analytic notions that explain why some simulations explode.
 5. **Verification and validation** require knowing what the continuous problem *should* do.

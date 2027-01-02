@@ -62,14 +62,14 @@ $$
 
 gán cho mỗi phép đối xứng $$g\in G$$ một ma trận khả nghịch tác động lên không gian vector $$V$$.
 
-- **Biểu diễn bất khả quy (irreducible representation):** những khối không gian con không thể tách nhỏ hơn nữa dưới tác động của $$G$$ — trong vật lý hạt, đây chính là các **họ hạt cơ bản (multiplet)**.
-- **Tích tensor:** mô tả cách ghép nhiều hạt lại với nhau (chẳng hạn ghép 3 quark trong biểu diễn 3 chiều của $$SU(3)$$ cho ra phân rã $$\mathbf{3} \otimes \mathbf{3} \otimes \mathbf{3} = \mathbf{10} \oplus \mathbf{8} \oplus \mathbf{8} \oplus \mathbf{1}$$ — con số **10** đó chính là tam giác 10 hạt mà Gell-Mann dùng để tiên đoán hạt $$\Omega^-$$).
+- **Biểu diễn bất khả quy (irreducible representation):** những khối không gian con không thể tách nhỏ hơn nữa dưới tác động của $$G$$; trong vật lý hạt, đây chính là các **họ hạt cơ bản (multiplet)**.
+- **Tích tensor:** mô tả cách ghép nhiều hạt lại với nhau (chẳng hạn ghép 3 quark trong biểu diễn 3 chiều của $$SU(3)$$ cho ra phân rã $$\mathbf{3} \otimes \mathbf{3} \otimes \mathbf{3} = \mathbf{10} \oplus \mathbf{8} \oplus \mathbf{8} \oplus \mathbf{1}$$; con số **10** đó chính là tam giác 10 hạt mà Gell-Mann dùng để tiên đoán hạt $$\Omega^-$$).
 
 ### Giải thích: Từ một phép đối xứng trừu tượng đến hạt cơ bản và lực tương tác
 
 1. **Nhận diện nhóm đối xứng liên tục $$G$$:** tự nhiên bất biến dưới các phép quay không gian, tịnh tiến thời gian và các phép xoay pha nội tại ($$U(1), SU(2), SU(3)$$).
 2. **Nếu đối xứng là toàn cục → Định lý Noether sinh ra định luật bảo toàn:** mỗi chiều của đại số Lie cho ra một đại lượng bảo toàn (năng lượng, động lượng, điện tích), còn các **biểu diễn bất khả quy** phân loại các hạt thành những họ (multiplet) rõ ràng.
-3. **Nâng lên đối xứng địa phương (gauge) → Xuất hiện trường lực:** cho phép tham số đối xứng $$g(x)$$ thay đổi tự do tại từng điểm không–thời gian buộc ta phải thêm một **trường liên thông** $$A_\mu$$ vào đạo hàm hiệp biến — mỗi phần tử sinh của đại số Lie trở thành một **hạt truyền lực** ($$1 + 3 + 8 = 12$$ boson gauge.).
+3. **Nâng lên đối xứng địa phương (gauge) → Xuất hiện trường lực:** cho phép tham số đối xứng $$g(x)$$ thay đổi tự do tại từng điểm không–thời gian buộc ta phải thêm một **trường liên thông** $$A_\mu$$ vào đạo hàm hiệp biến: mỗi phần tử sinh của đại số Lie trở thành một **hạt truyền lực** ($$1 + 3 + 8 = 12$$ boson gauge).
 4. **Cơ chế phá vỡ đối xứng tự phát (Higgs) hoàn thiện bức tranh khối lượng:** phương trình vẫn đối xứng nhưng chân không chọn một trạng thái cụ thể, trao khối lượng cho $$W^\pm, Z^0$$ và giữ photon không khối lượng.
 
 **Kiểm tra nhanh.** Một nhóm Lie không phải là "hình dạng của hạt"; nó là **quy tắc biến đổi**, còn các hạt cơ bản sống trong **các không gian biểu diễn** chịu tác động của nhóm đó.
@@ -99,7 +99,7 @@ Trong lý thuyết trường, bảo toàn mang dạng phương trình liên tụ
 | Ý nghĩa | Đối xứng vật lý thật sự của hệ | **Sự dư thừa trong cách chọn tọa độ/quy ước** (cả một quỹ đạo gauge mô tả đúng một trạng thái vật lý) |
 | Hệ quả | Đại lượng bảo toàn (Noether); phân nhóm hạt | Đòi hỏi xuất hiện **trường liên thông (trường lực)** để so sánh pha giữa các điểm |
 
-**Trực giác cực đẹp: vì sao đối xứng gauge lại gắn liền với các lực?** Giả sử bạn có thể tự do xoay pha $$e^{i\lambda(x)}$$ của trường electron độc lập tại *mỗi điểm* $$x$$ khác nhau trong không–thời gian. Khi lấy đạo hàm $$\partial_\mu \psi$$ (so sánh $$\psi$$ ở hai điểm sát nhau), đạo hàm thường sẽ hỏng vì hai điểm đang dùng hai quy ước pha khác nhau. Muốn phép đạo hàm có ý nghĩa hình học, bạn *bắt buộc* phải đưa thêm một trường bù $$A_\mu$$ biến đổi theo $$A_\mu \mapsto A_\mu + \partial_\mu \lambda$$ vào đạo hàm hiệp biến $$D_\mu = \partial_\mu - ieA_\mu$$. Trường bù $$A_\mu$$ ấy hóa ra chính là **trường điện từ (hạt photon)**. Lý thuyết Yang–Mills tổng quát hóa chính ý tưởng này từ nhóm giao hoán $$U(1)$$ sang các nhóm không giao hoán $$SU(2), SU(3)$$.
+**Trực giác cực đẹp: vì sao đối xứng gauge lại gắn liền với các lực?** Giả sử ta có thể tự do xoay pha $$e^{i\lambda(x)}$$ của trường electron độc lập tại *mỗi điểm* $$x$$ khác nhau trong không–thời gian. Khi lấy đạo hàm $$\partial_\mu \psi$$ (so sánh $$\psi$$ ở hai điểm sát nhau), đạo hàm thường sẽ hỏng vì hai điểm đang dùng hai quy ước pha khác nhau. Muốn phép đạo hàm có ý nghĩa hình học, ta *bắt buộc* phải đưa thêm một trường bù $$A_\mu$$ biến đổi theo $$A_\mu \mapsto A_\mu + \partial_\mu \lambda$$ vào đạo hàm hiệp biến $$D_\mu = \partial_\mu - ieA_\mu$$. Trường bù $$A_\mu$$ ấy hóa ra chính là **trường điện từ (hạt photon)**. Lý thuyết Yang–Mills tổng quát hóa chính ý tưởng này từ nhóm giao hoán $$U(1)$$ sang các nhóm không giao hoán $$SU(2), SU(3)$$.
 
 **Cơ chế Higgs (trong một câu).** Các phương trình của lực điện yếu hoàn toàn đối xứng, nhưng trạng thái chân không năng lượng thấp nhất lại tự chọn một hướng cụ thể (phá vỡ đối xứng tự phát), trao khối lượng cho các hạt truyền lực yếu $$W^\pm, Z^0$$ trong khi vẫn giữ cho hạt photon không khối lượng.
 
@@ -117,7 +117,7 @@ U(1)_Y &\quad \text{siêu tích (trộn với thành phần trung hòa của }SU
 \end{aligned}
 $$
 
-**Một phép đếm đẹp đến kinh ngạc từ số chiều đại số Lie.** Với mỗi nhóm gauge $$G$$, số loại hạt boson truyền lực bằng đúng **số chiều của đại số Lie** ($$\dim U(1) = 1$$ và $$\dim SU(n) = n^2 - 1$$):
+**Một phép đếm từ số chiều đại số Lie.** Với mỗi nhóm gauge $$G$$, số loại hạt boson truyền lực bằng đúng **số chiều của đại số Lie** ($$\dim U(1) = 1$$ và $$\dim SU(n) = n^2 - 1$$):
 - $$U(1)_Y$$ có $$1$$ phần tử sinh, $$SU(2)_L$$ có $$2^2 - 1 = 3$$ phần tử sinh → sau cơ chế Higgs trộn lại thành đúng **4 hạt truyền lực điện yếu**: photon ($$\gamma$$), $$W^+$$, $$W^-$$ và $$Z^0$$.
 - $$SU(3)_c$$ có $$3^2 - 1 = 8$$ phần tử sinh → tương ứng đúng **8 loại hạt gluon** truyền lực hạt nhân mạnh.
 Tổng cộng đúng **12 hạt truyền lực cơ bản** của tự nhiên, đọc ra trực tiếp từ công thức $$1 + 3 + 8 = 12$$ của lý thuyết nhóm Lie.

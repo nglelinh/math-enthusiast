@@ -8,7 +8,7 @@ categories:
 - chapter03
 lesson_type: required
 ---
-Khi bạn gõ một câu hỏi vào một mô hình ngôn ngữ lớn và nhận lại câu trả lời trôi chảy sau một giây, bên trong hàng nghìn con chip GPU đang nóng lên kia thực chất đang diễn ra chuyện gì? Máy tính không "hiểu tiếng Việt" hay "suy nghĩ bằng hình ảnh" theo cách con người tưởng tượng. Thứ duy nhất nó thực hiện hàng nghìn tỷ lần mỗi giây là **nhân các bảng số khổng lồ với nhau**, cộng thêm một số dịch, bẻ cong nhẹ bằng một hàm phi tuyến đơn giản, rồi lặp đi lặp lại.
+Khi ta gõ một câu hỏi vào một mô hình ngôn ngữ lớn và nhận lại câu trả lời trôi chảy sau một giây, bên trong hàng nghìn con chip GPU đang nóng lên kia thực chất đang diễn ra chuyện gì? Máy tính không "hiểu tiếng Việt" hay "suy nghĩ bằng hình ảnh" theo cách con người tưởng tượng. Thứ duy nhất nó thực hiện hàng nghìn tỷ lần mỗi giây là **nhân các bảng số khổng lồ với nhau**, cộng thêm một số dịch, bẻ cong nhẹ bằng một hàm phi tuyến đơn giản, rồi lặp đi lặp lại.
 
 Từ hệ thống gợi ý phim trên Netflix, nhận diện khuôn mặt trên điện thoại cho đến các mô hình Transformer hàng trăm tỷ tham số, tất cả đều nói chung một thứ ngôn ngữ cổ điển đã có từ thế kỷ XIX: **vector, ma trận và ánh xạ tuyến tính**.
 
@@ -26,7 +26,7 @@ Tích vô hướng $$\langle u,v\rangle=u^\top v$$ và độ tương đồng cos
 
 **Ví dụ số trực quan.** Giả sử ta biểu diễn gu xem phim bằng 3 trục `[hành động, tình cảm, khoa học viễn tưởng]`:
 - Người dùng A: $$u = (5, 1, 4)$$
-- Phim 1: $$v_1 = (4, 0, 5)$$ → $$u^\top v_1 = 20 + 0 + 20 = 40$$, $$\cos\theta \approx 0{,}97$$ (gần như trùng hướng → gợi ý ngay.).
+- Phim 1: $$v_1 = (4, 0, 5)$$ → $$u^\top v_1 = 20 + 0 + 20 = 40$$, $$\cos\theta \approx 0{,}97$$ (gần như trùng hướng → gợi ý ngay).
 - Phim 2: $$v_2 = (0, 5, 1)$$ → $$u^\top v_2 = 0 + 5 + 4 = 9$$, $$\cos\theta \approx 0{,}27$$ (gần như vuông góc → không hợp gu).
 
 Ánh xạ $$x\mapsto Ax$$ có thể xoay, co giãn, làm trượt hoặc chiếu cả đám mây dữ liệu để các nhóm giống nhau xích lại gần nhau hơn.
@@ -48,13 +48,13 @@ $$
 
 trong đó $$W$$ là ma trận trọng số, $$b$$ là vector hệ số dịch (bias), còn $$\sigma$$ là hàm phi tuyến áp lên từng tọa độ (phổ biến nhất là $$\mathrm{ReLU}(z)=\max(0,z)$$ hoặc GELU).
 
-**Vì sao bắt buộc phải có $$\sigma$$?** Nếu bỏ $$\sigma$$ đi, bạn có xếp chồng 100 lớp lên nhau thì toàn bộ mạng vẫn sụp đổ thành **một lớp duy nhất**:
+**Vì sao bắt buộc phải có $$\sigma$$?** Nếu bỏ $$\sigma$$ đi, ta có xếp chồng 100 lớp lên nhau thì toàn bộ mạng vẫn sụp đổ thành **một lớp duy nhất**:
 
 $$
 W_2(W_1 x+b_1)+b_2=(W_2W_1)x+(W_2b_1+b_2).
 $$
 
-**Trực giác hình học.** Phép biến đổi affine $$Wx+b$$ chỉ có thể xoay, kéo giãn và tịnh tiến không gian — một đường thẳng vẫn mãi là đường thẳng, nên bạn không bao giờ tách nổi hai cụm dữ liệu lồng vào nhau (như hai vòng tròn đồng tâm). Khi chèn hàm $$\mathrm{ReLU}$$ vào giữa, không gian bị **gấp lại** dọc theo các siêu phẳng (tất cả phần âm bị ép về 0). Xếp nhiều lớp nối tiếp giống như nghệ thuật gấp giấy Origami: gấp không gian nhiều lần rồi cắt một nhát thẳng duy nhất ở lớp cuối, bạn có thể tách được những hình dạng phức tạp tùy ý.
+**Trực giác hình học.** Phép biến đổi affine $$Wx+b$$ chỉ có thể xoay, kéo giãn và tịnh tiến không gian: một đường thẳng vẫn mãi là đường thẳng, nên ta không bao giờ tách nổi hai cụm dữ liệu lồng vào nhau (như hai vòng tròn đồng tâm). Khi chèn hàm $$\mathrm{ReLU}$$ vào giữa, không gian bị **gấp lại** dọc theo các siêu phẳng (tất cả phần âm bị ép về 0). Xếp nhiều lớp nối tiếp giống như nghệ thuật gấp giấy Origami: gấp không gian nhiều lần rồi cắt một nhát thẳng duy nhất ở lớp cuối, ta có thể tách được những hình dạng phức tạp tùy ý.
 
 Về mặt phần cứng, quá trình suy luận chỉ là chuỗi phép nhân ma trận xen kẽ các phép phi tuyến cực rẻ, khớp hoàn hảo với kiến trúc song song của GPU và TPU. Vì vậy, "cuộc chạy đua chip AI" về bản chất chính là cuộc chạy đua phần cứng cho phép nhân ma trận.
 
@@ -71,7 +71,7 @@ Về mặt phần cứng, quá trình suy luận chỉ là chuỗi phép nhân m
 
 ## 3. Độ sâu và biểu diễn
 
-Trong các mạng thị giác máy tính, các lớp đầu thường học cách phản ứng với cạnh, góc và kết cấu bề mặt; các lớp giữa ghép cạnh thành bộ phận (mắt, bánh xe); các lớp sau ghép bộ phận thành cả vật thể. Đây là hệ quả tự nhiên của việc biến đổi không gian qua nhiều tầng, không có gì huyền bí. Về mặt đại số, mỗi lớp viết lại biểu diễn của lớp trước:
+Trong các mạng thị giác máy tính, các lớp đầu thường học cách phản ứng với cạnh, góc và kết cấu bề mặt; các lớp giữa ghép cạnh thành bộ phận (mắt, bánh xe); các lớp sau ghép bộ phận thành cả vật thể. Đây là hệ quả tự nhiên của việc biến đổi không gian qua nhiều tầng, không có gì bí ẩn. Về mặt đại số, mỗi lớp viết lại biểu diễn của lớp trước:
 
 $$
 h^{(\ell+1)}=\sigma\bigl(W^{(\ell)}h^{(\ell)}+b^{(\ell)}\bigr).
@@ -89,15 +89,15 @@ Vậy tại sao thực tế người ta vẫn xây mạng sâu hàng chục, hà
 
 ## 4. SVD, PCA và cấu trúc hạng thấp
 
-Mọi ma trận thực $$A\in\mathbb{R}^{m\times n}$$ — dù hình chữ nhật và méo mó đến đâu — đều có **phân tích giá trị kỳ dị (SVD)**:
+Mọi ma trận thực $$A\in\mathbb{R}^{m\times n}$$, dù hình chữ nhật và méo mó đến đâu, đều có **phân tích giá trị kỳ dị (SVD)**:
 
 $$
 A=U\Sigma V^\top,
 $$
 
-trong đó $$U,V$$ là các ma trận trực giao (chỉ xoay không gian mà không làm biến dạng độ dài) và $$\Sigma$$ là ma trận đường chéo chứa các giá trị kỳ dị không âm $$\sigma_1 \ge \sigma_2 \ge \dots \ge 0$$. Bạn có thể đọc SVD như một câu chuyện hình học ba bước: *xoay* bằng $$V^\top$$ → *kéo giãn dọc các trục* theo $$\sigma_i$$ → *xoay tiếp* bằng $$U$$.
+trong đó $$U,V$$ là các ma trận trực giao (chỉ xoay không gian mà không làm biến dạng độ dài) và $$\Sigma$$ là ma trận đường chéo chứa các giá trị kỳ dị không âm $$\sigma_1 \ge \sigma_2 \ge \dots \ge 0$$. Ta có thể đọc SVD như một câu chuyện hình học ba bước: *xoay* bằng $$V^\top$$ → *kéo giãn dọc các trục* theo $$\sigma_i$$ → *xoay tiếp* bằng $$U$$.
 
-Nếu chỉ giữ lại $$k$$ giá trị kỳ dị lớn nhất và bỏ phần đuôi nhỏ, ta thu được xấp xỉ hạng $$k$$ tốt nhất có thể theo chuẩn Frobenius (và chuẩn phổ) — đó là **định lý Eckart–Young**.
+Nếu chỉ giữ lại $$k$$ giá trị kỳ dị lớn nhất và bỏ phần đuôi nhỏ, ta thu được xấp xỉ hạng $$k$$ tốt nhất có thể theo chuẩn Frobenius (và chuẩn phổ). Đó là **định lý Eckart–Young**.
 
 **Ví dụ số về sức mạnh nén của SVD.** Một bức ảnh xám độ phân giải $$1000 \times 1000$$ cần lưu $$1{.}000{.}000$$ con số. Nếu ta dùng SVD và chỉ giữ lại $$k=50$$ thành phần kỳ dị lớn nhất, ta chỉ cần lưu $$50$$ cột của $$U$$, $$50$$ cột của $$V$$ và $$50$$ giá trị $$\sigma_i$$ — tổng cộng $$50 \times (1000 + 1000 + 1) = 100{.}050$$ con số, **giảm dung lượng tới 90%** mà mắt thường gần như không thấy khác biệt.
 
@@ -126,14 +126,14 @@ $$
 \theta \leftarrow \theta - \eta \nabla_\theta L(\theta).
 $$
 
-Vì $$L$$ là hàm hợp của các phép nhân ma trận và các hàm phi tuyến đơn giản, **quy tắc dây chuyền (chain rule)** cho phép tính đạo hàm ngược từ lớp cuối về lớp đầu — đó chính là **lan truyền ngược (backpropagation)**.
+Vì $$L$$ là hàm hợp của các phép nhân ma trận và các hàm phi tuyến đơn giản, **quy tắc dây chuyền (chain rule)** cho phép tính đạo hàm ngược từ lớp cuối về lớp đầu. Đó chính là **lan truyền ngược (backpropagation)**.
 
 **Ví dụ làm từng bước 1 (Lan truyền ngược trên mạng 2 lớp).** Giả sử mạng có dạng $$y = w_2 \cdot \mathrm{ReLU}(w_1 x)$$ với đầu vào $$x=2$$, nhãn đúng $$y^*=10$$, trọng số khởi tạo $$w_1=1, w_2=3$$, và sai số $$L = \frac{1}{2}(y - y^*)^2$$:
 - **Lượt đi xuôi (forward):** $$h = \mathrm{ReLU}(1\cdot 2)=2$$, dự đoán $$y = 3\cdot 2 = 6$$, mất mát $$L = \frac{1}{2}(6-10)^2 = 8$$.
 - **Lượt đi ngược (backward):** $$\frac{\partial L}{\partial y} = y - y^* = -4$$. Theo quy tắc dây chuyền:
   - $$\frac{\partial L}{\partial w_2} = \frac{\partial L}{\partial y}\cdot h = (-4)\cdot 2 = -8$$.
   - $$\frac{\partial L}{\partial w_1} = \frac{\partial L}{\partial y}\cdot w_2 \cdot x = (-4)\cdot 3 \cdot 2 = -24$$.
-- Với tốc độ học $$\eta=0{,}1$$, ta đẩy $$w_2 \leftarrow 3 - 0{,}1(-8)=3{,}8$$ và $$w_1 \leftarrow 1 - 0{,}1(-24)=3{,}4$$ — cả hai trọng số đều tăng lên để kéo dự đoán tiến sát về $$10$$
+- Với tốc độ học $$\eta=0{,}1$$, ta đẩy $$w_2 \leftarrow 3 - 0{,}1(-8)=3{,}8$$ và $$w_1 \leftarrow 1 - 0{,}1(-24)=3{,}4$$; cả hai trọng số đều tăng lên để kéo dự đoán tiến sát về $$10$$.
 
 Không có phép toán nào mới ngoài giải tích nhiều biến và nhân ma trận. Nhưng *đồ thị tính toán* có hàng tỷ nút, nên các công cụ tự động lấy đạo hàm (auto-diff như PyTorch, JAX) mới trở thành phần chính kỹ thuật. Các lỗi quen thuộc khi huấn luyện (gradient triệt tiêu, gradient bùng nổ, tràn số khi dùng độ chính xác FP16/BF16) thực chất đều là bài toán số điều kiện và thang đo trong đại số tuyến tính số.
 
@@ -201,7 +201,7 @@ Giá trị riêng và vector riêng xuất hiện ngay lập tức mỗi khi m�
 - **Phương pháp kernel (SVM, Gaussian Process):** ma trận Gram $$K_{ij}=k(x_i,x_j)$$ nửa xác định dương cho phép tính tích vô hướng trong không gian đặc trưng vô hạn chiều mà không cần viết tọa độ ra tường minh.
 - **Ma trận hiệp phương sai:** các vector riêng chỉ các trục chính của đám mây dữ liệu, còn giá trị riêng cho biết độ rộng của đám mây dọc theo từng trục.
 
-Bạn không cần thuộc hết lý thuyết phổ mới viết được mã PyTorch. Nhưng khi quá trình huấn luyện bỗng dưng ra `NaN`, khi biểu diễn bị sụp đổ về một điểm (representation collapse), hay khi mạng đồ thị làm mờ hết khác biệt giữa các nút (oversmoothing), trực giác về phổ chính là ống nghe của bác sĩ để chẩn đoán đúng bệnh.
+Ta không cần thuộc hết lý thuyết phổ mới viết được mã PyTorch. Nhưng khi quá trình huấn luyện bỗng dưng ra `NaN`, khi biểu diễn bị sụp đổ về một điểm (representation collapse), hay khi mạng đồ thị làm mờ hết khác biệt giữa các nút (oversmoothing), trực giác về phổ chính là ống nghe của bác sĩ để chẩn đoán đúng bệnh.
 
 ### Video ngắn: Vector riêng và chéo hoá: $$A = PDP^{-1}$$
 

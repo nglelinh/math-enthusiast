@@ -8,7 +8,7 @@ categories:
 - chapter03
 lesson_type: optional
 ---
-Những ý tưởng nền tảng của Chương 3 — số học đồng dư trong RSA, đồ thị trong tìm kiếm, gradient trong tối ưu hóa, và biến đổi Fourier trong xử lý tín hiệu — đều đã có tuổi đời từ vài thập kỷ đến hàng thế kỷ. Vậy liệu chúng đã "đóng khung" thành lịch sử chưa? Hoàn toàn ngược lại. Chỉ trong giai đoạn **2022–2026**, chính trên bốn cơ sở cổ điển ấy đã mọc lên bốn bước ngoặt công nghệ định hình lại hạ tầng Internet, AI khoa học và mô phỏng vật lý: mật mã dựa trên lưới trở thành chuẩn liên bang chính thức của Mỹ, Transformer kết hợp với đồ thị, mạng nơ-ron học trực tiếp toán tử giải PDE trong miền Fourier, và các mô hình tạo ảnh khuếch tán giải ngược phương trình vi phân ngẫu nhiên.
+Những ý tưởng nền tảng của Chương 3, từ số học đồng dư trong RSA, đồ thị trong tìm kiếm, gradient trong tối ưu hóa, và biến đổi Fourier trong xử lý tín hiệu, đều đã có tuổi đời từ vài thập kỷ đến hàng thế kỷ. Vậy liệu chúng đã "đóng khung" thành lịch sử chưa? Hoàn toàn ngược lại. Chỉ trong giai đoạn **2022–2026**, chính trên bốn cơ sở cổ điển ấy đã mọc lên bốn bước ngoặt công nghệ định hình lại hạ tầng Internet, AI khoa học và mô phỏng vật lý: mật mã dựa trên lưới trở thành chuẩn liên bang chính thức của Mỹ, Transformer kết hợp với đồ thị, mạng nơ-ron học trực tiếp toán tử giải PDE trong miền Fourier, và các mô hình tạo ảnh khuếch tán giải ngược phương trình vi phân ngẫu nhiên.
 
 Bài cập nhật tùy chọn này không lặp lại các cơ chế nền tảng đã học ở các bài chính; nó nối thẳng từng bài toán cổ điển của Chương 3 với **các chuẩn công nghiệp và công trình cột mốc giai đoạn 2022–2026**.
 
@@ -20,16 +20,16 @@ Một **cơ chế đóng gói khóa (KEM)** tạo ra một khóa bí mật chung
 
 Về phía học trên đồ thị, biểu diễn của một đỉnh $$v$$ cần kết hợp cả **cấu trúc cục bộ** (hàng xóm nối trực tiếp với $$v$$) lẫn **tương tác toàn cục** (hai nguyên tử ở hai đầu một phân tử lớn vẫn tương tác hóa học với nhau).
 
-Còn **Toán tử nơ-ron Fourier (FNO)** giữ nguyên định lý tích chập kinh điển — biến đổi tín hiệu sang miền tần số bằng FFT, nhân với một bộ lọc $$\widehat{K}(k)$$, rồi biến đổi ngược lại — điểm khác biệt duy nhất nhưng cực kỳ lợi hại là thay vì kỹ sư tự viết tay công thức lọc $$\widehat{K}(k)$$, mạng nơ-ron **tự học các hệ số $$\widehat{K}(k)$$ từ dữ liệu mô phỏng PDE**.
+Còn **Toán tử nơ-ron Fourier (FNO)** giữ nguyên định lý tích chập kinh điển: biến đổi tín hiệu sang miền tần số bằng FFT, nhân với một bộ lọc $$\widehat{K}(k)$$, rồi biến đổi ngược lại. Điểm khác biệt duy nhất nhưng cực kỳ lợi hại là thay vì kỹ sư tự viết tay công thức lọc $$\widehat{K}(k)$$, mạng nơ-ron **tự học các hệ số $$\widehat{K}(k)$$ từ dữ liệu mô phỏng PDE**.
 
-### Giải thích: Cách đọc một công trình toán ứng dụng 2022–2026 mà không bị choáng ngợp bởi thuật ngữ
+### Giải thích: Cách đọc một công trình toán ứng dụng 2022–2026 mà không bị rối bởi thuật ngữ
 
 1. **Gọi tên cấu trúc cổ điển bên dưới:** ML-KEM vẫn là đại số tuyến tính modulo $$q$$; GraphGPS vẫn là đồ thị cộng phép nhân ma trận; FNO vẫn là FFT/IFFT; Diffusion vẫn là giải số ODE/SDE.
 2. **Chỉ rõ đúng nút thắt được tháo gỡ:** thay phân tích thừa số bằng bài toán lưới LWE để chống Shor; thay attention $$O(N^2)$$ bằng tuyến tính $$O(N+E)$$ cho đồ thị lớn; thay giải PDE từ đầu bằng học toán tử $$\mathcal{G}$$ trên không gian hàm.
 3. **Nhận diện phần nào là "học được" và phần nào là "cứng":** trong FNO, phép biến đổi Fourier $$\mathcal{F}$$ là cố định, chỉ bộ lọc $$\widehat{K}$$ là học bằng gradient descent.
 4. **Soi giới hạn phân phối và giả định độ khó:** chuẩn FIPS dựa trên giả thuyết độ khó của Module-LWE; mô hình AI thay thế PDE chỉ bảo đảm độ chính xác trong miền tham số (ví dụ dải số Reynolds) đã huấn luyện.
 
-**Kiểm tra nhanh.** Toán học hiện đại không xóa sổ toán học cổ điển — nó đặt những lớp tối ưu và kiến trúc mới lên ngay trên các tọa độ cổ điển đó.
+**Kiểm tra nhanh.** Toán học hiện đại không xóa sổ toán học cổ điển: nó đặt những lớp tối ưu và kiến trúc mới lên ngay trên các tọa độ cổ điển đó.
 
 ---
 
@@ -40,7 +40,7 @@ Còn **Toán tử nơ-ron Fourier (FNO)** giữ nguyên định lý tích chập
 Ngày 13 tháng 8 năm 2024, Viện Tiêu chuẩn và Công nghệ Quốc gia Mỹ (NIST) chính thức công bố ba chuẩn mật mã hậu lượng tử đầu tiên: **FIPS 203 (ML-KEM)**, **FIPS 204 (ML-DSA)** và **FIPS 205 (SLH-DSA)**.
 - **ML-KEM** (xuất phát từ CRYSTALS-Kyber) là cơ chế đóng gói khóa dựa trên bài toán **Module-LWE** trên lưới đại số: khóa công khai cỡ ~1,2 KB (lớn hơn ECC 256-bit nhưng vẫn vừa gọn trong một gói tin mạng) và tốc độ chạy cực nhanh ngay trên CPU thường.
 - **ML-DSA** (Dilithium) là lược đồ chữ ký số dựa trên lưới module.
-- **SLH-DSA** (SPHINCS+) là lược đồ chữ ký dựa thuần trên hàm băm không cần lưu trạng thái — đóng vai trò phương án dự phòng an toàn tuyệt đối ngay cả khi toán học về lưới có bất ngờ.
+- **SLH-DSA** (SPHINCS+) là lược đồ chữ ký dựa thuần trên hàm băm không cần lưu trạng thái, đóng vai trò phương án dự phòng an toàn tuyệt đối ngay cả khi các giả thiết về lưới bị phá vỡ.
 
 ### Ví dụ làm từng bước: Vì sao thêm một chút nhiễu $$\mathbf{e}$$ lại biến hệ phương trình tuyến tính thành khóa hậu lượng tử (LWE)?
 
@@ -55,21 +55,21 @@ $$
 $$
 \mathbf{b} = A\mathbf{s} + \mathbf{e} \bmod 17 = \begin{pmatrix} 11+1 \\ 10-1 \\ 16+1 \end{pmatrix} \bmod 17 = \begin{pmatrix} 12 \\ 9 \\ 0 \end{pmatrix}.
 $$
-3. **Thử dùng khử Gauss phá khóa từ 2 phương trình đầu:** giải $$\begin{cases} 2s_1 + s_2 \equiv 12 \\ 4s_1 + 3s_2 \equiv 9 \end{cases} \pmod{17}$$. Nhân phương trình 1 với 2 rồi trừ phương trình 2 ta được $$-s_2 \equiv 15 \implies s_2 \equiv 2 \pmod{17}$$, suy ra $$2s_1 \equiv 10 \implies s_1 \equiv 5$$. Kết quả $$(5,\ 2)$$ **trật hoàn toàn** so với bí mật thật $$(3,\ 5)$$ — vì chỉ một sai lệch $$\pm 1$$ bị phép nhân nghịch đảo modulo $$17$$ khuếch đại thành hỗn loạn. Khi số chiều lên tới $$n = 512\text{–}1024$$ (chuẩn FIPS 203 ML-KEM), việc tìm lại $$\mathbf{s}$$ trở thành bài toán lưới khó ngay cả với máy tính lượng tử.
+3. **Thử dùng khử Gauss phá khóa từ 2 phương trình đầu:** giải $$\begin{cases} 2s_1 + s_2 \equiv 12 \\ 4s_1 + 3s_2 \equiv 9 \end{cases} \pmod{17}$$. Nhân phương trình 1 với 2 rồi trừ phương trình 2 ta được $$-s_2 \equiv 15 \implies s_2 \equiv 2 \pmod{17}$$, suy ra $$2s_1 \equiv 10 \implies s_1 \equiv 5$$. Kết quả $$(5,\ 2)$$ **trật hoàn toàn** so với bí mật thật $$(3,\ 5)$$, vì chỉ một sai lệch $$\pm 1$$ bị phép nhân nghịch đảo modulo $$17$$ khuếch đại thành hỗn loạn. Khi số chiều lên tới $$n = 512\text{–}1024$$ (chuẩn FIPS 203 ML-KEM), việc tìm lại $$\mathbf{s}$$ trở thành bài toán lưới khó ngay cả với máy tính lượng tử.
 
-Câu chuyện RSA và Diffie–Hellman của Chương 3 không hề sai; chỉ là từ năm 2024 trở đi chúng không còn là danh sách đầy đủ các thành phần khóa công khai *được phê duyệt*. Các trình duyệt lớn (Chrome, Cloudflare, Apple iMessage) hiện triển khai **chế độ lai (hybrid: X25519 + ML-KEM)** — nghĩa là kẻ tấn công phải phá được *cả hai* hệ mật cùng lúc mới đọc trộm được dữ liệu.
+Câu chuyện RSA và Diffie–Hellman của Chương 3 không hề sai; chỉ là từ năm 2024 trở đi chúng không còn là danh sách đầy đủ các thành phần khóa công khai *được phê duyệt*. Các trình duyệt lớn (Chrome, Cloudflare, Apple iMessage) hiện triển khai **chế độ lai (hybrid: X25519 + ML-KEM)**, nghĩa là kẻ tấn công phải phá được *cả hai* hệ mật cùng lúc mới đọc trộm được dữ liệu.
 
 ### 2. Graph Transformer cho hướng mạng
 
-Mạng nơ-ron đồ thị (GNN) truyền thống truyền tin theo từng bước cạnh, nên thông tin từ hai nút xa nhau dễ bị "nén bẹp" qua các nút cổ chai (over-squashing). Trong khi đó, áp dụng thẳng Transformer chuẩn lên đồ thị $$N$$ nút sẽ tốn bộ nhớ $$O(N^2)$$ — không chạy nổi với mạng hàng triệu nút.
+Mạng nơ-ron đồ thị (GNN) truyền thống truyền tin theo từng bước cạnh, nên thông tin từ hai nút xa nhau dễ bị "nén bẹp" qua các nút cổ chai (over-squashing). Trong khi đó, áp dụng thẳng Transformer chuẩn lên đồ thị $$N$$ nút sẽ tốn bộ nhớ $$O(N^2)$$, không chạy nổi với mạng hàng triệu nút.
 
 Rampášek và cộng sự (2022) đề xuất khung kiến trúc **GraphGPS** dung hòa cả hai thế giới bằng ba thành phần mô-đun: (1) **mã hóa vị trí/cấu trúc** (như vector riêng của ma trận Laplace đồ thị hay xác suất bước ngẫu nhiên), (2) một lớp **truyền thông tin cục bộ (MPNN)** dọc theo các cạnh, và (3) một lớp **attention toàn cục tuyến tính** (Performer, BigBird) kéo độ phức tạp xuống còn $$O(N+E)$$. Phân tử thuốc, đồ thị trích dẫn và đồ thị tri thức vẫn là đồ thị theo đúng nghĩa Euler từ thế kỷ XVIII; điều đổi mới là "GNN hay Transformer" đã trở thành các khối lắp ghép bổ trợ nhau, còn các khái niệm cổ điển như phổ Laplace hay luồng cực đại trở thành đặc trưng đầu vào đắt giá cho mô hình lớn.
 
 ### 3. Toán tử nơ-ron cho hướng phương trình vi phân
 
 Hãy phân biệt hai cách dùng AI để giải PDE:
-- **PINN (Physics-Informed Neural Network):** học một *hàm số* nghiệm $$u(x,t)$$ cho **một** điều kiện ban đầu cụ thể — hễ đổi hình dạng cánh máy bay hay đổi điều kiện đầu là phải huấn luyện lại từ đầu.
-- **Toán tử nơ-ron (Neural Operator — Kovachki và cộng sự, 2023):** học cả một **ánh xạ giữa hai không gian hàm** $$\mathcal{G}: a(\cdot) \mapsto u(\cdot)$$ (đưa vào bất kỳ điều kiện đầu hay hệ số độ nhớt nào là trả ra ngay cả trường nghiệm.).
+- **PINN (Physics-Informed Neural Network):** học một *hàm số* nghiệm $$u(x,t)$$ cho **một** điều kiện ban đầu cụ thể: hễ đổi hình dạng cánh máy bay hay đổi điều kiện đầu là phải huấn luyện lại từ đầu.
+- **Toán tử nơ-ron (Neural Operator — Kovachki và cộng sự, 2023):** học cả một **ánh xạ giữa hai không gian hàm** $$\mathcal{G}: a(\cdot) \mapsto u(\cdot)$$ (đưa vào bất kỳ điều kiện đầu hay hệ số độ nhớt nào là trả ra ngay cả trường nghiệm).
 
 Trên các bài toán chuẩn kiểu Navier–Stokes hay dự báo thời tiết toàn cầu (như họ mô hình FourCastNet), sau khi huấn luyện xong, toán tử nơ-ron chạy nhanh hơn bộ giải PDE cổ điển hàng trăm đến hàng nghìn lần và có tính **bất biến theo độ phân giải lưới** (huấn luyện trên lưới thô vẫn dự đoán được trên lưới mịn). Tuy nhiên, nó đứng *bên cạnh* chứ không thay thế lý thuyết đặt chỉnh Hadamard hay điều kiện CFL: một mô hình thay thế chỉ đáng tin trong miền phân phối mà nó đã từng thấy khi huấn luyện.
 
@@ -83,13 +83,13 @@ $$
 
 trong đó $$\mathcal{F}$$ là FFT, $$\mathcal{F}^{-1}$$ là IFFT, còn $$\widehat{K}$$ là ma trận trọng số cắt gọn ở các tần số thấp được tối ưu bằng gradient descent.
 
-Cùng lúc đó, trong lĩnh vực AI tạo sinh (hình ảnh, video), **Karras, Aittala, Aila và Laine (2022)** thống nhất không gian thiết kế của các **mô hình khuếch tán (diffusion models)**: quá trình làm mờ ảnh thành nhiễu trắng Gauss là một phương trình vi phân ngẫu nhiên (SDE) chạy xuôi, còn việc vẽ ra một bức ảnh sắc nét từ nhiễu thuần túy chính là **giải ngược một phương trình vi phân** (ODE dòng xác suất hoặc SDE ngược) bằng các bộ giải số kiểu Runge–Kutta/Heun quen thuộc từ bài [Phương trình vi phân]({{ site.baseurl }}/contents/vi/chapter03/03_09_Differential_Equations_Applications/). Cả hai bước tiến lớn cùng lặp lại một bài học sâu sắc của Chương 3: *khi đã làm chủ phép biến đổi và phương trình nền, bạn có thể gắn học máy trực tiếp lên chính các tọa độ toán học đó.*
+Cùng lúc đó, trong lĩnh vực AI tạo sinh (hình ảnh, video), **Karras, Aittala, Aila và Laine (2022)** thống nhất không gian thiết kế của các **mô hình khuếch tán (diffusion models)**: quá trình làm mờ ảnh thành nhiễu trắng Gauss là một phương trình vi phân ngẫu nhiên (SDE) chạy xuôi, còn việc vẽ ra một bức ảnh sắc nét từ nhiễu thuần túy chính là **giải ngược một phương trình vi phân** (ODE dòng xác suất hoặc SDE ngược) bằng các bộ giải số kiểu Runge–Kutta/Heun quen thuộc từ bài [Phương trình vi phân]({{ site.baseurl }}/contents/vi/chapter03/03_09_Differential_Equations_Applications/). Cả hai bước tiến lớn cùng lặp lại một bài học sâu sắc của Chương 3: *khi đã làm chủ phép biến đổi và phương trình nền, ta có thể gắn học máy trực tiếp lên chính các tọa độ toán học đó.*
 
 ---
 
 ## Diễn giải và nhận định
 
-Một tiêu chuẩn FIPS là một quyết định kỹ thuật – thể chế dựa trên một giả định về độ khó tính toán. Một thí nghiệm loại bỏ thành phần (ablation) của GraphGPS là một quy luật thực nghiệm. Một toán tử nơ-ron Fourier khớp tuyệt đẹp ở số Reynolds $$1{.}000$$ vẫn có thể trật nhịp khi sang dòng chảy rối ở số Reynolds $$100{.}000$$. Bản lĩnh toán học mà Chương 3 rèn luyện cho bạn vẫn nguyên giá trị: **luôn gọi đúng tên cơ chế, và luôn soi rõ giả định đứng sau nó.**
+Một tiêu chuẩn FIPS là một quyết định kỹ thuật – thể chế dựa trên một giả định về độ khó tính toán. Một thí nghiệm loại bỏ thành phần (ablation) của GraphGPS là một quy luật thực nghiệm. Một toán tử nơ-ron Fourier khớp rất sát ở số Reynolds $$1{.}000$$ vẫn có thể trật nhịp khi sang dòng chảy rối ở số Reynolds $$100{.}000$$. Bản lĩnh toán học mà Chương 3 rèn luyện cho người đọc vẫn nguyên giá trị: **luôn gọi đúng tên cơ chế, và luôn soi rõ giả định đứng sau nó.**
 
 ## Giới hạn và hướng mở rộng
 

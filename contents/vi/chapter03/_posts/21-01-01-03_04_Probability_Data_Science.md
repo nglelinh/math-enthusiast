@@ -45,13 +45,13 @@ Hai quy tắc đơn giản nhưng rất hữu ích trong thực hành:
 $$
 \mathbb{E}[aX+bY]=a\mathbb{E}X+b\mathbb{E}Y.
 $$
-Điều đáng kinh ngạc là công thức này **luôn đúng ngay cả khi $$X$$ và $$Y$$ phụ thuộc chằng chịt vào nhau**. Nhờ đó ta có thể tính doanh thu kỳ vọng của một giỏ hàng nhiều món hay độ phức tạp trung bình của các thuật toán ngẫu nhiên (như QuickSort) mà không cần biết phân phối đồng thời phức tạp của chúng.
+Đáng chú ý là công thức này **luôn đúng ngay cả khi $$X$$ và $$Y$$ phụ thuộc chằng chịt vào nhau**. Nhờ đó ta có thể tính doanh thu kỳ vọng của một giỏ hàng nhiều món hay độ phức tạp trung bình của các thuật toán ngẫu nhiên (như QuickSort) mà không cần biết phân phối đồng thời phức tạp của chúng.
 
 2. **Phương sai của trung bình giảm theo $$1/n$$ (khi độc lập):** nếu $$X_1,\dots,X_n$$ độc lập có cùng phương sai $$\sigma^2$$, thì
 $$
 \mathrm{Var}(\bar{X}_n) = \frac{\sigma^2}{n}, \qquad \text{độ lệch chuẩn} = \frac{\sigma}{\sqrt{n}}.
 $$
-**Ví dụ số.** Nếu mỗi cảm biến nhiệt độ có sai số chuẩn $$\sigma = 2^\circ\mathrm{C}$$, lấy trung bình $$100$$ lần đo độc lập sẽ kéo sai số chuẩn xuống còn $$2/\sqrt{100} = 0{,}2^\circ\mathrm{C}$$. Muốn giảm sai số đi một nửa nữa (xuống $$0{,}1^\circ\mathrm{C}$$), bạn không cần gấp đôi dữ liệu mà phải tăng **gấp 4 lần** (lên $$400$$ lần đo). Quy luật $$\sqrt{n}$$ này giải thích vì sao thu thập dữ liệu để tăng độ chính xác càng về sau càng tốn kém.
+**Ví dụ số.** Nếu mỗi cảm biến nhiệt độ có sai số chuẩn $$\sigma = 2^\circ\mathrm{C}$$, lấy trung bình $$100$$ lần đo độc lập sẽ kéo sai số chuẩn xuống còn $$2/\sqrt{100} = 0{,}2^\circ\mathrm{C}$$. Muốn giảm sai số đi một nửa nữa (xuống $$0{,}1^\circ\mathrm{C}$$), ta không cần gấp đôi dữ liệu mà phải tăng **gấp 4 lần** (lên $$400$$ lần đo). Quy luật $$\sqrt{n}$$ này giải thích vì sao thu thập dữ liệu để tăng độ chính xác càng về sau càng tốn kém.
 
 ---
 
@@ -67,7 +67,7 @@ $$
 
 **Vì sao LLN hữu ích đến thế?** Nó là lý do ngành bảo hiểm tồn tại (tai nạn của một cá nhân không đoán trước được, nhưng tổng chi trả trung bình của 1 triệu khách hàng lại cực kỳ ổn định), lý do phương pháp mô phỏng **Monte Carlo** tính được những tích phân hàng trăm chiều trong tài chính và vật lý, và lý do nhiễu của thuật toán SGD bị triệt tiêu dần khi đi qua nhiều lô dữ liệu.
 
-**Những gì LLN không nói.** LLN không bảo đảm một mẫu nhỏ là "đủ". Nó không hề sửa được **sai lệch hệ thống (bias)**: nếu cái cân của bạn bị lệch sẵn $$+2\text{ kg}$$, bạn có cân 1 triệu lần rồi lấy trung bình thì kết quả vẫn hội tụ về con số sai lệch $$+2\text{ kg}$$ đó. Và LLN cũng không tự động áp dụng khi thế giới đổi thay theo thời gian (dữ liệu không dừng).
+**Những gì LLN không nói.** LLN không bảo đảm một mẫu nhỏ là "đủ". Nó không hề sửa được **sai lệch hệ thống (bias)**: nếu cái cân bị lệch sẵn $$+2\text{ kg}$$, ta có cân 1 triệu lần rồi lấy trung bình thì kết quả vẫn hội tụ về con số sai lệch $$+2\text{ kg}$$ đó. Và LLN cũng không tự động áp dụng khi thế giới đổi thay theo thời gian (dữ liệu không dừng).
 
 ---
 
@@ -111,11 +111,11 @@ $$
 **Kiểm định giả thuyết** đặt câu hỏi kỷ luật: *"Nếu hiệu ứng thật sự bằng 0 (giả thuyết không $$H_0$$ đúng), xác suất ta tình cờ quan sát được kết quả cực đoan ít nhất bằng kết quả này là bao nhiêu?"* Con số đó chính là **giá trị $$p$$ (p-value)**.
 - **Cảnh báo:** giá trị $$p$$ **không phải** là "xác suất giả thuyết không đúng". Ví dụ $$p = 0{,}04$$ chỉ nói rằng nếu không có hiệu ứng thật, thì cứ 100 lần làm thí nghiệm sẽ có khoảng 4 lần tình cờ ra kết quả "đẹp" như vậy do may rủi.
 
-**Hàm hợp lý (Likelihood).** Với mô hình tham số $$p(x\mid\theta)$$, hàm hợp lý $$L(\theta)=\prod_i p(x_i\mid\theta)$$ đo mức độ khớp giữa tham số $$\theta$$ và dữ liệu quan sát. Tìm $$\theta$$ làm cực đại $$L(\theta)$$ chính là **MLE** (thú vị thay, cực tiểu hóa hàm mất mát cross-entropy khi huấn luyện mạng nơ-ron thực chất chính là MLE.). Còn nhân $$L(\theta)$$ với niềm tin ban đầu $$p(\theta)$$ ta được suy diễn **Bayes**: $$p(\theta\mid \text{data})\propto L(\theta)p(\theta)$$.
+**Hàm hợp lý (Likelihood).** Với mô hình tham số $$p(x\mid\theta)$$, hàm hợp lý $$L(\theta)=\prod_i p(x_i\mid\theta)$$ đo mức độ khớp giữa tham số $$\theta$$ và dữ liệu quan sát. Tìm $$\theta$$ làm cực đại $$L(\theta)$$ chính là **MLE** (thú vị thay, cực tiểu hóa hàm mất mát cross-entropy khi huấn luyện mạng nơ-ron thực chất chính là MLE). Còn nhân $$L(\theta)$$ với niềm tin ban đầu $$p(\theta)$$ ta được suy diễn **Bayes**: $$p(\theta\mid \text{data})\propto L(\theta)p(\theta)$$.
 
 ### Ví dụ làm từng bước: Tự tính MLE và sửa bẫy mẫu nhỏ bằng Bayes
 
-Giả sử bạn chạy một mẫu quảng cáo mới $$n = 10$$ lần và thu được $$k = 7$$ lượt nhấp chuột. Xác suất nhấp thật $$p$$ là bao nhiêu?
+Giả sử ta chạy một mẫu quảng cáo mới $$n = 10$$ lần và thu được $$k = 7$$ lượt nhấp chuột. Xác suất nhấp thật $$p$$ là bao nhiêu?
 
 1. **Viết hàm hợp lý (Likelihood):** xác suất thấy đúng 7 lần nhấp trong 10 lần là $$L(p) = \binom{10}{7} p^7 (1-p)^3$$.
 2. **Lấy logarit rồi tìm cực đại (MLE):**
@@ -126,7 +126,7 @@ Lấy đạo hàm theo $$p$$ và cho bằng $$0$$:
 $$
 \ell'(p) = \frac{7}{p} - \frac{3}{1-p} = 0 \implies 7(1-p) = 3p \implies 10p = 7 \implies \hat{p}_{\mathrm{MLE}} = 0{,}70.
 $$
-3. **Bẫy mẫu nhỏ và cứu cánh Bayes:** điều gì xảy ra nếu bạn mới chỉ hiển thị $$n=2$$ lần và tình cờ cả $$k=2$$ người đều bấm? MLE lập tức kết luận $$\hat{p}_{\mathrm{MLE}} = 2/2 = 100\%$$ — cực kỳ hoang tưởng. Nếu áp thêm một niềm tin tiên nghiệm nhẹ kiểu Bayes (phân phối $$\mathrm{Beta}(2,2)$$, tương đương giả định ban đầu có 2 nhấp giả định và 2 không nhấp giả định), ước lượng hậu nghiệm là:
+3. **Bẫy mẫu nhỏ và cứu cánh Bayes:** điều gì xảy ra nếu ta mới chỉ hiển thị $$n=2$$ lần và tình cờ cả $$k=2$$ người đều bấm? MLE lập tức kết luận $$\hat{p}_{\mathrm{MLE}} = 2/2 = 100\%$$ — cực kỳ hoang tưởng. Nếu áp thêm một niềm tin tiên nghiệm nhẹ kiểu Bayes (phân phối $$\mathrm{Beta}(2,2)$$, tương đương giả định ban đầu có 2 nhấp giả định và 2 không nhấp giả định), ước lượng hậu nghiệm là:
 $$
 \hat{p}_{\mathrm{Bayes}} = \frac{k + 2}{n + 2 + 2} = \frac{2 + 2}{2 + 4} = \frac{4}{6} \approx 66{,}7\%.
 $$
@@ -186,7 +186,7 @@ $$
 **Ví dụ số kinh điển (tại sao xét nghiệm chính xác 99% vẫn dễ báo nhầm?).** Giả sử một căn bệnh hiếm gặp có tỷ lệ mắc trong dân số là $$1\%$$ ($$P(H)=0{,}01$$). Một bộ xét nghiệm rất tốt: nếu bị bệnh thì phát hiện đúng $$99\%$$ ($$P(E\mid H)=0{,}99$$), nếu khỏe mạnh thì chỉ báo dương tính giả $$5\%$$ ($$P(E\mid \neg H)=0{,}05$$). Xét trong $$10{.}000$$ người đi kiểm tra:
 - Có $$100$$ người thật sự mắc bệnh → khoảng $$99$$ người ra dương tính thật.
 - Có $$9{.}900$$ người khỏe mạnh → $$5\% \times 9{.}900 = 495$$ người bị báo dương tính giả.
-- Vậy nếu bạn nhận kết quả dương tính, xác suất bạn thật sự mắc bệnh chỉ là:
+- Vậy nếu ta nhận kết quả dương tính, xác suất ta thật sự mắc bệnh chỉ là:
 $$
 P(H\mid E) = \frac{99}{99 + 495} = \frac{99}{594} \approx 16{,}7\%!
 $$
@@ -213,7 +213,7 @@ $$
 P\bigl(\lvert \bar{X}_n - \mu \rvert \ge \varepsilon\bigr) \le 2\exp(-2n\varepsilon^2).
 $$
 
-**Ví dụ số cụ thể.** Bạn muốn thăm dò một tỷ lệ $$p \in [0,1]$$ sao cho sai số không vượt quá $$\varepsilon = 0{,}03$$ (3%) với độ tin cậy ít nhất $$95\%$$ (xác suất sai $$\le 0{,}05$$). Thay vào vế phải: $$2e^{-2n(0{,}03)^2} \le 0{,}05 \implies n \ge \frac{\ln(40)}{2 \times 0{,}0009} \approx 2{.}050$$ mẫu — **điều tuyệt vời là con số 2.050 này hoàn toàn không phụ thuộc vào việc tổng dân số là 100 nghìn hay 100 triệu người.**
+**Ví dụ số cụ thể.** Ta muốn thăm dò một tỷ lệ $$p \in [0,1]$$ sao cho sai số không vượt quá $$\varepsilon = 0{,}03$$ (3%) với độ tin cậy ít nhất $$95\%$$ (xác suất sai $$\le 0{,}05$$). Thay vào vế phải: $$2e^{-2n(0{,}03)^2} \le 0{,}05 \implies n \ge \frac{\ln(40)}{2 \times 0{,}0009} \approx 2{.}050$$ mẫu — **đáng chú ý là con số 2.050 này hoàn toàn không phụ thuộc vào việc tổng dân số là 100 nghìn hay 100 triệu người.**
 
 Một nhà khoa học dữ liệu chín chắn không dừng ở mẹo vặt "$$n=30$$ là đủ". Họ nêu rõ giả thiết, dùng bất đẳng thức tập trung, bootstrap hoặc sai số chuẩn vững, và luôn nhớ rằng "thêm dữ liệu" không tự xóa được sai lệch chọn mẫu hay dịch chuyển phân phối.
 

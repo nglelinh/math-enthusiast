@@ -141,7 +141,7 @@ Technology response: **simulate**, **reduce order**, **control**, and **validate
 
 After discretization, one solves large linear or nonlinear algebraic systems—[linear algebra]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/) and [optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/) re-enter. Stability of the scheme (CFL conditions for hyperbolic problems) is analysis, not superstition.
 
-**Verification vs validation.** Verify that the code solves the equations; validate that the equations model reality. Both are required for trust. A beautifully converged simulation of the wrong boundary condition is still wrong—an echo of the [calculus lecture]({{ site.baseurl }}/contents/en/chapter03/03_02_Calculus_Physics_Engineering/) warning that software convergence is not model correctness.
+**Verification vs validation.** Verify that the code solves the equations; validate that the equations model reality. Both are required for trust. A well-converged simulation of the wrong boundary condition is still wrong—an echo of the [calculus lecture]({{ site.baseurl }}/contents/en/chapter03/03_02_Calculus_Physics_Engineering/) warning that software convergence is not model correctness.
 
 **Order-of-accuracy intuition.** If you refine a mesh by a factor of two and a stable scheme’s global error drops by about four for a second-order method, you are seeing analysis at work. If error stalls, you may be limited by geometry approximation, iterative solver tolerance, or model error—not by “needing more CPU” alone.
 
@@ -160,7 +160,7 @@ Even when your physical model is 100% right, choosing the wrong numerical step c
 3. **Beware ill-posed inverse problems:** Running the heat equation *backward* in time amplifies tiny sensor noise exponentially—refining the mesh actually makes errors worse unless you regularize.
 4. **Separate Verification from Validation:** *Verification* checks “does my code solve the written equations accurately (mesh convergence)?”; *Validation* checks “do those equations match real-world experiments?”
 
-**Quick check:** A gorgeous colorful CFD plot only earns trust after clearing both gates: **numerical stability/convergence** and **experimental validation**.
+**Quick check:** A colorful CFD plot only earns trust after clearing both gates: **numerical stability/convergence** and **experimental validation**.
 
 ## 8. Control, inverse problems, and digital twins
 

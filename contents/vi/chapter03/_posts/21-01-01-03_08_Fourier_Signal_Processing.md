@@ -10,7 +10,7 @@ lesson_type: required
 ---
 Khi một nghệ sĩ bấm cùng lúc ba phím Đô–Mi–Sol trên đàn piano, màng loa chỉ rung theo **một** đường sóng áp suất duy nhất trông cực kỳ ngoằn ngoèo. Vậy mà tai người — và chiếc điện thoại đang chạy ứng dụng nhận diện bài hát Shazam — lại tách ngay ra được ba nốt nhạc riêng biệt ẩn bên trong đường sóng hỗn độn ấy.
 
-Phép màu "tách sinh tố ngược lại thành từng loại trái cây" đó có tên là **Phân tích Fourier**. Ra đời vào đầu thế kỷ XIX từ bài toán nghiên cứu sự truyền nhiệt trong thanh kim loại của Joseph Fourier, ý tưởng tách mọi tín hiệu thành tổng các sóng sin và cosin ngày nay âm thầm vận hành gần như toàn bộ thế giới số: nén ảnh JPEG, nhạc MP3, truyền thông không dây 4G/5G/Wi-Fi và máy chụp cộng hưởng từ MRI trong bệnh viện.
+Phép "tách sinh tố ngược lại thành từng loại trái cây" đó có tên là **Phân tích Fourier**. Ra đời vào đầu thế kỷ XIX từ bài toán nghiên cứu sự truyền nhiệt trong thanh kim loại của Joseph Fourier, ý tưởng tách mọi tín hiệu thành tổng các sóng sin và cosin ngày nay âm thầm vận hành gần như toàn bộ thế giới số: nén ảnh JPEG, nhạc MP3, truyền thông không dây 4G/5G/Wi-Fi và máy chụp cộng hưởng từ MRI trong bệnh viện.
 
 Bài này nối giải tích điều hòa cổ điển với xử lý tín hiệu trong đời sống. Về các hướng nghiên cứu thuần túy hiện đại (bài toán hạn chế, Kakeya), xem [Hong Wang (Chương 2)]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/); ở đây ta mở nắp máy để xem **cơ chế cụ thể trong công nghệ**.
 
@@ -123,7 +123,7 @@ Nếu tính trực tiếp theo định nghĩa (nhân ma trận $$N\times N$$ v�
 
 **Con số cho thấy bước nhảy vọt kinh khủng của FFT.** Xét một đoạn âm thanh chuẩn CD dài khoảng 24 giây: $$N = 2^{20} \approx 1{.}048{.}576$$ mẫu.
 - Tính DFT trực tiếp: $$N^2 \approx 1{,}1 \times 10^{12}$$ phép tính (hơn **1 nghìn tỷ** phép tính — không thể chạy thời gian thực trên điện thoại).
-- Tính bằng FFT: $$N\log_2 N \approx 2{,}1 \times 10^7$$ phép tính (chỉ **21 triệu** phép tính — **nhanh hơn 50.000 lần**, chạy xong trong vài mili-giây.).
+- Tính bằng FFT: $$N\log_2 N \approx 2{,}1 \times 10^7$$ phép tính (chỉ **21 triệu** phép tính — **nhanh hơn 50.000 lần**, chạy xong trong vài mili-giây).
 
 ### Giải thích: Từ sóng âm thanh liên tục đến file MP3/JPEG và sóng 5G
 
@@ -134,7 +134,7 @@ Nếu tính trực tiếp theo định nghĩa (nhân ma trận $$N\times N$$ v�
 
 **Kiểm tra nhanh.** FFT không phải là một biến đổi toán học khác với DFT — FFT là **thuật toán chia để trị** tính ra kết quả giống hệt DFT nhưng nhanh hơn hàng chục nghìn lần.
 
-**Ví dụ trong viễn thông (Wi-Fi, 4G, 5G).** Kỹ thuật **OFDM** chia băng thông vô tuyến thành hàng trăm sóng mang con trực giao sát nhau. Thay vì phải lắp hàng trăm bộ dao động tương tự tốn kém, máy phát chỉ cần chạy một phép **IFFT** để ghép dữ liệu lên các sóng mang, và điện thoại của bạn chạy một phép **FFT** để tách dữ liệu ra ở đầu thu.
+**Ví dụ trong viễn thông (Wi-Fi, 4G, 5G).** Kỹ thuật **OFDM** chia băng thông vô tuyến thành hàng trăm sóng mang con trực giao sát nhau. Thay vì phải lắp hàng trăm bộ dao động tương tự tốn kém, máy phát chỉ cần chạy một phép **IFFT** để ghép dữ liệu lên các sóng mang, và điện thoại chạy một phép **FFT** để tách dữ liệu ra ở đầu thu.
 
 ### Video ngắn: Vẽ bông tuyết Koch bằng vòng tròn quay
 
@@ -150,7 +150,7 @@ Video dài khoảng 2 phút 50 giây, có thuyết minh tiếng Việt. Ta lấy
 
 Để lưu sóng âm thanh liên tục vào bộ nhớ số, micro phải **lấy mẫu** (đo biên độ) định kỳ với tốc độ $$f_s$$ lần mỗi giây. Câu hỏi sinh tử là: *cần lấy mẫu nhanh bao nhiêu để không mất thông tin?*
 
-Định lý lấy mẫu Nyquist–Shannon đưa ra câu trả lời chính xác đến kinh ngạc.
+Định lý lấy mẫu Nyquist–Shannon đưa ra câu trả lời chính xác.
 
 <div class="textbook-theorem" markdown="1">
 **Định lý lấy mẫu Nyquist–Shannon.** Nếu tín hiệu không chứa tần số nào vượt quá $$B\text{ Hz}$$, chỉ cần lấy mẫu nhanh hơn $$2B$$ lần/giây là có thể **khôi phục chính xác** đường cong liên tục ban đầu.
@@ -189,7 +189,7 @@ Máy chụp cộng hưởng từ (MRI) không hề "chụp ảnh trực tiếp" 
 
 **Cơ chế.** *Vật lý của spin mã hóa không gian thành tần số; giải tích Fourier là điều quan trọng dịch ngược tần số thành hình ảnh giải phẫu.*
 
-Các ứng dụng anh em: chụp cắt lớp CT (biến đổi Radon và chiếu ngược có lọc), radar, và tinh thể học tia X (ảnh nhiễu xạ là biên độ của biến đổi Fourier cấu trúc phân tử — chính là cách khám phá cấu trúc xoắn kép DNA.).
+Các ứng dụng anh em: chụp cắt lớp CT (biến đổi Radon và chiếu ngược có lọc), radar, và tinh thể học tia X (ảnh nhiễu xạ là biên độ của biến đổi Fourier cấu trúc phân tử — chính là cách khám phá cấu trúc xoắn kép DNA).
 
 ---
 
@@ -207,7 +207,7 @@ Vì âm nhạc và tiếng nói thay đổi cao độ liên tục theo thời gi
 
 Biến đổi Fourier biến nhiều phương trình đạo hàm riêng tuyến tính hệ số hằng trên $$\mathbb{R}^n$$ thành phương trình đại số đơn giản theo biến tần số $$\xi$$: toán tử vi phân trở thành phép nhân với đa thức ký hiệu $$p(\xi)$$, nên giải PDE chỉ còn là chia cho $$p(\xi)$$ rồi biến đổi ngược. Trong kỹ thuật kết cấu và âm học, phân tích dao động riêng của một cây cầu hay thân xe (tần số cộng hưởng, dạng dao động) cũng chính là tư duy tần số ở dạng bài toán trị riêng ma trận.
 
-Lý thuyết thuần túy về giải tích điều hòa — như sự hội tụ hầu khắp nơi của chuỗi Fourier (định lý Carleson) hay giả thuyết hạn chế kết nối hình học các mặt cong với ước lượng sóng — còn sâu thẳm hơn nhiều so với những gì một bộ mã hóa MP3 cần. Bài [Hong Wang (Chương 2)]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/) mở ra biên giới nghiên cứu hiện đại ấy; còn bài này cho thấy cùng một hệ tọa độ tần số đang vận hành từ phòng chụp MRI đến điện thoại trong túi bạn.
+Lý thuyết thuần túy về giải tích điều hòa — như sự hội tụ hầu khắp nơi của chuỗi Fourier (định lý Carleson) hay giả thuyết hạn chế kết nối hình học các mặt cong với ước lượng sóng — còn sâu thẳm hơn nhiều so với những gì một bộ mã hóa MP3 cần. Bài [Hong Wang (Chương 2)]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/) mở ra biên giới nghiên cứu hiện đại ấy; còn bài này cho thấy cùng một hệ tọa độ tần số đang vận hành từ phòng chụp MRI đến điện thoại trong túi.
 
 **Tóm tắt cơ chế của bài.** Tính trực giao của các sóng điều hòa → thuật toán siêu tốc (FFT) → hạ tầng cho nén dữ liệu, chẩn đoán y khoa và truyền thông không dây.
 

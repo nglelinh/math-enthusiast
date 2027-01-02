@@ -9,7 +9,7 @@ categories:
 ---
 In 1930, while writing his classic textbook on quantum mechanics, physicist Paul Dirac casually introduced an outrageous “function” $$\delta(x)$$: it equals $$0$$ everywhere except $$x = 0$$, spikes to $$+\infty$$ at $$x = 0$$, and somehow encloses a total area of **exactly $$1$$**.
 
-Classical analysts objected immediately: under rigorous Lebesgue integration, any function equal to $$0$$ everywhere except one point *must* have integral $$0$$, never $$1$$ Yet Dirac’s “illegal function” worked astonishingly well—not only in quantum mechanics, but across electrical engineering, signal processing, and PDE Green’s functions. In the late 1940s, Laurent Schwartz finally gave Dirac’s impulse an airtight home—winning the 1950 Fields Medal for **Distribution Theory (Generalized Functions)**.
+Classical analysts objected immediately: under rigorous Lebesgue integration, any function equal to $$0$$ everywhere except one point *must* have integral $$0$$, never $$1$$ Yet Dirac’s “illegal function” worked remarkably consistently, not only in quantum mechanics, but across electrical engineering, signal processing, and PDE Green’s functions. In the late 1940s, Laurent Schwartz finally gave Dirac’s impulse an airtight home—winning the 1950 Fields Medal for **Distribution Theory (Generalized Functions)**.
 
 ---
 

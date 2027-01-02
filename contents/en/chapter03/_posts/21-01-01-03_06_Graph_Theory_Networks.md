@@ -80,7 +80,7 @@ $$
 **Mechanism.**  
 *Bottlenecks are cuts; algorithms (Ford–Fulkerson, Dinic, push–relabel, …) search augmenting structure until a cut certifies optimality.*
 
-This is discrete optimization with a beautiful duality certificate—sibling spirit to LP duality in the [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/) lecture.
+This is discrete optimization with a duality certificate—sibling spirit to LP duality in the [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/) lecture.
 
 ---
 
