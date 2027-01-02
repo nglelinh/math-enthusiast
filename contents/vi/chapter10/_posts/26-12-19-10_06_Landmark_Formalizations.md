@@ -10,7 +10,7 @@ categories: [chapter10]
 
 Trong nhiều thập kỷ, nhiều nhà toán học thuần túy tỏ ra hoài nghi về kiểm chứng hình thức (formal verification). Họ cho rằng máy tính chỉ có thể kiểm tra các định lý kinh điển trong giáo trình đại học hoặc các bài toán tổ hợp thuần túy tính toán, chứ không thể chạm tới sự trừu tượng tầng tầng lớp lớp của hình học đại số, giải tích hàm hay lý thuyết số hiện đại.
 
-Trong thập kỷ 2020, cộng đồng Lean đã làm thay đổi hoàn toàn nhận thức đó bằng một loạt cột mốc lịch sử — không chỉ hình thức hóa lại toán học cũ, mà còn **kiểm chứng trực tiếp các kết quả nghiên cứu vừa mới công bố** và thậm chí phối hợp với các nhà toán học đoạt huy chương Fields theo thời gian thực.
+Trong thập kỷ 2020, cộng đồng Lean đã làm thay đổi hoàn toàn nhận thức đó bằng một loạt cột mốc lịch sử, không chỉ hình thức hóa lại toán học cũ, mà còn **kiểm chứng trực tiếp các kết quả nghiên cứu vừa mới công bố** và thậm chí phối hợp với các nhà toán học đoạt huy chương Fields theo thời gian thực.
 
 ---
 
@@ -27,7 +27,7 @@ Hai công trình này chứng minh máy tính kiểm tra được các chứng m
 
 ## 3. Thí nghiệm Tensor Lỏng (Liquid Tensor Experiment, 2020–2022)
 
-Tháng 12 năm 2020, **Peter Scholze** (Huy chương Fields 2018) đăng một lời thách thức nổi tiếng trên blog *Xena* của Kevin Buzzard: ông cùng Dustin Clausen vừa xây dựng lý thuyết *Condensed Mathematics* (Toán học Cô đặc) nhằm hợp nhất đại số và tôpô, nhưng có một định lý trung tâm — gọi là **Định lý chính về Không gian Vector Lỏng** (Main Theorem on Liquid Vector Spaces) — có chứng minh kỹ thuật phức tạp đến mức chính Scholze cũng lo lắng liệu có ẩn chứa lỗ hổng tinh vi nào không.
+Tháng 12 năm 2020, **Peter Scholze** (Huy chương Fields 2018) đăng một lời thách thức nổi tiếng trên blog *Xena* của Kevin Buzzard: ông cùng Dustin Clausen vừa xây dựng lý thuyết *Condensed Mathematics* (Toán học Cô đặc) nhằm hợp nhất đại số và tôpô, nhưng có một định lý trung tâm, gọi là **Định lý chính về Không gian Vector Lỏng** (Main Theorem on Liquid Vector Spaces), có chứng minh kỹ thuật phức tạp đến mức chính Scholze cũng lo lắng liệu có ẩn chứa lỗ hổng tinh vi nào không.
 
 Scholze thách thức cộng đồng Lean hình thức hóa định lý này. Dự án **Liquid Tensor Experiment (LTE)** do Johan Commelin dẫn dắt đã quy tụ các nhà toán học khắp thế giới:
 - Chỉ sau **6 tháng** (tháng 6/2021), nửa quan trọng nhất của định lý đã được chứng minh hoàn toàn trong Lean.
@@ -40,7 +40,7 @@ Scholze sau đó viết trên *Nature*: ông hoàn toàn bị thuyết phục r�
 
 ## 4. Giả thuyết PFR và Mô hình "Blueprint" Cộng tác (2023)
 
-Tháng 11 năm 2023, **Timothy Gowers, Ben Green, Freddie Manners và Terence Tao** công bố bài báo chứng minh **Giả thuyết Polynomial Freiman–Ruzsa (PFR)** trên đặc số 2 — một bài toán mở lớn trong tổ hợp cộng tính (additive combinatorics):
+Tháng 11 năm 2023, **Timothy Gowers, Ben Green, Freddie Manners và Terence Tao** công bố bài báo chứng minh **Giả thuyết Polynomial Freiman–Ruzsa (PFR)** trên đặc số 2, một bài toán mở lớn trong tổ hợp cộng tính (additive combinatorics):
 
 > Nếu $$A \subset \mathbb{F}_2^n$$ thỏa mãn $$\lvert A + A \rvert \le K \lvert A \rvert$$, thì $$A$$ có thể được phủ bởi tối đa $$2 K^{12}$$ lớp ghép của một không gian con $$H \le \mathbb{F}_2^n$$ có kích thước $$\lvert H \rvert \le \lvert A \rvert$$.
 
@@ -48,9 +48,9 @@ Ngay khi bài báo vừa lên arXiv, **Terence Tao** (Huy chương Fields 2006) 
 
 1. **Viết bản thiết kế (Blueprint):** Toàn bộ chứng minh được chia nhỏ thành một đồ thị phụ thuộc (dependency graph) gồm hàng chục bổ đề bằng LaTeX, mỗi nút tương ứng trực tiếp với một `lemma` trong Lean 4.
 2. **Phân tán công việc song song:** Hàng chục cộng tác viên trên toàn cầu nhận các nút "lá" độc lập (được tô màu xanh trên đồ thị) và chứng minh chúng song song, không cần hiểu toàn bộ bài báo.
-3. **Lắp ghép không cần tin tưởng lẫn nhau:** Nhờ nhân kiểm chứng (kernel) của Lean 4, Tao không cần đọc thủ công từng dòng mã của cộng tác viên — nếu Lean biên dịch thành công mà không có `sorry`, bổ đề đó chắc chắn đúng 100%.
+3. **Lắp ghép không cần tin tưởng lẫn nhau:** Nhờ nhân kiểm chứng (kernel) của Lean 4, Tao không cần đọc thủ công từng dòng mã của cộng tác viên: nếu Lean biên dịch thành công mà không có `sorry`, bổ đề đó chắc chắn đúng 100%.
 
-Kết quả gây chấn động giới toán học: **chỉ trong đúng 3 tuần**, toàn bộ chứng minh PFR đã được hình thức hóa hoàn toàn trong Lean 4. Hơn nữa, trong quá trình làm việc, nhóm còn phát hiện một vài sai sót nhỏ về hằng số trong bản nháp gốc và tinh chỉnh lại để chứng minh chặt chẽ hơn.
+Kết quả gây chú ý lớn trong giới toán học: **chỉ trong đúng 3 tuần**, toàn bộ chứng minh PFR đã được hình thức hóa hoàn toàn trong Lean 4. Hơn nữa, trong quá trình làm việc, nhóm còn phát hiện một vài sai sót nhỏ về hằng số trong bản nháp gốc và tinh chỉnh lại để chứng minh chặt chẽ hơn.
 
 ---
 
@@ -59,7 +59,7 @@ Kết quả gây chấn động giới toán học: **chỉ trong đúng 3 tuầ
 Bên cạnh LTE và PFR, hai dự án biểu tượng khác cho thấy tầm vóc ngày càng rộng của Lean:
 
 ### 5.1. Sphere Eversion (2022)
-Định lý Smale (1958) khẳng định ta có thể lộn mặt trong ra mặt ngoài của mặt cầu $$S^2$$ trong $$\mathbb{R}^3$$ một cách trơn tru (cho phép tự cắt, nhưng không được tạo nếp gấp hay chèn thủng). Patrick Massot, Oliver Nash và Floris van Doorn đã hình thức hóa hoàn chỉnh **nguyên lý $$h$$ (h-principle)** của Gromov — một nhánh chính của tôpô vi phân hiện đại — và từ đó suy ra định lý Sphere Eversion trong Lean.
+Định lý Smale (1958) khẳng định ta có thể lộn mặt trong ra mặt ngoài của mặt cầu $$S^2$$ trong $$\mathbb{R}^3$$ một cách trơn tru (cho phép tự cắt, nhưng không được tạo nếp gấp hay chèn thủng). Patrick Massot, Oliver Nash và Floris van Doorn đã hình thức hóa hoàn chỉnh **nguyên lý $$h$$ (h-principle)** của Gromov, một nhánh chính của tôpô vi phân hiện đại, và từ đó suy ra định lý Sphere Eversion trong Lean.
 
 ### 5.2. Dự án Định lý Lớn Fermat (Fermat's Last Theorem — Đang tiến hành)
 Năm 2024, **Kevin Buzzard** (Imperial College London) được cấp tài trợ nghiên cứu lớn để dẫn dắt dự án nhiều năm nhằm hình thức hóa toàn bộ chứng minh **Định lý Lớn Fermat** của Andrew Wiles và Richard Taylor trong Lean 4:

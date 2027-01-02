@@ -8,7 +8,7 @@ categories: [chapter10]
 ---
 ## 1. Động lực: Tại sao AI cần Lean 4 để Làm Toán Thực thụ?
 
-Các mô hình ngôn ngữ lớn (LLM) hiện đại có thể viết lời giải toán bằng ngôn ngữ tự nhiên nghe rất trôi chảy và thuyết phục — nhưng lại thường xuyên mắc lỗi "ảo giác logic" (hallucination): nhảy cóc bước biến đổi, dùng nhầm định lý khi điều kiện chưa thỏa mãn, hoặc ngụy biện tinh vi ở dòng thứ 15 của một chứng minh dài.
+Các mô hình ngôn ngữ lớn (LLM) hiện đại có thể viết lời giải toán bằng ngôn ngữ tự nhiên nghe rất trôi chảy và thuyết phục, nhưng lại thường xuyên mắc lỗi "ảo giác logic" (hallucination): nhảy cóc bước biến đổi, dùng nhầm định lý khi điều kiện chưa thỏa mãn, hoặc ngụy biện tinh vi ở dòng thứ 15 của một chứng minh dài.
 
 Trong ngôn ngữ tự nhiên, không có công cụ tự động nào chấm điểm chính xác 100% một lời giải toán học mới. **Lean 4 thay đổi hoàn toàn cuộc chơi:** nó cung cấp một **môi trường kiểm chứng tuyệt đối (deterministic verifier)**. Một mô hình AI có thể đề xuất hàng nghìn ý tưởng chứng minh; Lean 4 sẽ loại bỏ ngay lập tức mọi lập luận sai và chỉ chấp nhận chứng minh hoàn hảo đến từng tiên đề.
 
@@ -52,15 +52,15 @@ Thách thức lớn nhất hiện nay không chỉ là *chứng minh* trong Lean
 Một rủi ro tinh vi của autoformalization là *lỗi ngữ nghĩa* (semantic drift): mã Lean biên dịch được, nhưng lại diễn đạt một phát biểu yếu hơn hoặc khác với đề bài gốc (ví dụ quên mất điều kiện $$n > 0$$ hoặc dùng nhầm phép trừ cắt cụt trên `ℕ`). Vì vậy, các hệ thống hiện đại kết hợp kiểm tra chéo bằng cách dịch ngược (back-translation) và kiểm duyệt của con người.
 
 ### 3.3. Cột mốc AlphaProof và IMO 2024
-Tháng 7 năm 2024, Google DeepMind công bố **AlphaProof** (kết hợp cùng AlphaGeometry 2) đạt thành tích tương đương **Huy chương Bạc** tại Kỳ thi Olympic Toán Quốc tế **IMO 2024** (giải trọn vẹn 4/6 bài, đạt 28/42 điểm) — trong đó AlphaProof giải được cả bài toán số học khó nhất kỳ thi (Bài 6) bằng cách **tự sinh chứng minh hoàn chỉnh và được kiểm chứng bằng Lean 4**.
+Tháng 7 năm 2024, Google DeepMind công bố **AlphaProof** (kết hợp cùng AlphaGeometry 2) đạt thành tích tương đương **Huy chương Bạc** tại Kỳ thi Olympic Toán Quốc tế **IMO 2024** (giải trọn vẹn 4/6 bài, đạt 28/42 điểm), trong đó AlphaProof giải được cả bài toán số học khó nhất kỳ thi (Bài 6) bằng cách **tự sinh chứng minh hoàn chỉnh và được kiểm chứng bằng Lean 4**.
 
-Khác với việc đoán đáp số, mọi lời giải của AlphaProof đều biên dịch sạch trong Lean 4 — chứng tỏ hệ thống AI + học tăng cường + Lean đã vượt qua ngưỡng các bài toán sơ cấp để chạm tới tư duy sáng tạo bậc cao.
+Khác với việc đoán đáp số, mọi lời giải của AlphaProof đều biên dịch sạch trong Lean 4, chứng tỏ hệ thống AI + học tăng cường + Lean đã vượt qua ngưỡng các bài toán sơ cấp để chạm tới tư duy sáng tạo bậc cao.
 
 ---
 
 ## 4. Thay đổi Vai trò của Nhà Toán học trong Kỷ nguyên Mới
 
-Liệu AI và Lean 4 có thay thế nhà toán học? Câu trả lời của những người đi đầu như Terence Tao hay Kevin Buzzard là **không** — nhưng vai trò của nhà toán học sẽ nâng lên một tầng trừu tượng cao hơn:
+Liệu AI và Lean 4 có thay thế nhà toán học? Câu trả lời của những người đi đầu như Terence Tao hay Kevin Buzzard là **không**, nhưng vai trò của nhà toán học sẽ nâng lên một tầng trừu tượng cao hơn:
 
 | Trước kỷ nguyên Lean + AI | Trong kỷ nguyên Lean 4 + AI |
 | :--- | :--- |
@@ -73,9 +73,9 @@ Liệu AI và Lean 4 có thay thế nhà toán học? Câu trả lời của nh�
 
 ## 5. Lộ trình Thực hành cho Người mới Bắt đầu với Lean 4
 
-Để biến kiến thức của Chương 10 thành kỹ năng thực tế, bạn có thể đi theo lộ trình 4 bước đã được cộng đồng Lean kiểm chứng:
+Để biến kiến thức của Chương 10 thành kỹ năng thực tế, ta có thể đi theo lộ trình 4 bước đã được cộng đồng Lean kiểm chứng:
 
-1. **Bước 1 — Chơi *The Natural Number Game* (Lean 4):** Hoàn toàn trên trình duyệt web, không cần cài đặt. Bạn sẽ tự tay chứng minh các tính chất cơ bản của phép cộng, phép nhân, lũy thừa và bất đẳng thức trên $$\mathbb{N}$$ bằng các chiến thuật `rw`, `induction`, `exact`, `apply`.
+1. **Bước 1 — Chơi *The Natural Number Game* (Lean 4):** Hoàn toàn trên trình duyệt web, không cần cài đặt. Ta sẽ tự tay chứng minh các tính chất cơ bản của phép cộng, phép nhân, lũy thừa và bất đẳng thức trên $$\mathbb{N}$$ bằng các chiến thuật `rw`, `induction`, `exact`, `apply`.
 2. **Bước 2 — Cài đặt Lean 4 cục bộ (VS Code + `elan`):** Cài tiện ích mở rộng *Lean 4* trong VS Code để trải nghiệm cửa sổ *Lean Infoview* phản hồi tức thì từng dòng lệnh.
 3. **Bước 3 — Học *Mathematics in Lean* (MIL):** Giáo trình tương tác miễn phí của Jeremy Avigad và Patrick Massot, hướng dẫn làm việc trực tiếp với Mathlib (logic, tập hợp, hàm số, đại số, tôpô, giải tích).
 4. **Bước 4 — Đóng góp vào một Dự án Mở:** Chọn một bài toán nhỏ trong danh sách "good first issue" của Mathlib hoặc một nhánh lá trong các dự án Blueprint cộng đồng (như FLT hay các dự án hình thức hóa sách giáo khoa).
@@ -115,7 +115,7 @@ Qua 8 bài học của Chương 10, chúng ta đã đi một vòng trọn vẹn 
 - **Công cụ thực hành:** Tư duy ngược trong chế độ chiến thuật (`by`), quy nạp cấu trúc và các phép suy luận logic.
 - **Hệ sinh thái và ứng dụng:** Kiến trúc đại số Mathlib bằng Typeclass, các công trình hình thức hóa lịch sử (LTE, PFR, FLT), và sự kết hợp giữa Lean 4 với AI.
 
-Lean 4 không làm mất đi vẻ đẹp sáng tạo của toán học — trái lại, nó biến toán học thành một môn khoa học **có thể kiểm chứng tuyệt đối, cộng tác ở quy mô toàn cầu, và khuếch đại bằng trí tuệ nhân tạo**.
+Lean 4 không làm mất đi vẻ đẹp sáng tạo của toán học; trái lại, nó biến toán học thành một môn khoa học **có thể kiểm chứng tuyệt đối, cộng tác ở quy mô toàn cầu, và khuếch đại bằng trí tuệ nhân tạo**.
 
 ---
 
@@ -147,7 +147,7 @@ Lean 4 không làm mất đi vẻ đẹp sáng tạo của toán học — trái
    bằng cách chỉ gợi ý cho `nlinarith` đúng **một** biểu thức không âm thích hợp (`sq_nonneg (...)`).
 
 ### Bậc 5 — Dự án Mini Tổng kết Chương 10
-7. Chọn một định lý nhỏ mà bạn yêu thích từ Giải tích, Đại số tuyến tính hoặc Lý thuyết số (ví dụ: tổng cấp số cộng, bất đẳng thức Bernoulli $$(1+x)^n \ge 1 + nx$$, hoặc tính duy nhất của giới hạn dãy số). Hãy thực hiện đủ 3 bước:
+7. Chọn một định lý nhỏ mà ta yêu thích từ Giải tích, Đại số tuyến tính hoặc Lý thuyết số (ví dụ: tổng cấp số cộng, bất đẳng thức Bernoulli $$(1+x)^n \ge 1 + nx$$, hoặc tính duy nhất của giới hạn dãy số). Hãy thực hiện đủ 3 bước:
    - (a) Viết phát biểu chính xác bằng ký hiệu toán học chuẩn và phân tích các điều kiện biên.
    - (b) Chuyển phát biểu đó sang chữ ký `theorem` trong Lean 4 (chú ý chọn kiểu `ℕ`, `ℤ`, hay `ℝ` phù hợp).
    - (c) Lập dàn ý các bước chứng minh (Blueprint) và viết chứng minh hoàn chỉnh (hoặc từng phần) trong Lean 4.

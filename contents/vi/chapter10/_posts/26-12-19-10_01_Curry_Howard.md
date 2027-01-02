@@ -9,23 +9,23 @@ categories:
 ---
 ## 1. Bài toán mở đầu
 
-Trong lập trình, bạn viết một hàm nhận đầu vào kiểu `Int` và trả về kết quả kiểu `String`, có chữ ký `f : Int → String`. Trong toán học, bạn chứng minh một định lý dạng "nếu $$P$$ thì $$Q$$", viết là $$P \to Q$$. Bề ngoài, hai thế giới này có vẻ chẳng liên quan gì đến nhau: một bên chạy mã trên CPU, một bên viết lập luận logic trên giấy.
+Trong lập trình, ta viết một hàm nhận đầu vào kiểu `Int` và trả về kết quả kiểu `String`, có chữ ký `f : Int → String`. Trong toán học, ta chứng minh một định lý dạng "nếu $$P$$ thì $$Q$$", viết là $$P \to Q$$. Bề ngoài, hai thế giới này có vẻ chẳng liên quan gì đến nhau: một bên chạy mã trên CPU, một bên viết lập luận logic trên giấy.
 
-Thế nhưng giữa thế kỷ XX, hai nhà logic học **Haskell Curry** (1934) và **William Alvin Howard** (1969) phát hiện ra một sự trùng khớp đáng kinh ngạc: hai ký hiệu `→` đó không phải trùng hợp ngẫu nhiên — chúng thực chất là **cùng một đối tượng toán học**.
+Thế nhưng giữa thế kỷ XX, hai nhà logic học **Haskell Curry** (1934) và **William Alvin Howard** (1969) phát hiện ra một sự trùng khớp đáng chú ý: hai ký hiệu `→` đó không phải trùng hợp ngẫu nhiên: chúng thực chất là **cùng một đối tượng toán học**.
 
 **Câu hỏi:** Làm thế nào việc *kiểm tra kiểu (type checking)* của một trình biên dịch lại có thể đóng vai trò là *bộ kiểm tra tính đúng đắn của một chứng minh toán học*?
 
 ## 2. Trực giác và Khám phá
 
-Hãy tưởng tượng bạn cần chứng minh mệnh đề $$P \to Q$$. Một chứng minh của $$P \to Q$$ là một quy trình biến *bất kỳ* bằng chứng nào của $$P$$ thành một bằng chứng của $$Q$$. Đó chính xác là định nghĩa của một **hàm số** nhận đầu vào kiểu $$P$$ và trả về đầu ra kiểu $$Q$$
+Hãy tưởng tượng ta cần chứng minh mệnh đề $$P \to Q$$. Một chứng minh của $$P \to Q$$ là một quy trình biến *bất kỳ* bằng chứng nào của $$P$$ thành một bằng chứng của $$Q$$. Đó chính xác là định nghĩa của một **hàm số** nhận đầu vào kiểu $$P$$ và trả về đầu ra kiểu $$Q$$
 
 Từ cách tiếp cận này, toàn bộ bảng từ điển logic mệnh đề tự động biến thành bảng kiểu dữ liệu quen thuộc:
 
 - **Mệnh đề $$P$$** tương ứng với một **Kiểu dữ liệu `P : Prop`**.
 - **Chứng minh `h` của $$P$$** tương ứng với một **Phần tử (chương trình) `h : P`** có kiểu `P`.
 - **Suy diễn $$P \to Q$$** là **kiểu hàm `P → Q`**. Quy tắc *Modus Ponens* (có $$P \to Q$$ và có $$P$$ thì suy ra $$Q$$) chính là **gọi hàm `f x`**.
-- **Hội $$P \land Q$$** là **kiểu cặp (tích Descartes) `P ∧ Q`**: muốn chứng minh $$P \land Q$$, bạn phải cung cấp *đồng thời* một bằng chứng của $$P$$ và một bằng chứng của $$Q$$, tức cặp `⟨hp, hq⟩`.
-- **Tuyển $$P \lor Q$$** là **kiểu tổng rời rạc `P ∨ Q`**: bạn cung cấp *hoặc* bằng chứng của $$P$$ (`Or.inl hp`) *hoặc* bằng chứng của $$Q$$ (`Or.inr hq`).
+- **Hội $$P \land Q$$** là **kiểu cặp (tích Descartes) `P ∧ Q`**: muốn chứng minh $$P \land Q$$, ta phải cung cấp *đồng thời* một bằng chứng của $$P$$ và một bằng chứng của $$Q$$, tức cặp `⟨hp, hq⟩`.
+- **Tuyển $$P \lor Q$$** là **kiểu tổng rời rạc `P ∨ Q`**: ta cung cấp *hoặc* bằng chứng của $$P$$ (`Or.inl hp`) *hoặc* bằng chứng của $$Q$$ (`Or.inr hq`).
 - **Mệnh đề sai $$\bot$$ (`False`)** là **kiểu rỗng** không có phần tử nào. Phủ định $$\neg P$$ được định nghĩa là hàm `P → False`: nếu có bằng chứng của $$P$$, ta biến nó thành mâu thuẫn.
 
 Nhờ mối liên hệ đáng chú ý này, bài toán *"kiểm tra xem `proof` có phải là một chứng minh hợp lệ của định lý `Theorem` không?"* trở thành bài toán quen thuộc của trình biên dịch: *"kiểm tra xem biểu thức `proof` có đúng kiểu `Theorem` không?"*.
@@ -77,7 +77,7 @@ theorem contrapositive (P Q : Prop) : (P → Q) → (¬Q → ¬P) :=
 
 **Kiểm tra từng dòng:**
 - Ở `imp_trans`, `fun hpq hqr hp => ...` nhận ba đối số: `hpq : P → Q`, `hqr : Q → R`, và `hp : P`. Khi gọi `hpq hp`, ta thu được một bằng chứng kiểu `Q`; áp dụng tiếp `hqr` lên nó ta thu được kiểu `R`.
-- Ở `contrapositive`, vì `¬Q` là `Q → False` và `¬P` là `P → False`, nên nhận thêm `hp : P`, gọi `hpq hp : Q`, rồi đưa vào `hnq : Q → False` sẽ trả về `False` — hoàn toàn khớp kiểu.
+- Ở `contrapositive`, vì `¬Q` là `Q → False` và `¬P` là `P → False`, nên nhận thêm `hp : P`, gọi `hpq hp : Q`, rồi đưa vào `hnq : Q → False` sẽ trả về `False`, hoàn toàn khớp kiểu.
 </div>
 
 ## 5. Ứng dụng
@@ -85,7 +85,7 @@ theorem contrapositive (P Q : Prop) : (P → Q) → (¬Q → ¬P) :=
 Tương ứng Curry–Howard là "động cơ bí mật" đứng sau cả lập trình an toàn lẫn chứng minh toán học hiện đại:
 
 - **Thiết kế ngôn ngữ lập trình hiện đại:** Các ngôn ngữ như Rust, Haskell, OCaml và Lean 4 dùng hệ thống kiểu mạnh (`Option`, `Result`, kiểu tổng đại số) để loại trừ lỗi null và lỗi logic ngay tại thời điểm biên dịch.
-- **Thống nhất viết code và chứng minh:** Trong Lean 4, bạn có thể viết một thuật toán sắp xếp (như Merge Sort) và viết định lý chứng minh thuật toán đó *luôn trả về mảng đã sắp xếp* trong **cùng một ngôn ngữ**, dùng chung một trình kiểm tra kiểu.
+- **Thống nhất viết code và chứng minh:** Trong Lean 4, ta có thể viết một thuật toán sắp xếp (như Merge Sort) và viết định lý chứng minh thuật toán đó *luôn trả về mảng đã sắp xếp* trong **cùng một ngôn ngữ**, dùng chung một trình kiểm tra kiểu.
 
 ## 6. Bài tập và mở rộng
 
@@ -106,7 +106,7 @@ Biểu thức nhận `hp : P` và `_hq : Q` rồi trả về `hp : P`, nên có 
 <details markdown="1">
 <summary>Lời giải gợi ý</summary>
 
-Một mệnh đề đúng khi và chỉ khi kiểu tương ứng có ít nhất một phần tử (inhabited). Vì không thể tạo ra phần tử nào của `False`, mệnh đề `False` không thể chứng minh được trong hệ nhất quán. Nguyên lý `False → P` (`False.elim`) hợp lệ vì ta cần định nghĩa hàm xử lý *mọi* trường hợp khởi tạo của `False` — mà có 0 trường hợp, nên định nghĩa hoàn tất một cách rỗng (vacuously true).
+Một mệnh đề đúng khi và chỉ khi kiểu tương ứng có ít nhất một phần tử (inhabited). Vì không thể tạo ra phần tử nào của `False`, mệnh đề `False` không thể chứng minh được trong hệ nhất quán. Nguyên lý `False → P` (`False.elim`) hợp lệ vì ta cần định nghĩa hàm xử lý *mọi* trường hợp khởi tạo của `False`, mà có 0 trường hợp, nên định nghĩa hoàn tất một cách rỗng (vacuously true).
 </details>
 
 ### Bậc 3: Phân tích và Chứng minh

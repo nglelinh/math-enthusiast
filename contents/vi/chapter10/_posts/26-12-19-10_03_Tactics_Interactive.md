@@ -9,13 +9,13 @@ categories:
 ---
 ## 1. Bài toán mở đầu
 
-Ở Bài 10-01 và 10-02, ta viết chứng minh bằng biểu thức hàm (proof term) như `fun hpq hqr hp => hqr (hpq hp)`. Với mệnh đề 2 dòng thì cách đó rất thanh lịch, nhưng với một định lý đại số hay bất đẳng thức dài 20 bước — ví dụ chứng minh $$a^2 + b^2 \ge 2ab$$ hay biến đổi hệ thức lượng giác — viết trực tiếp một biểu thức lambda khổng lồ bằng tay gần như bất khả thi.
+Ở Bài 10-01 và 10-02, ta viết chứng minh bằng biểu thức hàm (proof term) như `fun hpq hqr hp => hqr (hpq hp)`. Với mệnh đề 2 dòng thì cách đó rất thanh lịch, nhưng với một định lý đại số hay bất đẳng thức dài 20 bước, ví dụ chứng minh $$a^2 + b^2 \ge 2ab$$ hay biến đổi hệ thức lượng giác, viết trực tiếp một biểu thức lambda khổng lồ bằng tay gần như bất khả thi.
 
-**Câu hỏi:** Làm thế nào để người làm toán có thể tương tác từng bước với máy tính giống như đang giải một ván cờ — mỗi bước biến đổi đều thấy rõ *ta đang có giả thiết gì* và *còn phải chứng minh mục tiêu nào*?
+**Câu hỏi:** Làm thế nào để người làm toán có thể tương tác từng bước với máy tính giống như đang giải một ván cờ: mỗi bước biến đổi đều thấy rõ *ta đang có giả thiết gì* và *còn phải chứng minh mục tiêu nào*?
 
 ## 2. Trực giác và Khám phá
 
-Khi bạn gõ `:= by` trong Lean 4, bạn bước vào **chế độ chiến thuật (tactic mode)**. Khung **Infoview** bên phải màn hình luôn hiển thị **trạng thái chứng minh (goal state)** theo định dạng chuẩn:
+Khi ta gõ `:= by` trong Lean 4, ta bước vào **chế độ chiến thuật (tactic mode)**. Khung **Infoview** bên phải màn hình luôn hiển thị **trạng thái chứng minh (goal state)** theo định dạng chuẩn:
 
 ```text
 a b : ℝ
@@ -24,7 +24,7 @@ h2 : b ≤ c
 ⊢ a ≤ c
 ```
 
-Phía trên ký hiệu `⊢` (turnstile) là **ngữ cảnh giả thiết** bạn đang có trong tay; ngay sau `⊢` là **mục tiêu hiện tại** cần đóng. Mỗi chiến thuật (tactic) là một "nước đi" hợp lệ giúp biến đổi trạng thái đó — chia mục tiêu lớn thành các mục tiêu con nhỏ hơn, đơn giản hóa biểu thức, hoặc đóng hoàn toàn mục tiêu.
+Phía trên ký hiệu `⊢` (turnstile) là **ngữ cảnh giả thiết** ta đang có trong tay; ngay sau `⊢` là **mục tiêu hiện tại** cần đóng. Mỗi chiến thuật (tactic) là một "nước đi" hợp lệ giúp biến đổi trạng thái đó: chia mục tiêu lớn thành các mục tiêu con nhỏ hơn, đơn giản hóa biểu thức, hoặc đóng hoàn toàn mục tiêu.
 
 Khi không còn mục tiêu nào (`No goals`), Lean 4 tự động ghép toàn bộ lịch sử chiến thuật thành một **proof term** hoàn chỉnh rồi chuyển cho **nhân kiểm chứng** duyệt lại từ đầu đến cuối.
 
@@ -82,7 +82,7 @@ theorem two_mul_le_add_sq_calc (a b : ℝ) : 2 * a * b ≤ a ^ 2 + b ^ 2 := by
 
 ## 5. Ứng dụng
 
-- **Tư duy phản hồi tức thì (Interactive Proof Engineering):** Infoview biến việc chứng minh toán học thành trải nghiệm tương tác sống động — học sinh và nhà nghiên cứu không bao giờ phải đoán xem bước biến đổi của mình có hợp lệ hay thiếu điều kiện chia cho $$0$$ hay không.
+- **Tư duy phản hồi tức thì (Interactive Proof Engineering):** Infoview biến việc chứng minh toán học thành trải nghiệm tương tác sống động: học sinh và nhà nghiên cứu không bao giờ phải đoán xem bước biến đổi của mình có hợp lệ hay thiếu điều kiện chia cho $$0$$ hay không.
 - **Tự động hóa phần cơ học:** Khi chứng minh các định lý giải tích dài, `ring`, `field_simp`, `linarith` và `positivity` loại bỏ 70–80% công việc biến đổi đại số lặp đi lặp lại, giúp người làm toán tập trung hoàn toàn vào ý tưởng trung tâm.
 
 ## 6. Bài tập và mở rộng
@@ -132,12 +132,12 @@ Vì $$2(a^2 + b^2 + c^2 - ab - bc - ca) = (a-b)^2 + (b-c)^2 + (c-a)^2 \ge 0$$, `
 <details markdown="1">
 <summary>Lời giải gợi ý</summary>
 
-`calc` rõ ràng cho người đọc, dễ bảo trì và dễ gỡ lỗi khi định lý thay đổi — rất thích hợp cho các bước ý tưởng chính trong giáo trình hoặc dự án cộng đồng. Các lệnh tự động mạnh như `linarith`/`ring`/`omega` lý tưởng để đóng nhanh các bổ đề phụ cơ học, miễn là thời gian biên dịch nhanh và không làm ẩn mất ý tưởng toán học chính.
+`calc` rõ ràng cho người đọc, dễ bảo trì và dễ gỡ lỗi khi định lý thay đổi, rất thích hợp cho các bước ý tưởng chính trong giáo trình hoặc dự án cộng đồng. Các lệnh tự động mạnh như `linarith`/`ring`/`omega` lý tưởng để đóng nhanh các bổ đề phụ cơ học, miễn là thời gian biên dịch nhanh và không làm ẩn mất ý tưởng toán học chính.
 </details>
 
 ### Bậc 5: Khám phá mở rộng
 
-**Bài 5.** Trong Lean 4, bất kỳ người dùng nào cũng có thể tự viết **chiến thuật mới (custom tactics)** bằng chính ngôn ngữ Lean 4 (metaprogramming). Hãy tưởng tượng một dạng bài toán đại số hoặc tổ hợp bạn hay gặp và mô tả các bước thuật toán cho một chiến thuật tự động giúp giải dạng bài đó.
+**Bài 5.** Trong Lean 4, bất kỳ người dùng nào cũng có thể tự viết **chiến thuật mới (custom tactics)** bằng chính ngôn ngữ Lean 4 (metaprogramming). Hãy tưởng tượng một dạng bài toán đại số hoặc tổ hợp ta hay gặp và mô tả các bước thuật toán cho một chiến thuật tự động giúp giải dạng bài đó.
 
 ## Tóm tắt
 

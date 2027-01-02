@@ -11,7 +11,7 @@ categories:
 
 Every student learns mathematical induction on $$\mathbb{N}$$: check the base case $$n = 0$$, assume the claim for $$n$$, and prove it for $$n + 1$$. In traditional textbooks, induction is posited as a separate axiom.
 
-In Lean 4, the natural numbers `Nat` are defined in just **two lines** in the spirit of Peano: either `zero` or `succ n`. The remarkable payoff is that the moment you declare any inductive type, Lean 4 **automatically synthesizes its induction principle**—not just for `Nat`, but for lists, binary trees, syntax trees, and algebraic expressions alike.
+In Lean 4, the natural numbers `Nat` are defined in just **two lines** in the spirit of Peano: either `zero` or `succ n`. The payoff is that the moment you declare any inductive type, Lean 4 **automatically synthesizes its induction principle**—not just for `Nat`, but for lists, binary trees, syntax trees, and algebraic expressions alike.
 
 **Question:** How does structural induction operate inside Lean 4, and how do we combine constructive induction with classical contradiction to verify classic number theory theorems?
 

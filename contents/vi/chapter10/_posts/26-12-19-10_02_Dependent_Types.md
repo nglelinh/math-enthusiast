@@ -9,25 +9,25 @@ categories:
 ---
 ## 1. Bài toán mở đầu
 
-Với tương ứng Curry–Howard ở Bài 10-01, ta đã diễn đạt được $$P \to Q$$ hay $$P \land Q$$. Nhưng toán học thực thụ không chỉ có các mệnh đề cố định $$P, Q$$ — nó đầy rẫy các lượng từ như *"với mọi số nguyên tố $$p$$ lớn hơn $$2$$, $$p$$ là số lẻ"* ($$\forall p \in \mathbb{N},\; \text{Prime}(p) \land p > 2 \to \text{Odd}(p)$$) hay *"tồn tại vô hạn số nguyên tố"* ($$\forall n, \exists p > n, \text{Prime}(p)$$).
+Với tương ứng Curry–Howard ở Bài 10-01, ta đã diễn đạt được $$P \to Q$$ hay $$P \land Q$$. Nhưng toán học thực thụ không chỉ có các mệnh đề cố định $$P, Q$$; nó đầy rẫy các lượng từ như *"với mọi số nguyên tố $$p$$ lớn hơn $$2$$, $$p$$ là số lẻ"* ($$\forall p \in \mathbb{N},\; \text{Prime}(p) \land p > 2 \to \text{Odd}(p)$$) hay *"tồn tại vô hạn số nguyên tố"* ($$\forall n, \exists p > n, \text{Prime}(p)$$).
 
 Trong hệ kiểu đơn giản (như Java hay C), kiểu của đầu ra **không thể phụ thuộc vào giá trị** của đầu vào. Vậy làm sao biểu diễn một mệnh đề $$P(n)$$ mà bản thân **kiểu dữ liệu** thay đổi theo từng giá trị cụ thể của $$n$$?
 
-**Câu hỏi:** Cần nâng cấp hệ thống kiểu như thế nào để diễn đạt trọn vẹn lượng từ $$\forall$$, $$\exists$$, đẳng thức và toàn bộ giải tích, đại số hiện đại — mà vẫn giữ nhân kiểm chứng nhỏ gọn và không rơi vào nghịch lý tập hợp?
+**Câu hỏi:** Cần nâng cấp hệ thống kiểu như thế nào để diễn đạt trọn vẹn lượng từ $$\forall$$, $$\exists$$, đẳng thức và toàn bộ giải tích, đại số hiện đại, mà vẫn giữ nhân kiểm chứng nhỏ gọn và không rơi vào nghịch lý tập hợp?
 
 ## 2. Trực giác và Khám phá
 
-Câu trả lời là **Kiểu phụ thuộc (Dependent Types)** — ý tưởng nền tảng của **Phép tính Cấu trúc Quy nạp (Calculus of Inductive Constructions — CIC)** mà Lean 4 sử dụng:
+Câu trả lời là **Kiểu phụ thuộc (Dependent Types)**, ý tưởng nền tảng của **Phép tính Cấu trúc Quy nạp (Calculus of Inductive Constructions — CIC)** mà Lean 4 sử dụng:
 
-- **Hàm phụ thuộc ($$\Pi$$-type) cho lượng từ $$\forall$$:** Một chứng minh của $$\forall x : A,\; P(x)$$ là một hàm nhận bất kỳ phần tử `x : A` nào và trả về một bằng chứng thuộc kiểu `P x` — chú ý rằng **kiểu đầu ra `P x` phụ thuộc trực tiếp vào giá trị `x`**. Khi `P` không phụ thuộc vào `x`, kiểu $$\Pi$$ thu gọn về hàm thường `A → P`.
+- **Hàm phụ thuộc ($$\Pi$$-type) cho lượng từ $$\forall$$:** Một chứng minh của $$\forall x : A,\; P(x)$$ là một hàm nhận bất kỳ phần tử `x : A` nào và trả về một bằng chứng thuộc kiểu `P x`; chú ý rằng **kiểu đầu ra `P x` phụ thuộc trực tiếp vào giá trị `x`**. Khi `P` không phụ thuộc vào `x`, kiểu $$\Pi$$ thu gọn về hàm thường `A → P`.
 - **Cặp phụ thuộc ($$\Sigma$$-type) cho lượng từ $$\exists$$:** Một chứng minh của $$\exists x : A,\; P(x)$$ là một cặp `⟨a, h⟩` gồm một **vật chứng cụ thể `a : A`** và một **chứng minh `h : P a`** rằng vật chứng đó thỏa mãn tính chất $$P$$.
-- **Kiểu phụ thuộc trong cấu trúc dữ liệu:** Không chỉ dùng cho logic, kiểu phụ thuộc còn cho phép định nghĩa kiểu `Vector α n` (mảng độ dài đúng bằng $$n$$). Khi đó phép nối hai vector có kiểu chính xác `append : Vector α m → Vector α n → Vector α (m + n)` — lỗi vượt biên mảng bị loại bỏ hoàn toàn ở cấp độ kiểu.
+- **Kiểu phụ thuộc trong cấu trúc dữ liệu:** Không chỉ dùng cho logic, kiểu phụ thuộc còn cho phép định nghĩa kiểu `Vector α n` (mảng độ dài đúng bằng $$n$$). Khi đó phép nối hai vector có kiểu chính xác `append : Vector α m → Vector α n → Vector α (m + n)`: lỗi vượt biên mảng bị loại bỏ hoàn toàn ở cấp độ kiểu.
 
 Để tránh nghịch lý Russell (kiểu của mọi kiểu, hay `Type : Type` dẫn tới mâu thuẫn giống nghịch lý Girard), Lean 4 tổ chức các kiểu thành một thang **vũ trụ (Universes)**:
 
 $$\texttt{Prop} : \texttt{Type 0} : \texttt{Type 1} : \texttt{Type 2} : \cdots$$
 
-Trong đó `Prop` (hay `Sort 0`) là vũ trụ đặc biệt dành cho mệnh đề toán học, có tính chất **bất khả phân biệt chứng minh (proof irrelevance)**: nếu `h1 h2 : P` là hai chứng minh khác nhau của cùng một mệnh đề `P : Prop`, thì trong Lean 4 ta có `h1 = h2` — điều quan trọng là $$P$$ *đúng*, chứ không phải bạn chứng minh nó bằng cách nào.
+Trong đó `Prop` (hay `Sort 0`) là vũ trụ đặc biệt dành cho mệnh đề toán học, có tính chất **bất khả phân biệt chứng minh (proof irrelevance)**: nếu `h1 h2 : P` là hai chứng minh khác nhau của cùng một mệnh đề `P : Prop`, thì trong Lean 4 ta có `h1 = h2`; điều quan trọng là $$P$$ *đúng*, chứ không phải ta chứng minh nó bằng cách nào.
 
 ## 3. Định nghĩa và Kết quả chính
 
@@ -45,7 +45,7 @@ Ngoài các quy tắc lõi của Phép tính Cấu trúc Quy nạp (CIC), toàn 
 2. **`Quot.sound` (Tính đúng đắn của kiểu thương):** Cho phép xây dựng tập thương $$A / \!\sim$$ (như $$\mathbb{Z}$$ từ $$\mathbb{N} \times \mathbb{N}$$, $$\mathbb{Q}$$ từ $$\mathbb{Z} \times \mathbb{N}^+$$, $$\mathbb{R}$$ từ dãy Cauchy, và nhóm thương $$G/N$$).
 3. **`Classical.choice` (Tiên đề Chọn):** Tương đương với Tiên đề Chọn trong ZFC và kéo theo Luật Loại trừ Trung gian (`Classical.em : ∀ P, P ∨ ¬P`).
 
-Bạn có thể kiểm tra tức thì một định lý bất kỳ trong Lean 4 phụ thuộc vào những tiên đề nào bằng lệnh `#print axioms ten_dinh_ly`.
+Ta có thể kiểm tra tức thì một định lý bất kỳ trong Lean 4 phụ thuộc vào những tiên đề nào bằng lệnh `#print axioms ten_dinh_ly`.
 </div>
 
 ## 4. Ví dụ minh họa và Tính toán
@@ -96,7 +96,7 @@ Nhân Lean tự rút gọn `7 * 7` thành `49`, nên `rfl` chứng minh ngay `49
 <details markdown="1">
 <summary>Lời giải gợi ý</summary>
 
-Theo **nghịch lý Girard** (phiên bản lý thuyết kiểu của nghịch lý Russell), nếu `Type : Type` thì mọi kiểu — kể cả `False` — đều có thể được chứng minh, làm sụp đổ toàn bộ tính nhất quán của hệ thống. Phân cấp vũ trụ ngăn một kiểu chứa chính nó: mọi đối tượng ở tầng `Type u` chỉ có thể sống trong tầng cao hơn `Type (u + 1)`.
+Theo **nghịch lý Girard** (phiên bản lý thuyết kiểu của nghịch lý Russell), nếu `Type : Type` thì mọi kiểu, kể cả `False`, đều có thể được chứng minh, làm sụp đổ toàn bộ tính nhất quán của hệ thống. Phân cấp vũ trụ ngăn một kiểu chứa chính nó: mọi đối tượng ở tầng `Type u` chỉ có thể sống trong tầng cao hơn `Type (u + 1)`.
 </details>
 
 ### Bậc 3: Phân tích và Chứng minh

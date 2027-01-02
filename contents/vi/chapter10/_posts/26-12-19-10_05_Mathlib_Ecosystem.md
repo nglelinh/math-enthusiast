@@ -10,7 +10,7 @@ categories: [chapter10]
 
 Một công cụ chứng minh hình thức sẽ gần như vô dụng cho toán học nghiên cứu nếu mỗi nhà toán học phải tự định nghĩa lại từ đầu thế nào là số thực, không gian tôpô, tích phân Lebesgue hay đa tạp trơn. Trong quá khứ, nhiều hệ thống chứng minh gặp tình trạng phân mảnh: mỗi dự án viết thư viện riêng, định nghĩa nhóm hay vành theo cách khác nhau nên các định lý không thể tái sử dụng chéo cho nhau.
 
-**Mathlib** — thư viện toán học hợp nhất của Lean 4 — giải quyết triệt để vấn đề này bằng một kiến trúc thống nhất khổng lồ, chứa hàng trăm nghìn định nghĩa và định lý từ đại số trừu tượng, giải tích thực và phức, hình học đại số đến lý thuyết số hiện đại. Trái tim kỹ thuật giúp Mathlib mở rộng mượt mà là hệ thống **Typeclass** (lớp kiểu) kết hợp với cơ chế suy luận tự động.
+**Mathlib**, thư viện toán học hợp nhất của Lean 4, giải quyết triệt để vấn đề này bằng một kiến trúc thống nhất khổng lồ, chứa hàng trăm nghìn định nghĩa và định lý từ đại số trừu tượng, giải tích thực và phức, hình học đại số đến lý thuyết số hiện đại. Trái tim kỹ thuật giúp Mathlib mở rộng mượt mà là hệ thống **Typeclass** (lớp kiểu) kết hợp với cơ chế suy luận tự động.
 
 ---
 
@@ -59,7 +59,7 @@ theorem mul_left_cancel_demo {G : Type*} [Group G] {a b c : G}
   simpa [mul_assoc] using h1
 ```
 
-Khi áp dụng `mul_left_cancel_demo` cho hai số hữu tỷ khác $$0$$, hay hai ma trận khả nghịch trong $$GL_n(\mathbb{R})$$, người dùng **không cần** truyền bằng chứng rằng tập hợp đó là một nhóm — Lean tự tìm thực thể phù hợp trong Mathlib.
+Khi áp dụng `mul_left_cancel_demo` cho hai số hữu tỷ khác $$0$$, hay hai ma trận khả nghịch trong $$GL_n(\mathbb{R})$$, người dùng **không cần** truyền bằng chứng rằng tập hợp đó là một nhóm; Lean tự tìm thực thể phù hợp trong Mathlib.
 
 ---
 
@@ -121,7 +121,7 @@ theorem sum_sq_nonneg {R : Type*} [LinearOrderedCommRing R] (x y : R) :
 ```
 
 Chú ý hai điểm ấn tượng:
-- Chiến thuật `ring` hoạt động không chỉ cho $$\mathbb{Z}$$ hay $$\mathbb{R}$$, mà cho **bất kỳ vành giao hoán nào** `R` — kể cả vành đa thức $$\mathbb{Q}[X, Y]$$ hay vành ma trận giao hoán.
+- Chiến thuật `ring` hoạt động không chỉ cho $$\mathbb{Z}$$ hay $$\mathbb{R}$$, mà cho **bất kỳ vành giao hoán nào** `R`, kể cả vành đa thức $$\mathbb{Q}[X, Y]$$ hay vành ma trận giao hoán.
 - Chiến thuật `positivity` tự động phân tích cấu trúc biểu thức và chứng minh bất đẳng thức không âm chỉ bằng một dòng lệnh.
 
 ---
@@ -158,7 +158,7 @@ Chú ý hai điểm ấn tượng:
 9. Tìm hiểu quy tắc đặt tên (naming convention) của Mathlib (ví dụ: `mul_comm`, `add_left_cancel`, `Continuous.comp`, `Tendsto.add`). Hãy dự đoán tên định lý trong Mathlib cho các phát biểu sau rồi kiểm chứng:
    - "Nếu $$f$$ và $$g$$ liên tục thì $$f + g$$ liên tục."
    - "Tích của hai số tự nhiên lẻ là một số tự nhiên lẻ."
-10. Thảo luận: Nếu bạn muốn hình thức hóa một định lý mới từ một bài báo toán học hiện đại vào Mathlib, quy trình tách định lý đó thành các bổ đề tổng quát theo "giả thiết tối thiểu" (minimal assumptions) sẽ khác gì so với cách trình bày trong bài báo gốc?
+10. Thảo luận: Nếu ta muốn hình thức hóa một định lý mới từ một bài báo toán học hiện đại vào Mathlib, quy trình tách định lý đó thành các bổ đề tổng quát theo "giả thiết tối thiểu" (minimal assumptions) sẽ khác gì so với cách trình bày trong bài báo gốc?
 
 ## Tài liệu tham khảo
 

@@ -32,7 +32,7 @@ In December 2020, **Peter Scholze** (2018 Fields Medalist) issued a public chall
 Scholze challenged the Lean community to formalize the theorem. Led by Johan Commelin, the **Liquid Tensor Experiment (LTE)** mobilized mathematicians worldwide:
 - Within **6 months** (June 2021), the most critical half of the theorem was completely verified in Lean.
 - By **July 2022**, the entire theorem compiled with zero `sorry`s.
-- Most remarkably, during the formalization process, contributors **discovered a cleaner, simpler proof** than the original Clausen–Scholze manuscript.
+- Most notably, during the formalization process, contributors **discovered a cleaner, simpler proof** than the original Clausen–Scholze manuscript.
 
 Writing in *Nature* afterward, Scholze concluded that proof assistants had reached the maturity required to verify frontier mathematical research.
 

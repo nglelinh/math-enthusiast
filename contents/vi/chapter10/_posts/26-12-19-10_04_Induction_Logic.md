@@ -11,7 +11,7 @@ categories:
 
 Mọi người học toán đều quen thuộc với nguyên lý quy nạp toán học trên tập số tự nhiên $$\mathbb{N}$$: kiểm tra trường hợp cơ sở $$n = 0$$, giả sử đúng với $$n$$, rồi chứng minh cho $$n + 1$$. Nhưng tại sao quy nạp lại đúng? Trong sách giáo khoa truyền thống, quy nạp thường được đặt làm một tiên đề riêng biệt.
 
-Trong Lean 4, số tự nhiên `Nat` được định nghĩa chỉ bằng **hai dòng** theo tinh thần Peano: hoặc là `zero`, hoặc là `succ n`. Và điểm đáng chú ý là: ngay khi bạn định nghĩa xong một kiểu quy nạp như vậy, Lean 4 **tự động sinh ra nguyên lý quy nạp tương ứng** — không chỉ cho `Nat`, mà cho mọi danh sách `List`, cây nhị phân, biểu thức số học, hay đồ thị.
+Trong Lean 4, số tự nhiên `Nat` được định nghĩa chỉ bằng **hai dòng** theo tinh thần Peano: hoặc là `zero`, hoặc là `succ n`. Và điểm đáng chú ý là: ngay khi ta định nghĩa xong một kiểu quy nạp như vậy, Lean 4 **tự động sinh ra nguyên lý quy nạp tương ứng**, không chỉ cho `Nat`, mà cho mọi danh sách `List`, cây nhị phân, biểu thức số học, hay đồ thị.
 
 **Câu hỏi:** Quy nạp cấu trúc trong Lean 4 vận hành ra sao, và làm thế nào ta chứng minh các định lý số học kinh điển (cả bằng quy nạp lẫn bằng phản chứng cổ điển) trong Lean 4?
 
