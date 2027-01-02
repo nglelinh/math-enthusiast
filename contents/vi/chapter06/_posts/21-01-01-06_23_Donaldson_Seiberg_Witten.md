@@ -7,7 +7,7 @@ lang: vi
 categories:
 - chapter06
 ---
-Năm 1982, khi vẫn còn là nghiên cứu sinh năm hai ở Oxford, Simon Donaldson công bố một kết quả làm rung chuyển cả giới tô pô học: ông không dùng các công cụ cắt dán đa tạp truyền thống, mà mượn thẳng **phương trình Yang–Mills phản tự đối ngẫu** từ lý thuyết hạt cơ bản để chứng minh những định lý hoàn toàn mới về hình học của **đa tạp trơn 4 chiều**. Kết hợp với định lý phân loại tô pô của Michael Freedman vừa ra mắt cùng năm, kết quả của Donaldson lập tức kéo theo một cú sốc khó tin: ngay cả không gian Euclid quen thuộc $$\mathbb{R}^4$$ cũng tồn tại **vô số cấu trúc trơn "kỳ lạ" (exotic $$\mathbb{R}^4$$)** — cùng hình dáng tô pô liên tục, nhưng mãi mãi không thể biến đổi khả vi trơn thành $$\mathbb{R}^4$$ chuẩn. Mười hai năm sau, một cú xoay ngoạn mục thứ hai xuất hiện: lý thuyết **Seiberg–Witten**, lấy cảm hứng từ đối ngẫu siêu đối xứng trong vật lý trường lượng tử, đưa ra một hệ phương trình gọn nhẹ hơn hẳn nhưng hiệu quả tương đương, làm thay đổi hoàn toàn cách làm việc hằng ngày của tô pô 4 chiều.
+Năm 1982, khi vẫn còn là nghiên cứu sinh năm hai ở Oxford, Simon Donaldson công bố một kết quả làm rung chuyển cả giới tô pô học: ông không dùng các công cụ cắt dán đa tạp truyền thống, mà mượn thẳng **phương trình Yang–Mills phản tự đối ngẫu** từ lý thuyết hạt cơ bản để chứng minh những định lý hoàn toàn mới về hình học của **đa tạp trơn 4 chiều**. Kết hợp với định lý phân loại tô pô của Michael Freedman vừa ra mắt cùng năm, kết quả của Donaldson lập tức kéo theo một cú sốc khó tin: ngay cả không gian Euclid quen thuộc $$\mathbb{R}^4$$ cũng tồn tại **vô số cấu trúc trơn "lạ" (exotic $$\mathbb{R}^4$$)**, cùng hình dáng tô pô liên tục, nhưng mãi mãi không thể biến đổi khả vi trơn thành $$\mathbb{R}^4$$ chuẩn. Mười hai năm sau, một bước ngoặt thứ hai xuất hiện: lý thuyết **Seiberg–Witten**, lấy cảm hứng từ đối ngẫu siêu đối xứng trong vật lý trường lượng tử, đưa ra một hệ phương trình gọn nhẹ hơn hẳn nhưng hiệu quả tương đương, làm thay đổi hoàn toàn cách làm việc hằng ngày của tô pô 4 chiều.
 
 Đây là một trục đẹp nhất trong nhánh Liên kết Vật lý–Toán: **hình học lấy cảm hứng từ vật lý quay ngược lại giải quyết những câu hỏi chính của toán học thuần túy**, chứ không chỉ toán học phục vụ vật lý. Nên đọc sau các bài [lý thuyết gauge như hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/) và [Uhlenbeck]({{ site.baseurl }}/contents/vi/chapter08/08_04_Uhlenbeck_Gauge/); đọc kèm bài [instanton]({{ site.baseurl }}/contents/vi/chapter06/06_21_Instantons_Anomalies/).
 
@@ -15,7 +15,7 @@ Năm 1982, khi vẫn còn là nghiên cứu sinh năm hai ở Oxford, Simon Dona
 
 ## 1. Bốn chiều rất đặc biệt
 
-Ở số chiều $$\geq 5$$, không gian đủ rộng để tách các mặt 2 chiều giao nhau ra khỏi nhau (bổ đề Whitney), nên lý thuyết phẫu thuật (surgery) giúp tổ chức phần lớn tô pô một cách có hệ thống. Ở chiều 3, cấu trúc hình học rất chặt chẽ và được định lý hình học hóa (Perelman) phân loại trọn vẹn. Còn **4 chiều** kẹt đúng ở giữa: hai mặt 2 chiều cắt nhau tại các điểm cô lập và không đủ chiều dư để gỡ chúng ra một cách trơn tru. Hệ quả là có vô số **cấu trúc trơn kỳ lạ** (exotic) xuất hiện trên các đa tạp tô pô 4 chiều — riêng $$\mathbb{R}^4$$ là không gian Euclid duy nhất trong mọi số chiều $$\mathbb{R}^n$$ sở hữu cấu trúc trơn kỳ lạ (thực tế là không đếm được.).
+Ở số chiều $$\geq 5$$, không gian đủ rộng để tách các mặt 2 chiều giao nhau ra khỏi nhau (bổ đề Whitney), nên lý thuyết phẫu thuật (surgery) giúp tổ chức phần lớn tô pô một cách có hệ thống. Ở chiều 3, cấu trúc hình học rất chặt chẽ và được định lý hình học hóa (Perelman) phân loại trọn vẹn. Còn **4 chiều** kẹt đúng ở giữa: hai mặt 2 chiều cắt nhau tại các điểm cô lập và không đủ chiều dư để gỡ chúng ra một cách trơn tru. Hệ quả là có vô số **cấu trúc trơn lạ** (exotic) xuất hiện trên các đa tạp tô pô 4 chiều; riêng $$\mathbb{R}^4$$ là không gian Euclid duy nhất trong mọi số chiều $$\mathbb{R}^n$$ sở hữu cấu trúc trơn lạ (thực tế là không đếm được).
 
 Cũng chính khoảng cách giữa *trơn* và *tô pô* này làm cho câu hỏi **một nút có là nút lát (slice) hay không** trở nên cực kỳ tinh tế: một nút trong $$S^3$$ có thể là biên của một đĩa tô pô phẳng cục bộ trong quả cầu 4 chiều $$B^4$$, nhưng lại không bao giờ là biên của bất kỳ đĩa *trơn* nào. Xem câu chuyện nổi tiếng này trong bài [Piccirillo và nút Conway]({{ site.baseurl }}/contents/vi/chapter06/06_28_Piccirillo_Conway_Knot/).
 
@@ -29,16 +29,16 @@ Cũng chính khoảng cách giữa *trơn* và *tô pô* này làm cho câu hỏ
      $$
      Q_{S^2\times S^2} = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}.
      $$
-2. **Ma trận kỳ lạ $$E_8$$:** Trong đại số Lie có một ma trận đối xứng nguyên $$8 \times 8$$ nổi tiếng là ma trận Cartan $$E_8$$: mọi phần tử trên đường chéo chính đều bằng $$2$$, các phần tử ngoài đường chéo là $$0$$ hoặc $$-1$$ (nên mọi số chéo là chẵn), xác định dương ($$v^T E_8 v > 0$$ với mọi $$v \neq 0$$) và có $$\det(E_8) = 1$$.
+2. **Ma trận $$E_8$$:** Trong đại số Lie có một ma trận đối xứng nguyên $$8 \times 8$$ nổi tiếng là ma trận Cartan $$E_8$$: mọi phần tử trên đường chéo chính đều bằng $$2$$, các phần tử ngoài đường chéo là $$0$$ hoặc $$-1$$ (nên mọi số chéo là chẵn), xác định dương ($$v^T E_8 v > 0$$ với mọi $$v \neq 0$$) và có $$\det(E_8) = 1$$.
 3. **Kiểm tra bằng tay tính chẵn lẻ:** Với bất kỳ vector nguyên $$v = (v_1, \dots, v_8)^T \in \mathbb{Z}^8$$ nào, khai triển dạng toàn phương:
    $$
    v^T E_8 v = \sum_{i=1}^8 2 v_i^2 + 2\sum_{i < j} (E_8)_{ij}\,v_i v_j \in 2\mathbb{Z} \quad (\text{luôn là số CHẴN!}).
    $$
-   Vì vậy **không bao giờ tồn tại vector nguyên $$v$$ nào sao cho $$v^T E_8 v = 1$$**. Ngược lại, với ma trận đơn vị $$I_8$$, chỉ cần chọn $$e_1 = (1,0,\dots,0)^T$$ ta có ngay $$e_1^T I_8 e_1 = 1$$ Suy ra $$E_8$$ **không thể đổi cơ sở nguyên** thành $$I_8$$.
+   Vì vậy **không bao giờ tồn tại vector nguyên $$v$$ nào sao cho $$v^T E_8 v = 1$$**. Ngược lại, với ma trận đơn vị $$I_8$$, chỉ cần chọn $$e_1 = (1,0,\dots,0)^T$$ ta có ngay $$e_1^T I_8 e_1 = 1$$. Suy ra $$E_8$$ **không thể đổi cơ sở nguyên** thành $$I_8$$.
 4. **Va chạm giữa hai định lý Fields:**
    - **Freedman (1982):** Tồn tại một **đa tạp tô pô 4 chiều** đóng, đơn liên $$M_{E_8}$$ có dạng giao đúng bằng $$E_8$$.
    - **Donaldson (1983):** Nếu một đa tạp 4 chiều đóng, đơn liên mang **cấu trúc trơn** và có dạng giao xác định dương, thì dạng giao của nó *bắt buộc* phải chéo hóa được về ma trận đơn vị $$I_n$$ trên $$\mathbb{Z}$$
-   - **Hệ quả tức thì:** Đa tạp tô pô $$M_{E_8}$$ có thật, nhưng nó **không thể mang bất kỳ cấu trúc khả vi trơn nào**. (Và từ đây chỉ vài bước nữa suy ra sự tồn tại của $$\mathbb{R}^4$$ kỳ lạ.)
+   - **Hệ quả tức thì:** Đa tạp tô pô $$M_{E_8}$$ có thật, nhưng nó **không thể mang bất kỳ cấu trúc khả vi trơn nào**. (Và từ đây chỉ vài bước nữa suy ra sự tồn tại của $$\mathbb{R}^4$$ lạ.)
 
 ---
 
@@ -50,9 +50,9 @@ $$
 F_A^+ = 0
 $$
 
-(trong đó $$F_A^+$$ là phần tự đối ngẫu của 2-dạng độ cong $$F_A$$ dưới toán tử sao Hodge $$\star$$ — một phép tách đặc thù chỉ tồn tại ở đúng chiều 4 vì $$\star^2 = +1$$ trên 2-dạng.). Tập các nghiệm, sau khi đồng nhất những nghiệm chỉ khác nhau bởi phép biến đổi gauge, tạo thành **không gian moduli $$\mathcal{M}$$**. Dưới các giả thiết tổng quát về metric trên $$X$$, $$\mathcal{M}$$ là một đa tạp hữu hạn chiều (có một số điểm kỳ dị ứng với liên thông khả quy cần kiểm soát), với số chiều được tính chính xác bằng định lý chỉ số Atiyah–Singer.
+(trong đó $$F_A^+$$ là phần tự đối ngẫu của 2-dạng độ cong $$F_A$$ dưới toán tử sao Hodge $$\star$$, một phép tách đặc thù chỉ tồn tại ở đúng chiều 4 vì $$\star^2 = +1$$ trên 2-dạng). Tập các nghiệm, sau khi đồng nhất những nghiệm chỉ khác nhau bởi phép biến đổi gauge, tạo thành **không gian moduli $$\mathcal{M}$$**. Dưới các giả thiết tổng quát về metric trên $$X$$, $$\mathcal{M}$$ là một đa tạp hữu hạn chiều (có một số điểm kỳ dị ứng với liên thông khả quy cần kiểm soát), với số chiều được tính chính xác bằng định lý chỉ số Atiyah–Singer.
 
-Điểm chính để trích ra bất biến là **biên của $$\mathcal{M}$$**: trong không gian vô hạn chiều các liên thông, một dãy nghiệm ASD có thể không hội tụ trơn. **Định lý compact của Uhlenbeck** bảo đảm sự mất hội tụ đó diễn ra theo cách hoàn toàn kiểm soát được: năng lượng độ cong chỉ có thể tập trung tại hữu hạn điểm như những "bọt khí" (instanton) tách ra ([Uhlenbeck]({{ site.baseurl }}/contents/vi/chapter08/08_04_Uhlenbeck_Gauge/)). Trong trường hợp kinh điển đầu tiên (định lý chéo hóa Donaldson 1983), chính đa tạp 4 chiều $$X$$ hiện ra như một phần biên của không gian moduli 5 chiều $$\mathcal{M}$$, từ đó buộc dạng giao của $$X$$ (nếu xác định dương) phải chéo hóa được trên $$\mathbb{Z}$$
+Điểm chính để trích ra bất biến là **biên của $$\mathcal{M}$$**: trong không gian vô hạn chiều các liên thông, một dãy nghiệm ASD có thể không hội tụ trơn. **Định lý compact của Uhlenbeck** bảo đảm sự mất hội tụ đó diễn ra theo cách hoàn toàn kiểm soát được: năng lượng độ cong chỉ có thể tập trung tại hữu hạn điểm như những "bọt khí" (instanton) tách ra ([Uhlenbeck]({{ site.baseurl }}/contents/vi/chapter08/08_04_Uhlenbeck_Gauge/)). Trong trường hợp kinh điển đầu tiên (định lý chéo hóa Donaldson 1983), chính đa tạp 4 chiều $$X$$ hiện ra như một phần biên của không gian moduli 5 chiều $$\mathcal{M}$$, từ đó buộc dạng giao của $$X$$ (nếu xác định dương) phải chéo hóa được trên $$\mathbb{Z}$$.
 
 Từ các không gian moduli này, Donaldson trích ra các **bất biến đa thức**, giúp phân biệt những cấu trúc trơn mà tô pô đại số cổ điển (đồng điều, đồng luân) hoàn toàn không phân biệt nổi.
 
@@ -81,7 +81,7 @@ $$
 D_A \psi = 0, \qquad F_A^+ = q(\psi).
 $$
 
-Vì sao giới tô pô lại vỡ òa? Với phương trình Donaldson, nhóm gauge là $$SU(2)$$ không giao hoán và không gian moduli không compact nên phải xử lý hiện tượng nổi bọt cực kỳ công phu. Với phương trình Seiberg–Witten, nhóm gauge chỉ là $$U(1)$$ giao hoán, và một bất đẳng thức cực đại đơn giản (công thức Weitzenböck) lập tức suy ra **không gian moduli $$\mathcal{M}_{\mathrm{SW}}$$ tự động compact — không hề có hiện tượng nổi bọt.** Nhờ đó, nhiều định lý trước đây mất hàng trăm trang chứng minh bằng lý thuyết Donaldson (như giả thuyết Thom về giống cực tiểu của mặt cong trong $$\mathbb{CP}^2$$) bỗng được chứng minh lại chỉ trong vài trang giấy.
+Vì sao giới tô pô lại vỡ òa? Với phương trình Donaldson, nhóm gauge là $$SU(2)$$ không giao hoán và không gian moduli không compact nên phải xử lý hiện tượng nổi bọt cực kỳ công phu. Với phương trình Seiberg–Witten, nhóm gauge chỉ là $$U(1)$$ giao hoán, và một bất đẳng thức cực đại đơn giản (công thức Weitzenböck) lập tức suy ra **không gian moduli $$\mathcal{M}_{\mathrm{SW}}$$ tự động compact, không hề có hiện tượng nổi bọt.** Nhờ đó, nhiều định lý trước đây mất hàng trăm trang chứng minh bằng lý thuyết Donaldson (như giả thuyết Thom về giống cực tiểu của mặt cong trong $$\mathbb{CP}^2$$) bỗng được chứng minh lại chỉ trong vài trang giấy.
 
 Đây là một khuôn mẫu tiêu biểu của nhánh Liên kết: **đối ngẫu trong lý thuyết trường lượng tử → phương trình đạo hàm riêng cổ điển → tô pô**.
 
@@ -111,7 +111,7 @@ Video dài khoảng 3 phút 7 giây. Nội dung: điểm cổ điển $$u=0$$ t�
 
 | Khẳng định | Đánh giá | Sửa lại |
 |------------|------|-----|
-| "Máy gia tốc hạt đã chứng minh có đa tạp 4 chiều kỳ lạ." | Sai | Định lý là toán học; vật lý chỉ cung cấp phương trình và trực giác. |
+| "Máy gia tốc hạt đã chứng minh có đa tạp 4 chiều lạ." | Sai | Định lý là toán học; vật lý chỉ cung cấp phương trình và trực giác. |
 | "Bất biến Donaldson là một quan sát thực nghiệm." | Nhầm loại | Đó là bất biến của tô pô trơn. |
 | "TQFT giải thích được các bất biến nên không cần giải tích nữa." | Sai | Định nghĩa chặt chẽ vẫn cần phương trình đạo hàm riêng và không gian moduli (hoặc một cách tương đương). |
 

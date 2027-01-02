@@ -7,15 +7,15 @@ lang: vi
 categories:
 - chapter06
 ---
-Suốt bảy thập niên qua, mọi bức ảnh bạn chụp, mọi dòng tin nhắn bạn gửi đi, và cả mô hình AI phức tạp nhất đều được dựng nên từ một đơn vị duy nhất: **bit cổ điển** — hoặc $$0$$, hoặc $$1$$, giống như một công tắc đèn chỉ có hai trạng thái bật và tắt. Nhưng vào những năm 1980, Richard Feynman đặt ra một câu hỏi ngược đời: nếu tự nhiên ở tầng vi mô vận hành theo cơ học lượng tử chứ không phải cơ học cổ điển, thì điều gì xảy ra khi ta dùng chính một hệ lượng tử làm đơn vị mang thông tin?
+Suốt bảy thập niên qua, mọi bức ảnh ta chụp, mọi dòng tin nhắn ta gửi đi, và cả mô hình AI phức tạp nhất đều được dựng nên từ một đơn vị duy nhất: **bit cổ điển**, hoặc $$0$$, hoặc $$1$$, giống như một công tắc đèn chỉ có hai trạng thái bật và tắt. Nhưng vào những năm 1980, Richard Feynman đặt ra một câu hỏi ngược đời: nếu tự nhiên ở tầng vi mô vận hành theo cơ học lượng tử chứ không phải cơ học cổ điển, thì điều gì xảy ra khi ta dùng chính một hệ lượng tử làm đơn vị mang thông tin?
 
-Câu trả lời mở ra cả một thế giới mới: **qubit**. Không còn là một công tắc hai nấc, qubit là một vector đơn vị trong không gian phức hai chiều $$\mathbb{C}^2$$, nơi hai trạng thái $$0$$ và $$1$$ có thể chồng chập với biên độ là *số phức*, có thể cộng hưởng tăng cường hoặc triệt tiêu lẫn nhau như sóng nước. Và khi ghép nhiều qubit lại, không gian trạng thái không cộng lại mà nhân lên theo **tích tensor**, mở đường cho hiện tượng kỳ lạ nhất của tự nhiên: **vướng víu lượng tử** (entanglement).
+Câu trả lời mở ra cả một thế giới mới: **qubit**. Không còn là một công tắc hai nấc, qubit là một vector đơn vị trong không gian phức hai chiều $$\mathbb{C}^2$$, nơi hai trạng thái $$0$$ và $$1$$ có thể chồng chập với biên độ là *số phức*, có thể cộng hưởng tăng cường hoặc triệt tiêu lẫn nhau như sóng nước. Và khi ghép nhiều qubit lại, không gian trạng thái không cộng lại mà nhân lên theo **tích tensor**, mở đường cho hiện tượng đặc trưng của lý thuyết lượng tử: **vướng víu lượng tử** (entanglement).
 
-Chồng chập, vướng víu và phép đo hoàn toàn không phải phép thuật khoa học viễn tưởng. Chúng là những cấu trúc trong sáng của đại số tuyến tính và xác suất, đi kèm những định lý rõ ràng, các kết quả cấm bất khả xâm phạm và những hệ quả thuật toán chấn động. Bài này giúp bạn **đọc tỉnh táo vùng biên** của khoa học thông tin lượng tử: đâu là toán học vững chắc, đâu là lộ trình kỹ thuật đầy thách thức, và đâu chỉ là lời thổi phồng kiểu “thượng đẳng lượng tử” hay “AI lượng tử”.
+Chồng chập, vướng víu và phép đo hoàn toàn không phải phép thuật khoa học viễn tưởng. Chúng là những cấu trúc trong sáng của đại số tuyến tính và xác suất, đi kèm những định lý rõ ràng, các kết quả cấm bất khả xâm phạm và những hệ quả thuật toán lớn. Bài này giúp người đọc **đọc tỉnh táo vùng biên** của khoa học thông tin lượng tử: đâu là toán học vững chắc, đâu là lộ trình kỹ thuật đầy thách thức, và đâu chỉ là lời thổi phồng kiểu “thượng đẳng lượng tử” hay “AI lượng tử”.
 
 ---
 
-## 1. Trạng thái: không gian Hilbert, không có gì huyền bí
+## 1. Trạng thái: không gian Hilbert, không có gì bí ẩn
 
 Trạng thái thuần của một qubit:
 
@@ -31,7 +31,7 @@ $$\lvert 0\rangle,\lvert 1\rangle$$ là cơ sở trực chuẩn của $$\mathbb{
 
 **Tiến hóa unitary.** Giữa hai lần đo, hệ kín tiến hóa theo một ma trận $$U$$ thỏa $$U^\dagger U=I$$. Cổng lượng tử là (xấp xỉ) một ma trận unitary; ghép các cổng nối tiếp là nhân ma trận, còn các dây chạy song song là tích tensor.
 
-**Một ví dụ trực quan về giao thoa.** Xét cổng Hadamard $$H = \frac{1}{\sqrt{2}}\begin{pmatrix}1 & 1\\ 1 & -1\end{pmatrix}$$. Nếu bạn bắt đầu từ $$\lvert 0\rangle$$ và áp dụng $$H$$ một lần, bạn thu được $$\frac{1}{\sqrt{2}}(\lvert 0\rangle + \lvert 1\rangle)$$ — đo lúc này sẽ ra $$0$$ hoặc $$1$$ với xác suất 50/50 như tung đồng xu. Nhưng nếu bạn *không đo* mà áp dụng $$H$$ thêm một lần nữa, trạng thái trở thành:
+**Một ví dụ trực quan về giao thoa.** Xét cổng Hadamard $$H = \frac{1}{\sqrt{2}}\begin{pmatrix}1 & 1\\ 1 & -1\end{pmatrix}$$. Nếu ta bắt đầu từ $$\lvert 0\rangle$$ và áp dụng $$H$$ một lần, ta thu được $$\frac{1}{\sqrt{2}}(\lvert 0\rangle + \lvert 1\rangle)$$; đo lúc này sẽ ra $$0$$ hoặc $$1$$ với xác suất 50/50 như tung đồng xu. Nhưng nếu ta *không đo* mà áp dụng $$H$$ thêm một lần nữa, trạng thái trở thành:
 
 $$
 H\Bigl(\frac{\lvert 0\rangle + \lvert 1\rangle}{\sqrt{2}}\Bigr)
@@ -63,7 +63,7 @@ $$
 \lvert\Phi^+\rangle=\frac{1}{\sqrt{2}}(\lvert 00\rangle+\lvert 11\rangle)
 $$
 
-là ví dụ chuẩn. Thử kiểm tra nhanh bằng đại số: nếu $$\lvert\Phi^+\rangle = (\alpha_1\lvert 0\rangle + \beta_1\lvert 1\rangle)\otimes(\alpha_2\lvert 0\rangle + \beta_2\lvert 1\rangle)$$, thì hệ số của $$\lvert 01\rangle$$ và $$\lvert 10\rangle$$ buộc $$\alpha_1\beta_2 = 0$$ và $$\beta_1\alpha_2 = 0$$, suy ra tích $$(\alpha_1\alpha_2)(\beta_1\beta_2) = 0$$ — mâu thuẫn vì cả hệ số của $$\lvert 00\rangle$$ lẫn $$\lvert 11\rangle$$ đều bằng $$1/\sqrt{2}\neq 0$$ Về vật lý, kết quả đo ở hai phía tương quan theo cách mà không thể mô phỏng chỉ bằng ngẫu nhiên cổ điển dùng chung (như hai chiếc găng tay trái–phải bỏ vào hai hộp kín), nếu giữ ràng buộc về tính địa phương (định lý Bell và các thí nghiệm vi phạm bất đẳng thức Bell).
+là ví dụ chuẩn. Thử kiểm tra nhanh bằng đại số: nếu $$\lvert\Phi^+\rangle = (\alpha_1\lvert 0\rangle + \beta_1\lvert 1\rangle)\otimes(\alpha_2\lvert 0\rangle + \beta_2\lvert 1\rangle)$$, thì hệ số của $$\lvert 01\rangle$$ và $$\lvert 10\rangle$$ buộc $$\alpha_1\beta_2 = 0$$ và $$\beta_1\alpha_2 = 0$$, suy ra tích $$(\alpha_1\alpha_2)(\beta_1\beta_2) = 0$$, mâu thuẫn vì cả hệ số của $$\lvert 00\rangle$$ lẫn $$\lvert 11\rangle$$ đều bằng $$1/\sqrt{2}\neq 0$$. Về vật lý, kết quả đo ở hai phía tương quan theo cách mà không thể mô phỏng chỉ bằng ngẫu nhiên cổ điển dùng chung (như hai chiếc găng tay trái–phải bỏ vào hai hộp kín), nếu giữ ràng buộc về tính địa phương (định lý Bell và các thí nghiệm vi phạm bất đẳng thức Bell).
 
 **Cần hiểu đúng.** Vướng víu là một tài nguyên có thể đo lường, có tỷ lệ chuyển đổi và tính “monogamy”; nó không phải “băng thông vô hạn”. Định lý không-giao-tiếp cấm dùng riêng vướng víu để gửi tin nhanh hơn ánh sáng; teleportation vẫn cần một kênh cổ điển.
 
@@ -92,7 +92,7 @@ là ví dụ chuẩn. Thử kiểm tra nhanh bằng đại số: nếu $$\lvert\
      Cộng lại theo công thức CHSH:
      $$S = \frac{\sqrt{2}}{2} + \frac{\sqrt{2}}{2} + \frac{\sqrt{2}}{2} - \Bigl(-\frac{\sqrt{2}}{2}\Bigr) = 2\sqrt{2} \approx 2.828 > 2.$$
 
-Chỉ bằng bốn dòng lượng giác cấp ba, bạn đã tự tay chứng minh điều làm Einstein trăn trở suốt đời: tương quan lượng tử vượt hẳn mọi mô hình biến ẩn cục bộ cổ điển.
+Chỉ bằng bốn dòng lượng giác cấp ba, ta đã tự tay chứng minh điều làm Einstein trăn trở suốt đời: tương quan lượng tử vượt hẳn mọi mô hình biến ẩn cục bộ cổ điển.
 
 ## 3. Mô hình tính toán và độ phức tạp
 

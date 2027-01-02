@@ -9,7 +9,7 @@ categories:
 ---
 Picture a giant $$100 \times 100$$ Sudoku grid. If someone hands you a completed board, you can verify in minutes that every row, column, and block contains the numbers 1 through 100. Hand you an empty grid with a few clues and say “solve it,” however, and finding a valid solution can blow up beyond the age of the universe. Is the gap between **checking a solution** and **finding a solution** an unbreakable law of mathematics, or have we simply missed a clever shortcut?
 
-Some problems feel hard because we chose a clumsy algorithm. Others seem hard because **every possible algorithm** must pay an exponential price. **Computational complexity theory** classifies problems by the intrinsic resources they demand—time, memory, randomness, interaction, quantum gates—and links them via reductions. It is the mathematics of *intrinsic difficulty*, underwriting modern cryptography, algorithm design, and sober reality checks on “magical” AI or quantum claims.
+Some problems feel hard because we chose a clumsy algorithm. Others seem hard because **every possible algorithm** must pay an exponential price. **Computational complexity theory** classifies problems by the intrinsic resources they demand—time, memory, randomness, interaction, quantum gates—and links them via reductions. It is the mathematics of *intrinsic difficulty*, underwriting modern cryptography, algorithm design, and sober reality checks on exaggerated AI or quantum claims.
 
 This lecture maps the landscape of **P**, **NP**, NP-completeness, randomness, interactive proofs, proof barriers, and quantum classes—built for frontier literacy rather than a full encyclopedia.
 

@@ -7,9 +7,9 @@ lang: vi
 categories:
 - chapter06
 ---
-Bạn gõ một câu hỏi bất kỳ vào khung trò chuyện, và chưa đầy một giây sau, một mô hình ngôn ngữ lớn trả về câu trả lời mạch lạc. Đằng sau khoảnh khắc tưởng chừng nhẹ tênh đó là một cỗ máy toán học khổng lồ đang vận hành: từng chữ được biến thành vector hàng nghìn chiều, đi qua hàng chục lớp ma trận với hàng tỷ tham số, và toàn bộ "trí nhớ" của mô hình được khắc vào các con số ấy thông qua một cuộc leo dốc ngược khổng lồ trên mặt mất mát không ai vẽ nổi.
+Ta gõ một câu hỏi bất kỳ vào khung trò chuyện, và chưa đầy một giây sau, một mô hình ngôn ngữ lớn trả về câu trả lời mạch lạc. Đằng sau khoảnh khắc tưởng chừng nhẹ tênh đó là một cỗ máy toán học khổng lồ đang vận hành: từng chữ được biến thành vector hàng nghìn chiều, đi qua hàng chục lớp ma trận với hàng tỷ tham số, và toàn bộ "trí nhớ" của mô hình được khắc vào các con số ấy thông qua một cuộc leo dốc ngược khổng lồ trên mặt mất mát không ai vẽ nổi.
 
-Điều trớ trêu thú vị của trí tuệ nhân tạo hiện đại là **kỹ thuật đang chạy nhanh hơn lý thuyết**. Giống như anh em nhà Wright đã cho máy bay cất cánh trước khi con người giải quyết trọn vẹn khí động lực học phi tuyến, học sâu (deep learning) đang hoạt động cực kỳ ấn tượng trong khi nhiều câu hỏi toán học chính — vì sao nó học được, vì sao nó không học vẹt dù thừa mứa tham số — vẫn đang bỏ ngỏ. Hệ thống AI ngày nay vừa là một sản phẩm kỹ thuật, vừa là một **đối tượng toán học** đầy bí ẩn.
+Điều trớ trêu thú vị của trí tuệ nhân tạo hiện đại là **kỹ thuật đang chạy nhanh hơn lý thuyết**. Giống như anh em nhà Wright đã cho máy bay cất cánh trước khi con người giải quyết trọn vẹn khí động lực học phi tuyến, học sâu (deep learning) đang hoạt động cực kỳ ấn tượng trong khi nhiều câu hỏi toán học chính, vì sao nó học được, vì sao nó không học vẹt dù thừa mứa tham số, vẫn đang bỏ ngỏ. Hệ thống AI ngày nay vừa là một sản phẩm kỹ thuật, vừa là một **đối tượng toán học** đầy bí ẩn.
 
 Bài này không giả vờ rằng lĩnh vực đã "đóng sổ". Thay vào đó, ta sẽ mở nắp ca-pô để nhìn thấy bản đồ toán học nằm dưới học sâu, đồng thời rèn kỹ năng **đọc ở vùng biên**: biết tách bạch đâu là định lý, đâu là quy luật thực nghiệm, đâu là kinh nghiệm gần đúng (*heuristic*) và đâu chỉ là lời quảng cáo.
 
@@ -19,9 +19,9 @@ Bài này không giả vờ rằng lĩnh vực đã "đóng sổ". Thay vào đ�
 
 Một ảnh xám cỡ $$28\times 28$$ là một vector trong $$\mathbb{R}^{784}$$. Một khung hình video màu, một embedding của token, hay một hồ sơ biểu hiện gen cũng là vector, trong những không gian còn nhiều chiều hơn. Bộ dữ liệu là một đám mây điểm, còn một batch là một ma trận. **Đại số tuyến tính** vì thế là ngôn ngữ tự nhiên ở đây: cơ sở, phép chiếu, giá trị suy biến, cấu trúc hạng thấp, ánh xạ tuyến tính.
 
-**Một ví dụ cụ thể.** Phân tích thành phần chính (PCA) và phân tích giá trị suy biến (SVD) tìm những hướng có phương sai lớn nhất, để nén dữ liệu hoặc khử nhiễu bằng cách chiếu lên không gian con chính. Nếu $$X$$ là ma trận dữ liệu thì các vector suy biến phải đứng đầu của phiên bản đã được trừ trung bình chính là các hướng chính. Chẳng hạn, với tập ảnh chữ số viết tay trong $$\mathbb{R}^{784}$$, chỉ cần giữ lại khoảng 30–50 hướng chính đầu tiên là bạn đã tái tạo lại hình dáng chữ số rất rõ nét — bởi dữ liệu thật không trải đều khắp $$\mathbb{R}^{784}$$, mà thường nằm bám gần một "tờ giấy cong" (đa tạp) có số chiều nội tại thấp hơn nhiều.
+**Một ví dụ cụ thể.** Phân tích thành phần chính (PCA) và phân tích giá trị suy biến (SVD) tìm những hướng có phương sai lớn nhất, để nén dữ liệu hoặc khử nhiễu bằng cách chiếu lên không gian con chính. Nếu $$X$$ là ma trận dữ liệu thì các vector suy biến phải đứng đầu của phiên bản đã được trừ trung bình chính là các hướng chính. Chẳng hạn, với tập ảnh chữ số viết tay trong $$\mathbb{R}^{784}$$, chỉ cần giữ lại khoảng 30–50 hướng chính đầu tiên là ta đã tái tạo lại hình dáng chữ số rất rõ nét, bởi dữ liệu thật không trải đều khắp $$\mathbb{R}^{784}$$, mà thường nằm bám gần một "tờ giấy cong" (đa tạp) có số chiều nội tại thấp hơn nhiều.
 
-Nhiều chiều không đơn giản là “thêm vài tọa độ”. Hiện tượng tập trung của độ đo, tập điển hình và hình học của mặt cầu nhiều chiều làm thay đổi trực giác về khoảng cách và góc: phần lớn thể tích của quả cầu nhiều chiều nằm trong một lớp vỏ mỏng gần bề mặt và gần xích đạo, còn hai vector ngẫu nhiên độc lập trong $$\mathbb{R}^{1000}$$ gần như vuông góc nhau với xác suất rất cao. Những điều này giúp giải thích vì sao các mô hình quá tham số vẫn chạy được và vì sao phương pháp láng giềng gần nhất “ngây thơ” dễ sai. (Bài [Hình học cao chiều]({{ site.baseurl }}/contents/vi/chapter06/06_08_High_Dimensional_Geometry/) trong chương này đi sâu hơn.)
+Nhiều chiều không đơn giản là “thêm vài tọa độ”. Hiện tượng tập trung của độ đo, tập điển hình và hình học của mặt cầu nhiều chiều làm thay đổi trực giác về khoảng cách và góc: phần lớn thể tích của quả cầu nhiều chiều nằm trong một lớp vỏ mỏng gần bề mặt và gần xích đạo, còn hai vector ngẫu nhiên độc lập trong $$\mathbb{R}^{1000}$$ gần như vuông góc nhau với xác suất rất cao. Những điều này giúp giải thích vì sao các mô hình quá tham số vẫn chạy được và vì sao phương pháp láng giềng gần nhất “ngây thơ” dễ sai. (Bài [Hình học cao chiều]({{ site.baseurl }}/contents/vi/chapter06/06_08_High_Dimensional_Geometry/) trong chương này đi sâu hơn).
 
 ---
 
@@ -33,9 +33,9 @@ $$
 x \mapsto \sigma(Wx + b),
 $$
 
-trong đó $$W$$ là ma trận trọng số, $$b$$ là bias, $$\sigma$$ là hàm kích hoạt (ReLU, GELU, sigmoid, …). Hãy hình dung bằng hình học: phép biến đổi tuyến tính $$Wx + b$$ chỉ có thể xoay, kéo giãn và dịch chuyển không gian. Chính hàm phi tuyến — chẳng hạn $$\mathrm{ReLU}(z) = \max(0, z)$$ — mới là nhát **gấp không gian** dọc theo các siêu phẳng. Ghép 10 lớp như vậy giống như gấp một tờ giấy liên tiếp 10 lần: từ vài nhát gấp đơn giản, số vùng tuyến tính tăng theo hàm mũ, cho phép mạng uốn nắn ranh giới phân loại cực kỳ phức tạp.
+trong đó $$W$$ là ma trận trọng số, $$b$$ là bias, $$\sigma$$ là hàm kích hoạt (ReLU, GELU, sigmoid, …). Hãy hình dung bằng hình học: phép biến đổi tuyến tính $$Wx + b$$ chỉ có thể xoay, kéo giãn và dịch chuyển không gian. Chính hàm phi tuyến, chẳng hạn $$\mathrm{ReLU}(z) = \max(0, z)$$, mới là nhát **gấp không gian** dọc theo các siêu phẳng. Ghép 10 lớp như vậy giống như gấp một tờ giấy liên tiếp 10 lần: từ vài nhát gấp đơn giản, số vùng tuyến tính tăng theo hàm mũ, cho phép mạng uốn nắn ranh giới phân loại cực kỳ phức tạp.
 
-Mạng sâu **ghép** nhiều lớp như vậy với nhiều kiến trúc chuyên biệt. Mạng tích chập (CNN) dùng lại các bộ lọc tuyến tính cục bộ có tính bất biến tịnh tiến — rất khớp với cấu trúc ảnh. Mạng residual viết mỗi lớp thành $$x \mapsto x + f_\theta(x)$$, giúp tín hiệu và gradient đi thẳng qua hàng trăm lớp mà không bị suy hao. Transformer dùng **attention**: một ánh xạ có cấu trúc gồm query, key, value, dạng song tuyến tính, với trọng số chuẩn hóa bằng softmax. Nhờ đó mỗi token được trộn thành một tổ hợp tuyến tính của các token khác, với hệ số phụ thuộc vào chính ngữ cảnh của dữ liệu đầu vào.
+Mạng sâu **ghép** nhiều lớp như vậy với nhiều kiến trúc chuyên biệt. Mạng tích chập (CNN) dùng lại các bộ lọc tuyến tính cục bộ có tính bất biến tịnh tiến, rất khớp với cấu trúc ảnh. Mạng residual viết mỗi lớp thành $$x \mapsto x + f_\theta(x)$$, giúp tín hiệu và gradient đi thẳng qua hàng trăm lớp mà không bị suy hao. Transformer dùng **attention**: một ánh xạ có cấu trúc gồm query, key, value, dạng song tuyến tính, với trọng số chuẩn hóa bằng softmax. Nhờ đó mỗi token được trộn thành một tổ hợp tuyến tính của các token khác, với hệ số phụ thuộc vào chính ngữ cảnh của dữ liệu đầu vào.
 
 **Xấp xỉ phổ quát (định lý và thực hành).** Với giả thiết nhẹ, một mạng nông đủ rộng có thể xấp xỉ một lớp rất rộng các hàm liên tục trên tập compact (định lý xấp xỉ phổ quát cổ điển). Đây là kết quả về **biểu diễn**: nó nói rằng *tồn tại* tham số để xấp xỉ hàm mục tiêu, **chứ không** nói gradient descent tìm ra các tham số đó một cách hiệu quả. Độ sâu làm thay đổi *hiệu quả* biểu diễn và inductive bias. Còn lý thuyết giải thích *vì sao mạng sâu thường thắng mạng rộng trong thực hành* thì tinh tế hơn và vẫn đang được phát triển: lý thuyết xấp xỉ, giải tích điều hòa của phép ghép hàm và quy luật mở rộng quy mô (scaling) thực nghiệm đều góp một phần.
 
@@ -67,7 +67,7 @@ Backpropagation là quy tắc chuỗi được tổ chức theo đồ thị tín
 
 *Hình. Cảnh quan không lồi: nhiều chậu; thực hành vẫn tìm được chậu hữu ích.*
 
-**Toán học đặt ra câu hỏi gì?** Khi nào phương pháp hội tụ? Bước học, momentum và các phương pháp thích nghi (Adam và họ hàng) hoạt động ra sao? Kích thước batch và nhiễu đóng vai trò gì? Trong học sâu, cảnh quan mất mát không lồi và rất lớn, nên các bảo đảm cổ điển cho bài toán **lồi** hiếm khi áp dụng trực tiếp. Một trực giác hữu ích từ hình học chiều cao: ở không gian hàng triệu chiều, một điểm dừng có gradient bằng không gần như luôn là **điểm yên ngựa** (lõm theo vài hướng, lồi theo các hướng khác) hơn là cực tiểu cục bộ tệ — vì để là cực tiểu cục bộ, mọi trong số hàng triệu hướng đều phải uốn lên cùng lúc. Nhiễu từ mini-batch giúp SGD trượt khỏi các điểm yên ngựa ấy và tìm thấy những "chậu" phẳng, rộng.
+**Toán học đặt ra câu hỏi gì?** Khi nào phương pháp hội tụ? Bước học, momentum và các phương pháp thích nghi (Adam và họ hàng) hoạt động ra sao? Kích thước batch và nhiễu đóng vai trò gì? Trong học sâu, cảnh quan mất mát không lồi và rất lớn, nên các bảo đảm cổ điển cho bài toán **lồi** hiếm khi áp dụng trực tiếp. Một trực giác hữu ích từ hình học chiều cao: ở không gian hàng triệu chiều, một điểm dừng có gradient bằng không gần như luôn là **điểm yên ngựa** (lõm theo vài hướng, lồi theo các hướng khác) hơn là cực tiểu cục bộ tệ, vì để là cực tiểu cục bộ, mọi trong số hàng triệu hướng đều phải uốn lên cùng lúc. Nhiễu từ mini-batch giúp SGD trượt khỏi các điểm yên ngựa ấy và tìm thấy những "chậu" phẳng, rộng.
 
 Giải thích chặt chẽ khoảng cách giữa lý thuyết lồi cổ điển và thành công thực nghiệm của SGD là một **chương trình nghiên cứu** thực sự chứ không phải khẩu hiệu. Giới hạn thời gian liên tục (gradient flow), chế độ mean-field/NTK và hình học của cảnh quan (điểm yên ngựa, các “chậu”, implicit bias) là những chỗ giải tích, xác suất và thực hành đang gặp nhau.
 
@@ -102,9 +102,9 @@ $$
 
 3. **Một bước cập nhật Gradient Descent (chỉ cập nhật $$w_2$$ với bước học $$\eta = 0.1$$ để dễ kiểm tra):**
    - Trọng số mới: $$w_2^{\text{mới}} = w_2 - 0.1\begin{pmatrix}-6 & -2\end{pmatrix} = \begin{pmatrix}1.6 & -0.8\end{pmatrix}$$.
-   - Dự đoán mới: $$\hat y^{\text{mới}} = 1.6(3) + (-0.8)(1) = 4.0$$ — **mất mát sụp từ $$2$$ xuống đúng $$0$$ chỉ sau một bước.**
+   - Dự đoán mới: $$\hat y^{\text{mới}} = 1.6(3) + (-0.8)(1) = 4.0$$, **mất mát sụp từ $$2$$ xuống đúng $$0$$ chỉ sau một bước.**
 
-Nhìn vào phép tính trên, bạn thấy ngay: backpropagation không hề có phép màu nào, nó chỉ lưu sẵn $$h$$ và $$z_1$$ từ lượt tiến để tránh tính đi tính lại đạo hàm khi mạng có hàng tỷ tham số.
+Nhìn vào phép tính trên, ta thấy ngay: backpropagation không có gì bí ẩn, nó chỉ lưu sẵn $$h$$ và $$z_1$$ từ lượt tiến để tránh tính đi tính lại đạo hàm khi mạng có hàng tỷ tham số.
 
 ### Video ngắn: Backpropagation là quy tắc chuỗi
 
@@ -120,7 +120,7 @@ Dữ liệu là mẫu lấy từ một phân phối $$\mathcal{D}$$ chưa biết
 
 > Mất mát huấn luyện thấp không tự động có nghĩa là rủi ro thật thấp.
 
-Lý thuyết học thống kê cổ điển chặn khoảng cách tổng quát hóa bằng độ phức tạp của lớp hàm (VC, Rademacher): theo bức tranh cổ điển, nếu mô hình quá phức tạp, nó sẽ khớp cả nhiễu và dự đoán kém trên dữ liệu mới (đường cong chữ U giữa bias và variance). Thế nhưng mạng hiện đại thì **quá tham số** — một mạng có hàng triệu trọng số có thể học thuộc lòng cả tập ảnh bị tráo nhãn ngẫu nhiên — nhưng khi huấn luyện trên nhãn thật, nó vẫn thường tổng quát hóa rất tốt.
+Lý thuyết học thống kê cổ điển chặn khoảng cách tổng quát hóa bằng độ phức tạp của lớp hàm (VC, Rademacher): theo bức tranh cổ điển, nếu mô hình quá phức tạp, nó sẽ khớp cả nhiễu và dự đoán kém trên dữ liệu mới (đường cong chữ U giữa bias và variance). Thế nhưng mạng hiện đại thì **quá tham số**: một mạng có hàng triệu trọng số có thể học thuộc lòng cả tập ảnh bị tráo nhãn ngẫu nhiên, nhưng khi huấn luyện trên nhãn thật, nó vẫn thường tổng quát hóa rất tốt.
 
 Hiện tượng **double descent** (giảm kép) cho thấy câu chuyện chữ U quen thuộc mới chỉ là nửa đầu của bức tranh: khi số tham số vượt xa ngưỡng nội suy (nơi lỗi huấn luyện chạm 0), lỗi kiểm tra lại *tiếp tục giảm xuống* lần thứ hai. Lý do trực giác là khi có vô số hàm đi qua mọi điểm huấn luyện, thuật toán tối ưu có đủ không gian để chọn ra **hàm trơn nhất, đơn giản nhất** trong số đó thay vì phải gồng mình uốn éo sát ngưỡng vừa đủ. Đây là vùng mà nhiều lời giải thích phổ thông không đủ dùng.
 
@@ -141,7 +141,7 @@ Xác suất còn xuất hiện trong gradient ngẫu nhiên, quan điểm Bayes 
 | Vận chuyển tối ưu | Khoảng cách giữa các phân phối; mô hình sinh và thích nghi miền |
 | Hình học nhiều chiều | Hiện tượng tập trung, chiếu ngẫu nhiên, hình học của embedding |
 
-Bạn không cần thành thạo tất cả. Điều cần thấy là AI **sử dụng** nhiều lĩnh vực chứ không thay thế được chúng. Đại số tuyến tính và giải tích là công cụ dùng hằng ngày; xác suất và tối ưu giải thích quá trình huấn luyện; hình học và thống kê giải thích khả năng tổng quát hóa.
+Ta không cần thành thạo tất cả. Điều cần thấy là AI **sử dụng** nhiều lĩnh vực chứ không thay thế được chúng. Đại số tuyến tính và giải tích là công cụ dùng hằng ngày; xác suất và tối ưu giải thích quá trình huấn luyện; hình học và thống kê giải thích khả năng tổng quát hóa.
 
 ---
 
@@ -160,7 +160,7 @@ Bạn không cần thành thạo tất cả. Điều cần thấy là AI **sử 
 
 Trong [buổi nói chuyện Big Think](https://www.youtube.com/watch?v=OOMx2BHHWtE) nhân dịp ra mắt *Six Math Essentials*, Terence Tao mô tả khoa học như một chuỗi các mode: trước hết là lý thuyết và thí nghiệm, rồi đến mô phỏng, rồi dữ liệu lớn, và bây giờ là sự hỗ trợ tự động. Mỗi mode có thể chạy nhanh hơn mode trước. Nhưng nhanh hơn chưa chắc là khoa học *tiến bộ*, theo nghĩa là con người vẫn hiểu, vẫn giảng dạy được và vẫn muốn có những kết quả đó.
 
-Ẩn dụ đi bộ của ông nói về cách dạy chứ không phải lệnh cấm dùng công cụ. Khi đi bộ, bạn nghe thấy một thác nước, đi lạc một đoạn, thấy một thác khác ở xa mà người đi sau có thể tới được. Còn trực thăng thì có thể thả bạn đúng chỗ thác ban đầu rồi bay về. Bạn có một tấm ảnh nhưng không có bản đồ. Khi chỉ nhắm đến mục tiêu đã định, ta dễ bỏ qua những ngõ rẽ bên đường, mà chính những kết nối bất ngờ đó mới tạo ra lý thuyết.
+Ẩn dụ đi bộ của ông nói về cách dạy chứ không phải lệnh cấm dùng công cụ. Khi đi bộ, ta nghe thấy một thác nước, đi lạc một đoạn, thấy một thác khác ở xa mà người đi sau có thể tới được. Còn trực thăng thì có thể thả ta đúng chỗ thác ban đầu rồi bay về. Ta có một tấm ảnh nhưng không có bản đồ. Khi chỉ nhắm đến mục tiêu đã định, ta dễ bỏ qua những ngõ rẽ bên đường, mà chính những kết nối đó mới tạo ra lý thuyết.
 
 Về các mô hình ngôn ngữ lớn, ông cố ý không lãng mạn hóa. Chúng là những “cỗ máy” thống kê được huấn luyện ở quy mô khổng lồ, và bổ sung cho **chiều sâu** của con người nhờ có **chiều rộng**. Đưa cho chúng một nghìn bài toán có độ khó lẫn lộn, chúng có thể giải được một phần, trong khi không chuyên gia nào kịp nhớ ra rằng bài đó khớp với một bài báo năm 1970 ít người biết. Nhưng đưa cho chúng bài mà chưa phương pháp chuẩn nào giải được, thì theo ông, chúng vẫn chỉ đang đoán. Việc của nghề toán là ghép chiều rộng ấy với những bài toán sâu và chậm mà con người vẫn chủ động chọn.
 

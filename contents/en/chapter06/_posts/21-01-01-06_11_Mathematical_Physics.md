@@ -135,7 +135,7 @@ Classical gauge theory describes fields as **connections** on principal bundles;
 
 Donaldson and Seiberg–Witten theories used gauge-theoretic PDE to uncover smooth 4-manifold structure—mathematics fertilized by physics, then returning new invariants. String theory and mirror symmetry generated vast conjectural webs connecting algebraic geometry and enumerative invariants; some pieces are theorems, many remain program-level.
 
-**Literacy.** Geometric language is not automatically a completed unification of forces. It is a precise toolkit with spectacular successes and open analytic problems (e.g., constructive approaches to quantum Yang–Mills and a mass gap—another Clay problem).
+**Literacy.** Geometric language is not automatically a completed unification of forces. It is a precise toolkit with major successes and open analytic problems (e.g., constructive approaches to quantum Yang–Mills and a mass gap—another Clay problem).
 
 ---
 

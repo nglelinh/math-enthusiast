@@ -78,7 +78,7 @@ Let us verify the entire Pontryagin machine by hand on the smallest finite group
    - Multiply pointwise: $$\widehat{f}\cdot\widehat{g} = (6,\ 0,\ -2,\ 0)$$.
 4. **Invert back to $$G$$:** Apply $$(f*g)(n) = \frac{1}{4}\sum_{k=0}^3 (\widehat{f}\widehat{g})(k)\,i^{kn}$$:
    - $$n=0:\ \tfrac{1}{4}(6 - 2) = 1$$; $$n=1:\ \tfrac{1}{4}(6 + 2) = 2$$; $$n=2:\ \tfrac{1}{4}(6 - 2) = 1$$; $$n=3:\ \tfrac{1}{4}(6 + 2) = 2$$.
-   Every single entry matches $$(1, 2, 1, 2)$$ The entire magic boils down to one line: the character identity $$\overline{\chi_k(m + r)} = \overline{\chi_k(m)}\,\overline{\chi_k(r)}$$ splits a coupled double sum into the product of two independent sums.
+   Every single entry matches $$(1, 2, 1, 2)$$ The whole coincidence boils down to one line: the character identity $$\overline{\chi_k(m + r)} = \overline{\chi_k(m)}\,\overline{\chi_k(r)}$$ splits a coupled double sum into the product of two independent sums.
 
 That table is why Fourier methods solve PDEs and filter signals: hard operations on one side become simple multiplications on the other.
 

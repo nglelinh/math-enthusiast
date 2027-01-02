@@ -7,9 +7,9 @@ lang: en
 categories:
 - chapter06
 ---
-Type a question into a chat box, and in less than a second a large language model replies in fluent prose. Behind that effortless moment runs an astonishing mathematical machine: words become vectors in thousands of dimensions, pass through dozens of matrix layers carrying billions of parameters, and the model’s entire “memory” was sculpted by sliding downhill across a nonconvex loss surface nobody can visualize.
+Type a question into a chat box, and in less than a second a large language model replies in fluent prose. Behind that effortless moment runs a large mathematical machine: words become vectors in thousands of dimensions, pass through dozens of matrix layers carrying billions of parameters, and the model’s entire “memory” was sculpted by sliding downhill across a nonconvex loss surface nobody can visualize.
 
-The delicious irony of modern AI is that **engineering is sprinting ahead of theory**. Just as the Wright brothers flew before humanity mastered nonlinear aerodynamics, deep learning works remarkably well while its deepest mathematical questions—why stochastic gradient descent avoids bad local minima, and why overparameterized networks generalize instead of memorizing—remain only partly understood. Modern AI systems are simultaneously engineering products and **fascinating mathematical objects**.
+The delicious irony of modern AI is that **engineering is sprinting ahead of theory**. Just as the Wright brothers flew before humanity mastered nonlinear aerodynamics, deep learning works well while its deepest mathematical questions—why stochastic gradient descent avoids bad local minima, and why overparameterized networks generalize instead of memorizing—remain only partly understood. Modern AI systems are simultaneously engineering products and **fascinating mathematical objects**.
 
 This flagship lecture maps the mathematics under the hood of deep learning and the genuine open questions around it, without pretending the subject is settled. The skill to practice is **frontier literacy**: separating theorems, empirical regularities, heuristics, and marketing claims.
 

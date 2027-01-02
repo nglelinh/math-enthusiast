@@ -7,7 +7,7 @@ lang: en
 categories:
 - chapter06
 ---
-In classical mechanics, a tossed baseball follows one single parabolic arc—the unique trajectory that makes the *action* $$S[q]$$ stationary. Rethinking the double-slit experiment in the late 1940s, Richard Feynman pushed that picture to a breathtaking extreme: imagine opening three slits, four slits, then punching infinitely many holes through infinitely many screens between start and finish. A quantum particle traveling from $$(q_i,t_i)$$ to $$(q_f,t_f)$$ **does not pick one path—it explores every conceivable path simultaneously**, weighting each trajectory $$q(\cdot)$$ by a spinning unit complex arrow $$\exp\!\bigl(\tfrac{i}{\hbar}S[q]\bigr)$$:
+In classical mechanics, a tossed baseball follows one single parabolic arc—the unique trajectory that makes the *action* $$S[q]$$ stationary. Rethinking the double-slit experiment in the late 1940s, Richard Feynman pushed that picture to an extreme: imagine opening three slits, four slits, then punching infinitely many holes through infinitely many screens between start and finish. A quantum particle traveling from $$(q_i,t_i)$$ to $$(q_f,t_f)$$ **does not pick one path—it explores every conceivable path simultaneously**, weighting each trajectory $$q(\cdot)$$ by a spinning unit complex arrow $$\exp\!\bigl(\tfrac{i}{\hbar}S[q]\bigr)$$:
 
 $$
 \langle q_f,t_f|q_i,t_i\rangle \;\sim\; \int \mathcal{D}q\; \exp\!\Big(\frac{i}{\hbar}S[q]\Big).
@@ -23,7 +23,7 @@ Dirac (1930s) emphasized that short-time propagators relate to $$\exp(iS/\hbar)$
 
 ### Explanation: Slicing Time and Summing Over Paths by Hand
 
-To see that a path integral is not magic, let us compute the imaginary-time (Euclidean) propagator of a 1D free particle ($$m = 1, \hbar = 1$$) traveling from $$q_0 = 0$$ at $$\tau = 0$$ to $$q_2 = x$$ at $$\tau = 2\varepsilon$$ through **one intermediate point** $$q_1 \in \mathbb{R}$$ (summing over all two-segment polygonal paths $$0 \to q_1 \to x$$):
+To see that a path integral is not mysterious, let us compute the imaginary-time (Euclidean) propagator of a 1D free particle ($$m = 1, \hbar = 1$$) traveling from $$q_0 = 0$$ at $$\tau = 0$$ to $$q_2 = x$$ at $$\tau = 2\varepsilon$$ through **one intermediate point** $$q_1 \in \mathbb{R}$$ (summing over all two-segment polygonal paths $$0 \to q_1 \to x$$):
 
 1. **Write the Euclidean action of the polygonal path:** With velocities $$\frac{q_1 - 0}{\varepsilon}$$ and $$\frac{x - q_1}{\varepsilon}$$, the total action $$S_E = \frac{1}{2}\sum v^2 \varepsilon$$ is
    $$

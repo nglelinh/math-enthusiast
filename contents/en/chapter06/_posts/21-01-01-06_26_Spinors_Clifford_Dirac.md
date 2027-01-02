@@ -110,7 +110,7 @@ In noncommutative geometry, $$D$$ is elevated to a primary geometric datum in sp
 
 | Claim | Verdict | Correction |
 |-------|---------|------------|
-| “Spinors prove electrons are magical.” | Hype | Spinors are representation theory + Clifford modules. |
+| “Spinors prove electrons are supernatural.” | Hype | Spinors are representation theory + Clifford modules. |
 | “Dirac equation is the Standard Model.” | Incomplete | Fermions use Dirac (or Weyl/Majorana) spinors; full SM needs gauge groups + generations + Higgs. |
 | “Index theorem is only pure math.” | Incomplete | Central for anomalies and zero-mode physics. |
 

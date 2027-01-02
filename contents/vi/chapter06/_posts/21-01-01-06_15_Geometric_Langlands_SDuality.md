@@ -9,7 +9,7 @@ categories:
 lesson_type: deep-dive
 ---
 
-Thay vì đếm nghiệm phương trình trên trường hữu hạn như Langlands số học, **chương trình Langlands hình học** xét một mặt Riemann compact $$C$$ và một nhóm đại số quy ước $$G$$ cùng nhóm đối ngẫu Langlands $$ {}^L G $$. Phỏng đoán tương đương hai phạm trù trên hai không gian mô-đun hoàn toàn khác nhau: $$\mathcal{D}$$-môđun trên $$\operatorname{Bun}_G(C)$$ và bó kết hợp trên không gian hệ cục bộ $$\operatorname{LocSys}_{ {}^L G }(C)$$ — một đối ngẫu trùng khớp với **đối ngẫu S** trong lý thuyết trường chuẩn siêu đối xứng 4 chiều.
+Thay vì đếm nghiệm phương trình trên trường hữu hạn như Langlands số học, **chương trình Langlands hình học** xét một mặt Riemann compact $$C$$ và một nhóm đại số quy ước $$G$$ cùng nhóm đối ngẫu Langlands $$ {}^L G $$. Phỏng đoán tương đương hai phạm trù trên hai không gian mô-đun hoàn toàn khác nhau: $$\mathcal{D}$$-môđun trên $$\operatorname{Bun}_G(C)$$ và bó kết hợp trên không gian hệ cục bộ $$\operatorname{LocSys}_{ {}^L G }(C)$$, một đối ngẫu trùng khớp với **đối ngẫu S** trong lý thuyết trường chuẩn siêu đối xứng 4 chiều.
 
 ## 1. Hai thế giới Langlands
 
@@ -31,7 +31,7 @@ Cố định một đường cong xạ ảnh trơn $$C$$ và một nhóm khử �
 
 > Phạm trù các bó (thích hợp) trên stack moduli $$\mathrm{Bun}_G(C)$$ đối ngẫu với một phạm trù dựng từ các $$G^\vee$$-hệ địa phương (hoặc dữ liệu phổ liên quan) trên $$C$$.
 
-Dạng cổ điển nhấn mạnh **bó riêng Hecke** (Hecke eigensheaf): bó là vector riêng của các toán tử Hecke, với "giá trị riêng" là một hệ địa phương của $$G^\vee$$. Hãy liên hệ với điều bạn đã biết ở đại số tuyến tính và giải tích: với một nhóm abel $$G = \mathbb{C}^\times$$, Langlands hình học thực chất rút về **biến đổi Fourier–Mukai** trên đa tạp Jacobian của đường cong $$C$$ (biến hàm/bó trên một xuyến thành hàm/bó trên xuyến đối ngẫu.). Cái khó vĩ đại của Langlands hình học nằm ở chỗ khi $$G$$ không giao hoán (như $$\mathrm{GL}_n$$ với $$n\ge 2$$), không gian $$\mathrm{Bun}_G(C)$$ không còn là nhóm nữa mà là một không gian moduli phức tạp hơn nhiều. Cách phát biểu hiện đại dùng hình học đại số dẫn xuất và các tương đương phạm trù tinh tế hơn; phát biểu chính xác thay đổi theo từng tài liệu.
+Dạng cổ điển nhấn mạnh **bó riêng Hecke** (Hecke eigensheaf): bó là vector riêng của các toán tử Hecke, với "giá trị riêng" là một hệ địa phương của $$G^\vee$$. Hãy liên hệ với điều ta đã biết ở đại số tuyến tính và giải tích: với một nhóm abel $$G = \mathbb{C}^\times$$, Langlands hình học thực chất rút về **biến đổi Fourier–Mukai** trên đa tạp Jacobian của đường cong $$C$$ (biến hàm/bó trên một xuyến thành hàm/bó trên xuyến đối ngẫu). Cái khó chính của Langlands hình học nằm ở chỗ khi $$G$$ không giao hoán (như $$\mathrm{GL}_n$$ với $$n\ge 2$$), không gian $$\mathrm{Bun}_G(C)$$ không còn là nhóm nữa mà là một không gian moduli phức tạp hơn nhiều. Cách phát biểu hiện đại dùng hình học đại số dẫn xuất và các tương đương phạm trù tinh tế hơn; phát biểu chính xác thay đổi theo từng tài liệu.
 
 **Gợi ý học.** Hãy nhớ **hình dạng** của phát biểu: hình học tự đẳng cấu của $$G$$ đối ngẫu với hình học phổ của $$G^\vee$$. Không cần định nghĩa đầy đủ stack.
 
@@ -58,7 +58,7 @@ Video dài khoảng 3 phút 29 giây. Nội dung: lưới sinh bởi $$1$$ và $
 **Kapustin–Witten** (arXiv:hep-th/0604151) lập luận, nói gần đúng:
 
 1. Bắt đầu từ phiên bản xoắn tôpô của $$\mathcal N=4$$ SYM bốn chiều với nhóm $$G$$.  
-2. Compact hóa trên mặt Riemann $$C$$ (chính là đường cong trong Langlands hình học) — tức là cho hai trong bốn chiều không–thời gian cuộn lại thành mặt $$C$$ có kích thước rất nhỏ.  
+2. Compact hóa trên mặt Riemann $$C$$ (chính là đường cong trong Langlands hình học), tức là cho hai trong bốn chiều không–thời gian cuộn lại thành mặt $$C$$ có kích thước rất nhỏ.  
 3. Lý thuyết hiệu dụng trên 2 chiều còn lại là một mô hình sigma với đích là không gian moduli Higgs (Hitchin), kèm theo **phạm trù các brane** trên không gian đó.  
 4. **Đối ngẫu S** của lý thuyết 4 chiều trở thành một đối ngẫu giữa các phạm trù 2 chiều, khớp với Langlands hình học cho $$G$$ và $$G^\vee$$.  
 5. Trên đường đi, **đối xứng gương** của hệ Hitchin (A-brane ↔ B-brane) xuất hiện như cơ chế hình học. Điều này nối bài này với bài đối xứng gương.
@@ -69,7 +69,7 @@ Video dài khoảng 3 phút 29 giây. Nội dung: lưới sinh bởi $$1$$ và $
 
 ### Giải thích: kiểm tra tay phép lật $$\tau \mapsto -1/\tau$$ của đối ngẫu S và phổ điện–từ
 
-Thuật ngữ "đối ngẫu S biến tương tác mạnh thành yếu và hoán đổi hạt mang điện tích với đơn cực từ" trở nên trong suốt ngay lập tức khi bạn kiểm tra trực tiếp hai công thức đại số số phức ngắn gọn dưới đây.
+Thuật ngữ "đối ngẫu S biến tương tác mạnh thành yếu và hoán đổi hạt mang điện tích với đơn cực từ" trở nên trong suốt ngay lập tức khi ta kiểm tra trực tiếp hai công thức đại số số phức ngắn gọn dưới đây.
 
 1. **Kiểm tra phép lật mạnh ↔ yếu:** Trong lý thuyết $$\mathcal N=4$$ super Yang–Mills 4 chiều, hằng số tương tác gauge $$g > 0$$ và góc tôpô $$\theta$$ được gói vào một số phức duy nhất trên nửa mặt phẳng trên:
 
@@ -102,7 +102,7 @@ Thuật ngữ "đối ngẫu S biến tương tác mạnh thành yếu và hoán
    = \frac{1}{\lvert \tau \rvert}\,\lvert -n_m + n_e\tau \rvert.
    $$
 
-   Nhìn vào cặp hệ số mới $$(n'_e, n'_m) = (-n_m, n_e)$$: một hạt **thuần điện** $$(1, 0)$$ (gắn với đường Wilson) biến thành một **đơn cực thuần từ** $$(0, 1)$$ (gắn với đường 't Hooft), và ngược lại. Khi tổng quát hóa từ nhóm abel $$U(1)$$ lên nhóm ma trận không giao hoán $$G$$, mạng lưới điện tích sinh ra nhóm $$G$$, còn mạng lưới đơn cực từ sinh ra chính xác **nhóm đối ngẫu Langlands $$G^\vee$$** — đó là nhịp cầu tự nhiên dẫn từ vật lý 4 chiều sang Langlands hình học.
+   Nhìn vào cặp hệ số mới $$(n'_e, n'_m) = (-n_m, n_e)$$: một hạt **thuần điện** $$(1, 0)$$ (gắn với đường Wilson) biến thành một **đơn cực thuần từ** $$(0, 1)$$ (gắn với đường 't Hooft), và ngược lại. Khi tổng quát hóa từ nhóm abel $$U(1)$$ lên nhóm ma trận không giao hoán $$G$$, mạng lưới điện tích sinh ra nhóm $$G$$, còn mạng lưới đơn cực từ sinh ra chính xác **nhóm đối ngẫu Langlands $$G^\vee$$**. Đó là nhịp cầu tự nhiên dẫn từ vật lý 4 chiều sang Langlands hình học.
 
 ## 5. Hệ Hitchin và đối xứng gương
 

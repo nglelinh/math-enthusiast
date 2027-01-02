@@ -7,7 +7,7 @@ lang: en
 categories:
 - chapter06
 ---
-Expand the smooth function $$f(g) = e^{-1/g^2}$$ in a Taylor series around $$g = 0$$, and you hit a startling wall: **every single derivative at every order is zero**, so its Taylor series is identically $$0 + 0g + 0g^2 + \cdots$$—completely blind to the function's own existence. In quantum field theory, Feynman diagrams act just like a Taylor series in the coupling $$g$$: they capture small ripples around a vacuum with extraordinary accuracy, yet remain completely blind to a deeper non-perturbative layer of size $$e^{-c/g^2}$$ locked in place by **topology**.
+Expand the smooth function $$f(g) = e^{-1/g^2}$$ in a Taylor series around $$g = 0$$, and you hit a startling wall: **every single derivative at every order is zero**, so its Taylor series is identically $$0 + 0g + 0g^2 + \cdots$$—completely blind to the function's own existence. In quantum field theory, Feynman diagrams act just like a Taylor series in the coupling $$g$$: they capture small ripples around a vacuum with high accuracy, yet remain completely blind to a deeper non-perturbative layer of size $$e^{-c/g^2}$$ locked in place by **topology**.
 
 Two stars rule this deeper layer: **instantons** (finite-action field configurations carrying a nonzero topological integer that mediate quantum tunneling between vacua) and **quantum anomalies** (classical symmetries broken upon quantization, whose strength is counted by the **topological index of the Dirac operator**). This Bridge essay ties [gauge geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/), [path integrals]({{ site.baseurl }}/contents/en/chapter06/06_20_Path_Integrals_Math_Status/), and the [Atiyah–Singer index theorem]({{ site.baseurl }}/contents/en/chapter08/08_11_Atiyah_Singer_Index/) into one coherent map.
 
@@ -69,7 +69,7 @@ Perturbation theory expands around a fixed vacuum sector in powers of a coupling
 
 ## 3. Anomalies: when classical symmetries fail quantumly
 
-A **symmetry of the classical action** need not survive quantization. **Gauge anomalies** destroy the consistency of a gauge theory and must cancel identically (in the Standard Model, anomaly cancellation remarkably locks quark and lepton electric charges together.). By contrast, **global anomalies** and **chiral anomalies** are completely legal and physically measurable.
+A **symmetry of the classical action** need not survive quantization. **Gauge anomalies** destroy the consistency of a gauge theory and must cancel identically (in the Standard Model, anomaly cancellation locks quark and lepton electric charges together.). By contrast, **global anomalies** and **chiral anomalies** are completely legal and physically measurable.
 
 Famous example: the **chiral (ABJ) anomaly** in theories with fermions—axial current conservation fails quantumly even if the classical Lagrangian looks axially symmetric, explaining the experimental decay rate of the neutral pion into two photons ($$\pi^0 \to \gamma\gamma$$). Triangle diagrams in perturbation theory detect it; modern geometry reads the same obstruction via descent equations and characteristic classes.
 

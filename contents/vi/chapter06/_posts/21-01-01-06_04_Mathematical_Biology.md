@@ -7,11 +7,11 @@ lang: vi
 categories:
 - chapter06
 ---
-Vào năm 1952, khi tên tuổi đã gắn liền với máy tính và mật mã Enigma, Alan Turing bất ngờ công bố một bài báo chẳng liên quan gì đến máy tính: ông hỏi tại sao con báo có đốm, ngựa vằn có vằn, và một quả cầu tế bào đồng nhất ban đầu lại tự phân chia thành hình hài phức tạp của sinh vật sống. Ông viết xuống hai phương trình phản ứng–khuếch tán đơn giản — và thấy hoa văn tự hiện ra từ sự mất ổn định toán học.
+Vào năm 1952, khi tên tuổi đã gắn liền với máy tính và mật mã Enigma, Alan Turing công bố một bài báo chẳng liên quan gì đến máy tính: ông hỏi tại sao con báo có đốm, ngựa vằn có vằn, và một quả cầu tế bào đồng nhất ban đầu lại tự phân chia thành hình hài phức tạp của sinh vật sống. Ông viết xuống hai phương trình phản ứng–khuếch tán đơn giản, và thấy hoa văn tự hiện ra từ sự mất ổn định toán học.
 
-Từ lâu, sinh học vẫn nổi tiếng là thế giới ồn ào, nhiều tầng thang đo và đầy ngoại lệ, trái ngược hẳn với vẻ sạch sẽ của vật lý. Thế nhưng hễ muốn trả lời một câu hỏi định lượng nghiêm túc — dịch bệnh sẽ đạt đỉnh vào tuần nào, một gen có thể bật/tắt ngẫu nhiên ra sao, hay loài ăn thịt và con mồi có cùng tồn tại nổi không — ta đều phải tìm đến toán học: tốc độ biến thiên, trạng thái cân bằng, hình học không gian, quá trình ngẫu nhiên và suy luận từ dữ liệu nhiễu. **Sinh học toán học** không phải là một định lý duy nhất; nó là nghệ thuật chọn ngôn ngữ toán cho đúng thang đo của sự sống.
+Từ lâu, sinh học vẫn nổi tiếng là thế giới ồn ào, nhiều tầng thang đo và đầy ngoại lệ, trái ngược hẳn với vẻ sạch sẽ của vật lý. Thế nhưng hễ muốn trả lời một câu hỏi định lượng nghiêm túc: dịch bệnh sẽ đạt đỉnh vào tuần nào, một gen có thể bật/tắt ngẫu nhiên ra sao, hay loài ăn thịt và con mồi có cùng tồn tại nổi không, ta đều phải tìm đến toán học: tốc độ biến thiên, trạng thái cân bằng, hình học không gian, quá trình ngẫu nhiên và suy luận từ dữ liệu nhiễu. **Sinh học toán học** không phải là một định lý duy nhất; nó là nghệ thuật chọn ngôn ngữ toán cho đúng thang đo của sự sống.
 
-Điều khó nhất trong ngành này là sự **trung thực về thang đo**: một hệ phương trình vi phân đẹp có thể mô tả tốt một bể vi khuẩn khuấy đều nhưng hoàn toàn sai cho một khối mô rắn; một mạng lưới tương tác ở quy mô toàn bộ hệ gen trông rất ấn tượng về mặt đồ thị nhưng vẫn không đủ tham số để dự đoán điều gì sẽ xảy ra khi tế bào nhận thuốc. Bài này điểm qua những lớp mô hình chính của sinh học toán học và giúp bạn giữ đầu óc tỉnh táo trước làn sóng “AI đã giải xong sinh học”.
+Điều khó nhất trong ngành này là sự **trung thực về thang đo**: một hệ phương trình vi phân đẹp có thể mô tả tốt một bể vi khuẩn khuấy đều nhưng hoàn toàn sai cho một khối mô rắn; một mạng lưới tương tác ở quy mô toàn bộ hệ gen trông rất ấn tượng về mặt đồ thị nhưng vẫn không đủ tham số để dự đoán điều gì sẽ xảy ra khi tế bào nhận thuốc. Bài này điểm qua những lớp mô hình chính của sinh học toán học và giúp người đọc giữ đầu óc tỉnh táo trước làn sóng “AI đã giải xong sinh học”.
 
 ---
 
@@ -31,7 +31,7 @@ $$
 \dot R=\gamma I.
 $$
 
-$$R_0$$ xuất hiện khi tuyến tính hóa tại điểm cân bằng không có bệnh: nếu $$R_0>1$$ thì dịch có thể xâm nhập, trong mô hình đã được lý tưởng hóa. Hãy thử một con số cụ thể để có cảm giác: nếu trung bình một người nhiễm mất 5 ngày để hồi phục ($$\gamma = 0.2$$ mỗi ngày) và tốc độ lây $$\beta = 0.6$$ mỗi ngày, thì $$R_0 = \beta/\gamma = 3$$. Khi quần thể ban đầu gần như hoàn toàn nhạy cảm ($$S \approx 1$$), số ca nhiễm tăng vọt cho tới khi tỷ lệ người chưa miễn dịch tụt xuống dưới ngưỡng $$S = 1/R_0 = 1/3$$ — lúc đó $$\dot I = 0$$ và dịch đạt đỉnh.
+$$R_0$$ xuất hiện khi tuyến tính hóa tại điểm cân bằng không có bệnh: nếu $$R_0>1$$ thì dịch có thể xâm nhập, trong mô hình đã được lý tưởng hóa. Hãy thử một con số cụ thể để có cảm giác: nếu trung bình một người nhiễm mất 5 ngày để hồi phục ($$\gamma = 0.2$$ mỗi ngày) và tốc độ lây $$\beta = 0.6$$ mỗi ngày, thì $$R_0 = \beta/\gamma = 3$$. Khi quần thể ban đầu gần như hoàn toàn nhạy cảm ($$S \approx 1$$), số ca nhiễm tăng vọt cho tới khi tỷ lệ người chưa miễn dịch tụt xuống dưới ngưỡng $$S = 1/R_0 = 1/3$$; lúc đó $$\dot I = 0$$ và dịch đạt đỉnh.
 
 **Phần là định lý:** tiêu chí ổn định địa phương cho điểm cân bằng của ODE trơn; các định lý ngưỡng trong mô hình dịch có cấu trúc với giả thiết nêu rõ. **Phần là phán đoán khi xây mô hình:** chọn các ngăn, cấu trúc tiếp xúc, tham số thay đổi theo thời gian, phản ứng hành vi của con người. Truyền thông về dịch bệnh (thời COVID) dễ trộn các lớp này với nhau. Người đọc cần tách hệ quả toán học của mô hình khỏi việc khớp số liệu và khỏi chính sách.
 
@@ -39,7 +39,7 @@ $$R_0$$ xuất hiện khi tuyến tính hóa tại điểm cân bằng không c�
 
 ### Giải thích: tính tay đỉnh dịch SIR và ngưỡng miễn dịch cộng đồng
 
-Nhiều người nghĩ hệ phương trình phi tuyến SIR chỉ có thể giải bằng mô phỏng máy tính. Thực ra, bằng một phép chia hai phương trình đơn giản của giải tích năm nhất, bạn có thể tính chính xác **đỉnh dịch cao bao nhiêu** mà không cần biết hàm theo thời gian $$I(t)$$
+Nhiều người nghĩ hệ phương trình phi tuyến SIR chỉ có thể giải bằng mô phỏng máy tính. Thực ra, bằng một phép chia hai phương trình đơn giản của giải tích năm nhất, ta có thể tính chính xác **đỉnh dịch cao bao nhiêu** mà không cần biết hàm theo thời gian $$I(t)$$
 
 1. **Tìm bất biến (tích phân đầu) của hệ SIR:** Lấy phương trình $$\dot I = \beta SI - \gamma I$$ chia cho $$\dot S = -\beta SI$$ (khử biến thời gian $$t$$):
 
@@ -61,7 +61,7 @@ Nhiều người nghĩ hệ phương trình phi tuyến SIR chỉ có thể gi�
      = 1 - \frac{1}{3} + \frac{1}{3}\ln\Bigl(\frac{1/3}{0.97}\Bigr)
      \approx 0.667 + \frac{1}{3}(-1.068) \approx 0.311.
      $$
-     Tức là **hơn 31% dân số bị nhiễm bệnh cùng một thời điểm** — một con số giải thích ngay lập tức vì sao hệ thống y tế dễ quá tải khi $$R_0 = 3$$
+     Tức là **hơn 31% dân số bị nhiễm bệnh cùng một thời điểm**, một con số giải thích ngay lập tức vì sao hệ thống y tế dễ quá tải khi $$R_0 = 3$$
 
 3. **Ngưỡng miễn dịch cộng đồng (tiêm chủng):** Muốn dịch không thể bùng phát ngay từ $$t=0$$, ta cần $$\dot I(0) \le 0 \Leftrightarrow S_0 \le \frac{1}{R_0}$$. Với $$R_0 = 3$$, ta cần tỷ lệ người đã tiêm chủng ít nhất là
 
@@ -105,7 +105,7 @@ $$
 \partial_t u=D\Delta u+f(u),
 $$
 
-với ma trận khuếch tán $$D$$ và động học cục bộ $$f$$. **Turing** (1952) chỉ ra rằng khuếch tán, vốn thường được nghĩ là làm mịn (như giọt mực loang đều trong cốc nước), lại có thể **làm mất ổn định** trạng thái cân bằng đồng nhất và tạo ra mẫu không gian, nếu động học có dạng activator–inhibitor. Hãy hình dung một đám cháy nhỏ trên đồng cỏ khô: lửa là chất *kích hoạt* (activator) tự lan chậm ở cục bộ, còn đội cứu hỏa cơ động bằng xe là chất *ức chế* (inhibitor) do lửa gọi tới nhưng di chuyển nhanh hơn nhiều. Đội cứu hỏa chạy ra xa dập tắt các vùng lân cận, để lại những đốm lửa cách đều nhau — chính sự chênh lệch tốc độ khuếch tán giữa chất kích hoạt chậm và chất ức chế nhanh đã tạc nên đốm và vằn. Tuy nhiên, đây là một cơ chế dựa trên ổn định tuyến tính; nó không phải lời giải chung cho vằn ngựa vằn, phôi thai hay hình dạng đô thị.
+với ma trận khuếch tán $$D$$ và động học cục bộ $$f$$. **Turing** (1952) chỉ ra rằng khuếch tán, vốn thường được nghĩ là làm mịn (như giọt mực loang đều trong cốc nước), lại có thể **làm mất ổn định** trạng thái cân bằng đồng nhất và tạo ra mẫu không gian, nếu động học có dạng activator–inhibitor. Hãy hình dung một đám cháy nhỏ trên đồng cỏ khô: lửa là chất *kích hoạt* (activator) tự lan chậm ở cục bộ, còn đội cứu hỏa cơ động bằng xe là chất *ức chế* (inhibitor) do lửa gọi tới nhưng di chuyển nhanh hơn nhiều. Đội cứu hỏa chạy ra xa dập tắt các vùng lân cận, để lại những đốm lửa cách đều nhau; chính sự chênh lệch tốc độ khuếch tán giữa chất kích hoạt chậm và chất ức chế nhanh đã tạc nên đốm và vằn. Tuy nhiên, đây là một cơ chế dựa trên ổn định tuyến tính; nó không phải lời giải chung cho vằn ngựa vằn, phôi thai hay hình dạng đô thị.
 
 Sinh thái học không gian, gradient morphogen và biofilm đều thuộc về vùng này. Điều kiện biên, miền đang tăng trưởng và mô hình không gian ngẫu nhiên (dựa trên từng cá thể) đều có thể làm đổi kết luận. Lý thuyết PDE (tồn tại, tính chính quy, hành vi dài hạn) cho ta định lý; còn khớp chúng với phôi thật mới cho ta khoa học.
 
@@ -113,7 +113,7 @@ Sinh thái học không gian, gradient morphogen và biofilm đều thuộc về
 
 ## 4. Ngẫu nhiên: khi số phân tử ít
 
-Trong tế bào, có những loài chỉ có vài chục bản sao — thậm chí chỉ có 1 hoặc 2 bản sao của một gen. Khi đó ODE liên tục có thể đánh lừa ta: nghiệm trung bình nói rằng nồng độ vẫn dương nhẹ, trong khi thực tế một quỹ đạo ngẫu nhiên có thể chạm đúng số 0 và tuyệt chủng hẳn. **Phương trình master hóa học** mô tả sự tiến hóa của $$P(n,t)$$, xác suất có $$n$$ bản sao; thuật toán Gillespie lấy mẫu các quỹ đạo. Biểu hiện gene theo kiểu “bùng nổ” (gen thỉnh thoảng mở ra sản xuất liền một mẻ lớn mRNA rồi lại đóng im lìm) tạo phân bố mRNA và protein có phương sai lớn hơn phân bố Poisson. Nhiễu có thể là một tính năng (chiến lược phòng hờ rủi ro giúp một nhóm nhỏ vi khuẩn sống sót trước kháng sinh) hoặc một lỗi (làm hệ dễ vỡ).
+Trong tế bào, có những loài chỉ có vài chục bản sao, thậm chí chỉ có 1 hoặc 2 bản sao của một gen. Khi đó ODE liên tục có thể đánh lừa ta: nghiệm trung bình nói rằng nồng độ vẫn dương nhẹ, trong khi thực tế một quỹ đạo ngẫu nhiên có thể chạm đúng số 0 và tuyệt chủng hẳn. **Phương trình master hóa học** mô tả sự tiến hóa của $$P(n,t)$$, xác suất có $$n$$ bản sao; thuật toán Gillespie lấy mẫu các quỹ đạo. Biểu hiện gene theo kiểu “bùng nổ” (gen thỉnh thoảng mở ra sản xuất liền một mẻ lớn mRNA rồi lại đóng im lìm) tạo phân bố mRNA và protein có phương sai lớn hơn phân bố Poisson. Nhiễu có thể là một tính năng (chiến lược phòng hờ rủi ro giúp một nhóm nhỏ vi khuẩn sống sót trước kháng sinh) hoặc một lỗi (làm hệ dễ vỡ).
 
 Về toán, đây là xích Markov thời gian liên tục trên không gian đếm được, cùng với đóng moment, các lập luận heuristic về độ lệch lớn, và mô hình lai ghép giữa công tắc rời rạc với nồng độ liên tục. **Định lý và xấp xỉ:** nghiệm chính xác của phương trình master hiếm khi có được; các xấp xỉ khuếch tán (Fokker–Planck, Langevin) kiểm soát được trong một số chế độ tỷ lệ, còn ở chế độ khác thì chỉ là kinh nghiệm.
 
@@ -160,7 +160,7 @@ RNA-seq đơn bào, cryo-EM, dự đoán cấu trúc protein bằng học sâu �
 1. Ghép nhiều thang (phân tử → tế bào → mô → cơ thể) với sai số kiểm soát được.  
 2. Tính xác định được của tham số và thiết kế thí nghiệm cho hệ động lực phi tuyến.  
 3. Mô hình không gian ngẫu nhiên và giới hạn liên tục chặt chẽ.  
-4. Giải tích dữ liệu tô-pô (TDA) và hình học dữ liệu trên hình dạng sinh học: công cụ đầy hứa hẹn, nhưng không phải phép màu.  
+4. Giải tích dữ liệu tô-pô (TDA) và hình học dữ liệu trên hình dạng sinh học: công cụ đầy hứa hẹn, nhưng không phải công cụ vạn năng.  
 5. Điều khiển các mạch gene tổng hợp có phản hồi và nhiễu.  
 6. Kết hợp cơ chế với ML khi phân phối dữ liệu dịch chuyển.
 

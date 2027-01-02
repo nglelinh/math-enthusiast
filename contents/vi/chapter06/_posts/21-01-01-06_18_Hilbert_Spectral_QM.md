@@ -7,7 +7,7 @@ lang: vi
 categories:
 - chapter06
 ---
-Giữa thập niên 1920, vật lý học rơi vào một tình huống lạ lùng: cùng một nguyên tử hydro mà có tới hai lý thuyết trông chẳng giống nhau chút nào. Werner Heisenberg mô tả electron bằng những bảng số vô hạn nhân với nhau không giao hoán (cơ học ma trận), còn Erwin Schrödinger lại viết ra một phương trình sóng liên tục trông như phương trình truyền sóng trên mặt nước (cơ học sóng). Cả hai đều cho ra đúng các vạch quang phổ đo được trong phòng thí nghiệm. Chính nhà toán học John von Neumann đã bước vào và chỉ ra bí mật đằng sau: hai lý thuyết ấy thực ra chỉ là **hai hệ tọa độ khác nhau của cùng một không gian hình học vô hạn chiều** — **không gian Hilbert**.
+Giữa thập niên 1920, vật lý học rơi vào một tình huống lạ lùng: cùng một nguyên tử hydro mà có tới hai lý thuyết trông chẳng giống nhau chút nào. Werner Heisenberg mô tả electron bằng những bảng số vô hạn nhân với nhau không giao hoán (cơ học ma trận), còn Erwin Schrödinger lại viết ra một phương trình sóng liên tục trông như phương trình truyền sóng trên mặt nước (cơ học sóng). Cả hai đều cho ra đúng các vạch quang phổ đo được trong phòng thí nghiệm. Chính nhà toán học John von Neumann đã bước vào và chỉ ra bí mật đằng sau: hai lý thuyết ấy thực ra chỉ là **hai hệ tọa độ khác nhau của cùng một không gian hình học vô hạn chiều**, **không gian Hilbert**.
 
 Nếu cơ học cổ điển theo dõi một điểm chuyển động trong không gian pha, thì cơ học lượng tử chuyển toàn bộ câu chuyện sang hình học tuyến tính: **trạng thái là một vector** (hoặc toán tử mật độ), **đại lượng đo được là một toán tử tuyến tính**, còn kết quả và xác suất đo được đọc ra từ **phổ** và các phép chiếu trực giao. Bài này nối trực tiếp từ thế giới hữu hạn chiều của [Thông tin lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_03_Quantum_Information/) sang các hệ liên tục vô hạn chiều và [bài trung tâm về vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).
 
@@ -17,7 +17,7 @@ Nếu cơ học cổ điển theo dõi một điểm chuyển động trong khô
 
 Một qubit được mô tả trong $$\mathbb{C}^2$$: trạng thái thuần là một vector đơn vị, sai khác một pha tổng thể. Hai qubit được mô tả trong $$\mathbb{C}^2\otimes\mathbb{C}^2\cong\mathbb{C}^4$$. Ở đây, cơ học lượng tử hữu hạn chiều thực chất là đại số tuyến tính quen thuộc với ma trận Hermite và phép quay unita.
 
-Các hệ liên tục cần không gian vô hạn chiều. Một hạt chuyển động trên đường thẳng có hàm sóng $$\psi\in L^2(\mathbb{R})$$ — tập các hàm bình phương khả tích $$\int_{-\infty}^{\infty} \vert \psi(x)\vert ^2\,dx < \infty$$ — với tích vô hướng
+Các hệ liên tục cần không gian vô hạn chiều. Một hạt chuyển động trên đường thẳng có hàm sóng $$\psi\in L^2(\mathbb{R})$$, tập các hàm bình phương khả tích $$\int_{-\infty}^{\infty} \vert \psi(x)\vert ^2\,dx < \infty$$, với tích vô hướng
 
 $$
 \langle\phi|\psi\rangle = \int_{-\infty}^{\infty} \overline{\phi(x)}\,\psi(x)\,dx.
@@ -45,7 +45,7 @@ $$
 
 Đó là **định lý phổ** trong trường hợp hữu hạn chiều: mọi toán tử Hermite đều phân rã thành tổng có trọng số của các phép chiếu trực giao lên các trục riêng.
 
-Nhưng khi bước sang vô hạn chiều, nhiều toán tử vật lý quan trọng nhất lại **không bị chặn** — chẳng hạn toán tử xung lượng $$P = -i\hbar \frac{d}{dx}$$ hay Hamiltonian $$H = -\frac{\hbar^2}{2m}\frac{d^2}{dx^2} + V(x)$$. Không phải hàm $$L^2$$ nào cũng khả vi, nên $$P$$ hay $$H$$ chỉ xác định trên một **miền trù mật** $$D(A) \subset \mathcal{H}$$. Lúc này, điều kiện đối xứng hình thức $$\langle \phi, A\psi\rangle = \langle A\phi, \psi\rangle$$ là *chưa đủ* — ta cần điều kiện chặt hơn là **tính tự liên hợp** ($$D(A) = D(A^*)$$). Ví dụ kinh điển: xét toán tử xung lượng $$-i\frac{d}{dx}$$ trên đoạn hữu hạn $$[0,1]$$. Nếu chọn điều kiện biên $$\psi(0)=\psi(1)=0$$, toán tử đối xứng nhưng *không* tự liên hợp và không sinh ra tiến hóa unita; chỉ khi chọn điều kiện biên tuần hoàn $$\psi(1)=e^{i\theta}\psi(0)$$ thì nó mới trở thành tự liên hợp.
+Nhưng khi bước sang vô hạn chiều, nhiều toán tử vật lý quan trọng nhất lại **không bị chặn**, chẳng hạn toán tử xung lượng $$P = -i\hbar \frac{d}{dx}$$ hay Hamiltonian $$H = -\frac{\hbar^2}{2m}\frac{d^2}{dx^2} + V(x)$$. Không phải hàm $$L^2$$ nào cũng khả vi, nên $$P$$ hay $$H$$ chỉ xác định trên một **miền trù mật** $$D(A) \subset \mathcal{H}$$. Lúc này, điều kiện đối xứng hình thức $$\langle \phi, A\psi\rangle = \langle A\phi, \psi\rangle$$ là *chưa đủ*: ta cần điều kiện chặt hơn là **tính tự liên hợp** ($$D(A) = D(A^*)$$). Ví dụ kinh điển: xét toán tử xung lượng $$-i\frac{d}{dx}$$ trên đoạn hữu hạn $$[0,1]$$. Nếu chọn điều kiện biên $$\psi(0)=\psi(1)=0$$, toán tử đối xứng nhưng *không* tự liên hợp và không sinh ra tiến hóa unita; chỉ khi chọn điều kiện biên tuần hoàn $$\psi(1)=e^{i\theta}\psi(0)$$ thì nó mới trở thành tự liên hợp.
 
 Tính tự liên hợp bảo đảm phổ là tập con của $$\mathbb{R}$$ và tồn tại duy nhất một **độ đo phổ** $$E$$ nhận giá trị là các phép chiếu trực giao, sao cho
 
@@ -55,7 +55,7 @@ $$
 
 theo nghĩa thích hợp. Nhờ đó, xác suất để phép đo $$A$$ rơi vào khoảng $$[a,b]$$ được định nghĩa hoàn toàn chặt chẽ là $$\|E([a,b])\psi\|^2$$, kể cả khi phổ là liên tục. Song hành với nó là **định lý Stone**, nối một–một các nhóm unita liên tục mạnh $$U(t)$$ với phần tử sinh tự liên hợp $$H$$ của chúng.
 
-**Sự chặt chẽ cho ta điều gì.** Với các hệ liên tục, những vấn đề như tính tự liên hợp cốt yếu (chọn điều kiện biên đúng tại kỳ dị thế năng Coulomb), sự ổn định của vật chất, lý thuyết tán xạ, hay phổ liên tục không phải là chú thích phụ có thể bỏ qua — chúng quyết định liệu mô hình vật lý có tiên đoán duy nhất hay không.
+**Sự chặt chẽ cho ta điều gì.** Với các hệ liên tục, những vấn đề như tính tự liên hợp cốt yếu (chọn điều kiện biên đúng tại kỳ dị thế năng Coulomb), sự ổn định của vật chất, lý thuyết tán xạ, hay phổ liên tục không phải là chú thích phụ có thể bỏ qua: chúng quyết định liệu mô hình vật lý có tiên đoán duy nhất hay không.
 
 ---
 
@@ -67,7 +67,7 @@ $$
 i\hbar \frac{d}{dt}\psi(t) = H\psi(t) \quad\Longleftrightarrow\quad \psi(t)= e^{-itH/\hbar}\psi(0)
 $$
 
-với $$\psi(0)$$ nằm trong miền thích hợp (hoặc mở rộng liên tục cho mọi vector trong $$\mathcal{H}$$ nhờ nhóm unita $$U(t)=e^{-itH/\hbar}$$). Bảo toàn tổng xác suất theo thời gian chính là tính unita: $$\|\psi(t)\|=\|\psi(0)\|$$. Về trực giác hình học, tiến hóa lượng tử của một hệ cô lập chỉ là một **phép quay đều trong không gian Hilbert phức** — độ dài vector trạng thái không bao giờ đổi, chỉ có pha tương đối giữa các thành phần riêng xoay với các tần số khác nhau $$e^{-iE_k t/\hbar}$$.
+với $$\psi(0)$$ nằm trong miền thích hợp (hoặc mở rộng liên tục cho mọi vector trong $$\mathcal{H}$$ nhờ nhóm unita $$U(t)=e^{-itH/\hbar}$$). Bảo toàn tổng xác suất theo thời gian chính là tính unita: $$\|\psi(t)\|=\|\psi(0)\|$$. Về trực giác hình học, tiến hóa lượng tử của một hệ cô lập chỉ là một **phép quay đều trong không gian Hilbert phức**; độ dài vector trạng thái không bao giờ đổi, chỉ có pha tương đối giữa các thành phần riêng xoay với các tần số khác nhau $$e^{-iE_k t/\hbar}$$.
 
 ### Giải thích: từ Hamiltonian đến xác suất đo tại thời điểm $$t$$
 
@@ -95,7 +95,7 @@ $$
    - Xác suất đo ra $$-1$$ (trạng thái $$\vert 1\rangle$$): $$\vert \langle 1\vert \psi(t)\rangle\vert ^2 = \bigl\vert -\frac{i}{2}\bigr\vert ^2 = \frac{1}{4}$$.
    - Giá trị kỳ vọng: $$\langle \sigma_z \rangle = (+1)\cdot\frac{3}{4} + (-1)\cdot\frac{1}{4} = \frac{1}{2} = \cos(2\omega t)$$.
 
-Đó chính là toàn bộ cỗ máy của cơ học lượng tử thu nhỏ trong 4 bước — ở vô hạn chiều, mọi bước vẫn y hệt, chỉ thay tổng $$\sum$$ bằng tích phân theo độ đo phổ $$\int dE(\lambda)$$
+Đó chính là toàn bộ cỗ máy của cơ học lượng tử thu nhỏ trong 4 bước: ở vô hạn chiều, mọi bước vẫn y hệt, chỉ thay tổng $$\sum$$ bằng tích phân theo độ đo phổ $$\int dE(\lambda)$$
 
 ---
 

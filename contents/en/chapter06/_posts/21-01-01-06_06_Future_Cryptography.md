@@ -7,7 +7,7 @@ lang: en
 categories:
 - chapter06
 ---
-Every time you see the tiny padlock next to your bank’s URL, that entire session rests on a beautiful mathematical asymmetry: multiplying two huge prime numbers takes microseconds, whereas reversing the product—factoring it back into primes—is believed to take classical supercomputers millions of years. For nearly half a century, public-key cryptography (RSA, Diffie–Hellman, ECC) has protected the internet with that asymmetry.
+Every time you see the tiny padlock next to your bank’s URL, that entire session rests on a mathematical asymmetry: multiplying two huge prime numbers takes microseconds, whereas reversing the product—factoring it back into primes—is believed to take classical supercomputers millions of years. For nearly half a century, public-key cryptography (RSA, Diffie–Hellman, ECC) has protected the internet with that asymmetry.
 
 In 1994, Peter Shor revealed a crack in the foundation: on a sufficiently large fault-tolerant quantum computer, Shor’s algorithm breaks factoring and discrete logarithms in polynomial time. Even though such a machine does not exist today, an adversary can **harvest encrypted traffic now and decrypt it fifteen years later**. That is why post-quantum cryptography is not a passing buzzword; it is the largest cryptographic migration in internet history, guided by theorems, reductions, and relentless cryptanalysis.
 

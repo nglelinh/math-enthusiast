@@ -8,7 +8,7 @@ categories:
 - chapter06
 ---
 
-Cho hai phân bố xác suất rời rạc $$p = (p_1,\dots,p_m)$$ và $$q = (q_1,\dots,q_n)$$ cùng ma trận chi phí $$C_{ij}$$ giữa vị trí $$i$$ và $$j$$. Bài toán Kantorovich tìm ma trận ghép nối $$\pi_{ij} \ge 0$$ có tổng hàng bằng $$p_i$$ và tổng cột bằng $$q_j$$ sao cho $$\sum_{i,j} C_{ij}\pi_{ij}$$ nhỏ nhất — một bài toán quy hoạch tuyến tính sinh ra **khoảng cách Wasserstein** $$W_p(\mu, \nu)$$ giữa các phân bố xác suất, được dùng rộng rãi trong giải tích, đồ họa và mô hình sinh.
+Cho hai phân bố xác suất rời rạc $$p = (p_1,\dots,p_m)$$ và $$q = (q_1,\dots,q_n)$$ cùng ma trận chi phí $$C_{ij}$$ giữa vị trí $$i$$ và $$j$$. Bài toán Kantorovich tìm ma trận ghép nối $$\pi_{ij} \ge 0$$ có tổng hàng bằng $$p_i$$ và tổng cột bằng $$q_j$$ sao cho $$\sum_{i,j} C_{ij}\pi_{ij}$$ nhỏ nhất, một bài toán quy hoạch tuyến tính sinh ra **khoảng cách Wasserstein** $$W_p(\mu, \nu)$$ giữa các phân bố xác suất, được dùng rộng rãi trong giải tích, đồ họa và mô hình sinh.
 
 ## 1. Bài toán Monge
 
@@ -64,9 +64,9 @@ $$
 (trên $$\mathbb{R}^d$$ với chi phí Euclid; trên không gian metric khác thì dùng $$d(x,y)^p$$). $$W_p$$ metric hóa sự hội tụ yếu cộng với hội tụ moment (với điều kiện phù hợp), và phản ánh hình học trung thực hơn khoảng cách biến thiên toàn phần (TV) hay phân kỳ KL khi các giá của hai phân phối lệch nhau.
 
 Hãy so sánh trực tiếp hai phân phối điểm $$\delta_0$$ và $$\delta_\theta$$ (với $$\theta > 0$$):
-- Phân kỳ KL giữa chúng bằng $$+\infty$$ với mọi $$\theta \neq 0$$, rồi đột ngột rơi về $$0$$ đúng lúc $$\theta = 0$$ — gradient gần như vô ích.
+- Phân kỳ KL giữa chúng bằng $$+\infty$$ với mọi $$\theta \neq 0$$, rồi đột ngột rơi về $$0$$ đúng lúc $$\theta = 0$$, nên gradient gần như vô ích.
 - Khoảng cách biến thiên toàn phần bằng $$1$$ với mọi $$\theta \neq 0$$, cũng phẳng lỳ không cho biết phải đẩy $$\theta$$ về hướng nào.
-- Trong khi đó, $$W_1(\delta_0, \delta_\theta) = \lvert\theta\rvert$$ — giảm tuyến tính và mượt mà đúng bằng khoảng cách hình học khi $$\theta \to 0$$.
+- Trong khi đó, $$W_1(\delta_0, \delta_\theta) = \lvert\theta\rvert$$, giảm tuyến tính và mượt mà đúng bằng khoảng cách hình học khi $$\theta \to 0$$.
 
 **Hình học của không gian các độ đo.** Không gian các độ đo có moment bậc hai hữu hạn với khoảng cách $$W_2$$ có cấu trúc rất giàu (giải tích Otto, tính lồi trắc địa của một số phiếm hàm). Đây là biên giới giữa giải tích và PDE (dòng nhiệt là dòng gradient của entropy trong không gian Wasserstein).
 
@@ -80,7 +80,7 @@ $$
 W_1(\mu,\nu)=\sup_{\|f\|_{\mathrm{Lip}}\le 1}\Bigl(\int f\,d\mu-\int f\,d\nu\Bigr).
 $$
 
-$$W_1$$ chính là đối ngẫu qua các hàm Lipschitz với hằng số không quá 1. Trực giác kinh tế của công thức này rất dễ nhớ: thay vì tự chở cát từ $$x$$ sang $$y$$ với chi phí $$\|x-y\|$$, bạn thuê một công ty trung gian mua cát tại $$x$$ với giá $$f(x)$$ và bán lại tại $$y$$ với giá $$f(y)$$. Để không ai tự chở rẻ hơn, công ty phải đặt bảng giá sao cho $$f(x) - f(y) \le \|x-y\|$$ (chính là điều kiện 1-Lipschitz.). Lợi nhuận tối đa mà công ty có thể thu về đúng bằng chi phí vận chuyển tối ưu $$W_1(\mu,\nu)$$.
+$$W_1$$ chính là đối ngẫu qua các hàm Lipschitz với hằng số không quá 1. Trực giác kinh tế của công thức này rất dễ nhớ: thay vì tự chở cát từ $$x$$ sang $$y$$ với chi phí $$\|x-y\|$$, ta thuê một công ty trung gian mua cát tại $$x$$ với giá $$f(x)$$ và bán lại tại $$y$$ với giá $$f(y)$$. Để không ai tự chở rẻ hơn, công ty phải đặt bảng giá sao cho $$f(x) - f(y) \le \|x-y\|$$ (chính là điều kiện 1-Lipschitz). Lợi nhuận tối đa mà công ty có thể thu về đúng bằng chi phí vận chuyển tối ưu $$W_1(\mu,\nu)$$.
 
 Đối ngẫu này là cơ sở cho các chặn thống kê, cho cách diễn giải tối ưu bền vững, và cho một số công thức của mô hình sinh (critic Lipschitz, **về mặt lý thuyết**; trong thực hành, ràng buộc chỉ được xấp xỉ).
 

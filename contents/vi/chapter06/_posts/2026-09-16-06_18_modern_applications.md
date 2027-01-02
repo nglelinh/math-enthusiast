@@ -8,9 +8,9 @@ categories:
 - chapter06
 lesson_type: optional
 ---
-Nếu bước vào một phòng thí nghiệm AI, một viện sinh học cấu trúc hay một cuộc họp hạ tầng an ninh mạng vào giữa thập niên 2020, bạn sẽ thấy những ý tưởng tưởng chừng rất trừu tượng của toán học hiện đại đang chạy ầm ầm trên các cụm máy chủ thật. Chỉ trong bốn năm 2022–2026, bốn cột mốc nối tiếp nhau đã làm đổi hẳn thói quen làm việc của giới kỹ sư và nhà khoa học: một đường cong thực nghiệm buộc các phòng thí nghiệm AI phải phân bổ lại hàng triệu đô la ngân sách tính toán; một mô hình khuếch tán dựng được hình khối nguyên tử của cả phức hợp protein–DNA–thuốc; một thế hệ mạng nơ-ron học trực tiếp ánh xạ giữa các không gian hàm để mô phỏng dòng chảy chất lỏng; và Viện Tiêu chuẩn Quốc gia Hoa Kỳ (NIST) chính thức khóa chuẩn ba thuật toán mật mã hậu lượng tử dựa trên lưới và hàm băm.
+Nếu bước vào một phòng thí nghiệm AI, một viện sinh học cấu trúc hay một cuộc họp hạ tầng an ninh mạng vào giữa thập niên 2020, ta sẽ thấy những ý tưởng tưởng chừng rất trừu tượng của toán học hiện đại đang chạy ầm ầm trên các cụm máy chủ thật. Chỉ trong bốn năm 2022–2026, bốn cột mốc nối tiếp nhau đã làm đổi hẳn thói quen làm việc của giới kỹ sư và nhà khoa học: một đường cong thực nghiệm buộc các phòng thí nghiệm AI phải phân bổ lại hàng triệu đô la ngân sách tính toán; một mô hình khuếch tán dựng được hình khối nguyên tử của cả phức hợp protein–DNA–thuốc; một thế hệ mạng nơ-ron học trực tiếp ánh xạ giữa các không gian hàm để mô phỏng dòng chảy chất lỏng; và Viện Tiêu chuẩn Quốc gia Hoa Kỳ (NIST) chính thức khóa chuẩn ba thuật toán mật mã hậu lượng tử dựa trên lưới và hàm băm.
 
-Nhưng càng đứng gần vùng biên giới, ranh giới giữa **định lý đã chứng minh**, **quy luật thực nghiệm đo được**, và **tiêu chuẩn kỹ thuật dựa trên giả thiết độ khó** càng dễ bị truyền thông trộn lẫn. Bài đọc cập nhật không bắt buộc này giúp bạn đặt bốn cột mốc ấy đúng chỗ trên bản đồ của Chương 6 — không viết lại nội dung của các bài [Toán học của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/) hay [lý thuyết học máy]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/), mà rèn thói quen đọc tin khoa học với nhãn nhận thức rõ ràng.
+Nhưng càng đứng gần vùng biên giới, ranh giới giữa **định lý đã chứng minh**, **quy luật thực nghiệm đo được**, và **tiêu chuẩn kỹ thuật dựa trên giả thiết độ khó** càng dễ bị truyền thông trộn lẫn. Bài đọc cập nhật không bắt buộc này giúp người đọc đặt bốn cột mốc ấy đúng chỗ trên bản đồ của Chương 6, không viết lại nội dung của các bài [Toán học của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/) hay [lý thuyết học máy]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/), mà rèn thói quen đọc tin khoa học với nhãn nhận thức rõ ràng.
 
 ---
 
@@ -20,13 +20,13 @@ Chương 6 nói về những lĩnh vực còn đang phát triển. Kỹ năng qu
 
 ## Phát triển khái niệm
 
-Hoffmann và cộng sự (2022) nhìn việc huấn luyện trước (pretraining) như một bài toán phân bổ tài nguyên: với ngân sách tính toán $$C$$ cố định (xấp xỉ tỷ lệ với $$6ND$$), cần chọn kích thước mô hình $$N$$ và số token dữ liệu $$D$$ sao cho hàm mất mát đạt cực tiểu. Kết quả khớp thực nghiệm của họ cho thấy nên tăng $$N$$ và $$D$$ cùng tỷ lệ với nhau (quy luật "Chinchilla") — tương tự như cách bạn chọn chiều rộng và chiều dài một khu vườn để tối đa hóa diện tích với chu vi rào cố định, nhưng ở đây "công thức diện tích" không suy từ hình học tiên đề mà được khớp từ hàng trăm lần chạy thử. Do đó, đây không phải một định lý về khả năng tổng quát hóa, mà là một phép đo trên một quy trình huấn luyện cụ thể.
+Hoffmann và cộng sự (2022) nhìn việc huấn luyện trước (pretraining) như một bài toán phân bổ tài nguyên: với ngân sách tính toán $$C$$ cố định (xấp xỉ tỷ lệ với $$6ND$$), cần chọn kích thước mô hình $$N$$ và số token dữ liệu $$D$$ sao cho hàm mất mát đạt cực tiểu. Kết quả khớp thực nghiệm của họ cho thấy nên tăng $$N$$ và $$D$$ cùng tỷ lệ với nhau (quy luật "Chinchilla"), tương tự như cách ta chọn chiều rộng và chiều dài một khu vườn để tối đa hóa diện tích với chu vi rào cố định, nhưng ở đây "công thức diện tích" không suy từ hình học tiên đề mà được khớp từ hàng trăm lần chạy thử. Do đó, đây không phải một định lý về khả năng tổng quát hóa, mà là một phép đo trên một quy trình huấn luyện cụ thể.
 
 Ngược lại, AlphaFold 3 là một hệ thống đã huấn luyện, trong đó mô-đun khuếch tán trực tiếp dựng lên tọa độ 3D của các nguyên tử. Những gì nó khẳng định là các con số đo được trên bộ dữ liệu kiểm tra dạng PDB, không phải suy ra cơ chế vật lý nhiệt động lực học của quá trình protein gấp cuộn từ các nguyên lý đầu tiên.
 
 ### Giải thích: tối ưu ngân sách Chinchilla bằng giải tích một biến
 
-Khi nghe nói "Chinchilla tối ưu hóa số tham số $$N$$ và số token dữ liệu $$D$$ dưới ngân sách tính toán cố định $$C$$", người đọc dễ tưởng đây là phép toán bí ẩn của siêu máy tính. Thực ra, phần lõi toán học chính là một bài toán cực trị có điều kiện ở giải tích năm nhất — và bạn có thể kiểm tra ngay bằng tay.
+Khi nghe nói "Chinchilla tối ưu hóa số tham số $$N$$ và số token dữ liệu $$D$$ dưới ngân sách tính toán cố định $$C$$", người đọc dễ tưởng đây là phép toán bí ẩn của siêu máy tính. Thực ra, phần lõi toán học chính là một bài toán cực trị có điều kiện ở giải tích năm nhất, và ta có thể kiểm tra ngay bằng tay.
 
 Giả sử hàm mất mát thực nghiệm tuân theo định luật lũy thừa đối xứng đơn giản (xấp xỉ gần với số mũ thực nghiệm $$\alpha \approx \beta \approx 0.5$$ trong bài báo gốc):
 
@@ -65,19 +65,19 @@ với ngân sách tính toán cố định $$C = 6ND$$ (mỗi token đi qua $$N$
 
 ### 1. Chinchilla: một quy luật thực nghiệm về phân bổ
 
-Trước năm 2022, nhiều nhóm nghiên cứu chạy đua tăng kích thước mô hình lên hàng trăm tỉ tham số trong khi giữ lượng dữ liệu huấn luyện tương đối cố định. Hoffmann, Borgeaud, Mensch và cộng sự (2022) huấn luyện hơn 400 mô hình ngôn ngữ và phát hiện các mô hình khổng lồ trước đó bị "đói dữ liệu". Khi giữ nguyên ngân sách tính toán của Gopher (280 tỉ tham số, 300 tỉ token) nhưng chia lại ngân sách để tạo ra **Chinchilla** (70 tỉ tham số, 1,4 nghìn tỉ token — nhỏ hơn 4 lần nhưng học trên lượng văn bản gấp gần 5 lần), Chinchilla vượt trội hơn hẳn trên MMLU và nhiều bộ kiểm tra chuẩn khác.
+Trước năm 2022, nhiều nhóm nghiên cứu chạy đua tăng kích thước mô hình lên hàng trăm tỉ tham số trong khi giữ lượng dữ liệu huấn luyện tương đối cố định. Hoffmann, Borgeaud, Mensch và cộng sự (2022) huấn luyện hơn 400 mô hình ngôn ngữ và phát hiện các mô hình khổng lồ trước đó bị "đói dữ liệu". Khi giữ nguyên ngân sách tính toán của Gopher (280 tỉ tham số, 300 tỉ token) nhưng chia lại ngân sách để tạo ra **Chinchilla** (70 tỉ tham số, 1,4 nghìn tỉ token, nhỏ hơn 4 lần nhưng học trên lượng văn bản gấp gần 5 lần), Chinchilla vượt trội hơn hẳn trên MMLU và nhiều bộ kiểm tra chuẩn khác.
 
-Hãy hiểu điều này đúng tinh thần của bài AI: đây là một *quy luật thực nghiệm* về chi phí tính toán — một kim chỉ nam cực kỳ giá trị cho kỹ sư huấn luyện — chứ không phải chứng minh rằng mặt mất mát là lồi, hay rằng mất mát trên tập kiểm tra trùng khớp với rủi ro thật ngoài đời. (Hơn nữa, nếu xét cả chi phí *suy luận* lâu dài sau khi triển khai, nhiều nhóm sau này còn cố tình huấn luyện mô hình nhỏ hơn nữa trên nhiều token hơn hẳn tỷ lệ Chinchilla.)
+Hãy hiểu điều này đúng tinh thần của bài AI: đây là một *quy luật thực nghiệm* về chi phí tính toán, một kim chỉ nam rất giá trị cho kỹ sư huấn luyện, chứ không phải chứng minh rằng mặt mất mát là lồi, hay rằng mất mát trên tập kiểm tra trùng khớp với rủi ro thật ngoài đời. (Hơn nữa, nếu xét cả chi phí *suy luận* lâu dài sau khi triển khai, nhiều nhóm sau này còn cố tình huấn luyện mô hình nhỏ hơn nữa trên nhiều token hơn hẳn tỷ lệ Chinchilla).
 
 ### 2. AlphaFold 3 và sinh học toán
 
 Abramson, Adler, Dunger, Evans, Green, Pritzel, Ronneberger, Willmore và cộng sự (2024) giới thiệu **AlphaFold 3**, một kiến trúc dựa trên mô hình khuếch tán để dự đoán cấu trúc 3D của không chỉ protein đơn lẻ mà cả phức hợp sinh học gồm protein, axit nucleic (DNA/RNA), phối tử nhỏ (ligand, như phân tử thuốc) và ion. Nếu hình dung một phân tử thuốc cần khớp vào "ổ khóa" trên bề mặt protein, mô-đun khuếch tán bắt đầu từ một đám mây nguyên tử nhiễu loạn rồi tinh chỉnh dần từng bước cho đến khi toàn bộ phức hợp vào khớp hình học.
 
-Một trong các cải tiến nổi bật được báo cáo là độ chính xác khi dự đoán liên kết protein–phối tử vượt qua các công cụ docking chuyên dụng truyền thống trên bộ kiểm tra PoseBusters. Đây chính là ý tưởng "mô hình là một hàm trên không gian cấu trúc nhiều chiều" trong bài sinh học, nay đã trở thành một dịch vụ chạy trên máy chủ. Tuy vậy, điểm tin cậy mà mô hình trả về vẫn chỉ là một con số đã hiệu chỉnh theo thống kê — nó giúp thu hẹp nhanh hàng nghìn ứng viên thuốc tiềm năng, nhưng không thay thế được thí nghiệm tinh thể học tia X hay cryo-EM trong phòng lab.
+Một trong các cải tiến nổi bật được báo cáo là độ chính xác khi dự đoán liên kết protein–phối tử vượt qua các công cụ docking chuyên dụng truyền thống trên bộ kiểm tra PoseBusters. Đây chính là ý tưởng "mô hình là một hàm trên không gian cấu trúc nhiều chiều" trong bài sinh học, nay đã trở thành một dịch vụ chạy trên máy chủ. Tuy vậy, điểm tin cậy mà mô hình trả về vẫn chỉ là một con số đã hiệu chỉnh theo thống kê: nó giúp thu hẹp nhanh hàng nghìn ứng viên thuốc tiềm năng, nhưng không thay thế được thí nghiệm tinh thể học tia X hay cryo-EM trong phòng lab.
 
 ### 3. Toán tử nơ-ron trong học máy cho khoa học
 
-Kovachki và cộng sự (2023) xây dựng khung lý thuyết **toán tử nơ-ron** (neural operator) trên không gian hàm và thử nghiệm với các bài toán dạng Navier–Stokes, như đã nhắc ở chương 1 và chương 3. Để thấy sự khác biệt với mạng nơ-ron thông thường: nếu bạn giải phương trình truyền nhiệt hoặc dòng chảy chất lỏng bằng phương pháp phần tử hữu hạn truyền thống, mỗi khi đổi điều kiện đầu hay đổi độ phân giải lưới tính, bạn phải giải lại từ đầu. Toán tử nơ-ron — chẳng hạn Fourier Neural Operator (FNO), biến đổi dữ liệu sang miền tần số để nhân với bộ lọc học được rồi biến đổi ngược lại — học trực tiếp quy tắc biến *hàm đầu vào* thành *hàm nghiệm*, nên có thể chạy nhanh hơn hàng trăm lần và áp dụng trên lưới có độ phân giải khác nhau.
+Kovachki và cộng sự (2023) xây dựng khung lý thuyết **toán tử nơ-ron** (neural operator) trên không gian hàm và thử nghiệm với các bài toán dạng Navier–Stokes, như đã nhắc ở chương 1 và chương 3. Để thấy sự khác biệt với mạng nơ-ron thông thường: nếu ta giải phương trình truyền nhiệt hoặc dòng chảy chất lỏng bằng phương pháp phần tử hữu hạn truyền thống, mỗi khi đổi điều kiện đầu hay đổi độ phân giải lưới tính, ta phải giải lại từ đầu. Toán tử nơ-ron, chẳng hạn Fourier Neural Operator (FNO), biến đổi dữ liệu sang miền tần số để nhân với bộ lọc học được rồi biến đổi ngược lại, học trực tiếp quy tắc biến *hàm đầu vào* thành *hàm nghiệm*, nên có thể chạy nhanh hơn hàng trăm lần và áp dụng trên lưới có độ phân giải khác nhau.
 
 Trong chương này, điều đáng chú ý là cách nhìn kiến trúc: nó dùng cùng tư duy hình học nhiều chiều và lý thuyết toán tử như bài chính về AI, nhưng áp dụng cho mô phỏng các hệ liên tục thay vì cho chuỗi token rời rạc.
 
@@ -98,7 +98,7 @@ Cần đọc đúng bối cảnh lịch sử của cột mốc này: năm 2024 c
 | Toán tử nơ-ron (2023) | Mô hình thay thế học từ dữ liệu, có định lý xấp xỉ phổ quát *dưới giả thiết* | Không bảo đảm đúng ngoài phân phối huấn luyện (ví dụ chế độ chảy rối mới) |
 | FIPS 203/204/205 (2024) | Tiêu chuẩn kỹ thuật dựa trên giả thiết độ khó tính toán | Không phải chứng minh toán học tuyệt đối rằng bài toán lưới bất khả xâm phạm |
 
-Khi các nhãn này bị trộn lẫn — chẳng hạn gọi một đường khớp thực nghiệm là "định luật vật lý", hay nhầm định lý xấp xỉ phổ quát với sự bảo đảm chính xác ở mọi chế độ dòng chảy — tin tức khoa học rất dễ bị thổi phồng.
+Khi các nhãn này bị trộn lẫn, chẳng hạn gọi một đường khớp thực nghiệm là "định luật vật lý", hay nhầm định lý xấp xỉ phổ quát với sự bảo đảm chính xác ở mọi chế độ dòng chảy, tin tức khoa học rất dễ bị thổi phồng.
 
 ## Giới hạn và hướng mở rộng
 

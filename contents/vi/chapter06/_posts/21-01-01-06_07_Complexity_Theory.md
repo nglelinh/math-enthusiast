@@ -7,11 +7,11 @@ lang: vi
 categories:
 - chapter06
 ---
-Hãy nghĩ về một bảng Sudoku cỡ lớn $$100\times 100$$. Nếu ai đó đưa cho bạn một bảng đã điền kín số, bạn chỉ mất vài phút để kiểm tra xem mỗi hàng, mỗi cột và mỗi ô vuông con có đủ các số từ 1 đến 100 không. Nhưng nếu người ta đưa bạn một bảng trống với vài chục gợi ý và bảo "giải đi", thời gian tìm ra lời giải có thể phình to đến mức vượt cả tuổi của vũ trụ. Liệu sự chênh lệch giữa **kiểm tra một lời giải** và **tự tìm ra lời giải** có phải là một quy luật bất biến của tự nhiên, hay chỉ vì ta chưa đủ thông minh để tìm ra đường tắt?
+Hãy nghĩ về một bảng Sudoku cỡ lớn $$100\times 100$$. Nếu ai đó đưa cho ta một bảng đã điền kín số, ta chỉ mất vài phút để kiểm tra xem mỗi hàng, mỗi cột và mỗi ô vuông con có đủ các số từ 1 đến 100 không. Nhưng nếu người ta đưa ta một bảng trống với vài chục gợi ý và bảo "giải đi", thời gian tìm ra lời giải có thể phình to đến mức vượt cả tuổi của vũ trụ. Liệu sự chênh lệch giữa **kiểm tra một lời giải** và **tự tìm ra lời giải** có phải là một quy luật bất biến của tự nhiên, hay chỉ vì ta chưa đủ thông minh để tìm ra đường tắt?
 
-Có những bài toán khó vì ta kém may mắn chọn nhầm thuật toán. Nhưng có những bài toán dường như khó vì **mọi thuật toán có thể tồn tại** đều buộc phải trả giá theo hàm mũ. **Lý thuyết độ phức tạp tính toán** không nghiên cứu một thuật toán cụ thể, mà nghiên cứu *bản thân bài toán*: phân loại chúng theo tài nguyên tối thiểu cần thiết (thời gian, bộ nhớ, tính ngẫu nhiên, tương tác, cổng lượng tử) và nối chúng lại bằng các phép quy dẫn. Đó là toán học của **độ khó nội tại** — nền tảng của mật mã hiện đại, thiết kế thuật toán, và là chiếc thước đo tỉnh táo để soi những tuyên bố “thần kỳ” về AI hay máy tính lượng tử.
+Có những bài toán khó vì ta kém may mắn chọn nhầm thuật toán. Nhưng có những bài toán dường như khó vì **mọi thuật toán có thể tồn tại** đều buộc phải trả giá theo hàm mũ. **Lý thuyết độ phức tạp tính toán** không nghiên cứu một thuật toán cụ thể, mà nghiên cứu *bản thân bài toán*: phân loại chúng theo tài nguyên tối thiểu cần thiết (thời gian, bộ nhớ, tính ngẫu nhiên, tương tác, cổng lượng tử) và nối chúng lại bằng các phép quy dẫn. Đó là toán học của **độ khó nội tại**, nền tảng của mật mã hiện đại, thiết kế thuật toán, và là chiếc thước đo tỉnh táo để soi những tuyên bố phóng đại về AI hay máy tính lượng tử.
 
-Bài này phác họa bản đồ các lớp độ phức tạp và ý chính: **P**, **NP**, NP-đầy đủ, tính ngẫu nhiên, chứng minh tương tác, các rào cản chứng minh và độ phức tạp lượng tử. Mục tiêu là giúp bạn đọc vững vàng ở vùng biên, chứ không thay cho giáo trình chuyên sâu như Garey–Johnson.
+Bài này phác họa bản đồ các lớp độ phức tạp và ý chính: **P**, **NP**, NP-đầy đủ, tính ngẫu nhiên, chứng minh tương tác, các rào cản chứng minh và độ phức tạp lượng tử. Mục tiêu là giúp người đọc vững vàng ở vùng biên, chứ không thay cho giáo trình chuyên sâu như Garey–Johnson.
 
 ---
 
@@ -35,7 +35,7 @@ $$
 (x_1 \lor \neg x_2 \lor x_3) \land (\neg x_1 \lor x_2 \lor x_4) \land \cdots
 $$
 
-gồm hàng trăm biến và hàng nghìn mệnh đề. Tìm ra một bộ giá trị Đúng/Sai cho các biến sao cho toàn bộ công thức đúng có vẻ như mò kim đáy bể trong $$2^n$$ khả năng. Nhưng nếu ai đó đưa cho bạn một bộ gán cụ thể (chứng cứ $$w$$), bạn chỉ cần thay từng biến vào rồi kiểm tra từng mệnh đề — mất thời gian tuyến tính.
+gồm hàng trăm biến và hàng nghìn mệnh đề. Tìm ra một bộ giá trị Đúng/Sai cho các biến sao cho toàn bộ công thức đúng có vẻ như mò kim đáy bể trong $$2^n$$ khả năng. Nhưng nếu ai đó đưa cho ta một bộ gán cụ thể (chứng cứ $$w$$), ta chỉ cần thay từng biến vào rồi kiểm tra từng mệnh đề, mất thời gian tuyến tính.
 
 **Lưu ý quan trọng:** NP *không* có nghĩa là “non-polynomial” như cách hiểu thông thường trong tiếng Anh (chữ viết tắt đúng là *Nondeterministic Polynomial time*). Mọi ngôn ngữ trong P đều nằm trong NP (chỉ cần bỏ qua chứng cứ và tự giải). Câu hỏi $$\mathbf{P}=\mathbf{NP}?$$ vẫn còn mở.
 
@@ -69,10 +69,10 @@ $$
 \varphi = \underbrace{(x_1 \lor \neg x_2 \lor x_3)}_{C_1} \;\land\; \underbrace{(\neg x_1 \lor x_2 \lor \neg x_3)}_{C_2}.
 $$
 
-1. **Kiểm chứng nhanh (bản chất của lớp NP):** Nếu ai đó đưa cho bạn chứng cứ $$w = (x_1=1,\, x_2=1,\, x_3=0)$$, bạn thay thẳng vào từng mệnh đề:
+1. **Kiểm chứng nhanh (bản chất của lớp NP):** Nếu ai đó đưa cho ta chứng cứ $$w = (x_1=1,\, x_2=1,\, x_3=0)$$, ta thay thẳng vào từng mệnh đề:
    - $$C_1 = (1 \lor 0 \lor 0) = 1$$ (Đúng),
    - $$C_2 = (0 \lor 1 \lor 1) = 1$$ (Đúng).
-   Toàn bộ phép kiểm tra chỉ mất vài phép đọc — đó là lý do 3-SAT thuộc **NP**.
+   Toàn bộ phép kiểm tra chỉ mất vài phép đọc. Đó là lý do 3-SAT thuộc **NP**.
 
 2. **Dựng đồ thị quy dẫn $$G = f(\varphi)$$ (gồm 6 đỉnh):**
    - **Mỗi mệnh đề thành một tam giác 3 đỉnh:** Mệnh đề $$C_1$$ tạo tam giác có 3 đỉnh gắn nhãn $$(x_1^{(1)},\, \neg x_2^{(1)},\, x_3^{(1)})$$; mệnh đề $$C_2$$ tạo tam giác $$(\neg x_1^{(2)},\, x_2^{(2)},\, \neg x_3^{(2)})$$. Vì 3 đỉnh trong cùng tam giác nối kín với nhau, bất kỳ tập độc lập nào cũng chọn được **tối đa 1 đỉnh** từ mỗi tam giác.
@@ -82,7 +82,7 @@ $$
    - **Chiều thuận:** Từ nghiệm $$(1, 1, 0)$$, chọn một chữ Đúng trong mỗi mệnh đề: đỉnh $$x_1^{(1)}$$ ở tam giác 1 và đỉnh $$x_2^{(2)}$$ ở tam giác 2. Kiểm tra trên đồ thị: giữa $$x_1^{(1)}$$ và $$x_2^{(2)}$$ **không có cạnh nối**, nên $$\{x_1^{(1)},\, x_2^{(2)}\}$$ là tập độc lập kích thước $$k = 2$$
    - **Chiều ngược:** Nếu đồ thị có tập độc lập cỡ $$2$$, nó buộc phải lấy đúng 1 đỉnh ở tam giác 1 và 1 đỉnh ở tam giác 2, và hai đỉnh đó không được mâu thuẫn nhau (vì không có cạnh nối). Gán hai chữ được chọn bằng Đúng (các biến chưa dùng gán tùy ý), cả hai mệnh đề lập tức Đúng.
 
-Phép biến đổi từ $$\varphi$$ sang đồ thị $$G$$ chỉ tốn thời gian tuyến tính theo số mệnh đề. Vì vậy, nếu ngày mai có ai tìm ra thuật toán chạy nhanh (thời gian đa thức) cho bài toán Tập độc lập trên đồ thị, ta lập tức giải nhanh được 3-SAT — và kéo theo toàn bộ lớp NP sụp đổ về P.
+Phép biến đổi từ $$\varphi$$ sang đồ thị $$G$$ chỉ tốn thời gian tuyến tính theo số mệnh đề. Vì vậy, nếu ngày mai có ai tìm ra thuật toán chạy nhanh (thời gian đa thức) cho bài toán Tập độc lập trên đồ thị, ta lập tức giải nhanh được 3-SAT, và kéo theo toàn bộ lớp NP sụp đổ về P.
 
 ## 4. Một số lớp tiêu biểu
 

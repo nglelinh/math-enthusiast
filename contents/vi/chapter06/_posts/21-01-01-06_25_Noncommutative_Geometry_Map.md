@@ -7,9 +7,9 @@ lang: vi
 categories:
 - chapter06
 ---
-Từ thời Descartes, ta quen nghĩ về hình học theo một chiều duy nhất: trước hết có một không gian gồm **các điểm** (như mặt phẳng, mặt cầu, hay không–thời gian), rồi sau đó ta mới viết các **hàm tọa độ** $$x, y, z$$ lên không gian đó. Nhưng vào thập niên 1940, Israel Gelfand chứng minh một điều bất ngờ: chỉ cần cho tôi *đại số các hàm liên tục* trên một không gian, tôi có thể dựng lại toàn bộ các điểm và dáng tô pô của không gian ấy mà không hề thất thoát chút thông tin nào. Thế thì điều gì xảy ra nếu ta bước sang thế giới lượng tử, nơi các tọa độ không còn giao hoán ($$xy \neq yx$$) nên không còn "điểm" theo nghĩa cổ điển nữa? **Hình học không giao hoán (Noncommutative Geometry — NCG)**, được nhà toán học Pháp Alain Connes xây dựng thành một tòa lâu đài đồ sộ, trả lời câu hỏi đó bằng một bước nhảy táo bạo: **hãy coi bản thân đại số không giao hoán là "không gian"**, và thay thước đo khoảng cách cổ điển bằng **dữ liệu phổ** của một toán tử kiểu Dirac.
+Từ thời Descartes, ta quen nghĩ về hình học theo một chiều duy nhất: trước hết có một không gian gồm **các điểm** (như mặt phẳng, mặt cầu, hay không–thời gian), rồi sau đó ta mới viết các **hàm tọa độ** $$x, y, z$$ lên không gian đó. Nhưng vào thập niên 1940, Israel Gelfand chứng minh một điều đáng chú ý: chỉ cần cho tôi *đại số các hàm liên tục* trên một không gian, tôi có thể dựng lại toàn bộ các điểm và dáng tô pô của không gian ấy mà không hề thất thoát chút thông tin nào. Thế thì điều gì xảy ra nếu ta bước sang thế giới lượng tử, nơi các tọa độ không còn giao hoán ($$xy \neq yx$$) nên không còn "điểm" theo nghĩa cổ điển nữa? **Hình học không giao hoán (Noncommutative Geometry — NCG)**, được nhà toán học Pháp Alain Connes xây dựng thành một tòa lâu đài đồ sộ, trả lời câu hỏi đó bằng một bước nhảy táo bạo: **hãy coi bản thân đại số không giao hoán là "không gian"**, và thay thước đo khoảng cách cổ điển bằng **dữ liệu phổ** của một toán tử kiểu Dirac.
 
-Bài này giống như một buổi đọc định hướng trong một giờ, giúp bạn định vị NCG trên bản đồ nhánh Liên kết Vật lý–Toán mà không cần học hết cả một học kỳ: bạn sẽ nắm được cơ chế chính và phân biệt rạch ròi giữa định lý đã chứng minh với các chương trình vật lý còn đang mở. Liên kết: [đại số toán tử]({{ site.baseurl }}/contents/vi/chapter06/06_24_Operator_Algebras_QM/), [spinor và toán tử Dirac]({{ site.baseurl }}/contents/vi/chapter06/06_26_Spinors_Clifford_Dirac/), [định lý chỉ số Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/), [nhóm tái chuẩn hóa]({{ site.baseurl }}/contents/vi/chapter06/06_22_Renormalization_Group/).
+Bài này giống như một buổi đọc định hướng trong một giờ, giúp người đọc định vị NCG trên bản đồ nhánh Liên kết Vật lý–Toán mà không cần học hết cả một học kỳ: ta sẽ nắm được cơ chế chính và phân biệt rạch ròi giữa định lý đã chứng minh với các chương trình vật lý còn đang mở. Liên kết: [đại số toán tử]({{ site.baseurl }}/contents/vi/chapter06/06_24_Operator_Algebras_QM/), [spinor và toán tử Dirac]({{ site.baseurl }}/contents/vi/chapter06/06_26_Spinors_Clifford_Dirac/), [định lý chỉ số Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/), [nhóm tái chuẩn hóa]({{ site.baseurl }}/contents/vi/chapter06/06_22_Renormalization_Group/).
 
 ---
 
@@ -25,7 +25,7 @@ Khi $$AB\neq BA$$, không còn một không gian điểm cổ điển nào có �
 
 ## 2. Bộ ba phổ (ý tưởng về metric)
 
-C*-đại số mới chỉ cho ta *tô pô* (dáng mềm dẻo). Muốn có *hình học metric* (khoảng cách, độ cong), Alain Connes đặt ra một câu hỏi thiên tài: trên một đa tạp Riemann cổ điển $$M$$, làm thế nào đo khoảng cách giữa hai điểm $$p, q$$ mà **không dùng đường cong nối từ $$p$$ đến $$q$$** (vì không gian không giao hoán làm gì có đường cong đi qua các điểm.)?
+C*-đại số mới chỉ cho ta *tô pô* (dáng mềm dẻo). Muốn có *hình học metric* (khoảng cách, độ cong), Alain Connes đặt ra một câu hỏi thiên tài: trên một đa tạp Riemann cổ điển $$M$$, làm thế nào đo khoảng cách giữa hai điểm $$p, q$$ mà **không dùng đường cong nối từ $$p$$ đến $$q$$** (vì không gian không giao hoán làm gì có đường cong đi qua các điểm)?
 
 Câu trả lời nằm ở **công thức khoảng cách Connes**: thay vì lấy cực tiểu độ dài mọi đường đi từ $$p$$ đến $$q$$, hãy lấy cực đại độ chênh lệch $$\vert f(p) - f(q)\vert $$ trên mọi hàm trơn $$f$$ có độ dốc (gradient) không vượt quá 1:
 
@@ -33,9 +33,9 @@ $$
 d(p, q) = \sup\bigl\{ |f(p) - f(q)| : \|\nabla f\|_\infty \le 1 \bigr\}.
 $$
 
-Trên đường thẳng $$\mathbb{R}$$, nếu $$\vert f'(x)\vert  \le 1$$ ở mọi nơi, theo định lý giá trị trung bình $$\vert f(p) - f(q)\vert  \le \vert p - q\vert $$, và dấu bằng đạt được với $$f(x) = x$$. Điểm đáng chú ý là trên đa tạp spin, chuẩn cực đại của gradient $$\|\nabla f\|_\infty$$ lại bằng đúng chuẩn toán tử của giao hoán tử $$\|[D, f]\|$$ với $$D$$ là **toán tử Dirac**. Công thức $$d(\omega_1, \omega_2) = \sup \{ \vert \omega_1(a) - \omega_2(a)\vert  : \|[D, a]\| \le 1 \}$$ hoàn toàn không cần đến đường cong — nó hoạt động ngon lành cả trên không gian rời rạc lẫn đại số không giao hoán.
+Trên đường thẳng $$\mathbb{R}$$, nếu $$\vert f'(x)\vert  \le 1$$ ở mọi nơi, theo định lý giá trị trung bình $$\vert f(p) - f(q)\vert  \le \vert p - q\vert $$, và dấu bằng đạt được với $$f(x) = x$$. Điểm đáng chú ý là trên đa tạp spin, chuẩn cực đại của gradient $$\|\nabla f\|_\infty$$ lại bằng đúng chuẩn toán tử của giao hoán tử $$\|[D, f]\|$$ với $$D$$ là **toán tử Dirac**. Công thức $$d(\omega_1, \omega_2) = \sup \{ \vert \omega_1(a) - \omega_2(a)\vert  : \|[D, a]\| \le 1 \}$$ hoàn toàn không cần đến đường cong: nó hoạt động tốt cả trên không gian rời rạc lẫn đại số không giao hoán.
 
-Từ đó ra đời khái niệm trung tâm của NCG — một **bộ ba phổ (spectral triple)** $$(A, \mathcal{H}, D)$$, gồm:
+Từ đó ra đời khái niệm trung tâm của NCG, một **bộ ba phổ (spectral triple)** $$(A, \mathcal{H}, D)$$, gồm:
 
 - một *-đại số $$A$$ biểu diễn trên một không gian Hilbert $$\mathcal{H}$$ (đóng vai trò "các hàm trơn"),  
 - một toán tử tự liên hợp $$D$$ (kiểu Dirac) có giải thức compact, dưới các giả thiết thích hợp (đóng vai trò "thước đo nghịch đảo vi phân $$ds = D^{-1}$$"),  
@@ -43,7 +43,7 @@ Từ đó ra đời khái niệm trung tâm của NCG — một **bộ ba phổ 
 
 ### Giải thích: tự tay tính khoảng cách trong bộ ba phổ 2 điểm
 
-Xét một không gian rời rạc chỉ gồm đúng **2 điểm** $$X = \{p_1, p_2\}$$ (giữa hai điểm không hề có đường nối nào.). Hãy dùng công thức Connes để tính khoảng cách giữa chúng chỉ bằng ma trận $$2\times 2$$:
+Xét một không gian rời rạc chỉ gồm đúng **2 điểm** $$X = \{p_1, p_2\}$$ (giữa hai điểm không hề có đường nối nào). Hãy dùng công thức Connes để tính khoảng cách giữa chúng chỉ bằng ma trận $$2\times 2$$:
 
 1. **Thiết lập bộ ba phổ $$(A, \mathcal{H}, D)$$:**
    - Một hàm $$f$$ trên $$\{p_1, p_2\}$$ chỉ là cặp hai số phức $$(f_1, f_2) \in A = \mathbb{C} \oplus \mathbb{C}$$, biểu diễn lên $$\mathcal{H} = \mathbb{C}^2$$ bằng ma trận đường chéo $$a(f) = \begin{pmatrix} f_1 & 0 \\ 0 & f_2 \end{pmatrix}$$.
@@ -61,7 +61,7 @@ Xét một không gian rời rạc chỉ gồm đúng **2 điểm** $$X = \{p_1,
    d(p_1, p_2) = \sup\bigl\{ |f_1 - f_2| : \|[D, a(f)]\| \le 1 \bigr\} = \frac{1}{m}!
    $$
 
-Chỉ bằng 4 bước đại số $$2\times 2$$, ta thấy hằng số $$m$$ trong toán tử Dirac đóng vai trò nghịch đảo khoảng cách giữa hai "tấm" rời rạc — chính ý tưởng nhân không–thời gian 4 chiều với một không gian hữu hạn hai tấm kiểu này là cách Connes diễn giải hình học **trường Higgs** (nơi $$m$$ liên hệ trực tiếp với khối lượng fermion). Đồng thời, phép ghép cặp chỉ số của $$(A, \mathcal{H}, D)$$ cho lại thông tin về K-đồng điều, cùng tinh thần với định lý Atiyah–Singer.
+Chỉ bằng 4 bước đại số $$2\times 2$$, ta thấy hằng số $$m$$ trong toán tử Dirac đóng vai trò nghịch đảo khoảng cách giữa hai "tấm" rời rạc; chính ý tưởng nhân không–thời gian 4 chiều với một không gian hữu hạn hai tấm kiểu này là cách Connes diễn giải hình học **trường Higgs** (nơi $$m$$ liên hệ trực tiếp với khối lượng fermion). Đồng thời, phép ghép cặp chỉ số của $$(A, \mathcal{H}, D)$$ cho lại thông tin về K-đồng điều, cùng tinh thần với định lý Atiyah–Singer.
 
 ### Video ngắn: Con bướm Hofstadter
 

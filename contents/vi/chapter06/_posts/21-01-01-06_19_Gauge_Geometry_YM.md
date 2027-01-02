@@ -8,7 +8,7 @@ categories:
 - chapter06
 lesson_type: bridge_flagship
 ---
-Trong điện từ học cổ điển, các nhà vật lý sớm nhận ra một "sự dư thừa kỳ lạ": cùng một điện trường và từ trường vật lý đo được, nhưng thế vector $$A$$ lại không duy nhất — bạn có thể cộng thêm gradient của một hàm tùy ý ($$A \mapsto A + d\lambda$$) mà cường độ trường $$F = dA$$ vẫn y nguyên. Thoạt nhìn, người ta tưởng đó chỉ là chuyện tiện lợi về ký hiệu toán học. Nhưng năm 1954, Dương Chấn Ninh (Chen-Ning Yang) và Robert Mills đặt một câu hỏi táo bạo: điều gì xảy ra nếu ta mở rộng sự tự do đổi hệ quy chiếu nội tại ấy từ nhóm đường tròn giao hoán $$U(1)$$ sang các nhóm quay không giao hoán như $$SU(2)$$ hay $$SU(3)$$? Hai mươi năm sau, cộng đồng toán học và vật lý sửng sốt nhận ra hai bên đang nói về cùng một đối tượng: **trường gauge chính là một liên thông (connection) trên phân thớ chính, còn cường độ trường chính là độ cong (curvature) của liên thông đó.**
+Trong điện từ học cổ điển, các nhà vật lý sớm nhận ra một "sự dư thừa": cùng một điện trường và từ trường vật lý đo được, nhưng thế vector $$A$$ lại không duy nhất: ta có thể cộng thêm gradient của một hàm tùy ý ($$A \mapsto A + d\lambda$$) mà cường độ trường $$F = dA$$ vẫn y nguyên. Thoạt nhìn, người ta tưởng đó chỉ là chuyện tiện lợi về ký hiệu toán học. Nhưng năm 1954, Dương Chấn Ninh (Chen-Ning Yang) và Robert Mills đặt một câu hỏi táo bạo: điều gì xảy ra nếu ta mở rộng sự tự do đổi hệ quy chiếu nội tại ấy từ nhóm đường tròn giao hoán $$U(1)$$ sang các nhóm quay không giao hoán như $$SU(2)$$ hay $$SU(3)$$? Hai mươi năm sau, cộng đồng toán học và vật lý nhận ra hai bên đang nói về cùng một đối tượng: **trường gauge chính là một liên thông (connection) trên phân thớ chính, còn cường độ trường chính là độ cong (curvature) của liên thông đó.**
 
 Đây là **bài liên kết chính** của nhánh Vật lý–Toán: một cơ chế hình học duy nhất làm khung xương cho Mô hình chuẩn của vật lý hạt, cho giải tích hình học cổ điển (Uhlenbeck, Donaldson), và cho bài toán Thiên niên kỷ còn mở [khe khối lượng Yang–Mills]({{ site.baseurl }}/contents/vi/chapter01/01_10_Yang_Mills_Mass_Gap/). Nên đọc sau bài [nhóm Lie]({{ site.baseurl }}/contents/vi/chapter03/03_11_Lie_Groups_Particle_Physics/) và đọc song song với bài [vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).
 
@@ -42,7 +42,7 @@ $$
 F = dA + A\wedge A.
 $$
 
-Khi $$G=U(1)$$, các thành phần của $$A$$ là số thực/phức giao hoán với nhau nên số hạng $$A \wedge A$$ triệt tiêu và ta trở lại lý thuyết Maxwell tuyến tính — hai tia sáng đi xuyên qua nhau không tự tương tác. Ngược lại, với $$SU(2)$$ hay $$SU(3)$$, các ma trận trong $$A$$ **không giao hoán**, nên $$A \wedge A$$ khác không và làm cho phương trình trường trở thành **phi tuyến**: hạt truyền lực gluon bản thân nó cũng mang điện tích màu và **tự tương tác với chính nó**.
+Khi $$G=U(1)$$, các thành phần của $$A$$ là số thực/phức giao hoán với nhau nên số hạng $$A \wedge A$$ triệt tiêu và ta trở lại lý thuyết Maxwell tuyến tính, nơi hai tia sáng đi xuyên qua nhau không tự tương tác. Ngược lại, với $$SU(2)$$ hay $$SU(3)$$, các ma trận trong $$A$$ **không giao hoán**, nên $$A \wedge A$$ khác không và làm cho phương trình trường trở thành **phi tuyến**: hạt truyền lực gluon bản thân nó cũng mang điện tích màu và **tự tương tác với chính nó**.
 
 ### Giải thích: vì sao thế gauge hằng số vẫn sinh ra trường khác không?
 
@@ -65,7 +65,7 @@ Trong điện từ học giao hoán $$U(1)$$, nếu thế vector $$\mathbf{A}$$ 
    F_{xy} = \partial_x A_y - \partial_y A_x + [A_x, A_y] = \begin{pmatrix} -i/2 & 0 \\ 0 & i/2 \end{pmatrix} = -\frac{i}{2}\sigma_3 \neq 0!
    $$
 
-Chỉ bằng 3 dòng nhân ma trận $$2\times 2$$, bạn vừa thấy tận mắt lý do số hạng $$A \wedge A$$ thay đổi toàn bộ vật lý: hai phép vận chuyển song song theo hướng $$x$$ rồi $$y$$ không khớp với đi theo $$y$$ rồi $$x$$, tạo ra độ cong ngay từ sự tự tương tác của bản thân trường gauge.
+Chỉ bằng 3 dòng nhân ma trận $$2\times 2$$, ta vừa thấy tận mắt lý do số hạng $$A \wedge A$$ thay đổi toàn bộ vật lý: hai phép vận chuyển song song theo hướng $$x$$ rồi $$y$$ không khớp với đi theo $$y$$ rồi $$x$$, tạo ra độ cong ngay từ sự tự tương tác của bản thân trường gauge.
 
 Tác dụng Yang–Mills
 
@@ -122,11 +122,11 @@ $$
 k = \frac{1}{8\pi^2}\int \operatorname{tr}(F\wedge F)
 $$
 
-là một bất biến tô pô nhận giá trị nguyên (số Chern thứ hai, hay số instanton, tùy quy ước chuẩn hóa). Nó giống như công thức Gauss–Bonnet quen thuộc trên mặt 2 chiều ($$\frac{1}{2\pi}\int K\,dA = 2 - 2g$$): dù bạn bóp méo hình học cục bộ ra sao, tổng độ cong vẫn khóa cứng ở một số nguyên tô pô. Một liên thông tự đối ngẫu với $$k\neq 0$$ là một **instanton**: một nghiệm có tác dụng hữu hạn, không thể biến dạng liên tục về liên thông tầm thường ($$F=0$$) trong lớp tô pô của nó.
+là một bất biến tô pô nhận giá trị nguyên (số Chern thứ hai, hay số instanton, tùy quy ước chuẩn hóa). Nó giống như công thức Gauss–Bonnet quen thuộc trên mặt 2 chiều ($$\frac{1}{2\pi}\int K\,dA = 2 - 2g$$): dù ta bóp méo hình học cục bộ ra sao, tổng độ cong vẫn khóa cứng ở một số nguyên tô pô. Một liên thông tự đối ngẫu với $$k\neq 0$$ là một **instanton**: một nghiệm có tác dụng hữu hạn, không thể biến dạng liên tục về liên thông tầm thường ($$F=0$$) trong lớp tô pô của nó.
 
 **Về vật lý.** Instanton mô tả hiệu ứng đường hầm lượng tử giữa các chân không khác nhau, tạo nên cấu trúc chân không $$\theta$$, và tham gia vào các quy tắc chọn liên quan đến dị thường. **Về toán học.** Cũng số nguyên đó đánh dấu các thành phần liên thông của không gian moduli và là nền tảng cho các phép dựng kiểu Donaldson.
 
-Bạn không cần học đầy đủ lý thuyết Chern–Weil, chỉ cần nắm bài học chính: **một phiếm hàm năng lượng trên các liên thông "nhìn thấy" được tô pô**, vì vậy giải tích và tô pô đại số phải làm việc cùng nhau.
+Ta không cần học đầy đủ lý thuyết Chern–Weil, chỉ cần nắm bài học chính: **một phiếm hàm năng lượng trên các liên thông "nhìn thấy" được tô pô**, vì vậy giải tích và tô pô đại số phải làm việc cùng nhau.
 
 ---
 

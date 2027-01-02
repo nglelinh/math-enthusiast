@@ -7,13 +7,13 @@ lang: vi
 categories:
 - chapter06
 ---
-Trong cơ học cổ điển, một viên bi ném lên không trung đi theo đúng một đường parabol duy nhất — đường làm cho đại lượng gọi là *tác dụng* $$S[q]$$ đạt cực trị. Nhưng khi Richard Feynman suy nghĩ lại về thí nghiệm hai khe ở cuối thập niên 1940, ông đẩy trực giác ấy đi đến tận cùng: nếu ta mở ba khe, bốn khe, rồi đục thủng cả bức màn chắn thành vô số khe, và đặt vô số bức màn nối tiếp nhau giữa điểm xuất phát và đích đến, thì một hạt lượng tử đi từ $$(q_i, t_i)$$ đến $$(q_f, t_f)$$ **không chọn một quỹ đạo duy nhất — nó đi qua mọi quỹ đạo có thể cùng một lúc**. Mỗi đường đi $$q(\cdot)$$ đóng góp một mũi tên quay (số phức có môđun 1) là $$\exp(\tfrac{i}{\hbar}S[q])$$ và biên độ tổng là "tổng trên mọi lịch sử":
+Trong cơ học cổ điển, một viên bi ném lên không trung đi theo đúng một đường parabol duy nhất, đường làm cho đại lượng gọi là *tác dụng* $$S[q]$$ đạt cực trị. Nhưng khi Richard Feynman suy nghĩ lại về thí nghiệm hai khe ở cuối thập niên 1940, ông đẩy trực giác ấy đi đến tận cùng: nếu ta mở ba khe, bốn khe, rồi đục thủng cả bức màn chắn thành vô số khe, và đặt vô số bức màn nối tiếp nhau giữa điểm xuất phát và đích đến, thì một hạt lượng tử đi từ $$(q_i, t_i)$$ đến $$(q_f, t_f)$$ **không chọn một quỹ đạo duy nhất: nó đi qua mọi quỹ đạo có thể cùng một lúc**. Mỗi đường đi $$q(\cdot)$$ đóng góp một mũi tên quay (số phức có môđun 1) là $$\exp(\tfrac{i}{\hbar}S[q])$$ và biên độ tổng là "tổng trên mọi lịch sử":
 
 $$
 \langle q_f,t_f|q_i,t_i\rangle \;\sim\; \int \mathcal{D}q\; \exp\!\Big(\frac{i}{\hbar}S[q]\Big).
 $$
 
-Ý tưởng **tích phân đường (path integral)** này có sức gợi cảm phi thường: khi $$\hbar$$ nhỏ, các đường đi xa quỹ đạo cổ điển có pha quay cuồng và tự triệt tiêu lẫn nhau, chỉ còn các đường sát quỹ đạo cổ điển cộng hưởng cùng pha; còn hiện tượng giao thoa giữa các đường mang toàn bộ nội dung lượng tử. Thế nhưng dưới con mắt giải tích toán học, ký hiệu $$\mathcal{D}q$$ lại ẩn chứa một sự thật gai góc: nói chung **không tồn tại độ đo Lebesgue trên không gian vô hạn chiều các đường đi** với những tính chất mà nhà vật lý ngầm giả định. Bài này tách rạch ròi ba lớp — **ý tưởng**, **phần đã làm chặt chẽ được**, và **phần vẫn còn là lập luận trực quan** — để bạn đọc vững tay khi đi qua nhánh Liên kết. Kiến thức nền: [không gian Hilbert và cơ học lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/); bài liên quan: [phân bố]({{ site.baseurl }}/contents/vi/chapter03/03_12_Distributions_Dirac/).
+Ý tưởng **tích phân đường (path integral)** này có sức gợi mở lớn: khi $$\hbar$$ nhỏ, các đường đi xa quỹ đạo cổ điển có pha quay cuồng và tự triệt tiêu lẫn nhau, chỉ còn các đường sát quỹ đạo cổ điển cộng hưởng cùng pha; còn hiện tượng giao thoa giữa các đường mang toàn bộ nội dung lượng tử. Thế nhưng dưới con mắt giải tích toán học, ký hiệu $$\mathcal{D}q$$ lại ẩn chứa một sự thật gai góc: nói chung **không tồn tại độ đo Lebesgue trên không gian vô hạn chiều các đường đi** với những tính chất mà nhà vật lý ngầm giả định. Bài này tách rạch ròi ba lớp: **ý tưởng**, **phần đã làm chặt chẽ được**, và **phần vẫn còn là lập luận trực quan**, để ta đọc vững tay khi đi qua nhánh Liên kết. Kiến thức nền: [không gian Hilbert và cơ học lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/); bài liên quan: [phân bố]({{ site.baseurl }}/contents/vi/chapter03/03_12_Distributions_Dirac/).
 
 ---
 
@@ -33,7 +33,7 @@ Paul Dirac (thập niên 1930) nhận thấy biên độ chuyển trạng thái 
    $$
    q_1^2 + (x - q_1)^2 = 2q_1^2 - 2xq_1 + x^2 = 2\Bigl(q_1 - \frac{x}{2}\Bigr)^2 + \frac{x^2}{2}.
    $$
-   Chú ý điểm cực tiểu của tác dụng xảy ra đúng tại $$q_1^* = \frac{x}{2}$$ — trung điểm nằm trên đường thẳng cổ điển nối $$0$$ với $$x$$
+   Chú ý điểm cực tiểu của tác dụng xảy ra đúng tại $$q_1^* = \frac{x}{2}$$, trung điểm nằm trên đường thẳng cổ điển nối $$0$$ với $$x$$
 3. **Lấy tích phân trên mọi vị trí trung gian $$q_1 \in (-\infty, \infty)$$** (nhớ công thức Gauss $$\int_{-\infty}^{\infty} e^{-u^2/\varepsilon}\,du = \sqrt{\pi\varepsilon}$$):
    $$
    K(0 \to x;\, 2\varepsilon) = \int_{-\infty}^{\infty} \frac{1}{\sqrt{2\pi\varepsilon}}e^{-\frac{q_1^2}{2\varepsilon}} \cdot \frac{1}{\sqrt{2\pi\varepsilon}}e^{-\frac{(x-q_1)^2}{2\varepsilon}}\,dq_1 = \frac{1}{2\pi\varepsilon}\,e^{-\frac{x^2}{4\varepsilon}} \int_{-\infty}^{\infty} e^{-\frac{(q_1 - x/2)^2}{\varepsilon}}\,dq_1 = \frac{1}{\sqrt{4\pi\varepsilon}}\,e^{-\frac{x^2}{4\varepsilon}}.
@@ -70,7 +70,7 @@ Video dài khoảng 3 phút 8 giây. Nội dung: đường đi ngẫu nhiên $$\
 
 Không gian các đường đi $$C([0,T],\mathbb{R}^d)$$ là vô hạn chiều. Trên đó không có độ đo Lebesgue bất biến tịnh tiến nào hành xử giống thể tích trong không gian hữu hạn chiều. Vì vậy ký hiệu hình thức $$\mathcal{D}q$$ phải được hiểu là **giới hạn của các tích phân hữu hạn chiều**, hoặc **một độ đo kiểu Gauss gắn với một dạng toàn phương khác**, hoặc một quy trình kiến thiết khác, chứ không phải "độ đo Lebesgue trên các đường".
 
-Với **thời gian thực**, khó khăn còn nặng hơn một bậc: hàm dưới dấu tích phân $$e^{iS/\hbar}$$ có môđun bằng $$1$$ ở khắp nơi và dao động liên tục, nên không có tính hội tụ tuyệt đối (định lý Cameron năm 1960 chứng minh rằng ngay cả dạng phức $$e^{\frac{i}{2}\int \dot{q}^2 dt}\,\mathcal{D}q$$ cũng **không** tạo thành một độ đo phức có biến phân hữu hạn.). **Phép quay Wick** $$t\to -i\tau$$ (khi biện minh được bằng thác triển giải tích) đổi thừa số dao động $$e^{iS/\hbar}$$ thành thừa số suy giảm dương thực $$e^{-S_E/\hbar}$$, đưa tích phân đường sang không gian **Euclid** — nơi nó có cấu trúc giống hệt hàm phân hoạch $$\sum e^{-\beta E}$$ của cơ học thống kê.
+Với **thời gian thực**, khó khăn còn nặng hơn một bậc: hàm dưới dấu tích phân $$e^{iS/\hbar}$$ có môđun bằng $$1$$ ở khắp nơi và dao động liên tục, nên không có tính hội tụ tuyệt đối (định lý Cameron năm 1960 chứng minh rằng ngay cả dạng phức $$e^{\frac{i}{2}\int \dot{q}^2 dt}\,\mathcal{D}q$$ cũng **không** tạo thành một độ đo phức có biến phân hữu hạn). **Phép quay Wick** $$t\to -i\tau$$ (khi biện minh được bằng thác triển giải tích) đổi thừa số dao động $$e^{iS/\hbar}$$ thành thừa số suy giảm dương thực $$e^{-S_E/\hbar}$$, đưa tích phân đường sang không gian **Euclid**, nơi nó có cấu trúc giống hệt hàm phân hoạch $$\sum e^{-\beta E}$$ của cơ học thống kê.
 
 ---
 
@@ -85,14 +85,14 @@ Với **thời gian thực**, khó khăn còn nặng hơn một bậc: hàm dư�
 | Dựng Yang–Mills 4 chiều | Độ đo liên tục và khe khối lượng | [Bài toán Clay còn mở]({{ site.baseurl }}/contents/vi/chapter01/01_10_Yang_Mills_Mass_Gap/) |
 
 Để thấy độ chặt chẽ hoạt động ra sao trong thực tế, hãy nhìn vào hai phần chính đầu bảng:
-- **Công thức tích Trotter** viết $$e^{-it(T+V)/\hbar} = \lim_{N\to\infty}\bigl(e^{-i\frac{t}{N}T/\hbar}e^{-i\frac{t}{N}V/\hbar}\bigr)^N$$ — mỗi bước nhỏ tách riêng phần động năng $$T$$ và thế năng $$V$$, biện minh chặt chẽ cho việc cắt lát thời gian của cơ học lượng tử với thế năng đủ tốt.
-- **Công thức Feynman–Kac** biểu diễn nghiệm của phương trình nhiệt có thế năng $$\partial_\tau u = \frac{1}{2}\Delta u - V(x)u$$ trực tiếp như kỳ vọng $$\mathbb{E}_x\bigl[e^{-\int_0^\tau V(B_s)\,ds} u_0(B_\tau)\bigr]$$ lấy theo chuyển động Brown $$B_s$$ — hoàn toàn chuẩn mực theo lý thuyết xác suất hiện đại.
+- **Công thức tích Trotter** viết $$e^{-it(T+V)/\hbar} = \lim_{N\to\infty}\bigl(e^{-i\frac{t}{N}T/\hbar}e^{-i\frac{t}{N}V/\hbar}\bigr)^N$$; mỗi bước nhỏ tách riêng phần động năng $$T$$ và thế năng $$V$$, biện minh chặt chẽ cho việc cắt lát thời gian của cơ học lượng tử với thế năng đủ tốt.
+- **Công thức Feynman–Kac** biểu diễn nghiệm của phương trình nhiệt có thế năng $$\partial_\tau u = \frac{1}{2}\Delta u - V(x)u$$ trực tiếp như kỳ vọng $$\mathbb{E}_x\bigl[e^{-\int_0^\tau V(B_s)\,ds} u_0(B_\tau)\bigr]$$ lấy theo chuyển động Brown $$B_s$$, hoàn toàn chuẩn mực theo lý thuyết xác suất hiện đại.
 
 ---
 
 ## 5. Instanton, hiệu ứng đường hầm, tô pô
 
-Trong không–thời gian Euclid, ngoài đường đi cực tiểu tầm thường (đứng yên ở đáy thế năng), tác dụng $$S_E$$ còn có thể có các điểm yên ngựa không tầm thường — kể cả **instanton** — đóng góp những hiệu ứng nhỏ cỡ $$e^{-S_E/\hbar}$$. Ví dụ trực quan nhất là hạt lượng tử trong giếng thế đôi hình chữ W: cổ điển thì hạt ở đáy trái không thể tự vượt qua đỉnh đồi sang đáy phải; nhưng trong thời gian ảo, đỉnh đồi bị lật ngược thành thung lũng nên tồn tại một đường đi cổ điển (instanton) nối đáy trái sang đáy phải với tác dụng hữu hạn $$S_0$$, cho ra xác suất xuyên hầm tỷ lệ với $$e^{-S_0/\hbar}$$.
+Trong không–thời gian Euclid, ngoài đường đi cực tiểu tầm thường (đứng yên ở đáy thế năng), tác dụng $$S_E$$ còn có thể có các điểm yên ngựa không tầm thường, kể cả **instanton**, đóng góp những hiệu ứng nhỏ cỡ $$e^{-S_E/\hbar}$$. Ví dụ trực quan nhất là hạt lượng tử trong giếng thế đôi hình chữ W: cổ điển thì hạt ở đáy trái không thể tự vượt qua đỉnh đồi sang đáy phải; nhưng trong thời gian ảo, đỉnh đồi bị lật ngược thành thung lũng nên tồn tại một đường đi cổ điển (instanton) nối đáy trái sang đáy phải với tác dụng hữu hạn $$S_0$$, cho ra xác suất xuyên hầm tỷ lệ với $$e^{-S_0/\hbar}$$.
 
 Các hiệu ứng dạng $$e^{-c/\hbar}$$ có mọi đạo hàm theo $$\hbar$$ tại $$0$$ đều bằng $$0$$, nên **không bao giờ thấy được ở bất kỳ bậc hữu hạn nào của lý thuyết nhiễu loạn** ([instanton và dị thường]({{ site.baseurl }}/contents/vi/chapter06/06_21_Instantons_Anomalies/), [lý thuyết gauge như hình học]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/)). Ở đây, tích phân đường là **ngôn ngữ để ghi chép** khai triển quanh các điểm yên ngựa; còn chính các điểm yên ngựa thì được cung cấp bởi giải tích hình học của các nghiệm cổ điển.
 
@@ -104,7 +104,7 @@ Trong lý thuyết trường lượng tử, tích phân đường hình thức t
 
 **Điểm mạnh.** Thống nhất cách xử lý đối xứng (đặc biệt là đối xứng Lorentz và đối xứng gauge), sinh ra kỹ thuật giản đồ Feynman cực kỳ hiệu quả, nối trực tiếp với lý thuyết trường thống kê qua phiên bản Euclid, và gợi ý ra lý thuyết trường lượng tử tô pô (TQFT) cùng các phép đối ngẫu.
 
-**Khoảng trống.** Việc dựng chặt chẽ một lý thuyết liên tục có tương tác ở 4 chiều, phù hợp với Mô hình chuẩn, vẫn là một bài toán chưa giải xong, dù các dự đoán vật lý (như mômen từ dị thường của electron, khớp thực nghiệm tới hơn 10 chữ số thập phân.) thành công rực rỡ trong phạm vi hiệu lực của chúng.
+**Khoảng trống.** Việc dựng chặt chẽ một lý thuyết liên tục có tương tác ở 4 chiều, phù hợp với Mô hình chuẩn, vẫn là một bài toán chưa giải xong, dù các dự đoán vật lý (như mômen từ dị thường của electron, khớp thực nghiệm tới hơn 10 chữ số thập phân) thành công rực rỡ trong phạm vi hiệu lực của chúng.
 
 ---
 

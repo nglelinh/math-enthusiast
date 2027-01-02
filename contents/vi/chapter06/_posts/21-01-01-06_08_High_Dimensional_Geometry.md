@@ -24,7 +24,7 @@ $$
 **Hệ quả.** Phương pháp Monte Carlo, tính tích phân, khái niệm "tập điển hình" đều phải tính đến điều này: **điểm điển hình nằm gần mặt**, không nằm gần gốc. Chuẩn của một vector Gauss chuẩn tập trung quanh $$\sqrt{n}$$.
 </div>
 
-Hãy đối chiếu điều này với phân phối Gauss chuẩn $$\mathcal{N}(0, I_n)$$: mật độ xác suất đạt cực đại ngay tại gốc tọa độ $$0$$, nhưng **thể tích** quanh gốc lại quá nhỏ bé so với diện tích khổng lồ của mặt cầu bán kính $$\sqrt{n}$$. Tích của "mật độ" và "diện tích mặt cầu" đạt đỉnh ở lớp vỏ mảnh quanh bán kính $$\sqrt{n}$$ — giống như một bong bóng xà phòng rỗng ruột.
+Hãy đối chiếu điều này với phân phối Gauss chuẩn $$\mathcal{N}(0, I_n)$$: mật độ xác suất đạt cực đại ngay tại gốc tọa độ $$0$$, nhưng **thể tích** quanh gốc lại quá nhỏ bé so với diện tích khổng lồ của mặt cầu bán kính $$\sqrt{n}$$. Tích của "mật độ" và "diện tích mặt cầu" đạt đỉnh ở lớp vỏ mảnh quanh bán kính $$\sqrt{n}$$, giống như một bong bóng xà phòng rỗng ruột.
 
 ---
 
@@ -38,9 +38,9 @@ $$
 
 và nếu phân phối không có đuôi quá nặng, $$\|X\|_2$$ tập trung quanh $$\sigma\sqrt{n}$$. Với hai vector đẳng hướng độc lập, tích vô hướng $$X^\top Y = \sum_{i=1}^n X_i Y_i$$ là tổng của $$n$$ số hạng có kỳ vọng 0 nên chỉ dao động cỡ $$\sigma^2\sqrt{n}$$ (giống bước đi ngẫu nhiên), trong khi tích hai chuẩn lại cỡ $$\sigma^2 n$$. Vì vậy cosin của góc giữa chúng thường cỡ $$n^{-1/2}$$: hai vector **gần như trực giao**.
 
-Con số cụ thể: trong $$\mathbb{R}^{1000}$$, $$1/\sqrt{1000} \approx 0.0316$$, tương ứng góc lệch khỏi $$90^\circ$$ chỉ khoảng $$1.8^\circ$$ Điều này giải thích vì sao một mạng nơ-ron hay mô hình ngôn ngữ trong không gian 1000 chiều có thể chứa *hàng triệu* khái niệm gần như trực giao nhau mà ít bị chồng chéo (hiện tượng *superposition*), dù số trục tọa độ trực giao tuyệt đối chỉ là 1000.
+Con số cụ thể: trong $$\mathbb{R}^{1000}$$, $$1/\sqrt{1000} \approx 0.0316$$, tương ứng góc lệch khỏi $$90^\circ$$ chỉ khoảng $$1.8^\circ$$. Điều này giải thích vì sao một mạng nơ-ron hay mô hình ngôn ngữ trong không gian 1000 chiều có thể chứa *hàng triệu* khái niệm gần như trực giao nhau mà ít bị chồng chéo (hiện tượng *superposition*), dù số trục tọa độ trực giao tuyệt đối chỉ là 1000.
 
-Đây là một hiện tượng có định lý đi kèm, dưới các giả thiết rõ ràng về phân phối (với các cận tập trung định lượng), chứ không phải điều huyền bí của "dữ liệu lớn".
+Đây là một hiện tượng có định lý đi kèm, dưới các giả thiết rõ ràng về phân phối (với các cận tập trung định lượng), chứ không phải điều bí ẩn của "dữ liệu lớn".
 
 ---
 
@@ -52,7 +52,7 @@ $$
 \mathbb{P}\bigl(\lvert f(X)-\mathrm{Med}\rvert > t\bigr) \le 2e^{-t^2/(2L^2)}
 $$
 
-(có nhiều dạng phát biểu tương đương). Điểm đáng kinh ngạc của bất đẳng thức này là **số chiều $$n$$ hoàn toàn biến mất ở vế phải**. Miễn là hàm $$f$$ không thay đổi quá gắt ($$L$$ nhỏ), dù bạn đang ở 10 chiều hay 10 triệu chiều, xác suất lệch khỏi trung vị hơn $$t$$ đều bị chặn bởi cùng một đường cong Gauss hẹp. Kết quả tương tự đúng trên mặt cầu nhiều chiều (bổ đề Lévy) và với một số độ đo tích.
+(có nhiều dạng phát biểu tương đương). Điểm đáng chú ý của bất đẳng thức này là **số chiều $$n$$ hoàn toàn biến mất ở vế phải**. Miễn là hàm $$f$$ không thay đổi quá gắt ($$L$$ nhỏ), dù ta đang ở 10 chiều hay 10 triệu chiều, xác suất lệch khỏi trung vị hơn $$t$$ đều bị chặn bởi cùng một đường cong Gauss hẹp. Kết quả tương tự đúng trên mặt cầu nhiều chiều (bổ đề Lévy) và với một số độ đo tích.
 
 **Vì sao quan trọng.** Ở nhiều chiều, các đối tượng *ngẫu nhiên* thường trở nên **cứng nhắc**: khoảng cách, giá trị kỳ dị của ma trận ngẫu nhiên, trung bình thực nghiệm đều trở nên dự đoán được. Lý thuyết ma trận ngẫu nhiên (định luật Marchenko–Pastur, định luật nửa đường tròn) là chủ đề họ hàng.
 
@@ -76,7 +76,7 @@ $$
 k=O(\varepsilon^{-2}\log N)
 $$
 
-giữ mọi khoảng cách giữa các cặp điểm trong phạm vi $$1\pm\varepsilon$$. Một phép chiếu Gauss ngẫu nhiên (hoặc một ánh xạ thưa có cấu trúc) đạt được điều này với xác suất cao. Chú ý phép màu ở đây: **số chiều đích $$k$$ hoàn toàn không phụ thuộc vào số chiều gốc $$d$$**. Dù dữ liệu ban đầu sống trong $$\mathbb{R}^{1{,}000{,}000}$$ hay $$\mathbb{R}^{10{,}000}$$, bạn đều có thể nén xuống cùng một số chiều $$k$$ chỉ phụ thuộc vào $$\log N$$ và sai số $$\varepsilon$$.
+giữ mọi khoảng cách giữa các cặp điểm trong phạm vi $$1\pm\varepsilon$$. Một phép chiếu Gauss ngẫu nhiên (hoặc một ánh xạ thưa có cấu trúc) đạt được điều này với xác suất cao. Chú ý điểm chính ở đây: **số chiều đích $$k$$ hoàn toàn không phụ thuộc vào số chiều gốc $$d$$**. Dù dữ liệu ban đầu sống trong $$\mathbb{R}^{1{,}000{,}000}$$ hay $$\mathbb{R}^{10{,}000}$$, ta đều có thể nén xuống cùng một số chiều $$k$$ chỉ phụ thuộc vào $$\log N$$ và sai số $$\varepsilon$$.
 
 **Cách đọc đúng.** JL bảo toàn **khoảng cách Euclid giữa các cặp điểm** cho một tập **hữu hạn**. Nó không tự động bảo toàn mọi cấu trúc đa tạp, các cụm theo một khoảng cách tùy ý, hay "ý nghĩa" của dữ liệu. Đây là một định lý về nhúng metric, không phải thứ miễn phí cho mọi quy trình học máy.
 
@@ -93,9 +93,9 @@ giữ mọi khoảng cách giữa các cặp điểm trong phạm vi $$1\pm\vare
    $$
 3. **Thay từng giá trị $$n$$ vào công thức siêu ngắn ấy:**
    - $$n = 2$$: $$r_2 = \sqrt{2} - 1 \approx 0.41$$ (lọt thỏm giữa 4 hình tròn).
-   - $$n = 4$$: $$r_4 = \sqrt{4} - 1 = 1$$ (to đúng bằng các quả cầu ở góc.).
+   - $$n = 4$$: $$r_4 = \sqrt{4} - 1 = 1$$ (to đúng bằng các quả cầu ở góc).
    - $$n = 9$$: $$r_9 = \sqrt{9} - 1 = 2$$ (vừa chạm mặt tường của hình lập phương $$[-2, 2]^9$$).
-   - $$n = 16$$: $$r_{16} = \sqrt{16} - 1 = 3 > 2$$ — **quả cầu bị kẹp ở chính giữa các quả cầu góc bỗng phình to chọc thủng ra hẳn bên ngoài khối lập phương $$[-2, 2]^{16}$$**
+   - $$n = 16$$: $$r_{16} = \sqrt{16} - 1 = 3 > 2$$: **quả cầu bị kẹp ở chính giữa các quả cầu góc bỗng phình to chọc thủng ra hẳn bên ngoài khối lập phương $$[-2, 2]^{16}$$**
 
 4. **Kiểm tra nhanh một phép chiếu Johnson–Lindenstrauss bằng tay:** Xét hai vector trực giao $$x = (1, 0, 0, 0)^\top$$ và $$y = (0, 1, 0, 0)^\top$$ trong $$\mathbb{R}^4$$ (bình phương khoảng cách $$\|x - y\|_2^2 = 2$$). Chiếu chúng xuống $$\mathbb{R}^2$$ bằng ma trận ngẫu nhiên chuẩn hóa
 

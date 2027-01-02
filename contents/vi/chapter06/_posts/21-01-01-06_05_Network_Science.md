@@ -8,7 +8,7 @@ categories:
 - chapter06
 ---
 
-Trên một đồ thị ngẫu nhiên Erdős–Rényi $$G(n, p)$$ với $$n$$ đỉnh, khi xác suất nối cạnh vượt ngưỡng $$p = \frac{1}{n}$$, một thành phần liên thông khổng lồ chứa tỷ lệ dương số đỉnh đột ngột xuất hiện — một chuyển pha tổ hợp thực thụ. Tuy nhiên các mạng thực tế (internet, mạng trích dẫn, mạng xã hội) lại có phân phối bậc đuôi nặng $$P(k) \sim k^{-\gamma}$$ thay vì phân phối Poisson. Khoa học mạng dùng lý thuyết đồ thị ngẫu nhiên, quá trình phân nhánh và phổ ma trận Laplace để mô tả lan truyền dịch bệnh, độ bền mạng và động lực trên đồ thị lớn.
+Trên một đồ thị ngẫu nhiên Erdős–Rényi $$G(n, p)$$ với $$n$$ đỉnh, khi xác suất nối cạnh vượt ngưỡng $$p = \frac{1}{n}$$, một thành phần liên thông khổng lồ chứa tỷ lệ dương số đỉnh đột ngột xuất hiện, một chuyển pha tổ hợp thực thụ. Tuy nhiên các mạng thực tế (internet, mạng trích dẫn, mạng xã hội) lại có phân phối bậc đuôi nặng $$P(k) \sim k^{-\gamma}$$ thay vì phân phối Poisson. Khoa học mạng dùng lý thuyết đồ thị ngẫu nhiên, quá trình phân nhánh và phổ ma trận Laplace để mô tả lan truyền dịch bệnh, độ bền mạng và động lực trên đồ thị lớn.
 
 ## 1. Đối tượng: đồ thị và ma trận
 
@@ -22,7 +22,7 @@ Một chi tiết thú vị của ma trận kề là lũy thừa của nó có ý
 
 ## 2. Đồ thị ngẫu nhiên: các mô hình chuẩn
 
-**Erdős–Rényi** $$G(n,p)$$: mỗi cạnh trong $$\binom{n}{2}$$ cạnh xuất hiện độc lập với xác suất $$p$$; bậc kỳ vọng là $$\lambda=(n-1)p$$. Ngưỡng nổi tiếng: xuất hiện **thành phần liên thông khổng lồ** khi $$\lambda$$ vượt qua $$1$$ (theo nghĩa tiệm cận, được phát biểu chặt chẽ bằng xác suất). Hãy hình dung bạn có 10.000 nút áo rải trên sàn và buộc ngẫu nhiên từng sợi dây giữa các cặp nút: khi trung bình mỗi nút mới có $$0.8$$ sợi dây, bạn chỉ thấy các cụm nhỏ rời rạc; nhưng vừa vượt qua ngưỡng trung bình $$1$$ sợi dây mỗi nút, một "mạng lưới khổng lồ" đột ngột kết tụ và gom một phần đáng kể toàn bộ số nút vào cùng một khối — giống hệt hiện tượng chuyển pha từ nước sang băng. Phân bố bậc của $$G(n,p)$$ có dạng Poisson khi $$\lambda$$ cố định (hiếm khi có đỉnh siêu nổi trội); hệ số cụm cũng thường rất thấp so với mạng xã hội thực.
+**Erdős–Rényi** $$G(n,p)$$: mỗi cạnh trong $$\binom{n}{2}$$ cạnh xuất hiện độc lập với xác suất $$p$$; bậc kỳ vọng là $$\lambda=(n-1)p$$. Ngưỡng nổi tiếng: xuất hiện **thành phần liên thông khổng lồ** khi $$\lambda$$ vượt qua $$1$$ (theo nghĩa tiệm cận, được phát biểu chặt chẽ bằng xác suất). Hãy hình dung ta có 10.000 nút áo rải trên sàn và buộc ngẫu nhiên từng sợi dây giữa các cặp nút: khi trung bình mỗi nút mới có $$0.8$$ sợi dây, ta chỉ thấy các cụm nhỏ rời rạc; nhưng vừa vượt qua ngưỡng trung bình $$1$$ sợi dây mỗi nút, một "mạng lưới khổng lồ" đột ngột kết tụ và gom một phần đáng kể toàn bộ số nút vào cùng một khối, giống hệt hiện tượng chuyển pha từ nước sang băng. Phân bố bậc của $$G(n,p)$$ có dạng Poisson khi $$\lambda$$ cố định (hiếm khi có đỉnh siêu nổi trội); hệ số cụm cũng thường rất thấp so với mạng xã hội thực.
 
 **Mô hình cấu hình** lấy mẫu theo một dãy bậc cho trước, nên cho phép đuôi nặng. Gắn kết ưu tiên (Barabási–Albert và các mô hình cùng họ) tạo ra các hub và đuôi gần giống lũy thừa, dưới giả thiết của mô hình: đỉnh mới ưu tiên gắn vào đỉnh có bậc cao ("kẻ giàu càng giàu thêm").
 
@@ -32,7 +32,7 @@ Một chi tiết thú vị của ma trận kề là lũy thừa của nó có ý
 
 ## 3. Small world và cấu trúc trung bình
 
-Nhiều mạng thực vừa có **đường đi rất ngắn** (giống đồ thị ngẫu nhiên), vừa có **hệ số cụm cao** (giống mạng lưới láng giềng địa phương): đó là **small world**. Mô hình Watts–Strogatz giải thích cơ chế này cực kỳ gọn: bắt đầu từ một vòng tròn nơi mỗi người chỉ quen hàng xóm cạnh nhà (cụm rất cao, nhưng đường đi vòng quanh rất dài), rồi chỉ cần nối lại ngẫu nhiên một tỷ lệ nhỏ cạnh thành vài "đường tắt" xuyên qua vòng tròn. Kết quả thật bất ngờ: độ dài đường đi trung bình sụp xuống theo hàm logarit gần như ngay lập tức, trong khi hệ số cụm gần như chưa kịp giảm. “Sáu bước xa cách” là hình bóng văn hóa của hiện tượng đường đi ngắn này; con số cụ thể phụ thuộc vào định nghĩa cạnh và cách lấy mẫu.
+Nhiều mạng thực vừa có **đường đi rất ngắn** (giống đồ thị ngẫu nhiên), vừa có **hệ số cụm cao** (giống mạng lưới láng giềng địa phương): đó là **small world**. Mô hình Watts–Strogatz giải thích cơ chế này cực kỳ gọn: bắt đầu từ một vòng tròn nơi mỗi người chỉ quen hàng xóm cạnh nhà (cụm rất cao, nhưng đường đi vòng quanh rất dài), rồi chỉ cần nối lại ngẫu nhiên một tỷ lệ nhỏ cạnh thành vài "đường tắt" xuyên qua vòng tròn. Kết quả: độ dài đường đi trung bình sụp xuống theo hàm logarit gần như ngay lập tức, trong khi hệ số cụm gần như chưa kịp giảm. “Sáu bước xa cách” là hình bóng văn hóa của hiện tượng đường đi ngắn này; con số cụ thể phụ thuộc vào định nghĩa cạnh và cách lấy mẫu.
 
 **Cộng đồng:** độ module (modularity), phân cụm phổ, mô hình khối ngẫu nhiên (SBM). SBM là mô hình sinh có nhãn nhóm; ngưỡng để khôi phục nhãn nối với ma trận ngẫu nhiên và lý thuyết thông tin. Không phải cực đại nào của modularity cũng là “cộng đồng thật”: giới hạn độ phân giải và việc chia quá nhỏ là những vấn đề đã biết.
 
@@ -40,11 +40,11 @@ Nhiều mạng thực vừa có **đường đi rất ngắn** (giống đồ th
 
 ## 4. Động lực trên mạng
 
-**Dịch** SIS/SIR: bệnh đi theo các cạnh. Các xấp xỉ trường trung bình và truyền thông điệp cho ngưỡng liên quan đến các moment của bậc; mạng không đồng đều có thể dễ bị lan dịch vì có hub. Một trực giác nổi tiếng ở đây là **nghịch lý tình bạn**: trung bình, bạn bè của bạn có *nhiều bạn hơn chính bạn* — đơn giản vì người có 100 bạn xuất hiện trong danh sách bạn bè của 100 người, còn người có 1 bạn chỉ xuất hiện 1 lần. Do đó, virus khi đi dọc theo một cạnh ngẫu nhiên có xác suất rất cao va ngay vào một hub. Với mô hình cấu hình, heuristic thường dùng liên quan đến $$\langle k^2\rangle/\langle k\rangle$$. Đây là **một xấp xỉ có miền hợp lệ**, không phải luật chung cho mọi khảo sát tiếp xúc.
+**Dịch** SIS/SIR: bệnh đi theo các cạnh. Các xấp xỉ trường trung bình và truyền thông điệp cho ngưỡng liên quan đến các moment của bậc; mạng không đồng đều có thể dễ bị lan dịch vì có hub. Một trực giác nổi tiếng ở đây là **nghịch lý tình bạn**: trung bình, bạn bè của một người có *nhiều bạn hơn chính người đó*, đơn giản vì người có 100 bạn xuất hiện trong danh sách bạn bè của 100 người, còn người có 1 bạn chỉ xuất hiện 1 lần. Do đó, virus khi đi dọc theo một cạnh ngẫu nhiên có xác suất rất cao va ngay vào một hub. Với mô hình cấu hình, heuristic thường dùng liên quan đến $$\langle k^2\rangle/\langle k\rangle$$. Đây là **một xấp xỉ có miền hợp lệ**, không phải luật chung cho mọi khảo sát tiếp xúc.
 
 **Khuếch tán và đồng thuận:** $$\dot x=-Lx$$ với Laplacian $$L=D-A$$; phổ của nó quyết định tốc độ về cân bằng; độ liên thông đại số (giá trị riêng nhỏ thứ hai) đo mức “gắn kết” đối với khuếch tán.
 
-**Bước ngẫu nhiên và xếp hạng:** phân phối dừng của bước ngẫu nhiên là nền tảng của việc xếp hạng (PageRank là bước ngẫu nhiên có damping); độ trung tâm vector riêng dùng vector riêng chính của $$A$$. Nói chung, bậc cao không kéo theo betweenness cao, và cũng không kéo theo PageRank cao — một đỉnh chỉ có bậc 2 nhưng là cây cầu duy nhất nối hai thành phố lớn sẽ có betweenness cực lớn dù bậc rất nhỏ.
+**Bước ngẫu nhiên và xếp hạng:** phân phối dừng của bước ngẫu nhiên là nền tảng của việc xếp hạng (PageRank là bước ngẫu nhiên có damping); độ trung tâm vector riêng dùng vector riêng chính của $$A$$. Nói chung, bậc cao không kéo theo betweenness cao, và cũng không kéo theo PageRank cao: một đỉnh chỉ có bậc 2 nhưng là cây cầu duy nhất nối hai thành phố lớn sẽ có betweenness cực lớn dù bậc rất nhỏ.
 
 ### PageRank theo cách nhìn đại số tuyến tính
 
@@ -54,7 +54,7 @@ $$
 \pi^\top = \pi^\top \bigl(\alpha P + (1-\alpha)ve^\top\bigr)
 $$
 
-với hệ số damping $$\alpha\in(0,1)$$ và vector cá nhân hóa $$v$$ (bước “teleport” của Google xử lý các đỉnh cụt và bảo đảm phân phối dừng là duy nhất). Đây chỉ là chuyện vector riêng và xích Markov, không có phép màu nào. Thay đổi tập cạnh, cách teleport hay thời điểm chụp dữ liệu sẽ đổi thứ hạng: **đồ thị là một lựa chọn mô hình hóa**.
+với hệ số damping $$\alpha\in(0,1)$$ và vector cá nhân hóa $$v$$ (bước “teleport” của Google xử lý các đỉnh cụt và bảo đảm phân phối dừng là duy nhất). Đây chỉ là chuyện vector riêng và xích Markov, không có gì bí ẩn. Thay đổi tập cạnh, cách teleport hay thời điểm chụp dữ liệu sẽ đổi thứ hạng: **đồ thị là một lựa chọn mô hình hóa**.
 
 ---
 
@@ -73,7 +73,7 @@ Video dài khoảng 2 phút 03 giây (có thuyết minh tiếng Việt): ý tư�
 
 ### Giải thích: tính tay phổ ma trận Laplacian trên đồ thị 4 đỉnh
 
-Khẩu hiệu "giá trị riêng thứ hai $$\lambda_2$$ của ma trận Laplacian $$L = D - A$$ phát hiện nút thắt cổ chai và chia cộng đồng" nghe khá trừu tượng cho tới khi bạn tự tay kiểm tra trên một đồ thị nhỏ có nghiệm đẹp tuyệt đối.
+Khẩu hiệu "giá trị riêng thứ hai $$\lambda_2$$ của ma trận Laplacian $$L = D - A$$ phát hiện nút thắt cổ chai và chia cộng đồng" nghe khá trừu tượng cho tới khi ta tự tay kiểm tra trên một đồ thị nhỏ có nghiệm đẹp tuyệt đối.
 
 Xét đồ thị 4 đỉnh gồm một **tam giác** $$\{1, 2, 3\}$$ gắn thêm một **đỉnh đuôi** $$4$$ nối vào đỉnh $$3$$ (tập cạnh: $$\{1,2\},\ \{2,3\},\ \{1,3\},\ \{3,4\}$$). Dễ thấy bậc của các đỉnh là $$(k_1, k_2, k_3, k_4) = (2, 2, 3, 1)$$, nên ma trận Laplacian $$L = D - A$$ là:
 
@@ -94,10 +94,10 @@ Hãy tự nhân ma trận $$L$$ với bốn vector nguyên sau để kiểm tra 
    Lv_2 = \begin{pmatrix}2(1)-1(1)-1(0)+0\\-1(1)+2(1)-1(0)+0\\-1(1)-1(1)+3(0)-1(-2)\\0+0-1(0)+1(-2)\end{pmatrix}
    = \begin{pmatrix}1\\1\\0\\-2\end{pmatrix} = 1 \cdot v_2.
    $$
-   **Hãy nhìn dấu của các tọa độ trong $$v_2 = (+1, +1, 0, -2)^\top$$:** hai đỉnh thuộc tam giác $$\{1, 2\}$$ mang dấu **dương**, đỉnh đuôi $$4$$ mang dấu **âm**, còn đúng đỉnh mối liên hệ $$3$$ đứng ngay tại $$0$$ Phân cụm phổ cắt đồ thị ngay tại nút thắt cổ chai $$\{3,4\}$$ mà không cần "nhìn" hình vẽ.
-3. **Hai trị riêng còn lại:** tương tự, bạn có thể nhân tay kiểm tra $$v_3 = (1, -1, 0, 0)^\top$$ cho $$Lv_3 = 3v_3$$ ($$\lambda_3 = 3$$), và $$v_4 = (1, 1, -3, 1)^\top$$ cho $$Lv_4 = 4v_4$$ ($$\lambda_4 = 4$$). Kiểm tra nhanh vết ma trận: $$\operatorname{tr}(L) = 2+2+3+1 = 8 = 0+1+3+4$$, khớp hoàn hảo.
+   **Hãy nhìn dấu của các tọa độ trong $$v_2 = (+1, +1, 0, -2)^\top$$:** hai đỉnh thuộc tam giác $$\{1, 2\}$$ mang dấu **dương**, đỉnh đuôi $$4$$ mang dấu **âm**, còn đúng đỉnh mối liên hệ $$3$$ đứng ngay tại $$0$$. Phân cụm phổ cắt đồ thị ngay tại nút thắt cổ chai $$\{3,4\}$$ mà không cần "nhìn" hình vẽ.
+3. **Hai trị riêng còn lại:** tương tự, ta có thể nhân tay kiểm tra $$v_3 = (1, -1, 0, 0)^\top$$ cho $$Lv_3 = 3v_3$$ ($$\lambda_3 = 3$$), và $$v_4 = (1, 1, -3, 1)^\top$$ cho $$Lv_4 = 4v_4$$ ($$\lambda_4 = 4$$). Kiểm tra nhanh vết ma trận: $$\operatorname{tr}(L) = 2+2+3+1 = 8 = 0+1+3+4$$, khớp hoàn hảo.
 
-Trong bài toán khuếch tán $$\dot x = -Lx$$, mọi sai lệch dọc theo $$v_2$$ tắt dần theo $$e^{-\lambda_2 t} = e^{-t}$$ — nghĩa là $$\lambda_2$$ càng nhỏ thì thông tin đi qua nút thắt cổ chai càng chậm.
+Trong bài toán khuếch tán $$\dot x = -Lx$$, mọi sai lệch dọc theo $$v_2$$ tắt dần theo $$e^{-\lambda_2 t} = e^{-t}$$, nghĩa là $$\lambda_2$$ càng nhỏ thì thông tin đi qua nút thắt cổ chai càng chậm.
 
 ## 5. Độ bền vững, hiệu ứng dây chuyền và điều khiển
 

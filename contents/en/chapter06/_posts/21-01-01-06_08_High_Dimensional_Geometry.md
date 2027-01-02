@@ -157,7 +157,7 @@ For $$r=0.9$$ and $$n=100$$, $$0.9^{100}\approx 2.7\times 10^{-5}$$: less than t
 
 ### Random projection sketch
 
-To preserve distances among $$N$$ points, JL-scale targets $$k\sim C\varepsilon^{-2}\log N$$. For $$N=10^6$$ and $$\varepsilon=0.1$$, $$\log N\approx 14$$ (natural log ≈13.8), so $$k$$ on the order of a few thousand is the scaling message—not a magic constant independent of proof details, but enough to see that **metric** dimension reduction can be logarithmic in $$N$$, independent of ambient dimension. Visualization in 2D remains a separate, lossy art.
+To preserve distances among $$N$$ points, JL-scale targets $$k\sim C\varepsilon^{-2}\log N$$. For $$N=10^6$$ and $$\varepsilon=0.1$$, $$\log N\approx 14$$ (natural log ≈13.8), so $$k$$ on the order of a few thousand is the scaling message—not a universal constant independent of proof details, but enough to see that **metric** dimension reduction can be logarithmic in $$N$$, independent of ambient dimension. Visualization in 2D remains a separate, lossy art.
 
 ---
 

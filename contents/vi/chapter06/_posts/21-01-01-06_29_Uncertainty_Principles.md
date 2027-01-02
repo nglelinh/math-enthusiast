@@ -7,7 +7,7 @@ lang: vi
 categories:
 - chapter06
 ---
-Hãy lắng nghe hai âm thanh quen thuộc: một tiếng vỗ tay sắc gọn kéo dài vài phần nghìn giây, và một tiếng sáo thổi ngân dài êm ái. Với tiếng vỗ tay, bạn biết *chính xác* nó xảy ra vào tích tắc nào, nhưng không ai có thể hát lại "nốt nhạc" của tiếng vỗ tay — nó chẳng có cao độ xác định nào cả. Ngược lại, với tiếng sáo ngân dài, bạn đọc ngay được cao độ (tần số $$440\text{ Hz}$$ — nốt La), nhưng hỏi "nốt nhạc đó nằm ở đúng khoảnh khắc nào?" thì lại trở nên vô nghĩa. Hai nhận xét âm nhạc đời thường ấy **chính là một nguyên lý bất định**, và chúng không hề cần đến một nguyên tử nào.
+Hãy lắng nghe hai âm thanh quen thuộc: một tiếng vỗ tay sắc gọn kéo dài vài phần nghìn giây, và một tiếng sáo thổi ngân dài êm ái. Với tiếng vỗ tay, ta biết *chính xác* nó xảy ra vào tích tắc nào, nhưng không ai có thể hát lại "nốt nhạc" của tiếng vỗ tay: nó chẳng có cao độ xác định nào cả. Ngược lại, với tiếng sáo ngân dài, ta đọc ngay được cao độ (tần số $$440\text{ Hz}$$ — nốt La), nhưng hỏi "nốt nhạc đó nằm ở đúng khoảnh khắc nào?" thì lại trở nên vô nghĩa. Hai nhận xét âm nhạc đời thường ấy **chính là một nguyên lý bất định**, và chúng không hề cần đến một nguyên tử nào.
 
 Khi Werner Heisenberg công bố nguyên lý bất định nổi tiếng năm 1927, nhiều người tưởng nó chỉ xuất phát từ sự "vụng về" của chiếc kính hiển vi lượng tử làm xô lệch hạt electron khi chiếu sáng. Nhưng bản chất toán học của nó sâu hơn nhiều: cơ học lượng tử thừa hưởng trực tiếp giới hạn sóng từ **giải tích Fourier**, bởi hàm sóng theo vị trí và hàm sóng theo động lượng là một **cặp biến đổi Fourier** của nhau. Hằng số Planck $$\hbar$$ chỉ làm nhiệm vụ quy đổi đơn vị; bản thân bất đẳng thức là một định lý giải tích bất biến.
 
@@ -17,7 +17,7 @@ Bài này thuộc nhánh Liên kết Vật lý–Toán, đi qua bốn gương m�
 
 ## 1. Không chỉ là chuyện lượng tử
 
-Một sóng sin kéo dài vô hạn có tần số tuyệt đối chính xác nhưng hoàn toàn không định vị được trong thời gian. Một xung Dirac định vị thời gian hoàn hảo nhưng có phổ phẳng trải đều mọi tần số. Mọi tín hiệu thực tế nằm ở giữa: ép gói sóng hẹp lại ở miền này **buộc** nó phải phình rộng ra ở miền đối ngẫu — một tính chất co giãn trực tiếp của tích phân Fourier: nếu co hàm $$f(x)$$ thành $$f(ax)$$ (hẹp đi $$a$$ lần), thì biến đổi Fourier của nó giãn ra thành $$\frac{1}{\vert a\vert }\hat f(\xi/a)$$ (rộng ra đúng $$a$$ lần.).
+Một sóng sin kéo dài vô hạn có tần số tuyệt đối chính xác nhưng hoàn toàn không định vị được trong thời gian. Một xung Dirac định vị thời gian hoàn hảo nhưng có phổ phẳng trải đều mọi tần số. Mọi tín hiệu thực tế nằm ở giữa: ép gói sóng hẹp lại ở miền này **buộc** nó phải phình rộng ra ở miền đối ngẫu, một tính chất co giãn trực tiếp của tích phân Fourier: nếu co hàm $$f(x)$$ thành $$f(ax)$$ (hẹp đi $$a$$ lần), thì biến đổi Fourier của nó giãn ra thành $$\frac{1}{\vert a\vert }\hat f(\xi/a)$$ (rộng ra đúng $$a$$ lần).
 
 ![Xung hẹp có phổ rộng; nốt dài có phổ sắc]({{ site.baseurl }}/img/chapter_img/uncertainty_time_freq_pairs.png)
 
@@ -45,13 +45,13 @@ $$
 
 Nếu $$f$$ đã được căn tâm (trung bình của $$x$$ và của $$\xi$$ đều bằng không), hai thừa số chính là độ lệch chuẩn theo thời gian và theo tần số. Hằng số $$1/4\pi$$ đến từ $$2\pi$$ trong số mũ; đổi quy ước Fourier thì hằng số đổi theo. Hiện tượng thì **không** đổi: không thể đẩy cả hai thừa số về không, trừ khi $$f=0$$.
 
-**Hàm đạt cực tiểu.** Dấu bằng xảy ra với **hàm Gauss**. Trong cách chuẩn hóa này, $$e^{-\pi x^2}$$ là biến đổi Fourier của chính nó. Các hàm đạt cực tiểu khác thu được bằng phép tịnh tiến, phép điều biến (nhân với một sóng phẳng) và phép co giãn của hàm Gauss. Không có hàm $$L^2$$ nào khác đạt dấu bằng. (Lưu ý: nếu nhân thêm một chirp $$e^{i\alpha x^2}$$ với $$\alpha$$ khác 0, hàm thu được không còn đạt dấu bằng ở bất đẳng thức này; nó chỉ đạt dấu bằng ở dạng Schrödinger mạnh hơn, xem §4.)
+**Hàm đạt cực tiểu.** Dấu bằng xảy ra với **hàm Gauss**. Trong cách chuẩn hóa này, $$e^{-\pi x^2}$$ là biến đổi Fourier của chính nó. Các hàm đạt cực tiểu khác thu được bằng phép tịnh tiến, phép điều biến (nhân với một sóng phẳng) và phép co giãn của hàm Gauss. Không có hàm $$L^2$$ nào khác đạt dấu bằng. (Lưu ý: nếu nhân thêm một chirp $$e^{i\alpha x^2}$$ với $$\alpha$$ khác 0, hàm thu được không còn đạt dấu bằng ở bất đẳng thức này; nó chỉ đạt dấu bằng ở dạng Schrödinger mạnh hơn, xem §4).
 
 ![Gaussian và biến đổi Fourier cùng một hình]({{ site.baseurl }}/img/chapter_img/uncertainty_gaussian_minimizer.png)
 
 *Hình. Các hàm Gauss (sai khác các phép biến đổi nói trên) là những hàm định vị tốt nhất mà bất đẳng thức cho phép.*
 
-**Trực giác chứng minh.** Sau biến đổi Fourier, phép lấy đạo hàm theo $$x$$ trở thành phép nhân với tần số ($$f'\leftrightarrow 2\pi i\xi\hat f$$). Lấy tích phân từng phần cho thấy $$\|f\|_2^2 = -2\operatorname{Re}\langle xf, f'\rangle \le 2\|xf\|_2 \|f'\|_2$$ theo bất đẳng thức Cauchy–Schwarz — và định lý Plancherel đổi $$\|f'\|_2$$ thành $$2\pi\|\xi\hat f\|_2$$, cho ra ngay hệ số $$1/(4\pi)$$
+**Trực giác chứng minh.** Sau biến đổi Fourier, phép lấy đạo hàm theo $$x$$ trở thành phép nhân với tần số ($$f'\leftrightarrow 2\pi i\xi\hat f$$). Lấy tích phân từng phần cho thấy $$\|f\|_2^2 = -2\operatorname{Re}\langle xf, f'\rangle \le 2\|xf\|_2 \|f'\|_2$$ theo bất đẳng thức Cauchy–Schwarz, và định lý Plancherel đổi $$\|f'\|_2$$ thành $$2\pi\|\xi\hat f\|_2$$, cho ra ngay hệ số $$1/(4\pi)$$
 
 ### Video ngắn: Hàm Gauss, biến đổi Fourier và tích hai độ rộng
 
@@ -123,7 +123,7 @@ $$
 U(a)V(b)=e^{-iab/\hbar}\,V(b)U(a).
 $$
 
-(Dấu trong số mũ phụ thuộc quy ước. Với quy ước $$U(a)$$ dịch hàm sóng sang phải một đoạn $$a$$, tính trực tiếp cho thừa số mũ với dấu cộng thay vì dấu trừ.)
+(Dấu trong số mũ phụ thuộc quy ước. Với quy ước $$U(a)$$ dịch hàm sóng sang phải một đoạn $$a$$, tính trực tiếp cho thừa số mũ với dấu cộng thay vì dấu trừ).
 
 <div class="textbook-theorem" markdown="1">
 **Định lý Stone–von Neumann (ý chính).** Mọi biểu diễn bất khả quy của hệ thức Weyl trên một không gian Hilbert khả ly đều tương đương unita với biểu diễn Schrödinger trên $$L^2(\mathbb{R}^n)$$. Theo nghĩa đó, "vị trí và động lượng trên đường thẳng" chỉ có một lý thuyết lượng tử duy nhất.
@@ -135,7 +135,7 @@ $$
 
 ## 6. Năng lượng–thời gian là một định lý khác
 
-Không có **toán tử thời gian** tự liên hợp $$T$$ trên không gian Hilbert thông thường thỏa $$[H,T]=i\hbar$$ khi Hamiltonian bị chặn dưới (vì mọi hệ vật lý bền vững đều phải có mức năng lượng thấp nhất — trạng thái cơ bản). Wolfgang Pauli đã chỉ ra vật cản gọn ghẽ: hệ thức Weyl sinh ra bởi $$T$$ sẽ dịch phổ của $$H$$ đi một lượng tùy ý sang trái lẫn sang phải, buộc phổ của $$H$$ phải là toàn bộ trục thực $$\mathbb{R}$$ Do đó, công thức phổ thông $$\Delta E\,\Delta t\ge\hbar/2$$ **không** phải là hệ thức Robertson áp dụng cho cặp $$(H,T)$$.
+Không có **toán tử thời gian** tự liên hợp $$T$$ trên không gian Hilbert thông thường thỏa $$[H,T]=i\hbar$$ khi Hamiltonian bị chặn dưới (vì mọi hệ vật lý bền vững đều phải có mức năng lượng thấp nhất, trạng thái cơ bản). Wolfgang Pauli đã chỉ ra vật cản gọn ghẽ: hệ thức Weyl sinh ra bởi $$T$$ sẽ dịch phổ của $$H$$ đi một lượng tùy ý sang trái lẫn sang phải, buộc phổ của $$H$$ phải là toàn bộ trục thực $$\mathbb{R}$$. Do đó, công thức phổ thông $$\Delta E\,\Delta t\ge\hbar/2$$ **không** phải là hệ thức Robertson áp dụng cho cặp $$(H,T)$$.
 
 Có những phát biểu thay thế hữu ích, và chúng là các định lý khác. Chẳng hạn, **Mandelstam–Tamm** chặn tốc độ một trạng thái trở nên trực giao với chính nó: nếu $$\tau$$ là thời gian để tích vô hướng giữa trạng thái ban đầu và trạng thái hiện tại giảm về không, thì $$\tau\,\sigma_H\ge\hbar/2$$ (hằng số tốt nhất là $$\pi\hbar/2$$). Đó là một giới hạn tốc độ tiến hóa lượng tử, không phải khẳng định về việc đo đồng thời một "đại lượng thời gian".
 
@@ -163,7 +163,7 @@ Hãy chọn một trạng thái qubit cụ thể: $$\psi = \begin{pmatrix} \sqrt
    - Với $$Z$$: $$\langle Z \rangle = \bigl(\frac{\sqrt{3}}{2}\bigr)^2 - \bigl(\frac{1}{2}\bigr)^2 = \frac{1}{2}$$; vì $$Z^2 = I$$ nên $$\sigma_Z = \sqrt{1 - (1/2)^2} = \frac{\sqrt{3}}{2} \approx 0.866$$.
    - Với $$X$$: $$\langle X \rangle = 2\cdot\frac{\sqrt{3}}{2}\cdot\frac{1}{2} = \frac{\sqrt{3}}{2}$$; vì $$X^2 = I$$ nên $$\sigma_X = \sqrt{1 - (\sqrt{3}/2)^2} = \frac{1}{2} = 0.5$$.
    - Tích $$\sigma_X\sigma_Z = \frac{\sqrt{3}}{4} \approx 0.433$$.
-2. **Kiểm tra vế phải của Robertson $$\frac{1}{2}\vert \langle [X,Z]\rangle\vert  = \vert \langle Y\rangle\vert $$:** Vì $$\psi$$ có hai tọa độ thuần thực còn $$Y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}$$ là ma trận thuần ảo phản đối xứng, ta tính ngay $$\langle \psi\vert Y\psi\rangle = 0$$ Như vậy tại trạng thái này, bất đẳng thức Robertson chỉ nói một điều tầm thường là $$0.433 \ge 0$$ — **cận dưới bị sụp về 0**.
+2. **Kiểm tra vế phải của Robertson $$\frac{1}{2}\vert \langle [X,Z]\rangle\vert  = \vert \langle Y\rangle\vert $$:** Vì $$\psi$$ có hai tọa độ thuần thực còn $$Y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}$$ là ma trận thuần ảo phản đối xứng, ta tính ngay $$\langle \psi\vert Y\psi\rangle = 0$$. Như vậy tại trạng thái này, bất đẳng thức Robertson chỉ nói một điều tầm thường là $$0.433 \ge 0$$, **cận dưới bị sụp về 0**.
 3. **Bây giờ tính entropy Shannon (cơ số 2) cho cùng trạng thái đó:**
    - Phép đo $$Z$$ cho hai kết quả với xác suất $$(3/4,\ 1/4)$$:
      $$
@@ -188,7 +188,7 @@ Hãy chọn một trạng thái qubit cụ thể: $$\psi = \begin{pmatrix} \sqrt
 | Landau–Pollak–Slepian | Số chiều của không gian các hàm gần như giới hạn cả về thời gian lẫn dải tần; hàm sóng cầu dẹt (prolate spheroidal) | Định lý |
 | [Bất định fractal]({{ site.baseurl }}/contents/vi/chapter06/06_30_Fractal_Uncertainty/) | $$f$$ và $$\hat f$$ không thể cùng tập trung gần một tập fractal xốp | Định lý cho 1 chiều (2016), và cho nhiều chiều với điều kiện xốp theo đường thẳng (Cohen 2025) |
 
-Đánh đổi giữa độ trơn và tốc độ giảm trong [bài Fourier/Pontryagin]({{ site.baseurl }}/contents/vi/chapter06/06_16_Pontryagin_Fourier_Duality/) là cùng hiện tượng, viết bằng ngôn ngữ nhóm. Biến đổi Fourier thời gian ngắn ở Chương 3 biến bất đẳng thức thành công cụ: bạn chọn độ trải mà mình chấp nhận được.
+Đánh đổi giữa độ trơn và tốc độ giảm trong [bài Fourier/Pontryagin]({{ site.baseurl }}/contents/vi/chapter06/06_16_Pontryagin_Fourier_Duality/) là cùng hiện tượng, viết bằng ngôn ngữ nhóm. Biến đổi Fourier thời gian ngắn ở Chương 3 biến bất đẳng thức thành công cụ: ta chọn độ trải mà mình chấp nhận được.
 
 ---
 

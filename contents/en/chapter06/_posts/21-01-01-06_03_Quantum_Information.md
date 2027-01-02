@@ -15,7 +15,7 @@ Superposition, entanglement, and measurement are not science-fiction metaphors. 
 
 ---
 
-## 1. States: Hilbert space, not magic
+## 1. States: Hilbert space, nothing mysterious
 
 A pure state of a qubit is a unit vector
 

@@ -160,7 +160,7 @@ Structure prediction success is a major empirical and engineering achievement wi
 1. Multi-scale coupling (molecules → cells → tissues → organisms) with controllable error.
 2. Identifiability and experimental design for nonlinear dynamical systems.
 3. Stochastic spatial models and rigorous continuum limits.
-4. Topological and geometric data analysis on biological shapes—promising tools, not magic.
+4. Topological and geometric data analysis on biological shapes—promising tools, not a cure-all.
 5. Control of synthetic gene circuits with feedback and noise.
 6. Integration of mechanistic models with modern ML under distribution shift.
 

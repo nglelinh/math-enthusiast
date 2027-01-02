@@ -116,7 +116,7 @@ That is a theorem, not an announcement. Quanta’s August 2026 article is a narr
 
 ## 6. What it already unlocked, and what is still open
 
-Once higher-dimensional FUP exists, delocalization arguments that worked on surfaces can try to move up. In 2025, Elena Kim and Nicholas Miller used Cohen’s theorem to extend “waves cannot hide” results to higher-dimensional hyperbolic spaces (under the geometric hypotheses that make the trapped set line-porous). Peter Sarnak has called this among the most spectacular applications so far.
+Once higher-dimensional FUP exists, delocalization arguments that worked on surfaces can try to move up. In 2025, Elena Kim and Nicholas Miller used Cohen’s theorem to extend “waves cannot hide” results to higher-dimensional hyperbolic spaces (under the geometric hypotheses that make the trapped set line-porous). Peter Sarnak has called this among the most important applications so far.
 
 A stronger dream is **quantum unique ergodicity (QUE)**: chaotic eigenfunctions should not only touch every region, they should **equidistribute**—look uniformly random at large scales, like a Monet that is noisy up close and a flat color from across the room. Rudnick–Sarnak (1994) formulated the conjecture for compact negatively curved manifolds; the arithmetic case was proved by Elon Lindenstrauss (2006; Soundararajan 2010), while the general geometric case remains a **major open conjecture**. FUP is an ingredient people hope to use, not a solution.
 

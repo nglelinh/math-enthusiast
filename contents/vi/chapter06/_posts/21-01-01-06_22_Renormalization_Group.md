@@ -7,7 +7,7 @@ lang: vi
 categories:
 - chapter06
 ---
-Hãy thử một thí nghiệm tưởng tượng quen thuộc: đặt một cốc nước sôi và một thanh nam châm sắt cạnh nhau, rồi đun cả hai tới đúng điểm tới hạn chuyển pha của chúng (điểm tới hạn lỏng–khí của nước ở $$374^\circ\text{C}$$, và nhiệt độ Curie của sắt ở $$770^\circ\text{C}$$). Ở cấp độ vi mô, nước và sắt chẳng có gì giống nhau — một bên là các phân tử $$\text{H}_2\text{O}$$ va chạm hỗn loạn, bên kia là mạng tinh thể nguyên tử sắt với các spin lượng tử. Thế nhưng khi đo cách các đại lượng vật lý biến đổi gần điểm tới hạn, ta lại thu được **chính xác cùng những con số mũ tới hạn giống hệt nhau**. Tại sao tự nhiên lại "quên sạch" toàn bộ chi tiết vi mô để chỉ giữ lại vài con số phổ quát như vậy?
+Hãy thử một thí nghiệm tưởng tượng quen thuộc: đặt một cốc nước sôi và một thanh nam châm sắt cạnh nhau, rồi đun cả hai tới đúng điểm tới hạn chuyển pha của chúng (điểm tới hạn lỏng–khí của nước ở $$374^\circ\text{C}$$, và nhiệt độ Curie của sắt ở $$770^\circ\text{C}$$). Ở cấp độ vi mô, nước và sắt chẳng có gì giống nhau: một bên là các phân tử $$\text{H}_2\text{O}$$ va chạm hỗn loạn, bên kia là mạng tinh thể nguyên tử sắt với các spin lượng tử. Thế nhưng khi đo cách các đại lượng vật lý biến đổi gần điểm tới hạn, ta lại thu được **chính xác cùng những con số mũ tới hạn giống hệt nhau**. Tại sao tự nhiên lại "quên sạch" toàn bộ chi tiết vi mô để chỉ giữ lại vài con số phổ quát như vậy?
 
 Câu trả lời nằm ở một trong những ý tưởng sâu sắc nhất của vật lý toán thế kỷ XX: **nhóm tái chuẩn hóa (renormalization group — RG)**. Thay vì cố mô tả thế giới ở một độ phóng đại duy nhất, RG biến **tỷ lệ (scale)** thành một phép biến đổi động lực: khi ta lùi ra xa dần và "làm mờ" các chi tiết nhỏ, mô tả hiệu dụng của hệ chảy đi trong không gian các lý thuyết như thế nào? Ra đời từ cuộc vật lộn với các tích phân vô hạn trong lý thuyết trường lượng tử và trưởng thành qua lý thuyết hiện tượng tới hạn của Kenneth Wilson (giải Nobel 1982), RG ngày nay là ngôn ngữ chung của lý thuyết trường lượng tử, cơ học thống kê, xác suất và hình học. Bài liên quan: [tích phân đường]({{ site.baseurl }}/contents/vi/chapter06/06_20_Path_Integrals_Math_Status/), [bài toán khe khối lượng Yang–Mills]({{ site.baseurl }}/contents/vi/chapter01/01_10_Yang_Mills_Mass_Gap/), [vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/).
 
@@ -15,7 +15,7 @@ Câu trả lời nằm ở một trong những ý tưởng sâu sắc nhất c�
 
 ## 1. Vì sao thang đo đi vào toán học
 
-Một lý thuyết trường liên tục có bậc tự do ở mọi độ dài — từ quy mô thiên hà xuống tới $$10^{-35}$$ mét. Nếu muốn dự đoán dòng chảy nước trong ống dẫn mà buộc phải giải phương trình Schrödinger cho từng hạt quark trong mỗi nguyên tử oxy, khoa học sẽ tê liệt hoàn toàn. May mắn thay, tự nhiên thường có **tính tách rời thang đo** (decoupling): người quan sát ở thang vĩ mô không cần biết toàn bộ Hamiltonian vi mô, mà chỉ cần một vài tham số hiệu dụng (như mật độ và độ nhớt của chất lỏng).
+Một lý thuyết trường liên tục có bậc tự do ở mọi độ dài, từ quy mô thiên hà xuống tới $$10^{-35}$$ mét. Nếu muốn dự đoán dòng chảy nước trong ống dẫn mà buộc phải giải phương trình Schrödinger cho từng hạt quark trong mỗi nguyên tử oxy, khoa học sẽ tê liệt hoàn toàn. May mắn thay, tự nhiên thường có **tính tách rời thang đo** (decoupling): người quan sát ở thang vĩ mô không cần biết toàn bộ Hamiltonian vi mô, mà chỉ cần một vài tham số hiệu dụng (như mật độ và độ nhớt của chất lỏng).
 
 RG đặt câu hỏi một cách chính xác: **nếu thay đổi độ phân giải (thang năng lượng $$\mu$$ hay bước lưới $$a$$), cần điều chỉnh các tham số thế nào để các đại lượng quan sát ở khoảng cách lớn không thay đổi?**
 
@@ -46,17 +46,17 @@ Thay vì chỉ nghe nói về "gộp khối spin", hãy tự tay tính **chính 
    $$
    \sum_{\sigma_2 = \pm 1} e^{K\sigma_2(\sigma_1 + \sigma_3)} = e^{K(\sigma_1 + \sigma_3)} + e^{-K(\sigma_1 + \sigma_3)} = 2\cosh\bigl(K(\sigma_1 + \sigma_3)\bigr).
    $$
-2. **Tìm hằng số tương tác hiệu dụng mới $$K'$$ giữa $$\sigma_1$$ và $$\sigma_3$$:** Ta muốn viết biểu thức trên thành $$C\,e^{K'\sigma_1\sigma_3}$$ (một mô hình Ising giống hệt ban đầu nhưng khoảng cách lưới đã gấp đôi.). Kiểm tra hai trường hợp:
+2. **Tìm hằng số tương tác hiệu dụng mới $$K'$$ giữa $$\sigma_1$$ và $$\sigma_3$$:** Ta muốn viết biểu thức trên thành $$C\,e^{K'\sigma_1\sigma_3}$$ (một mô hình Ising giống hệt ban đầu nhưng khoảng cách lưới đã gấp đôi). Kiểm tra hai trường hợp:
    - Nếu $$\sigma_1 = \sigma_3$$ (cùng dấu): $$C\,e^{K'} = 2\cosh(2K)$$.
    - Nếu $$\sigma_1 = -\sigma_3$$ (ngược dấu): $$C\,e^{-K'} = 2\cosh(0) = 2$$.
-   Chia hai phương trình cho nhau ta được $$e^{2K'} = \cosh(2K)$$, và dùng đồng nhất thức hyperbolic $$\tanh(K') = \frac{e^{2K'}-1}{e^{2K'}+1} = \frac{\cosh(2K)-1}{\cosh(2K)+1}$$, ta thu được **quy tắc RG tuyệt đẹp**:
+   Chia hai phương trình cho nhau ta được $$e^{2K'} = \cosh(2K)$$, và dùng đồng nhất thức hyperbolic $$\tanh(K') = \frac{e^{2K'}-1}{e^{2K'}+1} = \frac{\cosh(2K)-1}{\cosh(2K)+1}$$, ta thu được **quy tắc RG**:
    $$
    \tanh(K') = \tanh^2(K)!
    $$
 3. **Chạy dòng chảy bằng số cụ thể:** Đặt $$x = \tanh(K) \in [0, 1]$$. Khi đó ánh xạ RG chỉ là $$x \mapsto x^2$$
    - Hai điểm bất động giải từ $$x = x^2$$ là $$x_* = 0$$ (nhiệt độ $$T = \infty$$, hỗn loạn hoàn toàn) và $$x_* = 1$$ (nhiệt độ $$T = 0$$, trật tự tuyệt đối).
    - Bắt đầu ở nhiệt độ rất lạnh với $$x_0 = 0.9$$: sau 1 bước $$x_1 = 0.81$$, bước 2 là $$x_2 = 0.6561$$, bước 3 là $$x_3 = 0.4305$$, bước 4 là $$x_4 = 0.1853$$, rồi nhanh chóng rơi tọt về $$x_* = 0$$
-4. **Kết luận toán học rút ra ngay lập tức:** Mọi nhiệt độ dương ($$x_0 < 1$$) khi lùi ra xa đều chảy về pha hỗn loạn $$x_* = 0$$ Chỉ bằng 4 dòng đại số, RG vừa **chứng minh chặt chẽ** rằng mô hình Ising 1 chiều không có chuyển pha ở bất kỳ nhiệt độ dương nào — còn ở 2 chiều và 3 chiều, tồn tại thêm một điểm bất động *không tầm thường* $$0 < x_* < 1$$ nằm giữa $$0$$ và $$1$$, và đó chính là điểm tới hạn.
+4. **Kết luận toán học rút ra ngay lập tức:** Mọi nhiệt độ dương ($$x_0 < 1$$) khi lùi ra xa đều chảy về pha hỗn loạn $$x_* = 0$$. Chỉ bằng 4 dòng đại số, RG vừa **chứng minh chặt chẽ** rằng mô hình Ising 1 chiều không có chuyển pha ở bất kỳ nhiệt độ dương nào, còn ở 2 chiều và 3 chiều, tồn tại thêm một điểm bất động *không tầm thường* $$0 < x_* < 1$$ nằm giữa $$0$$ và $$1$$, và đó chính là điểm tới hạn.
 
 Gần một điểm bất động $$g_*$$ tổng quát, tuyến tính hóa ánh xạ $$R$$ cho ta các trị riêng phân loại mọi nhiễu loạn thành ba nhóm:
 
@@ -96,7 +96,7 @@ Hãy so sánh hai lực cơ bản nổi tiếng nhất để thấy sức mạnh
 
 ## 5. Liên kết với cơ học thống kê và xác suất
 
-Mô hình Ising, lý thuyết thấm (percolation), và mô hình trường vô hướng $$\phi^4$$ là những phòng thí nghiệm nơi các ý tưởng RG đã được chứng minh thành định lý chặt chẽ ở nhiều số chiều (bằng phương pháp nhóm tái chuẩn hóa kiến thiết của Glimm–Jaffe, Gawędzki–Kupiainen, Brydges, Bauerschmidt...). Tại điểm tới hạn (đặc biệt trong 2 chiều), tính bất biến thang đo được nâng cấp thành đối xứng bảo giác toàn cục, mở ra **lý thuyết trường bảo giác (CFT)**. Ở nhánh xác suất hiện đại, giới hạn tỷ lệ của các giao diện ngẫu nhiên trên mạng lưới 2 chiều hội tụ về **quá trình tiến hóa Schramm–Loewner (SLE)** — một thắng lợi toán học trực tiếp mang tinh thần tái chuẩn hóa.
+Mô hình Ising, lý thuyết thấm (percolation), và mô hình trường vô hướng $$\phi^4$$ là những phòng thí nghiệm nơi các ý tưởng RG đã được chứng minh thành định lý chặt chẽ ở nhiều số chiều (bằng phương pháp nhóm tái chuẩn hóa kiến thiết của Glimm–Jaffe, Gawędzki–Kupiainen, Brydges, Bauerschmidt...). Tại điểm tới hạn (đặc biệt trong 2 chiều), tính bất biến thang đo được nâng cấp thành đối xứng bảo giác toàn cục, mở ra **lý thuyết trường bảo giác (CFT)**. Ở nhánh xác suất hiện đại, giới hạn tỷ lệ của các giao diện ngẫu nhiên trên mạng lưới 2 chiều hội tụ về **quá trình tiến hóa Schramm–Loewner (SLE)**, một thành tựu toán học trực tiếp mang tinh thần tái chuẩn hóa.
 
 ---
 

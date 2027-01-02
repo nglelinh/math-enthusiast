@@ -7,15 +7,15 @@ lang: vi
 categories:
 - chapter06
 ---
-Hãy thử một trò ảo thuật ngay trên bàn tay của bạn (trò "chiếc cốc cà phê" hay *Dirac belt trick*): đặt lòng bàn tay ngửa lên như đang bưng một tách trà, rồi xoay bàn tay đúng **một vòng $$360^\circ$$** mà không làm đổ tách trà. Tay bạn lúc này bị xoắn vặn khó chịu — nó *chưa* trở về trạng thái ban đầu. Thế nhưng nếu bạn tiếp tục xoay thêm **một vòng $$360^\circ$$ nữa** (tổng cộng $$720^\circ$$) theo cùng một chiều, cánh tay bỗng tự tháo xoắn một cách đáng chú ý và trở về y hệt tư thế xuất phát. Đó không chỉ là trò vui về giải phẫu khớp vai: **electron, proton, neutron và mọi hạt vật chất (fermion) trong vũ trụ đều hành xử đúng như cánh tay ấy.** Quay một vector $$360^\circ$$ thì nó trở về chính nó, nhưng quay một **spinor** $$360^\circ$$ thì nó bị nhân với dấu $$-1$$; phải quay đủ $$720^\circ$$ nó mới trở lại trạng thái ban đầu.
+Hãy thử một trò ảo thuật ngay trên bàn tay (trò "chiếc cốc cà phê" hay *Dirac belt trick*): đặt lòng bàn tay ngửa lên như đang bưng một tách trà, rồi xoay bàn tay đúng **một vòng $$360^\circ$$** mà không làm đổ tách trà. Tay ta lúc này bị xoắn vặn khó chịu: nó *chưa* trở về trạng thái ban đầu. Thế nhưng nếu ta tiếp tục xoay thêm **một vòng $$360^\circ$$ nữa** (tổng cộng $$720^\circ$$) theo cùng một chiều, cánh tay bỗng tự tháo xoắn một cách đáng chú ý và trở về y hệt tư thế xuất phát. Đó không chỉ là trò vui về giải phẫu khớp vai: **electron, proton, neutron và mọi hạt vật chất (fermion) trong vũ trụ đều hành xử đúng như cánh tay ấy.** Quay một vector $$360^\circ$$ thì nó trở về chính nó, nhưng quay một **spinor** $$360^\circ$$ thì nó bị nhân với dấu $$-1$$; phải quay đủ $$720^\circ$$ nó mới trở lại trạng thái ban đầu.
 
-Bí mật hình học của phép quay $$720^\circ$$ nằm ở **nhóm Spin**, **đại số Clifford**, và **toán tử Dirac** — toán tử mà Paul Dirac phát minh năm 1928 ở tuổi 25 khi tìm cách "lấy căn bậc hai" của phương trình sóng tương đối tính, và từ 8 ký hiệu ngắn ngủi ấy ông tiên đoán luôn sự tồn tại của phản vật chất. Bài tổng quan này nối lý thuyết biểu diễn, hình học và loại toán tử elliptic được giới toán học yêu thích nhất trong định lý chỉ số. Nên đọc kèm các bài [nhóm Lie]({{ site.baseurl }}/contents/vi/chapter03/03_11_Lie_Groups_Particle_Physics/), [không gian Hilbert và cơ học lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/), [định lý chỉ số Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/).
+Bí mật hình học của phép quay $$720^\circ$$ nằm ở **nhóm Spin**, **đại số Clifford**, và **toán tử Dirac**, toán tử mà Paul Dirac phát minh năm 1928 ở tuổi 25 khi tìm cách "lấy căn bậc hai" của phương trình sóng tương đối tính, và từ 8 ký hiệu ngắn ngủi ấy ông tiên đoán luôn sự tồn tại của phản vật chất. Bài tổng quan này nối lý thuyết biểu diễn, hình học và loại toán tử elliptic được giới toán học yêu thích nhất trong định lý chỉ số. Nên đọc kèm các bài [nhóm Lie]({{ site.baseurl }}/contents/vi/chapter03/03_11_Lie_Groups_Particle_Physics/), [không gian Hilbert và cơ học lượng tử]({{ site.baseurl }}/contents/vi/chapter06/06_18_Hilbert_Spectral_QM/), [định lý chỉ số Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/).
 
 ---
 
 ## 1. Spin không có gì bí ẩn
 
-Nhóm các phép quay 3 chiều $$SO(3)$$ không đơn liên: nhóm cơ bản của nó là $$\mathbb{Z}/2\mathbb{Z}$$. Phủ kép đơn liên của nó là $$SU(2)\cong\mathrm{Spin}(3)$$ — về mặt tô pô chính là mặt cầu 3 chiều $$S^3$$, nơi mỗi cặp điểm đối cực $$+u$$ và $$-u$$ tương ứng với cùng một phép quay trong $$SO(3)$$. Các biểu diễn của $$SU(2)$$ không hạ xuống được thành biểu diễn thông thường của $$SO(3)$$ chính là các biểu diễn xạ ảnh của nhóm quay, và chúng ứng đúng với **spin bán nguyên** ($$1/2, 3/2, \dots$$).
+Nhóm các phép quay 3 chiều $$SO(3)$$ không đơn liên: nhóm cơ bản của nó là $$\mathbb{Z}/2\mathbb{Z}$$. Phủ kép đơn liên của nó là $$SU(2)\cong\mathrm{Spin}(3)$$, về mặt tô pô chính là mặt cầu 3 chiều $$S^3$$, nơi mỗi cặp điểm đối cực $$+u$$ và $$-u$$ tương ứng với cùng một phép quay trong $$SO(3)$$. Các biểu diễn của $$SU(2)$$ không hạ xuống được thành biểu diễn thông thường của $$SO(3)$$ chính là các biểu diễn xạ ảnh của nhóm quay, và chúng ứng đúng với **spin bán nguyên** ($$1/2, 3/2, \dots$$).
 
 Một phép tính $$2\times 2$$ cho thấy điều đó ngay lập tức: phép quay góc $$\theta$$ quanh trục $$z$$ trong $$SU(2)$$ được biểu diễn bằng ma trận
 
@@ -23,9 +23,9 @@ $$
 U_z(\theta) = \begin{pmatrix} e^{-i\theta/2} & 0 \\ 0 & e^{i\theta/2} \end{pmatrix}.
 $$
 
-Thay $$\theta = 2\pi$$ ($$360^\circ$$), ta thu được $$U_z(2\pi) = -I$$ — cả vector spinor đổi dấu. Phải thay $$\theta = 4\pi$$ ($$720^\circ$$), ta mới thu lại $$U_z(4\pi) = +I$$.
+Thay $$\theta = 2\pi$$ ($$360^\circ$$), ta thu được $$U_z(2\pi) = -I$$, cả vector spinor đổi dấu. Phải thay $$\theta = 4\pi$$ ($$720^\circ$$), ta mới thu lại $$U_z(4\pi) = +I$$.
 
-**Cơ chế chính.** Biên độ lượng tử của hạt spin-$$1/2$$ biến đổi theo $$SU(2)$$, chứ không chỉ theo các ma trận quay $$3\times 3$$. Dấu trừ sau vòng quay $$360^\circ$$ không phải trò ký hiệu trên giấy: nó đã được đo trực tiếp từ thập niên 1970 bằng thí nghiệm giao thoa kế neutron (tách chùm neutron thành hai nhánh, cho một nhánh đi qua từ trường xoay đúng $$360^\circ$$ rồi cho giao thoa lại — kết quả là vân giao thoa đảo ngược hoàn toàn từ sáng thành tối.).
+**Cơ chế chính.** Biên độ lượng tử của hạt spin-$$1/2$$ biến đổi theo $$SU(2)$$, chứ không chỉ theo các ma trận quay $$3\times 3$$. Dấu trừ sau vòng quay $$360^\circ$$ không phải trò ký hiệu trên giấy: nó đã được đo trực tiếp từ thập niên 1970 bằng thí nghiệm giao thoa kế neutron (tách chùm neutron thành hai nhánh, cho một nhánh đi qua từ trường xoay đúng $$360^\circ$$ rồi cho giao thoa lại, kết quả là vân giao thoa đảo ngược hoàn toàn từ sáng thành tối).
 
 ---
 
@@ -72,21 +72,21 @@ $$
 
 Chỉ cần mở rộng từ 3 ma trận Pauli $$2\times 2$$ lên 4 ma trận Dirac $$4\times 4$$ (để thêm đạo hàm thời gian $$\partial_t$$ với dấu trừ của metric Minkowski), ta thu ngay phương trình Dirac 4 chiều.
 
-Không gian **spinor** là một biểu diễn (module) tối tiểu trên đại số Clifford (trong không–thời gian 4 chiều, đó là $$\mathbb{C}^4$$ — spinor 4 thành phần, tự tách thành cặp 2 thành phần cho hạt và phản hạt, hoặc cho spin thuận tay trái và tay phải). Toán tử Dirac được dựng bằng cách kết hợp phép nhân Clifford với phép lấy đạo hàm (và thêm liên thông spin khi làm việc trên đa tạp cong hoặc khi có trường gauge).
+Không gian **spinor** là một biểu diễn (module) tối tiểu trên đại số Clifford (trong không–thời gian 4 chiều, đó là $$\mathbb{C}^4$$, spinor 4 thành phần, tự tách thành cặp 2 thành phần cho hạt và phản hạt, hoặc cho spin thuận tay trái và tay phải). Toán tử Dirac được dựng bằng cách kết hợp phép nhân Clifford với phép lấy đạo hàm (và thêm liên thông spin khi làm việc trên đa tạp cong hoặc khi có trường gauge).
 
 ---
 
 ## 3. Phương trình Dirac (tổng quan)
 
-Phương trình Dirac tự do trên không–thời gian Minkowski có dạng gọn gàng đáng kinh ngạc:
+Phương trình Dirac tự do trên không–thời gian Minkowski có dạng gọn gàng:
 
 $$
 (i\gamma^\mu\partial_\mu-m)\psi=0.
 $$
 
-Bình phương toán tử bậc nhất này — bằng cách nhân thêm $$(-i\gamma^\nu\partial_\nu - m)$$ và dùng quy tắc đại số Clifford $$\{\gamma^\mu,\gamma^\nu\}=2\eta^{\mu\nu}$$ — ta thu lại đúng phương trình bậc hai **Klein–Gordon** $$(\Box + m^2)\psi = 0$$ cho từng thành phần của $$\psi$$. Nói cách khác, phương trình Dirac vừa tôn trọng đúng hệ thức năng lượng–xung lượng tương đối tính $$E^2 = p^2 c^2 + m^2 c^4$$, vừa giữ được đạo hàm bậc nhất theo thời gian phù hợp với cấu trúc tiến hóa xác suất của cơ học lượng tử.
+Bình phương toán tử bậc nhất này: bằng cách nhân thêm $$(-i\gamma^\nu\partial_\nu - m)$$ và dùng quy tắc đại số Clifford $$\{\gamma^\mu,\gamma^\nu\}=2\eta^{\mu\nu}$$, ta thu lại đúng phương trình bậc hai **Klein–Gordon** $$(\Box + m^2)\psi = 0$$ cho từng thành phần của $$\psi$$. Nói cách khác, phương trình Dirac vừa tôn trọng đúng hệ thức năng lượng–xung lượng tương đối tính $$E^2 = p^2 c^2 + m^2 c^4$$, vừa giữ được đạo hàm bậc nhất theo thời gian phù hợp với cấu trúc tiến hóa xác suất của cơ học lượng tử.
 
-Thành quả lịch sử của 8 ký hiệu này thật khó tin: từ thuần túy yêu cầu đối xứng Lorentz và đại số Clifford, spin-$$1/2$$ và tỷ số từ hồi chuyển $$g=2$$ của electron *tự động rơi ra* mà không cần lắp ghép bằng tay; đồng thời nghiệm mang năng lượng âm dẫn Dirac tới dự đoán chấn động về **phản vật chất (positron)** — được Carl Anderson phát hiện trong tia vũ trụ chỉ bốn năm sau đó (1932).
+Thành quả lịch sử của 8 ký hiệu này thật khó tin: từ thuần túy yêu cầu đối xứng Lorentz và đại số Clifford, spin-$$1/2$$ và tỷ số từ hồi chuyển $$g=2$$ của electron *tự động rơi ra* mà không cần lắp ghép bằng tay; đồng thời nghiệm mang năng lượng âm dẫn Dirac tới dự đoán về **phản vật chất (positron)**, được Carl Anderson phát hiện trong tia vũ trụ chỉ bốn năm sau đó (1932).
 
 Để đưa tương tác điện từ vào, ta thay $$\partial_\mu$$ bằng đạo hàm hiệp biến $$D_\mu=\partial_\mu+iqA_\mu$$; đây chính là phép ghép tối thiểu của hình học gauge ([hình học gauge]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/)).
 
@@ -112,7 +112,7 @@ Trong hình học không giao hoán, $$D$$ được nâng lên thành thước �
 
 | Khẳng định | Đánh giá | Sửa lại |
 |------------|------|-----|
-| "Spinor chứng tỏ electron có phép màu." | Thổi phồng | Spinor là lý thuyết biểu diễn cộng với module trên đại số Clifford. |
+| "Spinor chứng tỏ electron có tính chất siêu nhiên." | Thổi phồng | Spinor là lý thuyết biểu diễn cộng với module trên đại số Clifford. |
 | "Phương trình Dirac chính là Mô hình chuẩn." | Thiếu | Các fermion được mô tả bằng spinor Dirac (hoặc Weyl, Majorana); Mô hình chuẩn đầy đủ còn cần nhóm gauge, các thế hệ hạt và trường Higgs. |
 | "Định lý chỉ số chỉ là toán thuần túy." | Thiếu | Nó giữ vai trò trung tâm trong việc hiểu dị thường và các mode không trong vật lý. |
 

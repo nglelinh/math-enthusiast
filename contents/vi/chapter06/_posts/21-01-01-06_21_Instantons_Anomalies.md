@@ -7,9 +7,9 @@ lang: vi
 categories:
 - chapter06
 ---
-Nếu bạn khai triển hàm $$f(g) = e^{-1/g^2}$$ thành chuỗi Taylor quanh $$g = 0$$, bạn sẽ nhận được một kết quả trêu ngươi: **mọi đạo hàm ở mọi bậc đều bằng 0**, nên chuỗi Taylor của nó chỉ là $$0 + 0g + 0g^2 + \dots$$ — hoàn toàn mù tịt trước sự tồn tại của chính hàm số đó. Trong lý thuyết trường lượng tử, các giản đồ Feynman đóng vai trò giống hệt chuỗi Taylor theo hằng số tương tác $$g$$: chúng cực kỳ sắc bén cho những dao động nhỏ quanh chân không, nhưng lại hoàn toàn "mù" trước một tầng sâu hơn của tự nhiên — những hiệu ứng phi nhiễu loạn mang cỡ $$e^{-c/g^2}$$ được **tô pô** khóa cứng.
+Nếu ta khai triển hàm $$f(g) = e^{-1/g^2}$$ thành chuỗi Taylor quanh $$g = 0$$, ta sẽ nhận được một kết quả trêu ngươi: **mọi đạo hàm ở mọi bậc đều bằng 0**, nên chuỗi Taylor của nó chỉ là $$0 + 0g + 0g^2 + \dots$$, hoàn toàn mù tịt trước sự tồn tại của chính hàm số đó. Trong lý thuyết trường lượng tử, các giản đồ Feynman đóng vai trò giống hệt chuỗi Taylor theo hằng số tương tác $$g$$: chúng cực kỳ sắc bén cho những dao động nhỏ quanh chân không, nhưng lại hoàn toàn "mù" trước một tầng sâu hơn của tự nhiên, những hiệu ứng phi nhiễu loạn mang cỡ $$e^{-c/g^2}$$ được **tô pô** khóa cứng.
 
-Hai nhân vật chính của tầng sâu ấy là **instanton** (những cấu hình trường mang số nguyên tô pô không thể làm phẳng đi được, tạo ra hiệu ứng đường hầm giữa các chân không) và **dị thường lượng tử (anomaly)** — hiện tượng một đối xứng hoàn hảo của phương trình cổ điển bỗng bị phá vỡ khi ta lượng tử hóa, và đáng chú ý thay, độ lớn của sự phá vỡ ấy lại trùng khớp với **chỉ số tô pô của toán tử Dirac**. Bài trong nhánh Liên kết này gom ba bài [hình học gauge]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/), [tích phân đường]({{ site.baseurl }}/contents/vi/chapter06/06_20_Path_Integrals_Math_Status/), và [định lý chỉ số Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/) thành một bản đồ chung ở mức ý tưởng, không phải giáo trình lý thuyết trường lượng tử đầy đủ.
+Hai nhân vật chính của tầng sâu ấy là **instanton** (những cấu hình trường mang số nguyên tô pô không thể làm phẳng đi được, tạo ra hiệu ứng đường hầm giữa các chân không) và **dị thường lượng tử (anomaly)**, hiện tượng một đối xứng hoàn hảo của phương trình cổ điển bỗng bị phá vỡ khi ta lượng tử hóa, và đáng chú ý thay, độ lớn của sự phá vỡ ấy lại trùng khớp với **chỉ số tô pô của toán tử Dirac**. Bài trong nhánh Liên kết này gom ba bài [hình học gauge]({{ site.baseurl }}/contents/vi/chapter06/06_19_Gauge_Geometry_YM/), [tích phân đường]({{ site.baseurl }}/contents/vi/chapter06/06_20_Path_Integrals_Math_Status/), và [định lý chỉ số Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/) thành một bản đồ chung ở mức ý tưởng, không phải giáo trình lý thuyết trường lượng tử đầy đủ.
 
 ---
 
@@ -35,7 +35,7 @@ $$
    $$
    \int_{-1}^{1} (1 - q^2)\,dq = \Bigl[q - \frac{q^3}{3}\Bigr]_{-1}^{1} = \frac{4}{3}.
    $$
-   Vậy $$S_E[q] \ge \frac{4}{3}$$, và dấu bằng xảy ra khi $$\dot{q} = 1 - q^2$$, có nghiệm tường minh $$q(\tau) = \tanh(\tau)$$ — đó chính là **instanton 1 chiều** (kink) nối hai chân không với trọng số xuyên hầm $$e^{-4/(3\hbar)}$$ Trong Yang–Mills 4 chiều, mẹo viết $$\operatorname{tr}(F\wedge\star F) = \frac{1}{2}\operatorname{tr}\bigl((F \mp \star F)\wedge\star(F \mp \star F)\bigr) \pm \operatorname{tr}(F\wedge F)$$ hoạt động *y hệt như vậy*.
+   Vậy $$S_E[q] \ge \frac{4}{3}$$, và dấu bằng xảy ra khi $$\dot{q} = 1 - q^2$$, có nghiệm tường minh $$q(\tau) = \tanh(\tau)$$. Đó chính là **instanton 1 chiều** (kink) nối hai chân không với trọng số xuyên hầm $$e^{-4/(3\hbar)}$$. Trong Yang–Mills 4 chiều, mẹo viết $$\operatorname{tr}(F\wedge\star F) = \frac{1}{2}\operatorname{tr}\bigl((F \mp \star F)\wedge\star(F \mp \star F)\bigr) \pm \operatorname{tr}(F\wedge F)$$ hoạt động *y hệt như vậy*.
 2. **Vì sao chỉ số $$\operatorname{ind}(T) = \dim\ker T - \dim\ker T^\dagger$$ có thể khác 0 ở vô hạn chiều?** Trên không gian Hilbert các dãy bình phương khả tổng $$\ell^2(\mathbb{N})$$, xét **toán tử dịch phải**:
    $$
    S(a_0, a_1, a_2, \dots) = (0, a_0, a_1, a_2, \dots).
@@ -43,11 +43,11 @@ $$
    - Tìm $$\ker S$$: $$S(a) = 0 \implies a_0 = a_1 = \dots = 0$$, nên $$\dim\ker S = 0$$.
    - Toán tử liên hợp $$S^\dagger$$ là **toán tử dịch trái**: $$S^\dagger(a_0, a_1, a_2, \dots) = (a_1, a_2, \dots)$$.
    - Tìm $$\ker S^\dagger$$: $$S^\dagger(a) = 0 \iff a_1 = a_2 = \dots = 0$$, còn $$a_0$$ tùy ý. Vậy $$\ker S^\dagger = \operatorname{span}\{(1,0,0,\dots)\}$$ có $$\dim\ker S^\dagger = 1$$.
-   - Suy ra $$\operatorname{ind}(S) = 0 - 1 = -1 \neq 0$$ Và nếu bạn thêm bất kỳ nhiễu compact nhỏ nào vào $$S$$, chỉ số $$-1$$ vẫn bất biến — đó chính là tinh thần ổn định tô pô của định lý Atiyah–Singer.
+   - Suy ra $$\operatorname{ind}(S) = 0 - 1 = -1 \neq 0$$. Và nếu ta thêm bất kỳ nhiễu compact nhỏ nào vào $$S$$, chỉ số $$-1$$ vẫn bất biến. Đó chính là tinh thần ổn định tô pô của định lý Atiyah–Singer.
 
 **Trong vật lý.** Trong tích phân đường Euclid, instanton là các điểm yên ngựa phi nhiễu loạn, đóng góp một thừa số dạng $$e^{-8\pi^2/g^2}$$. Chúng mô tả hiệu ứng đường hầm giữa các chân không cổ điển có số vòng quấn khác nhau và sinh ra cấu trúc chân không phụ thuộc vào góc tham số $$\theta$$ (gọi là chân không $$\theta$$).
 
-**Trong toán học.** Không gian moduli các instanton là một đối tượng hình học tuyệt đẹp. Việc nghiên cứu biên và tính compact của nó đòi hỏi định lý nổi bọt của Karen Uhlenbeck ([Uhlenbeck]({{ site.baseurl }}/contents/vi/chapter08/08_04_Uhlenbeck_Gauge/)) và là nền tảng trực tiếp cho lý thuyết Donaldson phân biệt đa tạp 4 chiều ([Donaldson–Seiberg–Witten]({{ site.baseurl }}/contents/vi/chapter06/06_23_Donaldson_Seiberg_Witten/)).
+**Trong toán học.** Không gian moduli các instanton là một đối tượng hình học phong phú. Việc nghiên cứu biên và tính compact của nó đòi hỏi định lý nổi bọt của Karen Uhlenbeck ([Uhlenbeck]({{ site.baseurl }}/contents/vi/chapter08/08_04_Uhlenbeck_Gauge/)) và là nền tảng trực tiếp cho lý thuyết Donaldson phân biệt đa tạp 4 chiều ([Donaldson–Seiberg–Witten]({{ site.baseurl }}/contents/vi/chapter06/06_23_Donaldson_Seiberg_Witten/)).
 
 ### Video ngắn: Số quấn và instanton
 
@@ -61,7 +61,7 @@ Video dài khoảng 3 phút 14 giây. Nội dung: số quấn $$n=\frac{1}{2\pi}
 
 ## 2. Vì sao tô pô không thấy được ở từng bậc
 
-Lý thuyết nhiễu loạn khai triển quanh một chân không duy nhất theo chuỗi lũy thừa của hằng số tương tác $$g$$. Hãy hình dung bạn đang đứng trong một thung lũng của dãy núi và chỉ đo độ cong mặt đất ngay dưới chân mình bằng khai triển Taylor: dù bạn tính đạo hàm tới bậc thứ một trăm, bạn vẫn không thể biết bên kia dãy núi còn có một thung lũng giống hệt và một đường hầm nối sang đó. Việc chuyển giữa các lớp tô pô và nhiều hiệu ứng toàn cục khác là **phi nhiễu loạn**: chúng nằm trong các thừa số dạng $$e^{-c/g^2}$$, nhỏ hơn bất kỳ lũy thừa dương nào $$g^n$$ khi $$g \to 0^+$$.
+Lý thuyết nhiễu loạn khai triển quanh một chân không duy nhất theo chuỗi lũy thừa của hằng số tương tác $$g$$. Hãy hình dung ta đang đứng trong một thung lũng của dãy núi và chỉ đo độ cong mặt đất ngay dưới chân mình bằng khai triển Taylor: dù ta tính đạo hàm tới bậc thứ một trăm, ta vẫn không thể biết bên kia dãy núi còn có một thung lũng giống hệt và một đường hầm nối sang đó. Việc chuyển giữa các lớp tô pô và nhiều hiệu ứng toàn cục khác là **phi nhiễu loạn**: chúng nằm trong các thừa số dạng $$e^{-c/g^2}$$, nhỏ hơn bất kỳ lũy thừa dương nào $$g^n$$ khi $$g \to 0^+$$.
 
 **Cơ chế chính.** Tô pô chia không gian các cấu hình trường thành các thành phần liên thông rời nhau (các lớp đánh số bởi $$k \in \mathbb{Z}$$). Biên độ lượng tử là tổng trên tất cả các lớp này, với những trọng số dạng $$e^{ik\theta} e^{-8\pi^2\vert k\vert /g^2}$$ mà chuỗi lũy thừa quanh một điểm không bao giờ nhìn thấy được.
 
@@ -69,9 +69,9 @@ Lý thuyết nhiễu loạn khai triển quanh một chân không duy nhất the
 
 ## 3. Dị thường: khi đối xứng cổ điển bị phá vỡ ở mức lượng tử
 
-**Một đối xứng của tác dụng cổ điển** $$S[\phi]$$ không nhất thiết còn tồn tại sau khi lượng tử hóa: trong tích phân đường $$\int \mathcal{D}\phi\, e^{iS[\phi]/\hbar}$$, ngay cả khi $$S[\phi]$$ bất biến dưới một phép biến đổi, thì chính "độ đo" $$\mathcal{D}\phi$$ (hay quy trình chính quy hóa các vòng lượng tử) vẫn có thể biến đổi. Cần phân biệt hai hệ quả rất khác nhau: **dị thường gauge** (phá vỡ đối xứng địa phương vốn dùng để loại bỏ các trạng thái phi vật lý) làm lý thuyết mất tính nhất quán và buộc phải triệt tiêu hoàn toàn — thực tế, yêu cầu triệt tiêu dị thường gauge trong Mô hình chuẩn khớp một cách đáng chú ý giữa điện tích của quark và lepton. Ngược lại, **dị thường toàn cục** và **dị thường chiral** hoàn toàn hợp lệ và là hiện tượng vật lý thật, đo được.
+**Một đối xứng của tác dụng cổ điển** $$S[\phi]$$ không nhất thiết còn tồn tại sau khi lượng tử hóa: trong tích phân đường $$\int \mathcal{D}\phi\, e^{iS[\phi]/\hbar}$$, ngay cả khi $$S[\phi]$$ bất biến dưới một phép biến đổi, thì chính "độ đo" $$\mathcal{D}\phi$$ (hay quy trình chính quy hóa các vòng lượng tử) vẫn có thể biến đổi. Cần phân biệt hai hệ quả rất khác nhau: **dị thường gauge** (phá vỡ đối xứng địa phương vốn dùng để loại bỏ các trạng thái phi vật lý) làm lý thuyết mất tính nhất quán và buộc phải triệt tiêu hoàn toàn. Thực tế, yêu cầu triệt tiêu dị thường gauge trong Mô hình chuẩn khớp một cách đáng chú ý giữa điện tích của quark và lepton. Ngược lại, **dị thường toàn cục** và **dị thường chiral** hoàn toàn hợp lệ và là hiện tượng vật lý thật, đo được.
 
-Ví dụ nổi tiếng nhất là **dị thường chiral (Adler–Bell–Jackiw, ABJ)**: Lagrangian cổ điển của fermion không khối lượng có đối xứng quay pha riêng biệt cho hạt thuận tay trái và tay phải, nhưng ở mức lượng tử dòng axial không còn bảo toàn. Chính dị thường này giải thích tốc độ phân rã thực nghiệm của hạt pion trung hòa thành hai photon ($$\pi^0 \to \gamma\gamma$$) — một chiến thắng lừng lẫy của lý thuyết trường lượng tử. Giản đồ tam giác trong lý thuyết nhiễu loạn phát hiện ra hiện tượng này bằng phép tính trực tiếp; còn hình học hiện đại hiểu cùng một vật cản đó qua các lớp đặc trưng tô pô.
+Ví dụ nổi tiếng nhất là **dị thường chiral (Adler–Bell–Jackiw, ABJ)**: Lagrangian cổ điển của fermion không khối lượng có đối xứng quay pha riêng biệt cho hạt thuận tay trái và tay phải, nhưng ở mức lượng tử dòng axial không còn bảo toàn. Chính dị thường này giải thích tốc độ phân rã thực nghiệm của hạt pion trung hòa thành hai photon ($$\pi^0 \to \gamma\gamma$$), một thành tựu của lý thuyết trường lượng tử. Giản đồ tam giác trong lý thuyết nhiễu loạn phát hiện ra hiện tượng này bằng phép tính trực tiếp; còn hình học hiện đại hiểu cùng một vật cản đó qua các lớp đặc trưng tô pô.
 
 **Liên hệ với chỉ số.** Với toán tử Dirac $$D_A$$ ghép với trường gauge nền $$A$$, chỉ số giải tích
 
@@ -79,7 +79,7 @@ $$
 \operatorname{ind} D_A = \dim\ker D_A - \dim\ker D_A^\dagger
 $$
 
-bằng đúng chỉ số tô pô (định lý Atiyah–Singer). Trong ngôn ngữ vật lý: $$\ker D_A$$ đếm số mode không (zero mode) thuận tay trái, $$\ker D_A^\dagger$$ đếm số mode không thuận tay phải; sự chênh lệch $$n_L - n_R$$ bị khóa cứng bằng số instanton $$k$$. Điều đó giải thích trực tiếp hệ số của dị thường chiral và sinh ra các quy tắc chọn bất ngờ cho hàm tương quan trong nền instanton (đỉnh tương tác 't Hooft).
+bằng đúng chỉ số tô pô (định lý Atiyah–Singer). Trong ngôn ngữ vật lý: $$\ker D_A$$ đếm số mode không (zero mode) thuận tay trái, $$\ker D_A^\dagger$$ đếm số mode không thuận tay phải; sự chênh lệch $$n_L - n_R$$ bị khóa cứng bằng số instanton $$k$$. Điều đó giải thích trực tiếp hệ số của dị thường chiral và sinh ra các quy tắc chọn cho hàm tương quan trong nền instanton (đỉnh tương tác 't Hooft).
 
 Bài học rút ra:
 

@@ -9,7 +9,7 @@ categories:
 ---
 Hãy tưởng tượng hai nhà thám hiểm bước vào cùng một căn phòng tối từ hai cánh cửa khác nhau và viết ra hai cuốn sổ tay bằng hai thứ tiếng hoàn toàn xa lạ. Một người đo đạc góc cạnh và đường cong hình học; người kia chỉ viết phương trình đại số. Thế nhưng khi có một "từ điển dịch thuật" đặt hai cuốn sổ cạnh nhau, mỗi bài toán hóc búa đến mức tuyệt vọng trong sổ của người thứ nhất lại hóa thành một phép tính gọn lỏn trong sổ của người thứ hai.
 
-Trong toán học và vật lý hiện đại, hiện tượng "từ điển hai thế giới" ấy không phải chuyện tình cờ hiếm gặp — nó xuất hiện ở khắp mọi nơi, đến mức Michael Atiyah từng nhận xét:
+Trong toán học và vật lý hiện đại, hiện tượng "từ điển hai thế giới" ấy không phải chuyện tình cờ hiếm gặp: nó xuất hiện ở khắp mọi nơi, đến mức Michael Atiyah từng nhận xét:
 
 > "Duality in mathematics is not a theorem, but a 'principle'."  
 > *(Đối ngẫu trong toán học là một "nguyên lý", chứ không phải một định lý.)*
@@ -35,7 +35,7 @@ Các dạng thường gặp (có thể chồng lên nhau):
 | **Ghép cặp hoàn hảo** | $$A\times B\to\text{scalars}$$ không suy biến | Đồng điều – đối đồng điều; hàm thử và hàm suy rộng (phân bố) |
 | **Tương đương lý thuyết** | Hai cách mô tả, một vật lý | Đối ngẫu S, T; AdS/CFT; đối ngẫu Seiberg |
 
-Lý thuyết phạm trù gói nhiều phép đối ngẫu dưới dạng **tương đương phản biến** hoặc cặp hàm tử liên hợp. Vật lý thường diễn đạt chúng như **tương đương giữa hai lý thuyết** sau một phép đổi tham số (hằng số tương tác, bán kính, điện tích). Bạn không cần toàn bộ lý thuyết phạm trù. Hãy để ý ba dấu hiệu: **mũi tên đảo chiều**, **chiều được thay bằng chiều bù**, và **cùng một câu trả lời từ hai ngôn ngữ khác nhau**.
+Lý thuyết phạm trù gói nhiều phép đối ngẫu dưới dạng **tương đương phản biến** hoặc cặp hàm tử liên hợp. Vật lý thường diễn đạt chúng như **tương đương giữa hai lý thuyết** sau một phép đổi tham số (hằng số tương tác, bán kính, điện tích). Ta không cần toàn bộ lý thuyết phạm trù. Hãy để ý ba dấu hiệu: **mũi tên đảo chiều**, **chiều được thay bằng chiều bù**, và **cùng một câu trả lời từ hai ngôn ngữ khác nhau**.
 
 ---
 
@@ -55,13 +55,13 @@ Mỗi ánh xạ tuyến tính $$f:V\to W$$ sinh ra $$f^*:W^*\to V^*$$ bằng ph�
 
 ### Biến đổi Fourier và đối ngẫu Pontryagin
 
-Biến đổi Fourier đổi "vị trí" thành "tần số" — một tín hiệu rất hẹp trong thời gian (xung nhọn) sẽ trải rộng trong miền tần số, và ngược lại. Về mặt cấu trúc, **đối ngẫu Pontryagin** nói rằng một nhóm abel compact địa phương $$G$$ được khôi phục từ nhóm các đặc trưng
+Biến đổi Fourier đổi "vị trí" thành "tần số": một tín hiệu rất hẹp trong thời gian (xung nhọn) sẽ trải rộng trong miền tần số, và ngược lại. Về mặt cấu trúc, **đối ngẫu Pontryagin** nói rằng một nhóm abel compact địa phương $$G$$ được khôi phục từ nhóm các đặc trưng
 
 $$
 \widehat G = \mathrm{Hom}(G,S^1)
 $$
 
-qua đẳng cấu tự nhiên $$G\cong\widehat{\widehat G}$$. Nhóm rời rạc đối ngẫu với nhóm compact và ngược lại (chẳng hạn vòng tròn $$S^1$$ đối ngẫu với tập số nguyên $$\mathbb{Z}$$ — đó chính là lý do hàm tuần hoàn khai triển thành chuỗi Fourier rời rạc.). Đây là nền tảng cấu trúc của giải tích điều hòa cổ điển, và là khuôn mẫu cho ý "không gian ↔ hàm trên đối ngẫu".
+qua đẳng cấu tự nhiên $$G\cong\widehat{\widehat G}$$. Nhóm rời rạc đối ngẫu với nhóm compact và ngược lại (chẳng hạn vòng tròn $$S^1$$ đối ngẫu với tập số nguyên $$\mathbb{Z}$$. Đó chính là lý do hàm tuần hoàn khai triển thành chuỗi Fourier rời rạc). Đây là nền tảng cấu trúc của giải tích điều hòa cổ điển, và là khuôn mẫu cho ý "không gian ↔ hàm trên đối ngẫu".
 
 ### Video ngắn: Biến đổi Legendre: điểm và tiếp tuyến
 
@@ -97,7 +97,7 @@ $$
 
 ### Gelfand và hình học đại số
 
-**Đối ngẫu Gelfand** (ý chính): mỗi không gian Hausdorff compact tương ứng với C*-đại số giao hoán các hàm liên tục trên nó, và không gian được khôi phục như phổ các đặc trưng của đại số. **Hình học đại số** ghép vành giao hoán với lược đồ affine qua $$\mathrm{Spec}$$: đại số hàm ↔ không gian hình học (điểm của không gian ứng với iđêan cực đại của vành hàm.). Hình học không giao hoán cố ý giữ lại phía đại số ngay cả khi không còn không gian cổ điển nào.
+**Đối ngẫu Gelfand** (ý chính): mỗi không gian Hausdorff compact tương ứng với C*-đại số giao hoán các hàm liên tục trên nó, và không gian được khôi phục như phổ các đặc trưng của đại số. **Hình học đại số** ghép vành giao hoán với lược đồ affine qua $$\mathrm{Spec}$$: đại số hàm ↔ không gian hình học (điểm của không gian ứng với iđêan cực đại của vành hàm). Hình học không giao hoán cố ý giữ lại phía đại số ngay cả khi không còn không gian cổ điển nào.
 
 ### Galois và thứ tự
 
@@ -151,9 +151,9 @@ Chất cách điện tôpô, anyon và việc khớp dị thường (anomaly mat
 
 ### Giải thích: hai phép tính tay cho thấy sức mạnh của nguyên lý đối ngẫu
 
-Để đối ngẫu không chỉ là một triết lý trừu tượng, hãy tự tay thực hiện hai phép tính rất gọn — một của hình học, một của vật lý thống kê — nơi đối ngẫu giải bài toán chỉ trong vài dòng.
+Để đối ngẫu không chỉ là một triết lý trừu tượng, hãy tự tay thực hiện hai phép tính rất gọn, một của hình học, một của vật lý thống kê, nơi đối ngẫu giải bài toán chỉ trong vài dòng.
 
-1. **Đa diện đối ngẫu và bất biến Euler:** Xét khối lập phương với $$(V, E, F) = (8, 12, 6)$$ (8 đỉnh, 12 cạnh, 6 mặt). Đặt đúng 1 đỉnh mới vào tâm của mỗi mặt lập phương, rồi nối hai đỉnh mới nếu hai mặt tương ứng chung cạnh — ta thu được **khối bát diện đều** với $$(V', E', F') = (6, 12, 8)$$.
+1. **Đa diện đối ngẫu và bất biến Euler:** Xét khối lập phương với $$(V, E, F) = (8, 12, 6)$$ (8 đỉnh, 12 cạnh, 6 mặt). Đặt đúng 1 đỉnh mới vào tâm của mỗi mặt lập phương, rồi nối hai đỉnh mới nếu hai mặt tương ứng chung cạnh, ta thu được **khối bát diện đều** với $$(V', E', F') = (6, 12, 8)$$.
    - Đỉnh và mặt hoán đổi vai trò: $$V' = F = 6$$, $$F' = V = 8$$, còn số cạnh giữ nguyên $$E' = E = 12$$.
    - Đặc trưng Euler bất biến: $$V - E + F = 8 - 12 + 6 = 2 = 6 - 12 + 8 = V' - E' + F'$$.
    - Lấy đối ngẫu thêm một lần nữa (tâm 8 mặt bát diện đều), ta quay về đúng khối lập phương ($$D^2 = \mathrm{id}$$).
@@ -165,7 +165,7 @@ Chất cách điện tôpô, anyon và việc khớp dị thường (anomaly mat
    \sinh(2K)\,\sinh(2K^*) = 1.
    $$
 
-   Nếu mô hình có **duy nhất một điểm chuyển pha** $$K_c$$, thì ảnh đối ngẫu của nó cũng phải là điểm chuyển pha, suy ra $$K_c$$ buộc phải là **điểm tự đối ngẫu** $$K_c = K_c^*$$ Giải tay ngay lập tức:
+   Nếu mô hình có **duy nhất một điểm chuyển pha** $$K_c$$, thì ảnh đối ngẫu của nó cũng phải là điểm chuyển pha, suy ra $$K_c$$ buộc phải là **điểm tự đối ngẫu** $$K_c = K_c^*$$. Giải tay ngay lập tức:
 
    $$
    \sinh(2K_c) = 1
@@ -183,7 +183,7 @@ Chất cách điện tôpô, anyon và việc khớp dị thường (anomaly mat
    \frac{k_B T_c}{J} = \frac{2}{\ln(1 + \sqrt{2})} \approx 2.269.
    $$
 
-Ba năm sau, Lars Onsager mới giải chính xác toàn bộ mô hình Ising 2D bằng công trình khổng lồ — và nhiệt độ tới hạn khớp đến từng chữ số với phép tính 3 dòng bằng đối ngẫu ở trên.
+Ba năm sau, Lars Onsager mới giải chính xác toàn bộ mô hình Ising 2D bằng công trình khổng lồ, và nhiệt độ tới hạn khớp đến từng chữ số với phép tính 3 dòng bằng đối ngẫu ở trên.
 
 ## 7. Vì sao đối ngẫu thay đổi cách làm việc
 
@@ -251,7 +251,7 @@ AdS/CFT                 hấp dẫn bulk ↔ QFT biên
 - **Bài liên quan:** [Pontryagin & Fourier]({{ site.baseurl }}/contents/vi/chapter06/06_16_Pontryagin_Fourier_Duality/), [bài ngắn về Witten]({{ site.baseurl }}/contents/vi/chapter06/06_17_Witten_Physics_Math/)  
 - **Bài thực hành:** [Vẽ từ điển đối ngẫu]({{ site.baseurl }}/contents/vi/chapter07/07_10_Explore_Duality_Dictionary/)  
 - **Thói quen nên có:** ghi ba cột: *cặp đối ngẫu / đổi gì / định lý hay giả thuyết*.  
-- **Câu hỏi thảo luận:** Lý thuyết chỉ số có phải là một phép đối ngẫu không? (Chỉ số giải tích = chỉ số tôpô là một *đẳng thức giữa hai bất biến*; gần với đối ngẫu, nhưng không phải là tương đương giữa hai lý thuyết.)
+- **Câu hỏi thảo luận:** Lý thuyết chỉ số có phải là một phép đối ngẫu không? (Chỉ số giải tích = chỉ số tôpô là một *đẳng thức giữa hai bất biến*; gần với đối ngẫu, nhưng không phải là tương đương giữa hai lý thuyết).
 
 ## Video tham khảo
 

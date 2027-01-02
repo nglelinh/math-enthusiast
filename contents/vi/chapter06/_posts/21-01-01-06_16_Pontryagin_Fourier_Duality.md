@@ -8,9 +8,9 @@ categories:
 - chapter06
 lesson_type: bridge
 ---
-Khi bạn nhấn một hợp âm trên phím đàn piano, tai người nghe thấy một sóng âm phức tạp rung động theo thời gian, nhưng bản nhạc trên giá lại ghi ra ba nốt nhạc rời rạc ở ba tần số cố định. Trong toán học và kỹ thuật, ta học tới ba phiên bản khác nhau của ý tưởng tách sóng đó: *chuỗi Fourier* cho hàm tuần hoàn, *biến đổi Fourier tích phân* cho hàm trên đường thẳng thực, và *biến đổi Fourier rời rạc (DFT/FFT)* cho mảng số trên máy tính. Thoạt trông chúng giống như ba công thức riêng rẽ với ba cách viết khác nhau — cho tới khi ta nhận ra cả ba thực chất chỉ là ba gương mặt của **một định lý duy nhất**: **đối ngẫu Pontryagin**.
+Khi ta nhấn một hợp âm trên phím đàn piano, tai người nghe thấy một sóng âm phức tạp rung động theo thời gian, nhưng bản nhạc trên giá lại ghi ra ba nốt nhạc rời rạc ở ba tần số cố định. Trong toán học và kỹ thuật, ta học tới ba phiên bản khác nhau của ý tưởng tách sóng đó: *chuỗi Fourier* cho hàm tuần hoàn, *biến đổi Fourier tích phân* cho hàm trên đường thẳng thực, và *biến đổi Fourier rời rạc (DFT/FFT)* cho mảng số trên máy tính. Thoạt trông chúng giống như ba công thức riêng rẽ với ba cách viết khác nhau, cho tới khi ta nhận ra cả ba thực chất chỉ là ba gương mặt của **một định lý duy nhất**: **đối ngẫu Pontryagin**.
 
-Trước khi bước vào những phép đối ngẫu siêu trừu tượng như nguyên lý toàn ảnh (AdS/CFT) hay nhóm đối ngẫu trong chương trình Langlands, biến đổi Fourier chính là phép đối ngẫu thân thuộc và có chứng minh trọn vẹn nhất mà người học toán–kỹ thuật nào cũng chạm tới. Định lý Pontryagin khẳng định rằng mọi nhóm abel compact địa phương $$G$$ đều có thể khôi phục nguyên vẹn từ nhóm các "sóng thuần túy" (đặc trưng — *character*) sống trên nó. Bài liên kết này gắn trực giác không gian đối ngẫu từ [Đối ngẫu như một nguyên lý]({{ site.baseurl }}/contents/vi/chapter06/06_12_Duality_Principle/) với thế giới tần số trong xử lý tín hiệu, phương trình đạo hàm riêng và lý thuyết số — đủ sâu để thấy sự thống nhất tuyệt đẹp mà không cần một giáo trình giải tích điều hòa dày cộm.
+Trước khi bước vào những phép đối ngẫu siêu trừu tượng như nguyên lý toàn ảnh (AdS/CFT) hay nhóm đối ngẫu trong chương trình Langlands, biến đổi Fourier chính là phép đối ngẫu thân thuộc và có chứng minh trọn vẹn nhất mà người học toán–kỹ thuật nào cũng chạm tới. Định lý Pontryagin khẳng định rằng mọi nhóm abel compact địa phương $$G$$ đều có thể khôi phục nguyên vẹn từ nhóm các "sóng thuần túy" (đặc trưng — *character*) sống trên nó. Bài liên kết này gắn trực giác không gian đối ngẫu từ [Đối ngẫu như một nguyên lý]({{ site.baseurl }}/contents/vi/chapter06/06_12_Duality_Principle/) với thế giới tần số trong xử lý tín hiệu, phương trình đạo hàm riêng và lý thuyết số, đủ sâu để thấy sự thống nhất mà không cần một giáo trình giải tích điều hòa dày cộm.
 
 ---
 
@@ -42,7 +42,7 @@ $$
 
 là một **đẳng cấu nhóm tô pô**. Lấy đối ngẫu hai lần thì trở về nhóm ban đầu.
 
-**Rời rạc ↔ compact.** Nếu $$G$$ rời rạc thì $$\widehat G$$ compact (và ngược lại, dưới các giả thiết chuẩn). Trực giác rất đẹp: miền thời gian rời rạc (lấy mẫu theo từng bước nguyên $$\mathbb{Z}$$) khiến các tần số chênh nhau một số nguyên lần trở nên không phân biệt được (hiện tượng *aliasing*), nên miền tần số cuộn tròn lại thành một đường tròn compact $$S^1$$ Một nhóm abel hữu hạn đẳng cấu với nhóm đối ngẫu của nó (nhưng không theo cách chính tắc); nhóm đối ngẫu vẫn là nhóm các đặc trưng.
+**Rời rạc ↔ compact.** Nếu $$G$$ rời rạc thì $$\widehat G$$ compact (và ngược lại, dưới các giả thiết chuẩn). Trực giác rất đẹp: miền thời gian rời rạc (lấy mẫu theo từng bước nguyên $$\mathbb{Z}$$) khiến các tần số chênh nhau một số nguyên lần trở nên không phân biệt được (hiện tượng *aliasing*), nên miền tần số cuộn tròn lại thành một đường tròn compact $$S^1$$. Một nhóm abel hữu hạn đẳng cấu với nhóm đối ngẫu của nó (nhưng không theo cách chính tắc); nhóm đối ngẫu vẫn là nhóm các đặc trưng.
 
 ---
 
@@ -80,7 +80,7 @@ Hãy tự tay kiểm tra toàn bộ cơ chế đối ngẫu Pontryagin trên nh�
    - Nhân từng điểm hai vector phổ: $$\widehat{f}\cdot\widehat{g} = (3\cdot 2,\ (1-2i)\cdot 0,\ (-1)\cdot 2,\ (1+2i)\cdot 0) = (6, 0, -2, 0)$$.
 4. **Biến đổi ngược về $$G$$:** Áp dụng công thức ngược $$(f*g)(n) = \frac{1}{4}\sum_{k=0}^3 (\widehat{f}\widehat{g})(k)\,i^{kn}$$:
    - $$n=0:\ \tfrac{1}{4}(6 - 2) = 1$$; $$n=1:\ \tfrac{1}{4}(6 + 2) = 2$$; $$n=2:\ \tfrac{1}{4}(6 - 2) = 1$$; $$n=3:\ \tfrac{1}{4}(6 + 2) = 2$$.
-   Trùng khít từng con số $$(1, 2, 1, 2)$$ Lý do toán học ẩn sau phép màu này chỉ gói gọn trong một dòng: $$\overline{\chi_k(m + r)} = \overline{\chi_k(m)}\,\overline{\chi_k(r)}$$ tách rời hai tổng lồng nhau thành tích hai tổng độc lập.
+   Trùng khít từng con số $$(1, 2, 1, 2)$$. Lý do toán học ẩn sau sự trùng khớp này chỉ gói gọn trong một dòng: $$\overline{\chi_k(m + r)} = \overline{\chi_k(m)}\,\overline{\chi_k(r)}$$ tách rời hai tổng lồng nhau thành tích hai tổng độc lập.
 
 Đó là lý do Fourier giúp giải phương trình đạo hàm riêng và lọc tín hiệu: một phép toán khó ở phía này trở thành phép nhân đơn giản ở phía kia. Chẳng hạn, làm mờ một bức ảnh bằng bộ lọc Gauss trong miền không gian đòi hỏi phép tích chập nặng nề; nhưng sang miền tần số đối ngẫu, ta chỉ việc *nhân từng điểm* phổ ảnh với một đường cong Gauss rồi biến đổi ngược lại.
 

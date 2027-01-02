@@ -8,17 +8,17 @@ categories:
 - chapter06
 lesson_type: profile
 ---
-Tháng 8 năm 1990, tại Đại hội Toán học Thế giới ở Kyoto, cả hội trường lặng đi khi **Huy chương Fields** — giải thưởng danh giá nhất của toán học thuần túy — được trao cho một nhà vật lý lý thuyết: **Edward Witten** (Viện Nghiên cứu Cao cấp Princeton, IAS). Trong suốt thế kỷ XX, toán học và vật lý đôi khi giống hai người hàng xóm nói hai thứ tiếng khác nhau: một bên đòi hỏi mọi bước chứng minh phải khớp kín kẽ, bên kia lại sẵn sàng nhảy qua vực sâu bằng trực giác vật lý để chạm tới chân lý tự nhiên. Witten đã làm một điều hiếm có trong lịch sử khoa học hiện đại: ông lắng nghe những phép đối ngẫu táo bạo của lý thuyết trường lượng tử và lý thuyết dây, rồi dịch chúng thành những bài toán hình học và tô pô sắc nét đến mức cộng đồng toán học phải vẽ lại cả bản đồ nghiên cứu suốt ba thập kỷ sau đó.
+Tháng 8 năm 1990, tại Đại hội Toán học Thế giới ở Kyoto, cả hội trường lặng đi khi **Huy chương Fields**, giải thưởng danh giá nhất của toán học thuần túy, được trao cho một nhà vật lý lý thuyết: **Edward Witten** (Viện Nghiên cứu Cao cấp Princeton, IAS). Trong suốt thế kỷ XX, toán học và vật lý đôi khi giống hai người hàng xóm nói hai thứ tiếng khác nhau: một bên đòi hỏi mọi bước chứng minh phải khớp kín kẽ, bên kia lại sẵn sàng nhảy qua vực sâu bằng trực giác vật lý để chạm tới chân lý tự nhiên. Witten đã làm một điều hiếm có trong lịch sử khoa học hiện đại: ông lắng nghe những phép đối ngẫu táo bạo của lý thuyết trường lượng tử và lý thuyết dây, rồi dịch chúng thành những bài toán hình học và tô pô sắc nét đến mức cộng đồng toán học phải vẽ lại cả bản đồ nghiên cứu suốt ba thập kỷ sau đó.
 
-Đây là một **chân dung ngắn** về phương pháp làm việc của Witten trong **nhánh đối ngẫu** của tuyển tập — không phải tiểu sử cá nhân, và cũng không phải giáo trình lý thuyết trường lượng tử. Điều ta muốn giữ lại sau bài này không phải là hào quang quanh một cái tên, mà là *cách một trực giác vật lý biến thành cấu trúc toán học chặt chẽ*.
+Đây là một **chân dung ngắn** về phương pháp làm việc của Witten trong **nhánh đối ngẫu** của tuyển tập, không phải tiểu sử cá nhân, và cũng không phải giáo trình lý thuyết trường lượng tử. Điều ta muốn giữ lại sau bài này không phải là hào quang quanh một cái tên, mà là *cách một trực giác vật lý biến thành cấu trúc toán học chặt chẽ*.
 
 ---
 
 ## 1. Vì sao một nhà vật lý xuất hiện trong một tuyển tập toán
 
-Lịch sử giao thoa giữa hình học và vật lý vốn đã rất dài: thuyết tương đối rộng của Einstein đưa hình học Riemann lên sân khấu trung tâm, còn lý thuyết trường chuẩn (gauge) và lý thuyết chỉ số Atiyah–Singer kéo giải tích, tô pô và vật lý hạt lại gần nhau. Nhưng bước ngoặt từ thập niên 1980 mang một sắc thái hoàn toàn mới: **lý thuyết trường lượng tử và lý thuyết dây** bắt đầu sinh ra hàng loạt *từ điển dạng giả thuyết* vô cùng cụ thể — hàm tương quan ứng với số giao của các đa tạp con, đối ngẫu vật lý ứng với tương đương phạm trù, còn dị thường lượng tử ứng với chỉ số tô pô của toán tử vi phân.
+Lịch sử giao thoa giữa hình học và vật lý vốn đã rất dài: thuyết tương đối rộng của Einstein đưa hình học Riemann lên sân khấu trung tâm, còn lý thuyết trường chuẩn (gauge) và lý thuyết chỉ số Atiyah–Singer kéo giải tích, tô pô và vật lý hạt lại gần nhau. Nhưng bước ngoặt từ thập niên 1980 mang một sắc thái hoàn toàn mới: **lý thuyết trường lượng tử và lý thuyết dây** bắt đầu sinh ra hàng loạt *từ điển dạng giả thuyết* vô cùng cụ thể: hàm tương quan ứng với số giao của các đa tạp con, đối ngẫu vật lý ứng với tương đương phạm trù, còn dị thường lượng tử ứng với chỉ số tô pô của toán tử vi phân.
 
-Hãy lấy ví dụ nổi tiếng nhất dẫn tới Huy chương Fields 1990: năm 1984, nhà toán học Vaughan Jones bất ngờ tìm ra một đa thức mới (đa thức Jones) giúp phân biệt hai nút thắt trong không gian 3 chiều. Khi mới xuất hiện, công thức tổ hợp của đa thức Jones trông như một phép tính đại số thuần túy, khó thấy ý nghĩa hình học 3 chiều của nó ở đâu. Đến năm 1989, Witten chỉ ra rằng nếu ta xét lý thuyết trường lượng tử tô pô **Chern–Simons** trong không gian 3 chiều, rồi tính giá trị kỳ vọng của một "vòng Wilson" chạy dọc theo chính sợi dây thắt nút đó, kết quả thu được *chính là đa thức Jones* — đồng thời tự động mở rộng sang bất kỳ đa tạp 3 chiều cong nào.
+Hãy lấy ví dụ nổi tiếng nhất dẫn tới Huy chương Fields 1990: năm 1984, nhà toán học Vaughan Jones tìm ra một đa thức mới (đa thức Jones) giúp phân biệt hai nút thắt trong không gian 3 chiều. Khi mới xuất hiện, công thức tổ hợp của đa thức Jones trông như một phép tính đại số thuần túy, khó thấy ý nghĩa hình học 3 chiều của nó ở đâu. Đến năm 1989, Witten chỉ ra rằng nếu ta xét lý thuyết trường lượng tử tô pô **Chern–Simons** trong không gian 3 chiều, rồi tính giá trị kỳ vọng của một "vòng Wilson" chạy dọc theo chính sợi dây thắt nút đó, kết quả thu được *chính là đa thức Jones*, đồng thời tự động mở rộng sang bất kỳ đa tạp 3 chiều cong nào.
 
 ### Giải thích: làm sao một TQFT lại "đếm" được hình dáng không gian?
 
@@ -32,10 +32,10 @@ Hãy chọn ví dụ cụ thể nhỏ nhất: lấy $$A = \mathbb{C}e_1 \oplus \
    $$
 2. **Tính hàm phân hoạch $$Z(\Sigma_g)$$ cho mặt cong kín có $$g$$ lỗ bằng cách nhân $$H$$ đúng $$g$$ lần rồi lấy vết $$\theta$$:**
    - **Mặt cầu $$S^2$$ ($$g=0$$ lỗ):** $$Z(S^2) = \theta(1) = \theta(e_1 + e_2) = 1 + \frac{1}{2} = \frac{3}{2}$$.
-   - **Mặt xuyến $$T^2$$ ($$g=1$$ lỗ):** $$Z(T^2) = \theta(H) = \theta(e_1 + 2e_2) = 1 + 2\cdot\frac{1}{2} = 2$$ (đúng bằng $$\dim A = 2$$ — một định lý tổng quát của mọi TQFT: hàm phân hoạch trên mặt xuyến luôn đếm số chiều không gian trạng thái.).
+   - **Mặt xuyến $$T^2$$ ($$g=1$$ lỗ):** $$Z(T^2) = \theta(H) = \theta(e_1 + 2e_2) = 1 + 2\cdot\frac{1}{2} = 2$$ (đúng bằng $$\dim A = 2$$, một định lý tổng quát của mọi TQFT: hàm phân hoạch trên mặt xuyến luôn đếm số chiều không gian trạng thái).
    - **Mặt 2 lỗ $$\Sigma_2$$ ($$g=2$$):** $$H^2 = (e_1 + 2e_2)^2 = e_1 + 4e_2 \implies Z(\Sigma_2) = \theta(e_1 + 4e_2) = 1 + 4\cdot\frac{1}{2} = 3$$.
    - **Tổng quát mặt $$g$$ lỗ:** $$Z(\Sigma_g) = 1 + 2^{g-1}$$.
-3. **Nhìn ra nguyên lý:** Chỉ từ một phép nhân đại số cực nhỏ, ta thu được một hàm phân hoạch $$Z(\Sigma_g)$$ không hề biết mặt cong to hay nhỏ, méo hay tròn — nó **chỉ phụ thuộc vào số lỗ $$g$$**. Ở chiều 3 (Chern–Simons) và chiều 4 (Donaldson–Witten), Witten nâng đúng tư duy "cắt–dán–lấy vết" này lên để sinh ra các bất biến nút và bất biến đa tạp 4 chiều.
+3. **Nhìn ra nguyên lý:** Chỉ từ một phép nhân đại số cực nhỏ, ta thu được một hàm phân hoạch $$Z(\Sigma_g)$$ không hề biết mặt cong to hay nhỏ, méo hay tròn: nó **chỉ phụ thuộc vào số lỗ $$g$$**. Ở chiều 3 (Chern–Simons) và chiều 4 (Donaldson–Witten), Witten nâng đúng tư duy "cắt–dán–lấy vết" này lên để sinh ra các bất biến nút và bất biến đa tạp 4 chiều.
 
 Vai trò đặc biệt của Witten nằm ở khả năng biến những trực giác như vậy thành **các chương trình toán học** có mục tiêu hình học rõ ràng. Các cộng sự và thế hệ nhà toán học sau đó đã chứng minh chặt chẽ được nhiều mảng rất lớn; chính phương pháp tư duy "dịch vật lý thành cấu trúc hình học" ấy có ảnh hưởng lâu dài hơn bất kỳ một bài báo riêng lẻ nào.
 
@@ -57,9 +57,9 @@ Vai trò đặc biệt của Witten nằm ở khả năng biến những trực 
 | Liên kết Langlands hình học | Đối ngẫu S của lý thuyết $$\mathcal N=4$$ SYM → phạm trù trên không gian moduli Hitchin | [Langlands hình học và đối ngẫu S]({{ site.baseurl }}/contents/vi/chapter06/06_15_Geometric_Langlands_SDuality/) |
 | Trực giác về chỉ số / dị thường | Toán tử Dirac, lớp đặc trưng | [Atiyah–Singer]({{ site.baseurl }}/contents/vi/chapter08/08_11_Atiyah_Singer_Index/) |
 
-Một điểm rất đáng chú ý ở bảng trên là sự lặp lại của cùng một nhịp điệu. Chẳng hạn, với **tô pô 4 chiều**: vào thập niên 1980, Simon Donaldson dùng phương trình Yang–Mills phi tuyến rất khó để phân biệt các cấu trúc trơn khác nhau trên cùng một không gian 4 chiều. Đến năm 1994, Nathan Seiberg và Edward Witten dùng đối ngẫu điện–từ trong lý thuyết trường siêu đối xứng để đưa ra một hệ phương trình đơn giản hơn hẳn (phương trình Seiberg–Witten) — vẫn thu được sức mạnh phân biệt tương đương, nhưng việc tính toán trở nên nhẹ nhàng hơn rất nhiều.
+Một điểm rất đáng chú ý ở bảng trên là sự lặp lại của cùng một nhịp điệu. Chẳng hạn, với **tô pô 4 chiều**: vào thập niên 1980, Simon Donaldson dùng phương trình Yang–Mills phi tuyến rất khó để phân biệt các cấu trúc trơn khác nhau trên cùng một không gian 4 chiều. Đến năm 1994, Nathan Seiberg và Edward Witten dùng đối ngẫu điện–từ trong lý thuyết trường siêu đối xứng để đưa ra một hệ phương trình đơn giản hơn hẳn (phương trình Seiberg–Witten), vẫn thu được sức mạnh phân biệt tương đương, nhưng việc tính toán trở nên nhẹ nhàng hơn rất nhiều.
 
-Bạn **không** cần thành thạo tất cả các lý thuyết này. Điều quan trọng là nhận ra **khuôn mẫu chung**: phép đối ngẫu hoặc tích phân đường → phạm trù hoặc bất biến hình học → một chương trình chứng minh định lý.
+Ta **không** cần thành thạo tất cả các lý thuyết này. Điều quan trọng là nhận ra **khuôn mẫu chung**: phép đối ngẫu hoặc tích phân đường → phạm trù hoặc bất biến hình học → một chương trình chứng minh định lý.
 
 ### Video ngắn: Ngoặc Kauffman của nút ba lá
 
@@ -73,9 +73,9 @@ Video dài khoảng 3 phút 18 giây. Nội dung: tách mỗi chỗ bắt chéo 
 
 ## 3. Ví dụ cụ thể: Kapustin–Witten
 
-Trong nhánh đối ngẫu của tuyển tập, một trong những cây cầu ngoạn mục nhất là công trình năm 2006 của **Anton Kapustin và Edward Witten**. Ở toán học thuần túy, *chương trình Langlands hình học* đặt ra một câu hỏi đầy tham vọng: liệu có một sự tương đương sâu sắc giữa hai thế giới trông chẳng liên quan gì nhau trên cùng một mặt Riemann $$C$$ — một bên là các phân thớ phẳng gắn với nhóm đối ngẫu $$G^\vee$$, bên kia là các bó ($$D$$-module) sống trên không gian moduli các phân thớ chính của nhóm $$G$$?
+Trong nhánh đối ngẫu của tuyển tập, một trong những cây cầu quan trọng nhất là công trình năm 2006 của **Anton Kapustin và Edward Witten**. Ở toán học thuần túy, *chương trình Langlands hình học* đặt ra một câu hỏi đầy tham vọng: liệu có một sự tương đương sâu sắc giữa hai thế giới trông chẳng liên quan gì nhau trên cùng một mặt Riemann $$C$$: một bên là các phân thớ phẳng gắn với nhóm đối ngẫu $$G^\vee$$, bên kia là các bó ($$D$$-module) sống trên không gian moduli các phân thớ chính của nhóm $$G$$?
 
-Kapustin và Witten đề xuất đặt cả hai thế giới đó vào cùng một mái nhà vật lý: xét lý thuyết trường chuẩn siêu đối xứng $$\mathcal N=4$$ Yang–Mills trong không–thời gian 4 chiều (đã được "xoắn" tô pô), rồi thu gọn hai chiều không gian thành một đường cong (mặt Riemann) $$C$$. Khi đó, **đối ngẫu S điện–từ** — phép hoán đổi điện tích và từ tích, đồng thời lật ngược hằng số ghép mạnh $$g$$ thành yếu $$1/g$$ — tự động hoán đổi nhóm chuẩn $$G$$ với nhóm đối ngẫu Langlands $$G^\vee$$. Ở chiều 2 sau khi thu gọn, phép đối ngẫu ấy biến thành **đối xứng gương** giữa hai mô hình trên không gian moduli Hitchin.
+Kapustin và Witten đề xuất đặt cả hai thế giới đó vào cùng một mái nhà vật lý: xét lý thuyết trường chuẩn siêu đối xứng $$\mathcal N=4$$ Yang–Mills trong không–thời gian 4 chiều (đã được "xoắn" tô pô), rồi thu gọn hai chiều không gian thành một đường cong (mặt Riemann) $$C$$. Khi đó, **đối ngẫu S điện–từ**, phép hoán đổi điện tích và từ tích, đồng thời lật ngược hằng số ghép mạnh $$g$$ thành yếu $$1/g$$, tự động hoán đổi nhóm chuẩn $$G$$ với nhóm đối ngẫu Langlands $$G^\vee$$. Ở chiều 2 sau khi thu gọn, phép đối ngẫu ấy biến thành **đối xứng gương** giữa hai mô hình trên không gian moduli Hitchin.
 
 **Những điều cần nhớ:**
 

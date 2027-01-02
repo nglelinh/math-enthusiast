@@ -123,7 +123,7 @@ $$
 \pi^\top = \pi^\top \bigl(\alpha P + (1-\alpha)ve^\top\bigr)
 $$
 
-for damping $$\alpha\in(0,1)$$ and personalization vector $$v$$ (the Google-style teleport fixes dangling nodes and enforces uniqueness of the stationary distribution). This is an eigenvector/Markov-chain fact, not magic. Changing the edge set, the teleport, or the crawl snapshot changes ranks—another reminder that **the graph is a modeling choice**.
+for damping $$\alpha\in(0,1)$$ and personalization vector $$v$$ (the Google-style teleport fixes dangling nodes and enforces uniqueness of the stationary distribution). This is an eigenvector/Markov-chain fact, nothing mysterious. Changing the edge set, the teleport, or the crawl snapshot changes ranks—another reminder that **the graph is a modeling choice**.
 
 ---
 

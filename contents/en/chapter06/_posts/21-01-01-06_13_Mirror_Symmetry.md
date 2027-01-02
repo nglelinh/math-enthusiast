@@ -16,7 +16,7 @@ That shockwave launched **Mirror Symmetry**. Born as a string-theory surprise—
 
 ## 1. Where the idea came from
 
-In the late 1980s–90s, string compactifications on Calabi–Yau threefolds predicted that certain **worldsheet** theories labeled by different geometries gave matching correlation functions. The matching suggested a **mirror map**: complex structure moduli of $$X$$ pair with Kähler moduli of a dual $$\check X$$, and vice versa. Enumerative counts of holomorphic curves on one side matched period integrals / variation of Hodge structure on the other—astonishing computational leverage.
+In the late 1980s–90s, string compactifications on Calabi–Yau threefolds predicted that certain **worldsheet** theories labeled by different geometries gave matching correlation functions. The matching suggested a **mirror map**: complex structure moduli of $$X$$ pair with Kähler moduli of a dual $$\check X$$, and vice versa. Enumerative counts of holomorphic curves on one side matched period integrals / variation of Hodge structure on the other, with strong computational leverage.
 
 Mathematics asked: *what theorem is hiding under the physics dictionary?* Two answers dominate modern culture.
 

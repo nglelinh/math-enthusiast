@@ -27,7 +27,7 @@ You can verify the most famous collision in 4D topology using first-year linear 
      $$
      Q_{S^2 \times S^2} = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}.
      $$
-2. **The remarkable $$E_8$$ matrix:** Lie theory provides a famous $$8\times 8$$ integer symmetric matrix (the $$E_8$$ Cartan matrix): every diagonal entry is $$2$$, off-diagonal entries are $$0$$ or $$-1$$, it is positive definite ($$v^T E_8 v > 0$$ for all $$v \neq 0$$), and $$\det(E_8) = 1$$.
+2. **The $$E_8$$ matrix:** Lie theory provides a famous $$8\times 8$$ integer symmetric matrix (the $$E_8$$ Cartan matrix): every diagonal entry is $$2$$, off-diagonal entries are $$0$$ or $$-1$$, it is positive definite ($$v^T E_8 v > 0$$ for all $$v \neq 0$$), and $$\det(E_8) = 1$$.
 3. **A one-line parity check by hand:** For *any* integer vector $$v = (v_1, \dots, v_8)^T \in \mathbb{Z}^8$$,
    $$
    v^T E_8 v = \sum_{i=1}^8 2 v_i^2 + 2\sum_{i < j} (E_8)_{ij}\,v_i v_j \in 2\mathbb{Z} \quad (\text{always EVEN!}).
