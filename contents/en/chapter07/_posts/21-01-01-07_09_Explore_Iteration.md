@@ -230,7 +230,7 @@ Submit the proposal before major coding so the question is not reverse-engineere
 
 ---
 
-## 8. Common confusions
+## 8. Checking some claims
 
 1. **“I checked to $$10^{18}$$, so Collatz is true.”** — Strong evidence for the range checked; not a proof for all $$n$$.  
 2. **“The rule is random.”** — Fully deterministic; orbit statistics can still look irregular.  

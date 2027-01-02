@@ -196,7 +196,7 @@ Using the formula for $$V_n$$, plot or tabulate unit-ball volume for $$n=1,\ldot
 
 ---
 
-## 5. Common confusions
+## 5. Checking some claims
 
 1. **“Hexagonal packing is only locally optimal.”** — In 2D it is globally optimal among all packings.  
 2. **“Viazovska solved packing in every dimension.”** — 8 and (with coauthors) 24; not all $$n$$.  

@@ -188,7 +188,7 @@ Explain the failure mode of the misleading one.
 
 ---
 
-## 5. Common confusions
+## 5. Checking some claims
 
 1. **“The fourth dimension is time, full stop.”** — Physics uses 4D spacetime with a different metric; Euclidean $$\mathbb{R}^4$$ is a separate object.  
 2. **“If I cannot visualize it, it is not rigorous.”** — Coordinates are the rigor.  

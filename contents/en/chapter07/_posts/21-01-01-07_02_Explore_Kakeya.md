@@ -192,7 +192,7 @@ Imagine tubes of length $$1$$ and radius $$\delta$$. Rough volume of one tube is
 
 ---
 
-## 5. Common confusions
+## 5. Checking some claims
 
 1. **“Measure zero means the set is tiny in every sense.”** — Dimension can still be full.  
 2. **“Wang–Zahl solved Kakeya in all dimensions.”** — Dimension 3 is the celebrated recent case; higher dimensions remain open in full strength.  

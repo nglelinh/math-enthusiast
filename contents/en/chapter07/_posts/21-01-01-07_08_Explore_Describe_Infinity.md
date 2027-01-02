@@ -170,7 +170,7 @@ Choose Collatz, primes, or Kakeya. Write a half page: which infinite quantifiers
 
 ---
 
-## 5. Common confusions
+## 5. Checking some claims
 
 1. **“Infinity is not a number, so math cannot talk about it.”** — Infinity is not a real number; it is many rigorous objects.  
 2. **“$$\infty+1>\infty$$ always.”** — Cardinal $$\aleph_0+1=\aleph_0$$; ordinal $$\omega+1>\omega$$.  

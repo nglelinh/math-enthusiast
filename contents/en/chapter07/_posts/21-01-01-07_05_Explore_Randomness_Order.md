@@ -160,7 +160,7 @@ Read the Green–Tao Ch.2 section on structure vs randomness (or an expository p
 
 ---
 
-## 5. Common confusions
+## 5. Checking some claims
 
 1. **“Random sets never have patterns.”** — Dense random sets have many APs with high probability.  
 2. **“Probabilistic proofs are incomplete.”** — Existence via positive probability is rigorous; it may not give algorithms.  

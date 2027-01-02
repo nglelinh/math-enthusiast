@@ -146,7 +146,7 @@ After Ch.1 on Appel–Haken, write 5–8 sentences answering: What is a proof? M
 
 ---
 
-## 5. Common confusions
+## 5. Checking some claims
 
 1. **“Four colors are always necessary.”** — Many maps need only 2 or 3; four is the worst case for planar maps.  
 2. **“Five-color needs a computer.”** — No; five is elementary. Four is the computer-assisted one.  

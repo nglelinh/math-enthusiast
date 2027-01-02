@@ -197,7 +197,7 @@ Look up (reliable source) how far twin primes or prime gaps have been tabulated.
 
 ---
 
-## 5. Common confusions
+## 5. Checking some claims
 
 1. **“Primes are random, so no theorems.”** — Random models are heuristics; PNT and Green–Tao are theorems.  
 2. **“Bounded gaps imply twin primes.”** — Gap ≤246 (or whatever current bound you cite) is not gap =2.  
