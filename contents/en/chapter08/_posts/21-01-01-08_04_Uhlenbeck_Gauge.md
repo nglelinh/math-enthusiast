@@ -8,7 +8,6 @@ categories:
 - chapter08
 lesson_type: required
 ---
-
 Dip a wire loop into soapy water and lift it gently: the soap film instantly pulls itself into a smooth surface of minimal area. Nature loves states that minimize energy. Now ask what happens when you stretch an energy-minimizing object not in ordinary three-dimensional space, but as a **physical force field** living on a curved four-dimensional manifold. Instead of spreading out evenly, the energy can suddenly collapse onto a single point—and out of that point, a microscopic **"bubble"** of energy pinches off like a tiny soap droplet detaching from the main film.
 
 The mathematician who first tamed those singular bubbles with razor-sharp analytic estimates, laying the foundation for an entire branch of geometry and mathematical physics, is **Karen Keskulla Uhlenbeck**. In **2019**, she became the **first woman** to receive the **Abel Prize**:
@@ -19,29 +18,6 @@ The mathematician who first tamed those singular bubbles with razor-sharp analyt
 Uhlenbeck’s career is the textbook portrait of mathematical infrastructure: without her theorems on compactness, bubbling, and removable singularities, Simon Donaldson’s revolution in four-manifold topology—and much of the modern dialogue between quantum field theory and geometry—could never have taken off. Official materials: [abelprize.no](https://abelprize.no/).
 
 **Lesson arc:** Key ideas (bundles, connections, curvature, geometric analysis) → Gauge theory and Yang–Mills energy → Why analysis is the bottleneck → Explanation: verifying conformal scaling in 4D and computing a 2D energy bubble by hand → Uhlenbeck’s analytic breakthroughs → Gauge fixing and moduli spaces.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to explain gauge theory’s basic objects (connections, curvature, bundles) at slogan level; describe why **compactness / bubbling / removable singularities** matter for geometric PDE; locate Uhlenbeck’s work as analytic infrastructure for gauge-theoretic topology (Donaldson and descendants); connect geometric analysis culture to minimal surfaces and geometric flows; and distinguish “physics inspiration” from “mathematical theorem about moduli spaces.”
-
-**Prerequisites.** Multivariable calculus and the idea of a manifold or surface. Linear algebra helps for “connection ≈ way to differentiate vector-valued fields.” No prior gauge theory course is assumed. Cross-links: [minimal surfaces]({{ site.baseurl }}/contents/en/chapter04/04_09_Minimal_Surfaces/), [mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [Perelman / Ricci flow]({{ site.baseurl }}/contents/en/chapter02/02_03_Perelman_Poincare/).
-
----
-
-## Key ideas: What Are Geometric Analysis and Gauge Theory, and What Do They Study?
-
-Hearing **geometric analysis** and **gauge theory** together can make an undergraduate think immediately of dense particle-physics textbooks. At heart, however, they stand on three intuitive geometric main parts:
-
-### 1. Bundles and Connections
-Picture the surface of the Earth (a manifold $$M$$). At every point on the globe, attach an "internal space"—say, a clock face or a local coordinate frame measuring a particle’s quantum phase. The collection of all these internal spaces over every point of $$M$$ is a **bundle**. The catch is that there is no built-in "12 o’clock" shared between Hanoi and New York. A **connection** $$A$$ is a rule for *parallel transport*: it tells you how to carry an internal vector smoothly along a path from one point to another without introducing arbitrary twist.
-
-### 2. Curvature and Gauge Transformations
-Hold an arrow at the North Pole, keep it "straight" according to your connection, walk down to the equator, turn left $$90^\circ$$ and walk a quarter of the way around the equator, then walk straight back to the North Pole. When you arrive, the arrow has rotated by $$90^\circ$$! That discrepancy around a closed loop is **curvature** $$F_A$$. In electromagnetism, the connection $$A$$ is the electromagnetic potential and the curvature $$F_A$$ is the electric and magnetic field ($$\mathbf{E}, \mathbf{B}$$). You are free to spin your local "12 o’clock" mark independently at every point without changing physical reality; that local change of frame is a **gauge transformation**, and gauge theory studies equations invariant under it—most famously the **Yang–Mills** equations.
-
-### 3. Geometric Analysis
-Geometric analysis uses partial differential equations (PDEs) and hard analytic estimates to uncover the global shape of spaces. Just as soap films minimize surface area, Yang–Mills connections minimize curvature energy. The job of geometric analysis is to answer: *do solutions exist? Are they smooth? And when a sequence of bounded-energy solutions degenerates, where does the energy go?*
 
 ---
 
@@ -94,7 +70,7 @@ $$
 \mathrm{YM}(A_\lambda) = \int_{\mathbb{R}^n} \lvert F_{A_\lambda}(x)\rvert^2\,dx = \int_{\mathbb{R}^n} \lambda^{-4} \lvert F_A(y)\rvert^2 \cdot \lambda^n\,dy = \lambda^{n-4}\,\mathrm{YM}(A).
 $$
 
-Look at the exponent $$n - 4$$: right at **$$n = 4$$**, $$\lambda^{4-4} = 1$$! You can squeeze a Yang–Mills field into a microscopic speck of size $$10^{-100}$$ and **its total energy does not increase by a single drop**.
+Look at the exponent $$n - 4$$: right at **$$n = 4$$**, $$\lambda^{4-4} = 1$$ You can squeeze a Yang–Mills field into a microscopic speck of size $$10^{-100}$$ and **its total energy does not increase by a single drop**.
 
 #### Step 2: Integrate a shrinking 2D bubble by hand
 To watch energy collapse into a point with your own eyes, take the 2D Sacks–Uhlenbeck harmonic-map bubble density in polar coordinates $$(r, \theta)$$:
@@ -112,7 +88,7 @@ $$
 Now plug in a tiny disk $$R = 0.01$$:
 - At $$\lambda = 1$$ (wide profile): $$E_1(B_{0.01}) \approx 4\pi \times 10^{-4}$$ (almost zero).
 - At $$\lambda = 0.01$$: $$E_{0.01}(B_{0.01}) = 2\pi$$ (half the energy has slipped inside radius $$0.01$$).
-- As $$\lambda \to 0$$: $$E_\lambda(B_{0.01}) \to 4\pi$$ — **the entire energy $$4\pi$$ (the area of the unit sphere $$S^2$$!) concentrates at the single origin**, even though at every point $$r > 0$$ the density $$e_\lambda(r) \to 0$$!
+- As $$\lambda \to 0$$: $$E_\lambda(B_{0.01}) \to 4\pi$$ — **the entire energy $$4\pi$$ (the area of the unit sphere $$S^2$$) concentrates at the single origin**, even though at every point $$r > 0$$ the density $$e_\lambda(r) \to 0$$
 
 If you cannot control those bubbles, moduli spaces are full of holes at infinity: you cannot compactify, count, or extract topological invariants. Topology needs estimates.
 
@@ -197,45 +173,9 @@ A fruitful comparison: Ricci flow deforms *metrics*; Yang–Mills studies critic
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as proof substitutes. Full ranking and notes: `research/video-research/uhlenbeck-gauge/`.
-
-**From the research pack (must-know slogans)**
-
-- First woman Abel laureate (2019): geometric PDE, gauge theory, integrable systems.
-- Key slogans: **bubbling**, removable singularities, compactness for Yang–Mills / harmonic maps.
-- Infrastructure analysis enabling gauge-theoretic topology (Donaldson program culture).
-
-**Recommended order**
-
-1. **Core** — Uhlenbeck Abel lecture — Calculus of Variations: [https://www.youtube.com/watch?v=1WepO8tFGto](https://www.youtube.com/watch?v=1WepO8tFGto).  
-2. **Core** — Bryant — Bubbles & singularities (on Uhlenbeck): [https://www.youtube.com/watch?v=EZNpi8H6q1Q](https://www.youtube.com/watch?v=EZNpi8H6q1Q).  
-3. **Orientation** — Abel Prize Interview Uhlenbeck: [https://www.youtube.com/watch?v=0fOaetX4eHM](https://www.youtube.com/watch?v=0fOaetX4eHM).  
-4. **Orientation** — Live interview Uhlenbeck: [https://www.youtube.com/watch?v=mmWdPPwSi64](https://www.youtube.com/watch?v=mmWdPPwSi64).  
-5. **History** — Abel announcement 2019: [https://www.youtube.com/watch?v=arrl_nM0T4s](https://www.youtube.com/watch?v=arrl_nM0T4s).  
-
-**Official / primary written hubs**
-
-- Abel 2019 Uhlenbeck: https://abelprize.no/abel-prize-laureates/2019  
-
-Complete URL bibliography: `research/video-research/uhlenbeck-gauge/references.md`.
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/uhlenbeck-gauge/transcripts/` · status: `research/video-research/uhlenbeck-gauge/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/uhlenbeck-gauge_1WepO8tFGto_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
 ## References
 
-
 ### Video research pack (all URLs)
-
-Complete list: `research/video-research/uhlenbeck-gauge/references.md`.
 
 1. Abel 2019 Uhlenbeck — https://abelprize.no/abel-prize-laureates/2019  
 2. Uhlenbeck Abel lecture — Calculus of Variations — https://www.youtube.com/watch?v=1WepO8tFGto  
@@ -247,7 +187,6 @@ Complete list: `research/video-research/uhlenbeck-gauge/references.md`.
 8. Celebratio Mathematica — Uhlenbeck — https://celebratio.org/Uhlenbeck_K/cover/472/  
 9. AMS Notices survey (Donaldson on Uhlenbeck PDF) — https://www.ams.org/journals/notices/201903/rnoti-p303.pdf  
 10. Wikipedia — Karen Uhlenbeck — https://en.wikipedia.org/wiki/Karen_Uhlenbeck  
-11. Research pack folder: `research/video-research/uhlenbeck-gauge/`.
 
 1. Abel Prize 2019 — citation and materials: [abelprize.no/abel-prize-laureates/2019](https://abelprize.no/abel-prize-laureates/2019).  
 2. Surveys on Yang–Mills analysis and Uhlenbeck compactness (standard geometric analysis references).  
@@ -256,15 +195,7 @@ Complete list: `research/video-research/uhlenbeck-gauge/references.md`.
 
 ---
 
-## Further directions
-
-- Compare bubbling language with singularity formation discussions in Navier–Stokes (different equations, similar scale philosophy).  
-- Exercise: critique a popular article that reduces gauge theory to “particle physics only.”  
-- Compare with a related [Fields essay]({{ site.baseurl }}/contents/en/chapter02/02_00_Overview/).  
-- Note one open analytic challenge in geometric PDE of interest to you (higher-dimensional gauge theory, singularity models, …).  
-- Next: [Furstenberg & Margulis]({{ site.baseurl }}/contents/en/chapter08/08_05_Furstenberg_Margulis/).
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Karen Uhlenbeck: Some Thoughts on the Calculus of Variations](https://www.youtube.com/watch?v=1WepO8tFGto) — The Abel Prize, English. Watch first. “Karen Uhlenbeck: Some Thoughts on the Calculus of Variations” orients the lesson’s aim: After this lecture you should be able to explain gauge theory’s basic objects (connections, curvature, bundles) at slogan level; describe why compactness / bubbling / removable sin…
 - [Robert Bryant: Limits, Bubbles, and Singularities: The fundamental ideas of Karen Uhlenbeck](https://www.youtube.com/watch?v=EZNpi8H6q1Q) — The Abel Prize, English. A second pass once the main claim is in view: After this lecture you should be able to explain gauge theory’s basic objects (connections, curvature, bundles) at slogan level; describe why compactness / bubbling / removable sin…

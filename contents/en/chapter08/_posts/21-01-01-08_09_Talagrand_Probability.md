@@ -8,8 +8,7 @@ categories:
 - chapter08
 lesson_type: required
 ---
-
-Flip a fair coin 10,000 times and no one is surprised when the number of heads lands close to 5,000. Now raise the stakes dramatically: drop 10,000 random cities on a map and measure the *length of the shortest tour* visiting them all (the Traveling Salesman Problem), or wire thousands of microscopic magnets with random competing interactions into a disordered material called a **spin glass** and measure its lowest possible energy. Those quantities are vastly more intricate than a simple sum—yet astonishingly, in thousand-dimensional space, they almost **freeze into a deterministic constant**, rarely budging far from their mean!
+Flip a fair coin 10,000 times and no one is surprised when the number of heads lands close to 5,000. Now raise the stakes dramatically: drop 10,000 random cities on a map and measure the *length of the shortest tour* visiting them all (the Traveling Salesman Problem), or wire thousands of microscopic magnets with random competing interactions into a disordered material called a **spin glass** and measure its lowest possible energy. Those quantities are vastly more intricate than a simple sum—yet astonishingly, in thousand-dimensional space, they almost **freeze into a deterministic constant**, rarely budging far from their mean.
 
 The mathematician who turned that startling phenomenon into a razor-sharp toolkit used across statistics, machine learning, computer science, and mathematical physics is **Michel Talagrand** (CNRS, Paris). In **2024**, he received the **Abel Prize**:
 
@@ -19,29 +18,6 @@ The mathematician who turned that startling phenomenon into a razor-sharp toolki
 From **concentration of measure** and **generic chaining** to a complete, rigorous proof of Giorgio Parisi’s legendary **spin-glass** formula, Talagrand revealed that high-dimensional randomness is not lawless chaos—it obeys an extraordinarily disciplined geometry. Official materials: [abelprize.no](https://abelprize.no/).
 
 **Lesson arc:** Key ideas (high-dimensional geometry, functional analysis, generic chaining and spin glasses) → Concentration of measure → Explanation: computing the 1000-dimensional orange peel, Gaussian norm concentration, and exponential tails vs. Chebyshev by hand → Applications in ML and random graphs → Spin glasses and the Parisi formula → Common confusions.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to state concentration of measure for Lipschitz functions of many independent variables at slogan level; explain why high dimension often makes observables “almost constant”; name applications in learning theory, random graphs, and high-dimensional geometry; describe spin-glass mathematics as making rigorous parts of the Parisi picture; and connect these ideas to [high-dimensional geometry]({{ site.baseurl }}/contents/en/chapter06/06_08_High_Dimensional_Geometry/) and [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/) in this collection.
-
-**Prerequisites.** Basic probability (expectation, variance, independence) and the idea of Lipschitz continuity: $$\lvert f(x)-f(y)\rvert \le L\, d(x,y)$$. Linear algebra helps for high-dimensional intuition.
-
----
-
-## Key ideas: What Are High-Dimensional Probability and Functional Analysis, and What Do They Study?
-
-Undergraduate probability lives mostly in 1 or 2 dimensions (a die roll, a 1D bell curve). Modern science—from billion-parameter neural networks and huge data matrices to statistical physics—lives in **thousands or millions of dimensions**. Three main parts unlock Talagrand’s world:
-
-### 1. High-Dimensional Geometry and Concentration of Measure
-Our 3D intuition breaks down completely at dimension $$n = 1000$$. On a high-dimensional unit sphere $$S^{n-1}$$, almost all surface area crowds tightly around the **equator** (relative to any axis you pick). Consequently, any smoothly varying (**Lipschitz**) function on the sphere is nearly constant on 99.99% of the entire sphere!
-
-### 2. Functional Analysis and Banach Spaces
-Where linear algebra studies vectors in $$\mathbb{R}^n$$ with standard Euclidean length, **functional analysis** studies (often infinite-dimensional) vector spaces equipped with diverse **norms**—called **Banach spaces**—such as spaces of continuous functions or sequences. A central question is estimating the expected maximum $$\mathbb{E}\sup_{t \in T} X_t$$ of a random process indexed by a geometric set $$T$$.
-
-### 3. Generic Chaining and Spin Glasses
-To bound $$\sup_{t \in T} X_t$$ sharply, Talagrand created **generic chaining**—covering $$T$$ by nested nets at finer and finer scales matched to the process’s geometry. Meanwhile, a **spin glass** is a disordered magnet where atoms want to align with some neighbors and anti-align with others (**frustration**), producing a rugged energy landscape packed with countless metastable valleys.
 
 ---
 
@@ -57,7 +33,7 @@ $$
 \mathbb{P}\big(\lvert f(X)-\mathbb{E} f(X)\rvert \ge t\big) \le 2 e^{-t^2/2}
 $$
 
-(up to conventional normalizations). Look closely at the right-hand side: **the dimension $$n$$ has vanished completely!** Whether you live in 10 dimensions or 10 million, a $$1$$-Lipschitz function’s fluctuations do not blow up with $$n$$.
+(up to conventional normalizations). Look closely at the right-hand side: **the dimension $$n$$ has vanished completely.** Whether you live in 10 dimensions or 10 million, a $$1$$-Lipschitz function’s fluctuations do not blow up with $$n$$.
 
 ### Explanation: The 1000-Dimensional Orange Peel and Why Exponential Tails Crush Chebyshev
 
@@ -67,19 +43,19 @@ To feel firsthand why high dimension locks randomness down so tightly, work thro
    $$
    \frac{\mathrm{Vol}(B_{0.99})}{\mathrm{Vol}(B_1)} = 0.99^{1000} \approx e^{-10} \approx 0.0000454.
    $$
-   That means **$$99.9955\%$$ of the entire orange’s volume lives inside the outermost $$1\%$$ peel!**
-2. **Length of a standard Gaussian vector in $$\mathbb{R}^{1000}$$:** Take the Euclidean norm $$f(x) = \lVert x\rVert_2$$. By the reverse triangle inequality $$\bigl\lvert \lVert x\rVert_2 - \lVert y\rVert_2 \bigr\rvert \le \lVert x - y\rVert_2$$, $$f$$ is **$$1$$-Lipschitz**! For $$X \sim \mathcal{N}(0, I_{1000})$$, the mean length is $$\mathbb{E}\lVert X\rVert_2 \approx \sqrt{1000} \approx 31.62$$. Plug $$t = 3$$ into Gaussian concentration:
+   That means **$$99.9955\%$$ of the entire orange’s volume lives inside the outermost $$1\%$$ peel.**
+2. **Length of a standard Gaussian vector in $$\mathbb{R}^{1000}$$:** Take the Euclidean norm $$f(x) = \lVert x\rVert_2$$. By the reverse triangle inequality $$\bigl\lvert \lVert x\rVert_2 - \lVert y\rVert_2 \bigr\rvert \le \lVert x - y\rVert_2$$, $$f$$ is **$$1$$-Lipschitz**. For $$X \sim \mathcal{N}(0, I_{1000})$$, the mean length is $$\mathbb{E}\lVert X\rVert_2 \approx \sqrt{1000} \approx 31.62$$. Plug $$t = 3$$ into Gaussian concentration:
    $$
    \mathbb{P}\bigl(\lvert \lVert X\rVert_2 - 31.62\rvert \ge 3\bigr) \le 2 e^{-9/2} \approx 0.022.
    $$
-   Despite having **1,000 independent random coordinates**, the vector’s length stays trapped inside the thin spherical shell $$31.62 \pm 3$$ with almost $$98\%$$ probability!
+   Despite having **1,000 independent random coordinates**, the vector’s length stays trapped inside the thin spherical shell $$31.62 \pm 3$$ with almost $$98\%$$ probability.
 3. **Exponential tails vs. Chebyshev’s inequality:** For a zero-mean random error $$Z$$ with standard deviation $$\sigma$$, check a $$10\sigma$$ deviation ($$t = 10\sigma$$):
-   - Classical **Chebyshev’s inequality** only gives $$\mathbb{P}(\lvert Z\rvert \ge 10\sigma) \le \frac{1}{10^2} = \mathbf{10^{-2}}$$ (far too loose for a union bound over 10,000 events!).
-   - **Sub-Gaussian concentration** gives $$\mathbb{P}(\lvert Z\rvert \ge 10\sigma) \le 2 e^{-100/2} = 2e^{-50} \approx \mathbf{3.86 \times 10^{-22}}$$—tinier than picking one specific atom out of the ocean!
+   - Classical **Chebyshev’s inequality** only gives $$\mathbb{P}(\lvert Z\rvert \ge 10\sigma) \le \frac{1}{10^2} = \mathbf{10^{-2}}$$ (far too loose for a union bound over 10,000 events.).
+   - **Sub-Gaussian concentration** gives $$\mathbb{P}(\lvert Z\rvert \ge 10\sigma) \le 2 e^{-100/2} = 2e^{-50} \approx \mathbf{3.86 \times 10^{-22}}$$—tinier than picking one specific atom out of the ocean.
 
 ### Talagrand’s inequalities
 
-Talagrand developed powerful abstract concentration inequalities—including **convex-distance** and **transportation** methods—that apply uniformly across product spaces (Bernoulli, Gaussian, and beyond). For instance, in **Bin Packing** (packing $$n = 10{,}000$$ items with independent random weights in $$[0, 1]$$ into the minimum number of unit-capacity bins—an NP-hard problem!), changing one item changes the optimal bin count $$B_n$$ by at most 1, so Talagrand’s convex-distance inequality immediately forces $$B_n$$ to concentrate within a narrow window of width $$O(\sqrt{n})$$ around its median. Similarly, the **Longest Increasing Subsequence** of a random permutation concentrates sharply around $$2\sqrt{n}$$.
+Talagrand developed powerful abstract concentration inequalities—including **convex-distance** and **transportation** methods—that apply uniformly across product spaces (Bernoulli, Gaussian, and beyond). For instance, in **Bin Packing** (packing $$n = 10{,}000$$ items with independent random weights in $$[0, 1]$$ into the minimum number of unit-capacity bins—an NP-hard problem.), changing one item changes the optimal bin count $$B_n$$ by at most 1, so Talagrand’s convex-distance inequality immediately forces $$B_n$$ to concentrate within a narrow window of width $$O(\sqrt{n})$$ around its median. Similarly, the **Longest Increasing Subsequence** of a random permutation concentrates sharply around $$2\sqrt{n}$$.
 
 These inequalities became universal tools in modern probability.
 
@@ -174,44 +150,9 @@ Concentration is a **strengthening and geometric deepening** of the intuition th
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as proof substitutes. Full ranking and notes: `research/video-research/talagrand-probability/`.
-
-**From the research pack (must-know slogans)**
-
-- Abel 2024: probability, functional analysis — concentration of measure, generic chaining, spin glasses.
-- **Concentration:** high-dimensional measures are tightly concentrated; Lipschitz functions nearly constant.
-- Chaining controls suprema of stochastic processes.
-
-**Recommended order**
-
-1. **Core** — Talagrand Abel lecture — Chaining: a long story: [https://www.youtube.com/watch?v=3yIwl6XC0xA](https://www.youtube.com/watch?v=3yIwl6XC0xA).  
-2. **Core** — Assaf Naor — Talagrand almost everywhere: [https://www.youtube.com/watch?v=atrxvobEdOo](https://www.youtube.com/watch?v=atrxvobEdOo).  
-3. **Orientation** — Abel lectures 2024 playlist: [https://www.youtube.com/playlist?list=PLKeZo7pFBx1tm7M9d6KYBPcPuazokxqkm](https://www.youtube.com/playlist?list=PLKeZo7pFBx1tm7M9d6KYBPcPuazokxqkm).  
-
-**Official / primary written hubs**
-
-- Abel 2024 Talagrand: https://abelprize.no/abel-prize-laureates/2024  
-- Survey arXiv: Talagrand's journey to Abel 2024: https://arxiv.org/abs/2410.07945  
-
-Complete URL bibliography: `research/video-research/talagrand-probability/references.md`.
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/talagrand-probability/transcripts/` · status: `research/video-research/talagrand-probability/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/talagrand-probability_3yIwl6XC0xA_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
 ## References
 
-
 ### Video research pack (all URLs)
-
-Complete list: `research/video-research/talagrand-probability/references.md`.
 
 1. Abel 2024 Talagrand — https://abelprize.no/abel-prize-laureates/2024  
 2. Talagrand Abel lecture — Chaining: a long story — https://www.youtube.com/watch?v=3yIwl6XC0xA  
@@ -222,7 +163,6 @@ Complete list: `research/video-research/talagrand-probability/references.md`.
 7. Wikipedia — Concentration of measure — https://en.wikipedia.org/wiki/Concentration_of_measure  
 8. Wikipedia — Generic chaining — https://en.wikipedia.org/wiki/Generic_chaining  
 9. Abel popular — concentration PDF — https://abelprize.no/sites/default/files/2024-03/Concentration%20of%20measure.pdf  
-10. Research pack folder: `research/video-research/talagrand-probability/`.
 
 1. Abel Prize 2024 — [abelprize.no](https://abelprize.no/) (citation page for Michel Talagrand).  
 2. M. Talagrand monographs on concentration and spin glasses; surveys on high-dimensional probability (Vershynin; Wainwright; Boucheron–Lugosi–Massart).  
@@ -231,7 +171,6 @@ Complete list: `research/video-research/talagrand-probability/references.md`.
 
 ---
 
-
 ## From means to tails
 
 Classical probability often stops at laws of large numbers. Modern high-dimensional work lives in **tail bounds**: how fast is the probability of a large deviation decaying? Sub-Gaussian and sub-exponential regimes organize proofs across statistics and CS. Talagrand’s contribution is not a single inequality name to memorize—it is a portable method for converting geometric Lipschitz structure into tail control.
@@ -239,15 +178,6 @@ Classical probability often stops at laws of large numbers. Modern high-dimensio
 ## Question to try
 
 State Hoeffding’s inequality at slogan level and explain one place a learning-theory proof would use a similar tail bound.
-
-## Further directions
-
-- After AI/math lessons: where do generalization proofs invoke concentration?  
-- Spin glass as LO6 caution: physics intuition vs mathematical theorem.  
-- Compare with a related [Fields essay]({{ site.baseurl }}/contents/en/chapter02/02_00_Overview/).  
-- Note open problems in spin glasses and high-dimensional probability that remain active.  
-- Next: [Masaki Kashiwara]({{ site.baseurl }}/contents/en/chapter08/08_10_Kashiwara_DModules/).
-
 
 ## Concentration as a geometric fact
 
@@ -284,8 +214,7 @@ State Hoeffding for bounded independent summands; identify the Lipschitz constan
 - Do not confuse almost-sure laws of large numbers with finite-$$n$$ tail bounds used in algorithms.
 - Do not equate “high probability” in CS papers with measure-zero pathology discussions from set theory lectures—they use related English for different formal objects.
 
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Michel Talagrand: Chaining: a long story](https://www.youtube.com/watch?v=3yIwl6XC0xA) — The Abel Prize, English. Watch first. “Michel Talagrand: Chaining: a long story” orients the lesson’s aim: After this lecture you should be able to state concentration of measure for Lipschitz functions of many independent variables at slogan level; explain why high dimension often make…
 - [Assaf Naor – Talagrand almost everywhere](https://www.youtube.com/watch?v=atrxvobEdOo) — The Abel Prize, English. A second pass once the main claim is in view: After this lecture you should be able to state concentration of measure for Lipschitz functions of many independent variables at slogan level; explain why high dimension often make…

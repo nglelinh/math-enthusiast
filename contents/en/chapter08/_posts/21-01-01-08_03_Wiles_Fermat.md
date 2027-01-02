@@ -9,43 +9,7 @@ categories:
 lesson_type: required
 ---
 
-In 1963, a ten-year-old boy in Cambridge pulled a math book off a public library shelf and stumbled across a puzzle any grade-schooler could state: are there positive whole numbers satisfying $$a^n + b^n = c^n$$ when $$n \ge 3$$? Three hundred years earlier, Pierre de Fermat had scribbled in the margin of an ancient book that he had a "truly marvelous proof," only the margin was too narrow to hold it. For more than three centuries, generations of great mathematicians and passionate amateurs tried and failed. That ten-year-old boy, **Andrew Wiles**, made himself a quiet promise that one day he would solve it.
-
-More than thirty years later—after seven years of near-secret work in his Princeton attic and a nerve-wracking year repairing a subtle gap alongside his former student Richard Taylor—Wiles did what many had begun to think impossible. In **2016**, **Sir Andrew J. Wiles** (University of Oxford) received the **Abel Prize**:
-
-> “for his stunning proof of Fermat’s Last Theorem by way of the modularity conjecture for semistable elliptic curves, opening a new era in number theory.”  
-> — [Abel Prize Committee citation](https://abelprize.no/abel-prize-laureates/2016)
-
-What makes the story truly remarkable sits in the second half of that citation: Wiles did not crack Fermat’s equation head-on with clever divisibility tricks. Instead, he sailed across a seemingly unrelated continent of mathematics—the world of **elliptic curves** and **modular forms**—and built machinery that reshaped modern number theory. Official materials live at [abelprize.no](https://abelprize.no/).
-
-**Lesson arc:** Key ideas (Diophantine equations, elliptic curves, modular forms) → The 350-year puzzle → The Frey curve → Modularity and a hand-checked "matching DNA" calculation → The 5-step contradiction skeleton → Galois representations and $$R = \mathbb{T}$$ → Real history and common confusions.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to state FLT precisely for integers $$n\ge 3$$; explain the Frey curve → Ribet → modularity → contradiction strategy at idea level; distinguish Wiles’s semistable modularity advance from the later full modularity theorem of Breuil–Conrad–Diamond–Taylor; connect modularity to Galois representations and $$L$$-functions at slogan level; and avoid confusing “FLT is proved” with “all Diophantine problems are solved” or “Langlands is finished.”
-
-**Prerequisites.** Comfort with integers, polynomials, and the idea of a curve given by an equation. No prior modular-forms course is assumed. Cross-links: [FLT in the proofs chapter]({{ site.baseurl }}/contents/en/chapter05/05_08_Fermat_Last_Theorem/), [BSD]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/), [Langlands]({{ site.baseurl }}/contents/en/chapter02/02_02_Langlands_Program/).
-
----
-
-## Key ideas: What Are Number Theory, Elliptic Curves, and Modular Forms, and What Do They Study?
-
-If you graduated in engineering or the natural sciences, calculus and linear algebra feel like home, while "elliptic curves" and "modular forms" can sound like objects from another planet. In reality, they rest on three clear, vivid main parts:
-
-### 1. Number Theory and Diophantine Equations
-Number theory studies the hidden laws of integers and primes. One of its oldest branches is **Diophantine equations**: finding integer or rational solutions to polynomial equations, like $$a^2 + b^2 = c^2$$ (Pythagorean triples, with infinitely many solutions like $$3^2 + 4^2 = 5^2$$) or $$a^n + b^n = c^n$$. What makes integer equations treacherous is that calculus cannot approximate your way to an answer—a real solution that misses an integer by $$0.00001$$ is completely useless.
-
-### 2. Elliptic Curves and Their "Arithmetic DNA" $$a_p$$
-An **elliptic curve** is *not* an ellipse! It is the solution set of a nonsingular cubic equation $$y^2 = x^3 + Ax + B$$ (or more generally $$y^2 + a_1xy + a_3y = x^3 + a_2x^2 + a_4x + a_6$$). Over the real numbers it forms a smooth curve; over the complex numbers it looks like the surface of a donut (a torus). Miraculously, points on an elliptic curve can be **"added" together** using a geometric secant-line rule (the very engine behind Elliptic Curve Cryptography securing modern banking). Even better, if you reduce the equation modulo each prime $$p$$, you can count the number of solutions $$N_p$$ (including the point at infinity $$\mathcal{O}$$) and record the defect $$a_p = p + 1 - N_p$$. The sequence $$(a_2, a_3, a_5, a_7, \dots)$$ acts as the curve’s **arithmetic DNA**.
-
-### 3. Modular Forms and Their "Analytic DNA" $$c_p$$
-A **modular form** belongs to an entirely different universe: **complex analysis**. It is a holomorphic function $$f(z)$$ on the upper half-plane ($$\operatorname{Im}(z) > 0$$) obeying an immense web of symmetries under fractional linear transformations $$z \mapsto \frac{az+b}{cz+d}$$ with $$ad - bc = 1$$. Because it is periodic ($$f(z+1) = f(z)$$), it expands as a Fourier series $$f(z) = \sum_{n=1}^{\infty} c_n q^n$$ (where $$q = e^{2\pi i z}$$). The prime-indexed coefficients $$(c_2, c_3, c_5, c_7, \dots)$$ form its **analytic DNA**.
-
-**The twentieth-century shock (Modularity Theorem):** These two alien worlds—cubic equations over integers on one side, hyper-symmetric complex functions on the other—share the **exact same DNA**! Every elliptic curve over $$\mathbb{Q}$$ has a modular-form twin whose coefficients satisfy $$a_p = c_p$$ for almost every prime $$p$$. That unlikely bridge is what brought down Fermat’s Last Theorem.
-
----
+Rather than attacking $$x^p + y^p = z^p$$ directly, **Andrew Wiles** (with Richard Taylor) proved a **modularity lifting theorem** ($$R = T$$): if the mod-$$3$$ Galois representation attached to a semistable elliptic curve is modular, then its entire $$p$$-adic deformation family is modular. Consequently every semistable elliptic curve over $$\mathbb{Q}$$ is modular, ruling out the Frey curve and establishing Fermat's Last Theorem (2016 Abel Prize).
 
 ## 1. The problem that waited three centuries
 
@@ -77,7 +41,7 @@ $$
 E_{a,b,c}:\quad y^2 = x(x - a^p)(x + b^p).
 $$
 
-Its discriminant is $$\Delta = 16(abc)^{2p}$$—an almost-perfect $$2p$$-th power! In the universe of elliptic curves, that freakish neatness is a red flag of pathology. Frey suspected that such a bizarre curve could **never be modular**—it could not have a twin in the world of modular forms. Turning that brilliant hunch into a rigorous theorem took deep work by Jean-Pierre Serre (the epsilon conjecture) and a landmark proof by Ken Ribet in 1986.
+Its discriminant is $$\Delta = 16(abc)^{2p}$$—an almost-perfect $$2p$$-th power. In the universe of elliptic curves, that freakish neatness is a red flag of pathology. Frey suspected that such a bizarre curve could **never be modular**—it could not have a twin in the world of modular forms. Turning that brilliant hunch into a rigorous theorem took deep work by Jean-Pierre Serre (the epsilon conjecture) and a landmark proof by Ken Ribet in 1986.
 
 Pause to appreciate the conceptual leap: a pure Diophantine nonexistence statement became a geometric question about **which elliptic curves are allowed to exist** inside a modularity classification.
 
@@ -104,7 +68,7 @@ $$
 #### Step 1: Count points $$N_p$$ and compute $$a_p = p + 1 - N_p$$ modulo $$p = 2, 3, 5$$
 (Remember to add $$1$$ for the point at infinity $$\mathcal{O}$$ to the pairs $$(x, y) \in \mathbb{F}_p^2$$.)
 
-- **For $$p = 2$$:** Test $$x, y \in \{0, 1\}$$. The left side $$y^2 + y \equiv 0 \pmod 2$$ for both $$y = 0, 1$$, and the right side $$x^3 - x^2 \equiv 0 \pmod 2$$ for both $$x = 0, 1$$. All 4 pairs $$(0,0), (0,1), (1,0), (1,1)$$ work! Adding $$\mathcal{O}$$ gives $$N_2 = 4 + 1 = 5$$, so:
+- **For $$p = 2$$:** Test $$x, y \in \{0, 1\}$$. The left side $$y^2 + y \equiv 0 \pmod 2$$ for both $$y = 0, 1$$, and the right side $$x^3 - x^2 \equiv 0 \pmod 2$$ for both $$x = 0, 1$$. All 4 pairs $$(0,0), (0,1), (1,0), (1,1)$$ work. Adding $$\mathcal{O}$$ gives $$N_2 = 4 + 1 = 5$$, so:
   $$
   a_2 = 2 + 1 - 5 = -2.
   $$
@@ -135,10 +99,10 @@ f(q) &= q(1 - q)^2(1 - q^2)^2(1 - q^3)^2(1 - q^4)^2 \cdots \\
 \end{aligned}
 $$
 
-#### Step 3: Compare the numbers!
-Read off the coefficients of $$q^2, q^3, q^5$$ in $$f(q)$$: they are **$$-2,\ -1,\ +1$$**—an exact match, sign for sign, with $$a_2 = -2,\ a_3 = -1,\ a_5 = +1$$ that you just counted by hand in Step 1! And that match continues forever for every prime $$p$$!
+#### Step 3: Compare the numbers.
+Read off the coefficients of $$q^2, q^3, q^5$$ in $$f(q)$$: they are **$$-2,\ -1,\ +1$$**—an exact match, sign for sign, with $$a_2 = -2,\ a_3 = -1,\ a_5 = +1$$ that you just counted by hand in Step 1. And that match continues forever for every prime $$p$$
 
-**Ken Ribet’s level-lowering theorem.** Ribet proved that if a Frey curve were modular at some level $$N$$, then because its discriminant is a $$2p$$-th power, one could strip away prime factors from $$N$$ all the way down to **level $$N = 2$$**. Yet a classical fact was already known: **the space of weight-2 cusp forms of level $$N = 2$$ is completely empty!** Thus:
+**Ken Ribet’s level-lowering theorem.** Ribet proved that if a Frey curve were modular at some level $$N$$, then because its discriminant is a $$2p$$-th power, one could strip away prime factors from $$N$$ all the way down to **level $$N = 2$$**. Yet a classical fact was already known: **the space of weight-2 cusp forms of level $$N = 2$$ is completely empty.** Thus:
 
 > If enough modularity is known for the relevant class of curves, FLT follows.
 
@@ -155,7 +119,6 @@ Later, **Breuil–Conrad–Diamond–Taylor** completed modularity for **all** e
 </div>
 
 1-minute silent overview: Pythagoras n = 2 vs. near-miss n = 12 parity check, the Frey elliptic curve, Ribet’s level-lowering to N = 2, and Wiles’s modularity contradiction.
-
 
 <div class="interactive-demo" markdown="1">
 <div data-demo="fermat-explainer" data-preset="frey" data-lang="en"></div>
@@ -226,47 +189,9 @@ An elliptic curve over $$\mathbb{Q}$$ has, at each prime $$p$$, a reduction type
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as proof substitutes. Full ranking and notes: `research/video-research/wiles-fermat/`.
-
-**From the research pack (must-know slogans)**
-
-- Abel 2016: Wiles for FLT via **semistable modularity** of elliptic curves over $$\mathbb{Q}$$.
-- Strategy slogan: Frey curve → Ribet (non-modular if counterexample) → Wiles modularity lifting → contradiction.
-- Full modularity later: Breuil–Conrad–Diamond–Taylor; Abel wording carefully says semistable.
-- Taylor–Wiles method repaired the original gap.
-
-**Recommended order**
-
-1. **Core** — Wiles Abel lecture — FLT abelian/non-abelian: [https://www.youtube.com/watch?v=4t1mgEBx1nQ](https://www.youtube.com/watch?v=4t1mgEBx1nQ).  
-2. **Core** — Darmon — Wiles' marvelous proof: [https://www.youtube.com/watch?v=oqMaziDIBYY](https://www.youtube.com/watch?v=oqMaziDIBYY).  
-3. **History** — Abel interview with Wiles: [https://www.youtube.com/watch?v=cWKAzX5U85Q](https://www.youtube.com/watch?v=cWKAzX5U85Q).  
-4. **Orientation** — Live interview Wiles (Oslo): [https://www.youtube.com/watch?v=baUlp5EWhCk](https://www.youtube.com/watch?v=baUlp5EWhCk).  
-5. **Orientation** — Alex Bellos on Wiles/FLT: [https://www.youtube.com/watch?v=2Pu4vZZu3JA](https://www.youtube.com/watch?v=2Pu4vZZu3JA).  
-6. **History** — INI — Thirty years of proof (Wiles anniversary): [https://www.youtube.com/watch?v=nlUimyJpWtI](https://www.youtube.com/watch?v=nlUimyJpWtI).  
-
-**Official / primary written hubs**
-
-- Abel 2016 Wiles page: https://abelprize.no/abel-prize-laureates/2016  
-
-Complete URL bibliography: `research/video-research/wiles-fermat/references.md`.
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/wiles-fermat/transcripts/` · status: `research/video-research/wiles-fermat/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/wiles-fermat_4t1mgEBx1nQ_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
 ## References
 
-
 ### Video research pack (all URLs)
-
-Complete list: `research/video-research/wiles-fermat/references.md`.
 
 1. Abel 2016 Wiles page — https://abelprize.no/abel-prize-laureates/2016  
 2. Wiles Abel lecture — FLT abelian/non-abelian — https://www.youtube.com/watch?v=4t1mgEBx1nQ  
@@ -278,7 +203,6 @@ Complete list: `research/video-research/wiles-fermat/references.md`.
 8. Nature — Wiles Abel Prize — https://www.nature.com/articles/nature.2016.19552  
 9. Wikipedia — Wiles's proof of FLT — https://en.wikipedia.org/wiki/Wiles%27s_proof_of_Fermat%27s_Last_Theorem  
 10. Wikipedia — Modularity theorem — https://en.wikipedia.org/wiki/Modularity_theorem  
-11. Research pack folder: `research/video-research/wiles-fermat/`.
 
 1. Abel Prize 2016 — citation, biography, popular notes: [abelprize.no/abel-prize-laureates/2016](https://abelprize.no/abel-prize-laureates/2016).  
 2. A. Wiles, *Modular elliptic curves and Fermat’s Last Theorem*, Ann. of Math. (1995); R. Taylor–A. Wiles, companion paper.  
@@ -287,16 +211,7 @@ Complete list: `research/video-research/wiles-fermat/references.md`.
 
 ---
 
-## Further directions
-
-- Writing prompt: “What was proved about modularity in the 1990s, and what remained for later authors?”  
-- A4 adjacent: narrate the Frey–Ribet–Wiles skeleton as an idea-of-proof.  
-- Cross-critique popular FLT documentaries for overclaim (methods vs mythology).  
-- Compare with a related [Fields essay]({{ site.baseurl }}/contents/en/chapter02/02_00_Overview/).  
-- Note one precise open question nearby: aspects of BSD; modularity in higher dimensions; broader Langlands correspondences.  
-- Next: [Karen Uhlenbeck: Gauge Theory]({{ site.baseurl }}/contents/en/chapter08/08_04_Uhlenbeck_Gauge/).
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Andrew Wiles: Fermat's Last theorem: abelian and non-abelian approaches](https://www.youtube.com/watch?v=4t1mgEBx1nQ) — The Abel Prize, English. Watch first. “Andrew Wiles: Fermat's Last theorem: abelian and non-abelian approaches” orients the lesson’s aim: After this lecture you should be able to state FLT precisely for integers n\ge 3; explain the Frey curve → Ribet → modularity → contradiction strategy at idea level; distinguish Wi…
 - [Henri Darmon: Andrew Wiles' marvelous proof](https://www.youtube.com/watch?v=oqMaziDIBYY) — The Abel Prize, English. A second pass once the main claim is in view: After this lecture you should be able to state FLT precisely for integers n\ge 3; explain the Frey curve → Ribet → modularity → contradiction strategy at idea level; distinguish Wi…

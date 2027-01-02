@@ -9,45 +9,7 @@ categories:
 lesson_type: required
 ---
 
-Năm 1963, một cậu bé mười tuổi ở Cambridge tình cờ rút một cuốn sách toán học trên kệ thư viện địa phương và đọc thấy một câu đố ngắn đến mức học sinh tiểu học cũng hiểu: có tồn tại bộ ba số nguyên dương nào thỏa mãn $$a^n + b^n = c^n$$ khi $$n \ge 3$$ không? Ba trăm năm trước đó, Pierre de Fermat đã viết nguệch ngoạc bên lề một cuốn sách cổ rằng ông có lời giải tuyệt đẹp, nhưng lề giấy quá hẹp. Suốt hơn ba thế kỷ, hàng nghìn nhà toán học—từ những bậc thầy vĩ đại nhất đến những người nghiệp dư say mê—đều bó tay. Cậu bé mười tuổi ấy, **Andrew Wiles**, tự nhủ rằng một ngày nào đó mình sẽ giải được nó.
-
-Hơn ba mươi năm sau, sau bảy năm làm việc gần như bí mật trên căn gác mái ở Princeton và một năm căng thẳng nghẹt thở sửa lỗ hổng cùng người học trò cũ Richard Taylor, Wiles đã làm được điều không tưởng. Năm **2016**, **Sir Andrew J. Wiles** (Đại học Oxford) nhận **Giải Abel**:
-
-> “for his stunning proof of Fermat’s Last Theorem by way of the modularity conjecture for semistable elliptic curves, opening a new era in number theory.”  
-> — [Lời trao giải của Ủy ban Abel](https://abelprize.no/abel-prize-laureates/2016)
-
-(Tạm dịch: "vì chứng minh xuất sắc Định lý Cuối cùng của Fermat thông qua giả thuyết modular cho các đường cong elliptic nửa ổn định, mở ra một kỷ nguyên mới cho lý thuyết số.")
-
-Điều thú vị nhất của câu chuyện này lại nằm ở vế sau của lời tuyên dương: Wiles không tấn công trực diện phương trình của Fermat bằng những mẹo chia hết hay phân tích thừa số. Ông đi vòng qua một lục địa toán học tưởng chừng chẳng liên quan gì—thế giới của **đường cong elliptic** và **dạng modular**—và mở ra cả một kỷ nguyên mới cho lý thuyết số hiện đại. Tài liệu chính thức: [abelprize.no](https://abelprize.no/).
-
-**Mạch bài học:** Kiến thức cần nhớ (Lý thuyết số, đường cong elliptic, dạng modular) → Bài toán Fermat 350 năm → Đường cong Frey → Tính modular và khung tính tay "mã ADN trùng khớp" → Mạch phản chứng 5 bước → Biểu diễn Galois và $$R = \mathbb{T}$$ → Lịch sử thực tế và những hiểu lầm.
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể: phát biểu chính xác Định lý Fermat với số nguyên $$n\ge 3$$; giải thích ở mức ý tưởng chiến lược Frey → Ribet → tính modular → mâu thuẫn; phân biệt kết quả của Wiles cho đường cong nửa ổn định với định lý modular đầy đủ được chứng minh sau đó (Breuil–Conrad–Diamond–Taylor); nêu ngắn gọn mối liên hệ giữa tính modular, biểu diễn Galois và hàm $$L$$; tránh nhầm "Định lý Fermat đã được chứng minh" với "mọi phương trình nghiệm nguyên đã được giải" hay "chương trình Langlands đã xong".
-
-**Kiến thức cần có.** Số nguyên, đa thức, đường cong cho bởi phương trình. Không cần biết trước về dạng modular. Bài liên quan: [Định lý Fermat (Chương 5)]({{ site.baseurl }}/contents/vi/chapter05/05_08_Fermat_Last_Theorem/), [BSD]({{ site.baseurl }}/contents/vi/chapter01/01_04_Birch_Swinnerton_Dyer/), [Langlands]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/).
-
----
-
-## Kiến thức cần nhớ: Lý thuyết số, đường cong elliptic và dạng modular là gì và nghiên cứu những gì?
-
-Nếu bạn tốt nghiệp đại học ngành kỹ thuật hay khoa học tự nhiên, hẳn bạn quen với giải tích thực và đại số tuyến tính, nhưng nghe đến "đường cong elliptic" hay "dạng modular" có thể thấy như hai thuật ngữ đến từ hành tinh khác. Thật ra, trực giác phía sau chúng đứng trên ba phần chính vô cùng đẹp và dễ nắm bắt:
-
-### 1. Lý thuyết số và phương trình Diophantine
-Lý thuyết số nghiên cứu các quy luật ẩn giấu của số nguyên và số nguyên tố. Một nhánh cổ điển là **phương trình Diophantine**: tìm nghiệm nguyên (hoặc hữu tỷ) của các phương trình đa thức, như $$a^2 + b^2 = c^2$$ (bộ ba Pytago, có vô số nghiệm như $$3^2 + 4^2 = 5^2$$) hay $$a^n + b^n = c^n$$. Cái khó của phương trình nghiệm nguyên là ta không thể dùng đạo hàm hay phương pháp xấp xỉ số thực: chỉ cần nghiệm lệch khỏi số nguyên $$0.00001$$ là hoàn toàn vô nghĩa!
-
-### 2. Đường cong elliptic và "Mã ADN số học" $$a_p$$
-**Đường cong elliptic** không phải là hình elip! Nó là tập nghiệm của một phương trình bậc ba không suy biến dạng $$y^2 = x^3 + Ax + B$$ (hoặc dạng tổng quát $$y^2 + a_1xy + a_3y = x^3 + a_2x^2 + a_4x + a_6$$). Trên mặt phẳng thực, nó có hình dạng cong mềm mại; trên số phức, nó giống mặt chiếc bánh donut (hình xuyến). Điều thần kỳ là các điểm trên đường cong này có thể **"cộng" với nhau** bằng quy tắc kẻ đường thẳng cát tuyến (đây chính là nền tảng của mật mã đường cong elliptic ECC bảo vệ giao dịch ngân hàng ngày nay). Hơn nữa, nếu ta lấy phương trình ấy theo modulo từng số nguyên tố $$p$$, ta có thể **đếm số điểm nghiệm** $$N_p$$ (gồm cả điểm ở vô cùng $$\mathcal{O}$$) và tính độ lệch $$a_p = p + 1 - N_p$$. Dãy số $$(a_2, a_3, a_5, a_7, \dots)$$ giống như **mã ADN số học** của đường cong elliptic.
-
-### 3. Dạng modular và "Mã ADN giải tích" $$c_p$$
-**Dạng modular (Modular Form)** lại thuộc về một thế giới hoàn toàn khác: **giải tích phức**. Đó là những hàm số $$f(z)$$ sống trên nửa mặt phẳng trên của mặt phẳng phức ($$\operatorname{Im}(z) > 0$$) nhưng mang tính đối xứng khổng lồ: giá trị của hàm biến đổi theo một quy luật cực kỳ chặt dưới hàng vô hạn phép biến đổi phân tuyến tính $$z \mapsto \frac{az+b}{cz+d}$$ với $$ad - bc = 1$$. Vì có tính tuần hoàn $$f(z+1) = f(z)$$, dạng modular có thể khai triển thành chuỗi Fourier $$f(z) = \sum_{n=1}^{\infty} c_n q^n$$ (với $$q = e^{2\pi i z}$$). Dãy hệ số $$(c_2, c_3, c_5, c_7, \dots)$$ là **mã ADN giải tích** của dạng modular.
-
-**Cú sốc của thế kỷ XX (Định lý Modular):** Hai thế giới hoàn toàn xa lạ—một bên là phương trình bậc ba đếm điểm trên số nguyên, một bên là hàm phức siêu đối xứng—lại có **cùng một bảng mã ADN**! Mọi đường cong elliptic trên $$\mathbb{Q}$$ đều có một dạng modular "song sinh" sao cho $$a_p = c_p$$ với hầu hết mọi số nguyên tố $$p$$. Chính mối liên kết tưởng như phép màu này đã hạ gục Định lý Cuối cùng của Fermat.
-
----
+Thay vì tìm cách loại nghiệm của $$x^p + y^p = z^p$$ bằng số học trực tiếp, **Andrew Wiles** (cùng Richard Taylor) chứng minh **định lý nâng tính modular** (modularity lifting, viết gọn là $$R = T$$): nếu biểu diễn Galois modulo $$3$$ gắn với một đường cong elliptic nửa ổn định đã là modular, thì toàn bộ họ biến dạng $$p$$-adic của nó cũng modular. Hệ quả trực tiếp là mọi đường cong elliptic nửa ổn định trên $$\mathbb{Q}$$ đều modular — kéo theo đường cong Frey không thể tồn tại và Định lý cuối cùng của Fermat đúng (Giải Abel 2016).
 
 ## 1. Bài toán chờ hơn ba thế kỷ
 
@@ -83,7 +45,7 @@ $$
 E_{a,b,c}:\quad y^2 = x(x - a^p)(x + b^p).
 $$
 
-Điểm kỳ dị nằm ở biệt thức của đường cong này: $$\Delta = 16 (abc)^{2p}$$, một lũy thừa bậc $$2p$$ gần như hoàn hảo! Trong thế giới các đường cong elliptic, sự "đẹp quá mức bất thường" của biệt thức ấy lại là một dấu hiệu bệnh lý. Frey linh cảm rằng một đường cong quái dị như vậy **không thể nào là modular**—nó không thể có "song sinh" trong thế giới dạng modular. Để biến linh cảm thiên tài ấy thành một định lý chặt chẽ cần đến công trình sâu sắc của Jean-Pierre Serre (giả thuyết epsilon) và chứng minh xuất sắc của Ken Ribet năm 1986.
+Điểm kỳ dị nằm ở biệt thức của đường cong này: $$\Delta = 16 (abc)^{2p}$$, một lũy thừa bậc $$2p$$ gần như hoàn hảo. Trong thế giới các đường cong elliptic, sự "đẹp quá mức bất thường" của biệt thức ấy lại là một dấu hiệu bệnh lý. Frey linh cảm rằng một đường cong quái dị như vậy **không thể nào là modular**—nó không thể có "song sinh" trong thế giới dạng modular. Để biến linh cảm thiên tài ấy thành một định lý chặt chẽ cần đến công trình sâu sắc của Jean-Pierre Serre (giả thuyết epsilon) và chứng minh xuất sắc của Ken Ribet năm 1986.
 
 Hãy dừng lại một nhịp để cảm nhận bước ngoặt tư duy ở đây: câu hỏi khô khan *"phương trình $$a^p + b^p = c^p$$ có nghiệm nguyên hay không?"* đã lột xác thành câu hỏi hình học số học: *"liệu một sinh vật bất thường như đường cong Frey có được phép tồn tại trong bảng phân loại modular hay không?"*.
 
@@ -112,7 +74,7 @@ $$
 #### Bước 1: Tự tay đếm điểm nghiệm $$N_p$$ và tính $$a_p = p + 1 - N_p$$ theo modulo $$p = 2, 3, 5$$
 (Nhớ cộng thêm $$1$$ điểm ở vô cùng $$\mathcal{O}$$ vào số cặp $$(x,y) \in \mathbb{F}_p^2$$ tìm được.)
 
-- **Với $$p = 2$$:** Ta thử $$x, y \in \{0, 1\}$$. Vế trái $$y^2 + y \equiv 0 \pmod 2$$ với cả $$y=0$$ lẫn $$y=1$$; vế phải $$x^3 - x^2 \equiv 0 \pmod 2$$ với cả $$x=0$$ lẫn $$x=1$$. Vậy cả 4 cặp $$(0,0), (0,1), (1,0), (1,1)$$ đều là nghiệm! Cộng điểm $$\mathcal{O}$$ ta có $$N_2 = 4 + 1 = 5$$, suy ra:
+- **Với $$p = 2$$:** Ta thử $$x, y \in \{0, 1\}$$. Vế trái $$y^2 + y \equiv 0 \pmod 2$$ với cả $$y=0$$ lẫn $$y=1$$; vế phải $$x^3 - x^2 \equiv 0 \pmod 2$$ với cả $$x=0$$ lẫn $$x=1$$. Vậy cả 4 cặp $$(0,0), (0,1), (1,0), (1,1)$$ đều là nghiệm. Cộng điểm $$\mathcal{O}$$ ta có $$N_2 = 4 + 1 = 5$$, suy ra:
   $$
   a_2 = 2 + 1 - 5 = -2.
   $$
@@ -143,18 +105,18 @@ f(q) &= q(1 - q)^2(1 - q^2)^2(1 - q^3)^2(1 - q^4)^2 \cdots \\
 \end{aligned}
 $$
 
-#### Bước 3: Đối chiếu từng con số!
-Nhìn vào hệ số đứng trước $$q^2, q^3, q^5$$ của $$f(q)$$: chúng là **$$-2,\ -1,\ +1$$** — trùng khớp từng dấu một với $$a_2 = -2,\ a_3 = -1,\ a_5 = +1$$ mà bạn vừa tự tay đếm ở Bước 1! Và sự trùng khớp này tiếp diễn mãi mãi tới mọi số nguyên tố $$p$$!
+#### Bước 3: Đối chiếu từng con số.
+Nhìn vào hệ số đứng trước $$q^2, q^3, q^5$$ của $$f(q)$$: chúng là **$$-2,\ -1,\ +1$$** — trùng khớp từng dấu một với $$a_2 = -2,\ a_3 = -1,\ a_5 = +1$$ mà bạn vừa tự tay đếm ở Bước 1. Và sự trùng khớp này tiếp diễn mãi mãi tới mọi số nguyên tố $$p$$
 
 <div class="textbook-theorem" markdown="1">
-**Định lý hạ cấp (level-lowering) của Ken Ribet.** Ribet chứng minh rằng nếu đường cong Frey là modular ở một cấp $$N$$ nào đó, thì nhờ biệt thức của nó là lũy thừa bậc $$2p$$, ta có thể liên tục "lột bỏ" các ước nguyên tố khỏi cấp $$N$$ cho đến khi hạ xuống tận **cấp $$N = 2$$**. Thế nhưng một định lý cổ điển đã biết từ lâu: **không hề tồn tại dạng modular nào (loại cusp form trọng số 2) ở cấp $$N = 2$$!** Không gian đó hoàn toàn trống rỗng. Từ đó ta có mũi tên sắc lẹm:
+**Định lý hạ cấp (level-lowering) của Ken Ribet.** Ribet chứng minh rằng nếu đường cong Frey là modular ở một cấp $$N$$ nào đó, thì nhờ biệt thức của nó là lũy thừa bậc $$2p$$, ta có thể liên tục "lột bỏ" các ước nguyên tố khỏi cấp $$N$$ cho đến khi hạ xuống tận **cấp $$N = 2$$**. Thế nhưng một định lý cổ điển đã biết từ lâu: **không hề tồn tại dạng modular nào (loại cusp form trọng số 2) ở cấp $$N = 2$$** Không gian đó hoàn toàn trống rỗng. Từ đó ta có mũi tên sắc lẹm:
 
 > Nếu đường cong Frey là modular, ta sẽ suy ra một đối tượng không thể tồn tại. Vậy đường cong Frey **không thể là modular**.
 </div>
 
 Nhờ Ribet, bài toán Fermat 350 tuổi đột nhiên nối thẳng vào giả thuyết Taniyama–Shimura–Weil: **chỉ cần chứng minh được tính modular cho lớp đường cong chứa đường cong Frey, Định lý Fermat sẽ lập tức trở thành hệ quả.**
 
-**Đột phá của Andrew Wiles.** Wiles đã chứng minh tính modular cho một lớp cực rộng: mọi đường cong elliptic **nửa ổn định** (*semistable*) trên $$\mathbb{Q}$$. Đường cong Frey nằm gọn trong lớp này. Để làm được đó, Wiles phát triển **lý thuyết biến dạng của biểu diễn Galois** và thiết lập tiêu chuẩn số học cho **định lý nâng modular** (*modularity lifting*). Khi bản thảo năm 1993 lộ ra một lỗ hổng tinh tế trong ước lượng nhóm Selmer, Wiles đã cùng **Richard Taylor** tạo ra kỹ thuật **ghép Taylor–Wiles (patching)** để khép kín chứng minh vào năm 1994–1995.
+**Bước tiến lớn của Andrew Wiles.** Wiles đã chứng minh tính modular cho một lớp cực rộng: mọi đường cong elliptic **nửa ổn định** (*semistable*) trên $$\mathbb{Q}$$. Đường cong Frey nằm gọn trong lớp này. Để làm được đó, Wiles phát triển **lý thuyết biến dạng của biểu diễn Galois** và thiết lập tiêu chuẩn số học cho **định lý nâng modular** (*modularity lifting*). Khi bản thảo năm 1993 lộ ra một lỗ hổng tinh tế trong ước lượng nhóm Selmer, Wiles đã cùng **Richard Taylor** tạo ra kỹ thuật **ghép Taylor–Wiles (patching)** để khép kín chứng minh vào năm 1994–1995.
 
 Vài năm sau, **Breuil–Conrad–Diamond–Taylor (BCDT)** đã mở rộng phương pháp của Wiles để chứng minh tính modular cho **mọi** đường cong elliptic trên $$\mathbb{Q}$$, gỡ bỏ hoàn toàn điều kiện nửa ổn định. Hãy để ý cách Ủy ban Abel viết lời tuyên dương rất chuẩn xác: *"modularity conjecture for **semistable** elliptic curves"*. Đọc kỹ từng chữ như vậy giúp ta phân biệt rạch ròi giữa công trình lịch sử của Wiles và phần tổng quát hóa hoàn tất sau đó.
 
@@ -167,7 +129,6 @@ Vài năm sau, **Breuil–Conrad–Diamond–Taylor (BCDT)** đã mở rộng ph
 </div>
 
 Video dài khoảng 2 phút 09 giây (có thuyết minh tiếng Việt): so sánh bộ ba Pytago n = 2 với bẫy gần đúng n = 12, đường cong Frey, hạ bậc Ribet cấp N = 2 và chứng minh modularity của Wiles.
-
 
 <div class="interactive-demo" markdown="1">
 <div data-demo="fermat-explainer" data-preset="frey" data-lang="vi"></div>
@@ -200,7 +161,7 @@ $$
 
 (cùng phiên bản rút gọn modulo $$\ell$$ là $$\bar{\rho}_{E,\ell} : \operatorname{Gal}(\overline{\mathbb{Q}}/\mathbb{Q}) \to \mathrm{GL}_2(\mathbb{F}_\ell)$$). Khi đó, câu hỏi "đường cong $$E$$ có modular không?" trở thành câu hỏi "biểu diễn ma trận $$\rho_{E,\ell}$$ có xuất phát từ một dạng modular hay không?".
 
-**Chiến lược nâng modular (*modularity lifting*, hay định lý $$R = \mathbb{T}$$):** Wiles bắt đầu từ một điểm tựa đã biết từ trước (định lý Langlands–Tunnell cho $$\ell = 3$$, kết hợp thủ thuật chuyển đổi sang $$\ell = 5$$): biểu diễn *rút gọn modulo 3* của $$E$$ đã là modular rồi! Từ đó ông so sánh hai cái vành: vành biến dạng phổ quát $$R$$ (đếm *tất cả* các cách nâng biểu diễn modulo 3 lên đặc số 0) và đại số Hecke $$\mathbb{T}$$ (chỉ đếm các cách nâng *đến từ dạng modular*). Bằng kỹ thuật ghép Taylor–Wiles, ông chứng minh $$R \cong \mathbb{T}$$—nghĩa là **không còn chỗ cho bất kỳ cách nâng phi-modular nào cả!**
+**Chiến lược nâng modular (*modularity lifting*, hay định lý $$R = \mathbb{T}$$):** Wiles bắt đầu từ một điểm tựa đã biết từ trước (định lý Langlands–Tunnell cho $$\ell = 3$$, kết hợp thủ thuật chuyển đổi sang $$\ell = 5$$): biểu diễn *rút gọn modulo 3* của $$E$$ đã là modular rồi. Từ đó ông so sánh hai cái vành: vành biến dạng phổ quát $$R$$ (đếm *tất cả* các cách nâng biểu diễn modulo 3 lên đặc số 0) và đại số Hecke $$\mathbb{T}$$ (chỉ đếm các cách nâng *đến từ dạng modular*). Bằng kỹ thuật ghép Taylor–Wiles, ông chứng minh $$R \cong \mathbb{T}$$—nghĩa là **không còn chỗ cho bất kỳ cách nâng phi-modular nào cả.**
 
 Nhìn ở tầng này, ta thấy chứng minh Định lý Fermat hiện đại thực chất là một kiệt tác của **lý thuyết biểu diễn**. Cụm *"opening a new era"* trong lời trao giải Abel chính là nói về cỗ máy $$R = \mathbb{T}$$ này, nền tảng cho phần lớn các bước tiến của Chương trình Langlands với $$\mathrm{GL}_2$$ và các nhóm bậc cao hơn. Về sau, định lý modular đầy đủ còn trực tiếp mở đường cho việc định nghĩa và nghiên cứu hàm $$L(E,s)$$ trên toàn mặt phẳng phức trong [Giả thuyết Birch và Swinnerton-Dyer (BSD)]({{ site.baseurl }}/contents/vi/chapter01/01_04_Birch_Swinnerton_Dyer/).
 
@@ -234,57 +195,9 @@ Khi bạn xét một đường cong elliptic trên $$\mathbb{Q}$$ theo modulo m�
 
 ---
 
-## 8. Hiểu lầm thường gặp
-
-| Khẳng định | Sửa lại |
-|------------|-------|
-| "Wiles chỉ kiểm tra bằng máy tính." | Ý chính là định lý modular do con người chứng minh. |
-| "Fermat đã có chứng minh tổng quát." | Trước Wiles không có chứng minh nào được chấp nhận. |
-| "Wiles chứng minh tính modular cho mọi đường cong elliptic trên $$\mathbb{Q}$$." | Ông chứng minh trường hợp **nửa ổn định**, đủ cho Định lý Fermat; trường hợp đầy đủ được chứng minh sau (BCDT). |
-| "Tính modular nghĩa là chương trình Langlands đã xong." | Đó là một trường hợp lớn trong một chương trình rộng hơn nhiều. |
-| "Định lý Fermat giải quyết mọi bài toán nghiệm nguyên." | Còn rất nhiều bài toán mở (BSD, hình học Diophantine ở chiều cao hơn, …). |
-
----
-
-## Nguồn video (bộ tư liệu nghiên cứu video)
-
-Video dùng để **định hướng và làm quen với không khí nghiên cứu**, không thay thế chứng minh. Chi tiết: `research/video-research/wiles-fermat/`.
-
-**Ý chính rút ra từ bộ tư liệu**
-
-- Giải Abel 2016: Wiles chứng minh Định lý Fermat qua tính modular của đường cong **nửa ổn định**.
-- Frey → Ribet → Wiles; Taylor–Wiles sửa lỗ hổng; định lý modular đầy đủ được chứng minh sau (BCDT).
-
-**Thứ tự xem gợi ý**
-
-1. **Ý chính** — Bài giảng Abel của Wiles — FLT abelian/non-abelian: [https://www.youtube.com/watch?v=4t1mgEBx1nQ](https://www.youtube.com/watch?v=4t1mgEBx1nQ).  
-2. **Ý chính** — Darmon — Wiles' marvelous proof: [https://www.youtube.com/watch?v=oqMaziDIBYY](https://www.youtube.com/watch?v=oqMaziDIBYY).  
-3. **Lịch sử** — Phỏng vấn Wiles của Giải Abel: [https://www.youtube.com/watch?v=cWKAzX5U85Q](https://www.youtube.com/watch?v=cWKAzX5U85Q).  
-4. **Định hướng** — Phỏng vấn trực tiếp Wiles (Oslo): [https://www.youtube.com/watch?v=baUlp5EWhCk](https://www.youtube.com/watch?v=baUlp5EWhCk).  
-5. **Định hướng** — Alex Bellos nói về Wiles và Định lý Fermat: [https://www.youtube.com/watch?v=2Pu4vZZu3JA](https://www.youtube.com/watch?v=2Pu4vZZu3JA).  
-6. **Lịch sử** — INI — Ba mươi năm chứng minh (kỷ niệm Wiles): [https://www.youtube.com/watch?v=nlUimyJpWtI](https://www.youtube.com/watch?v=nlUimyJpWtI).  
-
-**Trang chính thức**
-
-- Trang Giải Abel 2016 về Wiles: https://abelprize.no/abel-prize-laureates/2016  
-
-Danh sách URL đầy đủ: `research/video-research/wiles-fermat/references.md`.
-
-
-### Phụ đề và khung hình (trích xuất hàng loạt)
-
-Phụ đề và các đoạn theo thời gian: `research/video-research/wiles-fermat/transcripts/` · trạng thái: `research/video-research/wiles-fermat/TRANSCRIPT_STATUS.md` · tổng hợp: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Frame mẫu video]({{ site.baseurl }}/img/video_research/nonflagships/wiles-fermat_4t1mgEBx1nQ_thumb.jpg)
-
-*Hình. Khung hình mẫu từ video chính (xem bộ tư liệu để biết mốc thời gian).*
-
 ## Tài liệu
 
-
 ### Bộ tư liệu nghiên cứu video (mọi URL)
-
-Danh sách đầy đủ: `research/video-research/wiles-fermat/references.md`.
 
 1. Abel 2016 Wiles page — https://abelprize.no/abel-prize-laureates/2016  
 2. Wiles Abel lecture — FLT abelian/non-abelian — https://www.youtube.com/watch?v=4t1mgEBx1nQ  
@@ -296,7 +209,6 @@ Danh sách đầy đủ: `research/video-research/wiles-fermat/references.md`.
 8. Nature — Wiles Abel Prize — https://www.nature.com/articles/nature.2016.19552  
 9. Wikipedia — Wiles's proof of FLT — https://en.wikipedia.org/wiki/Wiles%27s_proof_of_Fermat%27s_Last_Theorem  
 10. Wikipedia — Modularity theorem — https://en.wikipedia.org/wiki/Modularity_theorem  
-11. Thư mục bộ tư liệu: `research/video-research/wiles-fermat/`.
 
 1. [Abel 2016](https://abelprize.no/abel-prize-laureates/2016): lời trao giải, tiểu sử, bài viết phổ thông.  
 2. Wiles, *Modular elliptic curves and Fermat’s Last Theorem*, Ann. of Math. 1995; bài của Taylor–Wiles.  
@@ -304,15 +216,6 @@ Danh sách đầy đủ: `research/video-research/wiles-fermat/references.md`.
 4. Trong tuyển tập: [BSD]({{ site.baseurl }}/contents/vi/chapter01/01_04_Birch_Swinnerton_Dyer/); [Langlands]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/); [Định lý Fermat ở Chương 5]({{ site.baseurl }}/contents/vi/chapter05/05_08_Fermat_Last_Theorem/).
 
 ---
-
-## Hướng đi tiếp
-
-- Thảo luận: các kết quả về tính modular trong thập niên 1990 đã chứng minh được gì, và còn lại gì cho những người đi sau?  
-- Trình bày khung lập luận Frey–Ribet–Wiles như một ý tưởng chứng minh.  
-- Nhận xét một phim tài liệu về Định lý Fermat: chỗ nào nói quá (phương pháp so với huyền thoại)?  
-- Ghi lại chính xác một bài toán mở liên quan: một khía cạnh của BSD; tính modular ở chiều cao hơn; chương trình Langlands rộng hơn.  
-- So sánh với [Giải Fields]({{ site.baseurl }}/contents/vi/chapter02/02_00_Tong_quan/).  
-- Bài tiếp theo: [Uhlenbeck]({{ site.baseurl }}/contents/vi/chapter08/08_04_Uhlenbeck_Gauge/).
 
 ## Video tham khảo
 

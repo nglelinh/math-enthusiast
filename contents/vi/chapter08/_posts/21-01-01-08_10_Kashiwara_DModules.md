@@ -8,10 +8,9 @@ categories:
 - chapter08
 lesson_type: required
 ---
-
 Khi giải một hệ phương trình vi phân tuyến tính, phản xạ tự nhiên của hầu hết chúng ta là tìm nghiệm $$u(x)$$ bằng tích phân, chuỗi lũy thừa hay ước lượng giải tích. Thế nhưng năm 1970, một cậu sinh viên thạc sĩ 23 tuổi tại Đại học Tokyo tên là **Masaki Kashiwara**—dưới sự dẫn dắt của bậc thầy Mikio Sato—lại đặt ra một câu hỏi ngược đời: *tại sao ta cứ mãi đi săn lùng từng nghiệm riêng lẻ, thay vì nghiên cứu chính **cấu trúc đại số** của hệ phương trình vi phân đó?*
 
-Từ luận văn thạc sĩ xây dựng cơ sở ấy, Kashiwara đã xây dựng cả một ngôn ngữ mới kéo dài hơn nửa thế kỷ, nối liền phương trình vi phân với tôpô hình học và lý thuyết biểu diễn—đồng thời hai thập niên sau lại khám phá ra một cấu trúc tổ hợp đẹp như viên pha lê mang tên **crystal base** (cơ sở tinh thể) khi "đóng băng" các đối xứng lượng tử về nhiệt độ tuyệt đối! Năm **2025**, **Masaki Kashiwara** (RIMS, Đại học Kyoto; Viện Nghiên cứu Cao cấp Đại học Kyoto) trở thành **nhà toán học Nhật Bản đầu tiên** nhận **Giải Abel**:
+Từ luận văn thạc sĩ xây dựng cơ sở ấy, Kashiwara đã xây dựng cả một ngôn ngữ mới kéo dài hơn nửa thế kỷ, nối liền phương trình vi phân với tôpô hình học và lý thuyết biểu diễn—đồng thời hai thập niên sau lại khám phá ra một cấu trúc tổ hợp đẹp như viên pha lê mang tên **crystal base** (cơ sở tinh thể) khi "đóng băng" các đối xứng lượng tử về nhiệt độ tuyệt đối. Năm **2025**, **Masaki Kashiwara** (RIMS, Đại học Kyoto; Viện Nghiên cứu Cao cấp Đại học Kyoto) trở thành **nhà toán học Nhật Bản đầu tiên** nhận **Giải Abel**:
 
 > “for his fundamental contributions to algebraic analysis and representation theory, in particular the development of the theory of $$D$$-modules and the discovery of crystal graphs.”  
 > — [Citation của ủy ban Abel](https://abelprize.no/citation/citation-abel-prize-committee-masaki-kashiwara)
@@ -19,71 +18,6 @@ Từ luận văn thạc sĩ xây dựng cơ sở ấy, Kashiwara đã xây dựn
 (Tài liệu của giải cũng dùng cụm **crystal base**; “crystal graph” và “crystal base” chỉ cùng một bộ khung tổ hợp của các biểu diễn nhóm lượng tử.) Trang chính thức: [abelprize.no](https://abelprize.no/).
 
 **Mạch bài học:** Ta sẽ xây nền tảng trực giác qua ba phần chính (giải tích đại số & $$D$$-module, lý thuyết biểu diễn & nhóm lượng tử, đồ thị tinh thể & tương ứng Riemann–Hilbert) → tự tay kiểm tra đại số Weyl, đơn đạo của $$\sqrt{x}$$ và tích tensor đồ thị tinh thể $$\mathfrak{sl}_2$$ trong khung giải thích → đi sâu vào vai trò hạ tầng của Kashiwara trong bản đồ Giải Abel.
-
----
-
-## Mục tiêu học tập
-
-Sau bài này, bạn có thể giải thích $$D$$-module như ngôn ngữ đại số cho các hệ PDE tuyến tính; nêu ý tưởng **Riemann–Hilbert** tổng quát (module holonomic ↔ chùm perverse) ở mức khẩu hiệu; mô tả **crystal base** như mô hình tổ hợp của biểu diễn nhóm lượng tử; lập luận vì sao toán học hạ tầng xứng đáng với giải Abel; và so sánh giải tích đại số kiểu Kashiwara với một giải “xây dựng ngôn ngữ” khác (hình học perfectoid như hạ tầng của thời Fields).
-
-**Kiến thức nền.** Đại số tuyến tính; toán tử vi phân như $$\frac{d}{dx}$$; sẵn sàng chấp nhận chùm (sheaf) và module như “không gian nghiệm được đóng gói bằng đại số”. Liên kết: [Langlands]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/), [Scholze và perfectoid]({{ site.baseurl }}/contents/vi/chapter02/02_06_Scholze_Perfectoid/).
-
----
-
-## Kiến thức cần nhớ: Giải tích đại số, D-module và lý thuyết biểu diễn là gì và nghiên cứu những gì?
-
-Ba cụm từ trong sự nghiệp của Kashiwara thường chỉ xuất hiện ở chương trình sau đại học, nhưng bản chất trực giác của chúng hoàn toàn có thể nắm bắt ngay từ kiến thức đại số tuyến tính và phương trình vi phân đại học:
-
-### 1. Giải tích đại số (Algebraic Analysis) và $$D$$-module — nghiên cứu gì?
-Trong đại số tuyến tính, một hệ phương trình tuyến tính $$Ax = 0$$ không cần giải bằng từng tọa độ; ta nghiên cứu chính ma trận $$A$$ và không gian nhân $$\ker A$$. Tương tự, với một hệ phương trình vi phân tuyến tính, các phép toán "nhân với biến $$x$$" và "lấy đạo hàm $$\partial_x = \frac{d}{dx}$$" lập thành một **vành không giao hoán** gọi là **đại số Weyl** $$D$$ (vì theo quy tắc đạo hàm tích, $$\partial_x(x u) - x(\partial_x u) = u$$, tức $$\partial_x x - x \partial_x = 1 \neq 0$$). Một **$$D$$-module** là một đối tượng đại số chịu tác động của vành toán tử vi phân $$D$$—nó đóng gói trọn vẹn một hệ PDE tuyến tính thành một vật thể đại số duy nhất, hoàn toàn độc lập với việc bạn chọn nghiệm là hàm trơn, hàm phức hay phân bố.
-
-### 2. Lý thuyết biểu diễn (Representation Theory) và Nhóm lượng tử — nghiên cứu gì?
-**Lý thuyết biểu diễn** là nghệ thuật "biến đối xứng thành ma trận": thay vì thao tác trực tiếp trên một nhóm đối xứng hay đại số Lie trừu tượng (như đại số đối xứng spin $$\mathfrak{sl}_2$$), ta cho nó tác động lên một không gian vector bằng các ma trận vuông. Trong thập niên 1980, để giải các mô hình vật lý thống kê khả tích và nghiên cứu nút thắt, Drinfeld và Jimbo "biến dạng" các đại số Lie cổ điển theo một tham số $$q$$ (đóng vai trò tương tự nhiệt độ trong cơ học thống kê), tạo ra **nhóm lượng tử (quantum group)** $$U_q(\mathfrak{g})$$. Khi $$q = 1$$ ta trở về đối xứng cổ điển; nhưng tính toán trực tiếp với $$q$$ tổng quát đòi hỏi những công thức đa thức cực kỳ cồng kềnh.
-
-### 3. Đồ thị tinh thể (Crystal Base / Crystal Graph) và Tương ứng Riemann–Hilbert — nghiên cứu gì?
-- **Crystal base (cơ sở tinh thể):** Ý tưởng thiên tài năm 1990 của Kashiwara là cho $$q \to 0$$ (như hạ nhiệt độ về không độ tuyệt đối để chất lỏng kết tinh thành tinh thể). Ở giới hạn $$q = 0$$, toàn bộ không gian biểu diễn phức tạp của nhóm lượng tử bỗng "đông cứng" thành một **đồ thị có hướng gắn nhãn** (**crystal graph**), biến những phép tính đại số nặng nề (như phân rã tích tensor) thành trò chơi đi theo mũi tên và ghép cặp dấu ngoặc cực kỳ gọn nhẹ.
-- **Tương ứng Riemann–Hilbert:** Là cuốn từ điển hai chiều nối **giải tích đại số** (các $$D$$-module holonomic có kỳ dị chính quy—tức hệ PDE tuyến tính) với **tôpô hình học** (các chùm perverse mã hóa cách nghiệm biến đổi khi đi vòng quanh điểm kỳ dị).
-
-### Giải thích: Tự tay tính đại số Weyl, đơn đạo của $$\sqrt{x}$$ và tích tensor tinh thể $$\mathfrak{sl}_2$$
-
-Để thấy cả hai phần chính của Kashiwara đều chạm tay vào được mà không cần ngôn ngữ quá cao siêu, ta hãy làm hai phép tính nhỏ hoàn toàn bằng tay.
-
-**Ví dụ 1 — Đại số Weyl và đơn đạo (monodromy) quanh điểm kỳ dị:**  
-Xét vành toán tử vi phân một biến $$D = \mathbb{C}\langle x, \partial_x \rangle$$. Kiểm tra tính không giao hoán bằng cách tác động lên một hàm khả vi $$u(x)$$ bất kỳ:
-
-$$
-(\partial_x x - x \partial_x) u(x) = \frac{d}{dx}\big(x u(x)\big) - x \frac{du}{dx} = \big(u(x) + x u'(x)\big) - x u'(x) = u(x).
-$$
-
-Vì đúng với mọi $$u$$, ta có hệ thức giao hoán nổi tiếng $$[\partial_x, x] = \partial_x x - x \partial_x = 1$$.  
-Bây giờ xét toán tử cực đơn giản $$P = x \partial_x - \frac{1}{2}$$ và phương trình $$P u = 0$$:
-
-1. **Giải giải tích:** $$x \frac{du}{dx} = \frac{1}{2} u \implies \frac{du}{u} = \frac{1}{2}\frac{dx}{x} \implies u(x) = C x^{1/2} = C\sqrt{x}$$.
-2. **Đo đơn đạo (monodromy) quanh $$x = 0$$:** Cho $$x(\theta) = r e^{i\theta}$$ đi một vòng ngược chiều kim đồng hồ quanh gốc tọa độ với $$\theta$$ chạy từ $$0$$ đến $$2\pi$$. Khi đó $$u(x(\theta)) = C\sqrt{r}\,e^{i\theta/2}$$. Tại $$\theta = 2\pi$$, ta nhận được $$e^{i\pi} = -1$$, tức là nghiệm bị **đổi dấu**: $$u \mapsto -u$$! Điểm $$x = 0$$ mang dấu ấn tôpô là ma trận đơn đạo $$[-1]$$.
-3. **Đóng gói bằng $$D$$-module:** Thay vì phải chọn vết cắt nhánh (*branch cut*) cho hàm đa trị $$\sqrt{x}$$, giải tích đại số chỉ cần xét module thương $$M = D / D\cdot(x\partial_x - \frac{1}{2})$$. Toàn bộ hành vi kỳ dị và đơn đạo $$[-1]$$ đã nằm gọn trong quan hệ đại số $$x\partial_x \equiv \frac{1}{2}$$—đó chính là bản chất của tương ứng Riemann–Hilbert ở 1 chiều!
-
-**Ví dụ 2 — Tích tensor của hai tinh thể spin-$$\frac{1}{2}$$ ($$B(1) \otimes B(1)$$) bằng quy tắc dấu ngoặc Kashiwara:**  
-Với đại số Lie $$\mathfrak{sl}_2$$, biểu diễn cơ bản chiều $$2$$ (spin $$\frac{1}{2}$$) có đồ thị tinh thể $$B(1)$$ gồm đúng 2 đỉnh và 1 mũi tên hạ $$\tilde{f}$$:
-
-$$
-\boxed{+} \;\xrightarrow{\;\tilde{f}\;}\; \boxed{-}
-$$
-
-(trong đó $$\boxed{+}$$ có trọng số $$+1$$, nhận tối đa $$\varepsilon=0$$ bước nâng và $$\varphi=1$$ bước hạ; $$\boxed{-}$$ có trọng số $$-1$$, có $$\varepsilon=1, \varphi=0$$).  
-Khi lấy tích tensor $$B(1) \otimes B(1)$$, ta có $$2 \times 2 = 4$$ trạng thái. Theo **quy tắc chữ ký (signature rule)** của Kashiwara, với mỗi cặp $$b_1 \otimes b_2$$, ta ghép chữ ký của $$b_1$$ (viết $$\varepsilon(b_1)$$ dấu `−` rồi $$\varphi(b_1)$$ dấu `+`) với chữ ký của $$b_2$$, sau đó **triệt tiêu mọi cặp `+-` kề nhau**; toán tử hạ $$\tilde{f}$$ sẽ tác động vào dấu `+` đầu tiên từ trái sang còn sót lại:
-
-| Trạng thái $$b_1 \otimes b_2$$ | Trọng số tổng | Chữ ký ghép | Sau khi khử cặp `+-` | Tác động của $$\tilde{f}$$ |
-|---|---|---|---|---|
-| $$(+, +)$$ | $$+2$$ | `+` và `+` → `++` | `++` | Đổi `+` bên trái → $$(-, +)$$ |
-| $$(-, +)$$ | $$0$$ | `−` và `+` → `−+` | `−+` | Đổi `+` bên phải → $$(-, -)$$ |
-| $$(-, -)$$ | $$-2$$ | `−` và `−` → `−−` | `−−` | Không còn `+` → dừng! |
-| $$(+, -)$$ | $$0$$ | `+` và `−` → `+-` | *(rỗng!)* | Không còn `+` lẫn `−` → đứng cô lập! |
-
-Nhìn bảng trên, phép phân rã lập tức hiện ra trước mắt mà không cần một dòng tính ma trận hay biến $$q$$ nào:
-- Một chuỗi 3 trạng thái: $$(+,+) \xrightarrow{\tilde{f}} (-,+) \xrightarrow{\tilde{f}} (-,-)$$ — chính là tinh thể $$B(2)$$ (biểu diễn chiều 3, spin 1).
-- Một điểm cô lập: $$(+,-)$$ — chính là tinh thể $$B(0)$$ (biểu diễn tầm thường chiều 1, spin 0).
-
-Tổng số chiều: $$2 \times 2 = 3 + 1$$, khôi phục chính xác định luật cộng spin Clebsch–Gordan $$V_1 \otimes V_1 \cong V_2 \oplus V_0$$ chỉ bằng trò chơi gạch bỏ cặp `+-`!
 
 ---
 
@@ -103,7 +37,7 @@ $$
 M = D / D\cdot P.
 $$
 
-Điều kỳ diệu là: mọi nghiệm $$u$$ của phương trình $$P u = 0$$ (trong bất kỳ không gian hàm nào $$\mathcal{F}$$ bạn muốn—hàm chỉnh hình, phân bố hay hyperfunction) đều tương ứng 1–1 với các đồng cấu $$D$$-module từ $$M$$ vào $$\mathcal{F}$$, tức $$\mathrm{Hom}_D(M, \mathcal{F})$$! Nhờ đóng gói hệ phương trình thành module $$M$$, toàn bộ kho vũ khí mạnh nhất của **đại số đồng điều** và **hình học** bỗng có thể phóng thẳng vào phương trình vi phân.
+Điểm đáng chú ý là: mọi nghiệm $$u$$ của phương trình $$P u = 0$$ (trong bất kỳ không gian hàm nào $$\mathcal{F}$$ bạn muốn—hàm chỉnh hình, phân bố hay hyperfunction) đều tương ứng 1–1 với các đồng cấu $$D$$-module từ $$M$$ vào $$\mathcal{F}$$, tức $$\mathrm{Hom}_D(M, \mathcal{F})$$ Nhờ đóng gói hệ phương trình thành module $$M$$, toàn bộ kho vũ khí mạnh nhất của **đại số đồng điều** và **hình học** bỗng có thể phóng thẳng vào phương trình vi phân.
 
 ---
 
@@ -163,9 +97,9 @@ Trong thập niên 1980, Drinfeld và Jimbo phát hiện ra **nhóm lượng t�
 
 Năm 1990, Kashiwara tạo ra một ý tưởng làm ngỡ ngàng giới lý thuyết biểu diễn: **cho $$q \to 0$$** (giống như hạ nhiệt độ về 0 tuyệt đối trong vật lý tinh thể). Dưới một chuẩn hóa tinh tế, một biểu diễn phức tạp của nhóm lượng tử bỗng sụp đổ gọn gàng thành một **cơ sở tinh thể (crystal base)**, được vẽ lại thành **đồ thị tinh thể (crystal graph)**: các đỉnh biểu diễn vector cơ sở, còn các mũi tên có màu (gắn nhãn theo các gốc đơn giản) biểu diễn tác động của các toán tử nâng–hạ lượng tử.
 
-> Crystal là “cái bóng” của biểu diễn tại $$q=0$$, giữ trọn linh hồn tổ hợp của đối xứng.
+> Crystal là “cái bóng” của biểu diễn tại $$q=0$$, giữ trọn bản chất tổ hợp của đối xứng.
 
-Ở Giải thích phía trên, ta đã thấy trực tiếp quy tắc nhân tensor của Kashiwara cho $$\mathfrak{sl}_2$$ phân rã $$B(1)\otimes B(1) = B(2)\oplus B(0)$$ chỉ bằng cách khử cặp `+-`. Với các đại số Lie lớn hơn như $$\mathfrak{sl}_n$$ (có $$n-1$$ màu mũi tên), cùng một quy tắc tổ hợp đó lập tức sinh ra quy tắc Littlewood–Richardson và các cấu trúc bảng Young mà không cần đụng tới một đa thức nào theo $$q$$!
+Ở Giải thích phía trên, ta đã thấy trực tiếp quy tắc nhân tensor của Kashiwara cho $$\mathfrak{sl}_2$$ phân rã $$B(1)\otimes B(1) = B(2)\oplus B(0)$$ chỉ bằng cách khử cặp `+-`. Với các đại số Lie lớn hơn như $$\mathfrak{sl}_n$$ (có $$n-1$$ màu mũi tên), cùng một quy tắc tổ hợp đó lập tức sinh ra quy tắc Littlewood–Richardson và các cấu trúc bảng Young mà không cần đụng tới một đa thức nào theo $$q$$
 
 ---
 
@@ -175,7 +109,7 @@ Lời trao giải Abel 2025 không tôn vinh một bài toán thi đơn lẻ mà
 
 | Hạ tầng | Tín hiệu của một thời đại | Ngôn ngữ được xây dựng |
 |---------|---------------------------|------------------------|
-| Hình học perfectoid (Scholze, Fields) | Bộ công cụ đột phá, đỉnh cao của sự nghiệp trẻ | Hình học $$p$$-adic |
+| Hình học perfectoid (Scholze, Fields) | Bộ công cụ bước tiến lớn, đỉnh cao của sự nghiệp trẻ | Hình học $$p$$-adic |
 | $$D$$-module và crystal (Kashiwara, Abel) | Giải tích đại số cả một sự nghiệp | PDE ↔ chùm; biểu diễn lượng tử ↔ crystal |
 
 Cả hai đều chứng minh một sự thật: toán học bước sang trang mới mỗi khi có một "tiếng mẹ đẻ" mới cho phép diễn đạt những cấu trúc mà ngôn ngữ cũ không thể chạm tới.
@@ -220,25 +154,6 @@ Một số giải thưởng vinh danh những bài toán đã được giải. G
 
 ---
 
-## Nguồn video
-
-Hãy dùng video để **định hướng và làm quen với văn hóa nghiên cứu**, đừng dùng thay cho chứng minh.
-
-**Những ý chính từ phần nghiên cứu**
-
-- Abel 2025: Kashiwara, $$D$$-module, crystal base.
-- Giải tích đại số cho PDE tuyến tính; biểu diễn lượng tử dạng tổ hợp.
-
-**Thứ tự xem gợi ý**
-
-1. **Ý chính**: danh sách phát các bài giảng Abel 2025: [https://www.youtube.com/playlist?list=PLKeZo7pFBx1uGqwO463MpxuvxMpBCnddj](https://www.youtube.com/playlist?list=PLKeZo7pFBx1uGqwO463MpxuvxMpBCnddj).  
-2. **Liên quan**: danh sách phát các bài giảng liên quan của IHES (các sự kiện về Kashiwara): [https://www.youtube.com/playlist?list=PLx5f8IelFRgEe8LACp8Pt3ijJb6PLIbgC](https://www.youtube.com/playlist?list=PLx5f8IelFRgEe8LACp8Pt3ijJb6PLIbgC).  
-
-**Cổng chính thức và tài liệu**
-
-- Abel 2025 Kashiwara: https://abelprize.no/abel-prize-laureates/2025  
-- Announcement article 2025: https://abelprize.no/article/2025/japanese-mathematician-masaki-kashiwara-awarded-abel-prize-2025  
-
 ## Tài liệu
 
 ### Danh mục nguồn
@@ -261,16 +176,8 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 
 ---
 
-## Hướng đi tiếp
-
-- Săn tìm hạ tầng: liệt kê những công cụ hình học gần Langlands nghe giống chùm hay module.  
-- Crystal: tổ hợp như cái bóng của biểu diễn; thử xem hình crystal của $$\mathfrak{sl}_2$$ nhỏ trong bài khảo sát.  
-- Ghi lại một hướng nghiên cứu mở trong lý thuyết biểu diễn hình học hoặc giải tích đại số mà vẫn đang kéo cả lĩnh vực đi.  
-- So với [Fields]({{ site.baseurl }}/contents/vi/chapter02/02_00_Tong_quan/).  
-- Kết chuỗi chủ đề của chương 08: quay lại [Tổng quan]({{ site.baseurl }}/contents/vi/chapter08/08_01_Tong_quan/) và đọc lại như một bản đồ thời tiết của cả một sự nghiệp: bão bài toán (FLT), khí hậu của giải tích hình học (Uhlenbeck, Sullivan, Caffarelli), mặt trận rời rạc và động lực (Furstenberg–Margulis, Lovász–Wigderson), số chiều cao trong xác suất (Talagrand), hạ tầng của giải tích đại số (Kashiwara). Trong portfolio, nên chọn một hệ thời tiết và báo cáo với nguồn chính, không liệt kê mọi đám mây.
-
 ## Video tham khảo
 
 - **Xem trước** — [Andrea D'Agnolo: Algebraic Analysis for beginners](https://www.youtube.com/watch?v=m0LPDNDhfMc) — The Abel Prize, tiếng Anh. Xem trước để làm quen với giải tích đại số ở mức nhập môn.
 - [Masaki Kashiwara: Monoidal categories (non-commutative case)](https://www.youtube.com/watch?v=FHn4WHPzjYw) — The Abel Prize, tiếng Anh. Xem lượt thứ hai, khi ý chính đã rõ, để nghe chính Kashiwara nói về phạm trù monoidal.
-- [David Nadler: Gaining momentum: On the global influence of Masaki Kashiwara's microlocal perspective](https://www.youtube.com/watch?v=tFswRJVXTpA) — The Abel Prize, tiếng Anh. Góc nhìn bổ sung sau hai video đầu, về ảnh hưởng của quan điểm vi địa phương của Kashiwara.
+- [David Nadler: Gaining momentum: On the global influence of Masaki Kashiwara's microlocal perspective](https://www.youtube.com/watch?v=tFswRJVXTpA) — The Abel Prize, tiếng Anh. Cách tiếp cận bổ sung sau hai video đầu, về ảnh hưởng của quan điểm vi địa phương của Kashiwara.

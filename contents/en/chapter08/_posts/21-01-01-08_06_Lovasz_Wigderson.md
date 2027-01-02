@@ -8,7 +8,6 @@ categories:
 - chapter08
 lesson_type: required
 ---
-
 There was a time in traditional mathematics departments when graphs, networks, and algorithm speed were treated as the suburbs—useful for computer engineers, perhaps, yet somehow less grand than algebraic geometry or functional analysis. Yet out of those "suburbs" came one of humanity’s deepest open questions ($$P \text{ vs } NP$$), alongside structures that shook cryptography, optimization, and pure mathematics itself: how do you prove a valid combinatorial configuration exists amid a million overlapping constraints? And does flipping a coin genuinely make a computer smarter?
 
 In **2021**, the **Abel Prize** was awarded jointly to **László Lovász** and **Avi Wigderson** as a historic declaration by the mathematical community:
@@ -19,29 +18,6 @@ In **2021**, the **Abel Prize** was awarded jointly to **László Lovász** and 
 From the Lovász Local Lemma and LLL lattice reduction to Wigderson’s revolution in derandomization, zero-knowledge proofs, and expander graphs, these two careers moved discrete mathematics and theoretical computer science (TCS) straight into the center of modern mathematics—right next to [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/), even while that million-dollar problem remains open. Official materials: [abelprize.no](https://abelprize.no/).
 
 **Lesson arc:** Key ideas (discrete mathematics, complexity theory, hardness as a resource) → Lovász and the Local Lemma → Explanation: comparing the Union Bound vs. the Lovász Local Lemma on $$10$$-SAT and computing graph spectral gaps by hand → Wigderson, derandomization, and expanders → Beside P vs NP and common confusions.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to explain why discrete math/TCS earned an Abel-scale recognition as central modern mathematics; name the Lovász local lemma and its purpose (existence amid many mostly independent bad events); state Wigderson’s randomness / derandomization theme; describe expanders as sparse yet highly connected graphs; and relate all of this to P vs NP **without** claiming that problem is solved.
-
-**Prerequisites.** Graphs at the level of vertices and edges; basic probability (independence, union bounds); the idea that algorithms consume time as a function of input size. Cross-links: [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/), [graph theory & networks]({{ site.baseurl }}/contents/en/chapter03/03_06_Graph_Theory_Networks/), [Furstenberg–Margulis expanders mention]({{ site.baseurl }}/contents/en/chapter08/08_05_Furstenberg_Margulis/).
-
----
-
-## Key ideas: What Are Discrete Mathematics and Computational Complexity Theory, and What Do They Study?
-
-While calculus and differential geometry study the **continuous** world (smooth curves, flows, derivatives), the two fields of Lovász and Wigderson study the **discrete** world—with structural depth every bit as profound:
-
-### 1. Discrete Mathematics and Geometric Graph Theory (Lovász)
-This field studies countable, separated structures: graphs (modeling social networks, power grids, molecules), hypergraphs, combinatorics, integer lattices, and discrete optimization. One of Lovász’s signature discoveries is that the sharpest way to understand a discrete graph is often to **embed it in continuous geometry**—using matrices, eigenvalues, convex polytopes, and semidefinite programming.
-
-### 2. Computational Complexity Theory (TCS)
-Complexity theory does not care whether you code in Python or C++, or how fast your CPU clock runs. It asks about the **fundamental limits of computation**: as input size $$n$$ grows, how much time, memory, randomness, or communication does a problem inherently require? Complexity classes like **P** (fast deterministic time), **NP** (fast verification), and **BPP** (fast with coin flips) map the intrinsic hardness of the entire universe of problems.
-
-### 3. Hardness as a Constructive Resource (Wigderson)
-Surprisingly, computational hardness is not just bad news—it is the **raw material** behind internet cryptography, zero-knowledge proofs, and pseudorandom generators that fool every efficient algorithm.
 
 ---
 
@@ -77,17 +53,17 @@ Consider a massive **$$10$$-SAT** Boolean formula with $$m = 1{,}000{,}000$$ cla
   $$
   p = 2^{-10} = \frac{1}{1024} \approx 0.0009766.
   $$
-- **Classical Union Bound:** The sum of bad probabilities is $$m \cdot p = 1{,}000{,}000 / 1024 \approx \mathbf{976.6 > 1}$$ — completely useless!
-- **Lovász Local Lemma:** We only check the local quantity (notice $$m = 1{,}000{,}000$$ vanishes completely!):
+- **Classical Union Bound:** The sum of bad probabilities is $$m \cdot p = 1{,}000{,}000 / 1024 \approx \mathbf{976.6 > 1}$$ — completely useless.
+- **Lovász Local Lemma:** We only check the local quantity (notice $$m = 1{,}000{,}000$$ vanishes completely.):
   $$
   e \cdot p \cdot (d + 1) \approx 2.7183 \times \frac{301}{1024} \approx \mathbf{0.799 \le 1}!
   $$
-  The condition holds! The Local Lemma immediately guarantees that **at least one assignment satisfies all one million clauses simultaneously**—and the same proof still works for a trillion clauses as long as each overlaps with at most $$300$$ others! (Later, Moser and Tardos turned this existence lemma into a fast, simple algorithm.)
+  The condition holds. The Local Lemma immediately guarantees that **at least one assignment satisfies all one million clauses simultaneously**—and the same proof still works for a trillion clauses as long as each overlaps with at most $$300$$ others. (Later, Moser and Tardos turned this existence lemma into a fast, simple algorithm.)
 
 #### Example 2: Feeling a graph’s "spectral gap" through eigenvalues
 For the adjacency matrix $$A$$ of a $$d$$-regular graph (every vertex has degree $$d$$), the largest eigenvalue is always $$\lambda_1 = d$$. The farther the second eigenvalue $$\lambda_2$$ stays below $$d$$, the faster the graph **expands** and mixes:
-- **Cycle graph $$C_6$$** ($$6$$ vertices in a ring, degree $$d = 2$$): eigenvalues are $$2\cos(2\pi k/6)$$ for $$k = 0..5$$, namely $$2, 1, 1, -1, -1, -2$$. Here $$d - \lambda_2 = 1$$, but as $$n$$ grows in $$C_n$$, $$\lambda_2 = 2\cos(2\pi/n) \to 2$$ so the spectral gap collapses to $$0$$—rings are **not** expanders!
-- **Complete graph $$K_4$$** ($$4$$ vertices all connected, degree $$d = 3$$): adjacency matrix $$J - I$$ has $$\lambda_1 = 3$$ and $$\lambda_2 = -1$$, a huge spectral gap! The hard art of building **expanders** is keeping the degree $$d$$ tiny and fixed (like $$d = 4$$) even as $$n \to \infty$$, while keeping $$\lambda_2 \le d - c$$ bounded safely away from $$d$$!
+- **Cycle graph $$C_6$$** ($$6$$ vertices in a ring, degree $$d = 2$$): eigenvalues are $$2\cos(2\pi k/6)$$ for $$k = 0..5$$, namely $$2, 1, 1, -1, -1, -2$$. Here $$d - \lambda_2 = 1$$, but as $$n$$ grows in $$C_n$$, $$\lambda_2 = 2\cos(2\pi/n) \to 2$$ so the spectral gap collapses to $$0$$—rings are **not** expanders.
+- **Complete graph $$K_4$$** ($$4$$ vertices all connected, degree $$d = 3$$): adjacency matrix $$J - I$$ has $$\lambda_1 = 3$$ and $$\lambda_2 = -1$$, a huge spectral gap. The hard art of building **expanders** is keeping the degree $$d$$ tiny and fixed (like $$d = 4$$) even as $$n \to \infty$$, while keeping $$\lambda_2 \le d - c$$ bounded safely away from $$d$$
 
 ### Field-building
 
@@ -172,47 +148,9 @@ The Abel committee’s wording—“central fields of modern mathematics”—is
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as proof substitutes. Full ranking and notes: `research/video-research/lovasz-wigderson/`.
-
-**From the research pack (must-know slogans)**
-
-- Abel 2021: foundational contributions to TCS and discrete math; shaping them into central modern mathematics.
-- Lovász: graph theory, optimization, local lemma, geometric graph theory.
-- Wigderson: randomness, complexity, expanders, proof systems — later **Turing Award 2023** (not 2021).
-- Does **not** solve P vs NP.
-
-**Recommended order**
-
-1. **Core** — Abel lectures Lovász & Wigderson: [https://www.youtube.com/watch?v=zqiL57ebP-k](https://www.youtube.com/watch?v=zqiL57ebP-k).  
-2. **History** — Abel interview Lovász & Wigderson: [https://www.youtube.com/watch?v=VAk0rtlKtMA](https://www.youtube.com/watch?v=VAk0rtlKtMA).  
-3. **Orientation** — WFSJ meet Lovász & Wigderson: [https://www.youtube.com/watch?v=J4yssMTZqC4](https://www.youtube.com/watch?v=J4yssMTZqC4).  
-4. **Orientation** — Short interview Lovász: [https://www.youtube.com/watch?v=wg0di8dK0eI](https://www.youtube.com/watch?v=wg0di8dK0eI).  
-5. **Orientation** — Short interview Wigderson: [https://www.youtube.com/watch?v=5VxOhzNv9To](https://www.youtube.com/watch?v=5VxOhzNv9To).  
-
-**Official / primary written hubs**
-
-- Abel 2021 Lovász & Wigderson: https://abelprize.no/abel-prize-laureates/2021  
-- ACM Turing — Wigderson 2023: https://amturing.acm.org/award_winners/wigderson_3844537.cfm  
-
-Complete URL bibliography: `research/video-research/lovasz-wigderson/references.md`.
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/lovasz-wigderson/transcripts/` · status: `research/video-research/lovasz-wigderson/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/lovasz-wigderson_zqiL57ebP-k_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
 ## References
 
-
 ### Video research pack (all URLs)
-
-Complete list: `research/video-research/lovasz-wigderson/references.md`.
 
 1. Abel 2021 Lovász & Wigderson — https://abelprize.no/abel-prize-laureates/2021  
 2. Abel lectures Lovász & Wigderson — https://www.youtube.com/watch?v=zqiL57ebP-k  
@@ -224,7 +162,6 @@ Complete list: `research/video-research/lovasz-wigderson/references.md`.
 8. Nature Abel 2021 — https://www.nature.com/articles/d41586-021-00694-9  
 9. ACM Turing — Wigderson 2023 — https://amturing.acm.org/award_winners/wigderson_3844537.cfm  
 10. Wikipedia — Avi Wigderson — https://en.wikipedia.org/wiki/Avi_Wigderson  
-11. Research pack folder: `research/video-research/lovasz-wigderson/`.
 
 1. Abel Prize 2021 — [abelprize.no/abel-prize-laureates/2021](https://abelprize.no/abel-prize-laureates/2021).  
 2. A. Wigderson, *Mathematics and Computation* (Princeton).  
@@ -232,7 +169,6 @@ Complete list: `research/video-research/lovasz-wigderson/references.md`.
 4. Related lesson: [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/); [graphs]({{ site.baseurl }}/contents/en/chapter03/03_06_Graph_Theory_Networks/).
 
 ---
-
 
 ## Hardness as a mathematical object
 
@@ -242,15 +178,7 @@ Theoretical computer science treats **computational hardness** not as an annoyan
 
 List three theorems in TCS that remain interesting even if P = NP (e.g. communication complexity lower bounds, or coding theory limits). Explain why in two sentences each.
 
-## Further directions
-
-- Local lemma exercise: invent a toy bad-event setup (coloring, packing, scheduling).  
-- Compare expander constructions historically (Margulis; later zigzag products; Ramanujan graphs).  
-- Compare with a related [Fields essay]({{ site.baseurl }}/contents/en/chapter02/02_00_Overview/).  
-- Note one precise open question: P vs NP; stronger derandomization; explicit constructions with optimal parameters.  
-- Next: [Dennis Sullivan]({{ site.baseurl }}/contents/en/chapter08/08_07_Sullivan_Topology/).
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [The Abel lectures: László Lovász and Avi Wigderson](https://www.youtube.com/watch?v=zqiL57ebP-k) — The Abel Prize, English. Watch first. “The Abel lectures: László Lovász and Avi Wigderson” orients the lesson’s aim: After this lecture you should be able to explain why discrete math/TCS earned an Abel-scale recognition as central modern mathematics; name the Lovász local lemma and its purpose (…
 - [Avi Wigderson & László Lovász - The Abel Prize interview 2021](https://www.youtube.com/watch?v=VAk0rtlKtMA) — The Abel Prize, English. A second pass once the main claim is in view: After this lecture you should be able to explain why discrete math/TCS earned an Abel-scale recognition as central modern mathematics; name the Lovász local lemma and its purpose (…

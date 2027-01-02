@@ -8,8 +8,7 @@ categories:
 - chapter08
 lesson_type: required
 ---
-
-One morning in early 1962 at Oxford, **Isadore Singer** dropped by **Michael Atiyah’s** office and posed a deceptively curious puzzle: *why does a mysterious topological number called the $$\hat{A}$$-genus—computed purely from the global curvature of a manifold—always turn out to be a clean whole number on spaces with a spin structure?* Within a few electric weeks at the blackboard, the two realized they had not merely rediscovered a differential equation (the Dirac operator) that explained that integer; they were standing before one of the grandest unifying theorems of twentieth-century mathematics: **the stable net count of solutions to an elliptic PDE is completely dictated by the global shape of the space!**
+One morning in early 1962 at Oxford, **Isadore Singer** dropped by **Michael Atiyah’s** office and posed a deceptively curious puzzle: *why does a mysterious topological number called the $$\hat{A}$$-genus—computed purely from the global curvature of a manifold—always turn out to be a clean whole number on spaces with a spin structure?* Within a few electric weeks at the blackboard, the two realized they had not merely rediscovered a differential equation (the Dirac operator) that explained that integer; they were standing before one of the grandest unifying theorems of twentieth-century mathematics: **the stable net count of solutions to an elliptic PDE is completely dictated by the global shape of the space.**
 
 In **2004** (only the second year of the Abel Prize), **Sir Michael Francis Atiyah** and **Isadore M. Singer** received the **Abel Prize**:
 
@@ -19,68 +18,6 @@ In **2004** (only the second year of the Abel Prize), **Sir Michael Francis Atiy
 Not only did the Atiyah–Singer Index Theorem unify four classical main parts of geometry under one roof, it later became a glowing bridge connecting pure mathematics to quantum field theory, topological insulators, and string theory. Official materials: [abelprize.no](https://abelprize.no/).
 
 **Lesson arc:** Key ideas (differential topology & characteristic classes, elliptic operators, analytic vs. topological index) → Explanation: verifying index invariance on a $$2\times 3$$ matrix, a Toeplitz shift on $$S^1$$, and Gauss–Bonnet on a sphere $$S^2_R$$ by hand → From combing a hairy ball to four classical special cases and bridges to physics.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to state the **Atiyah–Singer index theorem** at slogan level (analytic index equals topological index); explain why an **elliptic operator** on a compact manifold has a finite-dimensional kernel and cokernel; give at least two classical special cases (Gauss–Bonnet / Hirzebruch–Riemann–Roch flavor, Dirac/signature operators); sketch the **geometric path** from the Hairy Ball theorem through the Euler characteristic and Poincaré–Hopf to characteristic classes and the index; describe why the result is Abel-scale infrastructure rather than a single contest problem; and avoid common confusions that treat “index” as a Poincaré–Bendixson plane index or as a numerical coincidence without topology.
-
-**Prerequisites.** Multivariable calculus and linear algebra (rank–nullity). Comfort with the idea of a smooth manifold, differential forms or vector bundles at slogan level helps but is not assumed as a full course. Cross-links: [What is the Abel Prize?]({{ site.baseurl }}/contents/en/chapter08/08_02_What_Is_Abel_Prize/), [Uhlenbeck / gauge analysis]({{ site.baseurl }}/contents/en/chapter08/08_04_Uhlenbeck_Gauge/), [mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [Scholze / perfectoid geometry]({{ site.baseurl }}/contents/en/chapter02/02_06_Scholze_Perfectoid/) (different tools, same culture of “dictionaries between worlds”).
-
----
-
-## Key ideas: What Are Differential Topology, Elliptic Operators, and Index Theory, and What Do They Study?
-
-The Atiyah–Singer Index Theorem stands at the crossroads of three major mathematical territories. Anchor each main part before stepping into the formula:
-
-### 1. Differential Topology and Characteristic Classes
-Where geometry measures distances and angles, **topology** tracks properties that survive stretching without tearing—like the number of holes in a surface, recorded by the **Euler characteristic** $$\chi$$ (sphere $$\chi = 2$$, donut $$\chi = 0$$). In higher dimensions, spaces carry twisted vector bundles (like a Möbius strip compared to an untwisted cylinder), and topologists generalize $$\chi$$ into **characteristic classes** (Chern, Pontryagin, Todd, $$\hat{A}$$-genus) that measure global twisting.
-
-### 2. Elliptic Differential Operators
-Linear PDEs come in three famous flavors: wave (hyperbolic), heat (parabolic), and Laplace’s equation $$\Delta u = u_{xx} + u_{yy} = 0$$ (**elliptic**). The strength of elliptic operators is strong smoothing: on a closed, boundaryless space (**compact manifold**, like a sphere or torus), both their solution space and obstruction space are **finite-dimensional** (the Fredholm property)—behaving like a finite linear system!
-
-### 3. Analytic Index vs. Topological Index
-For a linear operator $$D$$, the number of solutions $$\dim \ker D$$ can jump abruptly if you wiggle the coefficients. Yet the difference **$$\mathrm{ind}(D) = \dim \ker D - \dim \mathrm{coker}\, D$$** is rock-solid: whenever a new solution appears, a matching obstruction appears in $$\mathrm{coker}\, D$$ so the difference never budges! Because this integer is invariant under continuous deformations, it must be topological—and Atiyah–Singer gives its exact integral formula.
-
-### Explanation: Three Hand-Checkable Calculations Decoding the Index Theorem
-
-To feel with your own hands why $$\dim \ker - \dim \mathrm{coker}$$ stays invariant and equals a topological number, check three miniature models from linear algebra to curved surfaces:
-
-**Calculation 1 — Index invariance on a $$2 \times 3$$ matrix:**  
-Consider the family of matrices $$A_t : \mathbb{R}^3 \to \mathbb{R}^2$$ depending on a parameter $$t$$:
-
-$$
-A_t = \begin{pmatrix} 1 & 0 & 2 \\ 0 & t & 0 \end{pmatrix}.
-$$
-
-- **At $$t = 1$$:** $$\mathrm{rank}(A_1) = 2$$. Solving $$A_1 x = 0$$ gives $$x_1 = -2x_3, x_2 = 0$$, so $$\ker A_1 = \mathrm{span}\{(-2, 0, 1)^T\}$$ ($$\dim \ker = 1$$). The image fills all of $$\mathbb{R}^2$$, so $$\dim \mathrm{coker}\, A_1 = 2 - 2 = 0$$. Thus $$\mathrm{ind}(A_1) = 1 - 0 = 1$$.
-- **At $$t = 0$$:** The rank drops to $$1$$! Now $$\ker A_0 = \mathrm{span}\{(-2, 0, 1)^T, (0, 1, 0)^T\}$$, so $$\dim \ker$$ **jumps** from $$1$$ to $$2$$. Simultaneously, the image shrinks to $$\mathrm{span}\{(1, 0)^T\}$$, so $$\dim \mathrm{coker}\, A_0 = 2 - 1 = 1$$ also **jumps** from $$0$$ to $$1$$. The index stays locked:
-
-$$
-\mathrm{ind}(A_0) = 2 - 1 = 1 = \mathrm{ind}(A_1)!
-$$
-
-**Calculation 2 — Index = Winding number (Toeplitz shift on the circle $$S^1$$):**  
-On the infinite-dimensional Hardy space $$H^2(S^1) = \left\{\sum_{k=0}^\infty a_k e^{ik\theta}\right\}$$, define $$T$$ by multiplying by $$f(\theta) = e^{-2i\theta}$$ (winding **2 times** clockwise around the origin) and discarding negative frequencies:
-
-$$
-T\big(a_0 + a_1 e^{i\theta} + a_2 e^{2i\theta} + a_3 e^{3i\theta} + \cdots\big) = a_2 + a_3 e^{i\theta} + a_4 e^{2i\theta} + \cdots
-$$
-
-Count by sight:
-- $$\ker T = \mathrm{span}\{1, e^{i\theta}\} \implies \dim \ker T = 2$$.
-- Every series $$\sum_{m=0}^\infty b_m e^{im\theta}$$ is hit by $$\sum_{m=0}^\infty b_m e^{i(m+2)\theta}$$, so $$T$$ is surjective: $$\dim \mathrm{coker}\, T = 0$$.
-- Therefore $$\mathrm{ind}_{\mathrm{analytic}}(T) = 2 - 0 = 2$$—matching the exact topological **winding number** of $$e^{-2i\theta}$$!
-
-**Calculation 3 — Gauss–Bonnet on a sphere $$S^2_R$$ of radius $$R$$:**  
-A sphere of radius $$R$$ has constant Gaussian curvature $$K = \frac{1}{R^2}$$ and surface area $$4\pi R^2$$. Evaluate the topological integral on the right side of Atiyah–Singer for $$D = d + d^*$$:
-
-$$
-\frac{1}{2\pi}\int_{S^2_R} K\,dA = \frac{1}{2\pi}\cdot \frac{1}{R^2} \cdot (4\pi R^2) = 2 = \chi(S^2).
-$$
-
-The radius $$R$$ cancels completely! Inflate the sphere to the size of Earth or dent it like a potato without punching a hole, and total curvature stays frozen at $$2$$.
 
 ---
 
@@ -202,8 +139,6 @@ The pedagogical point is that Abel-scale work often means **opening a highway**:
 
 ## 4b. Mode C — reconstructed notes from flagship videos
 
-*Reconstructed from Abel interview 2004, Freed CMSA overview, Raghunathan/ICTS overview, and Khalkhali index-theory lectures. Captions: `research/video-research/atiyah-singer-index/transcripts/`. Reconstruct; do not paste ASR.*
-
 ### C1. “Gang of Four” culture (Freed)
 
 Index theory is often narrated through **Atiyah, Singer, Bott, and Hirzebruch**: analysis and topology meeting characteristic classes, genera of manifolds, and later K-theoretic packaging. For this collection, keep two proof *cultures* distinct even if you never execute either:
@@ -232,8 +167,6 @@ The 2004 interview is about discovery, collaboration, and dialogue with physics�
 - String theory / QFT appear as *later conversation partners* (anomalies, Dirac operators), consistent with treating physics as muse and constraint, not as the original sole proof.
 
 ### C5. Navigation
-
-Use `TRANSCRIPT_STATUS.md` for which videos captioned (all five primaries in the pack). Jump via `*_knowledge_units.json` (~90s). For A2/A6 writing, cite the **slogan equality** and one special case in your own words.
 
 ---
 
@@ -299,48 +232,9 @@ A comparison that always pays: **index theory computes dimensions topologically;
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as a substitute for a proof course. Full ranking and notes: `research/video-research/atiyah-singer-index/`.
-
-**From the research pack (must-know slogans)**
-
-- Analytic index $$=$$ topological index for elliptic operators on compact manifolds.  
-- Geometric path: Hairy Ball → Euler / Poincaré–Hopf → characteristic classes → Atiyah–Singer.  
-- Special cases: Euler/Gauss–Bonnet, Riemann–Roch, signature/Dirac.  
-- Abel 2004: theorem **and** bridges to geometry/analysis/physics.
-
-**Recommended order**
-
-1. **Orientation / culture** — Abel Prize Interview 2004 (Atiyah & Singer): [https://www.youtube.com/watch?v=UOv9wJyPGUQ](https://www.youtube.com/watch?v=UOv9wJyPGUQ).  
-2. **Core overview** — Dan Freed — *The Atiyah–Singer Index Theorem* (Harvard CMSA): [https://www.youtube.com/watch?v=AJHKp9kYm90](https://www.youtube.com/watch?v=AJHKp9kYm90).  
-3. **Core overview** — Madabusi Raghunathan — *The Atiyah–Singer Index Theorem: An Overview* (ICTS): [https://www.youtube.com/watch?v=0M6iYaA67Mo](https://www.youtube.com/watch?v=0M6iYaA67Mo).  
-4. **Foundation series** — Khalkhali — *What is the Atiyah–Singer Index Theorem?* (Index Theory Lecture 18): [https://www.youtube.com/watch?v=EhwrtOosgGA](https://www.youtube.com/watch?v=EhwrtOosgGA).  
-5. **Context** — Khalkhali — Index Theory Lecture 1 (algebraic theory of index): [https://www.youtube.com/watch?v=cKviyBQ0e_4](https://www.youtube.com/watch?v=cKviyBQ0e_4).  
-
-**Official / primary written hubs**
-
-- Abel 2004 Atiyah & Singer: https://abelprize.no/abel-prize-laureates/2004  
-- AMS Notices announcement: https://www.ams.org/notices/200406/comm-abel.pdf  
-
-Complete URL bibliography: `research/video-research/atiyah-singer-index/references.md`.
-
----
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/atiyah-singer-index/transcripts/` · status: `research/video-research/atiyah-singer-index/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/atiyah-singer-index_UOv9wJyPGUQ_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
 ## References
 
 ### Video research pack (all URLs)
-
-Complete list: `research/video-research/atiyah-singer-index/references.md`.
 
 1. Abel 2004 — Atiyah & Singer — https://abelprize.no/abel-prize-laureates/2004  
 2. Abel Prize Interview 2004 — https://www.youtube.com/watch?v=UOv9wJyPGUQ  
@@ -350,11 +244,10 @@ Complete list: `research/video-research/atiyah-singer-index/references.md`.
 6. Khalkhali — Index Theory Lecture 1 — https://www.youtube.com/watch?v=cKviyBQ0e_4  
 7. AMS Notices — Atiyah and Singer Receive 2004 Abel Prize — https://www.ams.org/notices/200406/comm-abel.pdf  
 8. Plus Magazine / Abel popular materials on the index theorem — https://plus.maths.org/tags/atiyah-singer-index-theorem  
-9. Research pack folder: `research/video-research/atiyah-singer-index/`.  
 
 Do **not** treat lecture videos as proofs. For load-bearing claims, prefer Abel official text, standard textbooks (e.g. heat-kernel expositions), and peer-reviewed surveys.
 
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Isadore Singer and Michael Atiyah - The Abel Prize interview 2004](https://www.youtube.com/watch?v=UOv9wJyPGUQ) — The Abel Prize, English. Watch first. “Isadore Singer and Michael Atiyah - The Abel Prize interview 2004” orients the lesson’s aim: After this lecture you should be able to state the Atiyah–Singer index theorem at slogan level (analytic index equals topological index); explain why an elliptic operator on a comp…
 - [Dan Freed &#124; The Atiyah-Singer Index Theorem](https://www.youtube.com/watch?v=AJHKp9kYm90) — Harvard CMSA, English. A second pass once the main claim is in view: After this lecture you should be able to state the Atiyah–Singer index theorem at slogan level (analytic index equals topological index); explain why an elliptic operator on a comp…

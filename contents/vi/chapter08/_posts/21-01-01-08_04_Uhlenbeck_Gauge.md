@@ -8,8 +8,7 @@ categories:
 - chapter08
 lesson_type: required
 ---
-
-Nhúng một vòng dây đồng vào nước xà phòng rồi nhẹ nhàng nhấc lên: màng xà phòng lập tức căng ra thành một mặt cong mượt mà có diện tích nhỏ nhất có thể. Tự nhiên rất chuộng những trạng thái "cực tiểu hóa năng lượng" như thế. Nhưng điều gì xảy ra nếu ta thử kéo căng một màng năng lượng không phải trong không gian 3 chiều quen thuộc, mà là các **trường lực vật lý** sống trên một không gian cong 4 chiều? Năng lượng có thể không chịu trải đều êm ái, mà đột ngột dồn nén lại tại một điểm duy nhất—và từ điểm đó, một **"bong bóng" (bubble)** năng lượng tự tách ra như một giọt xà phòng nhỏ bứt khỏi màng lớn!
+Nhúng một vòng dây đồng vào nước xà phòng rồi nhẹ nhàng nhấc lên: màng xà phòng lập tức căng ra thành một mặt cong mượt mà có diện tích nhỏ nhất có thể. Tự nhiên rất chuộng những trạng thái "cực tiểu hóa năng lượng" như thế. Nhưng điều gì xảy ra nếu ta thử kéo căng một màng năng lượng không phải trong không gian 3 chiều quen thuộc, mà là các **trường lực vật lý** sống trên một không gian cong 4 chiều? Năng lượng có thể không chịu trải đều êm ái, mà đột ngột dồn nén lại tại một điểm duy nhất—và từ điểm đó, một **"bong bóng" (bubble)** năng lượng tự tách ra như một giọt xà phòng nhỏ bứt khỏi màng lớn.
 
 Người đầu tiên chế ngự được những bong bóng kỳ dị ấy bằng những ước lượng giải tích sắc bén, đặt nền tảng cho cả một nhánh mới của toán học và vật lý toán, là **Karen Keskulla Uhlenbeck**. Năm **2019**, bà trở thành **nữ nhà toán học đầu tiên** nhận **Giải Abel**:
 
@@ -18,30 +17,7 @@ Người đầu tiên chế ngự được những bong bóng kỳ dị ấy b�
 
 Câu chuyện của Uhlenbeck là minh họa đẹp nhất cho "toán học hạ tầng": nếu thiếu những định lý về tính compact, bong bóng và kỳ dị khử được mà bà xây dựng, cả cuộc cách mạng tôpô 4 chiều của Simon Donaldson và mối lương duyên hiện đại giữa lý thuyết trường lượng tử với hình học đã không thể cất cánh. Tài liệu chính thức: [abelprize.no](https://abelprize.no/).
 
-**Mạch bài học:** Kiến thức cần nhớ (Phân thớ, liên thông, độ cong, giải tích hình học) → Lý thuyết gauge và năng lượng Yang–Mills → Vì sao giải tích là nút thắt → Giải thích: tính tay tính bất biến bảo giác và hiện tượng bong bóng năng lượng → Các định lý đột phá của Uhlenbeck → Không gian moduli và cố định gauge.
-
----
-
-## Mục tiêu học tập
-
-Sau bài này, bạn có thể giải thích các đối tượng gauge (liên thông, độ cong, phân thớ) ở mức khẩu hiệu; mô tả vì sao **tính compact, bubbling và kỳ dị khử được** quan trọng với PDE hình học; đặt Uhlenbeck vào vị trí hạ tầng giải tích cho tôpô gauge (Donaldson và các thế hệ sau); nối văn hóa của giải tích hình học với mặt cực tiểu và các dòng hình học; và phân biệt “cảm hứng từ vật lý” với “định lý toán học về không gian moduli”.
-
-**Kiến thức nền.** Giải tích nhiều biến; ý niệm về đa tạp và mặt. Đại số tuyến tính giúp hiểu “liên thông gần như là cách lấy đạo hàm trường vector”. Không cần đã học lý thuyết gauge. Liên kết: [mặt cực tiểu]({{ site.baseurl }}/contents/vi/chapter04/04_09_Minimal_Surfaces/), [vật lý toán]({{ site.baseurl }}/contents/vi/chapter06/06_11_Mathematical_Physics/), [Perelman]({{ site.baseurl }}/contents/vi/chapter02/02_03_Perelman_Poincare/).
-
----
-
-## Kiến thức cần nhớ: Giải tích hình học và lý thuyết trường chuẩn (Gauge Theory) là gì và nghiên cứu những gì?
-
-Khi nghe hai cụm từ **giải tích hình học (geometric analysis)** và **lý thuyết trường chuẩn (gauge theory)**, nhiều sinh viên đại học dễ nghĩ ngay đến các phương trình phức tạp trong vật lý hạt cơ bản. Thật ra, ý chính của chúng đứng trên ba phần chính hình học vô cùng gần gũi:
-
-### 1. Phân thớ (Bundle) và Liên thông (Connection)
-Hãy tưởng tượng bề mặt Trái Đất (một đa tạp $$M$$). Tại mỗi điểm trên mặt đất, ta gắn thêm một "không gian nội tại"—ví dụ một mặt đồng hồ hay một hệ trục tọa độ để đo pha lượng tử của hạt. Tập hợp tất cả các không gian nội tại gắn trên mọi điểm của $$M$$ gọi là một **phân thớ**. Vấn đề là: không gian nội tại ở Hà Nội và ở TP.HCM không có sẵn một "mốc 12 giờ" chung để so sánh trực tiếp. Một **liên thông** $$A$$ chính là *quy tắc vận chuyển song song*—cho biết cách mang một vector nội tại đi dọc theo một con đường từ điểm này sang điểm khác sao cho "không bị xoay oan".
-
-### 2. Độ cong (Curvature) và Phép biến đổi Gauge
-Cầm một mũi tên ở cực Bắc, giữ nó "thẳng" theo quy tắc liên thông, đi xuống xích đạo, rẽ trái 90 độ đi một phần tư vòng xích đạo, rồi đi ngược về cực Bắc. Khi về tới nơi, mũi tên đã bị xoay đi 90 độ so với ban đầu! Sự sai lệch sau khi đi hết một vòng kín chính là **độ cong** $$F_A$$. Trong vật lý điện từ, liên thông $$A$$ chính là *thế điện từ*, còn độ cong $$F_A$$ chính là *trường điện từ* ($$\mathbf{E}, \mathbf{B}$$). Ta có thể tự do xoay lại mốc 12 giờ ở từng điểm mà không làm thay đổi thực tại vật lý; phép đổi hệ quy chiếu cục bộ ấy gọi là **phép biến đổi chuẩn (gauge transformation)**. Lý thuyết trường chuẩn nghiên cứu những phương trình *bất biến* dưới sự thay đổi hệ quy chiếu đó—nổi tiếng nhất là phương trình **Yang–Mills**.
-
-### 3. Giải tích hình học (Geometric Analysis)
-Là ngành dùng các phương trình đạo hàm riêng (PDE) và ước lượng giải tích để nghiên cứu hình dạng toàn cục của không gian. Nếu màng xà phòng là nghiệm cực tiểu hóa diện tích, thì các liên thông Yang–Mills là nghiệm cực tiểu hóa năng lượng độ cong. Nhiệm vụ của giải tích hình học là trả lời: *nghiệm có tồn tại không? Nó có trơn không? Và khi một dãy nghiệm có năng lượng bị chặn, chúng hội tụ về đâu hay nổ thành bong bóng?*
+**Mạch bài học:** Kiến thức cần nhớ (Phân thớ, liên thông, độ cong, giải tích hình học) → Lý thuyết gauge và năng lượng Yang–Mills → Vì sao giải tích là nút thắt → Giải thích: tính tay tính bất biến bảo giác và hiện tượng bong bóng năng lượng → Các định lý bước tiến lớn của Uhlenbeck → Không gian moduli và cố định gauge.
 
 ---
 
@@ -53,7 +29,7 @@ $$
 F_A = dA + A\wedge A.
 $$
 
-Số hạng $$A \wedge A$$ chính là nơi sự **phi tuyến** (và tính không giao hoán) bùng nổ: với điện từ cổ điển ($$U(1)$$), $$A \wedge A = 0$$ nên phương trình Maxwell là tuyến tính; còn với Yang–Mills ($$SU(2)$$), $$A \wedge A \neq 0$$ khiến trường lực tự tương tác với chính nó!
+Số hạng $$A \wedge A$$ chính là nơi sự **phi tuyến** (và tính không giao hoán) bùng nổ: với điện từ cổ điển ($$U(1)$$), $$A \wedge A = 0$$ nên phương trình Maxwell là tuyến tính; còn với Yang–Mills ($$SU(2)$$), $$A \wedge A \neq 0$$ khiến trường lực tự tương tác với chính nó.
 
 **Phiếm hàm Yang–Mills** đo tổng năng lượng của độ cong trên toàn đa tạp:
 
@@ -61,7 +37,7 @@ $$
 \mathrm{YM}(A) = \int_M \lvert F_A\rvert^2\, d\mathrm{vol}.
 $$
 
-Các điểm tới hạn của phiếm hàm này là những **liên thông Yang–Mills**—tương tự như màng xà phòng là điểm tới hạn của phiếm hàm diện tích. Ở chiều 4 (không–thời gian Euclid 4 chiều), những nghiệm cực tiểu đặc biệt gọi là **instanton** (liên thông phản tự đối ngẫu) bất ngờ trở thành chìa khóa giải mã tôpô của các 4-đa tạp trơn.
+Các điểm tới hạn của phiếm hàm này là những **liên thông Yang–Mills**—tương tự như màng xà phòng là điểm tới hạn của phiếm hàm diện tích. Ở chiều 4 (không–thời gian Euclid 4 chiều), những nghiệm cực tiểu đặc biệt gọi là **instanton** (liên thông phản tự đối ngẫu) bất ngờ trở thành điểm quyết định giải mã tôpô của các 4-đa tạp trơn.
 
 Thế nhưng để chiết xuất thông tin tôpô từ **không gian moduli** của các nghiệm instanton (như Simon Donaldson đã làm để giành Huy chương Fields năm 1986), giới toán học buộc phải có những định lý giải tích chặt chẽ: sự tồn tại, tính compact, tính chính quy và khả năng kiểm soát kỳ dị. Nếu thiếu cơ sở giải tích đó, mọi tính toán hình thức của vật lý hay tôpô đại số chỉ dừng lại ở mức trực giác chứ không thể trở thành định lý. Cụm *"fundamental impact"* trong lời trao giải Abel 2019 chính là sự ghi nhận cho tầng hạ tầng tối quan trọng ấy.
 
@@ -85,7 +61,7 @@ Không gian của tất cả các liên thông—ngay cả sau khi đã gom nh�
 
 ### Giải thích: Vì sao ở chiều tới hạn lại xuất hiện "bong bóng" năng lượng?
 
-Tại sao hiện tượng bong bóng năng lượng của Yang–Mills lại đặc biệt bùng nổ ở đúng **chiều $$n = 4$$** (và với ánh xạ điều hòa ở đúng **chiều $$n = 2$$**)? Bạn có thể tự tay kiểm tra bằng hai phép tính giải tích năm nhất dưới đây!
+Tại sao hiện tượng bong bóng năng lượng của Yang–Mills lại đặc biệt bùng nổ ở đúng **chiều $$n = 4$$** (và với ánh xạ điều hòa ở đúng **chiều $$n = 2$$**)? Bạn có thể tự tay kiểm tra bằng hai phép tính giải tích năm nhất dưới đây.
 
 #### Bước 1: Kiểm tra phép co giãn thang đo cho năng lượng Yang–Mills
 Giả sử ta có một liên thông $$A(x)$$ trên $$\mathbb{R}^n$$ và ta "bóp nhỏ" nó lại theo tỷ lệ $$\lambda > 0$$ bằng cách đặt $$A_\lambda(x) = \lambda^{-1} A(x/\lambda)$$ (hệ số $$\lambda^{-1}$$ xuất hiện vì $$A$$ là 1-dạng $$A_i\,dx^i$$). Khi đó độ cong $$F_{A_\lambda}(x) = \lambda^{-2} F_A(x/\lambda)$$. Đổi biến $$y = x/\lambda$$ (nên $$dx = \lambda^n\,dy$$), ta tính ngay năng lượng:
@@ -94,7 +70,7 @@ $$
 \mathrm{YM}(A_\lambda) = \int_{\mathbb{R}^n} \lvert F_{A_\lambda}(x)\rvert^2\,dx = \int_{\mathbb{R}^n} \lambda^{-4} \lvert F_A(y)\rvert^2 \cdot \lambda^n\,dy = \lambda^{n-4}\,\mathrm{YM}(A).
 $$
 
-Nhìn vào số mũ $$n - 4$$: đúng tại **$$n = 4$$**, ta có $$\lambda^{4-4} = 1$$! Nghĩa là bạn có thể nén một trường lực Yang–Mills vào một chấm nhỏ cỡ $$10^{-100}$$ mà **tổng năng lượng không hề tăng lên chút nào**!
+Nhìn vào số mũ $$n - 4$$: đúng tại **$$n = 4$$**, ta có $$\lambda^{4-4} = 1$$ Nghĩa là bạn có thể nén một trường lực Yang–Mills vào một chấm nhỏ cỡ $$10^{-100}$$ mà **tổng năng lượng không hề tăng lên chút nào**.
 
 #### Bước 2: Tự tay tính tích phân một "bong bóng" 2 chiều đang thu nhỏ
 Để thấy tận mắt năng lượng dồn vào một điểm ra sao, hãy xét họ ánh xạ điều hòa (mô hình Sacks–Uhlenbeck trong 2D) với mật độ năng lượng trên mặt phẳng cực $$(r, \theta)$$ cho bởi:
@@ -112,13 +88,13 @@ $$
 Hãy thay số cụ thể với đĩa siêu nhỏ $$R = 0.01$$:
 - Khi $$\lambda = 1$$ (bong bóng còn rộng): $$E_1(B_{0.01}) \approx 4\pi \times 10^{-4}$$ (gần như bằng 0).
 - Khi $$\lambda = 0.01$$: $$E_{0.01}(B_{0.01}) = 2\pi$$ (một nửa năng lượng đã chui vào đĩa $$R=0.01$$).
-- Khi $$\lambda \to 0$$: $$E_\lambda(B_{0.01}) \to 4\pi$$ — **toàn bộ năng lượng $$4\pi$$ (diện tích mặt cầu đơn vị $$S^2$$!) đã tập trung gọn lỏn tại duy nhất gốc tọa độ**, trong khi ở mọi điểm $$r > 0$$ mật độ năng lượng $$e_\lambda(r) \to 0$$!
+- Khi $$\lambda \to 0$$: $$E_\lambda(B_{0.01}) \to 4\pi$$ — **toàn bộ năng lượng $$4\pi$$ (diện tích mặt cầu đơn vị $$S^2$$) đã tập trung gọn lỏn tại duy nhất gốc tọa độ**, trong khi ở mọi điểm $$r > 0$$ mật độ năng lượng $$e_\lambda(r) \to 0$$
 
 Nếu không kiểm soát được những bong bóng ấy, không gian moduli sẽ bị "thủng lỗ chỗ" ở biên: ta không thể compact hóa nó, không thể đếm nghiệm, và không thể suy ra bất biến tôpô. Giải tích hình học sống theo một phương châm nhất quán: **ước lượng trước, phân loại sau.**
 
 ---
 
-## 3. Những đột phá giải tích gắn với Uhlenbeck
+## 3. Những bước tiến lớn giải tích gắn với Uhlenbeck
 
 ### Tính compact của Uhlenbeck
 
@@ -129,7 +105,7 @@ Nếu không kiểm soát được những bong bóng ấy, không gian moduli s
 Hai phần chính kỹ thuật đi kèm định lý compact là:
 
 - **Tính chính quy epsilon ($$\varepsilon$$-regularity):** Tồn tại một ngưỡng năng lượng dương $$\varepsilon_0 > 0$$ sao cho hễ năng lượng độ cong trong một quả cầu nhỏ thấp hơn $$\varepsilon_0$$, thì liên thông trong quả cầu đó bắt buộc phải trơn tru và bị kiểm soát chặt (sau khi chọn gauge). Nói cách khác, **năng lượng nhỏ cấm mọi hành vi hoang dại**—muốn tạo ra kỳ dị hay bong bóng, thiên nhiên bắt buộc phải trả một "mức phí năng lượng" tối thiểu.
-- **Định lý kỳ dị khử được (Removable singularities):** Nếu một liên thông Yang–Mills có một điểm kỳ dị cô lập (chẳng hạn tại gốc tọa độ $$0 \in \mathbb{R}^4$$) nhưng tổng năng lượng xung quanh nó là hữu hạn, thì điểm kỳ dị ấy thực chất chỉ là "ảo giác" do chọn hệ tọa độ xấu: luôn có một phép biến đổi gauge làm nó trơn tru trở lại hoàn toàn! Đây là kết quả kỳ diệu giúp "lấp lỗ hổng" khi compact hóa không gian moduli.
+- **Định lý kỳ dị khử được (Removable singularities):** Nếu một liên thông Yang–Mills có một điểm kỳ dị cô lập (chẳng hạn tại gốc tọa độ $$0 \in \mathbb{R}^4$$) nhưng tổng năng lượng xung quanh nó là hữu hạn, thì điểm kỳ dị ấy thực chất chỉ là "ảo giác" do chọn hệ tọa độ xấu: luôn có một phép biến đổi gauge làm nó trơn tru trở lại hoàn toàn. Đây là kết quả đáng chú ý giúp "lấp lỗ hổng" khi compact hóa không gian moduli.
 
 ### Mẫu hình ngoài Yang–Mills
 
@@ -167,7 +143,7 @@ $$
 \mathcal{M} = \{\text{Yang–Mills connections}\}/\text{gauge}.
 $$
 
-Chia một không gian vô hạn chiều cho một nhóm vô hạn chiều là một cơn ác mộng giải tích: phương trình Yang–Mills ban đầu thậm chí không có tính elliptic vì bị "nhiễu" bởi vô hạn hướng biến đổi gauge. Bí quyết của Uhlenbeck là **cố định gauge** (chẳng hạn chọn **gauge Coulomb**, đặt điều kiện $$d^* A = 0$$): khi khóa chặt tự do chọn hệ quy chiếu, phương trình lập tức trở thành elliptic và cho phép áp dụng các ước lượng giải tích mạnh mẽ để kiểm soát nghiệm cục bộ.
+Chia một không gian vô hạn chiều cho một nhóm vô hạn chiều là một cơn ác mộng giải tích: phương trình Yang–Mills ban đầu thậm chí không có tính elliptic vì bị "nhiễu" bởi vô hạn hướng biến đổi gauge. Bí quyết của Uhlenbeck là **cố định gauge** (chẳng hạn chọn **gauge Coulomb**, đặt điều kiện $$d^* A = 0$$): khi khóa chặt tự do chọn hệ quy chiếu, phương trình lập tức trở thành elliptic và cho phép áp dụng các ước lượng giải tích hiệu quả để kiểm soát nghiệm cục bộ.
 
 Ở chiều 4, không gian moduli của các liên thông phản tự đối ngẫu (instanton) trở thành một đối tượng hữu hạn chiều mang dấu ấn của cấu trúc trơn trên 4-đa tạp nền. Nếu không có định lý cố định gauge, tính compact và kỳ dị khử được của Uhlenbeck, chương trình không gian moduli của Donaldson đã không thể khởi động.
 
@@ -196,33 +172,6 @@ Một so sánh rất đáng nhớ: dòng Ricci biến dạng *metric* của khô
 
 ---
 
-## Nguồn video
-
-Hãy dùng video để **định hướng và làm quen với văn hóa nghiên cứu**, đừng dùng thay cho chứng minh.
-
-**Những ý chính từ phần nghiên cứu**
-
-- Abel 2019: Uhlenbeck, PDE hình học, gauge, bubbling và kỳ dị.
-- Nữ laureate đầu tiên; hạ tầng giải tích cho tôpô gauge.
-
-**Thứ tự xem gợi ý**
-
-1. **Ý chính**: bài giảng Abel của Uhlenbeck về Phép tính biến phân: [https://www.youtube.com/watch?v=1WepO8tFGto](https://www.youtube.com/watch?v=1WepO8tFGto).  
-2. **Ý chính**: Bryant, về bong bóng và kỳ dị (nói về công trình của Uhlenbeck): [https://www.youtube.com/watch?v=EZNpi8H6q1Q](https://www.youtube.com/watch?v=EZNpi8H6q1Q).  
-3. **Định hướng**: phỏng vấn Uhlenbeck của giải Abel: [https://www.youtube.com/watch?v=0fOaetX4eHM](https://www.youtube.com/watch?v=0fOaetX4eHM).  
-4. **Định hướng**: phỏng vấn trực tiếp Uhlenbeck: [https://www.youtube.com/watch?v=mmWdPPwSi64](https://www.youtube.com/watch?v=mmWdPPwSi64).  
-5. **Lịch sử**: buổi công bố giải Abel 2019: [https://www.youtube.com/watch?v=arrl_nM0T4s](https://www.youtube.com/watch?v=arrl_nM0T4s).  
-
-**Cổng chính thức và tài liệu**
-
-- Abel 2019 Uhlenbeck: https://abelprize.no/abel-prize-laureates/2019  
-
----
-
-![Frame mẫu video]({{ site.baseurl }}/img/video_research/nonflagships/uhlenbeck-gauge_1WepO8tFGto_thumb.jpg)
-
-*Hình. Khung hình mẫu từ video chính.*
-
 ## Tài liệu
 
 ### Danh mục nguồn
@@ -245,16 +194,8 @@ Hãy dùng video để **định hướng và làm quen với văn hóa nghiên 
 
 ---
 
-## Hướng đi tiếp
-
-- So sánh ngôn ngữ về bubbling với kỳ dị của Navier–Stokes (phương trình khác, triết lý thang đo tương tự).  
-- Bài tập: phê bình những bài phổ thông chỉ gán gauge cho vật lý hạt.  
-- Ghi lại một thách thức giải tích còn mở trong PDE hình học mà bạn quan tâm (gauge ở chiều cao hơn, mô hình kỳ dị, …).  
-- So với [Fields]({{ site.baseurl }}/contents/vi/chapter02/02_00_Tong_quan/).  
-- Tiếp theo: [Furstenberg & Margulis]({{ site.baseurl }}/contents/vi/chapter08/08_05_Furstenberg_Margulis/).
-
 ## Video tham khảo
 
 - **Xem trước** — [Karen Uhlenbeck: Some Thoughts on the Calculus of Variations](https://www.youtube.com/watch?v=1WepO8tFGto) — The Abel Prize, tiếng Anh. Xem trước để nghe chính Uhlenbeck nói về phép tính biến phân, nền tảng cho phần còn lại của bài.
 - [Robert Bryant: Limits, Bubbles, and Singularities: The fundamental ideas of Karen Uhlenbeck](https://www.youtube.com/watch?v=EZNpi8H6q1Q) — The Abel Prize, tiếng Anh. Xem lượt thứ hai, khi ý chính đã rõ, để thấy giới hạn, bong bóng và kỳ dị được giải thích có hệ thống.
-- [Karen Uhlenbeck - The Abel Prize interview 2019](https://www.youtube.com/watch?v=0fOaetX4eHM) — The Abel Prize, tiếng Anh. Góc nhìn bổ sung sau hai video đầu, qua cuộc phỏng vấn về con đường làm toán của bà.
+- [Karen Uhlenbeck - The Abel Prize interview 2019](https://www.youtube.com/watch?v=0fOaetX4eHM) — The Abel Prize, tiếng Anh. Cách tiếp cận bổ sung sau hai video đầu, qua cuộc phỏng vấn về con đường làm toán của bà.

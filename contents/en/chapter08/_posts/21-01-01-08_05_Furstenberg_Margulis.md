@@ -8,10 +8,9 @@ categories:
 - chapter08
 lesson_type: required
 ---
-
 Imagine a puzzle that seems to have nothing to do with physics or motion: pick any subset of the positive integers that makes up at least 1% of the number line—no matter how chaotically you scramble your choices, must it still contain an evenly spaced arithmetic progression of length 100? Or take another riddle: plug any three integers $$x, y, z$$ into $$x^2 + y^2 - \sqrt{2}\,z^2$$—can you force the output arbitrarily close to *every* real number?
 
-For decades, pure questions like these about whole numbers resisted classical counting methods. Then two mathematicians entered with a daring shift in perspective that redrew the map of pure mathematics: **turn static numbers into motion!** Instead of counting integers one by one, watch them as the orbit of a point moving through a symmetric space, guided by probability and dynamical systems.
+For decades, pure questions like these about whole numbers resisted classical counting methods. Then two mathematicians entered with a daring shift in perspective that redrew the map of pure mathematics: **turn static numbers into motion.** Instead of counting integers one by one, watch them as the orbit of a point moving through a symmetric space, guided by probability and dynamical systems.
 
 In **2020**, the **Abel Prize** was awarded jointly to **Hillel Furstenberg** (Hebrew University of Jerusalem) and **Gregory Margulis** (Yale University):
 
@@ -21,29 +20,6 @@ In **2020**, the **Abel Prize** was awarded jointly to **Hillel Furstenberg** (H
 Pairing two very different mathematical styles in one Abel year sent an unmistakable message: probability and dynamics are not side appendices to applied math—they are central engines for solving deep problems in arithmetic, combinatorics, and group theory. Official materials: [abelprize.no](https://abelprize.no/).
 
 **Lesson arc:** Key ideas (dynamical systems, ergodic theory, Lie groups and homogeneous spaces) → Ergodic theory in one page → Explanation: calculating an irrational rotation orbit and Oppenheim values by hand → Furstenberg and multiple recurrence → Margulis, superrigidity, and expanders → Common confusions.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to define ergodic theory as the study of averages along orbits and invariant measures; state one Furstenberg theme (multiple recurrence / structure in dense integer sets); state one Margulis theme (superrigidity / arithmeticity / homogeneous dynamics); explain dynamics as a **tool** for arithmetic and combinatorics rather than only as a subject about chaos; and relate this worldview to [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/) without claiming identical methods.
-
-**Prerequisites.** Comfort with groups acting on spaces, basic probability (averages, measures), and integer subsets. No prior ergodic theory course is assumed; orbits and invariant measures are introduced at slogan level.
-
----
-
-## Key ideas: What Are Ergodic Theory, Dynamical Systems, and Lie Groups, and What Do They Study?
-
-If you graduated in science or engineering and took probability or differential equations, three main parts unlock the entire world of Furstenberg and Margulis without requiring a graduate textbook:
-
-### 1. Dynamical Systems and Orbits
-A **dynamical system** is any rule describing how a state evolves over time. In discrete time, we have a space $$X$$ and a map $$T: X \to X$$; starting at a point $$x$$, we follow its **orbit** $$x, Tx, T^2x, T^3x, \dots$$. The simplest example is an **irrational rotation on a circle**: at each step, jump forward by an irrational fraction of a full turn (say $$\sqrt{2}$$). The orbit never repeats its starting point and gradually spreads evenly around the entire circle.
-
-### 2. Ergodic Theory
-Born from Boltzmann’s statistical mechanics of gas molecules bouncing inside a box, **ergodic theory** asks: *if you track a single particle over a very long time (a time average), does that match taking a snapshot of all possible states in the box at one instant (a space average)?* A system that cannot be split into two separate invariant regions that never talk to each other is called **ergodic**. When a system is ergodic, almost every orbit visits every region with frequency equal to that region’s size (measure).
-
-### 3. Lie Groups, Lattices, and Homogeneous Spaces
-A **Lie group** $$G$$ is a group of symmetries that is simultaneously a smooth curved space—such as 3D rotations $$\mathrm{SO}(3)$$ or $$3\times 3$$ matrices of determinant 1, $$\mathrm{SL}_3(\mathbb{R})$$. Inside $$G$$ can sit a regular discrete grid $$\Gamma$$ called a **lattice** (like the integer grid $$\mathbb{Z}^n$$ inside $$\mathbb{R}^n$$, or $$\mathrm{SL}_3(\mathbb{Z})$$ inside $$\mathrm{SL}_3(\mathbb{R})$$). Folding $$G$$ along $$\Gamma$$ produces a **homogeneous space** $$G/\Gamma$$ (just as folding $$\mathbb{R}^2$$ by $$\mathbb{Z}^2$$ gives a donut $$\mathbb{T}^2$$). **Homogeneous dynamics** studies natural flows on $$G/\Gamma$$—and miraculously, their orbits decode classical problems in number theory!
 
 ---
 
@@ -88,15 +64,15 @@ Starting at $$x_0 = 0$$, since $$\sqrt{2} \approx 1.4142$$, the fractional parts
 - $$k = 4 \implies x_4 = 0.6569$$
 - $$k = 5 \implies x_5 = 0.0711$$
 
-In just 5 steps, the orbit has already placed points into nearly every subinterval $$[0, 0.2), [0.2, 0.4), [0.4, 0.6), [0.6, 0.8), [0.8, 1)$$, and it **never repeats** (if $$k\sqrt{2} \equiv m\sqrt{2} \pmod 1$$ for $$k \neq m$$, then $$\sqrt{2}$$ would be rational!). By the ergodic theorem, the fraction of steps landing in any arc of length $$0.1$$ converges to exactly $$0.1$$.
+In just 5 steps, the orbit has already placed points into nearly every subinterval $$[0, 0.2), [0.2, 0.4), [0.4, 0.6), [0.6, 0.8), [0.8, 1)$$, and it **never repeats** (if $$k\sqrt{2} \equiv m\sqrt{2} \pmod 1$$ for $$k \neq m$$, then $$\sqrt{2}$$ would be rational.). By the ergodic theorem, the fraction of steps landing in any arc of length $$0.1$$ converges to exactly $$0.1$$.
 
 #### Example 2: Hunting near-zero values of the Oppenheim form $$Q(x, y, z) = x^2 + y^2 - \sqrt{2}\,z^2$$
 Can we choose nonzero integer triples $$(x, y, z)$$ to push $$\lvert Q(x, y, z)\rvert$$ arbitrarily close to $$0$$?
 - Try $$(1, 1, 1)$$: $$Q(1, 1, 1) = 1^2 + 1^2 - \sqrt{2} = 2 - 1.4142 \approx \mathbf{+0.5858}$$.
 - Try $$(3, 2, 3)$$: $$Q(3, 2, 3) = 9 + 4 - 9\sqrt{2} = 13 - 12.7279 \approx \mathbf{+0.2721}$$.
-- Try $$(28, 10, 25)$$: $$28^2 + 10^2 = 784 + 100 = 884$$, while $$25^2\sqrt{2} = 625 \times 1.41421356 \approx 883.8835$$, giving $$Q(28, 10, 25) \approx \mathbf{+0.1165}$$!
+- Try $$(28, 10, 25)$$: $$28^2 + 10^2 = 784 + 100 = 884$$, while $$25^2\sqrt{2} = 625 \times 1.41421356 \approx 883.8835$$, giving $$Q(28, 10, 25) \approx \mathbf{+0.1165}$$
 
-By brute force, trying to push $$\lvert Q\rvert < 10^{-50}$$ makes $$x, y, z$$ explode, and you never know whether values secretly hit a positive floor. Margulis’s miracle was to translate this integer hunt into the **orbit of the symmetry group $$\mathrm{SO}(2, 1)$$** acting on the space of 3D lattices $$\mathrm{SL}_3(\mathbb{R})/\mathrm{SL}_3(\mathbb{Z})$$: proving that the orbit cannot stay trapped in a compact set immediately guarantees $$\lvert Q(x, y, z)\rvert$$ gets arbitrarily small!
+By brute force, trying to push $$\lvert Q\rvert < 10^{-50}$$ makes $$x, y, z$$ explode, and you never know whether values secretly hit a positive floor. Margulis’s miracle was to translate this integer hunt into the **orbit of the symmetry group $$\mathrm{SO}(2, 1)$$** acting on the space of 3D lattices $$\mathrm{SL}_3(\mathbb{R})/\mathrm{SL}_3(\mathbb{Z})$$: proving that the orbit cannot stay trapped in a compact set immediately guarantees $$\lvert Q(x, y, z)\rvert$$ gets arbitrarily small.
 
 ### Short video: Time averages and equidistribution of a rotation
 
@@ -118,7 +94,7 @@ $$
 \mu\big(A \cap T^{-n}A \cap T^{-2n}A \cap \cdots \cap T^{-(k-1)n}A\big) > 0
 $$
 
-under appropriate hypotheses—capturing $$k$$-term progressions dynamically. Where Poincaré’s classical recurrence guaranteed returning to $$A$$ once ($$k = 2$$), Furstenberg proved a point returns $$k$$ times in an evenly spaced rhythm!
+under appropriate hypotheses—capturing $$k$$-term progressions dynamically. Where Poincaré’s classical recurrence guaranteed returning to $$A$$ once ($$k = 2$$), Furstenberg proved a point returns $$k$$ times in an evenly spaced rhythm.
 
 The idea is profound: **recurrence of orbits encodes combinatorial configurations**. Structure theorems for dynamical systems—splitting them into "structured" (compact) and "random-like" (weakly mixing) pieces—became structure theorems for large sets of integers, directly inspiring the later Green–Tao theorem on primes.
 
@@ -194,46 +170,9 @@ Margulis-type slogans run differently: identify a homogeneous space and a flow; 
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as proof substitutes. Full ranking and notes: `research/video-research/furstenberg-margulis/`.
-
-**From the research pack (must-know slogans)**
-
-- Abel 2020: probability & dynamics methods in group theory, number theory, combinatorics.
-- **Furstenberg:** multiple recurrence → structure in large sets (Szemerédi culture).
-- **Margulis:** superrigidity, arithmeticity, expanders from groups, Oppenheim conjecture.
-- Cultural message: ergodic theory as an engine for pure math.
-
-**Recommended order**
-
-1. **Core** — Abel lectures 2020 Furstenberg & Margulis: [https://www.youtube.com/watch?v=2i5UJwKN7os](https://www.youtube.com/watch?v=2i5UJwKN7os).  
-2. **History** — Abel interview Furstenberg: [https://www.youtube.com/watch?v=01IdfSRYawE](https://www.youtube.com/watch?v=01IdfSRYawE).  
-3. **History** — Abel interview Margulis: [https://www.youtube.com/watch?v=FInTu9-MHHU](https://www.youtube.com/watch?v=FInTu9-MHHU).  
-4. **Orientation** — Popular presentation of 2020 work (Bellos clip): [https://www.youtube.com/watch?v=Fqdl_jyw8OE](https://www.youtube.com/watch?v=Fqdl_jyw8OE).  
-5. **Related** — Margulis on Kolmogorov–Sinai entropy (earlier Abel week): [https://www.youtube.com/watch?v=cuYO5NQieRA](https://www.youtube.com/watch?v=cuYO5NQieRA).  
-
-**Official / primary written hubs**
-
-- Abel 2020 Furstenberg & Margulis: https://abelprize.no/abel-prize-laureates/2020  
-
-Complete URL bibliography: `research/video-research/furstenberg-margulis/references.md`.
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/furstenberg-margulis/transcripts/` · status: `research/video-research/furstenberg-margulis/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/furstenberg-margulis_2i5UJwKN7os_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
 ## References
 
-
 ### Video research pack (all URLs)
-
-Complete list: `research/video-research/furstenberg-margulis/references.md`.
 
 1. Abel 2020 Furstenberg & Margulis — https://abelprize.no/abel-prize-laureates/2020  
 2. Abel lectures 2020 Furstenberg & Margulis — https://www.youtube.com/watch?v=2i5UJwKN7os  
@@ -245,7 +184,6 @@ Complete list: `research/video-research/furstenberg-margulis/references.md`.
 8. Nature Abel 2020 — https://www.nature.com/articles/d41586-020-00799-7  
 9. Wikipedia — Hillel Furstenberg — https://en.wikipedia.org/wiki/Hillel_Furstenberg  
 10. Wikipedia — Grigory Margulis — https://en.wikipedia.org/wiki/Grigory_Margulis  
-11. Research pack folder: `research/video-research/furstenberg-margulis/`.
 
 1. Abel Prize 2020 — [abelprize.no/abel-prize-laureates/2020](https://abelprize.no/abel-prize-laureates/2020).  
 2. Expositions on homogeneous dynamics and Margulis’s work; surveys on Furstenberg multiple recurrence.  
@@ -254,16 +192,7 @@ Complete list: `research/video-research/furstenberg-margulis/references.md`.
 
 ---
 
-## Further directions
-
-- Bridge to additive combinatorics without full ergodic prerequisites: “dynamics detects patterns.”  
-- Optional reading: popular accounts of the Oppenheim conjecture via dynamics.  
-- Contrast rigidity theorems across fields (Margulis; Sullivan’s no wandering domains next).  
-- Compare with a related [Fields essay]({{ site.baseurl }}/contents/en/chapter02/02_00_Overview/).  
-- Note one open problem in homogeneous dynamics or additive combinatorics that still resists.  
-- Next: [Lovász & Wigderson]({{ site.baseurl }}/contents/en/chapter08/08_06_Lovasz_Wigderson/).
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [The Abel lectures: Hillel Furstenberg and Gregory Margulis](https://www.youtube.com/watch?v=2i5UJwKN7os) — The Abel Prize, English. Watch first. “The Abel lectures: Hillel Furstenberg and Gregory Margulis” orients the lesson’s aim: After this lecture you should be able to define ergodic theory as the study of averages along orbits and invariant measures; state one Furstenberg theme (multiple recurrence / stru…
 - [Hillel Furstenberg - The Abel Prize interview 2020](https://www.youtube.com/watch?v=01IdfSRYawE) — The Abel Prize, English. A second pass once the main claim is in view: After this lecture you should be able to define ergodic theory as the study of averages along orbits and invariant measures; state one Furstenberg theme (multiple recurrence / stru…

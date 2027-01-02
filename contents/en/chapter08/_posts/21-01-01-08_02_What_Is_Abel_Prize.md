@@ -9,36 +9,7 @@ categories:
 lesson_type: required
 ---
 
-Every March in Oslo, while winter snow still lingers on Norwegian rooftops, the **Norwegian Academy of Science and Letters** announces a name accompanied by a citation just two or three sentences long. Behind those few lines usually lie four or five decades of relentless mathematical work. That is the **Abel Prize**—the international honor named after **Niels Henrik Abel** (1802–1829), funded by the Norwegian government, first awarded in **2003**, and presented annually, typically by the King of Norway. Official citations, biographies, and popular notes live at [abelprize.no](https://abelprize.no/).
-
-If we only skim the winner’s name and nod, we miss the real story. The deeper question is: **what kind of mathematical achievement was the Abel Prize invented to recognize** that the Fields Medal and million-dollar problem bounties do not cover? And how can you read a two-line committee citation not as a press release, but as a working map into modern research?
-
-**Lesson arc:** The research-mathematics ecosystem (Key ideas) → Why the Abel Prize exists → Reading citations like a mathematician → Explanation: why "infrastructure mathematics" is so useful (via a hand-calculated matrix diagonalization) → Comparing Abel, Fields, and Clay Millennium → Common confusions.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to describe the Abel Prize’s institutional role and age-unrestricted “lifetime contribution” philosophy; contrast Abel with Fields, Clay Millennium Problems, and other major awards in a precise way; extract mathematical objects and methods from a short citation phrase; explain why a body of tools can be as prize-worthy as a single famous theorem; and use this chapter’s reading method (citation → objects → one explainable idea → cross-link to another lesson) on any recent Abel laureate.
-
-**Prerequisites.** No specialized research background is required. You should be comfortable reading short technical English paragraphs and recognizing names of broad fields (number theory, topology, PDE, probability, discrete mathematics). Familiarity with the [Fields Medal chapter overview]({{ site.baseurl }}/contents/en/chapter02/02_00_Overview/) will sharpen the comparison, but is not mandatory on a first pass.
-
----
-
-## Key ideas: What Is the Research Mathematics Ecosystem and What Does "Mathematical Infrastructure" Mean?
-
-In high school and early college, mathematics often feels like a solo sprint through isolated problems: read a prompt, find the answer, move on. At the research frontier, however, mathematics works like an **architectural ecosystem** resting on three interlocking main parts:
-
-### 1. Summit Climbs (Solving Famous Open Problems)
-These are crisp questions that have resisted attack for decades or centuries—like Fermat’s Last Theorem or the Poincaré Conjecture. They are the easiest achievements for the public to applaud, yet in practice, no one reaches the summit without ropes, camps, and roads built by previous generations.
-
-### 2. Building Infrastructure (New Languages, Estimates, and Default Toolkits)
-Sometimes a mathematician invents a new language (like Serre’s *coherent sheaves* or Kashiwara’s *$$D$$-modules*) or a set of analytic estimates that everyone relies on (like Uhlenbeck’s *compactness* or Talagrand’s *concentration inequalities*). Such work may not come attached to a famous riddle, yet it turns once-impossible calculations into routine steps for thousands of later researchers.
-
-### 3. Building Bridges (Dictionaries Between Distant Fields)
-Many of the greatest leaps happen when someone proves that two seemingly unrelated branches of mathematics are secretly talking about the same object: Atiyah–Singer’s *index theorem* translates PDEs into topology; Wiles’s *modularity* translates arithmetic into complex analysis; Furstenberg–Margulis’s *homogeneous dynamics* translates integer problems into orbits on Lie groups. The Abel Prize is uniquely attuned to all three main parts—especially the second and third.
-
----
+Diagonalizing a symmetric matrix $$A = Q\Lambda Q^T$$ does more than solve one linear system: it supplies a shared language for mechanical vibrations, spectral graph theory, and data analysis. Research mathematics relies on analogous structural frameworks—sheaf cohomology (Serre), the index theorem (Atiyah–Singer), concentration of measure (Talagrand)—whose full reach unfolds over decades. The **Abel Prize** (awarded annually since 2003, with no age limit) recognizes lifetime contributions of this scope, complementing the under-40 Fields Medal.
 
 ## 1. Why the prize exists
 
@@ -82,7 +53,7 @@ $$
 A^k = P \begin{pmatrix} 3^k & 0 \\ 0 & 1^k \end{pmatrix} P^{-1} = \frac{1}{2}\begin{pmatrix} 3^k + 1 & 3^k - 1 \\ 3^k - 1 & 3^k + 1 \end{pmatrix}.
 $$
 
-Check it by hand at $$k = 2$$: $$\frac{1}{2}\begin{pmatrix} 10 & 8 \\ 8 & 10 \end{pmatrix} = \begin{pmatrix} 5 & 4 \\ 4 & 5 \end{pmatrix}$$—an exact match! At $$k = 10$$, we read off $$A^{10} = \begin{pmatrix} 29\,525 & 29\,524 \\ 29\,524 & 29\,525 \end{pmatrix}$$ without a single matrix multiplication, and the very same framework solves the differential equation $$y' = Ay$$ and Markov chains too.
+Check it by hand at $$k = 2$$: $$\frac{1}{2}\begin{pmatrix} 10 & 8 \\ 8 & 10 \end{pmatrix} = \begin{pmatrix} 5 & 4 \\ 4 & 5 \end{pmatrix}$$—an exact match. At $$k = 10$$, we read off $$A^{10} = \begin{pmatrix} 29\,525 & 29\,524 \\ 29\,524 & 29\,525 \end{pmatrix}$$ without a single matrix multiplication, and the very same framework solves the differential equation $$y' = Ay$$ and Markov chains too.
 
 That is how Abel-scale infrastructure works: Serre’s coherent sheaves, Kashiwara’s $$D$$-modules, and the Atiyah–Singer index theorem are the "change to the eigenbasis" for the defining problems of an entire century.
 
@@ -167,36 +138,9 @@ Reading them as a set, you should feel the Abel clock: long arcs, toolkits, and 
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as proof substitutes. Full ranking and notes: `research/video-research/what-is-abel-prize/`.
-
-**From the research pack (must-know slogans)**
-
-- Abel Prize: Norwegian Academy of Science and Letters; annual since 2003; no age limit; lifetime/body-of-work emphasis.
-- Not a Nobel category — informal “Nobel of math” analogy only.
-- Official hub: citations, biographies, Abel lectures on YouTube channel The Abel Prize.
-- Contrast Fields (≤40, breakthrough snapshot) vs Abel (career climate).
-
-**Recommended order**
-
-1. **Orientation** — Abel Prize YouTube channel: [https://www.youtube.com/channel/UCIJF5m5y70ZQoDCXVq0k50A](https://www.youtube.com/channel/UCIJF5m5y70ZQoDCXVq0k50A).  
-
-**Official / primary written hubs**
-
-- The Abel Prize home: https://abelprize.no/  
-- Abel laureates list: https://abelprize.no/winners  
-- Abel FAQ: https://abelprize.no/page/faq-frequently-asked-questions  
-- Abel lectures events: https://abelprize.no/events/abel-lectures-0  
-
-Complete URL bibliography: `research/video-research/what-is-abel-prize/references.md`.
-
 ## References
 
-
 ### Video research pack (all URLs)
-
-Complete list: `research/video-research/what-is-abel-prize/references.md`.
 
 1. The Abel Prize home — https://abelprize.no/  
 2. Abel laureates list — https://abelprize.no/winners  
@@ -207,7 +151,6 @@ Complete list: `research/video-research/what-is-abel-prize/references.md`.
 7. Wikipedia — Niels Henrik Abel — https://en.wikipedia.org/wiki/Niels_Henrik_Abel  
 8. Wikipedia — Fields Medal (contrast) — https://en.wikipedia.org/wiki/Fields_Medal  
 9. Norwegian Academy of Science and Letters — https://dnva.no/en  
-10. Research pack folder: `research/video-research/what-is-abel-prize/`.
 
 1. Official site, citations, biographies, and popular notes: [The Abel Prize](https://abelprize.no/).  
 2. Norwegian Academy of Science and Letters — prize administration and announcements.  
@@ -216,14 +159,7 @@ Complete list: `research/video-research/what-is-abel-prize/references.md`.
 
 ---
 
-## Further directions
-
-- Compare this lecture’s table with a related [Fields essay]({{ site.baseurl }}/contents/en/chapter02/02_00_Overview/) and write three precise differences, not slogans.  
-- Restate the core idea of the Abel Prize in one paragraph aimed at a non-mathematician.  
-- Note one precise open question still living next to any Abel citation in this chapter (e.g. full Langlands after modularity; global NS regularity after CKN; higher-dimensional Kakeya after related geometric analysis culture).  
-- Next: [Andrew Wiles: Modularity and Fermat’s Last Theorem]({{ site.baseurl }}/contents/en/chapter08/08_03_Wiles_Fermat/).
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Abel Prize — The story](https://www.youtube.com/watch?v=ycXeTYR5SFg) — The Abel Prize, English. Watch first. “Abel Prize — The story” orients the lesson’s aim: After this lecture you should be able to describe the Abel Prize’s institutional role and age-unrestricted “lifetime contribution” philosophy; contrast Abel with Fields, Clay Mille…
 - [The 2025 Abel Prize Award Ceremony](https://www.youtube.com/watch?v=8OVVZ4G5bFw) — The Abel Prize, English. A second pass once the main claim is in view: After this lecture you should be able to describe the Abel Prize’s institutional role and age-unrestricted “lifetime contribution” philosophy; contrast Abel with Fields, Clay Mille…
