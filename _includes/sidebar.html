@@ -12,7 +12,8 @@
   <nav class="sidebar-nav">
     <a class="sidebar-nav-item{% if page.title == 'Home' %} active{% endif %}" href="{{ '/' | absolute_url }}">{% t home %}</a>
 
-    {% comment %}
+        <a class="sidebar-nav-item{% if page.url contains '/explore/' %} active{% endif %}" href="{{ '/explore/' | relative_url }}">{% if current_lang == 'en' or page.lang == 'en' %}Interactive Explorer{% else %}Khám phá tương tác{% endif %}</a>
+{% comment %}
       Chapter pages (layout: page) with nested lesson submenu from posts
       in site.categories["chapterNN"], sorted by order, filtered by lang.
     {% endcomment %}
