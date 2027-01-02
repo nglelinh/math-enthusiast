@@ -6,7 +6,6 @@ order: 15
 lang: vi
 categories: [chapter04]
 ---
-
 Một phép lát domino ngẫu nhiên của một miền lớn trông hỗn loạn ở giữa, nhưng khi miền có dạng kim cương Aztec, bốn góc của nó lại được lát theo một quy luật cứng nhắc, và ranh giới giữa phần có quy luật và phần hỗn loạn tiến về một đường tròn. Hiện tượng này được W. Jockusch, J. Propp và P. Shor chứng minh và gọi là [Định lý Vòng Cực Bắc](https://arxiv.org/abs/math/9801068). Bài viết trình bày kim cương Aztec, công thức đếm số phép lát, thuật toán xáo trộn domino dùng để lấy mẫu ngẫu nhiên, và phát biểu của định lý cùng quy luật dao động của đường biên.
 
 Các phép lát mặt phẳng nói chung được giới thiệu trong bài [Lát mặt phẳng]({{ site.baseurl }}/contents/vi/chapter04/04_10_Tilings/).
@@ -108,7 +107,7 @@ tiến về $$1$$ khi $$n \to \infty$$.
 
 Đường tròn $$x^2 + y^2 = 1/2$$ là đường tròn nội tiếp hình thoi $$\lvert x \rvert + \lvert y \rvert = 1$$, tiếp xúc với bốn cạnh của hình thoi. Kết quả được nêu trong bài [Random Domino Tilings and the Arctic Circle Theorem](https://arxiv.org/abs/math/9801068) (1998). Chứng minh dùng kỹ thuật của lý thuyết hệ hạt tương tác.
 
-**Tỉ lệ diện tích.** Hình thoi $$\lvert x \rvert + \lvert y \rvert \le 1$$ có diện tích $$2$$. Đường tròn bán kính $$1/\sqrt{2}$$ có diện tích $$\pi/2$$. Do đó vùng ôn đới chiếm tỉ lệ
+**Tỷ lệ diện tích.** Hình thoi $$\lvert x \rvert + \lvert y \rvert \le 1$$ có diện tích $$2$$. Đường tròn bán kính $$1/\sqrt{2}$$ có diện tích $$\pi/2$$. Do đó vùng ôn đới chiếm tỷ lệ
 
 $$
 \frac{\pi/2}{2} = \frac{\pi}{4} \approx 0{,}7854

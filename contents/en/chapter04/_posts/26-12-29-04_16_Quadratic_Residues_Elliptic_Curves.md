@@ -6,16 +6,6 @@ order: 16
 lang: en
 categories: [chapter04]
 ---
-
-<div class="textbook-objectives" markdown="1">
-**Learning Objectives**
-
-- Encode quadratic residues modulo an odd prime $$p$$ as a binary word $$W_p \in \{R, N\}^{p-1}$$ and formulate the pattern-counting problem $$n_p(S)$$ for words of length $$l$$.
-- Understand the algebraic-geometric bridge turning character sums of Legendre symbols into point counts on curves $$y^2 = f(x)$$ over $$\mathbb{F}_p$$ and the **Frobenius trace** $$a_p$$.
-- See how, for length $$l = 4$$, the governing genus-$$5$$ curve splits its Jacobian completely into five elliptic curves $$E_0, E_1, E_2, E_3, E_4$$ in the 2026 work of **Abdulkadyr Buchaev** and **Michael Tsfasman**.
-- Distinguish the roles of elliptic curves ($$l \le 4$$), genus-$$2$$ hyperelliptic curves ($$l = 5$$), and the **generalized Sato–Tate conjecture** for the limiting error distributions.
-</div>
-
 ## 1. Opening Problem
 
 Pick an odd prime $$p$$ and inspect each integer $$x \in \{1, \dots, p-1\}$$. Label $$x$$ with $$R$$ if it is a **quadratic residue** modulo $$p$$ (i.e., $$y^2 \equiv x \pmod p$$ has an integer solution) and with $$N$$ otherwise. This produces a word of length $$p - 1$$:

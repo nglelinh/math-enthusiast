@@ -7,38 +7,11 @@ lang: en
 categories:
 - chapter04
 ---
-
-Imagine buying an orange whose radius is $$1$$ and whose peel is paper-thin—just $$1\%$$ of the radius, leaving an edible core of radius $$0.99$$. In our familiar 3-dimensional world, that peel is a modest $$1 - 0.99^3 \approx 3\%$$ of the fruit’s volume; $$97\%$$ is juicy orange. Now carry that exact same orange into 100 dimensions. The core volume shrinks to $$0.99^{100} \approx 0.366$$, meaning **$$63.4\%$$ of the entire orange is peel**. Carry it into 1,000 dimensions, and the peel swallows **$$99.996\%$$** of the volume—leaving practically nothing inside!
+Imagine buying an orange whose radius is $$1$$ and whose peel is paper-thin—just $$1\%$$ of the radius, leaving an edible core of radius $$0.99$$. In our familiar 3-dimensional world, that peel is a modest $$1 - 0.99^3 \approx 3\%$$ of the fruit’s volume; $$97\%$$ is juicy orange. Now carry that exact same orange into 100 dimensions. The core volume shrinks to $$0.99^{100} \approx 0.366$$, meaning **$$63.4\%$$ of the entire orange is peel**. Carry it into 1,000 dimensions, and the peel swallows **$$99.996\%$$** of the volume—leaving practically nothing inside.
 
 That single calculation reveals the great shock of **higher dimensions**. Moving from $$\mathbb{R}^3$$ to $$\mathbb{R}^n$$ is not just "3D with extra coordinates." As you turn the dimension dial $$n$$ upward, the rules of geometry invert: unit spheres shrink to zero volume, corners of cubes poke far outside inscribed balls, and almost any two randomly chosen directions turn out to be nearly perpendicular. Far from being sci-fi mysticism, this bizarre high-dimensional geometry is the everyday operating system of modern probability, statistical physics, and machine learning—where embeddings routinely live in thousands of dimensions.
 
 **Path:** coordinates and Euclidean norm → hypercubes and the 100D orange → hypersphere volumes and the sphere-in-a-box paradox → slices and projections → concentration of measure and nearly orthogonal vectors → data science and the curse of dimensionality → common confusions and further directions.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Use coordinates and the Euclidean norm on $$\mathbb{R}^n$$ confidently without needing to "picture" four perpendicular axes.
-- Compute volume scaling for **hypercubes** and **hyperspheres**, and explain why the unit ball’s volume peaks at $$n=5$$ before collapsing to $$0$$.
-- Work through the **sphere-in-a-box** calculation showing how a tiny inner sphere pokes *outside* its surrounding box in dimension $$n \ge 10$$.
-- Explain **concentration of measure**: why most volume sits in a thin outer shell and why random high-dimensional vectors are nearly orthogonal.
-- Connect high-dimensional geometry to machine learning phenomena (the **curse of dimensionality**, random projections, and manifold structure).
-- Avoid claiming that "the fourth dimension must be time, so geometry stops at 3."
-
-**Prerequisites.** Vectors and dot products in $$\mathbb{R}^2$$ and $$\mathbb{R}^3$$; Pythagorean theorem; basic variance or standard deviation helps for the orthogonality calculation.
-
----
-
-## Key ideas: What Is High-Dimensional Geometry and Why Does It Matter?
-
-At $$n=1,2,3$$, your eyes are trustworthy guides. At $$n=10$$, linear algebra still works effortlessly while visual intuition breaks down. At $$n=1000$$, probability and geometry merge. Four main parts carry the subject:
-
-1. **Euclidean Linear Algebra in $$\mathbb{R}^n$$:** Coordinates $$(x_1,\ldots,x_n)$$, inner products $$\langle x,y\rangle$$, and norms $$\|x\|_2$$ work identically for $$n=3$$ and $$n=10{,}000$$. Algebra gives us exact control long after 3D visualization gives out.
-2. **Convex & Asymptotic Geometry:** Comparing simple shapes—balls, cubes, simplices—as $$n\to\infty$$ uncovers startling asymptotic laws. In high dimensions, cubes become "spiky" (almost all volume concentrates in the $$2^n$$ corners), while balls concentrate their mass in a razor-thin equatorial belt and outer crust.
-3. **Concentration of Measure & High-Dimensional Probability:** When you average $$n$$ independent coordinates, fluctuations shrink like $$1/\sqrt{n}$$. On a high-dimensional sphere $$S^{n-1}$$, smooth functions become almost constant everywhere—turning high-dimensional randomness into near-determinism (the engine behind Monte Carlo integration and **Johnson–Lindenstrauss** random projections).
-4. **Data Science & Machine Learning:** A single $$100\times 100$$ grayscale image is a point in $$\mathbb{R}^{10{,}000}$$; a modern language-model token embedding lives in $$\mathbb{R}^{4096}$$ or higher. Understanding why naive distances blur (**curse of dimensionality**) and why real data concentrates on low-dimensional manifolds is essential for building algorithms that actually work.
 
 ---
 
@@ -76,11 +49,9 @@ The skeleton of the $$n$$-cube is also a workhorse in computer science: every ve
 
 The volume of the unit ball peaks in dimension 5 (about 5.26) and then falls toward 0, and it fills a vanishing share of the cube $$[-1,1]^n$$.
 
-
 ### Try it yourself: Slide through the dimensions
 
 <div class="mex-explainer" data-mex="ball" data-lang="en"></div>
-
 
 ## 3. Hyperspheres: vanishing volume and the sphere-in-a-box paradox
 
@@ -100,7 +71,7 @@ Watch what happens to $$V_n$$ and its share of the surrounding cube $$[-1,1]^n$$
 | $$10$$ | $$\tfrac{\pi^5}{120} \approx 2.550$$ | $$1{,}024$$ | $$0.249\%$$ |
 | $$20$$ | $$\tfrac{\pi^{10}}{10!} \approx 0.0258$$ | $$1{,}048{,}576$$ | $$0.0000025\%$$ |
 
-The denominator $$\Gamma(\tfrac{n}{2}+1)$$ grows like a factorial—beating the exponential $$\pi^{n/2}$$ hands down! So after peaking at $$n=5$$, the unit ball’s volume collapses toward **zero**, while almost all the volume of the cube $$[-1,1]^n$$ migrates out into its $$2^n$$ pointy corners.
+The denominator $$\Gamma(\tfrac{n}{2}+1)$$ grows like a factorial—beating the exponential $$\pi^{n/2}$$ hands down. So after peaking at $$n=5$$, the unit ball’s volume collapses toward **zero**, while almost all the volume of the cube $$[-1,1]^n$$ migrates out into its $$2^n$$ pointy corners.
 
 ### Worked example 1: The sphere trapped in the center that pokes *outside* the box
 
@@ -117,9 +88,9 @@ $$
 
 Check the numbers:
 - In **2D** ($$n=2$$): $$r_2 = \sqrt{2} - 1 \approx 0.414$$—a cozy little circle tucked inside the box (half-width $$2$$).
-- In **4D** ($$n=4$$): $$r_4 = \sqrt{4} - 1 = 1$$—already as big as the corner balls!
-- In **9D** ($$n=9$$): $$r_9 = \sqrt{9} - 1 = 2$$—it touches the outer walls of the box $$[-2,2]^9$$!
-- In **10D** ($$n=10$$): $$r_{10} = \sqrt{10} - 1 \approx 2.162 > 2$$—**the central ball, while still wedged tightly between the $$2^{10}$$ corner balls, bulges straight outside the box!**
+- In **4D** ($$n=4$$): $$r_4 = \sqrt{4} - 1 = 1$$—already as big as the corner balls.
+- In **9D** ($$n=9$$): $$r_9 = \sqrt{9} - 1 = 2$$—it touches the outer walls of the box $$[-2,2]^9$$
+- In **10D** ($$n=10$$): $$r_{10} = \sqrt{10} - 1 \approx 2.162 > 2$$—**the central ball, while still wedged tightly between the $$2^{10}$$ corner balls, bulges straight outside the box.**
 
 That is not a trick of algebra; it is a direct window into how vast the diagonal "corners" of a high-dimensional cube become compared to its faces.
 
@@ -160,9 +131,9 @@ $$
 Watch what happens to the typical angle $$\theta$$ as $$n$$ grows:
 - In **$$n = 2$$**: $$\mathrm{SD}(\cos\theta) = 0.707$$—vectors point every which way.
 - In **$$n = 100$$**: $$\mathrm{SD}(\cos\theta) = 0.10$$—most pairs have $$\cos\theta \in [-0.1, 0.1]$$, meaning $$\theta \in [84^\circ, 96^\circ]$$.
-- In **$$n = 10{,}000$$**: $$\mathrm{SD}(\cos\theta) = 0.01$$—almost every pair of random directions sits within $$0.6^\circ$$ of a perfect $$90^\circ$$ right angle!
+- In **$$n = 10{,}000$$**: $$\mathrm{SD}(\cos\theta) = 0.01$$—almost every pair of random directions sits within $$0.6^\circ$$ of a perfect $$90^\circ$$ right angle.
 
-In $$\mathbb{R}^3$$ you can fit at most $$3$$ mutually perpendicular directions. In $$\mathbb{R}^{10{,}000}$$, you can pack *millions* of *almost* perpendicular directions—a geometric miracle that powers modern neural-network superposition and high-dimensional vector embeddings!
+In $$\mathbb{R}^3$$ you can fit at most $$3$$ mutually perpendicular directions. In $$\mathbb{R}^{10{,}000}$$, you can pack *millions* of *almost* perpendicular directions—a geometric miracle that powers modern neural-network superposition and high-dimensional vector embeddings.
 
 ---
 
@@ -185,7 +156,7 @@ High-dimensional surprises feel like magic until you see they all stem from one 
 3. **Independent signs cancel like $$1/\sqrt{n}$$.** Taking a dot product of two random unit vectors averages $$n$$ random $$\pm 1$$ steps, giving standard deviation $$1/\sqrt{n}$$. Hence random high-dimensional directions are almost always perpendicular.
 4. **Algorithms must trade volume for structure.** Because raw volume grows exponentially while random distances concentrate, high-dimensional computing relies on sparsity, low-dimensional manifolds, and concentration inequalities rather than 3D geometric habits.
 
-**Quick check.** For the 100D orange with radius $$1$$, how thin would the peel have to be for the peel and the inner core to have roughly *equal* volume ($$50\%$$ each)? *(Hint: solve $$(1 - \delta)^{100} = 0.5$$, giving $$\delta \approx \frac{\ln 2}{100} \approx 0.0069$$—less than $$0.7\%$$ of the radius!)*
+**Quick check.** For the 100D orange with radius $$1$$, how thin would the peel have to be for the peel and the inner core to have roughly *equal* volume ($$50\%$$ each)? *(Hint: solve $$(1 - \delta)^{100} = 0.5$$, giving $$\delta \approx \frac{\ln 2}{100} \approx 0.0069$$—less than $$0.7\%$$ of the radius.)*
 
 ---
 
@@ -215,33 +186,7 @@ High-dimensional surprises feel like magic until you see they all stem from one 
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and geometric/algorithmic intuition**, not as substitutes for proofs or standards documents. Full ranking and Mode B notes: `research/video-research/higher-dimensions/`.
-
-**Recommended order**
-
-1. **ORIENTATION** — 3Blue1Brown — Thinking visually about higher dimensions: [https://www.youtube.com/watch?v=zwAD6dRSVyI](https://www.youtube.com/watch?v=zwAD6dRSVyI).
-2. **ORIENTATION** — Numberphile — Perfect Shapes in Higher Dimensions / higher-D culture: [https://www.youtube.com/watch?v=2s4TqVAbfz4](https://www.youtube.com/watch?v=2s4TqVAbfz4).
-3. **ORIENTATION** — Numberphile — The Puzzling Fourth Dimension and Do in the Fourth Dimension talks: [https://www.youtube.com/watch?v=CVOr7f_VALc](https://www.youtube.com/watch?v=CVOr7f_VALc).
-4. **FOUNDATION** — 3Blue1Brown — Essence of linear algebra (n-D vectors): [https://www.youtube.com/watch?v=fNk_zzaMoSs](https://www.youtube.com/watch?v=fNk_zzaMoSs).
-5. **CORE** — Sphere packing / hypersphere volume explainers: [https://www.youtube.com/watch?v=zwAD6dRSVyI](https://www.youtube.com/watch?v=zwAD6dRSVyI).
-6. **FRONTIER lite** — Concentration of measure popular/technical talks: [https://en.wikipedia.org/wiki/Concentration_of_measure](https://en.wikipedia.org/wiki/Concentration_of_measure).
-
-Complete URL bibliography: `research/video-research/higher-dimensions/references.md`.
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/higher-dimensions/transcripts/` · status: `research/video-research/higher-dimensions/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/higher-dimensions_zwAD6dRSVyI_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
 ## References
-
-Full URL bibliography from video research (including secondary finds): `research/video-research/higher-dimensions/references.md`.
 
 ### Videos (primary path)
 
@@ -269,13 +214,7 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### In this collection
 
-16. Related lessons: [Viazovska sphere packing]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/), [Strange geometry]({{ site.baseurl }}/contents/en/chapter04/04_06_Strange_Geometry/), [Explore fourth dimension]({{ site.baseurl }}/contents/en/chapter07/07_06_Explore_Fourth_Dimension/), [Linear algebra / AI]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/). Pack: `research/video-research/higher-dimensions/`.
-
-## Further directions
-
-Hands-on prompts: [Explore the fourth dimension]({{ site.baseurl }}/contents/en/chapter07/07_06_Explore_Fourth_Dimension/). Extreme packing geometry: [Viazovska]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/). Data geometry: [Linear algebra and AI]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/). Strange embeddings back in 3D: [Strange geometry]({{ site.baseurl }}/contents/en/chapter04/04_06_Strange_Geometry/).
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Thinking outside the 10-dimensional box](https://www.youtube.com/watch?v=zwAD6dRSVyI) — 3Blue1Brown, English. Watch first. “Thinking outside the 10-dimensional box” orients the lesson’s aim: Use coordinates and the Euclidean norm on $$\mathbb{R}^n$$ confidently.
 - [Perfect Shapes in Higher Dimensions - Numberphile](https://www.youtube.com/watch?v=2s4TqVAbfz4) — Numberphile, English. A second pass once the main claim is in view: Use coordinates and the Euclidean norm on $$\mathbb{R}^n$$ confidently.

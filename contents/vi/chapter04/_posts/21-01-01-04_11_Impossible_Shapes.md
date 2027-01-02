@@ -7,37 +7,11 @@ lang: vi
 categories:
 - chapter04
 ---
-
 Hãy nhìn bức tranh *Ascending and Descending* hay *Waterfall* của danh họa M. C. Escher. Từng góc tường vuông vức, từng bậc cầu thang đá, từng dòng nước đổ xuống bánh xe gỗ đều trông vững chãi và hợp lý đến từng milimét. Thế nhưng các tu sĩ cứ leo cầu thang đi lên mãi mà vẫn quay lại đúng bậc ban đầu, còn dòng nước đổ xuống lại chảy ngược lên đỉnh thác. Làm thế nào một bức vẽ có thể **nói dối trắng trợn đến thế mà không hề có lấy một nét mực nào sai**?
 
 Đó là sức hút của **hình bất khả** (impossible figures): tam giác Penrose, tam giác Reutersvärd (có trước đó năm 1934), cầu thang bất tận của Escher. Đằng sau trò đánh lừa thị giác ấy là một trong những nguyên lý sâu sắc nhất của toán học hiện đại: **những điều hoàn toàn nhất quán ở từng vùng nhỏ không nhất thiết ghép lại được thành một vật thể toàn cục**. Cùng một cấu trúc chướng ngại đó xuất hiện trong tôpô đại số và hình học vi phân dưới cái tên *đối đồng điều* (cohomology) — nơi một chu trình khép kín mang theo một "độ lệch" không thể xóa bỏ.
 
 **Lộ trình:** "bất khả" nghĩa là gì → tam giác Penrose và các dấu hiệu chiều sâu → Escher và những vòng khép kín mâu thuẫn → sự mơ hồ của phép chiếu → mô hình toán học (ghép dán, ý tưởng đối đồng điều) → các ảo giác thị giác liên quan → nhầm lẫn thường gặp, hướng đi tiếp.
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Giải thích sự khác nhau giữa **nhất quán cục bộ và khả thi toàn cục** đối với bản vẽ một vật rắn.
-- Mô tả **tam giác Penrose** và vì sao từng góc đều hợp lý nhưng cả khối thì không.
-- Liên hệ hình bất khả với **phép chiếu** từ 3 chiều xuống 2 chiều và việc gán chiều sâu không rõ ràng.
-- Phát biểu bài học toán học bằng ngôn ngữ ghép dán dữ liệu cục bộ (phần nói về đối đồng điều là tùy chọn).
-- Phân biệt hình vẽ bất khả với **mặt** không định hướng được (dải Möbius) vốn có tồn tại.
-- Tránh những câu khẩu hiệu chưa kiểm chứng như "Escher chứng minh hình học sai" hay "hình bất khả tồn tại trong chiều thứ tư".
-
-**Kiến thức cần có.** Khả năng hình dung không gian 3 chiều cơ bản; ý tưởng về phép chiếu song song. Phần tôpô dải Möbius trong bài Hình học lạ sẽ giúp so sánh.
-
----
-
-## Kiến thức cần nhớ: Nguyên lý cục bộ – toàn cục và Đối đồng điều là gì?
-
-Trong nhiều ngành toán học bậc cao — từ hình học vi phân, tôpô đại số đến vật lý lý thuyết (lý thuyết trường chuẩn — gauge theory) và thị giác máy tính (dựng hình 3D từ ảnh 2D) — có một câu hỏi lặp đi lặp lại không ngừng: **nếu ta ghép nhiều mảnh lời giải cục bộ hoàn toàn hợp lệ lại với nhau, liệu chúng có khớp thành một lời giải toàn cục không?**
-
-Người tốt nghiệp đại học từng gặp hiện tượng này trong giải tích vector: một trường vector có thể có $$\mathrm{curl}\, \mathbf{F} = 0$$ ở mọi điểm cục bộ (nên cục bộ luôn viết được thành gradient $$\mathbf{F} = \nabla \phi$$), nhưng nếu đi quanh một lỗ thủng trong miền, tích phân đường $$\oint \mathbf{F}\cdot d\mathbf{r}$$ vẫn khác $$0$$ nên **không tồn tại hàm thế toàn cục $$\phi$$**!
-
-Hình bất khả chính là **phiên bản trực quan bằng mắt thường** của hiện tượng đó. Khi nhìn một bản vẽ 2D, não người làm bài toán giải ngược từ phép chiếu $$\pi:\mathbb{R}^3 \to \mathbb{R}^2$$: tại mỗi góc nối, ta dựng được một mảnh 3D hoàn toàn hợp lệ. Nhưng khi đi hết một vòng khép kín, độ sâu hoặc độ cao không khớp lại với điểm xuất phát. Trong tôpô đại số, đại lượng đo "sự lệch pha không thể sửa khi đi hết một vòng" đó gọi là **lớp đối đồng điều** (cohomology class) — và Roger Penrose từng viết hẳn một bài báo toán học năm 1992 chứng minh hình bất khả là hiện thân cụ thể của nhóm đối đồng điều thứ nhất $$H^1$$!
 
 ---
 
@@ -53,7 +27,7 @@ Bản vẽ một hình lập phương là một cách sắp xếp các đường
 
 **Tam giác Penrose** (được Roger Penrose phổ biến năm 1958; nghệ sĩ Thụy Điển Oscar Reutersvärd đã vẽ từ năm 1934) gồm ba thanh dầm nối với nhau vuông góc theo một vòng tam giác. Lấy tay che hai góc, góc còn lại trông như một chỗ nối dầm vuông góc hoàn toàn hợp lệ. Nhưng khi đi hết một vòng, cả hình buộc ta phải hiểu các hướng "nhô ra khỏi trang giấy" và "lùi vào trong" một cách mâu thuẫn.
 
-### Ví dụ ma trận làm từng bước: đại số tuyến tính "bắt quả tang" tam giác Penrose!
+### Ví dụ ma trận làm từng bước: đại số tuyến tính "bắt quả tang" tam giác Penrose.
 
 Giả sử tại ba góc $$A, B, C$$ ta muốn gán các giá trị chiều sâu (hoặc độ cao) $$h_A, h_B, h_C$$ sao cho đi dọc mỗi thanh dầm đều tiến thêm $$+1$$ đơn vị như hình vẽ gợi ý. Hệ phương trình viết dưới dạng ma trận $$D\mathbf{h} = \mathbf{b}$$:
 
@@ -66,8 +40,8 @@ $$
 
 Hãy kiểm tra trực tiếp bằng đại số tuyến tính năm nhất:
 1. **Cục bộ luôn giải được:** Bỏ đi bất kỳ 1 hàng nào (tức cắt hở tam giác thành đoạn gấp khúc), 2 phương trình còn lại có vô số nghiệm — ví dụ bỏ hàng 3, ta chọn ngay $$(h_A, h_B, h_C) = (0, 1, 2)$$.
-2. **Toàn cục vô nghiệm:** Cộng cả 3 hàng của ma trận $$D$$ lại, ta được hàng không $$(0, 0, 0)$$ (do đó $$\operatorname{rank}(D) = 2$$ và mọi vector $$\mathbf{y} = D\mathbf{h}$$ trong không gian ảnh $$\operatorname{Im}(D)$$ đều bắt buộc thỏa $$y_1 + y_2 + y_3 = 0$$). Thế nhưng vế phải $$\mathbf{b} = (1, 1, 1)^T$$ lại có tổng $$1 + 1 + 1 = \mathbf{3} \neq 0$$!
-3. **Liên hệ thẳng tới đối đồng điều $$H^1$$:** Không gian thương $$\mathbb{R}^3 / \operatorname{Im}(D) \cong \mathbb{R}$$ chính là **nhóm đối đồng điều thứ nhất $$H^1$$** của đồ thị tam giác, và con số $$3 \neq 0$$ là **lớp đối đồng điều** đo mức độ "bất khả" toàn cục của bản vẽ!
+2. **Toàn cục vô nghiệm:** Cộng cả 3 hàng của ma trận $$D$$ lại, ta được hàng không $$(0, 0, 0)$$ (do đó $$\operatorname{rank}(D) = 2$$ và mọi vector $$\mathbf{y} = D\mathbf{h}$$ trong không gian ảnh $$\operatorname{Im}(D)$$ đều bắt buộc thỏa $$y_1 + y_2 + y_3 = 0$$). Thế nhưng vế phải $$\mathbf{b} = (1, 1, 1)^T$$ lại có tổng $$1 + 1 + 1 = \mathbf{3} \neq 0$$
+3. **Liên hệ thẳng tới đối đồng điều $$H^1$$:** Không gian thương $$\mathbb{R}^3 / \operatorname{Im}(D) \cong \mathbb{R}$$ chính là **nhóm đối đồng điều thứ nhất $$H^1$$** của đồ thị tam giác, và con số $$3 \neq 0$$ là **lớp đối đồng điều** đo mức độ "bất khả" toàn cục của bản vẽ.
 
 Những "tam giác Penrose" thật trong các công viên điêu khắc hoạt động nhờ **phối cảnh cưỡng bức**: từ một cách nhìn duy nhất, hai đầu hở của khối chữ L khổng lồ trùng khít trên võng mạc nên trông như một vòng kín; bước sang một bên vài bước, các thanh dầm lập tức tách rời nhau.
 
@@ -106,7 +80,7 @@ Hãy xem hình bất khả như việc cố ghép các "bản đồ" 3 chiều c
 1. **Chia vật thể thành các mảnh cục bộ (phủ mở):** Cắt bản vẽ tam giác Penrose thành 3 góc riêng lẻ $$U_A, U_B, U_C$$. Trên mỗi mảnh riêng, luôn tồn tại vật thể 3D hoàn toàn hợp lệ.
 2. **Ghi lại "độ lệch ghép nối" trên phần chồng nhau (1-cocycle):** Tại mỗi đoạn thanh dầm nối hai góc kề nhau, ta ghi nhận độ chênh chiều sâu mà bản vẽ yêu cầu (ví dụ $$+1$$ trên mỗi cạnh).
 3. **Thử "khử độ lệch" bằng cách gán độ cao $$h_A, h_B, h_C$$ (coboundary):** Một vật thể 3D nhất quán tồn tại khi và chỉ khi toàn bộ các độ lệch trên cạnh đều viết được thành hiệu $$h_j - h_i$$ (tức $$\mathbf{b} \in \operatorname{Im}(D)$$).
-4. **Kiểm tra tổng trên chu trình khép kín (lớp đối đồng điều $$H^1$$):** Tổng các hiệu $$h_j - h_i$$ quanh vòng kín luôn bằng $$0$$. Vì tổng độ lệch của bản vẽ bằng $$3 \neq 0$$, ta gặp một **chướng ngại tôpô toàn cục** — không cách sửa cục bộ nào tại một góc xóa nổi con số $$3$$ đó nếu không cắt đứt vòng kín!
+4. **Kiểm tra tổng trên chu trình khép kín (lớp đối đồng điều $$H^1$$):** Tổng các hiệu $$h_j - h_i$$ quanh vòng kín luôn bằng $$0$$. Vì tổng độ lệch của bản vẽ bằng $$3 \neq 0$$, ta gặp một **chướng ngại tôpô toàn cục** — không cách sửa cục bộ nào tại một góc xóa nổi con số $$3$$ đó nếu không cắt đứt vòng kín.
 
 **Kiểm tra nhanh.** Hình lập phương Necker khác tam giác Penrose ở điểm nào trong ngôn ngữ hệ phương trình $$D\mathbf{h} = \mathbf{b}$$? Necker có *nhiều nghiệm* (mơ hồ chiều sâu), còn Penrose *vô nghiệm* (bất khả toàn cục).
 
@@ -159,33 +133,7 @@ So sánh với [những đối tượng hình học lạ]({{ site.baseurl }}/con
 - Khác với ảo giác về độ sáng; vấn đề toán học ở đây là **tính nhất quán hình học qua phép chiếu**.
 - Cầu thang Escher làm nổi bật một vòng đi lên không nhất quán.
 
-## Nguồn video (gói math-video-researcher)
-
-Dùng video để **định hướng và trực giác**, không thay chứng minh hay tài liệu chuẩn. Chi tiết xếp hạng: `research/video-research/impossible-shapes/`.
-
-**Thứ tự xem gợi ý**
-
-1. **ORIENTATION** — SparksMaths — Building the Impossible Penrose Triangle / Penrose triangle culture: [https://www.youtube.com/watch?v=QpwddAqYzkA](https://www.youtube.com/watch?v=QpwddAqYzkA).
-2. **ORIENTATION** — Stand-up Maths impossible geometry demos: [https://www.youtube.com/watch?v=QpwddAqYzkA](https://www.youtube.com/watch?v=QpwddAqYzkA).
-3. **CORE culture** — Veritasium — Infinite Pattern (Penrose/Escher-adjacent order) documentaries / talks: [https://www.youtube.com/watch?v=48sCx-wBs34](https://www.youtube.com/watch?v=48sCx-wBs34).
-4. **INTUITION** — Necker cube / multistable perception science videos: [https://en.wikipedia.org/wiki/Necker_cube](https://en.wikipedia.org/wiki/Necker_cube).
-5. **FOUNDATION** — Projective geometry intro lectures: [https://en.wikipedia.org/wiki/Projective_geometry](https://en.wikipedia.org/wiki/Projective_geometry).
-6. **CORE** — Graphics / impossible 3D models from 2D projections: [https://en.wikipedia.org/wiki/Impossible_object](https://en.wikipedia.org/wiki/Impossible_object).
-
-Danh mục URL đầy đủ: `research/video-research/impossible-shapes/references.md`.
-
-
-### Transcript & frames (batch extract)
-
-Transcript caption và unit theo thời gian: `research/video-research/impossible-shapes/transcripts/` · trạng thái: `research/video-research/impossible-shapes/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Frame mẫu video]({{ site.baseurl }}/img/video_research/nonflagships/impossible-shapes_QpwddAqYzkA_thumb.jpg)
-
-*Hình. Frame mẫu từ video chính của gói (xem pack cho timestamp).*
-
 ## Tài liệu
-
-Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): `research/video-research/impossible-shapes/references.md`.
 
 ### Video (lộ trình chính)
 
@@ -213,13 +161,7 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 
 ### Trong tuyển tập
 
-16. Liên kết: [Hình học lạ]({{ site.baseurl }}/contents/vi/chapter04/04_06_Strange_Geometry/), [Nghịch lý]({{ site.baseurl }}/contents/vi/chapter04/04_07_Paradoxes/), [Đối xứng]({{ site.baseurl }}/contents/vi/chapter04/04_04_Symmetry/), [Lát]({{ site.baseurl }}/contents/vi/chapter04/04_10_Tilings/). Gói: `research/video-research/impossible-shapes/`.
-
-## Hướng đi tiếp
-
-Những đối tượng lạ có tồn tại: [Hình học lạ]({{ site.baseurl }}/contents/vi/chapter04/04_06_Strange_Geometry/). Nghịch lý logic: [Nghịch lý]({{ site.baseurl }}/contents/vi/chapter04/04_07_Paradoxes/). Quy tắc cục bộ dẫn đến hệ quả toàn cục: [Lát]({{ site.baseurl }}/contents/vi/chapter04/04_10_Tilings/) và [Hiện tượng nảy sinh]({{ site.baseurl }}/contents/vi/chapter04/04_12_Emergence/).
-
 ## Video tham khảo
 
-- **Xem trước**: [Building the Impossible - A Penrose Triangle in Geogebra 3D](https://www.youtube.com/watch?v=QpwddAqYzkA) (SparksMaths, tiếng Anh). Dựng tam giác Penrose trong GeoGebra 3D, cho thấy nó chỉ "khép kín" từ một góc nhìn. Nên xem cùng §2.
+- **Xem trước**: [Building the Impossible - A Penrose Triangle in Geogebra 3D](https://www.youtube.com/watch?v=QpwddAqYzkA) (SparksMaths, tiếng Anh). Dựng tam giác Penrose trong GeoGebra 3D, cho thấy nó chỉ "khép kín" từ một cách tiếp cận. Nên xem cùng §2.
 - [The Infinite Pattern That Never Repeats](https://www.youtube.com/watch?v=48sCx-wBs34) (Veritasium, tiếng Anh). Video này nói về lát gạch Penrose không tuần hoàn, không phải hình bất khả; hữu ích để thấy quy tắc cục bộ quyết định cấu trúc toàn cục (xem thêm bài Lát).

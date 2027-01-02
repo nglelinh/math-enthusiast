@@ -6,16 +6,6 @@ order: 16
 lang: vi
 categories: [chapter04]
 ---
-
-<div class="textbook-objectives" markdown="1">
-**Mục tiêu bài học**
-
-- Hiểu cách mã hóa các lớp thặng dư bình phương modulo một số nguyên tố lẻ $$p$$ thành dãy nhị phân $$W_p \in \{R, N\}^{p-1}$$ và bài toán đếm số lần xuất hiện $$n_p(S)$$ của một mẫu độ dài $$l$$.
-- Nắm được cầu nối cốt lõi biến tổng ký hiệu Legendre thành bài toán đếm điểm trên đường cong đại số $$y^2 = f(x)$$ trên trường hữu hạn $$\mathbb{F}_p$$ và định nghĩa **vết Frobenius** $$a_p$$.
-- Hiểu vì sao với độ dài $$l = 4$$, đường cong chi phối có giống $$g = 5$$ nhưng Jacobian của nó lại tách hoàn toàn thành năm đường cong elliptic $$E_0, E_1, E_2, E_3, E_4$$ trong công trình năm 2026 của **Abdulkadyr Buchaev** và **Michael Tsfasman**.
-- Phân biệt vai trò của đường cong elliptic ($$l \le 4$$), đường cong siêu elliptic giống $$2$$ ($$l = 5$$), và ý nghĩa của **giả thuyết Sato–Tate tổng quát** đối với phân phối giới hạn của sai số chuẩn hóa.
-</div>
-
 ## 1. Bài toán mở đầu
 
 Lấy một số nguyên tố lẻ $$p$$ và xét các số nguyên từ $$1$$ đến $$p - 1$$. Với mỗi số $$x$$, ta đánh dấu $$R$$ nếu $$x$$ là **thặng dư bình phương** modulo $$p$$ (tức tồn tại số nguyên $$y$$ sao cho $$y^2 \equiv x \pmod p$$), và đánh dấu $$N$$ nếu ngược lại. Ta thu được một xâu ký tự độ dài $$p - 1$$:
@@ -44,7 +34,7 @@ Nhìn thoáng qua, dãy $$R$$ và $$N$$ nhảy múa hoàn toàn ngẫu nhiên, c
 <video controls playsinline preload="metadata" style="width:100%;max-width:860px;height:auto;aspect-ratio:16/9;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/quadratic-residues-elliptic-curves_vi.mp4"></video>
 </div>
 
-Video dài 3 phút 17 giây (Full HD 1080p, thuyết minh tiếng Việt) trình bày trọn vẹn hành trình từ dãy ký hiệu Legendre trông như tung đồng xu đến bài toán đếm điểm trên đường cong đại số, lịch sử qua các cột mốc Aladov – Gauss – Jacobsthal, cơ chế tách Jacobian giống $$5$$ thành các đường cong elliptic của Buchaev và Tsfasman (2026), mở rộng sang độ dài $$5$$ và vai trò của giả thuyết Sato–Tate tổng quát.
+Video dài 3 phút 17 giây (Full HD 1080p, thuyết minh tiếng Việt) trình bày trọn vẹn quá trình từ dãy ký hiệu Legendre trông như tung đồng xu đến bài toán đếm điểm trên đường cong đại số, lịch sử qua các cột mốc Aladov – Gauss – Jacobsthal, cơ chế tách Jacobian giống $$5$$ thành các đường cong elliptic của Buchaev và Tsfasman (2026), mở rộng sang độ dài $$5$$ và vai trò của giả thuyết Sato–Tate tổng quát.
 
 ### Từ đồng xu đến đường cong: các cột mốc lịch sử
 
@@ -57,7 +47,7 @@ $$
 n_p(\text{RR}) = \frac{p - 4 - \left(\frac{-1}{p}\right)}{4}, \qquad n_p(\text{RN}) = \frac{p - \left(\frac{-1}{p}\right)}{4}, \qquad n_p(\text{NN}) = n_p(\text{NR}) = \frac{p - 2 + \left(\frac{-1}{p}\right)}{4}.
 $$
 
-- **Độ dài $$l = 3$$ (Gauss 1814 & Jacobsthal 1906):** Khi $$p \equiv 3 \pmod 4$$, mọi mẫu độ dài $$3$$ vẫn chỉ phụ thuộc sơ cấp vào $$p \bmod 8$$. Nhưng khi $$p \equiv 1 \pmod 4$$, xuất hiện một số hạng dao động bậc $$\sqrt{p}$$ mà Jacobsthal (1906) biểu diễn qua phân tích $$p = a^2 + b^2$$ (với $$a$$ lẻ) — tiếp nối mục ghi cuối cùng nổi tiếng trong nhật ký toán học của Gauss năm 1814. Dưới lăng kính hiện đại, số hạng dao động đó chính là **vết Frobenius** của đường cong elliptic $$E_0: y^2 = x(x+1)(x+2)$$.
+- **Độ dài $$l = 3$$ (Gauss 1814 & Jacobsthal 1906):** Khi $$p \equiv 3 \pmod 4$$, mọi mẫu độ dài $$3$$ vẫn chỉ phụ thuộc sơ cấp vào $$p \bmod 8$$. Nhưng khi $$p \equiv 1 \pmod 4$$, xuất hiện một số hạng dao động bậc $$\sqrt{p}$$ mà Jacobsthal (1906) biểu diễn qua phân tích $$p = a^2 + b^2$$ (với $$a$$ lẻ) — tiếp nối mục ghi cuối cùng nổi tiếng trong nhật ký toán học của Gauss năm 1814. Dưới cách tiếp cận hiện đại, số hạng dao động đó chính là **vết Frobenius** của đường cong elliptic $$E_0: y^2 = x(x+1)(x+2)$$.
 - **Độ dài $$l = 4$$ cho mẫu $$\text{RRRR}$$ (Kiritchenko–Tsfasman–Vlăduţ–Zakharevich):** Nhóm tác giả chỉ ra rằng mẫu $$\text{RRRR}$$ gắn với một đường cong đại số có giống $$5$$, nhưng nhờ đối xứng đặc biệt nên Jacobian của nó tách thành các đường cong elliptic.
 - **Tất cả 16 mẫu độ dài $$4$$ và 32 mẫu độ dài $$5$$ (Buchaev & Tsfasman, 2026):** Trong bản thảo trên arXiv ([arXiv:2607.17418](https://arxiv.org/abs/2607.17418), cập nhật tháng 12/2026, chưa qua bình duyệt), Abdulkadyr Buchaev và Michael Tsfasman (MIPT, Moskva) mở rộng phương pháp hình học đại số để đưa ra công thức tường minh cho **toàn bộ 16 mẫu độ dài 4** và **toàn bộ 32 mẫu độ dài 5**, đồng thời mô tả phân phối giới hạn của sai số chuẩn hóa cho $$l = 4$$ thông qua giả thuyết Sato–Tate tổng quát.
 
@@ -129,7 +119,7 @@ E_4 &: y^2 = x(x+1)(x+2)(x+3).
 \end{aligned}
 $$
 
-Điều kỳ diệu là thay vì năm đại lượng độc lập, đối xứng hình học thu gọn chúng xuống chỉ còn tối đa **ba vết Frobenius** $$a_0(p), a_1(p), a_4(p)$$:
+Điểm đáng chú ý là thay vì năm đại lượng độc lập, đối xứng hình học thu gọn chúng xuống chỉ còn tối đa **ba vết Frobenius** $$a_0(p), a_1(p), a_4(p)$$:
 
 1. $$E_0 \cong E_3$$ trên $$\mathbb{Q}$$ (qua phép tịnh tiến $$x \mapsto x + 1$$), nên $$a_0(p) = a_3(p)$$ với mọi $$p$$.
 2. Khi $$p \equiv 3 \pmod 4$$, $$E_0$$ đẳng cấu với chính xoắn bậc hai (quadratic twist) của nó, suy ra $$a_0(p) = 0$$.
@@ -229,14 +219,14 @@ $$
 n_{101}(\text{NNNN}) = \frac{101 - (-2)}{16} - \frac{7}{16} = \frac{96}{16} = 6.
 $$
 
-Toàn bộ sự chênh lệch tưởng như ngẫu nhiên giữa $$8$$ và $$6$$ được giải thích chính xác từng đơn vị bởi ba vết Frobenius!
+Toàn bộ sự chênh lệch tưởng như ngẫu nhiên giữa $$8$$ và $$6$$ được giải thích chính xác từng đơn vị bởi ba vết Frobenius.
 </div>
 
 ---
 
 ## 5. Ứng dụng và Ý nghĩa trong Toán học hiện đại
 
-- **Cầu nối số học – hình học đại số:** Bài toán thặng dư bình phương là ví dụ trực quan bậc nhất cho triết lý xuyên suốt của toán học hiện đại (từ Weil, Deligne đến [Chương trình Langlands]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/)): những bài toán tổ hợp sơ cấp nhất về số nguyên tố lại được điều khiển bởi đối đồng điều và vết Frobenius của các đa tạp đại số.
+- **Mối liên hệ số học – hình học đại số:** Bài toán thặng dư bình phương là ví dụ trực quan bậc nhất cho triết lý xuyên suốt của toán học hiện đại (từ Weil, Deligne đến [Chương trình Langlands]({{ site.baseurl }}/contents/vi/chapter02/02_02_Langlands_Program/)): những bài toán tổ hợp sơ cấp nhất về số nguyên tố lại được điều khiển bởi đối đồng điều và vết Frobenius của các đa tạp đại số.
 - **Đánh giá tính giả ngẫu nhiên (pseudorandomness):** Dãy ký hiệu Legendre là một trong những nguồn sinh bit giả ngẫu nhiên cổ điển (Legendre PRF), được dùng trong lý thuyết mã hóa và mật mã học đối xứng hiện đại. Các chặn tường minh kiểu Hasse–Weil như Hệ quả 1 của Buchaev–Tsfasman cung cấp đảm bảo định lượng chặt về độ đồng đều của các khối bit liên tiếp độ dài $$4$$ và $$5$$.
 - **Kiểm chứng thực nghiệm cho giả thuyết Sato–Tate tổng quát:** Các mẫu độ dài $$4$$ cung cấp một "phòng thí nghiệm" cụ thể, dễ tính toán trên máy tính cho phân phối đồng thời của vết Frobenius trên tích các đường cong elliptic.
 

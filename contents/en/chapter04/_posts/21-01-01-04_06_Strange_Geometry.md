@@ -7,38 +7,11 @@ lang: en
 categories:
 - chapter04
 ---
-
 Take a strip of paper, give one end a single half-twist, and tape the ends together to make a **Möbius strip**. Now pick up a pair of scissors and cut straight down the middle of the strip. Everyday intuition says a loop cut in half becomes two narrower loops. Instead, your scissors finish the cut and leave you holding **one single loop**, twice as long and with two full twists. Now try a second Möbius strip, but start cutting one-third of the way from the edge: you walk around the strip *twice* before returning to your starting cut, and the strip splits into **two interlocked rings**—one narrow Möbius strip and one longer two-sided loop.
 
 That thirty-second kitchen-table experiment captures the spirit of **strange geometric objects**. Mathematics is full of spaces that ambush everyday intuition: surfaces with only one side, continuous curves that completely fill a solid square, spheres whose exteriors tangle like infinite barbed wire, and decompositions that cut one solid ball into finitely many pieces and reassemble them into two identical balls. None of these are parlor tricks. Each one is a sharp diagnostic tool—forcing mathematicians to ask what "side," "dimension," "embedding," and "volume" actually mean when smooth Euclidean intuition reaches its limit.
 
 **Path:** non-orientable surfaces and gluing coordinates → space-filling curves and Hilbert lengths → wild embeddings → Banach–Tarski and the axiom of choice → why counterexamples matter → common confusions and further directions.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Describe the **Möbius band** and **Klein bottle** and explain non-orientability using coordinate gluing.
-- State what a **space-filling curve** is, compute the exact length of the $$n$$-th Hilbert curve, and explain why it does not break dimension theory.
-- Sketch **Alexander’s horned sphere** as a wild embedding of $$S^2$$ in $$\mathbb{R}^3$$.
-- Explain the **Banach–Tarski paradox** at the conceptual level and identify the role of the **axiom of choice** and non-measurable sets.
-- Distinguish constructive geometric pathologies (Hilbert curves, Cantor sets) from non-constructive choice-based pathologies (Banach–Tarski).
-- Avoid claiming that "a Klein bottle holds water in 3D" or that "a space-filling curve makes $$[0,1]$$ two-dimensional."
-
-**Prerequisites.** Basic familiarity with continuous functions $$[0,1]\to\mathbb{R}^2$$; a little topology vocabulary (open/closed, injective/surjective) helps, though geometric pictures carry the day.
-
----
-
-## Key ideas: Why Topology Loves "Monsters"
-
-In the nineteenth century, mathematicians called space-filling curves and nowhere-differentiable paths "monsters" and tried to banish them. By the twentieth century, they realized those monsters were actually lighthouses marking the exact boundaries of theorems across four main parts:
-
-1. **Topology of Surfaces (Quotient Spaces):** Topologists build surfaces by taking flat polygons and gluing their edges according to rules. Two surfaces can look identical in every tiny neighborhood (both are locally flat 2D planes) yet differ globally—some are **orientable** (consistent "clockwise" everywhere, like a sphere or torus), while others are **non-orientable** (a Möbius band or Klein bottle).
-2. **Dimension Theory & Continuity:** Before 1890, people assumed a continuous curve could only trace a 1D thin thread. Peano and Hilbert shattered that assumption, forcing mathematicians to prove **invariance of domain** (Brouwer): dimension *is* preserved by **homeomorphisms** (continuous bijections with continuous inverses), not by mere continuous surjections.
-3. **Geometric Topology & Embeddings:** Knowing *what* a space is intrinsically (say, a sphere $$S^2$$) does not tell you *how* it sits inside a larger ambient space $$\mathbb{R}^3$$. Knot theory and wild embeddings like Alexander’s horned sphere study the topology of the *complement*—the space left over around the object.
-4. **Measure Theory & Foundations:** Everyday volume works smoothly on cubes, spheres, and smooth shapes. Vitali sets and the Banach–Tarski theorem prove that if you accept the **axiom of choice**, no volume function can measure *every* subset of $$\mathbb{R}^3$$ while staying invariant under rigid motions. That discovery gave birth to modern **Lebesgue measure theory**.
 
 ---
 
@@ -55,7 +28,7 @@ $$
 Imagine a tiny vertical arrow standing at the starting point $$(0,0)$$ and pointing upward toward $$(0, +\varepsilon)$$. Slide this arrow steadily to the right along the centerline $$y=0$$:
 - At $$x = 0.5$$, it sits at $$(0.5, 0)$$ pointing toward $$(0.5, +\varepsilon)$$.
 - When it reaches the right edge $$x = 1$$, its base is at $$(1, 0)$$ and its tip is at $$(1, +\varepsilon)$$.
-- Now apply the gluing rule $$(1, y) \sim (0, -y)$$: the base $$(1, 0)$$ identifies with $$(0, 0)$$, while the tip $$(1, +\varepsilon)$$ identifies with $$(0, -\varepsilon)$$!
+- Now apply the gluing rule $$(1, y) \sim (0, -y)$$: the base $$(1, 0)$$ identifies with $$(0, 0)$$, while the tip $$(1, +\varepsilon)$$ identifies with $$(0, -\varepsilon)$$
 
 After one full trip around the band, the arrow returns to the exact same point—**pointing upside down**. That single sign flip $$y \mapsto -y$$ is the mathematical meaning of **non-orientability**: there is no consistent global definition of "up" or "clockwise" on the surface. It takes *two* full laps to return the arrow to its original orientation, which is also why the boundary of the Möbius strip is one single continuous edge rather than two.
 
@@ -71,11 +44,9 @@ The **Klein bottle** takes this one step further: take the unit square $$[0,1]^2
 
 Order $$n$$ visits all $$4^n$$ cells of a $$2^n \times 2^n$$ grid in one unbroken path, and each finer order refines the previous one. The length keeps doubling, while the limit curve passes through every point of the square.
 
-
 ### Try it yourself: Explore the Hilbert curve
 
 <div class="mex-explainer" data-mex="hilbert" data-lang="en"></div>
-
 
 ## 2. Space-filling curves
 
@@ -105,9 +76,9 @@ $$
 | $$3$$ | $$64$$ | $$0.125$$ | $$7.875$$ |
 | $$10$$ | $$1{,}048{,}576$$ | $$0.000977$$ | $$1023.999$$ |
 
-As $$n\to\infty$$, the polygonal paths converge uniformly to a continuous curve $$\gamma:[0,1]\to[0,1]^2$$ whose length explodes to $$\infty$$ and whose image hits every point in the square!
+As $$n\to\infty$$, the polygonal paths converge uniformly to a continuous curve $$\gamma:[0,1]\to[0,1]^2$$ whose length explodes to $$\infty$$ and whose image hits every point in the square.
 
-**Why doesn’t this prove $$[0,1]$$ and $$[0,1]^2$$ have the same dimension?** Because $$\gamma$$ is **not injective**—it touches corners and boundary points multiple times (so it has no continuous inverse). In fact, $$[0,1]$$ and $$[0,1]^2$$ can *never* be homeomorphic: remove one interior point from $$[0,1]$$ and the interval breaks into two disconnected pieces, whereas removing any single point from the square $$[0,1]^2$$ still leaves it completely connected! Continuity alone can raise dimension; a true topological equivalence (homeomorphism) cannot.
+**Why doesn’t this prove $$[0,1]$$ and $$[0,1]^2$$ have the same dimension?** Because $$\gamma$$ is **not injective**—it touches corners and boundary points multiple times (so it has no continuous inverse). In fact, $$[0,1]$$ and $$[0,1]^2$$ can *never* be homeomorphic: remove one interior point from $$[0,1]$$ and the interval breaks into two disconnected pieces, whereas removing any single point from the square $$[0,1]^2$$ still leaves it completely connected. Continuity alone can raise dimension; a true topological equivalence (homeomorphism) cannot.
 
 ---
 
@@ -159,7 +130,7 @@ The unifying moral: **tame Euclidean geometry is just a quiet, low-complexity co
 
 - **Foundations of topology.** Strange examples forced crisp definitions of manifold, orientability, knot, and tame embedding.
 - **Measure theory.** Vitali sets and Banach–Tarski explain why probability and integration rest on $$\sigma$$-algebras of measurable sets rather than arbitrary power sets.
-- **Computer science & data indexing.** Space-filling curves (especially Hilbert curves) are used in real-world databases, geospatial indexing, and GPU memory layouts because they preserve spatial locality better than simple row-by-row scans!
+- **Computer science & data indexing.** Space-filling curves (especially Hilbert curves) are used in real-world databases, geospatial indexing, and GPU memory layouts because they preserve spatial locality better than simple row-by-row scans.
 - **The power of counterexamples.** One sharp counterexample refutes a false conjecture more decisively than a thousand confirming examples.
 
 ---
@@ -181,33 +152,7 @@ The unifying moral: **tame Euclidean geometry is just a quiet, low-complexity co
 - Möbius demos ([Tokieda](https://www.youtube.com/watch?v=wKV0GYvR2X8)) train non-orientability better than definitions alone.
 - Space-filling curves: continuous + surjective can still be nowhere injective-friendly; dimension theory is subtle.
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and geometric/algorithmic intuition**, not as substitutes for proofs or standards documents. Full ranking and Mode B notes: `research/video-research/strange-geometry/`.
-
-**Recommended order**
-
-1. **CORE** — Vsauce — The Banach–Tarski Paradox: [https://www.youtube.com/watch?v=s86-Z-CbaHA](https://www.youtube.com/watch?v=s86-Z-CbaHA).
-2. **ORIENTATION** — Numberphile — Unexpected Shapes / Möbius (Tokieda): [https://www.youtube.com/watch?v=wKV0GYvR2X8](https://www.youtube.com/watch?v=wKV0GYvR2X8).
-3. **INTUITION** — Numberphile — An Unexpected Twist on Möbius Strips: [https://www.youtube.com/watch?v=izIKV98Awnw](https://www.youtube.com/watch?v=izIKV98Awnw).
-4. **CORE** — Numberphile — Space-Filling Curves: [https://www.youtube.com/watch?v=x-DgL49CFlM](https://www.youtube.com/watch?v=x-DgL49CFlM).
-5. **FRONTIER lite** — Alexander horned sphere visual topology talks: [https://en.wikipedia.org/wiki/Alexander_horned_sphere](https://en.wikipedia.org/wiki/Alexander_horned_sphere).
-6. **ORIENTATION** — Numberphile — Klein Bottles: [https://www.youtube.com/watch?v=AAsICMPwGPY](https://www.youtube.com/watch?v=AAsICMPwGPY).
-
-Complete URL bibliography: `research/video-research/strange-geometry/references.md`.
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/strange-geometry/transcripts/` · status: `research/video-research/strange-geometry/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/strange-geometry_s86-Z-CbaHA_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
 ## References
-
-Full URL bibliography from video research (including secondary finds): `research/video-research/strange-geometry/references.md`.
 
 ### Videos (primary path)
 
@@ -235,13 +180,7 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### In this collection
 
-16. Related lessons: [Paradoxes]({{ site.baseurl }}/contents/en/chapter04/04_07_Paradoxes/), [Fractals]({{ site.baseurl }}/contents/en/chapter04/04_03_Fractals/), [Higher dimensions]({{ site.baseurl }}/contents/en/chapter04/04_08_Higher_Dimensions/), [Impossible shapes]({{ site.baseurl }}/contents/en/chapter04/04_11_Impossible_Shapes/). Pack: `research/video-research/strange-geometry/`.
-
-## Further directions
-
-Logical cousins live in [Paradoxes]({{ site.baseurl }}/contents/en/chapter04/04_07_Paradoxes/). Scaling strangeness continues in [Fractals]({{ site.baseurl }}/contents/en/chapter04/04_03_Fractals/). Visual inconsistency without leaving drawings appears in [Impossible shapes]({{ site.baseurl }}/contents/en/chapter04/04_11_Impossible_Shapes/). Dimension as a parameter expands in [Higher dimensions]({{ site.baseurl }}/contents/en/chapter04/04_08_Higher_Dimensions/).
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [The Banach–Tarski Paradox](https://www.youtube.com/watch?v=s86-Z-CbaHA) — Vsauce, English. Watch first. “The Banach–Tarski Paradox” orients the lesson’s aim: Describe the Möbius band and Klein bottle and explain non-orientability in elementary terms.
 - [Unexpected Shapes (Part 1) - Numberphile](https://www.youtube.com/watch?v=wKV0GYvR2X8) — Numberphile, English. A second pass once the main claim is in view: Describe the Möbius band and Klein bottle and explain non-orientability in elementary terms.

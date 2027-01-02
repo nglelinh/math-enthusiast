@@ -7,7 +7,6 @@ lang: en
 categories:
 - chapter04
 ---
-
 Step into a modern mathematics library and it is easy to feel overwhelmed: prime numbers sit on one shelf, curved manifolds on another, probability in a side aisle, and fluid equations behind a locked door. From the outside, mathematics can look like a giant warehouse of unrelated techniques.
 
 In a [Big Think conversation](https://www.youtube.com/watch?v=OOMx2BHHWtE) introducing his forthcoming book *Six Math Essentials*, Terence Tao offers a far more welcoming picture. Rather than splintering the subject into hundreds of narrow subfields, he organizes a huge stretch of mathematics around **six familiar main parts**: numbers, algebra, geometry, probability, analysis, and dynamics. Each main part begins with an everyday question—how many, how to combine operations, how to measure space, how to live with uncertainty—and then matures over centuries into a razor-sharp language for clear thought.
@@ -15,37 +14,6 @@ In a [Big Think conversation](https://www.youtube.com/watch?v=OOMx2BHHWtE) intro
 This lecture is a **map of the collection**, not an endorsement of one textbook and not a claim that Tao's six themes exhaust mathematics. The main parts do not replace the Clay problems, the Fields portraits, or the proof essays elsewhere on the site. They give those pages a **shared grammar**. Once you can name which ancient main part a modern story is practicing, you can travel across every chapter without losing the plot.
 
 **Watch.** [One of the world's greatest mathematicians explains 6 essential concepts of math](https://www.youtube.com/watch?v=OOMx2BHHWtE) (Terence Tao, Big Think). Paraphrases below follow that conversation; they are not invented quotations.
-
-**Research note.** Research pack: `research/video-research/tao-six-essentials/`.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Name Tao’s six main parts and give one accessible example of each, without treating the list as a complete atlas of mathematics.
-- Explain, in a sentence each, how number systems extend ($$\mathbb{N}\to\mathbb{Z}\to\mathbb{Q}\to\mathbb{R}\to\mathbb{C}$$) and why the $$\sqrt{2}$$ shock belongs to that story.
-- Distinguish **almost-sure eventual occurrence** from a **usable waiting time**, using the infinite-monkeys thought experiment.
-- Connect one “curiosity first” story (parallel postulate, sphere packing, or compressed sensing) to a later scientific or technological use—without claiming mathematics always pays on a schedule.
-- Navigate from this hub into the collection essays on [$$\sqrt{2}$$]({{ site.baseurl }}/contents/en/chapter05/05_06_Irrationality_Sqrt2/), [infinity]({{ site.baseurl }}/contents/en/chapter04/04_02_Infinity/), [sphere packing]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/), [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/), [Navier–Stokes]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/), [probability]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/), and [mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/).
-
-**Prerequisites.** Comfort with high-school numbers, a little algebra, and the idea that a proof is an argument rather than a calculation. No graduate analysis is required.
-
----
-
-## Key ideas: What Are the Six Main parts and How Do They Power Modern Mathematics?
-
-In university, we usually take Calculus, Linear Algebra, and Probability as separate exam courses. Tao's lens helps a university graduate snap those separate pieces back into a single unified picture: **each main part is a distinct habit of abstraction** applied to the same physical and logical world:
-
-- **Numbers (Arithmetic & Number Theory):** Separate quantity from specific objects and extend the number system whenever an equation hits a wall ($$\mathbb{N}\to\mathbb{Z}\to\mathbb{Q}\to\mathbb{R}\to\mathbb{C}$$). Underpins cryptography, coding theory, and numerical computation.
-- **Algebra:** Studies the *laws of operations* rather than individual numbers—scaling from scalar arithmetic to groups, rings, fields, and matrices. Forms the core engine of neural networks, 3D graphics, and particle physics.
-- **Geometry (& Topology):** Measures distance, angle, curvature, and shape invariants under deformation—evolving from ancient land surveying to Einstein's curved spacetime and high-dimensional sphere packing.
-- **Probability:** Quantifies uncertainty when a system is too complex for a full microscopic model. Powers statistics, clinical trials, quantitative finance, and statistical learning.
-- **Analysis:** The art of controlling error bars, approximations, limits, and infinity. Serves as the safety harness for continuum physics, partial differential equations, and optimization.
-- **Dynamics:** Asks what happens when a simple rule is iterated over long stretches of time—from planetary orbits and weather forecasting to diffusion models in generative AI.
-
-The real magic of modern mathematics happens at the **intersections**: MRI compressed sensing merges analysis + linear algebra + probability; climate modeling merges analysis + dynamics + geometry; large language models sit at the crossroads of linear algebra (matrix multiplication), analysis (gradient optimization), and probability (token distributions).
 
 ---
 
@@ -97,7 +65,7 @@ Tao's favorite historical vignette is Johannes Kepler watching a wine merchant g
    $$V'(h) = \frac{\pi}{4}\left(d^2 - \frac{3}{4}h^2\right) = 0 \implies h^* = \frac{2}{\sqrt{3}}d \approx 1.1547\,d.$$
 4. **Numerical check for $$d = 10\text{ dm}$$:**
    - At the optimal proportion $$h^* \approx 11.55\text{ dm}$$: $$V(11.55) \approx 604.6\text{ liters}$$.
-   - For a slightly taller barrel with $$h = 12.0\text{ dm}$$ (nearly $$4\%$$ off in height): $$V(12.0) = \frac{\pi}{4}(1200 - 432) \approx 603.2\text{ liters}$$—**a volume error of only $$0.23\%$$!**
+   - For a slightly taller barrel with $$h = 12.0\text{ dm}$$ (nearly $$4\%$$ off in height): $$V(12.0) = \frac{\pi}{4}(1200 - 432) \approx 603.2\text{ liters}$$—**a volume error of only $$0.23\%$$**
 
 Because the curve $$V(h)$$ is flat at its peak ($$V'(h^*) = 0$$), small variations in barrel proportions barely budge the volume. Algebra plus an optimality insight turned a folk market rule into an ancestor of calculus. See [calculus in physics and engineering]({{ site.baseurl }}/contents/en/chapter03/03_02_Calculus_Physics_Engineering/).
 
@@ -131,7 +99,7 @@ $$
 1 - \frac{1}{2} + \frac{1}{3} - \frac{1}{4} + \frac{1}{5} - \cdots = \ln 2 \approx 0.693
 $$
 
-can be rearranged to sum to **any real number you choose**—or even diverge to $$\infty$$ (Riemann's rearrangement theorem)!
+can be rearranged to sum to **any real number you choose**—or even diverge to $$\infty$$ (Riemann's rearrangement theorem).
 
 A gambling cartoon makes the danger concrete. Suppose you bet $$1$$ dollar on an even-money game and double after every loss: $$1, 2, 4, 8, 16, \ldots$$ A single win appears to recover everything and net $$1$$ dollar—**if** you have infinite capital. In reality, a streak of just $$10$$ losses in a row (probability $$1/1024$$, easily seen in a few evenings) costs $$1+2+\cdots+512 = 1023$$ dollars and demands a $$1024$$-dollar bet on round 11 just to chase $$1$$ dollar of profit. The strategy merely compresses ruin into a rare catastrophic event. Analysis is the seatbelt that exposes how "infinity cheats" and guides us safely back to finite money.
 
@@ -198,33 +166,16 @@ On **AI**, Tao lists successive modes of science—theory, experiment, simulatio
 
 ---
 
-## Video sources
-
-Use the conversation for **orientation and stories**, not as a substitute for theorems proved elsewhere in the collection.
-
-1. **ORIENTATION / CORE** — Terence Tao, *One of the world's greatest mathematicians explains 6 essential concepts of math* (Big Think): [https://www.youtube.com/watch?v=OOMx2BHHWtE](https://www.youtube.com/watch?v=OOMx2BHHWtE).
-2. Companion portraits and proofs on this site (Green–Tao, Viazovska, infinity, $$\sqrt{2}$$, Navier–Stokes, mathematics of AI) have their own video-research packs.
-
-**Status reminder.** *Six Math Essentials* is **forthcoming** as of the 2026 conversation. This page paraphrases a public talk; it is not the book.
-
----
-
 ## References
 
 1. Terence Tao — Big Think conversation, YouTube OOMx2BHHWtE: https://www.youtube.com/watch?v=OOMx2BHHWtE
-2. Related lesson: pack: `research/video-research/tao-six-essentials/`
 3. Eugene Wigner, “The Unreasonable Effectiveness of Mathematics in the Natural Sciences” (historical essay Tao alludes to).
 4. Related lesson: landings listed in Section 8; [Chapter 4 overview]({{ site.baseurl }}/contents/en/chapter04/).
-5. Green–Tao and compressed sensing: see the vignette in [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/) and the pack `research/video-research/Green_Tao/`.
 
 *Literacy note.* Popular interviews compress history (Kepler, Euclid, Newton, Einstein, Hales). Prefer the dedicated essays when a date, a theorem statement, or a credit line is load-bearing.
 
 ---
 
-## Further directions
-
-Read [Infinity]({{ site.baseurl }}/contents/en/chapter04/04_02_Infinity/) next if you want the analysis main part in slow motion; [Chaos]({{ site.baseurl }}/contents/en/chapter04/04_05_Chaos/) if you want dynamics. For prize-scale payoffs of the same habits of mind, jump to [Green–Tao]({{ site.baseurl }}/contents/en/chapter02/02_04_Green_Tao/) and [Viazovska]({{ site.baseurl }}/contents/en/chapter02/02_08_Viazovska_Sphere_Packing/). For the AI chapter of the same conversation, go to [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/). The point of a hub is not to finish the six main parts. It is to know which door you are opening.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [One of the world's greatest mathematicians explains 6 essential concepts of math &#124; Terence Tao](https://www.youtube.com/watch?v=OOMx2BHHWtE) — Big Think, English. Watch first. “One of the world's greatest mathematicians explains 6 essential concepts of math &#124; Tere…” orients the lesson’s aim: Name Tao’s six pillars and give one accessible example of each, without treating the list as a complete atlas of mathematics.

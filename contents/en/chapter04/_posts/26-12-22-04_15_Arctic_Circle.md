@@ -6,7 +6,6 @@ order: 15
 lang: en
 categories: [chapter04]
 ---
-
 A random domino tiling of a large region looks disordered in the middle, yet when the region is an Aztec diamond its four corners are tiled in a rigid, regular pattern, and the boundary between the regular part and the disordered part tends to a circle. This phenomenon was proved by W. Jockusch, J. Propp and P. Shor and is called the [Arctic Circle Theorem](https://arxiv.org/abs/math/9801068). This article presents the Aztec diamond, the formula counting its tilings, the domino shuffling algorithm used for uniform sampling, and the statement of the theorem together with the fluctuation law of the boundary.
 
 Tilings of the plane in general are introduced in [Tilings]({{ site.baseurl }}/contents/en/chapter04/04_10_Tilings/).

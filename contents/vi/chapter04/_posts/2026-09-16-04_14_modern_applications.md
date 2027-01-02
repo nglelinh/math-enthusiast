@@ -8,23 +8,7 @@ categories:
 - chapter04
 lesson_type: optional
 ---
-
 Khi bước vào Chương 4, ta từng hỏi: *những ý tưởng nào đẹp và lạ đến mức các nhà toán học vẫn nghiên cứu chúng dù chẳng cần ứng dụng ngay?* Thật bất ngờ, chỉ trong giai đoạn 2022–2026, ba ý tưởng từng có vẻ "bay bổng" nhất của chương — phép lát không tuần hoàn, hệ động lực phi tuyến, và hiện tượng nảy sinh — đã đồng loạt bước ra khỏi bảng đen để xuất hiện trực tiếp trong công trình giải thưởng, phần mềm tạo ảnh AI và những tranh luận sôi nổi nhất về mô hình ngôn ngữ lớn.
-
-## Mục tiêu học tập
-
-Sau bài tùy chọn này, bạn liên hệ được ba chủ đề "đẹp" đã gặp trong chương (trật tự không tuần hoàn, mô hình sinh dựa trên động lực học, và hiện tượng nảy sinh) với các thành tựu khoa học máy tính giai đoạn 2022–2026. Bài này không lặp lại bài tổng quan [Sáu Điều Cốt Yếu]({{ site.baseurl }}/contents/vi/chapter04/04_01_Six_Math_Essentials/) và không kể lại sáu phần chính trong bài nói Big Think của Tao.
-
-## Kiến thức cần có
-
-Các bài bắt buộc về vẻ đẹp toán học, đặc biệt là [lát gạch]({{ site.baseurl }}/contents/vi/chapter04/04_10_Tilings/), [hỗn độn]({{ site.baseurl }}/contents/vi/chapter04/04_05_Chaos/) và động lực học, và [hiện tượng nảy sinh]({{ site.baseurl }}/contents/vi/chapter04/04_12_Emergence/). Bài tổng quan về Tao vẫn là bản đồ chính; bài này là một lối rẽ sang các ứng dụng gần đây.
-
-## Kiến thức cần nhớ: Vẻ đẹp toán học đi vào phần mềm hiện đại như thế nào?
-
-Với người đã qua bậc đại học, khoảng cách giữa một định lý thuần túy và một sản phẩm công nghệ không nằm ở phép màu, mà nằm ở **khâu mô hình hóa, thuật toán hóa và đo đạc** — nơi ba nhánh toán học hiện đại gặp khoa học máy tính:
-- **Hình học rời rạc $$\to$$ Bộ giải SAT (Combinatorial Optimization):** Khi không gian cấu hình quá lớn để vẽ tay, các ràng buộc khớp cạnh của bài toán lát gạch được dịch thành công thức logic mệnh đề (Boolean satisfiability) để máy tính rà soát hàng triệu ứng viên — nhưng chứng minh toàn cục vẫn cần tư duy toán học chặt chẽ.
-- **Hệ động lực & Phương trình vi phân $$\to$$ Mô hình sinh (Generative AI):** Thay vì mô phỏng hành tinh hay thời tiết, các mô hình khuếch tán (diffusion) huấn luyện mạng nơ-ron học chính *trường vector score* kéo một đám mây nhiễu ngẫu nhiên trôi ngược về bức ảnh sắc nét hoặc cấu trúc protein 3D (như trong AlphaFold 3).
-- **Cơ học thống kê $$\to$$ Đánh giá mô hình ngôn ngữ lớn (AI Evaluation):** Mượn từ vựng "hiện tượng nảy sinh" và "chuyển pha" vào AI là rất gợi mở, nhưng toán học nhắc ta phải kiểm tra xem "bước nhảy đột ngột" đó là bản chất của hệ hay chỉ là ảo giác do thước đo không liên tục gây ra.
 
 ## Mở đầu
 
@@ -47,18 +31,18 @@ Hãy hình dung quá trình "phá hủy" một bức ảnh đẹp $$x_0$$: ở m
 **Ví dụ tính toán làm từng bước — hàm score 1 chiều kéo điểm nhiễu về dữ liệu thật:**
 Giả sử "tập dữ liệu thật" của ta chỉ gồm đúng hai điểm $$x = -1$$ và $$x = +1$$. Sau khi thêm nhiễu Gauss phương sai $$\sigma^2 = 1$$, mật độ xác suất là hỗn hợp hai đường cong hình chuông:
 $$p(x) = \frac{1}{2\sqrt{2\pi}}\left(e^{-(x-1)^2/2} + e^{-(x+1)^2/2}\right).$$
-Lấy đạo hàm của $$\log p(x)$$ (chính là hàm score!), ta rút gọn được công thức cực đẹp:
+Lấy đạo hàm của $$\log p(x)$$ (chính là hàm score.), ta rút gọn được công thức cực đẹp:
 
 $$
 s(x) = \frac{d}{dx}\log p(x) = \tanh(x) - x.
 $$
 
 Thử thay ba điểm $$x$$ cụ thể để xem trường vector $$s(x)$$ đẩy điểm đi đâu:
-- Tại $$x = +2{,}0$$: $$s(2{,}0) = \tanh(2) - 2 \approx 0{,}964 - 2 = \mathbf{-1{,}036}$$ (đẩy mạnh sang trái về gần điểm dữ liệu $$+1$$!).
-- Tại $$x = +0{,}5$$: $$s(0{,}5) = \tanh(0{,}5) - 0{,}5 \approx 0{,}462 - 0{,}5 = \mathbf{-0{,}038}$$ (gần như cân bằng, nhưng khi giảm nhiễu $$\sigma \to 0$$ nó kéo dứt khoát về $$+1$$!).
-- Tại $$x = -2{,}0$$: $$s(-2{,}0) \approx \mathbf{+1{,}036}$$ (đẩy mạnh sang phải về điểm dữ liệu $$-1$$!).
+- Tại $$x = +2{,}0$$: $$s(2{,}0) = \tanh(2) - 2 \approx 0{,}964 - 2 = \mathbf{-1{,}036}$$ (đẩy mạnh sang trái về gần điểm dữ liệu $$+1$$).
+- Tại $$x = +0{,}5$$: $$s(0{,}5) = \tanh(0{,}5) - 0{,}5 \approx 0{,}462 - 0{,}5 = \mathbf{-0{,}038}$$ (gần như cân bằng, nhưng khi giảm nhiễu $$\sigma \to 0$$ nó kéo dứt khoát về $$+1$$).
+- Tại $$x = -2{,}0$$: $$s(-2{,}0) \approx \mathbf{+1{,}036}$$ (đẩy mạnh sang phải về điểm dữ liệu $$-1$$).
 
-Mạng nơ-ron tạo ảnh hiện đại làm đúng công việc đó, chỉ thay trục 1 chiều bằng không gian ảnh hàng trăm nghìn chiều! Karras, Aittala, Aila và Laine (2022) tách riêng các lựa chọn thiết kế của mô hình sinh dựa trên score (tiền điều kiện, lịch nhiễu, bộ lấy mẫu ODE bậc cao) và đạt chỉ số FID rất tốt chỉ với vài chục lần gọi mạng nơ-ron thay vì hàng nghìn bước như trước. Đối tượng ở đây là một phương trình vi phân (tất định hoặc ngẫu nhiên) có trường vector được học. Đó chính là cách nghĩ về hỗn độn và động lực học của chương này, nay trở thành mô hình tạo ảnh trong sản phẩm thật (và sau đó là một phần của mô-đun dựng cấu trúc phân tử trong AlphaFold 3).
+Mạng nơ-ron tạo ảnh hiện đại làm đúng công việc đó, chỉ thay trục 1 chiều bằng không gian ảnh hàng trăm nghìn chiều. Karras, Aittala, Aila và Laine (2022) tách riêng các lựa chọn thiết kế của mô hình sinh dựa trên score (tiền điều kiện, lịch nhiễu, bộ lấy mẫu ODE bậc cao) và đạt chỉ số FID rất tốt chỉ với vài chục lần gọi mạng nơ-ron thay vì hàng nghìn bước như trước. Đối tượng ở đây là một phương trình vi phân (tất định hoặc ngẫu nhiên) có trường vector được học. Đó chính là cách nghĩ về hỗn độn và động lực học của chương này, nay trở thành mô hình tạo ảnh trong sản phẩm thật (và sau đó là một phần của mô-đun dựng cấu trúc phân tử trong AlphaFold 3).
 
 ### 3. Hiện tượng nảy sinh, kèm cảnh báo về thước đo
 
@@ -74,11 +58,11 @@ Giả sử mô hình làm bài toán cộng số có 4 chữ số, và xác su�
 | $$0{,}85$$ | $$85\%$$ | $$52{,}20\%$$ |
 | $$0{,}95$$ | $$95\%$$ | **$$81{,}45\%$$** |
 
-Độ chính xác từng chữ số tăng đều đặn, không có "chuyển pha" thần kỳ nào cả, nhưng qua hàm lũy thừa $$p^4$$ (hay nặng hơn là $$p^{10}$$), đồ thị bỗng xuất hiện một vách đá dựng đứng! Khi đổi sang thước đo mượt hơn (như xác suất log hoặc tỷ lệ đúng từng token), nhiều "vách đá" lập tức trở thành con dốc thoai thoải. Bài hiện tượng nảy sinh ở Chương 4 đã cảnh báo rằng hành vi tập thể cần một định nghĩa rõ ràng. Cặp bài báo 2022–2023 là cùng lời cảnh báo đó trong bối cảnh học máy: hãy nêu rõ thước đo trước khi nói đến chuyển pha.
+Độ chính xác từng chữ số tăng đều đặn, không có "chuyển pha" thần kỳ nào cả, nhưng qua hàm lũy thừa $$p^4$$ (hay nặng hơn là $$p^{10}$$), đồ thị bỗng xuất hiện một vách đá dựng đứng. Khi đổi sang thước đo mượt hơn (như xác suất log hoặc tỷ lệ đúng từng token), nhiều "vách đá" lập tức trở thành con dốc thoai thoải. Bài hiện tượng nảy sinh ở Chương 4 đã cảnh báo rằng hành vi tập thể cần một định nghĩa rõ ràng. Cặp bài báo 2022–2023 là cùng lời cảnh báo đó trong bối cảnh học máy: hãy nêu rõ thước đo trước khi nói đến chuyển pha.
 
 ### Giải thích: từ định lý đẹp đến sản phẩm AI — 4 câu hỏi kiểm định
 
-Khi đọc báo công nghệ ca ngợi một đột phá AI hay thuật toán mới gắn với toán học đẹp, hãy đi chậm qua 4 bước kiểm định:
+Khi đọc báo công nghệ ca ngợi một bước tiến lớn AI hay thuật toán mới gắn với toán học đẹp, hãy đi chậm qua 4 bước kiểm định:
 
 1. **Xác định đối tượng toán học lõi:** Sản phẩm đang vận hành trên mô hình nào? (Gạch hat: bài toán thỏa mãn ràng buộc SAT; Diffusion: phương trình vi phân ODE/SDE với trường score $$\nabla_x \log p_t(x)$$; LLM: hàm mất mát xác suất trên chuỗi token.)
 2. **Tách công cụ tính toán khỏi chứng minh:** Bộ giải SAT tìm ra ứng viên và kiểm tra hàng triệu trường hợp cục bộ, nhưng chỉ chứng minh toán học mới kết luận được cho mặt phẳng vô hạn.
@@ -107,4 +91,4 @@ Bài này không nhắc lại số học, đại số, hình học, xác suất,
 
 - **Xem trước**: [Discovery of the Aperiodic Monotile - Numberphile](https://www.youtube.com/watch?v=_ZS3Oqg1AX0) (Numberphile, tiếng Anh). Câu chuyện phát hiện viên gạch hat. Nên xem trước khi đọc ví dụ 1.
 - [But how do AI images and videos actually work? &#124; Guest video by Welch Labs](https://www.youtube.com/watch?v=iv-5mZ_9CPY) (3Blue1Brown, tiếng Anh). Giải thích trực quan cách mô hình khuếch tán tạo ảnh và video. Xem cùng ví dụ 2.
-- [Inventing Game of Life (John Conway) - Numberphile](https://www.youtube.com/watch?v=R9Plq-D1gEk) (Numberphile, tiếng Anh). John Conway kể về Game of Life, ví dụ kinh điển của hiện tượng nảy sinh. Góc nhìn bổ sung cho ví dụ 3.
+- [Inventing Game of Life (John Conway) - Numberphile](https://www.youtube.com/watch?v=R9Plq-D1gEk) (Numberphile, tiếng Anh). John Conway kể về Game of Life, ví dụ kinh điển của hiện tượng nảy sinh. Cách tiếp cận bổ sung cho ví dụ 3.

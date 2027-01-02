@@ -7,38 +7,11 @@ lang: vi
 categories:
 - chapter04
 ---
-
 Hãy uốn một đoạn dây thép thành một vòng cong uốn lượn tùy ý, nhúng vào chậu nước xà phòng rồi nhẹ nhàng nhấc lên. Trong chớp mắt, chẳng cần giải một phương trình vi phân nào, lớp màng xà phòng óng ánh tự co lại thành một mặt cong hình yên ngựa tuyệt đẹp — một "máy tính tương tự" của tự nhiên đang giải bài toán tối ưu hình học để cực tiểu hóa năng lượng sức căng bề mặt.
 
 Trong toán học, những hình dạng như thế gọi là **mặt tối thiểu** (minimal surface): mặt có diện tích nhỏ nhất theo nghĩa địa phương. Về mặt giải tích, chúng là nghiệm của một điều kiện duy nhất nhưng cực kỳ sâu sắc: **độ cong trung bình bằng $$0$$**, dẫn tới một phương trình đạo hàm riêng phi tuyến. Hiếm có chủ đề nào nơi giải tích, hình học vi phân và vẻ đẹp thị giác gặp nhau trọn vẹn đến thế: catenoid, helicoid và mặt Costa vừa là định lý sâu sắc vừa như những tác phẩm điêu khắc.
 
 **Lộ trình:** màng xà phòng và bài toán Plateau → độ cong trung bình bằng 0 → các ví dụ cổ điển → tính ổn định và tôpô → lý thuyết tồn tại hiện đại → ứng dụng → nhầm lẫn thường gặp, hướng đi tiếp.
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Phát biểu **bài toán Plateau**: tìm mặt có diện tích nhỏ nhất với biên cho trước.
-- Giải thích **độ cong trung bình** ở mức trực giác và điều kiện $$H=0$$ cho mặt tối thiểu.
-- Nhận ra các ví dụ cổ điển: **mặt phẳng**, **catenoid**, **helicoid**, và ý tưởng của **mặt Costa**.
-- Phân biệt cực tiểu địa phương (mặt tối thiểu) với cực tiểu diện tích toàn cục.
-- Mô tả vì sao mặt tối thiểu xuất hiện trong khoa học vật liệu và giải tích hình học.
-- Tránh nói "mặt tối thiểu là mặt nhỏ nhất trong vũ trụ" khi chưa nêu biên hoặc ràng buộc.
-
-**Kiến thức cần có.** Trực giác về giải tích nhiều biến (đạo hàm riêng, đồ thị $$z=u(x,y)$$); hình dung được đường cong và mặt cong. Biết phương trình đạo hàm riêng thì tốt nhưng không bắt buộc.
-
----
-
-## Kiến thức cần nhớ: Phép tính biến phân và Giải tích hình học là gì và giữ vai trò gì?
-
-Ở giải tích đại cương, để tìm điểm $$x$$ làm cực tiểu hàm số $$f(x)$$, ta giải phương trình đạo hàm $$f'(x) = 0$$. Nhưng nếu ẩn số không còn là một con số $$x$$, mà là **cả một đường cong** (như đường đi ngắn nhất giữa hai điểm) hay **cả một mặt cong $$S$$** (như màng xà phòng có diện tích nhỏ nhất căng trên khung dây), thì ta bước sang **Phép tính biến phân** (Calculus of Variations) và **Giải tích hình học**. Đây là ngôn ngữ lõi của cơ học cổ điển (nguyên lý tác dụng tối thiểu), thuyết tương đối rộng (chứng minh định lý khối lượng dương của Schoen–Yau), thiết kế kết cấu kiến trúc siêu nhẹ và xử lý lưới 3D trong đồ họa máy tính.
-
-Tư duy chính gồm ba bước cực kỳ tự nhiên:
-1. **Định nghĩa phiếm hàm năng lượng:** Gán cho mỗi mặt cong $$S$$ một con số — diện tích $$\mathrm{Area}(S)$$.
-2. **Đẩy nhẹ mặt cong và cho "đạo hàm" bằng $$0$$:** Nếu mặt đang ở trạng thái dừng, mọi biến dạng nhỏ giữ nguyên khung biên sẽ không làm thay đổi diện tích ở bậc nhất. Điều kiện "đạo hàm bằng $$0$$" trong thế giới mặt cong hóa ra lại chính là **độ cong trung bình $$H = 0$$** tại mọi điểm!
-3. **Phân biệt điểm dừng, cực tiểu địa phương và cực tiểu toàn cục:** Giống như $$f'(x)=0$$ có thể là cực tiểu, cực đại hay điểm uốn, điều kiện $$H=0$$ chỉ đảm bảo *diện tích dừng* — còn muốn biết màng xà phòng có vỡ hay nhảy sang dạng khác hay không, ta phải xét tính ổn định (biến phân bậc hai) và so sánh diện tích toàn cục.
 
 ---
 
@@ -63,8 +36,8 @@ $$
 (tùy theo quy ước chuẩn hóa). Mặt là **tối thiểu** khi $$H\equiv 0$$ ở mọi điểm.
 
 Hãy kiểm tra trực giác ngay bằng hai ví dụ quen thuộc:
-- **Mặt cầu bán kính $$R$$:** uốn cong về cùng một phía theo mọi hướng, nên $$\kappa_1 = \kappa_2 = 1/R \implies H = 1/R \neq 0$$. Vậy mặt cầu *không* phải là mặt tối thiểu! (Bong bóng xà phòng có dạng hình cầu chỉ vì nó phải nhốt một thể tích không khí cố định bên trong, tạo chênh lệch áp suất — nên nó có độ cong trung bình là *hằng số khác $$0$$*, chứ không bằng $$0$$.)
-- **Mặt yên ngựa (hoặc màng xà phòng mở):** hai bên màng đều tiếp xúc cùng áp suất khí quyển, nên để lực căng cân bằng, nếu mặt uốn lên theo hướng này ($$\kappa_1 > 0$$) thì nó buộc phải uốn xuống với đúng cường độ đó theo hướng vuông góc ($$\kappa_2 = -\kappa_1 < 0$$), khiến $$H = 0$$!
+- **Mặt cầu bán kính $$R$$:** uốn cong về cùng một phía theo mọi hướng, nên $$\kappa_1 = \kappa_2 = 1/R \implies H = 1/R \neq 0$$. Vậy mặt cầu *không* phải là mặt tối thiểu. (Bong bóng xà phòng có dạng hình cầu chỉ vì nó phải nhốt một thể tích không khí cố định bên trong, tạo chênh lệch áp suất — nên nó có độ cong trung bình là *hằng số khác $$0$$*, chứ không bằng $$0$$.)
+- **Mặt yên ngựa (hoặc màng xà phòng mở):** hai bên màng đều tiếp xúc cùng áp suất khí quyển, nên để lực căng cân bằng, nếu mặt uốn lên theo hướng này ($$\kappa_1 > 0$$) thì nó buộc phải uốn xuống với đúng cường độ đó theo hướng vuông góc ($$\kappa_2 = -\kappa_1 < 0$$), khiến $$H = 0$$
 
 Nếu mặt là đồ thị $$z=u(x,y)$$, điều kiện $$H=0$$ trở thành **phương trình mặt tối thiểu**
 
@@ -74,7 +47,7 @@ $$
 
 một phương trình đạo hàm riêng elliptic tựa tuyến tính (quasilinear). Nghiệm của nó là đồ thị có diện tích nhỏ nhất so với các đồ thị lân cận có cùng giá trị trên biên (với điều kiện phù hợp). Tính phi tuyến đến từ việc phần tử diện tích là $$\sqrt{1+u_x^2+u_y^2}\,dx\,dy$$.
 
-### Ví dụ tính toán làm từng bước: tự tay kiểm tra $$H = 0$$ trên mặt Catenoid!
+### Ví dụ tính toán làm từng bước: tự tay kiểm tra $$H = 0$$ trên mặt Catenoid.
 
 Xét mặt tròn xoay **catenoid** sinh bởi đường dây xích $$r(z) = a\cosh(z/a)$$ (với $$a > 0$$ là bán kính thắt eo tại $$z = 0$$). Ta có:
 - Đạo hàm bậc nhất: $$r'(z) = \sinh(z/a)$$, suy ra $$\sqrt{1 + (r')^2} = \sqrt{1 + \sinh^2(z/a)} = \cosh(z/a)$$.
@@ -86,7 +59,7 @@ Tính trực tiếp hai độ cong chính của mặt tròn xoay tại độ cao
 2. **Độ cong dọc vòng tròn vĩ tuyến** (uốn ngược vào trục $$z$$):
    $$\kappa_2 = -\frac{1}{r\sqrt{1 + r'^2}} = -\frac{1}{a\cosh(z/a)\cdot \cosh(z/a)} = -\frac{1}{a\cosh^2(z/a)}.$$
 
-Cộng hai kết quả lại: $$H = \frac{\kappa_1 + \kappa_2}{2} = 0$$ **triệt tiêu tuyệt đối tại mọi điểm $$z$$!** Hai độ uốn ngược chiều nhau vừa khít từng milimét ở khắp mặt catenoid.
+Cộng hai kết quả lại: $$H = \frac{\kappa_1 + \kappa_2}{2} = 0$$ **triệt tiêu tuyệt đối tại mọi điểm $$z$$** Hai độ uốn ngược chiều nhau vừa khít từng milimét ở khắp mặt catenoid.
 
 ### Giải thích: từ màng xà phòng đến phương trình đạo hàm riêng $$H = 0$$
 
@@ -94,7 +67,7 @@ Tại sao một câu hỏi hình học cực kỳ đơn giản ("diện tích nh
 
 1. **Viết diện tích như một phiếm hàm năng lượng:** Sức căng bề mặt tỷ lệ trực tiếp với diện tích $$A[S] = \iint \sqrt{1 + u_x^2 + u_y^2}\,dx\,dy$$. Màng xà phòng tự co lại để giảm $$A[S]$$.
 2. **Đẩy nhẹ mặt cong theo phương pháp tuyến:** Tạo họ mặt lân cận $$S_t$$ bằng cách dịch chuyển mỗi điểm trên $$S$$ đi một đoạn nhỏ $$t\cdot f$$ theo hướng pháp tuyến (giữ cố định khung dây biên).
-3. **Tính tốc độ thay đổi diện tích ở bậc nhất (Công thức biến phân bậc nhất):** Tích phân từng phần cho thấy $$\left.\frac{d}{dt}\mathrm{Area}(S_t)\right\vert_{t=0} = -2\iint_S H f\,dA$$. Để diện tích dừng với *mọi* cách đẩy $$f$$, bắt buộc $$H \equiv 0$$ khắp mặt!
+3. **Tính tốc độ thay đổi diện tích ở bậc nhất (Công thức biến phân bậc nhất):** Tích phân từng phần cho thấy $$\left.\frac{d}{dt}\mathrm{Area}(S_t)\right\vert_{t=0} = -2\iint_S H f\,dA$$. Để diện tích dừng với *mọi* cách đẩy $$f$$, bắt buộc $$H \equiv 0$$ khắp mặt.
 4. **Kiểm tra độ bền bằng biến phân bậc hai và cực tiểu toàn cục:** $$H=0$$ mới là điều kiện cần (điểm dừng). Như trong video catenoid bên dưới, khi kéo hai vòng vượt quá $$d \approx 1{,}06$$ bán kính, catenoid vẫn thỏa $$H=0$$ nhưng hai đĩa rời đã có diện tích nhỏ hơn; vượt quá $$d \approx 1{,}325$$, nghiệm catenoid biến mất và màng vỡ tức thì.
 
 **Kiểm tra nhanh.** Một quả bóng bay hay bong bóng xà phòng tròn vo có phải là mặt tối thiểu không? Không — vì nó nhốt không khí bên trong nên áp suất trong lớn hơn ngoài, dẫn đến $$H = 1/R > 0$$ (độ cong trung bình hằng khác 0).
@@ -109,19 +82,17 @@ Tại sao một câu hỏi hình học cực kỳ đơn giản ("diện tích nh
 
 Giữa hai vòng bán kính 1, màng là một catenoid. Khi hai vòng tách ra, diện tích màng tăng: từ khoảng 1,06 bán kính hai đĩa phẳng (diện tích $$2\pi \approx 6.28$$) đã có diện tích nhỏ hơn, và quá khoảng 1,33 bán kính thì không còn catenoid nào nên màng vỡ thành hai đĩa.
 
-
 ### Tự tay thử: Kéo hai vòng ra xa
 
 <div class="mex-explainer" data-mex="catenoid" data-lang="vi"></div>
-
 
 ## 3. Các ví dụ cổ điển
 
 **Mặt phẳng.** Cả hai độ cong chính đều bằng 0; mặt phẳng là mặt tối thiểu.
 
-**Catenoid.** Mặt tròn xoay sinh ra khi quay đường dây xích $$r(z) = a\cosh(z/a)$$ quanh trục $$z$$. Hai vòng tròn đồng trục bán kính $$1$$ nhúng vào nước xà phòng sẽ giữ một màng hình catenoid thắt eo ở giữa. Khi kéo hai vòng tách dần ra, diện tích catenoid tăng lên: vượt quá khoảng cách $$d \approx 1{,}06$$, hai đĩa tròn phẳng rời nhau (tổng diện tích $$2\pi \approx 6{,}28$$) đã có diện tích nhỏ hơn (catenoid trở thành cực tiểu *địa phương* giả bền); và khi vượt quá ngưỡng tới hạn $$d \approx 1{,}325$$, phương trình không còn nghiệm catenoid nào nữa nên màng vỡ đột ngột thành hai đĩa phẳng — một bước nhảy tôpô ngoạn mục ngay trước mắt ta!
+**Catenoid.** Mặt tròn xoay sinh ra khi quay đường dây xích $$r(z) = a\cosh(z/a)$$ quanh trục $$z$$. Hai vòng tròn đồng trục bán kính $$1$$ nhúng vào nước xà phòng sẽ giữ một màng hình catenoid thắt eo ở giữa. Khi kéo hai vòng tách dần ra, diện tích catenoid tăng lên: vượt quá khoảng cách $$d \approx 1{,}06$$, hai đĩa tròn phẳng rời nhau (tổng diện tích $$2\pi \approx 6{,}28$$) đã có diện tích nhỏ hơn (catenoid trở thành cực tiểu *địa phương* giả bền); và khi vượt quá ngưỡng tới hạn $$d \approx 1{,}325$$, phương trình không còn nghiệm catenoid nào nữa nên màng vỡ đột ngột thành hai đĩa phẳng — một bước nhảy tôpô ngoạn mục ngay trước mắt ta.
 
-**Helicoid.** Mặt tối thiểu kẻ (ruled) có dạng cầu thang xoắn ốc; có thể hình dung nó như vết quét của một đường thẳng vừa tịnh tiến vừa quay như con vít. Helicoid và catenoid là cặp đôi cổ điển: có một họ biến dạng đẳng cự (không hề kéo giãn hay nhăn nheo khoảng cách trên mặt!) gồm toàn mặt tối thiểu nối liền mạch giữa chúng (họ liên kết, associate family; Bonnet).
+**Helicoid.** Mặt tối thiểu kẻ (ruled) có dạng cầu thang xoắn ốc; có thể hình dung nó như vết quét của một đường thẳng vừa tịnh tiến vừa quay như con vít. Helicoid và catenoid là cặp đôi cổ điển: có một họ biến dạng đẳng cự (không hề kéo giãn hay nhăn nheo khoảng cách trên mặt.) gồm toàn mặt tối thiểu nối liền mạch giữa chúng (họ liên kết, associate family; Bonnet).
 
 **Mặt Scherk, mặt Enneper** và nhiều ví dụ khác. Biểu diễn Weierstrass–Enneper tạo ra mặt tối thiểu từ dữ liệu chỉnh hình: giải tích phức khoác áo hình học.
 
@@ -177,33 +148,7 @@ Cùng một điều kiện $$H=0$$ sinh ra những hình dạng đa dạng đế
 - **Độ cong trung bình bằng 0** là định nghĩa giải tích thường dùng.
 - Catenoid và helicoid là những ví dụ mặt tối thiểu đầy đủ đầu tiên.
 
-## Nguồn video (gói math-video-researcher)
-
-Dùng video để **định hướng và trực giác**, không thay chứng minh hay tài liệu chuẩn. Chi tiết xếp hạng: `research/video-research/minimal-surfaces/`.
-
-**Thứ tự xem gợi ý**
-
-1. **ORIENTATION** — Mathemaniac — Physics/math soap films & Plateau-style problems / minimal surfaces culture: [https://www.youtube.com/watch?v=Cvs8iRqG6lg](https://www.youtube.com/watch?v=Cvs8iRqG6lg).
-2. **ORIENTATION** — Stand-up Maths / Parker soap film optimization demos: [https://www.youtube.com/watch?v=Cvs8iRqG6lg](https://www.youtube.com/watch?v=Cvs8iRqG6lg).
-3. **CORE** — Camillo De Lellis — Plateau's problem lecture math videos: [https://www.youtube.com/watch?v=aTS69X-DBiA](https://www.youtube.com/watch?v=aTS69X-DBiA).
-4. **FOUNDATION** — Mean curvature flow / minimal surface university lectures: [https://www.youtube.com/watch?v=aTS69X-DBiA](https://www.youtube.com/watch?v=aTS69X-DBiA).
-5. **INTUITION** — Helicoid and catenoid classic visualizations: [https://www.youtube.com/watch?v=Cvs8iRqG6lg](https://www.youtube.com/watch?v=Cvs8iRqG6lg).
-6. **FRONTIER** — CMSA / IAS geometry seminar samples (advanced): [https://www.youtube.com/watch?v=aTS69X-DBiA](https://www.youtube.com/watch?v=aTS69X-DBiA).
-
-Danh mục URL đầy đủ: `research/video-research/minimal-surfaces/references.md`.
-
-
-### Transcript & frames (batch extract)
-
-Transcript caption và unit theo thời gian: `research/video-research/minimal-surfaces/transcripts/` · trạng thái: `research/video-research/minimal-surfaces/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Frame mẫu video]({{ site.baseurl }}/img/video_research/nonflagships/minimal-surfaces_Cvs8iRqG6lg_thumb.jpg)
-
-*Hình. Frame mẫu từ video chính của gói (xem pack cho timestamp).*
-
 ## Tài liệu
-
-Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): `research/video-research/minimal-surfaces/references.md`.
 
 ### Video (lộ trình chính)
 
@@ -230,12 +175,6 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 15. Wikipedia — Helicoid: https://en.wikipedia.org/wiki/Helicoid
 
 ### Trong tuyển tập
-
-16. Liên kết: [Đối xứng]({{ site.baseurl }}/contents/vi/chapter04/04_04_Symmetry/), [Hình học lạ]({{ site.baseurl }}/contents/vi/chapter04/04_06_Strange_Geometry/), [Tối ưu]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/), [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/). Gói: `research/video-research/minimal-surfaces/`.
-
-## Hướng đi tiếp
-
-Cùng tư duy biến phân: [Tối ưu]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/). Những điều lạ trong hình học: [Hình học lạ]({{ site.baseurl }}/contents/vi/chapter04/04_06_Strange_Geometry/). Ràng buộc đối xứng: [Đối xứng]({{ site.baseurl }}/contents/vi/chapter04/04_04_Symmetry/). Mô hình môi trường liên tục: [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/).
 
 ## Video tham khảo
 

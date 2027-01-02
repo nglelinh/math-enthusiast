@@ -8,44 +8,7 @@ categories:
 - chapter04
 ---
 
-Hơn 2.200 năm trước, từ thành Syracuse, Archimedes gửi cho người bạn Eratosthenes ở Alexandria một bài thơ tiếng Hy Lạp dài 44 câu với lời thách đố hóm hỉnh: hãy tính xem đàn bò linh thiêng của thần Mặt Trời đang gặm cỏ trên đảo Sicily có tất cả bao nhiêu con. Đọc nửa đầu bài thơ, ai cũng nghĩ đây chỉ là một bài toán giải hệ tỷ lệ bậc phổ thông. Nhưng hai câu cuối bất ngờ thả vào hai điều kiện hình học tưởng chừng vô hại — biến bài thơ cổ thành một con quái vật **phương trình Pell**. Đàn bò nhỏ nhất thỏa mọi điều kiện có tới **206.545 chữ số**: một con số khổng lồ đến mức phải in kín hàng chục trang giấy và lớn hơn số nguyên tử trong vũ trụ quan sát được hàng trăm nghìn bậc lũy thừa!
-
-Bài học này giải mã cú sốc đó, đồng thời mở nắp chiếc hộp động cơ đứng sau nó: phương trình $$x^2-dy^2=1$$, luật nhóm đại số biến một nghiệm thành vô hạn nghiệm, và thuật toán phân số liên tục tinh tế để săn tìm nghiệm đầu tiên.
-
-**Lộ trình:** câu đố → phần tuyến tính và các ràng buộc số chính phương/số tam giác → phương trình Pell (và cái tên bị gán nhầm) → phép hợp thành Brahmagupta → phân số liên tục cho $$d=2$$ và $$d=7$$ → vì sao số chữ số tăng vọt → Pell âm và định lý Stevenhagen → nhầm lẫn thường gặp.
-
-Nguồn phổ biến: [Toán Khó (7/8/2026)](https://toankho.com/2026/08/07/bai-toan-dan-bo-cua-archimedes-va-phuong-trinh-pell/). Nội dung dưới đây là phần toán học được trình bày lại, không phải bản dịch của trang đó.
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Tách bài toán đàn bò thành tầng **tuyến tính** và tầng **Pell**, và nói được mỗi tầng cho ra kết quả gì.
-- Phát biểu **phương trình Pell** $$x^2-dy^2=1$$ ($$d>0$$ không chính phương) và nêu đúng những người đã phát triển nó (không phải John Pell).
-- Nhân hai nghiệm bằng **phép hợp thành Brahmagupta** và hiểu tích đó như một phần tử khả nghịch (đơn vị) trong $$\mathbb{Z}[\sqrt{d}]$$.
-- Tính nghiệm cơ bản của $$x^2-2y^2=1$$ từ các phân số xấp xỉ của $$\sqrt{2}$$, rồi sinh ra vài nghiệm tiếp theo.
-- Giải thích vì sao chỉ thay đổi $$d$$ một chút cũng có thể làm số chữ số tăng vọt, với ví dụ $$d=61$$ và bài toán đàn bò.
-- Phát biểu định lý Lagrange cho trường hợp $$+1$$ và kết quả mật độ **Stevenhagen** cho trường hợp $$-1$$, mà không nói sai thành "58% mọi $$d$$".
-
-**Kiến thức nền.** Số nguyên, số chính phương, ý tưởng về phân số liên tục. Bài [tính vô tỉ của $$\sqrt{2}$$]({{ site.baseurl }}/contents/vi/chapter05/05_06_Irrationality_Sqrt2/) là bài đọc kèm phù hợp.
-
----
-
-## Kiến thức cần nhớ: Phương trình Diophantine và Lý thuyết số đại số là gì và giữ vai trò gì?
-
-Trên tập số thực, phương trình $$x^2 - 61y^2 = 1$$ là chuyện vặt: đó chỉ là một đường hyperbola trơn tru với vô số điểm $$(x, y)$$ dễ dàng tìm bằng cách chọn tùy ý $$y$$ rồi lấy căn. Nhưng chỉ cần thêm một yêu cầu duy nhất — **$$x$$ và $$y$$ phải là số nguyên** — bài toán lập tức trở thành một **phương trình Diophantine**, nơi nghiệm dương nhỏ nhất vọt lên tới 10 chữ số!
-
-**Lý thuyết số đại số** chinh phục những phương trình "bướng bỉnh" như thế bằng một nước đi tư duy thiên tài: thay vì bó buộc mình trong tập số nguyên $$\mathbb{Z}$$, ta **mở rộng sang vành số đại số** $$\mathbb{Z}[\sqrt{d}] = \{x + y\sqrt{d} : x, y \in \mathbb{Z}\}$$. Nhờ đó, biểu thức bậc hai $$x^2 - dy^2$$ tách đẹp đẽ thành tích
-
-$$
-x^2 - dy^2 = (x + y\sqrt{d})(x - y\sqrt{d}) = N(x + y\sqrt{d}).
-$$
-
-Khi ấy, tìm nghiệm nguyên của phương trình Pell chính là đi tìm các **phần tử khả nghịch (đơn vị)** có chuẩn $$+1$$ trong vành $$\mathbb{Z}[\sqrt{d}]$$ — lập tức biến một bài toán đếm số rời rạc thành cấu trúc **nhóm nhân** gọn ghẽ (định lý đơn vị Dirichlet), đồng thời nối trực tiếp với nghệ thuật xấp xỉ số vô tỉ $$\sqrt{d}$$ bằng phân số liên tục. Trong toán học hiện đại, cùng bộ máy vành số nguyên, nhóm đơn vị và nhóm lớp lý tưởng này là nền tảng cho định lý lớn Fermat, chương trình Langlands và lý thuyết mật mã số học.
-
----
+Xét phương trình Pell $$x^2 - 2y^2 = 1$$ trên số nguyên dương. Nghiệm nhỏ nhất là $$(3, 2)$$; nâng $$(3 + 2\sqrt{2})^k$$ lên lũy thừa lần lượt sinh ra $$(17, 12)$$, $$(99, 70)$$, $$(577, 408)$$ — vô hạn nghiệm từ duy nhất một nghiệm cơ bản. Khi thay $$d = 2$$ bằng $$d = 4\,729\,494$$ trong bài toán đàn bò Archimedes, nghiệm nhỏ nhất có tới $$206\,545$$ chữ số, nhưng cùng một cấu trúc nhóm trên vành $$\mathbb{Z}[\sqrt{d}]$$ và liên phân số của $$\sqrt{d}$$ vẫn chi phối toàn bộ tập nghiệm.
 
 ## 1. Bài thơ không phải câu đố dân gian
 
@@ -129,7 +92,7 @@ $$
 (2+\sqrt{3})^2 = (4+3) + (2+2)\sqrt{3} = 7 + 4\sqrt{3},
 $$
 
-và kiểm tra lại: $$7^2 - 3\cdot 4^2 = 49 - 48 = 1$$! Nhân thêm một lần nữa với $$2+\sqrt{3}$$ cho $$(26, 15)$$, vì $$26^2 - 3\cdot 15^2 = 676 - 675 = 1$$.
+và kiểm tra lại: $$7^2 - 3\cdot 4^2 = 49 - 48 = 1$$ Nhân thêm một lần nữa với $$2+\sqrt{3}$$ cho $$(26, 15)$$, vì $$26^2 - 3\cdot 15^2 = 676 - 675 = 1$$.
 
 Về mặt đại số, đây là tính nhân tính của chuẩn
 
@@ -145,7 +108,7 @@ Vì vậy "tìm được một nghiệm là có vô hạn nghiệm" không phả
 
 ## 4. Tìm nghiệm đầu tiên: $$d=2$$ và ví dụ làm từng bước với $$d=7$$
 
-Viết lại phương trình $$x^2 - dy^2 = 1$$ dưới dạng $$\frac{x}{y} - \sqrt{d} = \frac{1}{y(x+y\sqrt{d})} \approx \frac{1}{2\sqrt{d}\,y^2}$$. Điều này cho thấy mỗi nghiệm $$(x,y)$$ tương ứng với một phân số $$x/y$$ **xấp xỉ cực kỳ sát** số vô tỉ $$\sqrt{d}$$! Và công cụ tìm các phân số xấp xỉ tốt nhất trong toán học chính là **phân số liên tục**.
+Viết lại phương trình $$x^2 - dy^2 = 1$$ dưới dạng $$\frac{x}{y} - \sqrt{d} = \frac{1}{y(x+y\sqrt{d})} \approx \frac{1}{2\sqrt{d}\,y^2}$$. Điều này cho thấy mỗi nghiệm $$(x,y)$$ tương ứng với một phân số $$x/y$$ **xấp xỉ cực kỳ sát** số vô tỉ $$\sqrt{d}$$ Và công cụ tìm các phân số xấp xỉ tốt nhất trong toán học chính là **phân số liên tục**.
 
 Phân số liên tục của căn bậc hai một số không chính phương luôn tuần hoàn từ một lúc nào đó. Với $$d=2$$,
 
@@ -177,7 +140,7 @@ rồi $$(17,12)\ast(3,2)=(99,70)$$. Dãy nghiệm tiếp tục: $$(1,0),\ (3,2),
 2. Vì $$\frac{\sqrt{7}+2}{3} \approx 1{,}55$$, tách phần nguyên $$1$$: $$\frac{\sqrt{7}+2}{3} = 1 + \frac{\sqrt{7}-1}{3} = 1 + \dfrac{1}{\frac{\sqrt{7}+1}{2}}$$.
 3. Vì $$\frac{\sqrt{7}+1}{2} \approx 1{,}82$$, tách phần nguyên $$1$$: $$\frac{\sqrt{7}+1}{2} = 1 + \frac{\sqrt{7}-1}{2} = 1 + \dfrac{1}{\frac{\sqrt{7}+1}{3}}$$.
 4. Vì $$\frac{\sqrt{7}+1}{3} \approx 1{,}22$$, tách phần nguyên $$1$$: $$\frac{\sqrt{7}+1}{3} = 1 + \frac{\sqrt{7}-2}{3} = 1 + \dfrac{1}{\sqrt{7}+2}$$.
-5. Cuối cùng $$\sqrt{7}+2 = 4 + (\sqrt{7}-2)$$ — quay lại đúng phần dư bước 1! Vậy $$\sqrt{7} = [2;\overline{1, 1, 1, 4}]$$ (chu kỳ dài $$4$$).
+5. Cuối cùng $$\sqrt{7}+2 = 4 + (\sqrt{7}-2)$$ — quay lại đúng phần dư bước 1. Vậy $$\sqrt{7} = [2;\overline{1, 1, 1, 4}]$$ (chu kỳ dài $$4$$).
 
 Lập bảng các phân số xấp xỉ $$p_n/q_n$$ (dùng công thức truy hồi $$p_n = a_n p_{n-1} + p_{n-2}$$):
 
@@ -188,7 +151,7 @@ Lập bảng các phân số xấp xỉ $$p_n/q_n$$ (dùng công thức truy h�
 | 2 | 1 | $$5/2$$ | $$25 - 28 = -3$$ |
 | 3 | 1 | **$$8/3$$** | **$$64 - 63 = +1$$** |
 
-Ta bắt được ngay nghiệm cơ bản $$(x_1, y_1) = (8, 3)$$! Và bình phương $$(8 + 3\sqrt{7})^2 = (64 + 63) + 48\sqrt{7} = 127 + 48\sqrt{7}$$ lập tức cho nghiệm thứ hai $$(127, 48)$$ (kiểm tra: $$127^2 - 7\cdot 48^2 = 16\,129 - 16\,128 = 1$$!).
+Ta bắt được ngay nghiệm cơ bản $$(x_1, y_1) = (8, 3)$$ Và bình phương $$(8 + 3\sqrt{7})^2 = (64 + 63) + 48\sqrt{7} = 127 + 48\sqrt{7}$$ lập tức cho nghiệm thứ hai $$(127, 48)$$ (kiểm tra: $$127^2 - 7\cdot 48^2 = 16\,129 - 16\,128 = 1$$).
 
 ![Điểm nguyên trên hyperbola x² − 2y² = 1]({{ site.baseurl }}/img/chapter_img/pell_hyperbola_d2_toankho.png)
 
@@ -201,9 +164,9 @@ Ta bắt được ngay nghiệm cơ bản $$(x_1, y_1) = (8, 3)$$! Và bình ph�
 1. **Rút gọn bài toán hình học về phương trình Diophantine:** Hệ 7 tỷ lệ tuyến tính chốt đàn bò theo 1 tham số $$k$$; hai điều kiện "số chính phương" và "số tam giác" ép $$k$$ phải thỏa $$u^2 - 4{,}729{,}494\, v^2 = 1$$.
 2. **Dịch sang ngôn ngữ xấp xỉ số vô tỉ:** Vì $$\lvert x/y - \sqrt{d}\rvert \approx \frac{1}{2\sqrt{d}\,y^2}$$, mọi nghiệm Pell bắt buộc phải nằm trong danh sách các phân số xấp xỉ tốt nhất (tiệm cận phân số liên tục) của $$\sqrt{d}$$.
 3. **Tính tuần hoàn đảm bảo luôn có nghiệm cơ bản (Lagrange):** Khai triển phân số liên tục của $$\sqrt{d}$$ luôn lặp tuần hoàn; điểm kết thúc chu kỳ đầu tiên chắc chắn cho một cặp $$(p, q)$$ có $$p^2 - dq^2 = \pm 1$$ (nếu là $$-1$$ thì bình phương lên để được $$+1$$).
-4. **Cấu trúc nhóm sinh ra vô hạn nghiệm và giải thích sự bùng nổ chữ số:** Trong vành $$\mathbb{Z}[\sqrt{d}]$$, mọi nghiệm dương chỉ là lũy thừa $$(x_1 + y_1\sqrt{d})^n$$ của đơn vị cơ bản. Chu kỳ phân số liên tục càng dài thì nghiệm cơ bản $$x_1$$ tăng theo **hàm mũ** — khiến $$d=61$$ vọt lên 10 chữ số, còn $$d=4{,}729{,}494$$ bùng nổ tới 206.545 chữ số!
+4. **Cấu trúc nhóm sinh ra vô hạn nghiệm và giải thích sự bùng nổ chữ số:** Trong vành $$\mathbb{Z}[\sqrt{d}]$$, mọi nghiệm dương chỉ là lũy thừa $$(x_1 + y_1\sqrt{d})^n$$ của đơn vị cơ bản. Chu kỳ phân số liên tục càng dài thì nghiệm cơ bản $$x_1$$ tăng theo **hàm mũ** — khiến $$d=61$$ vọt lên 10 chữ số, còn $$d=4{,}729{,}494$$ bùng nổ tới 206.545 chữ số.
 
-**Kiểm tra nhanh.** Vì sao $$x^2 - 3y^2 = -1$$ không có nghiệm nguyên? Chỉ cần xét modulo $$3$$: mọi bình phương $$x^2$$ chia $$3$$ chỉ dư $$0$$ hoặc $$1$$, không bao giờ dư $$-1 \equiv 2$$!
+**Kiểm tra nhanh.** Vì sao $$x^2 - 3y^2 = -1$$ không có nghiệm nguyên? Chỉ cần xét modulo $$3$$: mọi bình phương $$x^2$$ chia $$3$$ chỉ dư $$0$$ hoặc $$1$$, không bao giờ dư $$-1 \equiv 2$$
 
 ### Video ngắn: Luỹ thừa của 3 + 2√2 sinh ra mọi nghiệm của x² − 2y² = 1
 
@@ -211,7 +174,7 @@ Ta bắt được ngay nghiệm cơ bản $$(x_1, y_1) = (8, 3)$$! Và bình ph�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/pell-powers-sqrt2_vi.mp4"></video>
 </div>
 
-Video dài khoảng 4 phút 1 giây. Nội dung: đường hyperbol $$x^2-2y^2=1$$ trên lưới điểm nguyên; dò từng $$y$$ để thấy $$2y^2+1$$ chỉ chính phương tại $$y=2, 12, 70$$; các tỉ số $$3/2,\ 17/12,\ 99/70$$ tiến về $$\sqrt2$$; các phép biến đổi $$x^2-2y^2=(x+y\sqrt2)(x-y\sqrt2)$$ và $$(3+2\sqrt2)^2 = 9+12\sqrt2+8 = 17+12\sqrt2$$ (hình vuông chia bốn mảnh), kiểm tra $$17^2-2\cdot 12^2 = 289-288 = 1$$; vì sao tích liên hợp luôn bằng 1; đồng nhất thức Brahmagupta với $$(3,2)\ast(3,2)=(17,12)$$ và $$(17,12)\ast(3,2)=(99,70)$$; bước nhảy $$(x,y)\mapsto(3x+4y,\ 2x+3y)$$ dọc hyperbol; số chữ số tăng tuyến tính (khoảng $$0{,}7656$$ chữ số mỗi bước); $$d=60$$ so với $$d=61$$; và bài toán đàn bò ($$d=4\,729\,494$$, đàn nhỏ nhất có $$206\,545$$ chữ số). Câu đố cuối: $$(99+70\sqrt2)(3+2\sqrt2)=\ ?$$
+Video dài khoảng 4 phút 1 giây. Nội dung: đường hyperbol $$x^2-2y^2=1$$ trên lưới điểm nguyên; dò từng $$y$$ để thấy $$2y^2+1$$ chỉ chính phương tại $$y=2, 12, 70$$; các tỷ số $$3/2,\ 17/12,\ 99/70$$ tiến về $$\sqrt2$$; các phép biến đổi $$x^2-2y^2=(x+y\sqrt2)(x-y\sqrt2)$$ và $$(3+2\sqrt2)^2 = 9+12\sqrt2+8 = 17+12\sqrt2$$ (hình vuông chia bốn mảnh), kiểm tra $$17^2-2\cdot 12^2 = 289-288 = 1$$; vì sao tích liên hợp luôn bằng 1; đồng nhất thức Brahmagupta với $$(3,2)\ast(3,2)=(17,12)$$ và $$(17,12)\ast(3,2)=(99,70)$$; bước nhảy $$(x,y)\mapsto(3x+4y,\ 2x+3y)$$ dọc hyperbol; số chữ số tăng tuyến tính (khoảng $$0{,}7656$$ chữ số mỗi bước); $$d=60$$ so với $$d=61$$; và bài toán đàn bò ($$d=4\,729\,494$$, đàn nhỏ nhất có $$206\,545$$ chữ số). Câu đố cuối: $$(99+70\sqrt2)(3+2\sqrt2)=\ ?$$
 
 ### Video ngắn: Pell x² − 7y² = 1 và phân số liên tục của √7
 
@@ -225,7 +188,7 @@ Video dài khoảng 3 phút 49 giây. Nội dung: phân tích $$x^2-7y^2=(x-y\sq
 
 ## 5. Vì sao các con số tăng vọt
 
-Nhìn hình dạng của $$x^2-dy^2=1$$, không có gì báo trước $$x_1$$ sẽ lớn đến đâu. Độ lớn được quyết định bởi **regulator** $$\log(x_1+y_1\sqrt{d})$$ (gắn chặt với độ dài chu kỳ phân số liên tục của $$\sqrt{d}$$), và đại lượng này có thể nhảy nhiều bậc độ lớn khi $$d$$ chỉ nhích lên đúng 1 đơn vị!
+Nhìn hình dạng của $$x^2-dy^2=1$$, không có gì báo trước $$x_1$$ sẽ lớn đến đâu. Độ lớn được quyết định bởi **regulator** $$\log(x_1+y_1\sqrt{d})$$ (gắn chặt với độ dài chu kỳ phân số liên tục của $$\sqrt{d}$$), và đại lượng này có thể nhảy nhiều bậc độ lớn khi $$d$$ chỉ nhích lên đúng 1 đơn vị.
 
 Hãy so sánh hai người hàng xóm sát cạnh nhau:
 - Với $$d = 60$$: nghiệm cơ bản nhỏ xíu là $$(x_1, y_1) = (31, 4)$$ vì $$31^2 - 60\cdot 4^2 = 961 - 960 = 1$$.
@@ -235,7 +198,7 @@ $$
 x_1 = 1{,}766{,}319{,}049, \qquad y_1 = 226{,}153{,}980.
 $$
 
-Mười chữ số và chín chữ số, trong khi hệ số $$d$$ chỉ tăng thêm đúng một đơn vị!
+Mười chữ số và chín chữ số, trong khi hệ số $$d$$ chỉ tăng thêm đúng một đơn vị.
 
 Bài toán đàn bò là cùng hiện tượng đó ở quy mô lớn hơn nhiều. A. Amthor (1880) xác định được tổng đàn nhỏ nhất xấp xỉ
 
@@ -261,7 +224,7 @@ một số nguyên có **206.545 chữ số**, lớn hơn rất nhiều so với
 | $$x^2-dy^2=-1$$ giải được với mọi $$d$$ như vậy | **Sai** (cản trở địa phương và toàn cục) |
 | Trong họ $$d$$ không chính phương đủ điều kiện của Stevenhagen, mật độ những $$d$$ mà $$-1$$ giải được | **Định lý** (giả thuyết Stevenhagen 1993; Koymans–Pagano 2022, [arXiv:2201.13424](https://arxiv.org/abs/2201.13424)). Hằng số $$\approx 58{,}06\%$$, **không** phải “58% mọi $$d$$.” |
 
-Pell âm $$x^2-dy^2=-1$$ hỏi đơn vị cơ bản của $$\mathbb{Q}(\sqrt{d})$$ có chuẩn $$-1$$ hay không. Cản trở địa phương rất dễ thấy trên một ví dụ nhỏ: với $$d = 3$$, phương trình $$x^2 - 3y^2 = -1$$ suy ra $$x^2 \equiv -1 \equiv 2 \pmod{3}$$, điều này vô lý vì bình phương một số nguyên chia $$3$$ chỉ có thể dư $$0$$ hoặc $$1$$! Tổng quát, nếu $$d$$ có ước nguyên tố dạng $$4k+3$$ thì Pell âm chắc chắn vô nghiệm. Ngay cả khi vượt qua mọi cản trở địa phương đó (họ đủ điều kiện của Stevenhagen), vẫn có những giá trị như $$d = 34$$ mà Pell âm vô nghiệm do cản trở toàn cục tinh tế hơn — gắn với 2-phần của nhóm lớp và ký hiệu Rédei, không phải một bản sao của định lý Lagrange.
+Pell âm $$x^2-dy^2=-1$$ hỏi đơn vị cơ bản của $$\mathbb{Q}(\sqrt{d})$$ có chuẩn $$-1$$ hay không. Cản trở địa phương rất dễ thấy trên một ví dụ nhỏ: với $$d = 3$$, phương trình $$x^2 - 3y^2 = -1$$ suy ra $$x^2 \equiv -1 \equiv 2 \pmod{3}$$, điều này vô lý vì bình phương một số nguyên chia $$3$$ chỉ có thể dư $$0$$ hoặc $$1$$ Tổng quát, nếu $$d$$ có ước nguyên tố dạng $$4k+3$$ thì Pell âm chắc chắn vô nghiệm. Ngay cả khi vượt qua mọi cản trở địa phương đó (họ đủ điều kiện của Stevenhagen), vẫn có những giá trị như $$d = 34$$ mà Pell âm vô nghiệm do cản trở toàn cục tinh tế hơn — gắn với 2-phần của nhóm lớp và ký hiệu Rédei, không phải một bản sao của định lý Lagrange.
 
 **Đừng phóng đại ứng dụng.** Đơn vị của trường toàn phương thực (Pell) và **nhóm lớp** của trường toàn phương ảo (bối cảnh của CSIDH và một số hàm trì hoãn kiểm chứng được, VDF, dựa trên nhóm lớp) cùng nằm trong lý thuyết số đại số. Nhưng chúng không phải là một đối tượng. Phương trình Pell không phải là một hệ mật mã hậu lượng tử.
 
@@ -290,9 +253,3 @@ Pell âm $$x^2-dy^2=-1$$ hỏi đơn vị cơ bản của $$\mathbb{Q}(\sqrt{d})
 - Trong tuyển tập: [Vô tỉ của $$\sqrt{2}$$]({{ site.baseurl }}/contents/vi/chapter05/05_06_Irrationality_Sqrt2/); [Lý thuyết số → mật mã]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/) (đừng trộn đơn vị Pell với RSA/CSIDH).
 
 ---
-
-## Hướng đi tiếp
-
-- Chạy thuật toán phân số liên tục cho vài giá trị $$d$$ nhỏ (2, 3, 7, 13, 61) và quan sát độ dài chu kỳ.
-- Đọc bài tổng quan của Lenstra cho đến khi bạn tự định nghĩa được *regulator* và *infrastructure*.
-- Ghi lại một câu hỏi còn bỏ ngỏ, ví dụ: "Phân số xấp xỉ nào của $$\sqrt{d}$$ có thể không cho đơn vị Pell, và vì sao?"

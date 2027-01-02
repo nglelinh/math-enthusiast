@@ -8,47 +8,7 @@ categories:
 - chapter04
 ---
 
-Around 200 BCE, **Archimedes of Syracuse** sent a 44-line Greek epigram to his friend **Eratosthenes**, the chief librarian of Alexandria, playfully challenging him to count the Sun god’s sacred herd of cattle grazing on the plains of Sicily. The first half of the poem reads like an innocent school ratio puzzle—white bulls, black bulls, yellow cows, and dappled cows linked by clean fractions. Solve those seven linear equations and you get a brisk 50-million-head herd. Then the poem’s closing lines add two deceptively harmless geometric twists—making one pair of bulls form a square and another form a triangle—and the puzzle detonates. The smallest herd satisfying the entire poem is a number with **206,545 digits**, dwarfing the number of atoms in the observable universe by more than 206,000 orders of magnitude!
-
-Hidden inside Archimedes’ ancient poem is one of the most enchanting machines in all of number theory: **Pell’s equation**
-
-$$
-x^2 - d y^2 = 1.
-$$
-
-In this lecture, you will see how a single tiny integer equation bridges ancient Indian algebra (Brahmagupta), continued fractions, algebraic number rings $$\mathbb{Z}[\sqrt{d}]$$, and a 2022 breakthrough on the negative Pell equation.
-
-**Path:** Archimedes’ poem (linear vs. Pell stage) → Pell’s misnamed history → Brahmagupta composition worked out → continued-fraction machine for $$\sqrt{2}$$ and $$\sqrt{7}$$ → why solutions explode ($$d=60$$ vs. $$d=61$$) → negative Pell, modulo-3 obstruction, and Stevenhagen’s theorem → common misconceptions and further directions.
-
-The source exposition is [Toán Khó (7 Aug 2026)](https://toankho.com/2026/08/07/bai-toan-dan-bo-cua-archimedes-va-phuong-trinh-pell/). What follows is reconstructed mathematics, not a translation of that page.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Separate Archimedes’ cattle problem into its **linear** stage ($$\sim 5\times 10^7$$) and its **Pell** stage (206,545 digits).
-- State **Pell’s equation** $$x^2 - dy^2 = 1$$ ($$d > 0$$ nonsquare) and credit its true pioneers (Brahmagupta, Bhāskara II, Brouncker, Lagrange—not John Pell).
-- Multiply two solutions via **Brahmagupta composition** and interpret them as norm-$$+1$$ units in $$\mathbb{Z}[\sqrt{d}]$$.
-- Run the **continued-fraction algorithm** by hand for $$\sqrt{2}$$ and $$\sqrt{7}$$ to extract the fundamental solution and generate larger solutions.
-- Explain why a tiny change in $$d$$ (from $$60$$ to $$61$$) explodes the fundamental solution, and use a modulo-3 check to show why $$x^2 - 3y^2 = -1$$ has no integer solutions.
-- State Lagrange’s theorem for $$+1$$ and the **Stevenhagen–Koymans–Pagano** density for $$-1$$ accurately without claiming "58% of all $$d$$."
-
-**Prerequisites.** Integers, squares, modular arithmetic, and basic fractions. The [irrationality of $$\sqrt{2}$$]({{ site.baseurl }}/contents/en/chapter05/05_06_Irrationality_Sqrt2/) lecture is a natural companion.
-
----
-
-## Key ideas: Where Ancient Riddles Meet Algebraic Number Theory
-
-Pell’s equation looks like high-school algebra, yet it is the doorway to four towering branches of number theory:
-
-1. **Diophantine Equations:** Solving polynomial equations strictly in *integers* is vastly harder than solving them in real numbers. While $$x^2 - dy^2 = 1$$ is just a smooth hyperbola in $$\mathbb{R}^2$$, hunting for integer lattice points $$(x,y)\in\mathbb{Z}^2$$ on that hyperbola requires deep arithmetic structure.
-2. **Algebraic Number Theory (Rings of Integers & Units):** Factoring $$x^2 - dy^2 = (x + y\sqrt{d})(x - y\sqrt{d}) = 1$$ reveals that Pell solutions are precisely the **units of norm $$+1$$** in the real quadratic ring $$\mathbb{Z}[\sqrt{d}]$$. That explains why finding *one* solution generates *all infinitely many* solutions via powers—a baby case of **Dirichlet’s Unit Theorem**.
-3. **Continued Fractions & Diophantine Approximation:** Because $$x^2 - dy^2 = 1 \implies \frac{x}{y} \approx \sqrt{d}$$, every Pell solution gives an extraordinarily accurate rational approximation to $$\sqrt{d}$$. Expanding $$\sqrt{d}$$ as a periodic continued fraction automatically manufactures those best rational approximations—guaranteeing a solution exists for *every* nonsquare $$d > 0$$ (Lagrange, 1768).
-4. **Arithmetic Statistics (Negative Pell & Class Groups):** Switching $$+1$$ to $$-1$$ ($$x^2 - dy^2 = -1$$) turns an always-solvable equation into a subtle mystery governed by local modular obstructions and the 2-torsion of class groups—culminating in Koymans and Pagano’s 2022 proof of **Stevenhagen’s conjecture**.
-
----
+Consider Pell's equation $$x^2 - 2y^2 = 1$$ in positive integers. The smallest solution is $$(3, 2)$$; taking powers $$(3 + 2\sqrt{2})^k$$ generates $$(17, 12)$$, $$(99, 70)$$, $$(577, 408)$$—infinitely many solutions from a single fundamental unit. Replacing $$d = 2$$ by $$d = 4{,}729{,}494$$ in Archimedes' cattle problem pushes the smallest solution to $$206{,}545$$ digits, yet the same group structure in $$\mathbb{Z}[\sqrt{d}]$$ and continued fraction of $$\sqrt{d}$$ govern all solutions.
 
 ## 1. A poem that is not a folk riddle
 
@@ -124,7 +84,7 @@ $$
 (x_1 + y_1\sqrt{d})(x_2 + y_2\sqrt{d}) = (x_1x_2 + dy_1y_2) + (x_1y_2 + x_2y_1)\sqrt{d}.
 $$
 
-Taking the algebraic norm $$N(x+y\sqrt{d}) = x^2 - dy^2$$ multiplies norms: $$N(\alpha\beta) = N(\alpha)N(\beta)$$. Thus solutions of $$x^2 - dy^2 = 1$$ are **units of norm $$+1$$**!
+Taking the algebraic norm $$N(x+y\sqrt{d}) = x^2 - dy^2$$ multiplies norms: $$N(\alpha\beta) = N(\alpha)N(\beta)$$. Thus solutions of $$x^2 - dy^2 = 1$$ are **units of norm $$+1$$**.
 
 ### Worked example 1: Generating solutions for $$d=3$$ by hand
 
@@ -134,13 +94,13 @@ $$
 (2 + \sqrt{3})^2 = (4 + 3) + (2 + 2)\sqrt{3} = 7 + 4\sqrt{3}.
 $$
 
-Check $$(7, 4)$$: $$7^2 - 3(4)^2 = 49 - 48 = 1$$! Multiply again by $$2+\sqrt{3}$$:
+Check $$(7, 4)$$: $$7^2 - 3(4)^2 = 49 - 48 = 1$$ Multiply again by $$2+\sqrt{3}$$:
 
 $$
 (7 + 4\sqrt{3})(2 + \sqrt{3}) = (14 + 12) + (7 + 8)\sqrt{3} = 26 + 15\sqrt{3},
 $$
 
-and sure enough, $$26^2 - 3(15)^2 = 676 - 675 = 1$$! One solution automatically unlocks an infinite ladder of solutions.
+and sure enough, $$26^2 - 3(15)^2 = 676 - 675 = 1$$ One solution automatically unlocks an infinite ladder of solutions.
 
 ---
 
@@ -159,7 +119,7 @@ What if the fundamental solution isn’t obvious at a glance? Run the continued-
 2. Invert: $$\frac{1}{\sqrt{7}-2} = \frac{\sqrt{7}+2}{3} \approx 1.548 \implies a_1 = 1$$, remainder $$\frac{\sqrt{7}-1}{3}$$.
 3. Invert: $$\frac{3}{\sqrt{7}-1} = \frac{\sqrt{7}+1}{2} \approx 1.823 \implies a_2 = 1$$, remainder $$\frac{\sqrt{7}-1}{2}$$.
 4. Invert: $$\frac{2}{\sqrt{7}-1} = \frac{\sqrt{7}+1}{3} \approx 1.215 \implies a_3 = 1$$, remainder $$\frac{\sqrt{7}-2}{3}$$.
-5. Invert: $$\frac{3}{\sqrt{7}-2} = \sqrt{7}+2 \approx 4.645 \implies a_4 = 4$$, and the remainder cycles back to $$\sqrt{7}-2$$!
+5. Invert: $$\frac{3}{\sqrt{7}-2} = \sqrt{7}+2 \approx 4.645 \implies a_4 = 4$$, and the remainder cycles back to $$\sqrt{7}-2$$
 
 So $$\sqrt{7} = [2; \overline{1, 1, 1, 4}]$$ (period length $$4$$). Build the convergents $$p_n/q_n$$ using $$p_n = a_n p_{n-1} + p_{n-2}$$ and $$q_n = a_n q_{n-1} + q_{n-2}$$:
 
@@ -170,7 +130,7 @@ So $$\sqrt{7} = [2; \overline{1, 1, 1, 4}]$$ (period length $$4$$). Build the co
 | $$2$$ | $$1$$ | $$5/2$$ | $$25 - 28 = -3$$ |
 | $$3$$ | $$1$$ | $$8/3$$ | $$64 - 63 = +1$$ |
 
-Right before the period closes ($$n = 3$$), out pops the exact fundamental solution **$$(x_1, y_1) = (8, 3)$$**! Square $$8 + 3\sqrt{7}$$ via Brahmagupta composition to get the next solution instantly:
+Right before the period closes ($$n = 3$$), out pops the exact fundamental solution **$$(x_1, y_1) = (8, 3)$$**. Square $$8 + 3\sqrt{7}$$ via Brahmagupta composition to get the next solution instantly:
 
 $$
 (8 + 3\sqrt{7})^2 = (64 + 63) + 48\sqrt{7} = 127 + 48\sqrt{7} \implies 127^2 - 7(48)^2 = 16{,}129 - 16{,}128 = 1.
@@ -211,7 +171,7 @@ $$
 \approx 7.760271 \times 10^{206544},
 $$
 
-a **206,545-digit** integer! Modern computers (Williams–German–Zarnke 1965; Nelson 1981) printed all 206,545 digits—exhibiting explicitly what Lagrange’s theorem had already guaranteed to exist.
+a **206,545-digit** integer. Modern computers (Williams–German–Zarnke 1965; Nelson 1981) printed all 206,545 digits—exhibiting explicitly what Lagrange’s theorem had already guaranteed to exist.
 
 ![Popular poster for the cattle/Pell story]({{ site.baseurl }}/img/chapter_img/pell_digit_explosion_toankho.png)
 
@@ -221,7 +181,7 @@ a **206,545-digit** integer! Modern computers (Williams–German–Zarnke 1965; 
 
 ## 6. What is proved, what is subtler: the negative Pell equation
 
-Switching the right-hand side from $$+1$$ to $$-1$$ gives the **negative Pell equation** $$x^2 - dy^2 = -1$$. Unlike $$+1$$, this does *not* always have a solution!
+Switching the right-hand side from $$+1$$ to $$-1$$ gives the **negative Pell equation** $$x^2 - dy^2 = -1$$. Unlike $$+1$$, this does *not* always have a solution.
 
 Check **$$d = 3$$** modulo 3:
 
@@ -229,7 +189,7 @@ $$
 x^2 - 3y^2 = -1 \implies x^2 \equiv -1 \equiv 2 \pmod 3.
 $$
 
-Yet every integer square modulo 3 is either $$0^2 \equiv 0$$ or $$(\pm 1)^2 \equiv 1$$—never $$2$$! That one-line **local modular obstruction** proves $$x^2 - 3y^2 = -1$$ has zero integer solutions (and the same argument rules out any $$d$$ divisible by a prime $$p \equiv 3 \pmod 4$$). Even when no local obstruction exists (like $$d = 34 = 2\cdot 17$$), global arithmetic obstructions can still block a solution!
+Yet every integer square modulo 3 is either $$0^2 \equiv 0$$ or $$(\pm 1)^2 \equiv 1$$—never $$2$$ That one-line **local modular obstruction** proves $$x^2 - 3y^2 = -1$$ has zero integer solutions (and the same argument rules out any $$d$$ divisible by a prime $$p \equiv 3 \pmod 4$$). Even when no local obstruction exists (like $$d = 34 = 2\cdot 17$$), global arithmetic obstructions can still block a solution.
 
 | Claim | Status |
 | :--- | :--- |
@@ -252,20 +212,7 @@ How can an equation with two variables and exponent 2 hide solutions bigger than
 3. **Watch period length drive exponential growth.** Each step of the continued fraction multiplies $$p_n, q_n$$ roughly geometrically. A short period ($$d=60$$) gives $$(31,4)$$; a long period ($$d=61$$ or $$d=4{,}729{,}494$$) explodes to 10 or 206,545 digits.
 4. **Distinguish $$+1$$ from $$-1$$.** Squaring a $$-1$$ solution always yields a $$+1$$ solution, so $$+1$$ *always* succeeds; reaching $$-1$$ requires an odd continued-fraction period and faces both local modular obstructions (like mod 3) and deep class-group obstructions.
 
-**Quick check.** Using the exact same modulo-3 trick we used for $$d=3$$, explain in one sentence why $$x^2 - 7y^2 = -1$$ has no integer solutions. *(Hint: reduce the equation modulo 7—or modulo 4! Check squares modulo 4: $$x^2 \equiv 0, 1 \pmod 4$$, while $$7y^2 - 1 \equiv 3y^2 - 1 \pmod 4$$.)*
-
----
-
-## Common misconceptions
-
-| Claim | Verdict | Correction |
-| :--- | :--- | :--- |
-| “Pell invented the Pell equation.” | **Fail** | Euler’s misattribution; see Brouncker / Brahmagupta / Bhāskara. |
-| “The cattle poem is a few-thousand-head puzzle.” | **Fail** | Linear part: $$\sim 5\times 10^7$$. Full problem: $$206{,}545$$ digits. |
-| “$$1+\sqrt{2}$$ generates the $$+1$$ solutions for $$d=2$$.” | **Fail** | It generates the **norm $$-1$$** solutions; square it to get $$3+2\sqrt{2}$$. |
-| “Stevenhagen says 58% of all $$d$$ work for $$-1$$.” | **Fail** | Density inside a specified eligible family (no prime factor $$\equiv 3\pmod 4$$), not among all square-free $$d$$. |
-| “206,545 digits is the solution for $$d=226$$.” | **Fail** | That is the cattle herd; reduced $$d=4{,}729{,}494$$. |
-| “Pell = CSIDH.” | **Fail** | Neighbouring arithmetic, different groups. |
+**Quick check.** Using the exact same modulo-3 trick we used for $$d=3$$, explain in one sentence why $$x^2 - 7y^2 = -1$$ has no integer solutions. *(Hint: reduce the equation modulo 7—or modulo 4. Check squares modulo 4: $$x^2 \equiv 0, 1 \pmod 4$$, while $$7y^2 - 1 \equiv 3y^2 - 1 \pmod 4$$.)*
 
 ---
 
@@ -279,9 +226,3 @@ How can an equation with two variables and exponent 2 hide solutions bigger than
 - Companion in this collection: [Irrationality of $$\sqrt{2}$$]({{ site.baseurl }}/contents/en/chapter05/05_06_Irrationality_Sqrt2/); [Number theory → cryptography]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/) (do not conflate Pell units with RSA/CSIDH).
 
 ---
-
-## Further directions
-
-- Run the continued-fraction algorithm for a few small $$d$$ (2, 3, 7, 13, 61) and watch the period length.
-- Read Lenstra’s survey until the words *regulator* and *infrastructure* become slogans you could define.
-- Ask a precise leftover question—for example: “Which convergents of $$\sqrt{d}$$ can fail to give a Pell unit, and why?”
