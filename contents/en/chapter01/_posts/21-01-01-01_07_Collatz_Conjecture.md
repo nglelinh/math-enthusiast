@@ -8,50 +8,11 @@ categories:
 - chapter01
 lesson_type: required
 ---
-
 Pick any positive whole number. If it is even, cut it in half. If it is odd, triple it and add one. Now repeat.
 
 Try $$6$$: it glides straight down to $$1$$ in eight steps. Try $$27$$: suddenly it leaps like a hailstone caught in a thunderstorm, climbing all the way to $$9{,}232$$ before finally tumbling down to $$1$$ after $$111$$ steps. The **Collatz conjecture** (also known as the $$3x+1$$ problem or Syracuse problem) claims that **every** positive integer, no matter how monstrous, eventually lands in the tiny loop $$4 \to 2 \to 1$$.
 
 A middle-schooler can test it on a napkin in thirty seconds. Yet after nearly a century of effort, nobody knows how to prove it. Paul Erdős famously warned that *“mathematics may not be ready for such problems,”* and Jeffrey Lagarias—its foremost chronicler—calls it extraordinarily resistant precisely because its one-line rule tangles multiplication by $$3$$ with division by $$2$$. That clash—**effortless to state, ferocious to prove**—is why Collatz is one of the finest mirrors of mathematical culture in this collection.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- State the Collatz map $$T$$ and the conjecture that every positive integer eventually reaches the cycle $$4 \to 2 \to 1$$.
-- Compute **orbits**, **stopping time**, **total stopping time**, and **Syracuse orbits** by hand for small seeds.
-- Explain why massive computer verification (past $$2^{68}$$ and beyond) is **evidence**, not a proof for all positive integers.
-- Derive the random-parity heuristic (average factor $$3/4 < 1$$) and contrast the positive domain with negative-integer cycles.
-- State **Tao’s 2019 almost-all theorem** accurately (logarithmic density, almost bounded) and explain why it does **not** prove the full conjecture.
-- Use Collatz as a disciplined experimental-mathematics sandbox in the Chapter 7 studio without overclaiming a proof.
-
-**Prerequisites.** Positive integers, even/odd parity, basic probability (geometric distribution / expected value), and comfort iterating a simple rule by hand or in code.
-
-**Related lessons.** Pair with [Exploration studio — Iterate]({{ site.baseurl }}/contents/en/chapter07/07_09_Explore_Iteration/), [Riemann Hypothesis]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/) (verification vs. proof), and [Chaos]({{ site.baseurl }}/contents/en/chapter04/04_05_Chaos/) (iteration culture in continuous dynamics).
-
----
-
-## Key ideas: What Fields Sit Behind Collatz?
-
-Why does a two-branch arithmetic rule pull in some of the deepest machinery of modern mathematics? Collatz sits at the crossroads of three distinct fields.
-
-### 1. Discrete Dynamical Systems and Ergodic Theory
-In **dynamical systems**, you start at a point $$x_0$$ and repeatedly apply a rule $$x_{k+1} = T(x_k)$$ to study the long-term fate of orbits: do they settle into attractors, cycle periodically, wander chaotically, or escape to infinity? **Ergodic theory** studies statistical averages over typical orbits when individual trajectories are too erratic to track one by one.
-- **Core questions:** What are all periodic cycles? Do almost all starting states converge to the same attractor?
-- **Real-world reach:** Population dynamics, orbital mechanics, weather predictability, and Markov-chain Monte Carlo algorithms.
-
-### 2. Number Theory and $$p$$-adic Analysis
-Standard real numbers measure closeness by distance $$|a-b|$$. In **2-adic** and **3-adic** analysis, two integers are “close” if their difference is divisible by a high power of $$2$$ or $$3$$. Because $$3n+1$$ depends on parity (mod $$2$$) while multiplying by $$3$$ shifts 3-adic residues, Collatz is naturally a dynamical system on modular rings $$\mathbb{Z}/2^k\mathbb{Z}$$ and $$\mathbb{Z}/3^k\mathbb{Z}$$.
-- **Core questions:** How do remainders modulo $$2^k$$ and $$3^k$$ redistribute under iteration? Could a hidden modular resonance sustain a giant nontrivial cycle?
-- **Real-world reach:** Cryptographic hash functions, error-correcting codes, and fast arithmetic algorithms.
-
-### 3. Computability Theory and Experimental Mathematics
-In 1972, John Conway proved that a *generalized* family of Collatz-like piecewise-linear maps (FRACTRAN) can simulate arbitrary Turing machines—making their halting problem **undecidable**. Meanwhile, **experimental mathematics** uses modular sieves, inverse trees, and massive verification runs to discover statistical patterns and formulate falsifiable conjectures.
-- **Core questions:** How far can modular pruning verify the conjecture? Where is the boundary between tractable arithmetic and algorithmic undecidability?
-- **Real-world reach:** Program termination analysis in formal verification, automated theorem proving, and distributed scientific computing.
 
 ---
 
@@ -95,11 +56,9 @@ the conjecture states simply that $$\operatorname{Col}_{\min}(N) = 1$$ for every
 
 Follow the Collatz orbit of 97: it climbs to 9232 before falling back to 1 after 118 steps. Eventual descent need not look monotonic, and no one has proved it happens for every starting number.
 
-
 ### Try it yourself: Trace any Collatz orbit
 
 <div class="mex-explainer" data-mex="collatz" data-lang="en"></div>
-
 
 ## 2. Orbits, stopping time, and total stopping time
 
@@ -112,7 +71,7 @@ Fix a seed $$n$$. Its **orbit** is the sequence $$n, T(n), T^2(n), \ldots$$ Two 
 
 ### Worked Example 1: Tracing $$n = 7$$ and $$n = 9$$ by Hand (Standard Map vs. Syracuse Map)
 
-Let’s compute two neighboring odd seeds by hand and see how wildly their statistics differ—even though they sit just $$2$$ apart!
+Let’s compute two neighboring odd seeds by hand and see how wildly their statistics differ—even though they sit just $$2$$ apart.
 
 1. **Seed $$n = 7$$ under the standard map $$T$$:**
    $$
@@ -126,8 +85,8 @@ Let’s compute two neighboring odd seeds by hand and see how wildly their stati
    $$
    9 \xrightarrow{1} 28 \xrightarrow{2} 14 \xrightarrow{3} \mathbf{7} \xrightarrow{+16\text{ steps}} \mathbf{1}.
    $$
-   - **Stopping time $$\sigma(9) = 3$$** (already drops below $$9$$ at step 3 when it hits $$7$$!).
-   - **Total stopping time $$\sigma_\infty(9) = 3 + 16 = 19$$** (because it merges into the orbit of $$7$$, it inherits the same peak $$52$$!).
+   - **Stopping time $$\sigma(9) = 3$$** (already drops below $$9$$ at step 3 when it hits $$7$$).
+   - **Total stopping time $$\sigma_\infty(9) = 3 + 16 = 19$$** (because it merges into the orbit of $$7$$, it inherits the same peak $$52$$).
 
 3. **Now compress $$n = 7$$ under the Syracuse map $$\operatorname{Syr}(N) = \dfrac{3N+1}{2^{a(N)}}$$** (stripping all powers of $$2$$ at once so every step lands on an odd number):
    - $$3(7)+1 = 22 = 2^1 \cdot 11 \implies \operatorname{Syr}(7) = 11$$ ($$a = 1$$)
@@ -136,9 +95,9 @@ Let’s compute two neighboring odd seeds by hand and see how wildly their stati
    - $$3(13)+1 = 40 = 2^3 \cdot 5 \implies \operatorname{Syr}(13) = 5$$ ($$a = 3$$)
    - $$3(5)+1 = 16 = 2^4 \cdot 1 \implies \operatorname{Syr}(5) = 1$$ ($$a = 4$$)
 
-   The 16-step standard orbit collapses into just **5 Syracuse steps**: $$7 \to 11 \to 17 \to 13 \to 5 \to 1$$!
+   The 16-step standard orbit collapses into just **5 Syracuse steps**: $$7 \to 11 \to 17 \to 13 \to 5 \to 1$$
 
-**Lesson:** Notice how $$9$$ merges into $$7$$ after just 3 steps. Modern verification algorithms exploit this exact merging—once you prove every integer below $$N$$ reaches $$1$$, you only need to prove that $$N$$ has a *finite stopping time* (drops below $$N$$) to finish $$N$$!
+**Lesson:** Notice how $$9$$ merges into $$7$$ after just 3 steps. Modern verification algorithms exploit this exact merging—once you prove every integer below $$N$$ reaches $$1$$, you only need to prove that $$N$$ has a *finite stopping time* (drops below $$N$$) to finish $$N$$
 
 ---
 
@@ -161,7 +120,7 @@ Impressive as that is, finite verification can never settle a universal claim ov
 
 ---
 
-## 5. Heuristics: expected decrease (and why domain matters!)
+## 5. Heuristics: expected decrease (and why domain matters.)
 
 If the conjecture is true, why do orbits tend to shrink despite multiplying by $$3$$?
 
@@ -186,9 +145,9 @@ Let’s do two quick hand calculations: one showing *why* orbits should drift do
    $$
    -5 \to -14 \to -7 \to -20 \to -10 \to -5!
    $$
-   A genuine **nontrivial cycle of length 5**! (And $$n = -1$$ gives $$-1 \to -2 \to -1$$; $$n = -17$$ enters an 18-step cycle!)
+   A genuine **nontrivial cycle of length 5**. (And $$n = -1$$ gives $$-1 \to -2 \to -1$$; $$n = -17$$ enters an 18-step cycle.)
 
-**Why this matters:** The negative integers obey the *exact same* $$3/4$$ random-parity drift heuristic—yet they contain **three distinct cycles**! That single hand check proves why no naive probabilistic drift argument can ever settle Collatz: a deterministic system with downward average drift can still hide exceptional periodic loops.
+**Why this matters:** The negative integers obey the *exact same* $$3/4$$ random-parity drift heuristic—yet they contain **three distinct cycles**. That single hand check proves why no naive probabilistic drift argument can ever settle Collatz: a deterministic system with downward average drift can still hide exceptional periodic loops.
 
 ---
 
@@ -231,7 +190,7 @@ Lagarias’s surveys ([arXiv:2111.02635](https://arxiv.org/abs/2111.02635)) docu
 Before 2019, mathematicians already knew that almost all integers drop below $$N^{0.7925}$$. Why couldn’t you simply apply that theorem again and again until you hit $$1$$? Follow these four steps to see the exact bottleneck Tao broke.
 
 #### Step 1: Why naive iteration of Terras/Korec fails
-Suppose you know that $$99.9\%$$ of integers drop from $$N$$ down to $$N^{0.79}$$. You might think: *“Great! Just feed those landed numbers back into the theorem and drop to $$(N^{0.79})^{0.79} = N^{0.62}$$, and repeat until you reach $$1$$!”* The trap: the Collatz map is **not** uniform! What if $$99.9\%$$ of starting numbers all funnel into the tiny $$0.1\%$$ “bad set” where the theorem doesn’t apply? To iterate descent, you must prove that the *output distribution* does not pile up inside bad sets.
+Suppose you know that $$99.9\%$$ of integers drop from $$N$$ down to $$N^{0.79}$$. You might think: *“Great. Just feed those landed numbers back into the theorem and drop to $$(N^{0.79})^{0.79} = N^{0.62}$$, and repeat until you reach $$1$$”* The trap: the Collatz map is **not** uniform. What if $$99.9\%$$ of starting numbers all funnel into the tiny $$0.1\%$$ “bad set” where the theorem doesn’t apply? To iterate descent, you must prove that the *output distribution* does not pile up inside bad sets.
 
 #### Step 2: Switch to the Syracuse map and watch 3-adic bias
 After one Syracuse step $$\operatorname{Syr}(N) = (3N+1)/2^{a(N)}$$, the output is **never** divisible by $$3$$ (because $$3N+1 \equiv 1 \pmod 3$$). More subtly, remainders modulo $$3^k$$ do *not* stay uniform—they drift toward a tilted, irregular 3-adic distribution. Ignoring that bias wrecks the iteration.
@@ -240,7 +199,7 @@ After one Syracuse step $$\operatorname{Syr}(N) = (3N+1)/2^{a(N)}$$, the output 
 Tao’s main idea was to discover a **skewed probability distribution** on $$\mathbb{Z}/3^n\mathbb{Z}$$ (constructed via *Syracuse random variables*) that is *almost invariant* under the Collatz/Syracuse dynamics. Instead of forcing the orbits to stay uniform, he tracked them using a custom-built weighted measure that naturally respects their 3-adic bias, proving that these laws stabilize as $$n$$ grows (using Fourier/characteristic-function estimates and renewal theory).
 
 #### Step 4: Iterate all the way down—and see why $$1$$ still slips away
-With an approximately invariant distribution in hand, Tao could safely chain descent steps together without losing control into bad sets, pushing $$\operatorname{Col}_{\min}(N)$$ below *any* growing function $$f(N) \to \infty$$! Why couldn’t he set $$f(N) = 1.5$$ (a constant) to prove $$\operatorname{Col}_{\min}(N) = 1$$? Because his error bounds shrink only as $$f(N)$$ grows—once an orbit gets down to a tiny constant neighborhood, the probabilistic averaging loses its leverage, and **logarithmic density** still allows a sparse set of exceptions.
+With an approximately invariant distribution in hand, Tao could safely chain descent steps together without losing control into bad sets, pushing $$\operatorname{Col}_{\min}(N)$$ below *any* growing function $$f(N) \to \infty$$ Why couldn’t he set $$f(N) = 1.5$$ (a constant) to prove $$\operatorname{Col}_{\min}(N) = 1$$? Because his error bounds shrink only as $$f(N)$$ grows—once an orbit gets down to a tiny constant neighborhood, the probabilistic averaging loses its leverage, and **logarithmic density** still allows a sparse set of exceptions.
 
 ---
 
@@ -290,40 +249,7 @@ In the [Chapter 7 Iteration Studio]({{ site.baseurl }}/contents/en/chapter07/07_
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as substitutes for a proof (none is known). Full ranking and Mode B notes: `research/video-research/collatz/`.
-
-**Recommended order**
-
-1. **Orientation** — Veritasium, *The Simplest Math Problem No One Can Solve – Collatz* (~22 min): [YouTube](https://www.youtube.com/watch?v=094y1Z2wpJg).  
-2. **Culture** — Numberphile, *UNCRACKABLE? The Collatz Conjecture* (Eisenbud): [YouTube](https://www.youtube.com/watch?v=5mFpVDpKX70).  
-3. **Survey** — Marc Chamberland, *The 3x+1 Problem: Status and Recent Work* (Part 1): [YouTube](https://www.youtube.com/watch?v=t1I9uHF9X5Y).  
-4. **Core research lecture** — Terence Tao, *The Notorious Collatz conjecture* (Guy lecture): [mathtube](https://mathtube.org/lecture/video/notorious-collatz-conjecture) · [YouTube](https://www.youtube.com/watch?v=X2p5eMWyaFs) · [slides PDF](https://terrytao.files.wordpress.com/2020/02/collatz.pdf).  
-5. **Frontier (optional)** — Tao @ IAS, *Almost all Collatz Orbits Attain Almost Bounded Values* (~61 min): [YouTube](https://www.youtube.com/watch?v=k-dtx8s2ehM). Pairs with [arXiv:1909.03562](https://arxiv.org/abs/1909.03562).  
-6. **Hygiene (optional)** — Easy Theory on a Veritasium wording issue: [YouTube](https://www.youtube.com/watch?v=Lr6qc_9M0Ks).
-
-**After videos, remember:** Tao (2019) is a major **almost-all / almost-bounded** theorem (logarithmic density), **not** a solution of the full conjecture. Status remains **open** as of 2026.
-
-Caption transcripts (for navigation, not as lesson text) and sample frames live in the research pack:
-
-- Transcripts / units: `research/video-research/collatz/transcripts/`
-- Status table: `research/video-research/collatz/TRANSCRIPT_STATUS.md`
-- Sample stills (Numberphile / Tipping Point):  
-
-![Collatz orbit board (Numberphile sample frame)]({{ site.baseurl }}/img/video_research/collatz/5mFpVDpKX70_frame01.jpg)
-
-*Figure. Still from Numberphile *UNCRACKABLE?* (Eisenbud interview), sample frame ~1 min — pedagogical illustration only.*
-
-![Collatz color visualization sample]({{ site.baseurl }}/img/video_research/collatz/LqKpkdRRLZw_frame01.jpg)
-
-*Figure. Still from Numberphile *Collatz in Color* — visual pattern culture, not a proof.*
-
----
-
 ## References
-
-Full URL bibliography from video research (including secondary finds): `research/video-research/collatz/references.md`.
 
 ### Research papers and author writing
 
@@ -361,15 +287,9 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### In this collection
 
-23. [Collatz / iteration studio]({{ site.baseurl }}/contents/en/chapter07/07_09_Explore_Iteration/), [Chaos]({{ site.baseurl }}/contents/en/chapter04/04_05_Chaos/), [Riemann]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/). Research pack: `research/video-research/collatz/` (especially `references.md`).
-
 ---
 
-## Further directions
-
-Build a small computational laboratory around orbits and stopping times in the [Chapter 7 Iteration Studio]({{ site.baseurl }}/contents/en/chapter07/07_09_Explore_Iteration/), keep a clean research log, and write up what remains open. For a solved-but-deep contrast after this open problem, visit the [Four Color Theorem]({{ site.baseurl }}/contents/en/chapter01/01_09_Four_Color_Theorem/).
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [The Simplest Math Problem No One Can Solve - Collatz Conjecture](https://www.youtube.com/watch?v=094y1Z2wpJg) — Veritasium, English. Watch first. “The Simplest Math Problem No One Can Solve - Collatz Conjecture” orients the lesson’s aim: State the Collatz map T and the conjecture that every positive integer eventually reaches the cycle 4\to 2\to 1.
 - [UNCRACKABLE? The Collatz Conjecture - Numberphile](https://www.youtube.com/watch?v=5mFpVDpKX70) — Numberphile, English. A second pass once the main claim is in view: State the Collatz map T and the conjecture that every positive integer eventually reaches the cycle 4\to 2\to 1.

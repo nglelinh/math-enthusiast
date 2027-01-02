@@ -9,51 +9,7 @@ categories:
 lesson_type: required
 ---
 
-Walk out along the number line and listen for prime numbers: $$2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, \ldots$$ As the numbers grow larger, primes thin out—their average spacing grows like $$\log x$$, so near $$10^{100}$$ you might wander across two hundred composite numbers before spotting a single prime. Yet every so often, two odd primes still appear shoulder to shoulder, separated by the smallest possible gap of $$2$$: $$(3,5)$$, $$(5,7)$$, $$(11,13)$$, $$(17,19)$$, $$(29,31)$$, $$(101,103)$$, $$(107,109)$$, and even pairs hundreds of thousands of digits long.
-
-The **Twin Prime Conjecture** asks a deceptively simple question: *do these close companions keep appearing forever?*
-
-More than two thousand years ago, Euclid proved in five lines that there are infinitely many primes. Proving there are infinitely many *twin* primes remains wide open. Yet in 2013, the field experienced one of the most dramatic breakthroughs of the twenty-first century. A relatively unknown lecturer named **Yitang Zhang** proved that *some* bounded even gap (less than $$70{,}000{,}000$$) occurs infinitely often between consecutive primes. Within months, **James Maynard**, **Terence Tao**, and the collaborative **Polymath8** project drove that unconditional bound all the way down to **$$H = 246$$**. Numerically, $$246$$ looks a stone’s throw from $$2$$. Mathematically, a formidable wall—the **parity barrier**—still stands in between.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- State the **Twin Prime Conjecture** cleanly and distinguish twin pairs from non-examples.
-- Explain why Euclid’s proof of infinitely many primes does not carry over to twin primes.
-- Derive and test the **Hardy–Littlewood** heuristic and the twin prime constant $$C_2$$ on small primes.
-- State the **bounded gaps** theorem ($$\liminf_{n\to\infty}(p_{n+1}-p_n) \le 246$$) and trace the roles of **Zhang (2013)**, **Maynard**, **Tao**, and **Polymath8**.
-- Explain what an **admissible tuple** is and why the **parity barrier** stops current sieves from reaching gap $$2$$.
-- Connect twin primes to the [Riemann Hypothesis]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/) and [Maynard’s Fields Medal work]({{ site.baseurl }}/contents/en/chapter02/02_09_Maynard_Primes/).
-
-**Prerequisites.** Primes, basic modular arithmetic (remainders mod $$p$$), and the Prime Number Theorem heuristic that primes near $$x$$ have density roughly $$1/\log x$$.
-
-**Related lessons.** Pair with [Maynard’s Fields Medal essay]({{ site.baseurl }}/contents/en/chapter02/02_09_Maynard_Primes/), [Euclid’s infinitude of primes]({{ site.baseurl }}/contents/en/chapter05/05_02_Euclid_Infinite_Primes/), and the [Riemann Hypothesis]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/).
-
----
-
-## Key ideas: What Fields Sit Behind Twin Primes?
-
-Why does a question a ten-year-old can understand require Fields-Medal-level machinery? Twin primes sit at the intersection of three major main parts of modern number theory.
-
-### 1. Analytic Number Theory
-Instead of studying primes purely through algebra, **analytic number theory** uses calculus, complex analysis, and asymptotic estimates to measure how primes behave *on average*. Its flagship result, the Prime Number Theorem, says the density of primes near $$x$$ is about $$1/\log x$$.
-- **Core questions:** How evenly are primes distributed across residue classes $$a \pmod q$$? How small—and how large—can consecutive prime gaps $$p_{n+1}-p_n$$ become?
-- **Real-world reach:** Prime generation and primality testing in RSA/public-key cryptography, hashing, and pseudorandom number design.
-
-### 2. Sieve Theory
-Start with the ancient **Sieve of Eratosthenes**: cross out multiples of $$2$$, then $$3$$, then $$5$$, and see what survives. Modern **sieve theory** (Brun, Selberg, Goldston–Pintz–Yıldırım, Maynard) replaces raw crossing-out with carefully optimized *weights* $$\lambda_d$$ so we can rigorously estimate how many integers in a sequence avoid small prime divisors.
-- **Core questions:** How can we detect primes inside sparse sets like $$\{p+2\}$$ or $$\{n^2+1\}$$? How close can we get to primes when sieves only see small factors (*almost primes*)?
-- **Real-world reach:** Integer factorization algorithms (Quadratic Sieve, Number Field Sieve) that directly set security key-length standards in modern cryptography.
-
-### 3. Additive Combinatorics and Prime Patterns
-Multiplication defines primes, yet asking for $$p$$ and $$p+2$$ both to be prime mixes **multiplication** with **addition** ($$+2$$). That tension between additive shifts and multiplicative indivisibility is the signature of additive number theory (twin primes, Goldbach’s conjecture, Green–Tao’s arithmetic progressions of primes).
-- **Core questions:** Which additive constellations $$\{n+h_1,\ldots,n+h_k\}$$ appear infinitely often inside the primes?
-- **Real-world reach:** Coding theory, expander graphs, and pseudorandom constructions in theoretical computer science.
-
----
+Among the small primes, pairs separated by $$2$$ appear frequently: $$(3,5), (5,7), (11,13), (17,19), (29,31), (41,43)$$. Although the average gap between consecutive primes near $$x$$ grows like $$\ln x$$, the **twin prime conjecture** predicts that infinitely many pairs $$(p, p+2)$$ are both prime. Work by Zhang, Maynard, and Polymath8 proved there are infinitely many prime pairs separated by at most $$246$$, while gap $$2$$ remains open.
 
 ## 1. Statement and first examples
 
@@ -91,11 +47,9 @@ Why doesn’t a quick tweak prove twin primes? Because adding $$+2$$ breaks the 
 
 The grid marks the 8 twin prime pairs below 100. The chart compares the actual number of twin pairs up to $$x$$ (dots) with the Hardy–Littlewood prediction (curve): 8169 against about 8248 at $$x = 10^6$$. A good fit is evidence, not a proof.
 
-
 ### Try it yourself: Count twin primes yourself
 
 <div class="mex-explainer" data-mex="twins" data-lang="en"></div>
-
 
 ## 3. Heuristics: Hardy–Littlewood and the twin prime constant
 
@@ -107,7 +61,7 @@ $$
 
 the naive model already predicts infinitely many twin primes.
 
-Of course, $$n$$ and $$n+2$$ are **not** independent! For example, if $$n$$ is odd (not divisible by $$2$$), then $$n+2$$ is *automatically* odd too—giving twin pairs a $$2\times$$ boost at the prime $$2$$! **Hardy and Littlewood (1923)** turned this modular bookkeeping into a sharp quantitative conjecture: the number of twin prime pairs $$\pi_2(X)$$ up to $$X$$ should satisfy
+Of course, $$n$$ and $$n+2$$ are **not** independent. For example, if $$n$$ is odd (not divisible by $$2$$), then $$n+2$$ is *automatically* odd too—giving twin pairs a $$2\times$$ boost at the prime $$2$$ **Hardy and Littlewood (1923)** turned this modular bookkeeping into a sharp quantitative conjecture: the number of twin prime pairs $$\pi_2(X)$$ up to $$X$$ should satisfy
 
 $$
 \pi_2(X) \sim 2C_2 \int_2^{X} \frac{dt}{(\log t)^2}, \qquad C_2 = \prod_{p\ge 3}\left(1 - \frac{1}{(p-1)^2}\right) \approx 0.6601618\ldots
@@ -121,7 +75,7 @@ Where does the mysterious factor $$2C_2 \approx 1.32032$$ come from? Let’s com
 
 1. **At $$p = 2$$:**
    - Independent guess: both $$n$$ and $$n+2$$ are odd with probability $$\frac{1}{2}\cdot\frac{1}{2} = \frac{1}{4}$$.
-   - Reality: $$n$$ and $$n+2$$ have the *same* parity, so $$1$$ out of $$2$$ residue classes ($$n \equiv 1 \pmod 2$$) works! Probability $$= \frac{1}{2}$$.
+   - Reality: $$n$$ and $$n+2$$ have the *same* parity, so $$1$$ out of $$2$$ residue classes ($$n \equiv 1 \pmod 2$$) works. Probability $$= \frac{1}{2}$$.
    - Local correction factor: $$\dfrac{1/2}{1/4} = 2$$.
 2. **At $$p = 3$$:**
    - Independent guess: $$\bigl(\frac{2}{3}\bigr)^2 = \frac{4}{9}$$.
@@ -138,7 +92,7 @@ $$
 2 \times \frac{3}{4} \times \frac{15}{16} = \frac{45}{32} = 1.40625.
 $$
 
-Continuing over all odd primes $$p \ge 7$$ pulls $$1.40625$$ gently down to $$2C_2 \approx 1.32032$$! Plugging this into the integral at $$X = 10^6$$ predicts **$$\approx 8{,}248$$** twin pairs, while the exact count is **$$8{,}169$$**—within $$1\%$$! Evidence this tight explains why virtually every number theorist believes the conjecture, even though heuristics are never proofs.
+Continuing over all odd primes $$p \ge 7$$ pulls $$1.40625$$ gently down to $$2C_2 \approx 1.32032$$ Plugging this into the integral at $$X = 10^6$$ predicts **$$\approx 8{,}248$$** twin pairs, while the exact count is **$$8{,}169$$**—within $$1\%$$ Evidence this tight explains why virtually every number theorist believes the conjecture, even though heuristics are never proofs.
 
 ---
 
@@ -167,7 +121,7 @@ Zhang built on the **Goldston–Pintz–Yıldırım (GPY)** sieve for **admissib
 Then the race exploded:
 
 - **Polymath8a** (led online by Terence Tao) optimized Zhang’s argument, slashing $$70{,}000{,}000$$ down to $$4{,}680$$.
-- **James Maynard** (and independently Terence Tao) invented a **multidimensional sieve weighting** that bypassed Zhang’s delicate distribution bottleneck entirely—immediately dropping the bound to $$600$$ and proving *arbitrarily many* primes in bounded intervals!
+- **James Maynard** (and independently Terence Tao) invented a **multidimensional sieve weighting** that bypassed Zhang’s delicate distribution bottleneck entirely—immediately dropping the bound to $$600$$ and proving *arbitrarily many* primes in bounded intervals.
 - **Polymath8b** combined Maynard–Tao with refined admissible tuples to reach the current unconditional benchmark:
 
 $$
@@ -182,21 +136,21 @@ Under the unproved **Elliott–Halberstam conjecture**, the same machinery drops
 
 In the Zhang–Maynard–Tao breakthrough, you don’t search directly for two primes $$\{n, n+2\}$$. You pick a **$$k$$-tuple** of shifts $$\mathcal{H} = \{h_1,\ldots,h_k\}$$ and hope that at least **two** of $$n+h_1,\ldots,n+h_k$$ are simultaneously prime infinitely often.
 
-For that even to be *possible*, $$\mathcal{H}$$ must be **admissible**: for every prime $$p$$, the shifts $$h_i \pmod p$$ must **miss at least one remainder** mod $$p$$. Otherwise, for *every* integer $$n$$, one of the $$n+h_i$$ is guaranteed to be divisible by $$p$$!
+For that even to be *possible*, $$\mathcal{H}$$ must be **admissible**: for every prime $$p$$, the shifts $$h_i \pmod p$$ must **miss at least one remainder** mod $$p$$. Otherwise, for *every* integer $$n$$, one of the $$n+h_i$$ is guaranteed to be divisible by $$p$$
 
 Let’s test two tiny 3-tuples by hand:
 
 1. **Test $$\mathcal{H}_1 = \{0, 2, 4\}$$:**
-   - Mod $$2$$: residues are $$\{0, 0, 0\}$$ — misses $$1 \pmod 2$$. (OK!)
-   - Mod $$3$$: residues are $$\{0, 2, 1\}$$ — covers **all three** remainders $$\{0,1,2\}$$!
+   - Mod $$2$$: residues are $$\{0, 0, 0\}$$ — misses $$1 \pmod 2$$. (OK.)
+   - Mod $$3$$: residues are $$\{0, 2, 1\}$$ — covers **all three** remainders $$\{0,1,2\}$$
    - **Verdict:** **Inadmissible.** For *every* $$n$$, one of $$n, n+2, n+4$$ is a multiple of $$3$$. The only prime triple of this shape is $$(3,5,7)$$; beyond that, it is dead forever.
 2. **Test $$\mathcal{H}_2 = \{0, 2, 6\}$$:**
-   - Mod $$2$$: residues are $$\{0, 0, 0\}$$ — misses $$1 \pmod 2$$. (OK!)
-   - Mod $$3$$: residues are $$\{0, 2, 0\}$$ — misses $$1 \pmod 3$$. (OK!)
-   - Any prime $$p \ge 5$$: there are only $$3$$ numbers in $$\mathcal{H}_2$$, so they can cover at most $$3 < p$$ remainders mod $$p$$. (Automatically OK!)
-   - **Verdict:** **Admissible!** Indeed, try $$n = 5 \to (5,7,11)$$, $$n = 11 \to (11,13,17)$$, $$n = 17 \to (17,19,23)$$.
+   - Mod $$2$$: residues are $$\{0, 0, 0\}$$ — misses $$1 \pmod 2$$. (OK.)
+   - Mod $$3$$: residues are $$\{0, 2, 0\}$$ — misses $$1 \pmod 3$$. (OK.)
+   - Any prime $$p \ge 5$$: there are only $$3$$ numbers in $$\mathcal{H}_2$$, so they can cover at most $$3 < p$$ remainders mod $$p$$. (Automatically OK.)
+   - **Verdict:** **Admissible.** Indeed, try $$n = 5 \to (5,7,11)$$, $$n = 11 \to (11,13,17)$$, $$n = 17 \to (17,19,23)$$.
 
-To get the bound $$H = 246$$, Polymath8b constructed an admissible **50-tuple** of width $$246$$ (from $$h_1 = 0$$ to $$h_{50} = 246$$). The Maynard–Tao sieve guarantees that for infinitely many $$n$$, at least **2** of those 50 shifted slots are prime—so their difference is at most $$246$$!
+To get the bound $$H = 246$$, Polymath8b constructed an admissible **50-tuple** of width $$246$$ (from $$h_1 = 0$$ to $$h_{50} = 246$$). The Maynard–Tao sieve guarantees that for infinitely many $$n$$, at least **2** of those 50 shifted slots are prime—so their difference is at most $$246$$
 
 ---
 
@@ -205,17 +159,17 @@ To get the bound $$H = 246$$, Polymath8b constructed an admissible **50-tuple** 
 How did mathematicians prove $$H = 246$$ when the parity barrier still blocks $$H = 2$$? Follow these four steps.
 
 #### Step 1: Trade "both are prime" for "at least 2 out of $$k$$ are prime"
-A sieve trying to prove twin primes ($$k = 2$$, tuple $$\{0, 2\}$$) has to verify that *both* $$n$$ and $$n+2$$ have exactly $$1$$ prime factor. The parity barrier blocks this directly. Instead, GPY, Zhang, and Maynard widen the target to a large admissible $$k$$-tuple $$\{n+h_1,\ldots,n+h_k\}$$. You no longer need *all* $$k$$ slots to be prime—you only need the weighted average number of primes in the tuple to exceed **$$1$$**!
+A sieve trying to prove twin primes ($$k = 2$$, tuple $$\{0, 2\}$$) has to verify that *both* $$n$$ and $$n+2$$ have exactly $$1$$ prime factor. The parity barrier blocks this directly. Instead, GPY, Zhang, and Maynard widen the target to a large admissible $$k$$-tuple $$\{n+h_1,\ldots,n+h_k\}$$. You no longer need *all* $$k$$ slots to be prime—you only need the weighted average number of primes in the tuple to exceed **$$1$$**.
 
 #### Step 2: Set up the weighted pigeonhole inequality
 Assign a nonnegative weight $$w(n) \ge 0$$ to each integer $$n$$ that rewards $$n$$ when $$n+h_1,\ldots,n+h_k$$ have few small prime factors. Compute the ratio
 $$
 \frac{\sum_{N < n \le 2N} \bigl(\text{number of primes among } n+h_1,\ldots,n+h_k\bigr)\, w(n)}{\sum_{N < n \le 2N} w(n)}.
 $$
-If this average is **strictly greater than $$1$$** for arbitrarily large $$N$$, then by the pigeonhole principle, infinitely many $$n$$ must contain **at least 2 primes** inside the window $$[n+h_1, n+h_k]$$!
+If this average is **strictly greater than $$1$$** for arbitrarily large $$N$$, then by the pigeonhole principle, infinitely many $$n$$ must contain **at least 2 primes** inside the window $$[n+h_1, n+h_k]$$
 
 #### Step 3: Why GPY fell a hair short—and how Maynard unlocked it
-GPY used a 1-dimensional weight depending only on the product $$\prod (n+h_i)$$. With the classical Bombieri–Vinogradov level of distribution $$\theta = 1/2$$, the GPY ratio topped out right at $$1$$—missing $$> 1$$ by an infinitesimal hair! Zhang (2013) pushed slightly past $$\theta = 1/2$$ for smooth moduli, nudging the ratio above $$1$$ for $$k \approx 3.5 \times 10^6$$. Months later, Maynard allowed the weights to depend *separately* on each factor $$n+h_i$$ (a multidimensional sieve). That boosted the ratio to $$\sim \frac{1}{2}\log k$$—which easily beats $$1$$ (and even beats any integer $$m$$!) as soon as $$k$$ is moderately large, using only classical Bombieri–Vinogradov!
+GPY used a 1-dimensional weight depending only on the product $$\prod (n+h_i)$$. With the classical Bombieri–Vinogradov level of distribution $$\theta = 1/2$$, the GPY ratio topped out right at $$1$$—missing $$> 1$$ by an infinitesimal hair. Zhang (2013) pushed slightly past $$\theta = 1/2$$ for smooth moduli, nudging the ratio above $$1$$ for $$k \approx 3.5 \times 10^6$$. Months later, Maynard allowed the weights to depend *separately* on each factor $$n+h_i$$ (a multidimensional sieve). That boosted the ratio to $$\sim \frac{1}{2}\log k$$—which easily beats $$1$$ (and even beats any integer $$m$$) as soon as $$k$$ is moderately large, using only classical Bombieri–Vinogradov.
 
 #### Step 4: Why $$k = 50$$ (width 246) works, yet $$k = 2$$ (width 2) stays locked
 For Maynard’s multidimensional ratio to beat $$1$$ unconditionally, you need $$k \ge 50$$—and the narrowest admissible 50-tuple has diameter $$246$$. Even if you assumed the full Elliott–Halberstam conjecture ($$\theta = 1$$), the parity barrier still prevents the ratio for a 2-tuple $$\{0,2\}$$ from crossing $$1$$: a 2-tuple is simply too tight for pure sieve weights to separate primes from semiprimes. Cracking gap $$2$$ will require a genuinely new idea beyond current sieve theory.
@@ -287,34 +241,7 @@ Numberphile’s Zhang and Maynard videos, Maynard’s Princeton colloquium, and 
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Full ranking and notes: `research/video-research/Twin_Prime_Conjecture/`.
-
-**Recommended order**
-
-1. **Orientation** — Numberphile, *Gaps between Primes* (Zhang story): [YouTube](https://www.youtube.com/watch?v=vkMXdShDdtY).  
-2. **Core popular** — Numberphile, *Twin Prime Conjecture* (James Maynard): [YouTube](https://www.youtube.com/watch?v=QKHKD8bRAro) · [page](https://www.numberphile.com/videos/twin-prime-conjecture).  
-3. **Research lecture** — Maynard, *Small Gaps Between Primes* (Princeton colloquium): [YouTube](https://www.youtube.com/watch?v=E-W47F9upkU).  
-4. **Written story** — Quanta (2013): [closing the prime gap](https://www.quantamagazine.org/mathematicians-team-up-on-twin-primes-conjecture-20131119/).  
-5. **Paper** — Maynard arXiv: [1311.4600](https://arxiv.org/abs/1311.4600).
-
-**After videos:** bounded gaps **proved**; twin primes (gap $$2$$) **open** as of 2026. Do not write “Zhang proved the twin prime conjecture.”
-
----
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/Twin_Prime_Conjecture/transcripts/` · status: `research/video-research/Twin_Prime_Conjecture/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/Twin_Prime_Conjecture_vkMXdShDdtY_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
 ## References
-
-Full bibliography: `research/video-research/Twin_Prime_Conjecture/references.md`.
 
 ### Papers and surveys
 
@@ -334,17 +261,9 @@ Full bibliography: `research/video-research/Twin_Prime_Conjecture/references.md`
 
 ### In this collection
 
-11. [Maynard Ch.2]({{ site.baseurl }}/contents/en/chapter02/02_09_Maynard_Primes/), [RH]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/), [Euclid]({{ site.baseurl }}/contents/en/chapter05/05_02_Euclid_Infinite_Primes/). Pack: `research/video-research/Twin_Prime_Conjecture/`.
-
 ---
 
-## Further directions
-
-- Writing prompt: twins vs Euclid; Zhang→Maynard→$$H=246$$; gap $$2$$ open / parity barrier.  
-- Studio: count twins vs Hardy–Littlewood integral—evidence, not proof.  
-- Read the [Maynard Fields essay]({{ site.baseurl }}/contents/en/chapter02/02_09_Maynard_Primes/) for multidimensional weights.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Gaps between Primes - Numberphile](https://www.youtube.com/watch?v=vkMXdShDdtY) — Numberphile, English. Watch first. “Gaps between Primes - Numberphile” orients the lesson’s aim: State the twin prime conjecture and give several twin prime pairs.
 - [Twin Prime Conjecture - Numberphile](https://www.youtube.com/watch?v=QKHKD8bRAro) — Numberphile, English. A second pass once the main claim is in view: State the twin prime conjecture and give several twin prime pairs.

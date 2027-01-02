@@ -9,50 +9,7 @@ categories:
 lesson_type: required
 ---
 
-In the early 1960s, two young mathematicians at Cambridge—Bryan Birch and Peter Swinnerton-Dyer—sat in front of EDSAC-2, a room-sized vacuum-tube computer that was one of the earliest electronic machines in the world. They were chasing a question as old as ancient Greece: given a cubic equation $$y^2 = x^3 + Ax + B$$, how can you tell whether it has *finitely many* or *infinitely many* rational solutions?
-
-Searching for rational solutions directly is brutally hard, because even the simplest solution can have numerators and denominators dozens of digits long. So they tried a clever detour: instead of hunting over all of $$\mathbb{Q}$$, they asked EDSAC-2 to count solutions modulo primes $$p = 2, 3, 5, 7, \ldots$$—a finite task computers handle effortlessly. Plotting the resulting data revealed an astonishing whisper: **curves with more rational points seemed to have systematically more solutions modulo $$p$$, and that abundance showed up directly in how deeply an analytic function vanished at $$s = 1$$!**
-
-That daring computational discovery became the **Birch and Swinnerton-Dyer (BSD) conjecture**, one of the Clay Millennium Prize Problems. It builds a breathtaking link between two worlds of an elliptic curve over $$\mathbb{Q}$$:
-
-- an **algebraic** invariant: the **rank** $$r$$ of its group of rational points;
-- an **analytic** invariant: the order of vanishing of its **$$L$$-function** at the central point $$s = 1$$.
-
-In slogan form: *special values of $$L$$-functions encode arithmetic.* Riemann’s zeta encodes the primes; BSD says an elliptic curve’s $$L$$-function encodes its rational points. Same music, different instrument—and for elliptic curves over $$\mathbb{Q}$$, the score is still unfinished.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Define an **elliptic curve** over $$\mathbb{Q}$$ at a working level (nonsingular Weierstrass cubic) and explain the chord-and-tangent group law.
-- State the **Mordell–Weil theorem**: $$E(\mathbb{Q})$$ is finitely generated, and identify the **rank** $$r$$ as the free part.
-- Explain how the **$$L$$-function** $$L(E,s)$$ is assembled from local mod-$$p$$ point counts, and why **modularity** supplies its analytic continuation.
-- State BSD: $$\operatorname{ord}_{s=1} L(E,s) = r$$, and outline the refined leading-coefficient formula (period, regulator, torsion, Tamagawa numbers, Sha).
-- Name major partial results: Coates–Wiles; Gross–Zagier / Kolyvagin for rank $$\le 1$$; computational checks; average-rank theorems (Bhargava et al.).
-- Distinguish elliptic-curve cryptography (ECC over finite fields) from the Millennium BSD problem (arithmetic over $$\mathbb{Q}$$).
-
-**Prerequisites.** Congruences and modular arithmetic; comfort with “group of points” as an algebraic structure. No algebraic geometry course is required.
-
-**Connections.** Pair with [Riemann Hypothesis]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/) ($$L$$-functions), [Number theory → cryptography]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/) (ECC), and [Fermat’s Last Theorem]({{ site.baseurl }}/contents/en/chapter05/05_08_Fermat_Last_Theorem/) (modularity / Wiles).
-
----
-
-## Key ideas: Algebraic Geometry, Arithmetic Geometry, and $$L$$-Functions
-
-To a university graduate trained in linear algebra and calculus, *algebraic geometry* and *arithmetic geometry* can sound intimidating—yet they rest on three approachable main parts:
-
-### 1. Algebraic Geometry
-Linear algebra studies solution sets of *degree-1* equations (lines, planes, subspaces). **Algebraic geometry** steps up to higher degrees: shapes defined by **polynomial equations** of degree 2, 3, or higher (circles $$x^2+y^2=1$$, cubics $$y^2 = x^3 + Ax + B$$, higher-dimensional varieties). Its signature strength is two-way translation—turning dry algebra into visual geometry (curvature, intersections, symmetry), and using algebra to compute geometric invariants exactly. Beyond pure math, it underpins robot kinematics, 3D computer vision, satellite error-correcting codes, and cryptography.
-
-### 2. Arithmetic Geometry & Diophantine Equations
-In ordinary geometry, we look for real points $$(x,y) \in \mathbb{R}^2$$ forming a smooth curve. **Arithmetic geometry** asks a vastly harder question: *which points on that curve have rational (or integer) coordinates?* For degree 2 (like the circle $$x^2+y^2=1$$), antiquity already solved the problem completely via Pythagorean triples. Stepping up just one degree to **degree 3**—elliptic curves—lands us straight at the frontier of modern mathematics, home to Fermat's Last Theorem and BSD.
-
-### 3. $$L$$-Functions and Modular Forms (The Analytic–Arithmetic Bridge)
-Because finding global rational points over $$\mathbb{Q}$$ is so difficult, mathematicians gather the finite point counts **modulo every prime $$p$$** into a single complex function—the **$$L$$-function** $$L(E,s)$$. Thanks to the **Modularity Theorem**, this $$L$$-function matches a highly symmetric analytic wave (a *modular form*), letting us extend it across the complex plane and inspect its behavior right at $$s = 1$$.
-
----
+Consider the elliptic curve $$E: y^2 = x^3 - 2$$. It has the integer point $$P = (3, 5)$$ since $$5^2 = 3^3 - 2$$; taking the tangent line at $$P$$ yields a new rational point $$2P = \left(\frac{129}{100}, -\frac{383}{1000}\right)$$, and repeated doubling generates infinitely many rational points. Modulo $$p = 5$$, testing $$x \in \{0,1,2,3,4\}$$ counts $$N_5 = \#E(\mathbb{F}_5) = 6$$ points (including the point at infinity). The **Birch and Swinnerton-Dyer (BSD) conjecture** predicts that assembling these finite counts $$N_p$$ into the $$L$$-function $$L(E, s)$$ determines the rank of the rational point group $$E(\mathbb{Q})$$.
 
 ## 1. Elliptic curves: equations before geometry jargon
 
@@ -99,7 +56,7 @@ Take $$E: y^2 = x^3 - 2$$ and spot the neat integer point $$P = (3, 5)$$, since 
    2P = \left(\frac{129}{100},\, -\frac{383}{1000}\right).
    $$
 
-Check it directly: $$\left(\frac{129}{100}\right)^3 - 2 = \frac{2\,146\,689 - 2\,000\,000}{1\,000\,000} = \frac{146\,689}{1\,000\,000} = \left(-\frac{383}{1000}\right)^2$$! Starting from a tiny integer point $$(3,5)$$, a single doubling explodes the denominator to 1,000—and repeating $$3P, 4P, \ldots$$ generates infinitely many rational points of rapidly growing height. (Another classic connection: the *congruent number problem*—which integers $$n$$ are areas of rational right triangles—turns out to ask whether $$y^2 = x^3 - n^2 x$$ has positive rank; e.g., $$n = 6$$ corresponds to the $$3\text{-}4\text{-}5$$ right triangle!)
+Check it directly: $$\left(\frac{129}{100}\right)^3 - 2 = \frac{2\,146\,689 - 2\,000\,000}{1\,000\,000} = \frac{146\,689}{1\,000\,000} = \left(-\frac{383}{1000}\right)^2$$ Starting from a tiny integer point $$(3,5)$$, a single doubling explodes the denominator to 1,000—and repeating $$3P, 4P, \ldots$$ generates infinitely many rational points of rapidly growing height. (Another classic connection: the *congruent number problem*—which integers $$n$$ are areas of rational right triangles—turns out to ask whether $$y^2 = x^3 - n^2 x$$ has positive rank; e.g., $$n = 6$$ corresponds to the $$3\text{-}4\text{-}5$$ right triangle.)
 
 ### Short video: Adding points on an elliptic curve: chord, tangent and Vieta
 
@@ -129,7 +86,7 @@ Computing $$r$$ is subtle—generators can have enormous height. A deep obstruct
 
 ### Worked Example 2: Counting Points Modulo $$p$$ by Hand on $$y^2 = x^3 - 2$$
 
-Finding rational points over $$\mathbb{Q}$$ is hard, but counting points **modulo a prime $$p$$** is finite and easy! Let us do $$p = 5$$ and $$p = 7$$ on $$E: y^2 = x^3 - 2$$:
+Finding rational points over $$\mathbb{Q}$$ is hard, but counting points **modulo a prime $$p$$** is finite and easy. Let us do $$p = 5$$ and $$p = 7$$ on $$E: y^2 = x^3 - 2$$:
 
 - **At $$p = 5$$** (squares mod 5 are $$0, 1, 4$$):
   - $$x=0 \implies x^3-2 \equiv 3 \pmod 5$$ (no square root: 0 points)
@@ -162,13 +119,13 @@ Look at a single good Euler factor when you substitute $$s = 1$$:
 $$
 \frac{1}{1 - a_p p^{-1} + p^{-1}} = \frac{p}{p + 1 - a_p} = \frac{p}{N_p}!
 $$
-Every factor is literally $$\frac{p}{N_p}$$! Whenever $$N_p$$ systematically exceeds $$p$$, each fraction $$\frac{p}{N_p}$$ is slightly less than $$1$$, and multiplying infinitely many numbers below $$1$$ drags $$L(E,s)$$ **down to 0 at $$s = 1$$**—the higher the rank, the faster it plunges to zero!
+Every factor is literally $$\frac{p}{N_p}$$ Whenever $$N_p$$ systematically exceeds $$p$$, each fraction $$\frac{p}{N_p}$$ is slightly less than $$1$$, and multiplying infinitely many numbers below $$1$$ drags $$L(E,s)$$ **down to 0 at $$s = 1$$**—the higher the rank, the faster it plunges to zero.
 
 #### Step 3: Modularity makes $$s = 1$$ rigorous
 The Euler product itself only converges for $$\operatorname{Re}(s) > 3/2$$, stopping short of $$s = 1$$. The **Modularity Theorem** (Wiles; Breuil–Conrad–Diamond–Taylor) proves that $$L(E,s)$$ equals the $$L$$-function of a weight-2 modular form, giving **analytic continuation** to the entire complex plane and a functional equation symmetric about $$s = 1$$.
 
 #### Step 4: Equality of two worlds (BSD)
-BSD conjectures that the heuristic from Step 2 is **exact**: the analytic order of vanishing at $$s = 1$$ does not merely correlate with the algebraic rank $$r$$—it equals $$r$$ identically!
+BSD conjectures that the heuristic from Step 2 is **exact**: the analytic order of vanishing at $$s = 1$$ does not merely correlate with the algebraic rank $$r$$—it equals $$r$$ identically.
 
 ---
 
@@ -218,7 +175,7 @@ The refined formula matters as much as the rank equality: it predicts not only *
 
 **Coates–Wiles (1977).** For curves with **complex multiplication (CM)**, Coates and Wiles proved BSD in the rank-0 case: $$L(E,1) \neq 0$$ implies only finitely many rational points.
 
-**Gross–Zagier and Heegner points (1986).** Gross and Zagier linked $$L'(E,1)$$ directly to the Néron–Tate height of a **Heegner point** constructed from modular forms. When $$L(E,1)=0$$ and $$L'(E,1)\ne 0$$, that point has nonzero height—explicitly constructing a rational point of infinite order!
+**Gross–Zagier and Heegner points (1986).** Gross and Zagier linked $$L'(E,1)$$ directly to the Néron–Tate height of a **Heegner point** constructed from modular forms. When $$L(E,1)=0$$ and $$L'(E,1)\ne 0$$, that point has nonzero height—explicitly constructing a rational point of infinite order.
 
 **Kolyvagin Euler systems (1988).** Euler systems built from Heegner points control Selmer groups and establish BSD (and finiteness of Sha) for all elliptic curves over $$\mathbb{Q}$$ of analytic rank 0 or 1.
 
@@ -275,34 +232,7 @@ Bhargava’s Abel exposition and Mazur’s Clay/CMSA lecture (2026) both emphasi
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Full ranking and notes: `research/video-research/Birch_Swinnerton_Dyer/`.
-
-**Recommended order**
-
-1. **Orientation** — Manjul Bhargava (Abel Prize), *What is the Birch-Swinnerton-Dyer Conjecture?*: [YouTube](https://www.youtube.com/watch?v=_-feKGb6-gc).  
-2. **Foundation** — Richard Borcherds, *BSD: Introduction*: [YouTube](https://www.youtube.com/watch?v=3vGiWK_ZyKs).  
-3. **Core research culture** — Barry Mazur, *About the Birch and Swinnerton–Dyer Conjecture* (Harvard CMSA / Clay lecture, 2026): [YouTube](https://www.youtube.com/watch?v=14-9iCoclFE) · [event page](https://cmsa.fas.harvard.edu/event/clay_2426/).  
-4. **Written official** — Clay BSD page: [claymath.org](https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/).  
-5. **Database studio** — [LMFDB](https://www.lmfdb.org/).
-
-**After videos:** modularity builds the stage; rank-$$\le 1$$ theorems are deep partial results; full BSD is **open** as of 2026. ECC does **not** wait on the prize.
-
----
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/Birch_Swinnerton_Dyer/transcripts/` · status: `research/video-research/Birch_Swinnerton_Dyer/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/Birch_Swinnerton_Dyer__-feKGb6-gc_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
 ## References
-
-Full bibliography: `research/video-research/Birch_Swinnerton_Dyer/references.md`.
 
 ### Official and books
 
@@ -321,17 +251,9 @@ Full bibliography: `research/video-research/Birch_Swinnerton_Dyer/references.md`
 
 ### In this collection
 
-10. [RH]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/), [Cryptography]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/), [FLT]({{ site.baseurl }}/contents/en/chapter05/05_08_Fermat_Last_Theorem/). Pack: `research/video-research/Birch_Swinnerton_Dyer/`.
-
 ---
 
-## Further directions
-
-- Writing prompt: rank equality, modularity as stage-setting, Gross–Zagier/Kolyvagin for rank $$\le 1$$, refined formula with Sha.  
-- Optional studio: LMFDB ranks 0 and 1—what BSD predicts for $$L(E,1)$$ and $$L'(E,1)$$.  
-- Stretch: class number formula as special-value sibling; twin primes as sieve neighbor in this chapter.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Manjul Bhargava: What is the Birch-Swinnerton-Dyer Conjecture, and what is known about it?](https://www.youtube.com/watch?v=_-feKGb6-gc) — The Abel Prize, English. Watch first. “Manjul Bhargava: What is the Birch-Swinnerton-Dyer Conjecture, and what is known about it?” orients the lesson’s aim: Define an elliptic curve over $$\mathbb{Q}$$ at a working level (nonsingular Weierstrass cubic) and say what the group law does in slogan form.
 - [Birch Swinnerton-Dyer conjecture: Introduction](https://www.youtube.com/watch?v=3vGiWK_ZyKs) — Richard E Borcherds, English. A second pass once the main claim is in view: Define an elliptic curve over $$\mathbb{Q}$$ at a working level (nonsingular Weierstrass cubic) and say what the group law does in slogan form.

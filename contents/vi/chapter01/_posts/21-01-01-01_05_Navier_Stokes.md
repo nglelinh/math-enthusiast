@@ -9,50 +9,7 @@ categories:
 lesson_type: required
 ---
 
-Buổi sáng, khi bạn rót một dòng sữa vào tách cà phê đen, những vệt trắng mượt mà lập tức cuộn thành vòng xoáy lớn, rồi vỡ ra thành hàng chục xoáy nhỏ hơn, rồi nhỏ hơn nữa cho tới khi hòa tan hoàn toàn. Từ dòng nước chảy xiết qua ghềnh đá, luồng khí nâng cánh máy bay nặng hàng trăm tấn, cho đến những cơn bão đại dương — tất cả đều tuân theo một bộ phương trình duy nhất ra đời từ thế kỷ 19: **hệ phương trình Navier–Stokes**.
-
-Về bản chất, đó chỉ là định luật II Newton $$F = ma$$ viết lại cho một chất lỏng nhớt không nén. Các kỹ sư tin dùng hệ phương trình này mỗi ngày để thiết kế tên lửa, dự báo thời tiết và mô phỏng dòng máu trong động mạch. Thế nhưng ẩn sau công cụ quen thuộc ấy lại là một trong những bài toán Thiên niên kỷ hóc búa nhất của Viện Clay: liệu mô hình toán học liên tục lý tưởng này có **luôn bảo đảm** giữ cho dòng chảy trơn tru mãi mãi khi xuất phát từ trạng thái êm đềm, hay có thể tự sinh ra một **điểm kỳ dị** — nơi vận tốc hoặc độ xoáy vọt lên vô hạn chỉ sau một khoảng thời gian hữu hạn?
-
-Câu hỏi ở đây **không** phải là "ta có chạy mô phỏng máy tính được không?". Bài học này sẽ tách rạch ròi giữa **thực hành kỹ thuật**, **nghiệm yếu Leray** và **bài toán chính quy Thiên niên kỷ**, đồng thời kết nối với những đột phá gần đây về nguồn gốc động học của phương trình chất lưu.
-
-**Mạch bài học:** Kiến thức cần nhớ → hệ phương trình & kiểm chứng tay dòng Poiseuille → bài toán Clay → những gì đã biết (2D, Leray) → phép tính đổi tỷ lệ siêu tới hạn 2D vs 3D & khung giải thích chậm → tiêu chí chính quy & Deng → kỹ thuật vs bài toán Clay.
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Viết hệ Navier–Stokes **không nén** (vận tốc và áp suất, ràng buộc $$\nabla\cdot u=0$$) và gọi tên các số hạng phi tuyến, nhớt, áp suất.
-- Phân biệt **việc dùng hệ Navier–Stokes trong kỹ thuật** với **bài toán chính quy Thiên niên kỷ**.
-- Giải thích sự khác nhau giữa nghiệm yếu **Leray** và nghiệm trơn cổ điển (có nghiệm yếu toàn cục không có nghĩa là có tính chính quy và tính duy nhất đầy đủ).
-- Phát biểu bài toán mở: tồn tại và duy nhất nghiệm trơn toàn cục trong 3 chiều, hoặc nghiệm bùng nổ (blow-up) sau thời gian hữu hạn từ dữ liệu trơn.
-- Kể một số kết quả từng phần: Beale–Kato–Majda; dữ liệu nhỏ và nghiệm mild; chính quy từng phần (Caffarelli–Kohn–Nirenberg); tính chính quy trong 2 chiều.
-- Liên hệ với [Yu Deng]({{ site.baseurl }}/contents/vi/chapter02/02_12_Deng_PDE/): suy ra mô hình liên tục từ lý thuyết động học là vấn đề **khác** với tính chính quy của hệ Navier–Stokes 3 chiều.
-- Tránh các lỗi phổ biến như "máy bay bay được nên Navier–Stokes đã được giải" hay "mô phỏng thấy bùng nổ là chứng minh".
-
-**Kiến thức cần có.** Giải tích nhiều biến; hiểu phương trình đạo hàm riêng như các định luật cân bằng địa phương. Không cần khóa học nâng cao về phương trình đạo hàm riêng; các định lý chỉ được nêu tên và ý chính.
-
-**Kết nối trong tuyển tập.** Bạn nên đọc kèm bài [Yu Deng]({{ site.baseurl }}/contents/vi/chapter02/02_12_Deng_PDE/) (nền tảng động học của chất lưu) và phần ứng dụng phương trình vi phân trong tuyển tập.
-
----
-
-## Kiến thức cần nhớ: Phương trình đạo hàm riêng (PDE) và Cơ học chất lưu là gì?
-
-Ở bậc đại học, bạn đã gặp **phương trình vi phân thường (ODE)** như $$y'(t) = -ky(t)$$, nơi đại lượng cần tìm chỉ phụ thuộc vào *một* biến (thời gian $$t$$). Thế nhưng thế giới vật lý tồn tại trong cả không gian lẫn thời gian: nhiệt độ, sóng âm, hay vận tốc nước đều là các **trường** phụ thuộc đồng thời vào vị trí $$(x,y,z)$$ và thời gian $$t$$. Ba phần chính sau đây giúp bạn hiểu toàn bộ bài toán Navier–Stokes:
-
-### 1. Phương trình đạo hàm riêng (PDE) và tính đặt chỉnh Hadamard
-PDE là ngôn ngữ mô tả mối liên hệ giữa tốc độ đổi theo thời gian ($$\partial_t$$) và độ dốc/độ cong theo không gian ($$\nabla, \Delta$$) của một trường. Các định luật nền tảng nhất của vật lý đều là PDE: truyền nhiệt, truyền sóng, hệ Maxwell, phương trình Schrödinger và Navier–Stokes. Khi viết ra một PDE, nhà toán học đặt ba câu hỏi của Hadamard về **tính đặt chỉnh (well-posedness)**: (1) Nghiệm có *tồn tại* không? (2) Có *duy nhất* không? (3) Có *trơn và ổn định* không?
-
-### 2. Giải tích hàm & Nghiệm yếu (Weak Solutions)
-Với PDE phi tuyến, sóng xung kích hay xoáy cực sắc có thể khiến đạo hàm thông thường không tồn tại tại một số điểm. Thay vì bó tay, các nhà toán học nhân phương trình với một hàm thử trơn $$\varphi$$ rồi tích phân từng phần để "đẩy đạo hàm" từ $$u$$ sang $$\varphi$$. Khái niệm **nghiệm yếu** (trong các không gian hàm Sobolev $$L^2, H^1$$) giúp chứng minh *sự tồn tại* dễ hơn nhiều — nhưng mở ra bài toán khó mới: liệu nghiệm yếu đó có thực sự khả vi trơn mượt không?
-
-### 3. Phép đổi tỷ lệ (Scaling) & Tính siêu tới hạn
-Một PDE thường có một phép co giãn không–thời gian giữ nguyên dạng phương trình. So sánh xem đại lượng bảo toàn (như tổng động năng) thay đổi thế nào dưới phép co giãn đó sẽ tiết lộ ngay bài toán là *dưới tới hạn* (dễ kiểm soát ở thang đo nhỏ), *tới hạn* (như Navier–Stokes 2D), hay **siêu tới hạn** (như Navier–Stokes 3D — nơi năng lượng hữu hạn mất quyền kiểm soát khi xoáy thu nhỏ về một điểm!).
-
-**Ứng dụng thực tiễn:** Dự báo thời tiết và khí hậu, thiết kế khí động lực học máy bay–ô tô, mô phỏng dòng máu tim mạch, tản nhiệt chip bán dẫn và đồ họa hiệu ứng khói–nước trong điện ảnh.
-
----
+Với một chất lỏng nhớt không nén có vận tốc $$u(x, t) \in \mathbb{R}^3$$, áp suất $$p(x, t)$$ và độ nhớt $$\nu > 0$$, chuyển động được mô tả bởi hệ phương trình Navier–Stokes: $$\partial_t u + (u\cdot\nabla)u = -\nabla p + \nu \Delta u$$ cùng điều kiện không nén $$\nabla \cdot u = 0$$. Câu hỏi Thiên niên kỷ của Viện Clay là: bắt đầu từ một trường vận tốc ban đầu trơn và suy giảm nhanh trong $$\mathbb{R}^3$$, liệu luôn tồn tại nghiệm trơn toàn cục theo mọi thời gian $$t \ge 0$$, hay năng lượng có thể dồn vào các thang đo nhỏ vô hạn để tạo kỳ dị trong thời gian hữu hạn?
 
 ## 1. Hệ phương trình (dạng không nén)
 
@@ -74,7 +31,7 @@ $$
 \frac{d}{dt}\,u(x(t), t) = \partial_t u + (u\cdot\nabla)u.
 $$
 
-Đó chính xác là vế trái của phương trình Navier–Stokes! Còn vế phải là tổng các lực tác dụng lên một đơn vị khối lượng chất lỏng:
+Đó chính xác là vế trái của phương trình Navier–Stokes. Còn vế phải là tổng các lực tác dụng lên một đơn vị khối lượng chất lỏng:
 
 - $$\partial_t u$$: tốc độ đổi vận tốc tại một điểm cố định trong không gian.  
 - $$(u\cdot\nabla)u$$: **số hạng đối lưu phi tuyến**; chất lỏng tự mang động lượng của chính nó trôi đi theo các đường dòng. Vì vận tốc $$u$$ nhân với đạo hàm $$\nabla u$$, đây là nguồn gốc toán học của hầu hết mọi khó khăn.  
@@ -89,11 +46,11 @@ $$
 
 1. **Điều kiện không nén:** $$\nabla\cdot u = \frac{\partial}{\partial x}\bigl(U(1-y^2)\bigr) + \frac{\partial}{\partial y}(0) = 0 + 0 = 0$$ ✓.
 2. **Số hạng gia tốc cục bộ:** $$\partial_t u = (0, 0)$$.
-3. **Số hạng đối lưu phi tuyến:** $$(u\cdot\nabla)u = u_x \partial_x u + u_y \partial_y u = U(1-y^2)\cdot(0,0) + 0\cdot\partial_y u = (0, 0)$$. (Số hạng phi tuyến rắc rối tự triệt tiêu sạch!)
+3. **Số hạng đối lưu phi tuyến:** $$(u\cdot\nabla)u = u_x \partial_x u + u_y \partial_y u = U(1-y^2)\cdot(0,0) + 0\cdot\partial_y u = (0, 0)$$. (Số hạng phi tuyến rắc rối tự triệt tiêu sạch.)
 4. **Số hạng nhớt:** $$\nu \Delta u = \bigl(\nu \partial_{yy}(U - Uy^2),\, 0\bigr) = (-2\nu U,\, 0)$$.
 5. **Gradient áp suất:** $$-\nabla p = -\bigl(\partial_x(-2\nu U x),\, \partial_y(-2\nu U x)\bigr) = (+2\nu U,\, 0)$$.
 
-Cộng vế phải: $$\nu\Delta u - \nabla p = (-2\nu U + 2\nu U,\, 0) = (0, 0) =$$ vế trái! Lực đẩy từ chênh lệch áp suất cân bằng tuyệt đối với ma sát nhớt. Ta giải được gọn gàng như vậy chỉ vì dòng chảy chảy thẳng nên số hạng phi tuyến $$(u\cdot\nabla)u$$ bằng 0; ngay khi dòng chảy xoáy cuộn trong 3D và $$(u\cdot\nabla)u \neq 0$$, mọi công thức đóng đều biến mất!
+Cộng vế phải: $$\nu\Delta u - \nabla p = (-2\nu U + 2\nu U,\, 0) = (0, 0) =$$ vế trái. Lực đẩy từ chênh lệch áp suất cân bằng tuyệt đối với ma sát nhớt. Ta giải được gọn gàng như vậy chỉ vì dòng chảy chảy thẳng nên số hạng phi tuyến $$(u\cdot\nabla)u$$ bằng 0; ngay khi dòng chảy xoáy cuộn trong 3D và $$(u\cdot\nabla)u \neq 0$$, mọi công thức đóng đều biến mất.
 
 Áp suất không phải một trường tự do độc lập như $$u$$: lấy divergence của phương trình động lượng, ta khôi phục được $$p$$ (sai khác một hằng số) qua một phương trình kiểu Poisson $$-\Delta p = \nabla\cdot((u\cdot\nabla)u)$$. Tính không nén là một ràng buộc; áp suất đóng vai trò nhân tử Lagrange tự điều chỉnh tức thời để giữ ràng buộc đó.
 
@@ -140,7 +97,7 @@ Các câu hỏi liên quan: **tính duy nhất** của nghiệm yếu Leray–Ho
 
 **Tồn tại trong thời gian ngắn.** Với dữ liệu trơn có divergence bằng 0, tồn tại nghiệm trơn duy nhất trên $$[0,T)$$, với $$T$$ phụ thuộc vào độ lớn của dữ liệu (trong không gian Sobolev hoặc Hölder phù hợp). Câu hỏi là: có phải luôn có $$T=\infty$$, hay với một số dữ liệu thì $$T$$ hữu hạn?
 
-**Hai chiều.** Tính chính quy toàn cục trong 2 chiều là kết quả cổ điển (Olga Ladyzhenskaya và cộng sự, thập niên 1950–1960). Lý do nằm ở cấu trúc hình học: hiện tượng **kéo giãn xoáy** (*vortex stretching*) không tồn tại trong mặt phẳng 2 chiều! Độ xoáy $$\omega=\nabla\times u$$ trong 2 chiều chỉ là một vô hướng thỏa phương trình vận chuyển–khuếch tán đơn giản, không có số hạng kéo giãn $$(\omega\cdot\nabla)u$$ như trong 3 chiều. Câu "Navier–Stokes 2 chiều chưa được giải" là sai; toàn bộ kịch tính của bài toán Thiên niên kỷ nằm ở **ba chiều**.
+**Hai chiều.** Tính chính quy toàn cục trong 2 chiều là kết quả cổ điển (Olga Ladyzhenskaya và cộng sự, thập niên 1950–1960). Lý do nằm ở cấu trúc hình học: hiện tượng **kéo giãn xoáy** (*vortex stretching*) không tồn tại trong mặt phẳng 2 chiều. Độ xoáy $$\omega=\nabla\times u$$ trong 2 chiều chỉ là một vô hướng thỏa phương trình vận chuyển–khuếch tán đơn giản, không có số hạng kéo giãn $$(\omega\cdot\nabla)u$$ như trong 3 chiều. Câu "Navier–Stokes 2 chiều chưa được giải" là sai; toàn bộ kịch tính của bài toán Thiên niên kỷ nằm ở **ba chiều**.
 
 **Leray (1934).** Jean Leray xây dựng **nghiệm yếu** toàn cục trong 3 chiều: các trường thỏa phương trình theo nghĩa phân bố, thỏa bất đẳng thức năng lượng và khớp với dữ liệu ban đầu theo một tôpô phù hợp. Như vậy sự tồn tại không phải là câu hỏi bỏ ngỏ. Điều còn mở là: nghiệm yếu ấy có thực sự trơn khi dữ liệu ban đầu trơn không; nó có duy nhất không; mọi nghiệm yếu có trùng với nghiệm cổ điển hay không.
 
@@ -150,7 +107,7 @@ Tóm lại: "đã biết có nghiệm yếu toàn cục; chưa biết bài toán
 
 ## 4. Vì sao tính chính quy trong 3 chiều khó
 
-### Ví dụ làm từng bước 2: Phép đổi tỷ lệ chỉ ra ranh giới sinh tử giữa 2D và 3D!
+### Ví dụ làm từng bước 2: Phép đổi tỷ lệ chỉ ra ranh giới sinh tử giữa 2D và 3D.
 
 Hệ Navier–Stokes không có ngoại lực sở hữu một đối xứng co giãn tuyệt đẹp: nếu $$u(x,t)$$ là một nghiệm trên $$\mathbb{R}^d$$, thì với mọi hệ số $$\lambda > 0$$, hàm đổi tỷ lệ
 
@@ -158,17 +115,17 @@ $$
 u_\lambda(x, t) = \lambda\, u(\lambda x, \lambda^2 t)
 $$
 
-cũng là một nghiệm chính xác! Bây giờ hãy tính xem **động năng toàn phần** $$E(u_\lambda) = \frac{1}{2}\int_{\mathbb{R}^d} \vert u_\lambda(x,t) \vert^2 \, dx$$ thay đổi ra sao bằng phép đổi biến tích phân năm nhất $$y = \lambda x \implies dx = \lambda^{-d}\,dy$$:
+cũng là một nghiệm chính xác. Bây giờ hãy tính xem **động năng toàn phần** $$E(u_\lambda) = \frac{1}{2}\int_{\mathbb{R}^d} \vert u_\lambda(x,t) \vert^2 \, dx$$ thay đổi ra sao bằng phép đổi biến tích phân năm nhất $$y = \lambda x \implies dx = \lambda^{-d}\,dy$$:
 
 $$
 E(u_\lambda) = \frac{1}{2} \int_{\mathbb{R}^d} \lambda^2 \vert u(\lambda x, \lambda^2 t)\vert^2 \, dx = \frac{1}{2}\,\lambda^{2-d} \int_{\mathbb{R}^d} \vert u(y, \tau)\vert^2 \, dy = \lambda^{2-d}\, E(u).
 $$
 
 Hãy nhìn chằm chằm vào số mũ **$$2 - d$$**:
-- **Trong 2 chiều ($$d = 2$$):** $$\lambda^{2-2} = \lambda^0 = 1$$! Động năng **bất biến tỷ lệ** — dù một xoáy có co nhỏ lại gấp 1.000 lần (đặt $$\lambda = 1000$$), nó vẫn phải tốn *nguyên vẹn* một lượng năng lượng như cũ để duy trì cường độ. Kho năng lượng hữu hạn ban đầu đủ sức khóa chặt mọi điểm kỳ dị!
-- **Trong 3 chiều ($$d = 3$$):** $$\lambda^{2-3} = \lambda^{-1}$$! Nếu bạn nén một xoáy vào vùng nhỏ hơn 1.000 lần ($$\lambda = 1000$$, vận tốc cực đại tăng gấp 1.000 lần!), động năng mà nó tiêu tốn lại **giảm đi 1.000 lần** ($$E(u_\lambda) = 10^{-3} E(u)$$)!!
+- **Trong 2 chiều ($$d = 2$$):** $$\lambda^{2-2} = \lambda^0 = 1$$ Động năng **bất biến tỷ lệ** — dù một xoáy có co nhỏ lại gấp 1.000 lần (đặt $$\lambda = 1000$$), nó vẫn phải tốn *nguyên vẹn* một lượng năng lượng như cũ để duy trì cường độ. Kho năng lượng hữu hạn ban đầu đủ sức khóa chặt mọi điểm kỳ dị.
+- **Trong 3 chiều ($$d = 3$$):** $$\lambda^{2-3} = \lambda^{-1}$$ Nếu bạn nén một xoáy vào vùng nhỏ hơn 1.000 lần ($$\lambda = 1000$$, vận tốc cực đại tăng gấp 1.000 lần.), động năng mà nó tiêu tốn lại **giảm đi 1.000 lần** ($$E(u_\lambda) = 10^{-3} E(u)$$).
 
-Đó chính xác là ý nghĩa của từ **siêu tới hạn (supercritical)**: trong 3 chiều, một giọt nước có tổng năng lượng bé xíu vẫn có đủ "ngân sách năng lượng" để nuôi một xoáy nhỏ li ti có vận tốc vọt lên vô hạn!
+Đó chính xác là ý nghĩa của từ **siêu tới hạn (supercritical)**: trong 3 chiều, một giọt nước có tổng năng lượng bé xíu vẫn có đủ "ngân sách năng lượng" để nuôi một xoáy nhỏ li ti có vận tốc vọt lên vô hạn.
 
 ### Giải thích: Vì sao có nghiệm yếu toàn cục (1934) mà bài toán Clay vẫn mở?
 
@@ -176,10 +133,10 @@ Hãy nhìn chằm chằm vào số mũ **$$2 - d$$**:
 Trong 3 chiều, độ nhớt $$\nu \Delta u$$ cố gắng làm phẳng vận tốc, nhưng cơ chế **kéo giãn xoáy** $$(\omega\cdot\nabla)u$$ lại kéo dài và bóp mảnh các ống xoáy — hệt như vận động viên trượt băng thu hai tay sát người để xoay nhanh hơn. Xoáy càng mạnh lại càng tự kéo giãn mình mạnh hơn.
 
 #### Bước 2: Bất đẳng thức năng lượng chỉ cho ta "nghiệm yếu"
-Nhờ tổng năng lượng $$E(t)$$ bị chặn (và tích phân $$\int \vert \nabla u \vert^2$$ hữu hạn), Jean Leray (1934) chứng minh được luôn tồn tại một **nghiệm yếu** kéo dài mãi mãi tới $$t = \infty$$. Nhưng điều kiện tích phân bình phương hữu hạn vẫn cho phép hàm $$u$$ bị "nhọn vọt lên vô hạn" tại một vài điểm cô lập!
+Nhờ tổng năng lượng $$E(t)$$ bị chặn (và tích phân $$\int \vert \nabla u \vert^2$$ hữu hạn), Jean Leray (1934) chứng minh được luôn tồn tại một **nghiệm yếu** kéo dài mãi mãi tới $$t = \infty$$. Nhưng điều kiện tích phân bình phương hữu hạn vẫn cho phép hàm $$u$$ bị "nhọn vọt lên vô hạn" tại một vài điểm cô lập.
 
 #### Bước 3: Bức tường siêu tới hạn cắt đứt lập luận nâng cấp độ trơn
-Để chứng minh nghiệm yếu Leray thực sự trơn (không có điểm nổ), ta cần khống chế vận tốc cực đại $$\|u\|_{L^\infty}$$ hoặc độ xoáy cực đại $$\|\omega\|_{L^\infty}$$. Nhưng phép tính đổi tỷ lệ $$E(u_\lambda) = \lambda^{-1} E(u)$$ ở trên cho thấy: mọi ước lượng chỉ dựa vào định luật bảo toàn năng lượng đều mất tác dụng ở thang đo vi mô!
+Để chứng minh nghiệm yếu Leray thực sự trơn (không có điểm nổ), ta cần khống chế vận tốc cực đại $$\|u\|_{L^\infty}$$ hoặc độ xoáy cực đại $$\|\omega\|_{L^\infty}$$. Nhưng phép tính đổi tỷ lệ $$E(u_\lambda) = \lambda^{-1} E(u)$$ ở trên cho thấy: mọi ước lượng chỉ dựa vào định luật bảo toàn năng lượng đều mất tác dụng ở thang đo vi mô.
 
 #### Bước 4: Ranh giới giữa mô phỏng số và định lý liên tục
 Mô phỏng chảy rối trên siêu máy tính hoạt động trên lưới hữu hạn (nên không thể phóng to mãi về kích thước $$0$$). Vì vậy, dù mô phỏng có chạy êm hay bị "tràn số", nó đều không trả lời được câu hỏi giải tích của Viện Clay.
@@ -194,7 +151,7 @@ So sánh với [Collatz]({{ site.baseurl }}/contents/vi/chapter01/01_07_Collatz_
 
 **Dữ liệu nhỏ.** Nếu dữ liệu ban đầu đủ nhỏ (chẳng hạn vận tốc nhỏ hoặc độ nhớt $$\nu$$ rất lớn) trong một không gian tới hạn phù hợp thì có nghiệm trơn toàn cục. Dữ liệu lớn mới là vấn đề: về nguyên tắc, số hạng phi tuyến có thể dồn năng lượng vào các thang đo nhỏ.
 
-**Chính quy từng phần.** Với các nghiệm yếu phù hợp, **Caffarelli–Kohn–Nirenberg (1982)** (dựa trên công trình của Scheffer) chứng minh một kết quả kinh điển: nếu có điểm kỳ dị trong không–thời gian 4 chiều $$(x,y,z,t)$$, thì tập hợp tất cả các điểm kỳ dị đó có **chiều Hausdorff parabolic $$\le 1$$** — nghĩa là chúng thậm chí không thể tạo thành một đường cong liên tục theo thời gian! Đây là một định lý chính quy sâu sắc, nhưng tập "nhỏ" vẫn **chưa** chứng minh được là tập rỗng.
+**Chính quy từng phần.** Với các nghiệm yếu phù hợp, **Caffarelli–Kohn–Nirenberg (1982)** (dựa trên công trình của Scheffer) chứng minh một kết quả kinh điển: nếu có điểm kỳ dị trong không–thời gian 4 chiều $$(x,y,z,t)$$, thì tập hợp tất cả các điểm kỳ dị đó có **chiều Hausdorff parabolic $$\le 1$$** — nghĩa là chúng thậm chí không thể tạo thành một đường cong liên tục theo thời gian. Đây là một định lý chính quy sâu sắc, nhưng tập "nhỏ" vẫn **chưa** chứng minh được là tập rỗng.
 
 **Các mốc khác** (chỉ cần biết tên): Ladyzhenskaya, Prodi, Serrin; nghiệm mild của Kato; kỹ thuật tích phân lồi (convex integration) và tính không duy nhất cho các nghiệm *yếu hơn* (liên hệ với giả thuyết Onsager về phương trình Euler). Đây là lĩnh vực phát triển nhanh; cần đọc các bài phổ thông một cách thận trọng.
 
@@ -221,7 +178,7 @@ Hướng nghiên cứu về tính chính quy của Luis Caffarelli (biên tự d
 | Chi phí tính toán theo số Reynolds khi giải đủ các xoáy | Ước lượng giải tích và khả năng bùng nổ |
 | Kiểm chứng bằng thí nghiệm | Chứng minh trong không gian hàm |
 
-Cả hai đều quan tâm đến sự truyền năng lượng qua nhiều thang đo, nhưng chỉ một bên là bài toán Clay. Câu "Navier–Stokes đã được giải vì phần mềm ANSYS chạy được" là sai về bản chất toán học; ngược lại, câu "máy bay không nên bay vì bài toán Clay còn mở" cũng sai nốt với thực tế kỹ thuật!
+Cả hai đều quan tâm đến sự truyền năng lượng qua nhiều thang đo, nhưng chỉ một bên là bài toán Clay. Câu "Navier–Stokes đã được giải vì phần mềm ANSYS chạy được" là sai về bản chất toán học; ngược lại, câu "máy bay không nên bay vì bài toán Clay còn mở" cũng sai nốt với thực tế kỹ thuật.
 
 **Mô phỏng số trực tiếp (DNS)** cố gắng giải hệ Navier–Stokes đến tận thang đo nhớt nhỏ nhất; chi phí tính toán tăng rất nhanh theo số Reynolds (cỡ $$\mathrm{Re}^3$$). **LES và RANS** dùng mô hình gần đúng cho các thang đo nhỏ. Thành công rực rỡ về kỹ thuật không trả lời câu hỏi của Viện Clay.
 
@@ -240,19 +197,6 @@ Trong [cuộc trò chuyện với Big Think](https://www.youtube.com/watch?v=OOM
 
 ---
 
-## Hiểu lầm thường gặp
-
-| Khẳng định | Sửa lại |
-|------------|-----|
-| "Navier–Stokes chưa được giải nên máy bay không được bay." | Mô hình kỹ thuật cùng thực nghiệm vẫn hoạt động tốt; Viện Clay hỏi về một định lý thuần túy về tồn tại và chính quy. |
-| "Ai đó mô phỏng được bùng nổ là bài toán đã xong." | Mô phỏng không phải chứng minh cho phương trình liên tục. |
-| "Deng đã giải bài toán Navier–Stokes." | Deng có bước tiến trong việc suy ra phương trình từ lý thuyết động học; tính chính quy 3 chiều vẫn còn mở. |
-| "2 chiều và 3 chiều cũng như nhau." | Tính chính quy trong 2 chiều đã biết; 3 chiều mới là trường hợp khó. |
-| "Leray đã giải xong vì có nghiệm toàn cục." | Đó là nghiệm yếu; tính chính quy và tính duy nhất đầy đủ vẫn còn mở. |
-| "Bài toán Clay là về cách chọn bước lưới tối ưu." | Không; đây là câu hỏi về lý thuyết giải tích của phương trình đạo hàm riêng. |
-
----
-
 ## Từ các bài giảng: hướng bùng nổ (Tao) và hướng chính quy (Caffarelli)
 
 Video của Numberphile (Crawford), bài giảng của Caffarelli cho Viện Clay và bài giảng Einstein của Tao bổ sung các ý sau:
@@ -265,34 +209,7 @@ Video của Numberphile (Crawford), bài giảng của Caffarelli cho Viện Cla
 
 ---
 
-## Nguồn video (bộ tư liệu nghiên cứu video)
-
-Đánh giá: `research/video-research/Navier_Stokes/`.
-
-**Thứ tự gợi ý**
-
-1. **Định hướng** — Numberphile, *Navier-Stokes Equations* (Crawford): [YouTube](https://www.youtube.com/watch?v=ERBVFcutl3M).  
-2. **Trực giác** — vcubingx, *The million dollar equation*: [YouTube](https://www.youtube.com/watch?v=Ra7aQlenTb8).  
-3. **Nền tảng** — Caffarelli, bài giảng của Viện Clay về Navier–Stokes: [YouTube](https://www.youtube.com/watch?v=ta6Q70y6YVU).  
-4. **Nghiên cứu** — Tao, *Can NS Blow Up in Finite Time?*: [YouTube](https://www.youtube.com/watch?v=DgmuGqeRTto).  
-5. **Văn bản gốc** — Fefferman, bản PDF: [navierstokes.pdf](https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf) · [Clay](https://www.claymath.org/millennium/navier-stokes-equation/).
-
-**Sau khi xem:** thành công của tính toán chất lưu không phải định lý Clay. Nghiệm yếu không phải nghiệm trơn. Tình trạng năm 2026: **còn mở**.
-
----
-
-
-### Phụ đề và khung hình (trích xuất hàng loạt)
-
-Phụ đề và các đoạn theo thời gian: `research/video-research/Navier_Stokes/transcripts/` · trạng thái: `research/video-research/Navier_Stokes/TRANSCRIPT_STATUS.md` · tổng hợp: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Frame mẫu video]({{ site.baseurl }}/img/video_research/nonflagships/Navier_Stokes_ERBVFcutl3M_thumb.jpg)
-
-*Hình. Khung hình mẫu từ video chính (xem bộ tư liệu để biết mốc thời gian).*
-
 ## Tài liệu
-
-Danh sách URL: `research/video-research/Navier_Stokes/references.md`.
 
 1. Clay — [NS](https://www.claymath.org/millennium/navier-stokes-equation/) · Fefferman PDF: https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf  
 2. Robinson — [survey](https://royalsocietypublishing.org/rsta/article/378/2174/20190526/111659/The-Navier-Stokes-regularity-problem).  
@@ -302,16 +219,11 @@ Danh sách URL: `research/video-research/Navier_Stokes/references.md`.
 6. Caffarelli: https://www.youtube.com/watch?v=ta6Q70y6YVU  
 7. Tao: https://www.youtube.com/watch?v=DgmuGqeRTto  
 7b. Tao trên Big Think (sáu phần chính; bài toán hai vật và ba vật): https://www.youtube.com/watch?v=OOMx2BHHWtE  
-8. [Yu Deng]({{ site.baseurl }}/contents/vi/chapter02/02_12_Deng_PDE/). Bộ tư liệu: `research/video-research/Navier_Stokes/`.
 
 ---
-
-## Hướng đi tiếp
-
-Có thể chọn làm đề tài cho bài **A3**. Bài thực hành: xem chuỗi truyền năng lượng của Kolmogorov như một *lập luận gần đúng*, không phải chứng minh. Đọc bài Deng để hiểu "từ hạt đến mô hình liên tục", rồi giữ rõ ranh giới giữa kỹ thuật và bài toán Clay.
 
 ## Video tham khảo
 
 - **Xem trước:** [Navier-Stokes Equations - Numberphile](https://www.youtube.com/watch?v=ERBVFcutl3M) — Numberphile, tiếng Anh. Giới thiệu hệ phương trình và bài toán giải thưởng một triệu đô la; nên xem trước khi đọc bài.
 - [The million dollar equation (Navier-Stokes equations)](https://www.youtube.com/watch?v=Ra7aQlenTb8) — vcubingx, tiếng Anh. Giải thích trực quan từng số hạng của phương trình; nên xem sau khi đã nắm ý chính của bài.
-- [Luis Caffarelli, Navier-Stokes existence and smoothness](https://www.youtube.com/watch?v=ta6Q70y6YVU) — Clay Mathematics Institute, tiếng Anh. Xem thêm sau hai video trên, để nghe phát biểu bài toán từ góc nhìn của một chuyên gia về tính chính quy.
+- [Luis Caffarelli, Navier-Stokes existence and smoothness](https://www.youtube.com/watch?v=ta6Q70y6YVU) — Clay Mathematics Institute, tiếng Anh. Xem thêm sau hai video trên, để nghe phát biểu bài toán từ cách tiếp cận của một chuyên gia về tính chính quy.

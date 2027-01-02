@@ -9,53 +9,7 @@ categories:
 lesson_type: required
 ---
 
-Đầu thập niên 1960, tại Đại học Cambridge, hai nhà toán học trẻ Bryan Birch và Peter Swinnerton-Dyer ngồi trước cỗ máy tính điện tử EDSAC-2 to bằng cả một căn phòng — một trong những cỗ máy tính sớm nhất thế giới. Họ đang đuổi theo một câu hỏi cổ xưa từ thời Hy Lạp: cho một phương trình bậc ba dạng $$y^2 = x^3 + Ax + B$$, làm sao biết nó có *hữu hạn* hay *vô hạn* nghiệm là các phân số hữu tỷ?
-
-Tìm nghiệm hữu tỷ trực tiếp cực kỳ gian nan, bởi nghiệm nhỏ nhất đôi khi có tử số và mẫu số dài hàng chục chữ số. Thế nên họ thử một mẹo khác: thay vì tìm nghiệm trên toàn bộ tập số hữu tỷ $$\mathbb{Q}$$, họ nhờ máy tính đếm số nghiệm theo phép chia lấy dư modulo từng số nguyên tố $$p = 2, 3, 5, 7, \ldots$$ — việc mà máy tính làm rất nhanh. Khi vẽ biểu đồ dữ liệu thu được, một tiếng thì thầm kỳ lạ hiện ra từ những con số: **những đường cong càng có nhiều nghiệm hữu tỷ thì dường như cũng có nhiều nghiệm modulo $$p$$ hơn mức trung bình, và mức độ dư dả ấy lại hiện lên rõ mồn một ở cách một hàm giải tích chạm vào số 0!**
-
-Khám phá thực nghiệm táo bạo đó đã trở thành **Giả thuyết Birch–Swinnerton-Dyer (BSD)** — một trong bảy bài toán Thiên niên kỷ của Viện Clay. BSD dựng một cây cầu ngoạn mục nối hai bờ tưởng chừng cách biệt của một đường cong elliptic trên $$\mathbb{Q}$$:
-
-- một bất biến **đại số**: **hạng** của nhóm các điểm hữu tỷ (đếm xem có bao nhiêu nghiệm hữu tỷ độc lập sinh ra toàn bộ kho nghiệm);
-- một bất biến **giải tích**: bậc triệt tiêu của **hàm $$L$$** gắn với đường cong tại điểm trung tâm $$s=1$$.
-
-Ý chính của BSD cùng chung một tinh thần sâu sắc với Giả thuyết Riemann: *giá trị đặc biệt của một hàm giải tích có thể "ghi nhớ" những bí mật số học tinh vi nhất.* Bài này không giả sử bạn đã học hình học đại số; chúng ta sẽ cùng đi từ trực giác hình học đến phát biểu chính xác, xem vì sao tính modular là bước ngoặt, và phân định rõ ranh giới giữa BSD với mật mã đường cong elliptic.
-
-**Mạch bài học:** Kiến thức cần nhớ → đường cong elliptic & ví dụ nhân đôi điểm bằng tay → đếm nghiệm modulo $$p$$ bằng tay & hàm $$L$$ → khung giải thích chậm nối cục bộ với toàn cục → phát biểu BSD → vì sao khó & kết quả từng phần → ECC vs BSD.
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Định nghĩa **đường cong elliptic** trên $$\mathbb{Q}$$ ở mức đủ dùng (đường bậc ba dạng Weierstrass không kỳ dị).
-- Phát biểu **định lý Mordell–Weil**: $$E(\mathbb{Q})$$ hữu hạn sinh; tách thành phần hạng và phần xoắn.
-- Giải thích **hạng** $$r$$ đo phần tự do của nhóm điểm hữu tỷ (có bao nhiêu điểm cấp vô hạn độc lập).
-- Phát biểu phần hạng của BSD: $$r$$ bằng bậc triệt tiêu của $$L(E,s)$$ tại $$s=1$$; nêu tóm tắt công thức cho hệ số dẫn đầu (chu kỳ, regulator, phần xoắn, số Tamagawa, $$\vert Ш \vert$$).
-- Giải thích vì sao **tính modular** quan trọng để định nghĩa và thác triển $$L(E,s)$$.
-- Kể ít nhất một kết quả từng phần: Coates–Wiles; Gross–Zagier / Kolyvagin; các tiến bộ về phân bố hạng (Bhargava và cộng sự, ở mức biết tên).
-- Phân biệt mật mã đường cong elliptic (ECC, dùng nhóm điểm hữu hạn trên trường hữu hạn) với BSD (số học trên $$\mathbb{Q}$$).
-
-**Kiến thức cần có.** Đồng dư modulo; hiểu "nhóm điểm" như một cấu trúc đại số. Không cần học hình học đại số. Biết sơ qua về hàm zeta từ [bài Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/) sẽ có ích, nhưng không bắt buộc.
-
-**Kết nối trong tuyển tập.** Bài này nối trực tiếp với [Giả thuyết Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/) (hàm $$L$$ và không điểm) và đối chiếu với [Mật mã ECC]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/) (đường cong elliptic trong thực tế).
-
----
-
-## Kiến thức cần nhớ: Hình học đại số, Hình học số học và Hàm $$L$$ là gì?
-
-Với người tốt nghiệp đại học đã quen đại số tuyến tính và giải tích, cụm từ *hình học đại số* hay *hình học số học* nghe có vẻ trừu tượng, nhưng thực ra chúng đứng trên ba phần chính rất dễ nắm:
-
-### 1. Hình học đại số (Algebraic Geometry) là gì?
-Ở đại học, đại số tuyến tính nghiên cứu nghiệm của hệ phương trình *bậc nhất* (đường thẳng, mặt phẳng, không gian con). **Hình học đại số** bước lên bậc cao hơn: nghiên cứu các hình hình học sinh bởi **phương trình đa thức** bậc hai, bậc ba, bậc cao hơn nữa (như đường tròn $$x^2+y^2=1$$, đường cong bậc ba $$y^2 = x^3 + Ax + B$$, hay các mặt cong nhiều chiều). Ý chính là hai chiều qua lại: biến bài toán đại số thành hình ảnh hình học có độ cong, giao điểm, đối xứng; rồi dùng đại số tính chính xác những đặc trưng đó. Ngoài toán thuần túy, ngành này là nền tảng của động học cánh tay robot, thị giác máy tính (tái dựng 3D), mã sửa lỗi vệ tinh và mật mã.
-
-### 2. Hình học số học (Arithmetic Geometry) & Phương trình Diophantine
-Trong hình học thông thường, ta tìm nghiệm thực $$(x,y) \in \mathbb{R}^2$$ (tạo thành đường cong liên tục). **Hình học số học** đặt một câu hỏi tinh tế và khó hơn gấp bội: *trên đường cong liên tục ấy, có những điểm nào mà tọa độ $$x, y$$ đều là số hữu tỷ (hoặc số nguyên)?* Với bậc 2 (đường tròn $$x^2+y^2=1$$), ta đã hiểu trọn vẹn từ thời cổ đại qua bộ ba Pythagoras. Bước sang bậc 3 — tức **đường cong elliptic** — ta chạm ngay vào biên giới tri thức nhân loại: câu hỏi đếm nghiệm hữu tỷ trên đường bậc 3 dẫn trực tiếp tới Định lý lớn Fermat và giả thuyết BSD!
-
-### 3. Hàm $$L$$ và Dạng modular (Liên kết Giải tích – Số học)
-Khi bài toán đếm nghiệm hữu tỷ trên $$\mathbb{Q}$$ quá khó, các nhà toán học gom số nghiệm **modulo từng số nguyên tố $$p$$** lại thành một hàm biến phức duy nhất gọi là **hàm $$L$$** (họ hàng gần của hàm zeta Riemann). Nhờ **Định lý Modular**, hàm $$L$$ này khớp với một **dạng modular** (sóng có đối xứng cao), cho phép mở rộng lên toàn mặt phẳng phức để ta "soi" giá trị và đạo hàm của nó tại tâm $$s = 1$$.
-
----
+Xét đường cong elliptic $$E: y^2 = x^3 - 2$$. Ta thấy ngay một điểm nguyên $$P = (3, 5)$$ vì $$5^2 = 3^3 - 2$$; kẻ tiếp tuyến tại $$P$$ cắt lại đường cong cho điểm hữu tỷ mới $$2P = \left(\frac{129}{100}, -\frac{383}{1000}\right)$$, và việc nhân đôi tiếp tục tạo ra vô hạn điểm hữu tỷ. Nếu giảm phương trình xuống modulo $$p = 5$$, ta chỉ cần thử năm giá trị $$x \in \{0,1,2,3,4\}$$ để đếm số điểm $$N_5 = \#E(\mathbb{F}_5) = 6$$ (kể cả điểm vô cực). **Giả thuyết Birch và Swinnerton-Dyer (BSD)** dự đoán rằng các số đếm hữu hạn $$N_p$$ khi ghép thành hàm $$L(E, s)$$ xác định đúng hạng (số điểm sinh độc lập) của nhóm điểm hữu tỷ $$E(\mathbb{Q})$$.
 
 ## 1. Đường cong elliptic và điểm hữu tỷ
 
@@ -67,7 +21,7 @@ $$
 
 với $$A,B\in\mathbb{Q}$$ và biệt thức $$\Delta = -16(4A^3 + 27B^2) \neq 0$$ (điều kiện "không kỳ dị", bảo đảm đường cong trơn mượt, không có điểm nhọn hay tự cắt).
 
-Điều kỳ diệu khiến đường cong bậc ba trở thành "ngôi sao" của hình học số học là: tập các điểm hữu tỷ $$E(\mathbb{Q})$$, cùng với một **điểm ở vô cùng** $$\mathcal{O}$$ (đóng vai trò số 0), tạo thành một **nhóm abel** với **phép cộng dây cung–tiếp tuyến**. Quy tắc hình học cực kỳ đẹp mắt: kẻ đường thẳng đi qua hai điểm hữu tỷ $$P, Q$$; vì phương trình là bậc ba, đường thẳng này sẽ cắt đường cong tại đúng một điểm thứ ba $$R$$ (cũng có tọa độ hữu tỷ!); lấy đối xứng $$R$$ qua trục hoành $$x$$, ta được tổng $$P + Q$$. (Nếu $$P = Q$$, ta dùng tiếp tuyến tại $$P$$ để tính $$2P$$.)
+Điều đáng chú ý khiến đường cong bậc ba trở thành "ngôi sao" của hình học số học là: tập các điểm hữu tỷ $$E(\mathbb{Q})$$, cùng với một **điểm ở vô cùng** $$\mathcal{O}$$ (đóng vai trò số 0), tạo thành một **nhóm abel** với **phép cộng dây cung–tiếp tuyến**. Quy tắc hình học cực kỳ đẹp mắt: kẻ đường thẳng đi qua hai điểm hữu tỷ $$P, Q$$; vì phương trình là bậc ba, đường thẳng này sẽ cắt đường cong tại đúng một điểm thứ ba $$R$$ (cũng có tọa độ hữu tỷ.); lấy đối xứng $$R$$ qua trục hoành $$x$$, ta được tổng $$P + Q$$. (Nếu $$P = Q$$, ta dùng tiếp tuyến tại $$P$$ để tính $$2P$$.)
 
 ### Ví dụ làm từng bước 1: Nhân đôi một điểm hữu tỷ trên $$y^2 = x^3 - 2$$
 
@@ -84,7 +38,7 @@ $$
 2P = \left(\frac{129}{100},\, -\frac{383}{1000}\right).
 $$
 
-Kiểm tra trực tiếp: $$\left(\frac{129}{100}\right)^3 - 2 = \frac{2\,146\,689 - 2\,000\,000}{1\,000\,000} = \frac{146\,689}{1\,000\,000} = \left(-\frac{383}{1000}\right)^2$$! Chỉ từ một điểm nguyên nhỏ xíu $$(3,5)$$, phép cộng hình học lập tức đẻ ra một nghiệm hữu tỷ mới với mẫu số lên tới 1.000 — và cứ tiếp tục tính $$3P, 4P, \ldots$$ ta sinh ra vô hạn nghiệm hữu tỷ có độ phức tạp tăng vọt. (Một bài toán cổ điển nổi tiếng khác — *bài toán số đồng dư*: số nguyên dương $$n$$ nào là diện tích của một tam giác vuông có ba cạnh hữu tỷ? — hóa ra tương đương chính xác với câu hỏi đường cong elliptic $$y^2 = x^3 - n^2 x$$ có điểm hữu tỷ cấp vô hạn hay không! Chẳng hạn $$n=6$$ tương ứng với tam giác vuông $$3\text{-}4\text{-}5$$ kinh điển.)
+Kiểm tra trực tiếp: $$\left(\frac{129}{100}\right)^3 - 2 = \frac{2\,146\,689 - 2\,000\,000}{1\,000\,000} = \frac{146\,689}{1\,000\,000} = \left(-\frac{383}{1000}\right)^2$$ Chỉ từ một điểm nguyên nhỏ xíu $$(3,5)$$, phép cộng hình học lập tức đẻ ra một nghiệm hữu tỷ mới với mẫu số lên tới 1.000 — và cứ tiếp tục tính $$3P, 4P, \ldots$$ ta sinh ra vô hạn nghiệm hữu tỷ có độ phức tạp tăng vọt. (Một bài toán cổ điển nổi tiếng khác — *bài toán số đồng dư*: số nguyên dương $$n$$ nào là diện tích của một tam giác vuông có ba cạnh hữu tỷ? — hóa ra tương đương chính xác với câu hỏi đường cong elliptic $$y^2 = x^3 - n^2 x$$ có điểm hữu tỷ cấp vô hạn hay không. Chẳng hạn $$n=6$$ tương ứng với tam giác vuông $$3\text{-}4\text{-}5$$ kinh điển.)
 
 <div class="textbook-theorem" markdown="1">
 **Định lý Mordell–Weil.** Dù tập nghiệm có thể vô hạn, cấu trúc đại số của nó lại gọn gàng đáng kinh ngạc — $$E(\mathbb{Q})$$ luôn là một **nhóm hữu hạn sinh**:
@@ -98,7 +52,7 @@ $$
 
 **Tính hạng là việc khó.** Tìm được *một* điểm hữu tỷ có thể đã rất khó (có những đường cong mà nghiệm đơn giản nhất có tọa độ dài hàng chục chữ số); chứng minh rằng *không còn điểm độc lập ẩn nào nữa* còn khó hơn nhiều. Nhóm **Tate–Shafarevich** $$Ш(E/\mathbb{Q})$$ đo sự thất bại của nguyên lý địa phương–toàn cục trong các nhóm Selmer; nó là trở ngại chính cho các thuật toán tính hạng. Tính hữu hạn của $$Ш$$ đã được chứng minh trong nhiều trường hợp quan trọng gắn với BSD, nhưng không phải là điều "đã biết luôn hữu hạn ngay từ đầu".
 
-Với ví dụ $$y^2=x^3-2$$ ở trên, vì $$P=(3,5)$$ có cấp vô hạn nên hạng ít nhất bằng 1 (thực tế đúng bằng 1). BSD sẽ *dự đoán* hạng từ dáng điệu giải tích của hàm $$L$$, đôi khi trước cả khi ta tìm nổi các phần tử sinh!
+Với ví dụ $$y^2=x^3-2$$ ở trên, vì $$P=(3,5)$$ có cấp vô hạn nên hạng ít nhất bằng 1 (thực tế đúng bằng 1). BSD sẽ *dự đoán* hạng từ dáng điệu giải tích của hàm $$L$$, đôi khi trước cả khi ta tìm nổi các phần tử sinh.
 
 ### Video ngắn: Cộng điểm trên đường cong elliptic: dây cung, tiếp tuyến và Viète
 
@@ -122,7 +76,7 @@ Video dài khoảng 4 phút 5 giây. Nội dung: tam giác vuông hữu tỷ di�
 
 ### Ví dụ làm từng bước 2: Đếm nghiệm modulo $$p$$ bằng tay trên $$y^2 = x^3 - 2$$
 
-Tìm điểm hữu tỷ trên $$\mathbb{Q}$$ là bài toán toàn cục cực khó, nhưng đếm điểm **modulo một số nguyên tố $$p$$** thì hoàn toàn hữu hạn và làm được ngay bằng bút chì! Hãy thử trên chính $$E: y^2 = x^3 - 2$$ với $$p = 5$$ và $$p = 7$$:
+Tìm điểm hữu tỷ trên $$\mathbb{Q}$$ là bài toán toàn cục cực khó, nhưng đếm điểm **modulo một số nguyên tố $$p$$** thì hoàn toàn hữu hạn và làm được ngay bằng bút chì. Hãy thử trên chính $$E: y^2 = x^3 - 2$$ với $$p = 5$$ và $$p = 7$$:
 
 - **Tại $$p = 5$$** (các số chính phương modulo 5 là $$0, 1, 4$$):
   - $$x=0 \implies x^3-2 \equiv 3 \pmod 5$$ (không chính phương: 0 nghiệm)
@@ -155,13 +109,13 @@ Hãy thử thay hình thức $$s = 1$$ vào từng nhân tử Euler tốt của 
 $$
 \frac{1}{1 - a_p p^{-1} + p^{-1}} = \frac{p}{p + 1 - a_p} = \frac{p}{N_p}!
 $$
-Mỗi nhân tử đúng bằng tỷ số $$\frac{p}{N_p}$$! Nếu $$N_p$$ thường xuyên lớn hơn $$p$$, từng phân số $$\frac{p}{N_p}$$ sẽ nhỏ hơn $$1$$, và khi nhân vô hạn số nhỏ hơn $$1$$ lại với nhau, tích có xu hướng **tụt mạnh về 0 tại $$s = 1$$**! Hạng $$r$$ càng lớn, sức kéo về 0 càng mạnh — tương ứng bậc triệt tiêu tại $$s = 1$$ càng cao!
+Mỗi nhân tử đúng bằng tỷ số $$\frac{p}{N_p}$$ Nếu $$N_p$$ thường xuyên lớn hơn $$p$$, từng phân số $$\frac{p}{N_p}$$ sẽ nhỏ hơn $$1$$, và khi nhân vô hạn số nhỏ hơn $$1$$ lại với nhau, tích có xu hướng **tụt mạnh về 0 tại $$s = 1$$**. Hạng $$r$$ càng lớn, sức kéo về 0 càng mạnh — tương ứng bậc triệt tiêu tại $$s = 1$$ càng cao.
 
 #### Bước 3: Thác triển giải tích nhờ Định lý Modular
-Vấn đề kỹ thuật là tích Euler ban đầu chỉ hội tụ khi $$\operatorname{Re}(s) > 3/2$$, chưa chạm tới $$s = 1$$! Bước ngoặt lịch sử là **Định lý Modular** (Wiles, Taylor–Wiles, Breuil–Conrad–Diamond–Taylor): mọi đường cong elliptic trên $$\mathbb{Q}$$ đều gắn với một **dạng modular**, nhờ đó $$L(E, s)$$ thác triển giải tích được lên toàn mặt phẳng phức và có phương trình hàm đối xứng qua tâm $$s = 1$$. Lúc này giá trị $$L(E, 1)$$ và các đạo hàm $$L'(E,1), L''(E,1), \ldots$$ hoàn toàn xác định!
+Vấn đề kỹ thuật là tích Euler ban đầu chỉ hội tụ khi $$\operatorname{Re}(s) > 3/2$$, chưa chạm tới $$s = 1$$ Bước ngoặt lịch sử là **Định lý Modular** (Wiles, Taylor–Wiles, Breuil–Conrad–Diamond–Taylor): mọi đường cong elliptic trên $$\mathbb{Q}$$ đều gắn với một **dạng modular**, nhờ đó $$L(E, s)$$ thác triển giải tích được lên toàn mặt phẳng phức và có phương trình hàm đối xứng qua tâm $$s = 1$$. Lúc này giá trị $$L(E, 1)$$ và các đạo hàm $$L'(E,1), L''(E,1), \ldots$$ hoàn toàn xác định.
 
 #### Bước 4: Đẳng thức giữa hai thế giới (Phát biểu BSD)
-Giả thuyết BSD khẳng định trực giác ở Bước 2 là **chính xác tuyệt đối**: bậc của không điểm tại $$s = 1$$ không chỉ "tương quan" với hạng $$r$$, mà **bằng đúng $$r$$**!
+Giả thuyết BSD khẳng định trực giác ở Bước 2 là **chính xác tuyệt đối**: bậc của không điểm tại $$s = 1$$ không chỉ "tương quan" với hạng $$r$$, mà **bằng đúng $$r$$**.
 
 So sánh với hàm zeta Riemann: $$\zeta(s)$$ "ghi nhớ" số nguyên tố qua tích Euler; $$L(E,s)$$ "ghi nhớ" số học của $$E$$. RH hỏi về *vị trí* các không điểm của zeta; BSD hỏi về **bậc triệt tiêu** (và hệ số dẫn đầu) của $$L(E,\cdot)$$ tại *một điểm đặc biệt* $$s=1$$.
 
@@ -214,7 +168,7 @@ BSD **chưa** được chứng minh đầy đủ. Nhưng "còn mở" không có 
 
 - **Kiểm tra bằng tính toán.** Bảng của Cremona và cơ sở dữ liệu LMFDB ghi lại hạng, phần xoắn và giá trị đặc biệt của $$L$$ cho hàng triệu đường cong elliptic. Với một số lượng khổng lồ đường cong, hạng giải tích và hạng đại số khớp nhau hoàn toàn, và công thức chính xác hóa khớp với độ chính xác rất cao khi kiểm soát được Ш. Đây là bằng chứng mạnh, nhưng không phải chứng minh tổng quát.  
 - **Coates–Wiles (1977).** Với một lớp đường cong có **phép nhân phức (CM)**, Coates và Wiles chứng minh kết quả kiểu BSD trong trường hợp hạng 0: nếu $$L(E,1) \neq 0$$ thì không có điểm cấp vô hạn.  
-- **Gross–Zagier và điểm Heegner (1986).** Gross và Zagier lập công thức liên hệ trực tiếp đạo hàm $$L'(E,1)$$ với độ cao Néron–Tate của một điểm đặc biệt dựng từ dạng modular gọi là **điểm Heegner**. Nhờ đó, khi $$L(E,1)=0$$ nhưng $$L'(E,1)\ne 0$$, điểm Heegner có độ cao khác 0 — ta *dựng ra được ngay* một điểm hữu tỷ cấp vô hạn!  
+- **Gross–Zagier và điểm Heegner (1986).** Gross và Zagier lập công thức liên hệ trực tiếp đạo hàm $$L'(E,1)$$ với độ cao Néron–Tate của một điểm đặc biệt dựng từ dạng modular gọi là **điểm Heegner**. Nhờ đó, khi $$L(E,1)=0$$ nhưng $$L'(E,1)\ne 0$$, điểm Heegner có độ cao khác 0 — ta *dựng ra được ngay* một điểm hữu tỷ cấp vô hạn.  
 - **Hệ Euler của Kolyvagin (1988).** Hệ Euler dựng từ các điểm Heegner giúp kiểm soát chặt nhóm Selmer và hoàn tất chứng minh phần hạng của BSD (cùng tính hữu hạn của Ш) cho mọi đường cong trên $$\mathbb{Q}$$ có hạng giải tích 0 hoặc 1.
 
 Kết hợp Gross–Zagier và Kolyvagin, ta đã có một lý thuyết ngoạn mục cho toàn bộ trường hợp **hạng giải tích ≤ 1**. Tuy nhiên, khi hạng giải tích $$\ge 2$$, điểm Heegner tự động bị triệt tiêu và công cụ này không còn tạo ra điểm sinh nữa — đó là lý do trường hợp hạng cao vẫn là bức tường lớn.
@@ -249,19 +203,6 @@ Hàm zeta Riemann chứa thông tin về số nguyên tố; hàm $$L$$ của đ�
 
 ---
 
-## Hiểu lầm thường gặp
-
-| Khẳng định | Sửa lại |
-|------------|-----|
-| "Đường cong elliptic là đường elip." | Hai đối tượng khác nhau; tên gọi "elliptic" có nguồn gốc lịch sử (liên quan đến tích phân tính chu vi hình elip). |
-| "BSD là về việc vẽ đường cong." | BSD là về số học của điểm hữu tỷ và giải tích của hàm $$L$$. |
-| "Có tính modular là xong BSD." | Tính modular cho phép thác triển $$L$$; đẳng thức về hạng vẫn còn mở. |
-| "Tính hạng dễ: tìm được điểm là xong." | Tìm và chứng minh đã có đủ phần tử sinh có thể cực khó; Ш và độ cao đều ảnh hưởng. |
-| "ECC không an toàn cho đến khi BSD được chứng minh." | ECC dùng nhóm trên trường hữu hạn; nó không phụ thuộc vào bài toán Thiên niên kỷ trên $$\mathbb{Q}$$. |
-| "Hạng giải tích bằng 0 nghĩa là không có điểm hữu tỷ." | Dự đoán là không có điểm hữu tỷ *cấp vô hạn*; điểm xoắn vẫn có thể tồn tại. |
-
----
-
 ## Từ các bài giảng: trường hợp hạng ≤ 1 cho ta gì, BSD đầy đủ còn thiếu gì
 
 Bhargava (Giải Abel) và Mazur (Clay/CMSA 2026) đều nhấn mạnh cách phân lớp sau:
@@ -274,34 +215,7 @@ Bhargava (Giải Abel) và Mazur (Clay/CMSA 2026) đều nhấn mạnh cách ph�
 
 ---
 
-## Nguồn video (bộ tư liệu nghiên cứu video)
-
-Đánh giá: `research/video-research/Birch_Swinnerton_Dyer/`.
-
-**Thứ tự gợi ý**
-
-1. **Định hướng** — Bhargava (Giải Abel), *What is the BSD Conjecture?*: [YouTube](https://www.youtube.com/watch?v=_-feKGb6-gc).  
-2. **Nền tảng** — Borcherds, *BSD: Introduction*: [YouTube](https://www.youtube.com/watch?v=3vGiWK_ZyKs).  
-3. **Cách nhìn nghiên cứu** — Mazur, *About BSD* (CMSA/Clay 2026): [YouTube](https://www.youtube.com/watch?v=14-9iCoclFE).  
-4. **Trang của Viện Clay** — [BSD Millennium](https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/).  
-5. **Thực hành với dữ liệu** — [LMFDB](https://www.lmfdb.org/).
-
-**Sau khi xem:** tính modular tạo nền tảng; các định lý cho hạng $$\le 1$$ là kết quả từng phần sâu sắc; BSD đầy đủ vẫn **còn mở**. ECC **không** phải chờ giải thưởng của Viện Clay.
-
----
-
-
-### Phụ đề và khung hình (trích xuất hàng loạt)
-
-Phụ đề và các đoạn theo thời gian: `research/video-research/Birch_Swinnerton_Dyer/transcripts/` · trạng thái: `research/video-research/Birch_Swinnerton_Dyer/TRANSCRIPT_STATUS.md` · tổng hợp: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Frame mẫu video]({{ site.baseurl }}/img/video_research/nonflagships/Birch_Swinnerton_Dyer__-feKGb6-gc_thumb.jpg)
-
-*Hình. Khung hình mẫu từ video chính (xem bộ tư liệu để biết mốc thời gian).*
-
 ## Tài liệu
-
-Danh sách URL: `research/video-research/Birch_Swinnerton_Dyer/references.md`.
 
 1. Clay — [BSD](https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/) · [BSD at 25](https://www.claymath.org/lectures/the-birch-swinnerton-dyer-conjecture-a-millennium-prize-problem-at-25/).  
 2. Silverman; Silverman–Tate.  
@@ -310,16 +224,11 @@ Danh sách URL: `research/video-research/Birch_Swinnerton_Dyer/references.md`.
 5. Bhargava: https://www.youtube.com/watch?v=_-feKGb6-gc  
 6. Borcherds: https://www.youtube.com/watch?v=3vGiWK_ZyKs  
 7. Mazur: https://www.youtube.com/watch?v=14-9iCoclFE  
-8. [Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/), [Mật mã]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/). Bộ tư liệu: `research/video-research/Birch_Swinnerton_Dyer/`.
 
 ---
-
-## Hướng đi tiếp
-
-Có thể chọn làm đề tài cho bài **A3**. So sánh ECC và BSD: "cùng công cụ, khác câu hỏi". Về mặt giải tích: đọc lại phần hàm $$L$$ trong bài Riemann. Về mặt đại số: thử tìm vài điểm trên một đường cong Weierstrass trước khi bàn về $$L$$.
 
 ## Video tham khảo
 
 - **Xem trước:** [Manjul Bhargava: What is the Birch-Swinnerton-Dyer Conjecture, and what is known about it?](https://www.youtube.com/watch?v=_-feKGb6-gc) — The Abel Prize, tiếng Anh. Bhargava giới thiệu giả thuyết BSD và những gì đã biết; nên xem trước khi đọc bài.
 - [Birch Swinnerton-Dyer conjecture: Introduction](https://www.youtube.com/watch?v=3vGiWK_ZyKs) — Richard E Borcherds, tiếng Anh. Bài giảng nhập môn có nhiều chi tiết kỹ thuật hơn; nên xem sau khi đã nắm ý chính của bài.
-- [Barry Mazur &#124; About the Birch and Swinnerton–Dyer Conjecture](https://www.youtube.com/watch?v=14-9iCoclFE) — Harvard CMSA, tiếng Anh. Xem thêm sau hai video trên, để nghe góc nhìn của Mazur về giả thuyết.
+- [Barry Mazur &#124; About the Birch and Swinnerton–Dyer Conjecture](https://www.youtube.com/watch?v=14-9iCoclFE) — Harvard CMSA, tiếng Anh. Xem thêm sau hai video trên, để nghe cách tiếp cận của Mazur về giả thuyết.

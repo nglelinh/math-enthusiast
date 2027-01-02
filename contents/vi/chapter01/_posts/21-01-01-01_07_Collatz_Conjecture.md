@@ -8,52 +8,15 @@ categories:
 - chapter01
 lesson_type: required
 ---
-
 Hãy chơi một trò chơi số học chỉ gồm đúng hai dòng luật: chọn một số nguyên dương bất kỳ; nếu là số chẵn thì chia đôi, nếu là số lẻ thì nhân ba rồi cộng một. Cứ lặp đi lặp lại mãi.
 
-Thử với số $$6$$: $$6 \to 3 \to 10 \to 5 \to 16 \to 8 \to 4 \to 2 \to 1$$ — êm ả rơi về số 1 sau 8 bước. Bây giờ thử số $$27$$ xem sao! Thay vì đi xuống ngay, số $$27$$ nhỏ bé bỗng vọt lên $$82 \to 41 \to 124 \to \cdots$$, leo điên cuồng lên tận đỉnh **9.232** như một hạt mưa đá bị cuốn lên xuống trong đám mây giông, rồi mới chịu rơi dần về số 1 sau đúng **111 bước**! Câu hỏi mang tên **Giả thuyết Collatz** (hay bài toán $$3x+1$$) chỉ hỏi một điều duy nhất: *có phải mọi số nguyên dương, không trừ một số nào, cuối cùng đều rơi vào vòng lặp $$4 \to 2 \to 1$$ hay không?*
+Thử với số $$6$$: $$6 \to 3 \to 10 \to 5 \to 16 \to 8 \to 4 \to 2 \to 1$$ — êm ả rơi về số 1 sau 8 bước. Bây giờ thử số $$27$$ xem sao. Thay vì đi xuống ngay, số $$27$$ nhỏ bé bỗng vọt lên $$82 \to 41 \to 124 \to \cdots$$, leo điên cuồng lên tận đỉnh **9.232** như một hạt mưa đá bị cuốn lên xuống trong đám mây giông, rồi mới chịu rơi dần về số 1 sau đúng **111 bước**. Câu hỏi mang tên **Giả thuyết Collatz** (hay bài toán $$3x+1$$) chỉ hỏi một điều duy nhất: *có phải mọi số nguyên dương, không trừ một số nào, cuối cùng đều rơi vào vòng lặp $$4 \to 2 \to 1$$ hay không?*
 
 Nghe như một bài tập lớp 3, nhưng nó là chiếc bẫy khét tiếng nhất của toán học hiện đại. Người ta kể rằng nhà toán học huyền thoại Paul Erdős từng lắc đầu cảnh báo: *"Toán học có lẽ vẫn chưa sẵn sàng cho những bài toán như thế này"*; còn Jeffrey Lagarias thì ví nó như một căn bệnh dễ lây trong giới nghiên cứu vì ai cũng tưởng mình sắp giải được.
 
 Trong tuyển tập Math Enthusiast, Collatz đóng hai vai trò thú vị: ở trang Chương 1 này, nó là **ví dụ mẫu kinh điển về một bài toán mở sơ cấp**, giúp bạn phân biệt sắc nét giữa bằng chứng tính toán và chứng minh toán học; còn ở [bài thực hành Chương 7]({{ site.baseurl }}/contents/vi/chapter07/07_09_Explore_Iteration/), nó là sân chơi mặc định cho bài **A5**, nơi bạn làm thí nghiệm số học có phương pháp (chứ không phải đi "chứng minh Collatz trong hồ sơ học tập").
 
 **Mạch bài học:** Kiến thức cần nhớ → quy tắc & ví dụ tính tay quỹ đạo $$N=7, 9$$ → thời gian dừng → kiểm tra so với chứng minh → phép tính kỳ vọng lực hút $$3/4$$ & chu trình âm $$-5$$ → ánh xạ Syracuse → khung giải thích chậm định lý Tao (2019) → vì sao khó & hiểu lầm thường gặp.
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Phát biểu ánh xạ Collatz $$T$$ và giả thuyết rằng mọi số nguyên dương đều rơi vào chu trình $$4\to 2\to 1$$.
-- Tính quỹ đạo và **thời gian dừng toàn phần** (total stopping time) cho các số ban đầu nhỏ; mô tả kiểu dao động "lên xuống" điển hình.
-- Giải thích vì sao việc máy tính kiểm tra đến những số cực lớn chỉ là **bằng chứng**, không phải chứng minh.
-- Kể một loại kết quả từng phần: lập luận xác suất gần đúng; mật độ của tập các số về được 1; các ràng buộc về chu trình; bài tổng quan của Lagarias để bắt đầu đọc.
-- Phát biểu ngắn gọn **định lý "hầu hết" của Tao (2019)** và giải thích vì sao nó **không** phải chứng minh đầy đủ giả thuyết Collatz.
-- Phân biệt ánh xạ chuẩn $$T$$ với dạng **rút gọn / Syracuse** khi so sánh các nguồn tài liệu.
-- Dùng Collatz làm đề tài **A5** mà không tuyên bố đã giải được; phân biệt trang Chương 1 (giải thích) với bài thực hành Chương 7 (thí nghiệm).
-- Tránh các lỗi phổ biến như "đã kiểm tra đến $$10^{20}$$ nên đúng", "Tao đã giải Collatz", "dãy số là ngẫu nhiên", hay tin đồn trên mạng về việc bác bỏ giả thuyết.
-
-**Kiến thức cần có.** Số nguyên và tính chẵn lẻ. Không cần giải tích; chỉ cần quen với việc lặp lại một phép toán và đọc đồ thị là đủ cho bài thực hành.
-
-**Kết nối trong tuyển tập.** Bài này đi liền với [Bài thực hành về phép lặp Collatz]({{ site.baseurl }}/contents/vi/chapter07/07_09_Explore_Iteration/), đối chiếu bài học "kiểm tra không phải chứng minh" với [Giả thuyết Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/), và so sánh về độ sơ cấp lẫn độ sâu với [Số nguyên tố sinh đôi]({{ site.baseurl }}/contents/vi/chapter01/01_06_Twin_Prime_Conjecture/).
-
----
-
-## Kiến thức cần nhớ: Hệ động lực rời rạc, Lý thuyết Ergodic và Số học $$p$$-adic là gì?
-
-Collatz phát biểu bằng số học tiểu học, nhưng muốn hiểu những kết quả nghiên cứu sâu nhất về nó, bạn cần nhìn thấy ba phần chính toán học đứng phía sau:
-
-### 1. Hệ động lực rời rạc (Discrete Dynamical Systems)
-Ở đại học, bạn từng gặp các dãy truy hồi tuyến tính (như dãy Fibonacci) hay xích Markov. **Hệ động lực rời rạc** tổng quát hóa ý tưởng đó: cho một tập trạng thái $$X$$ và một ánh xạ $$f: X \to X$$, ta lặp $$x_{k+1} = f(x_k)$$ và hỏi về **số phận dài hạn** của quỹ đạo: nó hội tụ về điểm bất động, rơi vào chu trình tuần hoàn, chạy ra vô cùng, hay hỗn loạn nhạy cảm với điều kiện đầu?
-
-### 2. Lý thuyết Ergodic & Hai kiểu "mật độ" xác suất
-Khi không thể theo dõi *từng* quỹ đạo riêng lẻ, các nhà toán học chuyển sang hỏi về hành vi của **"hầu hết mọi quỹ đạo"**. Để đo tỷ lệ của một tập con $$A \subset \mathbb{N}$$, có hai thước đo phổ biến:
-- **Mật độ tự nhiên:** $$\lim_{X\to\infty} \frac{\#(A \cap [1,X])}{X}$$ (đếm đều mọi số từ 1 đến $$X$$).
-- **Mật độ logarit:** $$\lim_{X\to\infty} \frac{1}{\log X}\sum_{n \in A,\, n \le X} \frac{1}{n}$$ (gán trọng số $$1/n$$ — thước đo mà Terence Tao đã dùng năm 2019!).
-
-### 3. Sự xung đột cơ số 2 và cơ số 3 (Số học $$2$$-adic / $$3$$-adic)
-Phép chia $$n/2$$ cực kỳ "hiền" trong hệ nhị phân (chỉ dịch bỏ một số 0 ở cuối), còn phép $$3n+1$$ lại gắn với cấu trúc chia dư theo lũy thừa của $$3$$ (vành $$\mathbb{Z}/3^k\mathbb{Z}$$). Sự pha trộn giữa cấu trúc nhị phân và tam phân phá hủy hầu hết các bất biến đại số thông thường — đây cũng là nguồn gốc các ứng dụng của hệ động lực rời rạc trong **bộ sinh số giả ngẫu nhiên, lý thuyết hỗn độn (chaos) và bài toán dừng (halting problem)** trong khoa học máy tính.
 
 ---
 
@@ -85,7 +48,7 @@ Có những phát biểu tương đương nói về việc đi đến số 1, ho
 
 **Thời gian dừng.** *Thời gian dừng toàn phần* của $$n$$ thường được hiểu là số bước cho đến khi chạm 1 (hoặc vào chu trình tầm thường); hãy cố định định nghĩa chính xác một lần trong báo cáo A5 của bạn. *Thời gian dừng* đôi khi lại chỉ số bước cho đến khi có một giá trị nhỏ hơn $$n$$. Hãy dùng thuật ngữ nhất quán trong toàn bộ hồ sơ học tập.
 
-**Số ban đầu 27.** Quỹ đạo của 27 nổi tiếng vì leo lên tận 9.232 rồi mới về 1 sau 111 bước (theo ánh xạ $$T$$). Trong khi đó, hai người hàng xóm ngay cạnh nó là $$26$$ (10 bước) và $$28$$ (18 bước) lại rơi về 1 cực nhanh! Hiện tượng "số nhỏ mà đi cực xa, hàng xóm sát nhau mà số phận khác hẳn" là trực quan đầu tiên khiến ta thấy bài toán không hề đơn giản.
+**Số ban đầu 27.** Quỹ đạo của 27 nổi tiếng vì leo lên tận 9.232 rồi mới về 1 sau 111 bước (theo ánh xạ $$T$$). Trong khi đó, hai người hàng xóm ngay cạnh nó là $$26$$ (10 bước) và $$28$$ (18 bước) lại rơi về 1 cực nhanh. Hiện tượng "số nhỏ mà đi cực xa, hàng xóm sát nhau mà số phận khác hẳn" là trực quan đầu tiên khiến ta thấy bài toán không hề đơn giản.
 
 ---
 
@@ -97,11 +60,9 @@ Có những phát biểu tương đương nói về việc đi đến số 1, ho
 
 Hãy theo dõi quỹ đạo Collatz của số 97: nó leo lên 9232 rồi mới rơi về 1 sau 118 bước. Sự đi xuống cuối cùng không nhất thiết đơn điệu, và chưa ai chứng minh được điều đó đúng với mọi số bắt đầu.
 
-
 ### Tự tay thử: Theo dõi quỹ đạo Collatz bất kỳ
 
 <div class="mex-explainer" data-mex="collatz" data-lang="vi"></div>
-
 
 ## 2. Quỹ đạo, thời gian dừng và thời gian dừng toàn phần
 
@@ -125,7 +86,7 @@ Hai đại lượng cổ điển dùng để ghi chép:
   $$
   9 \xrightarrow{1} 28 \xrightarrow{2} 14 \xrightarrow{3} \mathbf{7} \to \cdots \xrightarrow{19} \mathbf{1}.
   $$
-  - **Thời gian dừng** chỉ bằng **3** (chạm $$7 < 9$$ ngay ở bước thứ 3!), nhưng sau đó nó lại nhập vào đúng quỹ đạo của 7 nên **thời gian dừng toàn phần** = $$3 + 16 = \mathbf{19}$$!
+  - **Thời gian dừng** chỉ bằng **3** (chạm $$7 < 9$$ ngay ở bước thứ 3.), nhưng sau đó nó lại nhập vào đúng quỹ đạo của 7 nên **thời gian dừng toàn phần** = $$3 + 16 = \mathbf{19}$$
 
 **Vì sao cách gọi tên quan trọng.** "Sau một số bước sẽ chạm 1" là một khẳng định định tính. Thời gian dừng biến nó thành **dữ liệu định lượng** mà bạn có thể vẽ, so sánh, đặt giả thuyết. Trong bài thực hành Chương 7, một hướng khám phá tốt hầu như luôn bắt đầu từ một đại lượng đo được (độ cao lớn nhất, thời gian dừng toàn phần, lớp đồng dư của các số lẻ, …), chứ không chỉ nhìn vào danh sách số thô.
 
@@ -169,7 +130,7 @@ Câu nói đúng khi thảo luận: *Collatz đã được kiểm tra đến m�
 
 ## 5. Lập luận gần đúng: vì sao kỳ vọng dãy đi xuống
 
-### Ví dụ làm từng bước 2: Chứng minh trực giác lực hút $$3/4$$ và thử đổi sang số âm!
+### Ví dụ làm từng bước 2: Chứng minh trực giác lực hút $$3/4$$ và thử đổi sang số âm.
 
 1. **Tính kỳ vọng lực hút đi xuống:** Xuất phát từ một số lẻ $$N$$ lớn, giá trị $$3N+1$$ luôn là số chẵn nên chia hết cho $$2^1$$ (xác suất $$1$$); nếu các bit nhị phân hành xử như tung đồng xu ngẫu nhiên thì nó chia hết cho $$2^2 = 4$$ với xác suất $$1/2$$, cho $$2^3 = 8$$ với xác suất $$1/4$$, v.v. Do đó, số lần chia đôi trung bình ngay sau một bước lẻ là tổng chuỗi hình học:
    $$
@@ -179,12 +140,12 @@ Câu nói đúng khi thảo luận: *Collatz đã được kiểm tra đến m�
    $$
    \frac{3}{2^2} = \frac{3}{4} = 0{,}75 < 1!
    $$
-   Theo thang logarit, kỳ vọng độ thay đổi của $$\log N$$ sau mỗi chu kỳ lẻ là $$\log(3/4) \approx -0{,}2877 < 0$$ — một "lực hút đi xuống" rất rõ rệt!
-2. **Cảnh báo: lực hút trung bình không cấm được chu trình khác!** Hãy thử áp dụng *chính xác cùng quy tắc $$T$$* cho **số nguyên âm** $$n = -5$$:
+   Theo thang logarit, kỳ vọng độ thay đổi của $$\log N$$ sau mỗi chu kỳ lẻ là $$\log(3/4) \approx -0{,}2877 < 0$$ — một "lực hút đi xuống" rất rõ rệt.
+2. **Cảnh báo: lực hút trung bình không cấm được chu trình khác.** Hãy thử áp dụng *chính xác cùng quy tắc $$T$$* cho **số nguyên âm** $$n = -5$$:
    $$
    -5 \to 3(-5)+1 = -14 \to -7 \to 3(-7)+1 = -20 \to -10 \to \mathbf{-5}!
    $$
-   Ta rơi ngay vào một chu trình độ dài 5 hoàn toàn khác với $$-1 \to -2 \to -1$$ (và còn có cả chu trình độ dài 18 xuất phát từ $$-17$$!). Phép thử nhỏ này chứng tỏ lực hút trung bình $$3/4 < 1$$ chỉ là gợi ý xác suất, hoàn toàn **không đủ** để tự động loại trừ các chu trình ẩn!
+   Ta rơi ngay vào một chu trình độ dài 5 hoàn toàn khác với $$-1 \to -2 \to -1$$ (và còn có cả chu trình độ dài 18 xuất phát từ $$-17$$). Phép thử nhỏ này chứng tỏ lực hút trung bình $$3/4 < 1$$ chỉ là gợi ý xác suất, hoàn toàn **không đủ** để tự động loại trừ các chu trình ẩn.
 
 **Những lưu ý quan trọng.**
 
@@ -221,7 +182,7 @@ trong đó $$2^{a(N)}$$ là lũy thừa lớn nhất của $$2$$ chia hết $$3N
 - $$3(13)+1 = 40 = 2^3 \cdot 5 \implies \operatorname{Syr}(13) = 5$$ ($$a=3$$).
 - $$3(5)+1 = 16 = 2^4 \cdot 1 \implies \operatorname{Syr}(5) = 1$$ ($$a=4$$).
 
-Quỹ đạo đầy đủ theo $$T$$ mất tới 16 bước mới chạm 1, nhưng qua ống kính Syracuse chỉ còn đúng 5 bước gọn gàng: $$7 \to 11 \to 17 \to 13 \to 5 \to 1$$!
+Quỹ đạo đầy đủ theo $$T$$ mất tới 16 bước mới chạm 1, nhưng qua ống kính Syracuse chỉ còn đúng 5 bước gọn gàng: $$7 \to 11 \to 17 \to 13 \to 5 \to 1$$
 
 **Vì sao nghiên cứu ưa dùng dạng này.** Các thống kê theo modulo lũy thừa của $$3$$ gọn hơn hẳn; và mô hình xác suất cho số mũ $$a(N)$$ (phân phối hình học có kỳ vọng $$2$$) trở thành trung tâm của các chứng minh "hầu hết" hiện đại. **Lưu ý khi thảo luận:** quỹ đạo theo $$T$$ và theo $$\operatorname{Syr}$$ có số bước khác nhau; chỉ so sánh các nguồn sau khi đã thống nhất quy ước.
 
@@ -257,20 +218,20 @@ Nguồn chuẩn: [arXiv:1909.03562](https://arxiv.org/abs/1909.03562), [blog Tao
 Làm thế nào Terence Tao tiến gần đến Collatz hơn bất kỳ ai trong nhiều thập kỷ mà không bị mắc kẹt ở ngưỡng $$N^{0{,}7925}$$ cũ của Korec? Hãy đi chậm qua 4 bước:
 
 #### Bước 1: Rút gọn về ánh xạ Syracuse và theo dõi modulo $$3^n$$
-Tao chuyển hẳn sang ánh xạ Syracuse trên các số lẻ. Chìa khóa kỹ thuật là nếu bạn biết phân phối của một số ngẫu nhiên theo modulo $$3^n$$, bạn có thể theo dõi biến đổi của phân phối đó sau nhiều bước lặp Syracuse liên tiếp.
+Tao chuyển hẳn sang ánh xạ Syracuse trên các số lẻ. Điểm quyết định kỹ thuật là nếu bạn biết phân phối của một số ngẫu nhiên theo modulo $$3^n$$, bạn có thể theo dõi biến đổi của phân phối đó sau nhiều bước lặp Syracuse liên tiếp.
 
 #### Bước 2: Dùng mật độ logarit thay vì mật độ tự nhiên
-Với mật độ tự nhiên (đếm đều mọi số), việc "nhân 3 chia $$2^a$$" làm biến dạng xác suất rất khó kiểm soát. Khi chuyển sang **mật độ logarit** (gán trọng số tỷ lệ với $$1/N$$), phép nhân với hằng số $$3/2^a$$ giữ nguyên tính bất biến tỷ lệ theo thang $$\log N$$ — biến bài toán lặp phức tạp thành một quá trình truyền phân phối đẹp mắt!
+Với mật độ tự nhiên (đếm đều mọi số), việc "nhân 3 chia $$2^a$$" làm biến dạng xác suất rất khó kiểm soát. Khi chuyển sang **mật độ logarit** (gán trọng số tỷ lệ với $$1/N$$), phép nhân với hằng số $$3/2^a$$ giữ nguyên tính bất biến tỷ lệ theo thang $$\log N$$ — biến bài toán lặp phức tạp thành một quá trình truyền phân phối đẹp mắt.
 
 #### Bước 3: Biến đổi Fourier trên $$\mathbb{Z}/3^n\mathbb{Z}$$ và "tính bất thường 3-adic"
 Bằng phân tích Fourier rời rạc (hàm đặc trưng) trên vành $$\mathbb{Z}/3^n\mathbb{Z}$$ kết hợp quá trình đổi mới (renewal process), Tao chứng minh phân phối của quỹ đạo ổn định dần và chịu lực kéo đi xuống một cách đồng đều: gần như mọi quỹ đạo đều tụt xuống dưới một hàm tăng chậm tùy ý $$f(N)$$ (như $$\log\log\log N$$).
 
 #### Bước 4: Ranh giới cuối cùng còn bỏ ngỏ
-Dù $$f(N)$$ có tăng chậm đến đâu, định lý Tao vẫn **chưa** hạ được $$f(N)$$ xuống hằng số $$1$$, và vẫn cho phép tồn tại một tập ngoại lệ có mật độ logarit bằng $$0$$ (ví dụ các lũy thừa hay một dãy số siêu thưa vẫn có mật độ 0 nhưng chứa vô hạn phần tử!). Vì vậy Collatz vẫn là bài toán mở.
+Dù $$f(N)$$ có tăng chậm đến đâu, định lý Tao vẫn **chưa** hạ được $$f(N)$$ xuống hằng số $$1$$, và vẫn cho phép tồn tại một tập ngoại lệ có mật độ logarit bằng $$0$$ (ví dụ các lũy thừa hay một dãy số siêu thưa vẫn có mật độ 0 nhưng chứa vô hạn phần tử.). Vì vậy Collatz vẫn là bài toán mở.
 
 ### 7.3 Chu trình, các dạng tổng quát, tính toán
 
-- **Chu trình:** trong các số dương, chỉ biết chu trình $$4\to 2\to 1$$ (và nếu có một chu trình dương khác thì độ dài của nó đã được chứng minh phải cực kỳ lớn — hàng trăm triệu bước!); với số âm hoặc ánh xạ khác thì có nhiều chu trình khác (như $$-5 \to -14 \to -7 \to -20 \to -10 \to -5$$ ta vừa thử ở trên).  
+- **Chu trình:** trong các số dương, chỉ biết chu trình $$4\to 2\to 1$$ (và nếu có một chu trình dương khác thì độ dài của nó đã được chứng minh phải cực kỳ lớn — hàng trăm triệu bước.); với số âm hoặc ánh xạ khác thì có nhiều chu trình khác (như $$-5 \to -14 \to -7 \to -20 \to -10 \to -5$$ ta vừa thử ở trên).  
 - **Dạng tổng quát $$mx+1$$:** John Conway (1972) chứng minh một họ ánh xạ tổng quát kiểu Collatz có thể mô phỏng máy tính phổ quát, dẫn tới tính không quyết định được (undecidability); điều đó **không** có nghĩa là "Collatz cổ điển đã được chứng minh là không quyết định được" (xem video của Easy Theory trong tư liệu).  
 - **Kiểm tra bằng máy tính:** cắt tỉa cây, lọc theo đồng dư; đây là các kỹ thuật tính toán.  
 - **Bài tổng quan của Lagarias** ([arXiv:2111.02635](https://arxiv.org/abs/2111.02635)): điểm bắt đầu để đọc tài liệu.
@@ -314,53 +275,7 @@ Khi so sánh đồ thị với bạn bè hay với một bài báo, trước h�
 
 ---
 
-## Hiểu lầm thường gặp
-
-| Khẳng định | Sửa lại |
-|------------|-----|
-| "Đã kiểm tra đến $$10^{20}$$ nên giả thuyết đúng." | Đó chỉ là bằng chứng trong phạm vi đã kiểm tra. |
-| "Dãy số là ngẫu nhiên." | Dãy hoàn toàn tất định; chỉ có thống kê trông lộn xộn. |
-| "$$3n+1$$ luôn làm số tăng lên." | Kết hợp với các phép chia 2, quỹ đạo thường đi xuống; hãy phát biểu lập luận gần đúng cho chính xác. |
-| "Đã có bản bác bỏ bằng Lean trên mạng." | Một tuyên bố bất thường cần được cộng đồng kiểm tra; giả thuyết vẫn mở trong toán học chính thống (cẩn thận với lỗi hình thức hóa hoặc trò đùa). |
-| "A5 nghĩa là chứng minh Collatz." | A5 là khám phá có phương pháp, không phải giải một bài toán cỡ Thiên niên kỷ. |
-| "Phát biểu dễ nên không có toán học xung quanh." | Có các kết quả về mật độ, chu trình, lập luận gần đúng, kiểm tra bằng máy; hãy đọc Lagarias. |
-| "Tao đã giải Collatz / hầu hết cũng là mọi." | Tao (2019) chứng minh kết quả "hầu hết quỹ đạo gần bị chặn" (theo mật độ logarit), **không** phải giả thuyết đầy đủ. |
-| "Collatz đã được chứng minh là không quyết định được." | Chỉ một số dạng **tổng quát** liên quan đến tính không quyết định được; Collatz cổ điển vẫn mở. Đừng suy diễn quá mức từ các video phổ thông. |
-
----
-
-## Nguồn video (bộ tư liệu nghiên cứu video)
-
-Video dùng để **định hướng và làm quen với không khí nghiên cứu**, không thay thế chứng minh (hiện chưa có chứng minh). Đánh giá chi tiết: `research/video-research/collatz/`.
-
-**Thứ tự xem gợi ý**
-
-1. **Định hướng** — Veritasium, *The Simplest Math Problem No One Can Solve – Collatz*: [YouTube](https://www.youtube.com/watch?v=094y1Z2wpJg).  
-2. **Bối cảnh** — Numberphile, *UNCRACKABLE?* (Eisenbud): [YouTube](https://www.youtube.com/watch?v=5mFpVDpKX70).  
-3. **Tổng quan** — Chamberland, *The 3x+1 Problem: Status and Recent Work* (Phần 1): [YouTube](https://www.youtube.com/watch?v=t1I9uHF9X5Y).  
-4. **Bài giảng nghiên cứu** — Tao, *The Notorious Collatz conjecture*: [mathtube](https://mathtube.org/lecture/video/notorious-collatz-conjecture) · [YouTube](https://www.youtube.com/watch?v=X2p5eMWyaFs) · [slides](https://terrytao.files.wordpress.com/2020/02/collatz.pdf).  
-5. **Hướng mới (không bắt buộc)** — Tao tại IAS, *Almost all Collatz Orbits…*: [YouTube](https://www.youtube.com/watch?v=k-dtx8s2ehM) · [arXiv:1909.03562](https://arxiv.org/abs/1909.03562).  
-6. **Nói cho đúng (không bắt buộc)** — Easy Theory nhận xét về cách diễn đạt trong video Veritasium: [YouTube](https://www.youtube.com/watch?v=Lr6qc_9M0Ks).
-
-**Nhắc lại:** kết quả của Tao (2019) là định lý "hầu hết quỹ đạo gần bị chặn" (theo mật độ logarit), **không** giải quyết toàn bộ giả thuyết. Tình trạng năm 2026: vẫn **còn mở**.
-
-Phụ đề (chỉ dùng để tra cứu, **không** thay thế nội dung bài) và khung hình mẫu trong bộ tư liệu:
-
-- `research/video-research/collatz/transcripts/` · `TRANSCRIPT_STATUS.md`
-
-![Bảng quỹ đạo Collatz (frame Numberphile)]({{ site.baseurl }}/img/video_research/collatz/5mFpVDpKX70_frame01.jpg)
-
-*Hình. Khung hình mẫu từ video *UNCRACKABLE?* của Numberphile (khoảng phút thứ 1), dùng để minh họa.*
-
-![Mẫu tô màu Collatz]({{ site.baseurl }}/img/video_research/collatz/LqKpkdRRLZw_frame01.jpg)
-
-*Hình. Khung hình từ video *Collatz in Color*; đây là minh họa hình ảnh, không phải chứng minh.*
-
----
-
 ## Tài liệu
-
-Danh sách URL đầy đủ (mọi đường dẫn tìm được khi nghiên cứu video): `research/video-research/collatz/references.md`.
 
 ### Bài báo và blog của tác giả
 
@@ -398,13 +313,7 @@ Danh sách URL đầy đủ (mọi đường dẫn tìm được khi nghiên c�
 
 ### Trong tuyển tập
 
-23. [Bài thực hành Collatz]({{ site.baseurl }}/contents/vi/chapter07/07_09_Explore_Iteration/); [Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/). Bộ tư liệu: `research/video-research/collatz/` (đặc biệt là `references.md`).
-
 ---
-
-## Hướng đi tiếp
-
-**Đề tài mặc định cho A5.** Đọc bài thực hành ở Chương 7, chọn một giả thuyết nhỏ, ghi nhật ký thí nghiệm, và giữ rõ ranh giới giữa "trong mẫu" và "với mọi $$n$$". Nếu muốn một hệ động lực trơn hơn, có thể chọn ánh xạ logistic (giới thiệu nhẹ về hỗn độn) thay cho bài thực hành này. Quay lại trang này khi cần cách diễn đạt chuẩn cho phần "tình trạng của bài toán mở" trong hồ sơ học tập.
 
 ## Video tham khảo
 

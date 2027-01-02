@@ -7,7 +7,6 @@ lang: en
 categories:
 - chapter01
 ---
-
 > **Learning path A — Kakeya (3 steps)**  
 > **1. You are here:** Ch.1 problem map (this page)  
 > **2. Next:** [Ch.2 Wang lecture (Fields 2026)]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/) — full theory  
@@ -16,64 +15,13 @@ categories:
 
 Pick up a pencil—or imagine an idealized needle of length $$1$$ and thickness $$0$$—resting flat on a tabletop. Suppose you want to turn it completely around through **every direction**, while sweeping out **as little area as possible**. Spinning it around its midpoint sweeps a disk of area $$\pi/4 \approx 0.785$$. Sliding and rotating it like a three-point turn in a tight alleyway shrinks the region to a three-cusped **deltoid** of half that area, $$\pi/8 \approx 0.393$$. Around **1917**, **Sōichi Kakeya** asked how low the area can go.
 
-A few years later, **Abram Besicovitch** shattered geometric intuition: you can pack a unit segment in **every single direction** inside a planar set of **arbitrarily small area**—in fact, of **Lebesgue measure zero**! A shape that occupies zero area can still point everywhere at once.
+A few years later, **Abram Besicovitch** shattered geometric intuition: you can pack a unit segment in **every single direction** inside a planar set of **arbitrarily small area**—in fact, of **Lebesgue measure zero**. A shape that occupies zero area can still point everywhere at once.
 
 That paradox forced mathematicians to reach for finer rulers than area and volume: **Minkowski** and **Hausdorff dimension**. Even when volume vanishes, the **Kakeya set conjecture** asserts that any set in $$\mathbb{R}^n$$ containing a unit segment in every direction must still be **full-dimensional**: $$\dim_H(K) = \dim_M(K) = n$$. Roy Davies settled the plane ($$n=2$$) in 1971. Then, in **2025**, **Hong Wang** and **Joshua Zahl** proved the conjecture in **three dimensions**—a landmark triumph in geometric measure theory and harmonic analysis, and a central main part of the work recognized by Wang’s **2026 Fields Medal** (see the [Ch.2 Wang lecture]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/)). Dimensions $$n \ge 4$$ remain wide open.
 
 **Early distinction (do not skip).** Continuously *turning* one needle inside a region (a Kakeya needle set) and statically *hosting* a unit segment in every direction (a **Besicovitch / Kakeya set**) are closely related but not identical. Both probe the same deep question: how “thick” must a full set of directions be?
 
 ---
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Define a **Kakeya (Besicovitch) set** in $$\mathbb{R}^n$$ and distinguish it from continuous needle motion.
-- Explain how a set can have **Lebesgue measure zero** yet positive (or even full) **Hausdorff dimension**, verifying this on the Cantor set and Koch curve.
-- State the Kakeya set conjecture and its current status across dimensions ($$n = 1, 2, 3, \ge 4$$).
-- Explain the **$$\delta$$-tube** reformulation and why heavy tube overlap in 3D is so hard to rule out.
-- Credit **Wang–Zahl (2025)** jointly for $$n=3$$ and connect Kakeya to the **harmonic analysis tower** (Fourier restriction, Bochner–Riesz, local smoothing).
-
-**Prerequisites.** Euclidean geometry, area/volume intuition, and logarithms. No graduate measure theory course is required—Hausdorff dimension and $$\delta$$-tubes are built from concrete examples below.
-
-**Related lessons.** Continue to the [Ch.2 Wang lecture]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/) and [Ch.7 Kakeya studio]({{ site.baseurl }}/contents/en/chapter07/07_02_Explore_Kakeya/). Compare solved vs. open research culture with the [Four Color Theorem]({{ site.baseurl }}/contents/en/chapter01/01_09_Four_Color_Theorem/).
-
----
-
-## Key ideas: What Fields Sit Behind Kakeya?
-
-Why did a playful 1917 needle-turning puzzle turn into the foundation of a Fields Medal a century later? Three intertwined areas of modern analysis live inside Kakeya.
-
-### 1. Geometric Measure Theory (GMT)
-Classical calculus measures smooth curves, surfaces, and solids. **Geometric measure theory** studies rough, fractured, and fractal sets where ordinary length, area, and volume break down—using **Hausdorff measure** and **Hausdorff dimension** to detect fine-scale complexity even when Lebesgue volume is zero.
-- **Core questions:** How small can sets with prescribed geometric projections or directional segments be? When does zero volume still force full dimension?
-- **Real-world reach:** Fractal antenna design, rough-surface physics, porous media, and multiscale image segmentation.
-
-### 2. Harmonic Analysis and Wave Packets
-**Harmonic analysis** decomposes signals and waves into frequencies via the Fourier transform. A localized high-frequency wave packet travels along a thin directional beam—mathematically, a **$$\delta$$-tube**! Asking how intensely waves propagating in all directions can interfere constructively at a single point translates directly into asking how tightly $$\delta$$-tubes can overlap in a Kakeya set.
-- **Core questions:** How does the Fourier transform behave when restricted to curved surfaces like spheres (*Fourier restriction*)? How smoothly do solutions of the wave equation evolve (*local smoothing*)?
-- **Real-world reach:** Medical MRI reconstruction, radar/sonar beamforming, seismic wave imaging, and wireless communications.
-
-### 3. Incidence Geometry and Multiscale Induction
-When you discretize Kakeya into a finite family of $$\delta$$-tubes pointing in separated directions, the problem becomes an **incidence geometry** question: how many tubes can pile onto the same tiny region (“grains”)? Modern proofs (Guth, Wang–Zahl) analyze overlap across a ladder of scales—a technique called **induction on scales**.
-- **Core questions:** What structural patterns (stickiness, planiness, graininess) must appear whenever tubes overlap abnormally heavily?
-- **Real-world reach:** Computational geometry, computer graphics ray-tracing, and combinatorial bounds in theoretical computer science.
-
----
-
-### Short video: A needle turning inside a deltoid
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/kakeya-deltoid-needle_en.mp4"></video>
-</div>
-
-A needle of length 1 can turn through 180° inside a deltoid (a three-cusped curve) of area $$\pi/8 \approx 0.39$$, half the $$\pi/4 \approx 0.79$$ of the disc swept by spinning the needle about its centre. Besicovitch later showed that the area can be made as small as you like.
-
-
-### Try it yourself: Turn the needle inside the deltoid
-
-<div class="mex-explainer" data-mex="kakeya" data-lang="en"></div>
-
 
 ## 1. From a spinning needle to a set of directions
 
@@ -141,6 +89,18 @@ A vivid continuous-motion story (unit segment = zero-width **squeegee**) runs:
 
 ---
 
+### Short video: A needle turning inside a deltoid
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/kakeya-deltoid-needle_en.mp4"></video>
+</div>
+
+A needle of length 1 can turn through 180° inside a deltoid (a three-cusped curve) of area $$\pi/8 \approx 0.39$$, half the $$\pi/4 \approx 0.79$$ of the disc swept by spinning the needle about its centre. Besicovitch later showed that the area can be made as small as you like.
+
+### Try it yourself: Turn the needle inside the deltoid
+
+<div class="mex-explainer" data-mex="kakeya" data-lang="en"></div>
+
 ## 2. Measure zero is possible; full dimension may still be forced
 
 Besicovitch constructed planar Kakeya sets of Lebesgue measure zero by iterated cutting-and-sliding (Venetian-blind / Perron-tree rearrangements). Higher dimensions also admit measure-zero Kakeya sets.
@@ -174,7 +134,7 @@ Now measure $$C = \bigcap_{k=0}^{\infty} C_k$$ with two different rulers:
    $$
    |C| = \lim_{k\to\infty} \left(\frac{2}{3}\right)^k = 0.
    $$
-   Its total length vanishes completely!
+   Its total length vanishes completely.
 2. **Hausdorff / box-counting dimension:**
    At scale $$\delta_k = 3^{-k}$$, we cover $$C$$ by $$N_k = 2^k$$ intervals. Compute the $$s$$-dimensional cover sum:
    $$
@@ -182,7 +142,7 @@ Now measure $$C = \bigcap_{k=0}^{\infty} C_k$$ with two different rulers:
    $$
    - If $$s < \dfrac{\log 2}{\log 3}$$, then $$2/3^s > 1$$, so the sum blows up to $$\infty$$.
    - If $$s > \dfrac{\log 2}{\log 3}$$, then $$2/3^s < 1$$, so the sum collapses to $$0$$.
-   - At the exact jump $$s = \dfrac{\log 2}{\log 3} \approx 0.6309$$, the sum equals $$1$$ for every $$k$$!
+   - At the exact jump $$s = \dfrac{\log 2}{\log 3} \approx 0.6309$$, the sum equals $$1$$ for every $$k$$
 
 **Moral:** Zero length does **not** mean zero dimension. A Besicovitch set in $$\mathbb{R}^3$$ is the three-dimensional cousin of this miracle: its 3D volume can be $$0$$, yet Wang–Zahl (2025) proved its Hausdorff dimension is still **all the way up at $$3$$**.
 
@@ -398,7 +358,7 @@ Let’s put real numbers on the 3D $$\delta$$-tube problem so it feels tangible 
    $$
    \operatorname{Vol}\Bigl(\bigcup_{i=1}^M T_i\Bigr) \ge c_\varepsilon\, \delta^{\varepsilon}.
    $$
-   You *can* lose a tiny logarithmic factor (that’s how Besicovitch gets measure zero in the limit!), but you can **never** lose a power of $$\delta$$!
+   You *can* lose a tiny logarithmic factor (that’s how Besicovitch gets measure zero in the limit.), but you can **never** lose a power of $$\delta$$
 
 ---
 
@@ -454,16 +414,16 @@ If Kakeya were false in a dimension, large parts of the tower would fail with it
 How do you get from a 1917 geometry riddle to a 127-page breakthrough in 3D? Follow these four steps slowly.
 
 #### Step 1: Why 2D fell in 1971, while 3D stayed open for 54 years
-In the plane ($$\mathbb{R}^2$$), two non-parallel lines **always** intersect at a point! That rigid fact lets you bound tube overlap in 2D by simple double-counting of pairwise intersections (Davies, 1971). In $$\mathbb{R}^3$$, two random lines almost always **miss** each other completely—they are skew. Because 3D tubes have so much extra room to dodge or brush past one another inside thin planes or curved surfaces, pairwise intersection counting stalls far below dimension $$3$$ (Wolff’s famous “hairbrush” argument only reached dimension $$5/2 = 2.5$$).
+In the plane ($$\mathbb{R}^2$$), two non-parallel lines **always** intersect at a point. That rigid fact lets you bound tube overlap in 2D by simple double-counting of pairwise intersections (Davies, 1971). In $$\mathbb{R}^3$$, two random lines almost always **miss** each other completely—they are skew. Because 3D tubes have so much extra room to dodge or brush past one another inside thin planes or curved surfaces, pairwise intersection counting stalls far below dimension $$3$$ (Wolff’s famous “hairbrush” argument only reached dimension $$5/2 = 2.5$$).
 
 #### Step 2: Why extreme overlap forces geometric structure ("stickiness" and "grains")
 Suppose someone handed you a hypothetical 3D Kakeya set of dimension $$< 3$$—meaning its $$\delta$$-tubes pack abnormally tightly. Wang and Zahl’s strategy (building on Katz, Tao, and Guth) exploits a dichotomy: tubes can only overlap heavily if they organize into special multiscale structures—either **sticky** (bundles of thin $$\delta$$-tubes clustering inside thicker $$\rho$$-tubes across scales) or **grainy** (tubes piling up inside tiny flat rectangular slabs called *grains*).
 
 #### Step 3: Climbing via induction on scales without losing the signal
-Once you classify how tubes cluster at an intermediate scale $$\rho \in (\delta, 1)$$, you apply an inductive volume bound at the coarse scale (bundles of size $$\rho$$) and another at the fine scale (thin tubes inside each bundle), then multiply the two gains together! The legendary headache—nicknamed the “Chinese whispers” problem—was that tiny efficiency losses at each scale snowballed across many scales. Wang and Zahl’s 2025 breakthrough introduced a cleaner, stronger statement about unions of **convex sets** that closes the induction with zero fatal loss.
+Once you classify how tubes cluster at an intermediate scale $$\rho \in (\delta, 1)$$, you apply an inductive volume bound at the coarse scale (bundles of size $$\rho$$) and another at the fine scale (thin tubes inside each bundle), then multiply the two gains together. The legendary headache—nicknamed the “Chinese whispers” problem—was that tiny efficiency losses at each scale snowballed across many scales. Wang and Zahl’s 2025 breakthrough introduced a cleaner, stronger statement about unions of **convex sets** that closes the induction with zero fatal loss.
 
 #### Step 4: What Wang–Zahl proved—and what remains open
-Their theorem proves $$\dim_H(K) = \dim_M(K) = 3$$ for every Kakeya set in $$\mathbb{R}^3$$. Importantly, it does **not** prove positive 3D volume (Besicovitch sets of volume $$0$$ still exist!), and it does **not** yet settle the Kakeya conjecture in dimensions $$n \ge 4$$, where even higher-dimensional curved algebraic traps (like thin neighborhoods of 3D hypersurfaces) await new ideas.
+Their theorem proves $$\dim_H(K) = \dim_M(K) = 3$$ for every Kakeya set in $$\mathbb{R}^3$$. Importantly, it does **not** prove positive 3D volume (Besicovitch sets of volume $$0$$ still exist.), and it does **not** yet settle the Kakeya conjecture in dimensions $$n \ge 4$$, where even higher-dimensional curved algebraic traps (like thin neighborhoods of 3D hypersurfaces) await new ideas.
 
 ---
 
@@ -496,98 +456,7 @@ Read order suggestion: this map → Wang flagship → exploration studio.
 
 ---
 
-## Common misconceptions
-
-| Claim | Verdict | Correction |
-|-------|---------|------------|
-| “Kakeya sets must have positive volume.” | Fail | Measure zero is possible; conjecture is about dimension. |
-| “Wang alone solved 3D Kakeya.” | Fail | Joint with Joshua Zahl. |
-| “The conjecture is settled in all dimensions.” | Fail | $$n\ge 4$$ open. |
-| “Needle continuous motion = Besicovitch set.” | Fail | Related, not identical. |
-
----
-
-## Popular video sources
-
-Use for **intuition only**; theorems live in Ch.2 Wang + arXiv.
-
-### ★ 2025 story (English — Quanta Magazine) — recommended first overview
-
-- **Source video:** [A Once-in-a-Century Proof: The Kakeya Conjecture — Quanta Magazine](https://www.youtube.com/watch?v=5J3tYU_-IZI) (~15 min; accessed 2026-08-03).  
-  Needle → Besicovitch → Davies → **Fefferman/Fourier hinge** → **tower** (restriction / Bochner–Riesz / local smoothing) → sticky + grains + induction on scales → Wang–Zahl 3D.  
-  Features interviews with Tao, Hickman, Wang, Zahl.  
-  Companion article: [Quanta written piece (2025-03-14)](https://www.quantamagazine.org/once-in-a-century-proof-settles-maths-kakeya-conjecture-20250314/).  
-  *Note:* Quanta’s video description corrects some on-screen Hausdorff-box graphics; prefer formal CHALK lessons for definitions of $$\dim_H$$.
-
-### A. Hausdorff dimension formal intro (English — CHALK, part 1)
-
-- **Source video:** [What is Hausdorff Dimension? Intuition, Gauge Functions, and Hausdorff Measures — CHALK](https://www.youtube.com/watch?v=LJcWhcM4okQ) (~13.3 min; accessed 2026-08-03).  
-  Scaling → wrong-measure sandwich → gauge functions → $$\mathcal{H}^\delta_\varphi$$ → $$\mathcal{H}^s$$ → critical $$s=\dim_H$$.  
-  Deep-link **[t≈0:19](https://www.youtube.com/watch?v=LJcWhcM4okQ&t=19s)** (`&t=19s`) into the lecture proper (after intro).  
-  Best companion for §2 “Hausdorff more carefully” above.
-
-### A′. Estimating Hausdorff dimension (English — CHALK, part 2)
-
-- **Source video:** [Methods for Estimating Hausdorff Dimension: Bounds and The Mass Distribution Principle — CHALK](https://www.youtube.com/watch?v=FQXbRGmAbUY) (~9.4 min; accessed 2026-08-03).  
-  Why direct computation is hard → covering upper bound $$\liminf\log N_k/(-\log\delta_k)$$ → **Mass Distribution Principle** for lower bounds.  
-  Companion to part 1; pairs with §2 “Estimating $$\dim_H$$” above.
-
-### B. Continuous needle construction (English — Mathologer)
-
-- **Source video:** [The Kakeya needle problem (the squeegee approach) — Mathologer](https://www.youtube.com/watch?v=IM-n9c-ARHU) (~16.8 min; accessed 2026-08-03).  
-  Best for **continuous motion**: parallel transfer → disk/triangle/deltoid → Perron trees → three-tree fish → limit measure-zero set with all directions.  
-  Deep-link **[t≈10:32](https://www.youtube.com/watch?v=IM-n9c-ARHU&t=632s)** (`&t=632s`) — magic parallel transfer on a tree; then continue through 60° and the fish.  
-  Description also points to Terry Tao surveys for the deep end (harmonic analysis / GMT).
-
-### C. Geometry-first Vietnamese explainer (Minkowski/Hausdorff)
-
-- **Source video:** [Giả Thuyết Kakeya… (Pham Manh Tuyen)](https://www.youtube.com/watch?v=XUkfpgFakMQ) (~15 min; accessed 2026-08-03).  
-  Chapter marks: Fields 2026; disk/deltoid; Perron tree; Kakeya-set definition; box-counting → Hausdorff; Davies + 3D tubes; Wang–Zahl + open $$n\ge 4$$.
-
-### D. Shorter race-history Vietnamese explainer
-
-- **Source video:** [Phỏng Đoán Kakeya… (TOÁN PRO)](https://www.youtube.com/watch?v=pxVMKoZsVc8) (~8.7 min; accessed 2026-08-03).  
-  Start around **t=3:38** (`&t=218s`) for Besicovitch, then Wolff/Bourgain → sticky → 2025.
-
-![Area can approach zero]({{ site.baseurl }}/img/chapter_img/kakeya_area_to_zero_toanpro.jpg)
-
-*Figure. Popular-video graphic $$A\to 0$$ while all directions remain (source: TOÁN PRO).*
-
-![Besicovitch: 2D area solved]({{ site.baseurl }}/img/chapter_img/kakeya_besicovitch_solved_toanpro.jpg)
-
-*Figure. Checkpoint slide: Besicovitch settles the 2D area problem (TOÁN PRO, ~t=3:38).*
-
-![Bourgain and the lower-bound race]({{ site.baseurl }}/img/chapter_img/kakeya_bourgain_toanpro.jpg)
-
-*Figure. Popular-video card on Bourgain’s improvements in the Kakeya dimension race (TOÁN PRO).*
-
-**Caution (especially VI auto-captions).** Names/years often mangled (e.g. “Kakja”, “1977” for Kakeya 1917, “Hous Dof”, “Minsky”, “Josu”, “Furier”, “caca needle”). Prefer standard names: **Kakeya (1917)**, **Besicovitch**, **Perron tree**, **Hausdorff**, **Minkowski**, **Davies**, **Wolff**, **Bourgain**, **Joshua Zahl**, **Hong Wang**, **Fourier**, **Terry Tao**.
-
----
-
-## Video sources (math-video-researcher pack)
-
-The section above already ranks orientation videos. Canonical pack (all URLs, Mode B status table, learning path): `research/video-research/Kakeya_Conjecture/`.
-
-**Status reminder (as of 2026):** 3D Kakeya *set* conjecture **proved** (Wang–Zahl 2025); dimensions $$n\ge 4$$ and stronger maximal-function forms largely **open**. Videos are for intuition and culture—not a substitute for Ch.2 / arXiv.
-
----
-
-
-### Transcript & frames (flagship extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/Kakeya_Conjecture/transcripts/` · status: `research/video-research/Kakeya_Conjecture/TRANSCRIPT_STATUS.md` · master list: `research/video-research/FLAGSHIP_TRANSCRIPTS.md`.
-
-Captions are auto-downloaded (yt-dlp); treat as navigation aids, not as a substitute for the lesson text.
-
-
-![Flagship video sample frame]({{ site.baseurl }}/img/video_research/flagships/kakeya_quanta_frame01.jpg)
-
-*Figure. Sample still from a primary flagship video (see pack for timestamps).*
-
 ## References
-
-Full bibliography: `research/video-research/Kakeya_Conjecture/references.md`.
 
 ### Papers and author writing
 
@@ -607,22 +476,9 @@ Full bibliography: `research/video-research/Kakeya_Conjecture/references.md`.
 
 ### In this collection
 
-11. [Wang Ch.2]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/); [Explore Kakeya]({{ site.baseurl }}/contents/en/chapter07/07_02_Explore_Kakeya/). Pack: `research/video-research/Kakeya_Conjecture/`.
-
 ---
 
-## Further directions
-
-**Continue Learning path A**
-
-1. Done: Ch.1 map (this page).  
-2. **Next →** [Wang Ch.2 full lecture]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/).  
-3. **Then →** [Ch.7 Kakeya studio]({{ site.baseurl }}/contents/en/chapter07/07_02_Explore_Kakeya/).  
-
-Optional media: start with [Quanta Kakeya 2025 story](https://www.youtube.com/watch?v=5J3tYU_-IZI); then [CHALK Hausdorff](https://www.youtube.com/watch?v=LJcWhcM4okQ&t=19s) + [MDP](https://www.youtube.com/watch?v=FQXbRGmAbUY); [Mathologer squeegee](https://www.youtube.com/watch?v=IM-n9c-ARHU&t=632s); VI: [Pham Manh Tuyen](https://www.youtube.com/watch?v=XUkfpgFakMQ) / [TOÁN PRO](https://www.youtube.com/watch?v=pxVMKoZsVc8).  
-- Compare culture: Kakeya (analytic, still open in high D) vs [Four Color path B]({{ site.baseurl }}/contents/en/chapter01/01_09_Four_Color_Theorem/).
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [The Kakeya needle problem (the squeegee approach)](https://www.youtube.com/watch?v=IM-n9c-ARHU) — Mathologer, English. Watch first. “The Kakeya needle problem (the squeegee approach)” orients the lesson’s aim: Define a Kakeya (Besicovitch) set in $$\mathbb{R}^n$$.
 - [What is Hausdorff Dimension? Intuition, Gauge Functions, and Hausdorff Measures](https://www.youtube.com/watch?v=LJcWhcM4okQ) — CHALK, English. A second pass once the main claim is in view: Define a Kakeya (Besicovitch) set in $$\mathbb{R}^n$$.

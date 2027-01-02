@@ -8,47 +8,9 @@ categories:
 - chapter01
 ---
 
-In the autumn of 1859, the young German mathematician Bernhard Riemann submitted a memoir just eight pages long to the Berlin Academy of Sciences. He could hardly have imagined that those eight pages would become the most celebrated unsolved mystery in pure mathematics. Looking at the prime numbers—the discrete "atoms" of arithmetic scattered seemingly at random along the number line—Riemann heard a symphony. He discovered that the rhythm of the primes is governed by the zeros of a single complex function: the **Riemann zeta function**, $$\zeta(s)$$.
+Counting primes up to $$x$$ gives $$\pi(100) = 25$$, $$\pi(10^6) = 78{,}498$$, and $$\pi(10^9) = 50{,}847{,}534$$. Comparing with the logarithmic integral $$\operatorname{li}(x) = \int_2^x \frac{dt}{\log t}$$ (about $$29.1$$, $$78{,}628$$, and $$50{,}849{,}235$$), the relative error drops below $$0.004\%$$ at $$10^9$$ and the absolute deviation $$\vert\pi(x) - \operatorname{li}(x)\vert$$ stays in the thousands. The **Riemann Hypothesis (RH)** asks whether this deviation always satisfies $$\pi(x) - \operatorname{li}(x) = O(\sqrt{x}\log x)$$, a statement equivalent to every non-trivial zero of the zeta function $$\zeta(s)$$ lying on the critical line $$\operatorname{Re}(s) = \frac{1}{2}$$.
 
-More than a century and a half later, the **Riemann Hypothesis (RH)** stands as the crown jewel of the Clay Millennium Prize Problems. It is far more than a million-dollar puzzle about a complex function; it is the decisive question about how much deep order lives inside the integers. On 20 November 2026 Levent Alpöge released a machine-checked Lean proof of RH; as of 4 December 2026 the Clay Institute is still monitoring it and has not awarded the prize (see *Status* near the end and the [Lean proof lesson]({{ site.baseurl }}/contents/en/chapter01/01_11_Riemann_Euler_Zeta_Lean/)).
-
-This is the **Section 1 flagship** reading in the Math Enthusiast collection: a careful, intuition-first tour of **what RH says**, **why zeros of a complex function control the primes**, **what evidence and partial theorems exist**, and **what mathematics blossomed around the question**.
-
-**Path through the essay:** Key ideas → primes and numerical counting → Euler product → analytic continuation (via geometric series & $$\eta(s)$$) → non-trivial zeros → RH → explicit formulas & wave harmonics → why it is hard → partial results & analogues.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- State the **Riemann Hypothesis** in terms of non-trivial zeros of $$\zeta(s)$$ and the critical line $$\operatorname{Re}(s)=1/2$$.
-- Explain how the **Euler product** connects $$\zeta(s)$$ to the primes (for $$\operatorname{Re}(s)>1$$).
-- Distinguish **trivial** and **non-trivial** zeros, and say why the hypothesis concerns only the latter.
-- Relate RH to the **prime number theorem** at the level of main term vs error term (not a full proof).
-- Name at least two kinds of **partial progress** (numerical checks; zero-free regions / density results; function-field analogues).
-- Avoid common confusions (RH is not “a formula for the $$n$$th prime”; checking many zeros is not a proof).
-
-**Prerequisites.** Complex numbers as points in the plane; infinite series and products as formal objects; the idea that primes become rarer but never stop. No complex analysis course is required—analytic continuation is developed through familiar undergraduate examples.
-
-**Connections.** This essay lays the foundation for thinking about "size" and "regularity" across the collection. Natural pairings: [Twin Primes]({{ site.baseurl }}/contents/en/chapter01/01_06_Twin_Prime_Conjecture/), [BSD]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/), and [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/).
-
----
-
-## Key ideas: Complex Analysis and Analytic Number Theory
-
-A university graduate with real calculus, linear algebra, and probability naturally asks: *if prime numbers are completely discrete positive integers, why on earth do we bring complex numbers and calculus into the room?* The answer sits at the crossroads of three main parts:
-
-### 1. Complex Analysis (Functions $$f: \mathbb{C} \to \mathbb{C}$$)
-In undergraduate calculus you studied differentiable real functions $$f: \mathbb{R} \to \mathbb{R}$$. **Complex analysis** studies functions of a complex variable $$s = \sigma + it$$. Complex differentiability (**holomorphicity**) is dramatically stricter than real differentiability: a function differentiable once in $$\mathbb{C}$$ is automatically infinitely differentiable and equal to its Taylor series! Because of this extraordinary **rigidity**, knowing a holomorphic function on even a tiny patch forces a **unique** extension to the rest of the complex plane—this is **analytic continuation**. Beyond pure math, complex analysis powers Laplace/Fourier transforms in signal processing, 2D aerodynamics, and quantum mechanics.
-
-### 2. Analytic Number Theory
-This is the art of using **continuous tools** (infinite series, integrals, complex functions, asymptotic estimates) to answer **discrete questions** about integers: how many primes lie below $$x$$? How small can prime gaps get? Can every even number $$>2$$ be written as a sum of two primes (Goldbach)?
-
-### 3. The Spectral / Fourier Mindset
-Discrete primes are jagged and hard to manipulate with elementary algebra alone. Packaging all primes into a smooth complex function like $$\zeta(s)$$ turns a discrete counting problem into a **spectral / wave-analysis problem**—just as an electrical engineer uses a Fourier transform to decompose a noisy signal into clean frequencies.
-
----
+Status as of 4 December 2026: on 20 November 2026 Levent Alpöge released a machine-checked Lean proof of RH; Lean FRO confirmed the formalized statement matches Mathlib's *RiemannHypothesis*, while the Clay Mathematics Institute is monitoring the work and awaiting human understanding before awarding any prize (see *Status* below and [lesson 01-11]({{ site.baseurl }}/contents/en/chapter01/01_11_Riemann_Euler_Zeta_Lean/)).
 
 ## 1. What problem about primes is RH really about?
 
@@ -63,8 +25,8 @@ $$
 (alongside the rougher estimate $$x/\log x$$). Let us check concrete numbers to feel how astonishingly accurate Gauss's guess is:
 
 - At $$x = 100$$: exact count $$\pi(100) = 25$$; $$100/\log 100 \approx 21.7$$; $$\operatorname{li}(100) \approx 30.1$$ (off by about 5).
-- At $$x = 10^6$$ (one million): $$\pi(10^6) = 78\,498$$; $$10^6/\log(10^6) \approx 72\,382$$ (off by over 6,000), while $$\operatorname{li}(10^6) \approx 78\,628$$ — **off by just 130**, less than $$0.17\%$$!
-- At $$x = 10^9$$ (one billion): $$\pi(10^9) = 50\,847\,534$$, while $$\operatorname{li}(10^9) \approx 50\,849\,235$$ — an error of only $$1\,701$$ out of more than 50 million primes!
+- At $$x = 10^6$$ (one million): $$\pi(10^6) = 78\,498$$; $$10^6/\log(10^6) \approx 72\,382$$ (off by over 6,000), while $$\operatorname{li}(10^6) \approx 78\,628$$ — **off by just 130**, less than $$0.17\%$$
+- At $$x = 10^9$$ (one billion): $$\pi(10^9) = 50\,847\,534$$, while $$\operatorname{li}(10^9) \approx 50\,849\,235$$ — an error of only $$1\,701$$ out of more than 50 million primes.
 
 The **Prime Number Theorem (PNT)**, proved independently by Hadamard and de la Vallée Poussin in 1896, confirms the main term:
 
@@ -72,7 +34,7 @@ $$
 \pi(x) \sim \operatorname{li}(x) \qquad (x\to\infty).
 $$
 
-RH lives at the **next level of precision**: once you subtract the smooth main term $$\operatorname{li}(x)$$, **how big can the error $$\pi(x) - \operatorname{li}(x)$$ get?** Think of flipping a fair coin $$N$$ times in introductory probability: the number of heads drifts away from $$N/2$$ by roughly $$\sqrt{N}$$. Remarkably, RH asserts that prime counting behaves just as cleanly—the error stays on the scale of $$\sqrt{x}$$ (up to a $$\log x$$ factor)! In slogans:
+RH lives at the **next level of precision**: once you subtract the smooth main term $$\operatorname{li}(x)$$, **how big can the error $$\pi(x) - \operatorname{li}(x)$$ get?** Think of flipping a fair coin $$N$$ times in introductory probability: the number of heads drifts away from $$N/2$$ by roughly $$\sqrt{N}$$. Remarkably, RH asserts that prime counting behaves just as cleanly—the error stays on the scale of $$\sqrt{x}$$ (up to a $$\log x$$ factor). In slogans:
 
 - **PNT:** primes have a predictable average density.
 - **RH:** that density is **as regular as analysis permits**, with no "hidden surges" caused by zeros off the critical line.
@@ -104,11 +66,9 @@ In 1963, Stan Ulam wrote the natural numbers in a spiral and circled the primes,
 
 Adding $$1/n^2$$ over all integers $$n \le x$$ and multiplying $$1/(1-p^{-2})$$ over only the primes $$p \le x$$ both climb toward $$\pi^2/6 \approx 1.6449$$. This is Euler's identity (sum over integers = product over primes) at $$s=2$$.
 
-
 ### Try it yourself: Add and multiply: the same limit
 
 <div class="mex-explainer" data-mex="zeta" data-lang="en"></div>
-
 
 ## 2. The zeta function and the Euler product
 
@@ -131,7 +91,7 @@ $$
 \prod_{p} \bigl(1 - p^{-s}\bigr)^{-1} = \bigl(1 + 2^{-s} + 4^{-s} + 8^{-s} + \cdots\bigr)\bigl(1 + 3^{-s} + 9^{-s} + \cdots\bigr)\bigl(1 + 5^{-s} + 25^{-s} + \cdots\bigr)\cdots
 $$
 
-When you multiply these parentheses out, how can you produce the term $$12^{-s}$$? Since $$12 = 2^2 \cdot 3$$ has a **unique prime factorization**, there is **exactly one way**: pick $$4^{-s} = (2^2)^{-s}$$ from the first factor, $$3^{-s}$$ from the second factor, and $$1$$ from every remaining factor! By the Fundamental Theorem of Arithmetic, every $$n^{-s}$$ appears once and only once. Thus **$$\zeta(s)$$ is a golden link between "all integers" and "all primes."**
+When you multiply these parentheses out, how can you produce the term $$12^{-s}$$? Since $$12 = 2^2 \cdot 3$$ has a **unique prime factorization**, there is **exactly one way**: pick $$4^{-s} = (2^2)^{-s}$$ from the first factor, $$3^{-s}$$ from the second factor, and $$1$$ from every remaining factor. By the Fundamental Theorem of Arithmetic, every $$n^{-s}$$ appears once and only once. Thus **$$\zeta(s)$$ is a golden link between "all integers" and "all primes."**
 
 <div class="textbook-statement" markdown="1">
 **Theorem (Euler product).** For every $$s>1$$ (more generally, $$\operatorname{Re}(s)>1$$),
@@ -164,7 +124,7 @@ For $$\operatorname{Re}(s)>1$$, unique prime factorization turns the integer sum
 Analytic continuation and the functional equation define $$\zeta(s)$$ across the entire complex plane (with one simple pole at $$s=1$$). The non-trivial zeros live inside the critical strip $$0 < \operatorname{Re}(s) < 1$$, where the Euler product no longer converges.
 
 #### Step 3: Explicit formulas turn zeros into prime-counting waves
-Weighted sums over primes (or prime powers) can be rewritten as a main term plus a sum of oscillatory waves—one wave for each non-trivial zero $$\rho = \beta + i\gamma$$. The real part $$\beta = \operatorname{Re}(\rho)$$ sets the **amplitude** $$x^\beta$$ of that wave!
+Weighted sums over primes (or prime powers) can be rewritten as a main term plus a sum of oscillatory waves—one wave for each non-trivial zero $$\rho = \beta + i\gamma$$. The real part $$\beta = \operatorname{Re}(\rho)$$ sets the **amplitude** $$x^\beta$$ of that wave.
 
 #### Step 4: Pinning every zero to $$\beta = 1/2$$ minimizes the error
 The Prime Number Theorem gives the main term $$\operatorname{li}(x)$$. How far zeros stray from $$\operatorname{Re}(s)=1/2$$ controls the size of the remainder. RH is the sharpest possible regularity statement: all non-trivial zeros sit at $$\beta = 1/2$$, locking the error to $$O(x^{1/2}\log x)$$.
@@ -181,7 +141,7 @@ The Prime Number Theorem gives the main term $$\operatorname{li}(x)$$. How far z
 
 *Figure. The Dirichlet series for $$\zeta(s)$$ (source: Quanta); Euler’s product rewrites the same object using the primes.*
 
-Notice an immediate gem: if there were only finitely many primes, the Euler product would be a finite product of non-zero analytic factors and $$\zeta(s)$$ would stay finite as $$s \to 1^+$$. Yet the harmonic series $$\sum 1/n$$ diverges, so $$\zeta(s)\to\infty$$—Euler's analytic proof that primes are infinite! Analytic number theory pushes this dictionary vastly further.
+Notice an immediate gem: if there were only finitely many primes, the Euler product would be a finite product of non-zero analytic factors and $$\zeta(s)$$ would stay finite as $$s \to 1^+$$. Yet the harmonic series $$\sum 1/n$$ diverges, so $$\zeta(s)\to\infty$$—Euler's analytic proof that primes are infinite. Analytic number theory pushes this dictionary vastly further.
 
 ---
 
@@ -195,7 +155,7 @@ The series $$\sum n^{-s}$$ only converges when $$\operatorname{Re}(s)>1$$. Plugg
    $$
    \eta(s) = 1 - 2^{-s} + 3^{-s} - 4^{-s} + 5^{-s} - \cdots
    $$
-   For $$\operatorname{Re}(s) > 1$$, a quick algebraic check shows $$\eta(s) = (1 - 2^{1-s})\zeta(s)$$, so $$\zeta(s) = \frac{\eta(s)}{1 - 2^{1-s}}$$. Because the signs alternate, $$\eta(s)$$ converges for **all $$\operatorname{Re}(s) > 0$$**! With one line of algebra, the door into the entire critical strip $$0 < \operatorname{Re}(s) < 1$$ swings wide open.
+   For $$\operatorname{Re}(s) > 1$$, a quick algebraic check shows $$\eta(s) = (1 - 2^{1-s})\zeta(s)$$, so $$\zeta(s) = \frac{\eta(s)}{1 - 2^{1-s}}$$. Because the signs alternate, $$\eta(s)$$ converges for **all $$\operatorname{Re}(s) > 0$$**. With one line of algebra, the door into the entire critical strip $$0 < \operatorname{Re}(s) < 1$$ swings wide open.
 
 With deeper tools, Riemann extended $$\zeta(s)$$ to a **meromorphic** function on the entire complex plane: holomorphic everywhere except for a **simple pole at $$s=1$$**. He also proved a **functional equation** linking $$\zeta(s)$$ to $$\zeta(1-s)$$ (packaged with a Gamma factor into the completed xi-function $$\xi(s)=\tfrac12 s(s-1)\pi^{-s/2}\Gamma(s/2)\zeta(s)$$, which satisfies $$\xi(s)=\xi(1-s)$$). Note that $$\vert \zeta(\sigma+it)\vert $$ itself is **not** symmetric across $$\operatorname{Re}(s)=1/2$$ (the left side is usually larger); $$\vert \xi\vert $$ is mirror-symmetric because $$\xi(1-\sigma+it)=\xi(\sigma-it)=\overline{\xi(\sigma+it)}$$. So the **locations of the zeros** are symmetric across that line. What matters most:
 
@@ -222,7 +182,6 @@ $$
 $$
 
 RH is entirely about this family.
-
 
 ### Short video: The Gamma function, from factorials to the trivial zeros of zeta
 
@@ -289,9 +248,9 @@ $$
 
 Pause and admire that single line—it is the heartbeat of the entire lesson:
 - The imaginary part $$\gamma$$ acts as the **frequency** of a wave (in logarithmic scale $$\log x$$).
-- The real part $$\beta$$ controls the **amplitude** $$x^{\beta}$$ of that wave!
+- The real part $$\beta$$ controls the **amplitude** $$x^{\beta}$$ of that wave.
 
-If a zero sat at $$\beta = 0.9$$, its wave would have amplitude $$x^{0.9}$$—at $$x = 10^{10}$$, that is $$10^9$$ versus $$10^5$$ for $$\beta = 0.5$$, a factor of **10,000 times larger**! Because zeros come in symmetric pairs $$(\beta, 1-\beta)$$, the smallest possible worst-case amplitude occurs precisely when **every zero is pinned to $$\beta = 1/2$$**, giving the near-optimal bound:
+If a zero sat at $$\beta = 0.9$$, its wave would have amplitude $$x^{0.9}$$—at $$x = 10^{10}$$, that is $$10^9$$ versus $$10^5$$ for $$\beta = 0.5$$, a factor of **10,000 times larger**. Because zeros come in symmetric pairs $$(\beta, 1-\beta)$$, the smallest possible worst-case amplitude occurs precisely when **every zero is pinned to $$\beta = 1/2$$**, giving the near-optimal bound:
 
 $$
 \pi(x) = \operatorname{li}(x) + O\bigl(x^{1/2}\log x\bigr)
@@ -347,7 +306,7 @@ Hardness here means **resistance of the exact statement**, not lack of progress.
 
 ### Numerical evidence
 
-In 2004 Gourdon (with Demichel) checked the first $$10^{13}$$ zeros (up to height about $$2.44\cdot 10^{12}$$), but that computation was not published in a refereed journal. The rigorous published record is by **Platt and Trudgian** (*Bull. London Math. Soc.* 53, 2021; arXiv:2004.09765): using interval arithmetic they proved RH up to height $$3\,000\,175\,332\,800$$, i.e. the first $$12\,363\,153\,437\,138$$ non-trivial zeros all have real part $$1/2$$. This is strong evidence and a technological achievement; it is **not** a proof. In number theory, patterns can hold up to staggering heights before breaking (remember Littlewood's theorem that $$\pi(x) - \operatorname{li}(x)$$ eventually changes sign!). A single counterexample at enormous height would disprove RH; brute-force checking cannot reach infinity.
+In 2004 Gourdon (with Demichel) checked the first $$10^{13}$$ zeros (up to height about $$2.44\cdot 10^{12}$$), but that computation was not published in a refereed journal. The rigorous published record is by **Platt and Trudgian** (*Bull. London Math. Soc.* 53, 2021; arXiv:2004.09765): using interval arithmetic they proved RH up to height $$3\,000\,175\,332\,800$$, i.e. the first $$12\,363\,153\,437\,138$$ non-trivial zeros all have real part $$1/2$$. This is strong evidence and a technological achievement; it is **not** a proof. In number theory, patterns can hold up to staggering heights before breaking (remember Littlewood's theorem that $$\pi(x) - \operatorname{li}(x)$$ eventually changes sign.). A single counterexample at enormous height would disprove RH; brute-force checking cannot reach infinity.
 
 ### Theoretical partial results
 
@@ -405,7 +364,7 @@ For this collection, RH is the prototype of: **one clean analytic statement, cen
 
 Popular lectures (Quanta/Kontorovich; Conrey; Vaaler) and surveys (Bombieri Clay description; Conrey Notices) share a clean split students should keep:
 
-| Layer | What is known (slogans) | What remains open |
+| Layer | Classical partial results | Full RH requirement |
 |-------|-------------------------|-------------------|
 | No zeros on $$\operatorname{Re}(s)=1$$ | Equivalent (in standard form) to the **prime number theorem** | — |
 | Zero-free regions near $$\operatorname{Re}(s)=1$$ | Classical and modern refinements control some error terms | Width still far from the critical line |
@@ -420,8 +379,6 @@ Popular lectures (Quanta/Kontorovich; Conrey; Vaaler) and surveys (Bombieri Clay
 ---
 
 ## Mode C — reconstructed notes from flagship videos
-
-*Reconstructed knowledge units (not transcript dumps). Cross-check against the written sections above and against Clay/Bombieri-style surveys. Captions live under `research/video-research/Riemann_Hypothesis/transcripts/`.*
 
 ### C1. Quanta / Kontorovich orientation (*The Riemann Hypothesis, Explained*)
 
@@ -455,41 +412,9 @@ Some modern results ask for arithmetic consequences that would *follow from* RH 
 
 ### C4. Pack timestamps for navigation
 
-Use `research/video-research/Riemann_Hypothesis/TRANSCRIPT_STATUS.md` and `*_knowledge_units.json` to jump by ~90s chunks. Prefer the **reconstructed** table above for graded writing; use raw captions only to locate a spoken claim you will then restate in your own words.
-
 ---
-
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as a substitute for a proof (none is known for classical RH). Full ranking and Mode B notes: `research/video-research/Riemann_Hypothesis/`.
-
-**Recommended order**
-
-1. **Orientation** — Quanta / Alex Kontorovich, *The Riemann Hypothesis, Explained* (~16 min): [YouTube](https://www.youtube.com/watch?v=zlm1aajH6gY). Companion essay: [Quanta](https://www.quantamagazine.org/how-i-learned-to-love-and-fear-the-riemann-hypothesis-20210104/).  
-2. **Culture** — Numberphile, *Riemann Hypothesis* (Edward Frenkel): [YouTube](https://www.youtube.com/watch?v=d6c6uIyieoo) · [page](https://www.numberphile.com/videos/riemann-hypothesis).  
-3. **Foundation** — Jeff Vaaler, Millennium Prize lecture on RH: [YouTube](https://www.youtube.com/watch?v=Lf3gli_fR2c).  
-4. **Core survey lecture** — Brian Conrey, *Primes and Zeros: A Million-Dollar Mystery* (MoMath): [YouTube](https://www.youtube.com/watch?v=OS2V6FLFmxU).  
-5. **Frontier taste (optional)** — Numberphile, *23% Beyond the Riemann Hypothesis* (Lichtman): [YouTube](https://www.youtube.com/watch?v=dwe4-OiRw7M).
-
-**After videos, remember:** positive-proportion theorems and numerical checks are **partial progress**; full RH for $$\zeta$$ is still **open** as of 2026.
-
----
-
-
-### Transcript & frames (flagship extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/Riemann_Hypothesis/transcripts/` · status: `research/video-research/Riemann_Hypothesis/TRANSCRIPT_STATUS.md` · master list: `research/video-research/FLAGSHIP_TRANSCRIPTS.md`.
-
-Captions are auto-downloaded (yt-dlp); treat as navigation aids, not as a substitute for the lesson text.
-
-
-![Flagship video sample frame]({{ site.baseurl }}/img/video_research/flagships/rh_quanta_frame01.jpg)
-
-*Figure. Sample still from a primary flagship video (see pack for timestamps).*
 
 ## References
-
-Full URL bibliography from video research: `research/video-research/Riemann_Hypothesis/references.md`.
 
 ### Official statements and surveys
 
@@ -515,18 +440,9 @@ Full URL bibliography from video research: `research/video-research/Riemann_Hypo
 
 ### In this collection
 
-14. [Twin primes]({{ site.baseurl }}/contents/en/chapter01/01_06_Twin_Prime_Conjecture/), [BSD]({{ site.baseurl }}/contents/en/chapter01/01_04_Birch_Swinnerton_Dyer/), [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/), [Wang / Kakeya]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/). Research pack: `research/video-research/Riemann_Hypothesis/`.
-
 ---
 
-## Further directions
-
-- Writing prompt: RH is a natural open-problem brief—state it, explain hardness, name surrounding tools (explicit formulas, zero-free regions, analogues).  
-- Compare the *culture* of RH (analytic number theory) with P vs NP (complexity) or Kakeya (harmonic analysis / GMT).  
-- Optional: Quanta → Conrey lecture → re-read §§2–5 here.  
-- Stretch: Dirichlet $$L$$-functions and GRH.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [The Riemann Hypothesis, Explained](https://www.youtube.com/watch?v=zlm1aajH6gY) — Quanta Magazine, English. Watch first. “The Riemann Hypothesis, Explained” orients the lesson’s aim: State the Riemann Hypothesis in terms of non-trivial zeros of $$\zeta(s)$$ and the critical line $$\operatorname{Re}(s)=1/2$$.
 - [Riemann Hypothesis - Numberphile](https://www.youtube.com/watch?v=d6c6uIyieoo) — Numberphile, English. A second pass once the main claim is in view: State the Riemann Hypothesis in terms of non-trivial zeros of $$\zeta(s)$$ and the critical line $$\operatorname{Re}(s)=1/2$$.

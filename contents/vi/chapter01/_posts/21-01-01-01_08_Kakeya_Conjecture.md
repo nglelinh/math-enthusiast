@@ -7,18 +7,17 @@ lang: vi
 categories:
 - chapter01
 ---
-
 > **Lộ trình học A — Kakeya (3 bước)**  
 > **1. Bạn đang ở đây:** Chương 1, tổng quan về bài toán  
 > **2. Tiếp theo:** [Bài về Hong Wang, Chương 2 (Fields 2026)]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/): lý thuyết đầy đủ  
 > **3. Sau đó:** [Bài thực hành Kakeya, Chương 7]({{ site.baseurl }}/contents/vi/chapter07/07_02_Explore_Kakeya/): vẽ, lập trình, viết  
 > *Thời gian gợi ý:* khoảng 45 phút cho bài tổng quan, 2–3 giờ cho bài giảng, 1–2 giờ cho bài thực hành.
 
-Hãy tưởng tượng bạn đặt một **cây kim mảnh dài đúng 1 đơn vị** lên mặt bàn. Bạn muốn xoay đầu kim quay đủ một vòng theo **mọi hướng** (từ $$0^\circ$$ đến $$180^\circ$$), nhưng mặt bàn lại chật chội nên bạn muốn phần diện tích bị cây kim quét qua phải **nhỏ nhất có thể**. Câu trả lời đầu tiên nảy ra trong đầu hầu như ai cũng giống nhau: cứ giữ tâm kim đứng yên rồi xoay tròn thành hình đĩa diện tích $$\pi/4 \approx 0{,}785$$ là xong! Nhưng nếu bạn chịu khó vừa xoay vừa trượt khéo léo như kiểu lùi xe vào bãi hẹp (hình deltoid ba mũi nhọn), diện tích lập tức giảm xuống chỉ còn một nửa ($$\pi/8 \approx 0{,}393$$). Năm **1917**, nhà toán học Nhật Bản **Sōichi Kakeya** đặt câu hỏi đó một cách nghiêm túc: *diện tích nhỏ nhất ấy rốt cuộc là bao nhiêu?*
+Hãy tưởng tượng bạn đặt một **cây kim mảnh dài đúng 1 đơn vị** lên mặt bàn. Bạn muốn xoay đầu kim quay đủ một vòng theo **mọi hướng** (từ $$0^\circ$$ đến $$180^\circ$$), nhưng mặt bàn lại chật chội nên bạn muốn phần diện tích bị cây kim quét qua phải **nhỏ nhất có thể**. Câu trả lời đầu tiên nảy ra trong đầu hầu như ai cũng giống nhau: cứ giữ tâm kim đứng yên rồi xoay tròn thành hình đĩa diện tích $$\pi/4 \approx 0{,}785$$ là xong. Nhưng nếu bạn chịu khó vừa xoay vừa trượt khéo léo như kiểu lùi xe vào bãi hẹp (hình deltoid ba mũi nhọn), diện tích lập tức giảm xuống chỉ còn một nửa ($$\pi/8 \approx 0{,}393$$). Năm **1917**, nhà toán học Nhật Bản **Sōichi Kakeya** đặt câu hỏi đó một cách nghiêm túc: *diện tích nhỏ nhất ấy rốt cuộc là bao nhiêu?*
 
-Chỉ vài năm sau, **Abram Besicovitch** tung ra một câu trả lời làm đảo lộn mọi trực giác hình học thông thường: diện tích đó có thể **nhỏ tùy ý** — thậm chí tiến về **bằng không** (độ đo Lebesgue bằng 0)! Một tập hợp "gần như chẳng chiếm chút diện tích nào" trên mặt phẳng mà vẫn giấu kín bên trong một đoạn thẳng dài 1 đơn vị theo *tất cả mọi hướng*!
+Chỉ vài năm sau, **Abram Besicovitch** tung ra một câu trả lời làm đảo lộn mọi trực giác hình học thông thường: diện tích đó có thể **nhỏ tùy ý** — thậm chí tiến về **bằng không** (độ đo Lebesgue bằng 0). Một tập hợp "gần như chẳng chiếm chút diện tích nào" trên mặt phẳng mà vẫn giấu kín bên trong một đoạn thẳng dài 1 đơn vị theo *tất cả mọi hướng*.
 
-Nghịch lý kỳ dị ấy đã khai sinh ra một câu hỏi còn sâu hơn gấp bội: nếu thể tích không đủ tinh để đo kích thước của những tập "mỏng tang" như vậy, hãy dùng thước đo sắc bén hơn là **chiều Hausdorff** và **chiều Minkowski**. **Giả thuyết tập Kakeya** dự đoán rằng dù thể tích có thể bằng 0, một tập chứa đoạn thẳng đơn vị theo mọi hướng trong $$\mathbb{R}^n$$ vẫn buộc phải "đủ dày" về mặt chiều hình học: $$\dim_H=\dim_M=n$$. Suốt nhiều thập niên, những tên tuổi lớn như **Wolff**, **Bourgain**, **Terence Tao** chỉ đạt được các chặn dưới từng phần. Cho đến đầu năm **2025**, **Hong Wang** và **Joshua Zahl** đã gây chấn động toàn cầu khi chứng minh trọn vẹn giả thuyết trong **không gian 3 chiều** — một cột mốc được ca ngợi là đột phá lớn bậc nhất của giải tích điều hòa trong hai thập kỷ, và là một phần quan trọng trong các công trình giúp Wang nhận **Huy chương Fields 2026** (cùng các đóng góp về bài toán hạn chế, làm trơn cục bộ, bài toán Falconer, Furstenberg; xem trích dẫn của IMU và [bài về Wang ở Chương 2]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/)).
+Nghịch lý kỳ dị ấy đã khai sinh ra một câu hỏi còn sâu hơn gấp bội: nếu thể tích không đủ tinh để đo kích thước của những tập "mỏng tang" như vậy, hãy dùng thước đo sắc bén hơn là **chiều Hausdorff** và **chiều Minkowski**. **Giả thuyết tập Kakeya** dự đoán rằng dù thể tích có thể bằng 0, một tập chứa đoạn thẳng đơn vị theo mọi hướng trong $$\mathbb{R}^n$$ vẫn buộc phải "đủ dày" về mặt chiều hình học: $$\dim_H=\dim_M=n$$. Suốt nhiều thập niên, những tên tuổi lớn như **Wolff**, **Bourgain**, **Terence Tao** chỉ đạt được các chặn dưới từng phần. Cho đến đầu năm **2025**, **Hong Wang** và **Joshua Zahl** đã gây chấn động toàn cầu khi chứng minh trọn vẹn giả thuyết trong **không gian 3 chiều** — một cột mốc được ca ngợi là bước tiến lớn lớn bậc nhất của giải tích điều hòa trong hai thập kỷ, và là một phần quan trọng trong các công trình giúp Wang nhận **Huy chương Fields 2026** (cùng các đóng góp về bài toán hạn chế, làm trơn cục bộ, bài toán Falconer, Furstenberg; xem trích dẫn của IMU và [bài về Wang ở Chương 2]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/)).
 
 Đây là **bài tổng quan về bài toán ở Chương 1**: câu chuyện cây kim → nghịch lý độ đo bằng không → giả thuyết về số chiều → tình trạng cho 2, 3 và $$\ge 4$$ chiều → vì sao giải tích điều hòa quan tâm. Bài giảng đầy đủ (ống bán kính $$\delta$$, lập luận tự cải thiện, các công trình được giải Fields ghi nhận) là bước 2 của lộ trình trên.
 
@@ -27,52 +26,6 @@ Nghịch lý kỳ dị ấy đã khai sinh ra một câu hỏi còn sâu hơn g�
 **Một phân biệt cần nắm sớm.** *Chuyển động liên tục của cây kim* (xoay một đoạn thẳng bên trong một miền) và *tập Besicovitch tĩnh* (chứa đoạn thẳng theo mọi hướng, không cần là các vị trí liên tiếp của một cây kim) là hai đối tượng có liên quan nhưng **không** giống nhau. Cả hai cùng xoay quanh ý "độ dày theo hướng"; chi tiết ở mục 1.
 
 ---
-
-## Mục tiêu học tập
-
-- Định nghĩa tập Kakeya (tập Besicovitch) trong $$\mathbb{R}^n$$.
-- Phân biệt **độ đo bằng không** với **số chiều bằng $$n$$** (chiều Minkowski, chiều Hausdorff).
-- Phát biểu giả thuyết và bảng tình trạng (2, 3, từ 4 chiều trở lên).
-- Mô tả ý tưởng **ống bán kính $$\delta$$** ($$\delta$$-tube) ở mức tóm tắt.
-- Ghi nhận đúng rằng đây là công trình chung của **Wang và Zahl**; liên hệ với bài ở Chương 2 và bài thực hành ở Chương 7.
-- Không nhầm **chuyển động liên tục của cây kim** với tập Besicovitch tĩnh.
-
-**Kiến thức cần có.** Không gian Euclid, diện tích và thể tích, ý niệm sơ lược về số chiều fractal. Đọc kèm bài về Wang ở Chương 2 để có trình bày đầy đủ.
-
-**Kết nối trong tuyển tập.** Bạn có thể đọc song song bài này với số nguyên tố sinh đôi (cấu trúc trong tập thưa), định lý bốn màu (đã giải so với còn mở) và bài thực hành khám phá tập Kakeya nhỏ nhất ở Chương 7.
-
----
-
-## Kiến thức cần nhớ: Lý thuyết độ đo hình học, Giải tích điều hòa và Hình học liên thuộc là gì?
-
-Tại sao một câu đố tưởng như giải trí về việc "xoay cây kim" lại nằm ở trung tâm của toán học hiện đại và gắn liền với Huy chương Fields 2026? Hãy nhìn vào ba phần chính đứng phía sau bài toán:
-
-### 1. Lý thuyết độ đo hình học (Geometric Measure Theory)
-Trong giải tích đại học, bạn đo kích thước bằng độ dài, diện tích, thể tích (độ đo Lebesgue). Nhưng với những tập cực kỳ phức tạp như tập Cantor, đường bờ biển fractal, hay tập Besicovitch (diện tích 0 nhưng chứa đủ mọi hướng), độ đo Lebesgue bị "mù" — nó trả về 0 cho tất cả! Lý thuyết độ đo hình học chế tạo ra kính hiển vi đa thang đo (**chiều Hausdorff** và **độ đo Hausdorff**) để phân loại và đo đạc các vật thể gồ ghề, kỳ dị, hoặc mặt cực tiểu (màng xà phòng).
-
-### 2. Giải tích điều hòa nhiều chiều (Harmonic Analysis)
-Nếu bạn từng học biến đổi Fourier ở đại học (phân tích tín hiệu âm thanh 1D thành sóng sin–cos theo tần số), thì giải tích điều hòa hiện đại mở rộng tư tưởng đó lên **không gian nhiều chiều** $$\mathbb{R}^n$$. Khi phân tích một sóng ánh sáng hay sóng âm lan truyền trong không gian 3D thành các "gói sóng" (*wave packets*) cục bộ, mỗi gói sóng về mặt hình học lại trông hệt như một **chiếc ống mỏng ($$\delta$$-tube)** chạy theo một hướng nhất định!
-
-### 3. Hình học liên thuộc & Quy nạp đa thang đo (Incidence Geometry)
-Nghiên cứu cách các đường thẳng, mặt phẳng và ống mảnh giao cắt, chồng lấn lên nhau trong không gian. Thay vì chỉ đếm ở một kích thước cố định, các nhà toán học hiện đại so sánh độ chồng lấn ở nhiều thang đo lồng nhau ($$\delta \ll \rho \ll 1$$) để ép ra các chặn thể tích tối ưu.
-
-**Ứng dụng thực tiễn:** Hiểu sự giao thoa của các gói sóng nhiều hướng là nền tảng lý thuyết cho **xử lý tín hiệu đa chiều, chụp cộng hưởng từ (MRI), radar/sonar, truyền sóng địa chấn và nén ảnh**.
-
----
-
-### Video ngắn: Kim quay trong một deltoid
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/kakeya-deltoid-needle_vi.mp4"></video>
-</div>
-
-Một kim dài 1 có thể quay 180° bên trong một deltoid (đường ba mũi nhọn) có diện tích $$\pi/8 \approx 0.39$$, bằng một nửa $$\pi/4 \approx 0.79$$ của đĩa quét ra khi quay kim quanh tâm. Sau này Besicovitch chứng minh diện tích có thể nhỏ tùy ý.
-
-
-### Tự tay thử: Quay chiếc kim trong deltoid
-
-<div class="mex-explainer" data-mex="kakeya" data-lang="vi"></div>
-
 
 ## 1. Từ cây kim xoay đến tập chứa mọi hướng
 
@@ -140,11 +93,23 @@ Câu chuyện trực quan (đoạn thẳng đơn vị được xem như một **
 
 ---
 
+### Video ngắn: Kim quay trong một deltoid
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/kakeya-deltoid-needle_vi.mp4"></video>
+</div>
+
+Một kim dài 1 có thể quay 180° bên trong một deltoid (đường ba mũi nhọn) có diện tích $$\pi/8 \approx 0.39$$, bằng một nửa $$\pi/4 \approx 0.79$$ của đĩa quét ra khi quay kim quanh tâm. Sau này Besicovitch chứng minh diện tích có thể nhỏ tùy ý.
+
+### Tự tay thử: Quay chiếc kim trong deltoid
+
+<div class="mex-explainer" data-mex="kakeya" data-lang="vi"></div>
+
 ## 2. Độ đo có thể bằng không, nhưng số chiều vẫn có thể bị buộc phải đầy đủ
 
 Besicovitch: trên mặt phẳng, tập có thể có độ đo bằng không. Nhưng **điểm và đường thẳng** đều có diện tích 0 mà rõ ràng không "cùng cỡ".
 
-### Ví dụ làm từng bước 1: Tập Cantor — độ dài bằng 0 nhưng chiều lớn hơn 0!
+### Ví dụ làm từng bước 1: Tập Cantor — độ dài bằng 0 nhưng chiều lớn hơn 0.
 
 Trước khi bước vào tập Kakeya, hãy kiểm chứng hiện tượng "độ đo bằng 0 nhưng số chiều dương" bằng một phép tính 3 dòng trên **tập Cantor** $$C \subset [0, 1]$$:
 - **Bước 0:** Bắt đầu từ đoạn $$[0, 1]$$ dài $$1$$.
@@ -157,7 +122,7 @@ Trước khi bước vào tập Kakeya, hãy kiểm chứng hiện tượng "đ�
   $$
   \dim_H(C) = \frac{\log N_k}{-\log \delta_k} = \frac{\log(2^k)}{\log(3^k)} = \frac{\log 2}{\log 3} \approx 0{,}6309 > 0!
   $$
-Tập Cantor không hề có chút độ dài nào, nhưng theo kính hiển vi Hausdorff nó vẫn giàu cấu trúc hơn hẳn một tập điểm rời rạc (chiều 0). Tập Kakeya đẩy hiện tượng đó lên cực hạn: thể tích 3D bằng 0, nhưng chiều Hausdorff vẫn đạt trọn vẹn **3**!
+Tập Cantor không hề có chút độ dài nào, nhưng theo kính hiển vi Hausdorff nó vẫn giàu cấu trúc hơn hẳn một tập điểm rời rạc (chiều 0). Tập Kakeya đẩy hiện tượng đó lên cực hạn: thể tích 3D bằng 0, nhưng chiều Hausdorff vẫn đạt trọn vẹn **3**.
 
 **Chiều Minkowski (đếm hộp):** $$N(\varepsilon)\asymp\varepsilon^{-d}$$ khi $$\varepsilon\to 0$$ (đoạn thẳng có $$d=1$$, hình vuông có $$d=2$$; fractal có thể có số chiều không nguyên). **Chiều Hausdorff:** phủ bằng các mảnh có kích thước khác nhau, tinh tế hơn. Giả thuyết Kakeya đòi hỏi tập phải có **số chiều đầy đủ** của không gian chứa nó.
 
@@ -339,8 +304,8 @@ Một đoạn thẳng toán học có độ dày bằng 0 nên rất khó áp d�
 
 - **Thể tích 1 ống:** $$\pi \delta^2 \cdot 1 \approx 3{,}14 \times (0{,}01)^2 = 3{,}14 \times 10^{-4}$$.
 - **Số hướng phân biệt:** Trên mặt cầu đơn vị 2D, mỗi hướng chiếm một chỏm cầu diện tích $$\sim \delta^2$$, nên ta có khoảng $$\delta^{-2} = 10\,000$$ chiếc ống hướng khác nhau (cách nhau ít nhất góc $$\delta$$).
-- **Nếu chúng hầu như không chồng lên nhau:** Tổng thể tích $$\approx 10\,000 \times 3{,}14 \times 10^{-4} \approx 3{,}14$$ (cỡ $$O(1)$$!).
-- **Nếu nén thể tích xuống cỡ $$\delta^\alpha$$** (ví dụ $$\alpha = 0{,}5 \implies$$ thể tích chỉ còn $$0{,}1$$, tức mỗi điểm bị trung bình hơn 30 ống đè chồng lên nhau!): Khi đó số ô lập phương cạnh $$\delta$$ phủ tập giảm theo $$\delta^{-(3-\alpha)}$$, khiến chiều Minkowski tụt xuống $$3 - \alpha = 2{,}5 < 3$$!
+- **Nếu chúng hầu như không chồng lên nhau:** Tổng thể tích $$\approx 10\,000 \times 3{,}14 \times 10^{-4} \approx 3{,}14$$ (cỡ $$O(1)$$).
+- **Nếu nén thể tích xuống cỡ $$\delta^\alpha$$** (ví dụ $$\alpha = 0{,}5 \implies$$ thể tích chỉ còn $$0{,}1$$, tức mỗi điểm bị trung bình hơn 30 ống đè chồng lên nhau.): Khi đó số ô lập phương cạnh $$\delta$$ phủ tập giảm theo $$\delta^{-(3-\alpha)}$$, khiến chiều Minkowski tụt xuống $$3 - \alpha = 2{,}5 < 3$$
 
 ![δ-tube]({{ site.baseurl }}/img/chapter_img/kakeya_delta_tubes.svg)
 
@@ -356,12 +321,12 @@ Các ống chỉ có thể chồng lên nhau **rất nhiều** khi chúng buộc
 
 ## 5. Vì sao giải tích điều hòa quan tâm
 
-### Giải thích: Từ "cây kim xoay" đến "tháp giải tích điều hòa" và đột phá Wang–Zahl
+### Giải thích: Từ "cây kim xoay" đến "tháp giải tích điều hòa" và bước tiến lớn Wang–Zahl
 
 Vì sao chứng minh về những chiếc ống trong $$\mathbb{R}^3$$ lại làm rung chuyển cả ngành giải tích điều hòa? Hãy nối 4 mắt xích sau:
 
 #### Bước 1: Gói sóng Fourier chính là các ống $$\delta$$-tube
-Khi bạn giải phương trình sóng trong $$\mathbb{R}^3$$ (ví dụ sóng ánh sáng hay sóng âm phát ra từ một nguồn), nguyên lý bất định Heisenberg/Fourier chia sóng thành hàng nghìn "gói sóng" cục bộ. Mỗi gói sóng lan truyền gần như thẳng dọc theo một hướng cố định trong một **chiếc ống mỏng** có kích thước $$1 \times \delta \times \delta$$ — đúng là một ống Kakeya!
+Khi bạn giải phương trình sóng trong $$\mathbb{R}^3$$ (ví dụ sóng ánh sáng hay sóng âm phát ra từ một nguồn), nguyên lý bất định Heisenberg/Fourier chia sóng thành hàng nghìn "gói sóng" cục bộ. Mỗi gói sóng lan truyền gần như thẳng dọc theo một hướng cố định trong một **chiếc ống mỏng** có kích thước $$1 \times \delta \times \delta$$ — đúng là một ống Kakeya.
 
 #### Bước 2: Chồng lấn ống quyết định biên độ giao thoa sóng
 Nếu vô số ống theo các hướng khác nhau có thể tụ tập chồng chéo dày đặc trong một thể tích bé xíu, thì các gói sóng tương ứng có thể **cộng hưởng cùng pha** tại đó, tạo ra đỉnh sóng khổng lồ làm phá vỡ các bất đẳng thức cơ bản của biến đổi Fourier (bài toán hạn chế Fourier, Bochner–Riesz, làm trơn cục bộ cho phương trình sóng).
@@ -370,7 +335,7 @@ Nếu vô số ống theo các hướng khác nhau có thể tụ tập chồng 
 Trong 2D, hai đường thẳng không song song *luôn* cắt nhau tại đúng 1 điểm nên Davies (1971) dễ dàng khống chế sự chồng lấn. Trong 3D, hai đường thẳng chéo nhau có thể **lướt qua nhau mà không cắt**, khiến các lập luận hình học cổ điển chỉ đẩy được chặn dưới chiều Hausdorff từ $$2{,}5$$ (Wolff) lên quanh $$2{,}59$$ (Katz–Zahl) suốt nhiều thập kỷ.
 
 #### Bước 4: Quy nạp đa thang đo & Cấu trúc hạt của Wang–Zahl (2025)
-Wang và Zahl chứng minh rằng nếu một họ ống trong $$\mathbb{R}^3$$ nén thể tích quá nhỏ, chúng buộc phải gom thành các **"hạt" (grains)** và mang tính **"dính" (sticky)** ở nhiều thang đo lồng nhau — nhưng chính cấu trúc hạt chặt chẽ đó lại tạo ra mâu thuẫn khi quy nạp qua các thang đo! Kết quả ép chiều Hausdorff và chiều Minkowski phải đạt trọn vẹn **3**, củng cố cơ sở của toàn bộ tòa tháp giải tích điều hòa.
+Wang và Zahl chứng minh rằng nếu một họ ống trong $$\mathbb{R}^3$$ nén thể tích quá nhỏ, chúng buộc phải gom thành các **"hạt" (grains)** và mang tính **"dính" (sticky)** ở nhiều thang đo lồng nhau — nhưng chính cấu trúc hạt chặt chẽ đó lại tạo ra mâu thuẫn khi quy nạp qua các thang đo. Kết quả ép chiều Hausdorff và chiều Minkowski phải đạt trọn vẹn **3**, củng cố cơ sở của toàn bộ tòa tháp giải tích điều hòa.
 
 Kakeya không phải một câu đố hình học đứng riêng. Cách các ống theo nhiều hướng sắp xếp với nhau chi phối:
 
@@ -393,7 +358,7 @@ Video của [Quanta Magazine](https://www.youtube.com/watch?v=5J3tYU_-IZI) (ph�
 3. **Bochner–Riesz**: "làm mịn" phần biên của tín hiệu bằng phương pháp Fourier.  
 4. **Làm trơn cục bộ**: kiểm soát định lượng sự **lan truyền của sóng** (phương trình đạo hàm riêng).
 
-Nếu Kakeya sai ở một số chiều nào đó, nhiều tầng phía trên sẽ sụp theo. Nếu các phương pháp cho Kakeya hiệu quả, chúng có thể giúp **leo lên các tầng trên**. Vì vậy định lý Wang–Zahl trong 3 chiều không chỉ là một kết quả hình học lý thú: nó thường được mô tả là đột phá lớn nhất của giải tích điều hòa trong khoảng hai thập niên.
+Nếu Kakeya sai ở một số chiều nào đó, nhiều tầng phía trên sẽ sụp theo. Nếu các phương pháp cho Kakeya hiệu quả, chúng có thể giúp **leo lên các tầng trên**. Vì vậy định lý Wang–Zahl trong 3 chiều không chỉ là một kết quả hình học lý thú: nó thường được mô tả là bước tiến lớn lớn nhất của giải tích điều hòa trong khoảng hai thập niên.
 
 **Bước ngoặt lịch sử (Fefferman).** Vào thập niên 1970, **Charles Fefferman** đưa hình học kiểu Kakeya vào trung tâm của giải tích, qua mối liên hệ với biến đổi Fourier nhiều chiều (bài toán nhân đĩa — ball multiplier). Đó là cây cầu sớm giữa "tập kim" và biến đổi Fourier.
 
@@ -433,18 +398,6 @@ Nếu Kakeya sai ở một số chiều nào đó, nhiều tầng phía trên s�
 | **Chương 2, bài tổng quan (tổ hợp)** | Các bài toán họ hàng về hình học liên thuộc |
 
 Thứ tự đọc gợi ý: bài tổng quan này → bài chính về Wang → bài thực hành.
-
----
-
-## Hiểu lầm thường gặp
-
-| Khẳng định | Đúng/sai | Sửa lại |
-|------------|----------|-----|
-| "Tập Kakeya phải có thể tích dương." | Sai | Độ đo vẫn có thể bằng không; giả thuyết nói về **số chiều**. |
-| "Một mình Wang giải Kakeya 3 chiều." | Sai | Đây là công trình chung với **Joshua Zahl**. |
-| "Giả thuyết đã được giải cho mọi số chiều." | Sai | $$n\ge 4$$ vẫn còn **mở**. |
-| "Chuyển động liên tục của cây kim chính là tập Besicovitch." | Sai | Hai khái niệm liên quan nhưng **không** giống nhau. |
-| "Wang được giải Fields chỉ nhờ Kakeya." | Sai | IMU còn nêu làm trơn cục bộ, bài toán hạn chế, Falconer, Furstenberg. |
 
 ---
 
@@ -503,29 +456,7 @@ Dùng để có **trực giác**; định lý chính xác xem bài về Wang ở
 
 ---
 
-## Nguồn video (bộ tư liệu nghiên cứu video)
-
-Các video phổ thông ở trên đã được xếp theo thứ tự nên xem. Bộ tư liệu đầy đủ (mọi URL, bảng tình trạng, lộ trình học): `research/video-research/Kakeya_Conjecture/`.
-
-**Nhắc lại tình trạng (2026):** giả thuyết *tập* Kakeya trong 3 chiều **đã được chứng minh** (Wang–Zahl 2025); với $$n\ge 4$$ và với dạng hàm cực đại mạnh hơn, phần lớn vẫn **còn mở**. Video giúp có trực giác và hiểu bối cảnh, không thay thế bài ở Chương 2 hay bài trên arXiv.
-
----
-
-
-### Phụ đề và khung hình (trích từ video chính)
-
-Phụ đề và các đoạn theo thời gian: `research/video-research/Kakeya_Conjecture/transcripts/` · trạng thái: `research/video-research/Kakeya_Conjecture/TRANSCRIPT_STATUS.md` · danh sách tổng: `research/video-research/FLAGSHIP_TRANSCRIPTS.md`.
-
-Phụ đề được tải tự động (yt-dlp), chỉ dùng để tra cứu, **không** thay thế nội dung bài.
-
-
-![Frame mẫu video flagship]({{ site.baseurl }}/img/video_research/flagships/kakeya_quanta_frame01.jpg)
-
-*Hình. Khung hình mẫu từ video chính (xem bộ tư liệu để biết mốc thời gian).*
-
 ## Tài liệu tham khảo
-
-Danh sách URL: `research/video-research/Kakeya_Conjecture/references.md`.
 
 ### Bài báo và blog
 
@@ -544,20 +475,7 @@ Danh sách URL: `research/video-research/Kakeya_Conjecture/references.md`.
 
 ### Trong tuyển tập
 
-10. [Bài về Wang, Chương 2]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/); [Khám phá Kakeya]({{ site.baseurl }}/contents/vi/chapter07/07_02_Explore_Kakeya/). Bộ tư liệu: `research/video-research/Kakeya_Conjecture/`.
-
 ---
-
-## Hướng đi tiếp
-
-**Tiếp tục lộ trình A**
-
-1. Đã xong: bài tổng quan ở Chương 1 (trang này).  
-2. **Tiếp theo →** [Bài về Wang, Chương 2]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/).  
-3. **Sau đó →** [Bài thực hành Kakeya, Chương 7]({{ site.baseurl }}/contents/vi/chapter07/07_02_Explore_Kakeya/).  
-
-Không bắt buộc: [CHALK về chiều Hausdorff](https://www.youtube.com/watch?v=LJcWhcM4okQ&t=19s) và [CHALK về nguyên lý phân bố khối lượng](https://www.youtube.com/watch?v=FQXbRGmAbUY); [Mathologer, cây gạt nước](https://www.youtube.com/watch?v=IM-n9c-ARHU&t=632s); [Pham Manh Tuyen](https://www.youtube.com/watch?v=XUkfpgFakMQ) hoặc [TOÁN PRO](https://www.youtube.com/watch?v=pxVMKoZsVc8).  
-- So sánh với [lộ trình B về định lý Bốn màu]({{ site.baseurl }}/contents/vi/chapter01/01_09_Four_Color_Theorem/).
 
 ## Video tham khảo
 

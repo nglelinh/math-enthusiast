@@ -7,24 +7,12 @@ lang: en
 categories:
 - chapter01
 ---
-
 This lesson follows one short thread: **Euler's product** links primes to the zeta function, **analytic continuation** extends it, the **zeros** sit (conjecturally) on the line $$\operatorname{Re} s = \tfrac12$$, and those zeros control the **error in counting primes**. It ends with the news of November 2026: a proof of the Riemann Hypothesis written in **Lean** has been machine-checked.
 
 It complements, not replaces, two existing lessons:
 
 - [The Riemann Hypothesis]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/): history, the zeta function, the explicit formula, consequences.
 - [Exploring prime spirals]({{ site.baseurl }}/contents/en/chapter07/07_14_Explore_Prime_Spirals/): Dirichlet's theorem and the indirect link to the Generalized Riemann Hypothesis.
-
-## Learning goals
-
-After this lesson you can:
-
-- Explain why $$\sum 1/n^s = \prod_p 1/(1-p^{-s})$$ is the sieve of Eratosthenes written as a series.
-- Say what analytic continuation does, and why $$-2, -4, -6, \dots$$ are the "trivial" zeros.
-- State the Riemann Hypothesis and connect it to the error between $$\pi(x)$$ and $$\operatorname{li}(x)$$.
-- Summarize accurately what has been verified about the Lean proof (November 2026), and what has not.
-
----
 
 ## 1. Euler's product: the sieve written as a series
 
@@ -92,6 +80,8 @@ Let $$\pi(x)$$ be the number of primes $$\le x$$.
 **Prime Number Theorem (Hadamard, de la Vallée Poussin, 1896).**
 
 $$\pi(x) \sim \frac{x}{\ln x}, \qquad \text{and better,} \qquad \pi(x) \sim \operatorname{li}(x) = \int_0^x \frac{dt}{\ln t}.$$
+
+*(The integral from $$0$$ to $$x$$ is taken as a Cauchy principal value; it differs from the $$\int_2^x \frac{dt}{\ln t}$$ convention in [lesson 01-02]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/) by the constant $$\operatorname{li}(2) \approx 1.045$$.)*
 </div>
 
 **Illustration 3.** At $$x = 10^6$$:
@@ -168,12 +158,6 @@ The video (about 3 min 45 s, music bed) walks through the Euler sieve, partial p
 2. Write $$\bigl(1 - 2^{-s}\bigr)\bigl(1 - 3^{-s}\bigr)\zeta(s)$$ as a series. Which $$n$$ survive?
 3. Using $$\pi(10^6) = 78{,}498$$ and $$\operatorname{li}(10^6) \approx 78{,}628$$, check that the error is below $$\sqrt{x}\ln x/(8\pi)$$ at $$x = 10^6$$.
 4. Read the Lean definition `RiemannHypothesis` in section 5 and explain the role of each hypothesis `riemannZeta s = 0`, `¬∃ n, s = -2 * (n + 1)`, `s ≠ 1`.
-
-## Common misconceptions
-
-- *"Checking $$10^{13}$$ zeros is enough."* No: there are infinitely many zeros; finite checks are evidence only.
-- *"A machine-checked proof needs no human reader."* The machine guarantees correctness; understanding the proof, and learning from it, still needs people.
-- *"RH gives a simple formula for primes."* RH bounds the counting error by about $$\sqrt{x}\ln x$$; it gives no formula for the $$n$$-th prime.
 
 ## References
 

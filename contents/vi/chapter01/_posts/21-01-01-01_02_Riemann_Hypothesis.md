@@ -8,42 +8,9 @@ categories:
 - chapter01
 ---
 
-Mùa thu năm 1859, nhà toán học trẻ người Đức Bernhard Riemann gửi tới Viện Hàn lâm Khoa học Berlin một bài báo chỉ vỏn vẹn tám trang. Ông không hề biết rằng tám trang giấy ngắn ngủi ấy sẽ trở thành một trong những bí ẩn dai dẳng và quyến rũ nhất lịch sử nhân loại. Trong bài báo đó, Riemann nhìn vào dãy số nguyên tố — những "nguyên tử" tưởng chừng rơi rải rác, hỗn độn trên trục số — và nghe thấy một bản giao hưởng. Ông nhận ra nhịp điệu xuất hiện của các số nguyên tố được điều khiển bởi vị trí các điểm triệt tiêu (không điểm) của một hàm biến phức duy nhất: **hàm zeta Riemann** $$\zeta(s)$$.
+Đếm số nguyên tố không vượt quá $$x$$ cho kết quả $$\pi(100) = 25$$, $$\pi(10^6) = 78\,498$$ và $$\pi(10^9) = 50\,847\,534$$. So với tích phân logarit $$\operatorname{li}(x) = \int_2^x \frac{dt}{\log t}$$ (lần lượt xấp xỉ $$29{,}1$$, $$78\,628$$ và $$50\,849\,235$$), sai số tương đối giảm xuống dưới $$0{,}004\%$$ ở $$10^9$$, còn độ lệch tuyệt đối $$\vert \pi(x) - \operatorname{li}(x)\vert$$ chỉ cỡ vài nghìn. **Giả thuyết Riemann (RH)** đặt câu hỏi về mức chính xác tiếp theo: sai số $$\pi(x) - \operatorname{li}(x)$$ có luôn bị chặn bởi $$O(\sqrt{x}\log x)$$ hay không, và điều đó tương đương với việc mọi không điểm không tầm thường của hàm zeta $$\zeta(s)$$ đều nằm trên đường thẳng $$\operatorname{Re}(s) = \frac{1}{2}$$.
 
-Hơn một thế kỷ rưỡi đã trôi qua. **Giả thuyết Riemann (RH)** trở thành bài toán mở danh giá bậc nhất trong danh sách các bài toán Thiên niên kỷ của Viện Clay. Nó không chỉ là câu đố một triệu đô la về một hàm biến phức, mà là chiếc chìa khóa quyết định mức độ "trật tự" sâu nhất của thế giới số nguyên. Ngày 20/11/2026, Levent Alpöge công bố một chứng minh RH viết bằng Lean và đã được máy kiểm tra; đến 04/12/2026 Viện Clay vẫn đang theo dõi và chưa trao giải (xem mục *Tình trạng* ở cuối bài và [bài về chứng minh bằng Lean]({{ site.baseurl }}/contents/vi/chapter01/01_11_Riemann_Euler_Zeta_Lean/)).
-
-Đây là **bài chính của Phần 1** trong tuyển tập Math Enthusiast. Chúng ta sẽ đi từng bước cẩn thận qua bốn câu hỏi: **RH thực sự nói gì**, **vì sao không điểm của một hàm phức lại điều khiển được số nguyên tố**, **nhân loại đã có những bằng chứng nào**, và **những vùng đất toán học nào đã nở hoa quanh câu hỏi này**.
-
-**Mạch bài học:** số nguyên tố và bài toán đếm → tích Euler → hàm zeta và thác triển giải tích → không điểm không tầm thường → phát biểu RH → định lý số nguyên tố và sai số → vì sao RH khó → các kết quả từng phần và các trường hợp tương tự → những gì còn mở.
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Phát biểu **giả thuyết Riemann** qua các không điểm không tầm thường của $$\zeta(s)$$ và đường thẳng tới hạn $$\operatorname{Re}(s)=1/2$$.
-- Giải thích cách **tích Euler** nối $$\zeta(s)$$ với các số nguyên tố (khi $$\operatorname{Re}(s)>1$$).
-- Phân biệt không điểm **tầm thường** và **không tầm thường**, và giải thích vì sao giả thuyết chỉ nói về loại thứ hai.
-- Liên hệ RH với **định lý số nguyên tố**: định lý cho số hạng chính, RH cho số hạng sai số (không cần chứng minh đầy đủ).
-- Nêu ít nhất hai loại **kết quả từng phần** (kiểm tra bằng máy tính; vùng không có không điểm và định lý mật độ; trường hợp tương tự trên trường hàm).
-- Tránh các hiểu lầm phổ biến (RH không phải là "công thức cho số nguyên tố thứ $$n$$"; kiểm tra được nhiều không điểm không phải là chứng minh).
-
-**Kiến thức cần có.** Biểu diễn số phức như điểm trên mặt phẳng; chuỗi và tích vô hạn như các biểu thức hình thức; biết rằng số nguyên tố thưa dần nhưng không bao giờ hết. Không cần học giải tích phức chuyên sâu; phần thác triển giải tích được trình bày bằng trực giác và ví dụ quen thuộc.
-
-**Kết nối trong tuyển tập.** Bài này mở đường cho cách tư duy về "kích thước" và "tính đều đặn" trong toàn bộ phần đầu tuyển tập. Bạn nên đọc song song với bài về số nguyên tố sinh đôi, giả thuyết BSD và bài thực hành về dự đoán số nguyên tố.
-
----
-
-## Kiến thức cần nhớ: Giải tích phức và Lý thuyết số giải tích là gì?
-
-Trước khi bước vào hàm $$\zeta(s)$$, một câu hỏi rất tự nhiên với người có nền tảng đại học (giải tích thực, đại số tuyến tính, xác suất) là: *tại sao muốn hiểu số nguyên tố — những số nguyên dương hoàn toàn rời rạc — ta lại phải lôi số phức và giải tích vào?* Câu trả lời nằm ở sự gặp gỡ của hai ngành toán học lớn:
-
-- **Giải tích phức (Complex Analysis):** Ở đại học, bạn đã học giải tích thực với hàm $$f: \mathbb{R} \to \mathbb{R}$$. Giải tích phức mở rộng sang hàm $$f: \mathbb{C} \to \mathbb{C}$$ nhận đầu vào và trả đầu ra là số phức $$s = \sigma + it$$. Điều kỳ diệu là tính khả vi trên mặt phẳng phức (gọi là **hàm chỉnh hình** — *holomorphic*) chặt chẽ hơn khả vi trên trục thực gấp nhiều lần: chỉ cần khả vi một lần là hàm tự động khả vi vô hạn lần và có khai triển chuỗi lũy thừa! Nhờ tính "cứng" (rigidity) phi thường này, nếu bạn biết giá trị của một hàm chỉnh hình chỉ trên một vùng nhỏ, hầu như **chỉ có duy nhất một cách** kéo dài nó ra phần còn lại của mặt phẳng phức — đó chính là **thác triển giải tích** (*analytic continuation*). Ngoài toán thuần túy, giải tích phức là phần chính của biến đổi Laplace/Fourier trong xử lý tín hiệu, khí động lực học 2D và cơ học lượng tử.
-- **Lý thuyết số giải tích (Analytic Number Theory):** Đây là nghệ thuật dùng các công cụ *liên tục* (chuỗi vô hạn, tích phân, hàm biến phức, phương pháp ước lượng tiệm cận) để trả lời những câu hỏi *rời rạc* về số nguyên. Những câu hỏi lớn của ngành gồm: có bao nhiêu số nguyên tố không vượt quá $$x$$? Khoảng cách giữa hai số nguyên tố liên tiếp có thể lớn hay nhỏ cỡ nào? Mọi số chẵn lớn hơn 2 có viết được thành tổng hai số nguyên tố không (giả thuyết Goldbach)?
-- **Tại sao hai ngành này lại "kết duyên"?** Vì các công cụ cộng–trừ–nhân–chia thông thường rất khó xử lý tính "gồ ghề" của tập số nguyên tố. Khi gói toàn bộ thông tin về số nguyên tố vào một hàm biến phức trơn tru như $$\zeta(s)$$, các nhà toán học biến bài toán đếm rời rạc thành bài toán phân tích phổ sóng và tìm không điểm — tương tự như cách kỹ sư điện dùng biến đổi Fourier để nhìn một tín hiệu nhiễu dưới dạng các tần số rõ ràng.
-
----
+Về tình trạng hiện tại (đến 04/12/2026): ngày 20/11/2026, Levent Alpöge công bố một chứng minh hình thức hóa bằng Lean cho RH; Lean FRO xác nhận phát biểu khớp *RiemannHypothesis* của Mathlib, trong khi Viện Clay đang theo dõi và chờ cộng đồng hiểu rõ chứng minh nên giải thưởng một triệu đô la chưa được trao (xem mục tình trạng cuối bài và [bài 01-11]({{ site.baseurl }}/contents/vi/chapter01/01_11_Riemann_Euler_Zeta_Lean/)).
 
 ## 1. RH thực sự hỏi gì về số nguyên tố?
 
@@ -58,8 +25,8 @@ $$
 (hoặc xấp xỉ thô hơn là $$x/\log x$$). Hãy thử vài con số cụ thể để cảm nhận độ chính xác của dự đoán này:
 
 - Tại $$x = 100$$: thực tế có $$\pi(100) = 25$$ số nguyên tố; $$100/\log 100 \approx 21.7$$; còn $$\operatorname{li}(100) \approx 30.1$$ (lệch khoảng 5).
-- Tại $$x = 10^6$$ (một triệu): thực tế có $$\pi(10^6) = 78\,498$$ số nguyên tố; $$10^6/\log(10^6) \approx 72\,382$$ (lệch hơn 6.000), nhưng $$\operatorname{li}(10^6) \approx 78\,628$$ — **chỉ lệch đúng 130**, chưa tới $$0.17\%$$!
-- Tại $$x = 10^9$$ (một tỷ): $$\pi(10^9) = 50\,847\,534$$, trong khi $$\operatorname{li}(10^9) \approx 50\,849\,235$$ — sai số chỉ khoảng $$1\,701$$ trên hơn 50 triệu số nguyên tố!
+- Tại $$x = 10^6$$ (một triệu): thực tế có $$\pi(10^6) = 78\,498$$ số nguyên tố; $$10^6/\log(10^6) \approx 72\,382$$ (lệch hơn 6.000), nhưng $$\operatorname{li}(10^6) \approx 78\,628$$ — **chỉ lệch đúng 130**, chưa tới $$0.17\%$$
+- Tại $$x = 10^9$$ (một tỷ): $$\pi(10^9) = 50\,847\,534$$, trong khi $$\operatorname{li}(10^9) \approx 50\,849\,235$$ — sai số chỉ khoảng $$1\,701$$ trên hơn 50 triệu số nguyên tố.
 
 <div class="textbook-theorem" markdown="1">
 **Định lý số nguyên tố (PNT).** Khi $$x\to\infty$$,
@@ -73,7 +40,7 @@ nghĩa là tỷ số $$\pi(x)/\operatorname{li}(x)$$ tiến tới $$1$$.
 
 Định lý này được Hadamard và de la Vallée Poussin chứng minh độc lập năm 1896.
 
-RH nằm ở **mức chính xác tiếp theo**: sau khi trừ đi số hạng chính trơn tru $$\operatorname{li}(x)$$, **phần sai số $$\pi(x) - \operatorname{li}(x)$$ còn lại có thể lớn đến đâu?** Hãy nhớ lại quy luật tung đồng xu trong xác suất cơ bản: nếu bạn tung đồng xu cân bằng $$N$$ lần, số mặt ngửa lệch khỏi $$N/2$$ một khoảng cỡ $$\sqrt{N}$$. Điều kỳ diệu là RH khẳng định sai số đếm số nguyên tố cũng hành xử đẹp gần như một quá trình ngẫu nhiên lý tưởng — độ lệch chỉ cỡ $$\sqrt{x}$$ (nhân thêm thừa số $$\log x$$)! Tóm tắt:
+RH nằm ở **mức chính xác tiếp theo**: sau khi trừ đi số hạng chính trơn tru $$\operatorname{li}(x)$$, **phần sai số $$\pi(x) - \operatorname{li}(x)$$ còn lại có thể lớn đến đâu?** Hãy nhớ lại quy luật tung đồng xu trong xác suất cơ bản: nếu bạn tung đồng xu cân bằng $$N$$ lần, số mặt ngửa lệch khỏi $$N/2$$ một khoảng cỡ $$\sqrt{N}$$. Điểm đáng chú ý là RH khẳng định sai số đếm số nguyên tố cũng hành xử đẹp gần như một quá trình ngẫu nhiên lý tưởng — độ lệch chỉ cỡ $$\sqrt{x}$$ (nhân thêm thừa số $$\log x$$). Tóm tắt:
 
 - **PNT:** số nguyên tố có mật độ trung bình dự đoán được.
 - **RH:** mật độ đó **đều đặn** ở mức tốt nhất mà lý thuyết giải tích cho phép, không có "bất thường ẩn" nào gây ra bởi các không điểm nằm ngoài đường tới hạn.
@@ -105,11 +72,9 @@ Năm 1963, Stan Ulam viết các số tự nhiên theo hình xoắn ốc rồi k
 
 Cộng $$1/n^2$$ trên mọi số nguyên $$n \le x$$ và nhân $$1/(1-p^{-2})$$ chỉ trên các số nguyên tố $$p \le x$$ đều tiến tới $$\pi^2/6 \approx 1.6449$$. Đây là đẳng thức Euler (tổng trên số nguyên = tích trên số nguyên tố) tại $$s=2$$.
 
-
 ### Tự tay thử: Cộng và nhân: cùng một giới hạn
 
 <div class="mex-explainer" data-mex="zeta" data-lang="vi"></div>
-
 
 ## 2. Hàm zeta và tích Euler
 
@@ -132,7 +97,7 @@ $$
 \prod_{p} \bigl(1 - p^{-s}\bigr)^{-1} = \bigl(1 + 2^{-s} + 4^{-s} + 8^{-s} + \cdots\bigr)\bigl(1 + 3^{-s} + 9^{-s} + \cdots\bigr)\bigl(1 + 5^{-s} + 25^{-s} + \cdots\bigr)\cdots
 $$
 
-Khi bạn nhân bung các ngoặc này ra, mỗi số hạng nhận được bằng cách chọn một lũy thừa của $$2$$, một lũy thừa của $$3$$, một lũy thừa của $$5$$, v.v. Ví dụ, để tạo ra số hạng $$12^{-s}$$, chỉ có **đúng một cách duy nhất**: chọn $$4^{-s} = (2^2)^{-s}$$ từ ngoặc thứ nhất, chọn $$3^{-s}$$ từ ngoặc thứ hai, và chọn $$1$$ từ tất cả các ngoặc còn lại, bởi $$12 = 2^2 \cdot 3$$ là phân tích thừa số nguyên tố duy nhất của $$12$$!
+Khi bạn nhân bung các ngoặc này ra, mỗi số hạng nhận được bằng cách chọn một lũy thừa của $$2$$, một lũy thừa của $$3$$, một lũy thừa của $$5$$, v.v. Ví dụ, để tạo ra số hạng $$12^{-s}$$, chỉ có **đúng một cách duy nhất**: chọn $$4^{-s} = (2^2)^{-s}$$ từ ngoặc thứ nhất, chọn $$3^{-s}$$ từ ngoặc thứ hai, và chọn $$1$$ từ tất cả các ngoặc còn lại, bởi $$12 = 2^2 \cdot 3$$ là phân tích thừa số nguyên tố duy nhất của $$12$$
 
 Nhờ Định lý cơ bản của Số học (mỗi số nguyên dương phân tích duy nhất thành tích các số nguyên tố), mọi $$n^{-s}$$ đều xuất hiện đúng một lần. Như vậy, **$$\zeta(s)$$ chính là cây cầu vàng nối thế giới dễ tính "tất cả các số nguyên" với thế giới bí ẩn "tất cả các số nguyên tố".**
 
@@ -193,13 +158,13 @@ $$
 
 Chuỗi này chỉ hội tụ khi $$\vert z \vert < 1$$. Tại $$z = -2$$, chuỗi $$1 - 2 + 4 - 8 + \cdots$$ hoàn toàn phân kỳ. Thế nhưng trên đĩa $$\vert z \vert < 1$$, chuỗi này trùng khít với công thức đóng $$F(z) = \frac{1}{1-z}$$, vốn trơn tru và xác định tại mọi $$z \neq 1$$. Tại $$z=-2$$, hàm mở rộng cho giá trị $$F(-2) = \frac{1}{3}$$. Ta không "cộng chuỗi phân kỳ để ra $$1/3$$", mà ta thay một biểu diễn cục bộ (chuỗi) bằng **hàm chỉnh hình duy nhất** đồng nhất với nó trên miền hội tụ.
 
-Với hàm zeta cũng y hệt như vậy! Để bước vào dải $$0 < \operatorname{Re}(s) < 1$$, ta thậm chí có một mẹo sơ cấp rất đẹp: xét chuỗi đan dấu (hàm eta Dirichlet)
+Với hàm zeta cũng y hệt như vậy. Để bước vào dải $$0 < \operatorname{Re}(s) < 1$$, ta thậm chí có một mẹo sơ cấp rất đẹp: xét chuỗi đan dấu (hàm eta Dirichlet)
 
 $$
 \eta(s) = 1 - 2^{-s} + 3^{-s} - 4^{-s} + 5^{-s} - \cdots
 $$
 
-Khi $$\operatorname{Re}(s) > 1$$, ta dễ kiểm tra $$\eta(s) = (1 - 2^{1-s})\zeta(s)$$, tức là $$\zeta(s) = \frac{\eta(s)}{1 - 2^{1-s}}$$. Nhưng nhờ dấu cộng–trừ đan xen, chuỗi $$\eta(s)$$ hội tụ với mọi $$\operatorname{Re}(s) > 0$$! Chỉ bằng một dòng đại số ngắn gọn, cánh cửa vào dải tới hạn $$0 < \operatorname{Re}(s) < 1$$ đã mở toang.
+Khi $$\operatorname{Re}(s) > 1$$, ta dễ kiểm tra $$\eta(s) = (1 - 2^{1-s})\zeta(s)$$, tức là $$\zeta(s) = \frac{\eta(s)}{1 - 2^{1-s}}$$. Nhưng nhờ dấu cộng–trừ đan xen, chuỗi $$\eta(s)$$ hội tụ với mọi $$\operatorname{Re}(s) > 0$$ Chỉ bằng một dòng đại số ngắn gọn, cánh cửa vào dải tới hạn $$0 < \operatorname{Re}(s) < 1$$ đã mở toang.
 
 Bằng công cụ sâu hơn, Riemann chỉ ra rằng $$\zeta(s)$$ mở rộng được thành một hàm **phân hình** trên toàn bộ mặt phẳng phức: chỉnh hình ở mọi nơi trừ **một cực đơn tại $$s=1$$**.
 
@@ -228,7 +193,6 @@ $$
 $$
 
 tiếp theo là $$\rho_2 \approx \frac{1}{2} + 21.0220\,i$$, $$\rho_3 \approx \frac{1}{2} + 25.0109\,i$$, v.v. RH chỉ nói về họ không điểm bí ẩn này.
-
 
 ### Video ngắn: Hàm Gamma, từ giai thừa đến các không điểm tầm thường của zeta
 
@@ -293,11 +257,11 @@ $$
 x^{\rho} = x^{\beta + i\gamma} = x^{\beta}\, e^{i\gamma \log x} = x^{\beta}\bigl(\cos(\gamma \log x) + i\sin(\gamma \log x)\bigr).
 $$
 
-Hãy dừng lại vài giây để chiêm ngưỡng dòng công thức này — đây chính là phần chính của bài học!
+Hãy dừng lại vài giây để chiêm ngưỡng dòng công thức này — đây chính là phần chính của bài học.
 - Phần ảo $$\gamma$$ đóng vai trò như **tần số** của một con sóng (theo thang $$\log x$$).
-- Phần thực $$\beta$$ quyết định **biên độ** $$x^{\beta}$$ của con sóng đó!
+- Phần thực $$\beta$$ quyết định **biên độ** $$x^{\beta}$$ của con sóng đó.
 
-Nếu một không điểm có $$\beta = 0.9$$, con sóng tương ứng có biên độ $$x^{0.9}$$ — lớn khủng khiếp so với $$x^{0.5}$$ khi $$x$$ lớn (ví dụ tại $$x = 10^{10}$$, $$x^{0.5} = 10^5$$ còn $$x^{0.9} = 10^9$$, chênh nhau tới 10.000 lần!). Vì tính đối xứng của phương trình hàm, nếu có một không điểm tại $$\beta < 1/2$$ thì bắt buộc phải có một không điểm "sinh đôi" tại $$1-\beta > 1/2$$. Do đó, biên độ sai số nhỏ nhất có thể đạt được chính là khi **mọi không điểm đều bị ép chặt nằm đúng trên đường $$\beta = 1/2$$**. Khi đó ta thu được cận sai số gần tối ưu dạng
+Nếu một không điểm có $$\beta = 0.9$$, con sóng tương ứng có biên độ $$x^{0.9}$$ — lớn khủng khiếp so với $$x^{0.5}$$ khi $$x$$ lớn (ví dụ tại $$x = 10^{10}$$, $$x^{0.5} = 10^5$$ còn $$x^{0.9} = 10^9$$, chênh nhau tới 10.000 lần.). Vì tính đối xứng của phương trình hàm, nếu có một không điểm tại $$\beta < 1/2$$ thì bắt buộc phải có một không điểm "sinh đôi" tại $$1-\beta > 1/2$$. Do đó, biên độ sai số nhỏ nhất có thể đạt được chính là khi **mọi không điểm đều bị ép chặt nằm đúng trên đường $$\beta = 1/2$$**. Khi đó ta thu được cận sai số gần tối ưu dạng
 
 $$
 \pi(x) = \operatorname{li}(x) + O\bigl(x^{1/2}\log x\bigr)
@@ -355,14 +319,14 @@ Cái khó ở đây là **phát biểu đòi đẳng thức chính xác rất kh
 
 ### Bằng chứng bằng tính toán
 
-Năm 2004, Gourdon (cùng Demichel) kiểm tra $$10^{13}$$ không điểm đầu tiên (đến độ cao khoảng $$2{,}44\cdot 10^{12}$$), nhưng kết quả này không đăng trên tạp chí có phản biện. Kỷ lục chặt chẽ đã công bố là của **Platt và Trudgian** (*Bull. London Math. Soc.* 53, 2021; arXiv:2004.09765): dùng số học khoảng, họ chứng minh RH đúng tới độ cao $$3\,000\,175\,332\,800$$, tức là $$12\,363\,153\,437\,138$$ không điểm không tầm thường đầu tiên đều có phần thực $$1/2$$. Đó là bằng chứng mạnh và là một thành tựu kỹ thuật, nhưng **không** phải chứng minh. Trong lý thuyết số từng có những giả thuyết đúng cho tới tận $$10^{30}$$ rồi bất ngờ bị phá vỡ ở những con số lớn hơn nữa (ví dụ hiệu số $$\pi(x) - \operatorname{li}(x)$$ âm trong toàn bộ phạm vi dễ tính toán, nhưng Littlewood đã chứng minh nó đổi dấu vô hạn lần!). Chỉ cần một phản ví dụ ở độ cao rất lớn là RH sai; máy tính không thể kiểm tra đến vô hạn.
+Năm 2004, Gourdon (cùng Demichel) kiểm tra $$10^{13}$$ không điểm đầu tiên (đến độ cao khoảng $$2{,}44\cdot 10^{12}$$), nhưng kết quả này không đăng trên tạp chí có phản biện. Kỷ lục chặt chẽ đã công bố là của **Platt và Trudgian** (*Bull. London Math. Soc.* 53, 2021; arXiv:2004.09765): dùng số học khoảng, họ chứng minh RH đúng tới độ cao $$3\,000\,175\,332\,800$$, tức là $$12\,363\,153\,437\,138$$ không điểm không tầm thường đầu tiên đều có phần thực $$1/2$$. Đó là bằng chứng mạnh và là một thành tựu kỹ thuật, nhưng **không** phải chứng minh. Trong lý thuyết số từng có những giả thuyết đúng cho tới tận $$10^{30}$$ rồi bất ngờ bị phá vỡ ở những con số lớn hơn nữa (ví dụ hiệu số $$\pi(x) - \operatorname{li}(x)$$ âm trong toàn bộ phạm vi dễ tính toán, nhưng Littlewood đã chứng minh nó đổi dấu vô hạn lần.). Chỉ cần một phản ví dụ ở độ cao rất lớn là RH sai; máy tính không thể kiểm tra đến vô hạn.
 
 ### Kết quả lý thuyết từng phần
 
 - **Vùng không có không điểm** gần $$\operatorname{Re}(s)=1$$: suy ra PNT với sai số cụ thể.  
 - **Định lý mật độ**: chặn trên số không điểm nằm xa đường tới hạn.  
 - **Tỷ lệ dương trên đường tới hạn**: một tỷ lệ dương (hiện nay trên 40%) các không điểm không tầm thường đã được chứng minh nằm đúng trên $$\operatorname{Re}(s)=1/2$$ (Selberg; Levinson; Conrey và các cải tiến sau này).  
-- **Mômen và tương quan cặp**: từ cuộc gặp gỡ huyền thoại giữa nhà lý thuyết số Hugh Montgomery và nhà vật lý Freeman Dyson tại Princeton năm 1972, người ta phát hiện khoảng cách giữa các không điểm của hàm zeta tuân theo cùng quy luật thống kê với **trị riêng của ma trận Hermitian ngẫu nhiên** (mô hình GUE trong vật lý hạt nhân)! Khớp nối kinh ngạc này vẫn là một trong những manh mối sâu sắc nhất về bản chất ẩn giấu của RH.
+- **Mômen và tương quan cặp**: từ cuộc gặp gỡ huyền thoại giữa nhà lý thuyết số Hugh Montgomery và nhà vật lý Freeman Dyson tại Princeton năm 1972, người ta phát hiện khoảng cách giữa các không điểm của hàm zeta tuân theo cùng quy luật thống kê với **trị riêng của ma trận Hermitian ngẫu nhiên** (mô hình GUE trong vật lý hạt nhân). Khớp nối kinh ngạc này vẫn là một trong những manh mối sâu sắc nhất về bản chất ẩn giấu của RH.
 
 ### Các trường hợp tương tự trên trường hàm và trong hình học
 
@@ -399,16 +363,6 @@ Trong tuyển tập, RH là ví dụ mẫu của **một phát biểu giải tí
 
 ---
 
-## 10. Hiểu lầm thường gặp
-
-1. **"Đã kiểm tra hàng tỷ không điểm nên RH đúng."** Đó là bằng chứng, không phải chứng minh.  
-2. **"RH cho công thức tính số nguyên tố thứ $$n$$."** RH ràng buộc sai số của hàm đếm; nó không phải công thức sơ cấp dạng đóng cho $$p_n$$.  
-3. **"Các không điểm tầm thường làm RH sai."** Không; RH chỉ nói về các không điểm không tầm thường.  
-4. **"Hàm zeta chỉ là chuỗi $$\sum n^{-s}$$."** Chuỗi chỉ định nghĩa hàm khi $$\operatorname{Re}(s)>1$$; RH nói về hàm sau khi thác triển giải tích.  
-5. **"Nếu RH sai thì không còn định lý nào về số nguyên tố."** PNT và nhiều kết quả khác không phụ thuộc vào RH.
-
----
-
 ## Câu hỏi thử thách và mở rộng
 
 1. Phát biểu RH trong một câu không dùng từ "giả thuyết", rồi một câu chỉ dùng các khái niệm không điểm, phần thực và một phần hai.  
@@ -419,11 +373,11 @@ Trong tuyển tập, RH là ví dụ mẫu của **một phát biểu giải tí
 
 ---
 
-## Từ các video và bài tổng quan: kết quả từng phần so với RH đầy đủ
+## Tổng hợp kết quả từng phần và tình trạng hiện tại
 
-Các bài giảng phổ thông (Quanta/Kontorovich; Conrey; Vaaler) và các bài tổng quan (Bombieri/Clay; Conrey trên Notices) đều nhấn mạnh bảng sau mà người học cần nhớ:
+Bảng dưới đây tách bạch các kết quả từng phần đã chứng minh cổ điển với phát biểu đầy đủ của RH:
 
-| Mức | Đã biết (tóm tắt) | Còn mở |
+| Mức | Đã biết (tóm tắt) | Yêu cầu của RH đầy đủ |
 |------|---------------------|--------|
 | Không có không điểm trên $$\operatorname{Re}(s)=1$$ | Liên hệ chuẩn với **định lý số nguyên tố** | — |
 | Vùng không có không điểm gần $$\operatorname{Re}(s)=1$$ | Kiểm soát được một phần sai số | Chưa sát được đến đường tới hạn |
@@ -433,71 +387,10 @@ Các bài giảng phổ thông (Quanta/Kontorovich; Conrey; Vaaler) và các bà
 
 **Tình trạng (đến 04/12/2026):** ngày 20/11/2026, Levent Alpöge công bố một chứng minh giả thuyết Riemann (cùng RH mở rộng cho các hàm $$L$$ Dirichlet) dưới dạng thư viện Lean khoảng 17,37 triệu dòng. Ngày 21/11/2026, Lean FRO và Mathlib Initiative xác nhận phát biểu được chứng minh đúng là `RiemannHypothesis` của Mathlib và nhiều bộ kiểm tra độc lập đều chấp nhận bản xuất của chứng minh. Thông cáo của Viện Clay ngày 04/12/2026 cho biết viện đang theo dõi và chờ một sự hiểu biết chặt chẽ của con người về chứng minh; giải một triệu đô la **chưa được trao**. Xem thêm [bài về chứng minh bằng Lean]({{ site.baseurl }}/contents/vi/chapter01/01_11_Riemann_Euler_Zeta_Lean/).
 
-**Gợi ý ghi chép sau khi xem video:** sau mỗi video, hãy thử viết hai câu: (1) RH *nói gì*; (2) "bằng chứng" trong video thuộc loại tính toán, định lý mật độ, hay trường hợp tương tự. Tránh kết luận "kiểm tra nhiều không điểm nên RH đúng".
 
 ---
-
-## Phần C: ghi chú tổng hợp từ các video chính
-
-*Phần này tổng hợp lại kiến thức (không chép phụ đề). Hãy đối chiếu với các mục ở trên và bài tổng quan của Clay/Bombieri. Phụ đề: `research/video-research/Riemann_Hypothesis/transcripts/`.*
-
-### C1. Định hướng từ Quanta / Kontorovich
-
-Ba ý cần tách bạch:
-
-1. **Tích Euler** ($$\operatorname{Re}(s)>1$$) là lý do các không điểm có thể chi phối số nguyên tố.  
-2. **Thác triển giải tích:** định nghĩa bằng chuỗi chưa phải là toàn bộ hàm; cần hàm mở rộng trên dải tới hạn.  
-3. **Đường tới hạn là nội dung của giả thuyết:** hình ảnh nhiều không điểm nằm trên đường là **bằng chứng trực quan**, không phải chứng minh. Các đợt kiểm tra lớn (hàng tỷ hay nghìn tỷ không điểm trong các báo cáo tính toán) vẫn chỉ là **kiểm tra hữu hạn**.
-
-**Bẫy cần tránh:** "Máy tính đã kiểm tra nhiều không điểm nên RH đúng."
-
-### C2. Kiến thức nền theo bài giảng của Vaaler (bài giới thiệu chính thức về giải thưởng Thiên niên kỷ)
-
-Thứ tự trình bày: phân tích thừa số nguyên tố → tích Euler → $$\pi(x)$$ và sai số → không điểm. **Định lý số nguyên tố** là một định lý đã được chứng minh; **RH** mạnh hơn và vẫn còn mở. Đừng trình bày như thể PNT vẫn còn là giả thuyết.
-
-### C3. Các kết quả "vượt qua RH" (video về hướng nghiên cứu mới)
-
-Các kết quả "vượt RH" thường có nghĩa là: hệ quả số học mạnh hơn, hoặc chứng minh không điều kiện vượt qua một rào cản cũ; chúng **không** có nghĩa là "RH sai". Một "kỷ lục" về số nguyên tố trong cấp số cộng hay trong một hệ cơ số không phải là lời giải RH. Hãy đọc tiêu đề bài báo trước khi trích dẫn con số 23%.
-
-**Nhắc lại:** RH cổ điển cho $$\zeta(s)$$ vẫn còn mở (2026).
-
-### C4. Tra cứu
-
-`TRANSCRIPT_STATUS.md` và `*_knowledge_units.json` (các đoạn khoảng 90 giây). Bài viết được chấm điểm phải **diễn đạt lại** bằng ký hiệu của bài này.
-
----
-
-## Nguồn video (bộ tư liệu nghiên cứu video)
-
-Video dùng để **định hướng và làm quen với không khí nghiên cứu**, không thay thế chứng minh (hiện chưa có chứng minh cho RH cổ điển). Đánh giá đầy đủ: `research/video-research/Riemann_Hypothesis/`.
-
-**Thứ tự gợi ý**
-
-1. **Định hướng** — Quanta / Kontorovich, *The Riemann Hypothesis, Explained* (khoảng 16 phút): [YouTube](https://www.youtube.com/watch?v=zlm1aajH6gY). Bài viết đi kèm: [Quanta](https://www.quantamagazine.org/how-i-learned-to-love-and-fear-the-riemann-hypothesis-20210104/).  
-2. **Bối cảnh** — Numberphile, *Riemann Hypothesis* (Frenkel): [YouTube](https://www.youtube.com/watch?v=d6c6uIyieoo).  
-3. **Nền tảng** — Jeff Vaaler, bài giảng giới thiệu RH cho giải thưởng Thiên niên kỷ: [YouTube](https://www.youtube.com/watch?v=Lf3gli_fR2c).  
-4. **Tổng quan** — Brian Conrey, *Primes and Zeros* (MoMath): [YouTube](https://www.youtube.com/watch?v=OS2V6FLFmxU).  
-5. **Hướng mới (không bắt buộc)** — Numberphile, *23% Beyond the Riemann Hypothesis*: [YouTube](https://www.youtube.com/watch?v=dwe4-OiRw7M).
-
-**Sau khi xem:** các định lý về tỷ lệ dương và các đợt kiểm tra bằng máy tính là **kết quả từng phần**; RH đầy đủ cho $$\zeta$$ vẫn **còn mở** năm 2026.
-
----
-
-
-### Phụ đề và khung hình (trích xuất cho bài chính)
-
-Phụ đề và các đoạn theo thời gian: `research/video-research/Riemann_Hypothesis/transcripts/` · trạng thái: `research/video-research/Riemann_Hypothesis/TRANSCRIPT_STATUS.md` · danh sách tổng hợp: `research/video-research/FLAGSHIP_TRANSCRIPTS.md`.
-
-Phụ đề được tải tự động (yt-dlp), chỉ dùng để tra cứu, **không** thay thế nội dung bài.
-
-
-![Frame mẫu video flagship]({{ site.baseurl }}/img/video_research/flagships/rh_quanta_frame01.jpg)
-
-*Hình. Khung hình mẫu từ video chính (xem bộ tư liệu để biết mốc thời gian).*
 
 ## Tài liệu tham khảo
-
-Danh sách URL đầy đủ: `research/video-research/Riemann_Hypothesis/references.md`.
 
 ### Tài liệu chính thức và tổng quan
 
@@ -518,16 +411,7 @@ Danh sách URL đầy đủ: `research/video-research/Riemann_Hypothesis/referen
 
 ### Trong tuyển tập
 
-12. Số nguyên tố sinh đôi; BSD; [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/); Wang/Kakeya. Bộ tư liệu: `research/video-research/Riemann_Hypothesis/`.
-
 ---
-
-## Hướng đi tiếp
-
-- **Bài A3:** phát biểu RH, giải thích vì sao khó, các công cụ liên quan.  
-- So sánh vị trí của RH với P vs NP hoặc Kakeya.  
-- Không bắt buộc: xem Quanta → Conrey → đọc lại các mục 2–5.  
-- Mở rộng: hàm $$L$$ Dirichlet và RH tổng quát (GRH).
 
 ## Video tham khảo
 

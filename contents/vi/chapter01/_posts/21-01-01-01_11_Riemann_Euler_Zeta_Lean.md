@@ -7,24 +7,12 @@ lang: vi
 categories:
 - chapter01
 ---
-
 Bài này đi một mạch ngắn: từ **tích Euler** nối số nguyên tố với hàm zeta, qua **thác triển giải tích** và các **không điểm** trên đường $$\operatorname{Re} s = \tfrac12$$, tới cách các không điểm điều khiển **sai số khi đếm số nguyên tố**. Cuối bài là tin tháng 11/2026: một chứng minh giả thuyết Riemann viết bằng **Lean** đã được kiểm tra bằng máy.
 
 Bài này đi kèm, không thay thế, hai bài đã có:
 
 - [Giả thuyết Riemann]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/): lịch sử, hàm zeta, công thức hiện, các hệ quả.
 - [Khám phá xoắn ốc số nguyên tố]({{ site.baseurl }}/contents/vi/chapter07/07_14_Explore_Prime_Spirals/): định lý Dirichlet và liên hệ gián tiếp với giả thuyết Riemann mở rộng.
-
-## Mục tiêu học tập
-
-Sau bài này, bạn có thể:
-
-- Giải thích vì sao $$\sum 1/n^s = \prod_p 1/(1-p^{-s})$$ chính là sàng Eratosthenes viết bằng chuỗi.
-- Nói được thác triển giải tích làm gì, và vì sao $$-2, -4, -6, \dots$$ là các không điểm "tầm thường".
-- Phát biểu giả thuyết Riemann, và nối nó với sai số giữa $$\pi(x)$$ và $$\operatorname{li}(x)$$.
-- Tóm tắt đúng những gì đã được kiểm chứng về chứng minh bằng Lean (tháng 11/2026), và điều gì chưa.
-
----
 
 ## 1. Tích Euler: sàng Eratosthenes viết bằng chuỗi
 
@@ -94,6 +82,8 @@ Gọi $$\pi(x)$$ là số số nguyên tố không vượt quá $$x$$.
 **Định lý số nguyên tố (Hadamard, de la Vallée Poussin, 1896).**
 
 $$\pi(x) \sim \frac{x}{\ln x}, \qquad \text{và tốt hơn,} \qquad \pi(x) \sim \operatorname{li}(x) = \int_0^x \frac{dt}{\ln t}.$$
+
+*(Ở đây tích phân từ $$0$$ đến $$x$$ lấy theo giá trị chính Cauchy; nó chỉ lệch hằng số $$\operatorname{li}(2) \approx 1{,}045$$ so với quy ước $$\int_2^x \frac{dt}{\ln t}$$ dùng trong [bài 01-02]({{ site.baseurl }}/contents/vi/chapter01/01_02_Riemann_Hypothesis/).)*
 </div>
 
 **Minh hoạ 3.** Tại $$x = 10^6$$:
@@ -170,12 +160,6 @@ Video dài khoảng 3 phút 45 giây, có nhạc nền. Video đi qua sàng Eule
 2. Viết $$\bigl(1 - 2^{-s}\bigr)\bigl(1 - 3^{-s}\bigr)\zeta(s)$$ thành chuỗi. Những $$n$$ nào còn lại?
 3. Dùng $$\pi(10^6) = 78\,498$$ và $$\operatorname{li}(10^6) \approx 78\,628$$, kiểm tra rằng sai số nhỏ hơn $$\sqrt{x}\ln x / (8\pi)$$ tại $$x = 10^6$$.
 4. Đọc định nghĩa `RiemannHypothesis` trong Lean ở mục 5 và giải thích vai trò của từng giả thiết `riemannZeta s = 0`, `¬∃ n, s = -2 * (n + 1)`, `s ≠ 1`.
-
-## Hiểu lầm thường gặp
-
-- *"Kiểm tra $$10^{13}$$ không điểm là đủ."* Không: có vô hạn không điểm; kiểm tra hữu hạn chỉ là bằng chứng.
-- *"Chứng minh bằng máy thì không ai cần đọc."* Máy bảo đảm tính đúng; còn hiểu chứng minh, và học từ nó, vẫn cần con người.
-- *"RH nói các số nguyên tố có quy luật đơn giản."* RH nói sai số khi đếm số nguyên tố nhỏ cỡ $$\sqrt{x}\ln x$$, không đưa ra công thức cho số nguyên tố thứ $$n$$.
 
 ## Tài liệu tham khảo
 
