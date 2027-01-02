@@ -7,7 +7,6 @@ lang: vi
 categories:
 - chapter03
 ---
-
 Hãy hình dung bạn đang lái xe qua một cây cầu dây văng dài hàng cây số giữa cơn gió giật mạnh. Hàng trăm nghìn tấn bê tông và thép đang rung nhẹ dưới bánh xe bạn, từng sợi cáp kéo căng lên rồi chùng xuống theo từng nhịp gió. Vì sao cây cầu không cộng hưởng rồi sụp đổ như cầu Tacoma Narrows năm 1940? Không phải vì kỹ sư chỉ "áp vài công thức có sẵn". Nó đứng vững vì tại **mỗi milimét thép và từng phần nghìn giây**, tốc độ biến thiên cục bộ của ứng suất và chuyển vị phải tuân theo các định luật cân bằng — và các kỹ sư đã tích phân những phương trình vi phân đó để biết trước cây cầu sẽ uốn cong bao nhiêu trước khi đổ viên bê tông đầu tiên.
 
 Theo nghĩa đó, giải tích không nằm trên trang giấy thi đại học; giải tích chính là phần khung xương vô hình nâng đỡ mọi cây cầu, máy bay, mạch điện và nhà máy điện quanh ta.
@@ -15,37 +14,6 @@ Theo nghĩa đó, giải tích không nằm trên trang giấy thi đại học;
 Bài học này không dạy lại bảng công thức đạo hàm phổ thông. Thay vào đó, chúng ta sẽ đi theo mạch tư duy sâu hơn: **vì sao giải tích trở thành ngôn ngữ mẹ đẻ của vật lý cổ điển và kỹ thuật hiện đại**, và bằng cách nào những phương trình viết trên không gian liên tục lại biến thành các phần mềm mô phỏng công nghiệp đang chạy mỗi ngày.
 
 **Lộ trình:** bản đồ ngành giải tích → tốc độ và tích lũy → định lý cơ bản → định luật Newton và ODE → thêm biến không gian (PDE) → định luật bảo toàn → giải tích vector (gradient, divergence, curl) → tư duy biến phân → phương pháp phần tử hữu hạn (FEM) → các ngành kỹ thuật và những nhầm lẫn thường gặp.
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Giải thích đạo hàm và tích phân là hai phép toán ngược nhau, được nối với nhau bởi định lý cơ bản của giải tích.
-- Viết định luật hai Newton dưới dạng phương trình vi phân, và hiểu lực, khối lượng, gia tốc trong cách viết đó.
-- Phân biệt phương trình vi phân thường (ODE) và phương trình đạo hàm riêng (PDE); nêu các ví dụ chuẩn (phương trình nhiệt, phương trình sóng, phương trình Laplace).
-- Mô tả ngắn gọn cách **phương pháp phần tử hữu hạn (FEM)** biến một định luật cân bằng liên tục thành một bài toán đại số tuyến tính cỡ lớn.
-- Kể tên ba ngành kỹ thuật dùng giải tích thường xuyên và nói rõ trong mỗi ngành, *đại lượng nào* được lấy đạo hàm hay tích phân.
-- Tránh hai nhầm lẫn: "giải tích chỉ là công thức ở phổ thông" và "phần mềm đã thay thế toán học".
-
-**Kiến thức nền.** Trực giác giải tích ở phổ thông (độ dốc, diện tích). Biết về hàm nhiều biến sẽ có ích cho phần PDE.
-
-**Liên kết.** [Phương trình vi phân]({{ site.baseurl }}/contents/vi/chapter03/03_09_Differential_Equations_Applications/), [Navier–Stokes (Ch.1)]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/), và bài Fourier trong chương này.
-
----
-
-## Kiến thức cần nhớ: Giải tích và giải tích vector là gì, nghiên cứu những gì?
-
-Khi rời khỏi phổ thông, nhiều người nhớ giải tích như một loạt bài tập tìm cực trị hàm bậc ba hay tính diện tích hình phẳng. Nhưng ở tầm đại học và trong khoa học tự nhiên, **giải tích (calculus / mathematical analysis)** là ngành toán học nghiên cứu **sự thay đổi liên tục** và **cách cộng dồn vô hạn những mảnh vô cùng nhỏ**.
-
-Cấu trúc của ngành này mở rộng theo ba tầng tự nhiên:
-
-1. **Giải tích một biến:** nghiên cứu một đại lượng thay đổi theo một biến duy nhất (như vị trí theo thời gian). Hai phần chính là *đạo hàm* (phóng đại cục bộ đến mức đường cong trông như đường thẳng) và *tích phân* (cắt nhỏ rồi cộng dồn).
-2. **Giải tích nhiều biến & Giải tích vector:** thế giới thật có ba chiều không gian cộng thêm thời gian. Nhiệt độ, áp suất, điện trường hay vận tốc gió không phải một con số mà là các **trường** biến thiên khắp không gian. Giải tích vector phát minh ra các toán tử gradient, divergence, curl và các định lý tích phân (Gauss, Stokes) để liên kết những gì xảy ra *bên trong* một khối thể tích với dòng chảy đi qua *bề mặt biên* của nó.
-3. **Phương trình vi phân & Phép tính biến phân:** thay vì tìm một con số $$x$$, ta đi tìm cả một *hàm số* $$u(x,t)$$ — chẳng hạn hình dạng võng xuống của cả một cây cầu hay phân bố nhiệt độ trên cả một cánh tua-bin — sao cho nó thỏa mãn quy luật cân bằng vật lý hoặc làm cực tiểu năng lượng.
-
-Nói ngắn gọn: **tự nhiên hiếm khi viết ra đáp án cuối cùng; tự nhiên chỉ viết ra quy luật thay đổi cục bộ.** Giải tích là bước chuyển từ quy luật cục bộ ấy đến hành vi toàn cục mà kỹ sư có thể đo đạc và thiết kế.
 
 ---
 
@@ -126,7 +94,7 @@ $$
 \partial_t u = \kappa \Delta u.
 $$
 
-**Trực giác của toán tử Laplace $$\Delta u$$.** Trong một chiều, $$\Delta u = \frac{\partial^2 u}{\partial x^2}$$ đo *độ cong* của đồ thị nhiệt độ — nói cách khác, nó đo xem điểm $$x$$ đang nóng hơn hay lạnh hơn trung bình hai điểm lân cận. Nếu điểm $$x$$ là một "đỉnh nóng" (nóng hơn xung quanh), độ cong âm ($$\Delta u < 0$$), nên $$\partial_t u < 0$$: nhiệt độ tại đó lập tức giảm xuống! Ngược lại, ở "thung lũng lạnh", độ cong dương nên nhiệt độ tăng lên. Phương trình nhiệt nói một điều cực kỳ tự nhiên: **nhiệt luôn tự san phẳng các đỉnh và lấp đầy các hõm**.
+**Trực giác của toán tử Laplace $$\Delta u$$.** Trong một chiều, $$\Delta u = \frac{\partial^2 u}{\partial x^2}$$ đo *độ cong* của đồ thị nhiệt độ — nói cách khác, nó đo xem điểm $$x$$ đang nóng hơn hay lạnh hơn trung bình hai điểm lân cận. Nếu điểm $$x$$ là một "đỉnh nóng" (nóng hơn xung quanh), độ cong âm ($$\Delta u < 0$$), nên $$\partial_t u < 0$$: nhiệt độ tại đó lập tức giảm xuống. Ngược lại, ở "thung lũng lạnh", độ cong dương nên nhiệt độ tăng lên. Phương trình nhiệt nói một điều cực kỳ tự nhiên: **nhiệt luôn tự san phẳng các đỉnh và lấp đầy các hõm**.
 
 Tương tự, phương trình sóng $$\partial_{tt}u=c^2\Delta u$$ truyền nhiễu động (âm thanh, rung động dây đàn, sóng điện từ) đi với tốc độ hữu hạn $$c$$. Còn phương trình Laplace $$\Delta u=0$$ mô tả trạng thái cân bằng tĩnh, khi mọi thứ đã ngừng thay đổi theo thời gian.
 
@@ -272,14 +240,14 @@ $$
 =
 \begin{pmatrix} 0 \\ 20 \end{pmatrix}.
 $$
-Từ hàng 1: $$20u_1 - 10u_2 = 0 \implies u_2 = 2u_1$$. Thay vào hàng 2: $$-10u_1 + 10(2u_1) = 10u_1 = 20 \implies u_1 = 2,\ u_2 = 4$$! Thay ngược lại hàng 1 của hệ $$3\times 3$$ ta còn biết luôn phản lực tường $$R_0 = -10u_1 = -20\text{ N}$$ (cân bằng đúng với lực kéo $$+20\text{ N}$$). Kiểm chứng bằng giải tích: $$u(x) = \frac{F}{EA}x = 2x$$ cho đúng $$u(1)=2,\ u(2)=4$$!
+Từ hàng 1: $$20u_1 - 10u_2 = 0 \implies u_2 = 2u_1$$. Thay vào hàng 2: $$-10u_1 + 10(2u_1) = 10u_1 = 20 \implies u_1 = 2,\ u_2 = 4$$ Thay ngược lại hàng 1 của hệ $$3\times 3$$ ta còn biết luôn phản lực tường $$R_0 = -10u_1 = -20\text{ N}$$ (cân bằng đúng với lực kéo $$+20\text{ N}$$). Kiểm chứng bằng giải tích: $$u(x) = \frac{F}{EA}x = 2x$$ cho đúng $$u(1)=2,\ u(2)=4$$
 
-Trong công nghiệp, thay vì 3 nút, phần mềm dùng 3 triệu nút tứ diện 3D — nhưng quy trình lắp ráp ma trận thưa $$KU=F$$ thì giống hệt ví dụ 4 bước trên!
+Trong công nghiệp, thay vì 3 nút, phần mềm dùng 3 triệu nút tứ diện 3D — nhưng quy trình lắp ráp ma trận thưa $$KU=F$$ thì giống hệt ví dụ 4 bước trên.
 
 ### Giải thích: Từ định luật vật lý liên tục đến phần mềm mô phỏng FEM
 
 1. **Từ cân bằng lực đến PDE:** viết định luật bảo toàn trên một khối nhỏ rồi dùng định lý phân kỳ để thu được phương trình vi phân (như $$-EA u'' = f$$).
-2. **Chuyển sang dạng yếu (tích phân từng phần):** nhân PDE với một hàm thử $$v$$ rồi tích phân từng phần để hạ bậc đạo hàm từ bậc 2 xuống bậc 1 ($$\int EA u'v'\,dx = \int fv\,dx$$). Nhờ hạ bậc đạo hàm, các hàm đa thức gấp khúc từng mảnh trên lưới tam giác trở nên hoàn toàn hợp lệ!
+2. **Chuyển sang dạng yếu (tích phân từng phần):** nhân PDE với một hàm thử $$v$$ rồi tích phân từng phần để hạ bậc đạo hàm từ bậc 2 xuống bậc 1 ($$\int EA u'v'\,dx = \int fv\,dx$$). Nhờ hạ bậc đạo hàm, các hàm đa thức gấp khúc từng mảnh trên lưới tam giác trở nên hoàn toàn hợp lệ.
 3. **Chiếu xuống không gian hữu hạn chiều:** viết nghiệm xấp xỉ thành tổ hợp tuyến tính của các "hàm lều" đặt tại $$N$$ nút lưới. Phép tính vi phân vô hạn chiều lập tức biến thành hệ đại số tuyến tính $$KU=F$$ với ma trận $$K$$ đối xứng, thưa và xác định dương.
 4. **Giải số và kiểm chứng vật lý:** máy tính giải $$KU=F$$ bằng phương pháp lặp (như Gradient Liên hợp), rồi kỹ sư kiểm tra xem tổng phản lực có cân bằng ngoại lực không và lưới mịn hơn có làm nghiệm hội tụ không.
 
@@ -354,33 +322,7 @@ Video trực quan chính: [Brain Station — Gradient, Divergence and Curl](http
 
 ---
 
-## Nguồn video (gói math-video-researcher)
-
-Dùng video để **định hướng và trực giác**, không thay chứng minh hay tài liệu chuẩn. Chi tiết xếp hạng: `research/video-research/calculus-physics-engineering/`.
-
-**Thứ tự xem gợi ý**
-
-1. **ORIENTATION** — 3Blue1Brown — Essence of calculus (series / ch.1 derivative): [https://www.youtube.com/watch?v=WUvTyaaNkzM](https://www.youtube.com/watch?v=WUvTyaaNkzM).
-2. **ORIENTATION** — 3Blue1Brown — Essence of calculus playlist hub: [https://www.3blue1brown.com/topics/calculus](https://www.3blue1brown.com/topics/calculus).
-3. **CORE** — Brain Station Advanced — Gradient, Divergence and Curl: [https://www.youtube.com/watch?v=m_Psx7CdvDk](https://www.youtube.com/watch?v=m_Psx7CdvDk).
-4. **FOUNDATION** — Khan Academy / 3B1B style multivariable (divergence theorem culture): [https://www.youtube.com/watch?v=rB83DpBJQsE](https://www.youtube.com/watch?v=rB83DpBJQsE).
-5. **FOUNDATION** — MIT OCW 18.02 Multivariable Calculus (course page): [https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/](https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/).
-6. **FOUNDATION** — MIT OCW 18.03 Differential Equations (video lectures): [https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/video_galleries/video-lectures/](https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/video_galleries/video-lectures/).
-
-Danh mục URL đầy đủ: `research/video-research/calculus-physics-engineering/references.md`.
-
-
-### Transcript & frames (batch extract)
-
-Transcript caption và unit theo thời gian: `research/video-research/calculus-physics-engineering/transcripts/` · trạng thái: `research/video-research/calculus-physics-engineering/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Frame mẫu video]({{ site.baseurl }}/img/video_research/nonflagships/calculus-physics-engineering_WUvTyaaNkzM_thumb.jpg)
-
-*Hình. Frame mẫu từ video chính của gói (xem pack cho timestamp).*
-
 ## Tài liệu
-
-Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): `research/video-research/calculus-physics-engineering/references.md`.
 
 ### Video (lộ trình chính)
 
@@ -406,15 +348,6 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 14. MIT OCW 18.03: https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/
 
 ### Trong tuyển tập
-
-15. Bài liên quan: [Tổng quan]({{ site.baseurl }}/contents/vi/chapter03/03_00_Tong_quan/), [PTVP]({{ site.baseurl }}/contents/vi/chapter03/03_09_Differential_Equations_Applications/), [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/), [Fourier]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/). Gói: `research/video-research/calculus-physics-engineering/`.
-
-## Hướng đi tiếp
-
-- Bài tiếp theo: [Đại số tuyến tính → AI]({{ site.baseurl }}/contents/vi/chapter03/03_03_Linear_Algebra_AI/), [PTVP]({{ site.baseurl }}/contents/vi/chapter03/03_09_Differential_Equations_Applications/).  
-- Bài toán thuần túy liên quan: [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/).  
-- Tùy chọn: xem [video về gradient, divergence, curl](https://www.youtube.com/watch?v=m_Psx7CdvDk) rồi đọc lại §5.  
-- Tự viết lại ý chính của bài trong một đoạn văn, và ghi ra một câu hỏi bạn vẫn còn thắc mắc.
 
 ## Video tham khảo
 

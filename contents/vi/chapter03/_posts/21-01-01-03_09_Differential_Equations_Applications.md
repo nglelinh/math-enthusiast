@@ -8,7 +8,6 @@ categories:
 - chapter03
 lesson_type: required
 ---
-
 Một nhà dịch tễ học muốn biết liệu đợt dịch cúm mùa này sẽ đạt đỉnh sau ba tuần nữa hay sẽ sớm lắng xuống nếu đóng cửa trường học. Một chuyên gia khí tượng muốn dự báo đường đi của cơn bão nhiệt đới trong 72 giờ tới. Một kỹ sư điện tử muốn chắc chắn mạch nguồn sẽ không tự rung rồi cháy tụ khi bật công tắc. Không ai trong số họ có quả cầu pha lê — nhưng cả ba đều làm chung một việc: **viết xuống quy luật cho biết trạng thái hiện tại quyết định tốc độ thay đổi trong khoảnh khắc tiếp theo như thế nào**.
 
 Chính dòng quy luật đó là một **phương trình vi phân**. Nếu giải tích là bảng chữ cái, thì phương trình vi phân là những câu văn hoàn chỉnh mô tả cách cả vũ trụ vận động theo thời gian và không gian.
@@ -16,34 +15,6 @@ Chính dòng quy luật đó là một **phương trình vi phân**. Nếu giả
 Bài học này nối tiếp bài [Giải tích → Vật lý & Kỹ thuật]({{ site.baseurl }}/contents/vi/chapter03/03_02_Calculus_Physics_Engineering/) bằng một tấm bản đồ mạch lạc về các **họ phương trình**, khái niệm **bài toán đặt chỉnh** (khi nào ta có thể tin vào dự báo), và lý do vì sao tính toán số mới là con đường chủ lực trong công nghiệp. Về một câu hỏi lý thuyết hóc búa nhất vẫn còn bỏ ngỏ, xem [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/).
 
 **Lộ trình:** bản đồ ngành phương trình vi phân → ba thành phần của một mô hình → danh mục ODE → danh mục PDE → bài toán đặt chỉnh Hadamard → cấu trúc tuyến tính và các mode → phi tuyến và hỗn loạn → phương pháp số → điều khiển, bài toán ngược và bản sao số → nhầm lẫn thường gặp.
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Nhìn qua là phân biệt được ODE với PDE, hệ ôtônôm (không phụ thuộc tường minh vào thời gian) với hệ không ôtônôm.
-- Nhận ra các phương trình chuẩn: hệ ODE tuyến tính, phương trình nhiệt, sóng, Laplace, truyền tải (transport), phản ứng – khuếch tán.
-- Phát biểu ba điều kiện **đặt chỉnh** của Hadamard (tồn tại, duy nhất, phụ thuộc liên tục vào dữ liệu) và giải thích vì sao kỹ sư cần chúng.
-- Giải thích ý tưởng các mode riêng (hay mode Fourier) cho bài toán tuyến tính hệ số hằng.
-- Mô tả sai phân hữu hạn, phần tử hữu hạn và các phương pháp bước thời gian như cách làm trong công nghiệp khi không có nghiệm tường minh.
-- Tránh hai nhầm lẫn: "viết được phương trình là có một nghiệm đẹp và duy nhất" và "tính số chỉ là bấm nút Solve".
-
-**Kiến thức nền.** Đạo hàm và bài [giải tích làm hạ tầng]({{ site.baseurl }}/contents/vi/chapter03/03_02_Calculus_Physics_Engineering/). Sẽ có ích nếu biết [Fourier]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/) và [đại số tuyến tính]({{ site.baseurl }}/contents/vi/chapter03/03_03_Linear_Algebra_AI/).
-
----
-
-## Kiến thức cần nhớ: Lý thuyết phương trình vi phân là gì và nghiên cứu những gì?
-
-Khi giải một phương trình đại số như $$x^2 - 5x + 6 = 0$$, đáp án là vài con số cụ thể. Khi giải một **phương trình vi phân (differential equation)**, ẩn số là **cả một hàm số** $$x(t)$$ hoặc một trường $$u(x,y,z,t)$$ mô tả toàn bộ lịch sử tiến hóa của hệ thống.
-
-Ở đại học, nhiều sinh viên tưởng học phương trình vi phân là thuộc hàng tá mẹo giải tích phân để ra công thức đẹp. Trên thực tế, 99% phương trình vi phân xuất hiện trong khoa học kỹ thuật **không hề có nghiệm công thức đóng**. Vì vậy, ngành phương trình vi phân hiện đại nghiên cứu bốn câu hỏi sâu sắc hơn nhiều:
-
-1. **Tính đặt chỉnh (Well-posedness):** phương trình có nghiệm không, nghiệm có duy nhất không, và nếu số đo ban đầu sai lệch $$0{,}1\%$$ thì kết quả dự báo có bị phá hỏng không?
-2. **Phân tích định tính & Hệ động lực:** không cần giải tường minh, ta vẫn có thể biết quỹ đạo sẽ hội tụ về trạng thái cân bằng ổn định, dao động tuần hoàn mãi mãi, hay rơi vào hỗn loạn (chaos).
-3. **Phân loại cấu trúc (ODE và PDE elliptic / parabolic / hyperbolic):** nhận diện bản chất vật lý đằng sau phương trình — nó làm mịn thông tin, truyền sóng đi xa, hay mô tả cân bằng tĩnh?
-4. **Giải tích số (Numerical Analysis):** thiết kế thuật toán rời rạc hóa chạy ổn định trên máy tính mà không bị sai số tích lũy làm "nổ" nghiệm.
 
 ---
 
@@ -66,10 +37,10 @@ Dạng tổng quát là $$\dot{x}=f(x,t)$$ với $$x\in\mathbb{R}^d$$ (nếu $$f
 $$
 \dot{S} = -\beta S I,\qquad \dot{I} = \beta S I - \gamma I,\qquad \dot{R} = \gamma I,
 $$
-trong đó $$S, I, R$$ là số người cảm nhiễm, đang nhiễm và đã hồi phục. Chỉ nhìn phương trình thứ hai ta đã thấy ngay khái niệm nổi tiếng **hệ số lây nhiễm cơ bản** $$R_0 = \frac{\beta S_0}{\gamma}$$: nếu $$R_0 > 1$$ thì $$\dot{I} > 0$$ (dịch bùng phát), nếu $$R_0 < 1$$ thì $$\dot{I} < 0$$ (dịch tự tắt)!
+trong đó $$S, I, R$$ là số người cảm nhiễm, đang nhiễm và đã hồi phục. Chỉ nhìn phương trình thứ hai ta đã thấy ngay khái niệm nổi tiếng **hệ số lây nhiễm cơ bản** $$R_0 = \frac{\beta S_0}{\gamma}$$: nếu $$R_0 > 1$$ thì $$\dot{I} > 0$$ (dịch bùng phát), nếu $$R_0 < 1$$ thì $$\dot{I} < 0$$ (dịch tự tắt).
 
 <div class="textbook-theorem" markdown="1">
-**Định lý Picard–Lindelöf và cảnh báo "nổ nghiệm".** Nếu $$f$$ đủ trơn (Lipschitz theo $$x$$), nghiệm chắc chắn tồn tại và duy nhất trong một khoảng thời gian ngắn. Nhưng đừng tưởng nghiệm luôn sống mãi! Xét phương trình vô hại $$\dot{x}=x^2$$ với $$x(0)=1$$: nghiệm chính xác là $$x(t)=\frac{1}{1-t}$$, **bùng nổ ra vô cực ngay tại thời điểm hữu hạn $$t=1$$** dù phương trình không có điểm kỳ dị nào!
+**Định lý Picard–Lindelöf và cảnh báo "nổ nghiệm".** Nếu $$f$$ đủ trơn (Lipschitz theo $$x$$), nghiệm chắc chắn tồn tại và duy nhất trong một khoảng thời gian ngắn. Nhưng đừng tưởng nghiệm luôn sống mãi. Xét phương trình vô hại $$\dot{x}=x^2$$ với $$x(0)=1$$: nghiệm chính xác là $$x(t)=\frac{1}{1-t}$$, **bùng nổ ra vô cực ngay tại thời điểm hữu hạn $$t=1$$** dù phương trình không có điểm kỳ dị nào.
 </div>
 
 ---
@@ -98,7 +69,7 @@ Nhận nhầm loại phương trình không chỉ làm sai trực giác vật l�
 
 Nhà toán học Jacques Hadamard đặt ra ba tiêu chuẩn vàng cho một bài toán **đặt chỉnh (well-posed)**: (1) **tồn tại** nghiệm, (2) nghiệm **duy nhất**, và (3) nghiệm **phụ thuộc liên tục** vào dữ liệu đầu vào.
 
-**Ví dụ trực quan về bài toán KHÔNG đặt chỉnh.** Phương trình nhiệt chạy *xuôi* theo thời gian rất đặt chỉnh. Nhưng hãy thử chạy ngược nó để hỏi: *"Biết nhiệt độ thanh sắt lúc này, hãy tính xem 10 giây trước ai đã châm lửa vào đâu?"* Vì khuếch tán đã xóa sạch mọi dao động tần số cao theo hệ số $$e^{-\kappa n^2 t}$$, chạy ngược thời gian sẽ nhân ngược với $$e^{+\kappa n^2 t}$$: chỉ một sai số đo nhiệt kế nhỏ tí $$0{,}01^\circ\mathrm{C}$$ cũng phình to thành hàng triệu độ ở quá khứ!
+**Ví dụ trực quan về bài toán KHÔNG đặt chỉnh.** Phương trình nhiệt chạy *xuôi* theo thời gian rất đặt chỉnh. Nhưng hãy thử chạy ngược nó để hỏi: *"Biết nhiệt độ thanh sắt lúc này, hãy tính xem 10 giây trước ai đã châm lửa vào đâu?"* Vì khuếch tán đã xóa sạch mọi dao động tần số cao theo hệ số $$e^{-\kappa n^2 t}$$, chạy ngược thời gian sẽ nhân ngược với $$e^{+\kappa n^2 t}$$: chỉ một sai số đo nhiệt kế nhỏ tí $$0{,}01^\circ\mathrm{C}$$ cũng phình to thành hàng triệu độ ở quá khứ.
 
 Bài toán không đặt chỉnh xuất hiện đầy rẫy trong thực tế (chụp cắt lớp CT, khử nhòe ảnh, tìm mỏ dầu từ sóng địa chấn) — và cách duy nhất để giải chúng là thêm **chính quy hóa (regularization)** từ [tối ưu hóa]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/).
 
@@ -138,7 +109,7 @@ Video dài khoảng 3 phút 25 giây. Nội dung: tách biến $$\dfrac{dP}{P(1-
 
 Khi phương trình trở nên phi tuyến, nguyên lý chồng chất biến mất — tổng hai nghiệm không còn là nghiệm nữa, và những hiện tượng kỳ thú bậc nhất của tự nhiên lập tức xuất hiện: **rẽ nhánh** (thay đổi nhẹ một tham số làm hành vi hệ đổi đột ngột), **chu trình giới hạn** (nhịp tim tự duy trì ổn định), **hoa văn Turing** (vằn ngựa vằn từ phương trình phản ứng – khuếch tán), **sóng xung kích** (tắc đường cao tốc hay sóng nổ máy bay), và **hỗn loạn tất định (chaos)**.
 
-**Ví dụ về hỗn loạn (Hệ Lorenz và giới hạn dự báo thời tiết).** Năm 1963, Edward Lorenz rút gọn mô hình đối lưu khí quyển xuống chỉ còn **3 ODE phi tuyến** hoàn toàn tất định. Ấy vậy mà chỉ cần làm tròn điều kiện ban đầu ở chữ số thập phân thứ 6 ($$0{,}506127$$ thành $$0{,}506$$), hai quỹ đạo chỉ sau vài ngày đã tách nhau ra hoàn toàn khác biệt! Đó là lý do toán học sâu xa khiến dự báo thời tiết chi tiết từng giờ gặp trần giới hạn khoảng 2 tuần, bất kể siêu máy tính có mạnh gấp bao nhiêu lần.
+**Ví dụ về hỗn loạn (Hệ Lorenz và giới hạn dự báo thời tiết).** Năm 1963, Edward Lorenz rút gọn mô hình đối lưu khí quyển xuống chỉ còn **3 ODE phi tuyến** hoàn toàn tất định. Ấy vậy mà chỉ cần làm tròn điều kiện ban đầu ở chữ số thập phân thứ 6 ($$0{,}506127$$ thành $$0{,}506$$), hai quỹ đạo chỉ sau vài ngày đã tách nhau ra hoàn toàn khác biệt. Đó là lý do toán học sâu xa khiến dự báo thời tiết chi tiết từng giờ gặp trần giới hạn khoảng 2 tuần, bất kể siêu máy tính có mạnh gấp bao nhiêu lần.
 
 ---
 
@@ -148,7 +119,7 @@ Vì phần lớn phương trình thực tế không giải được bằng bút 
 
 - **Bước thời gian cho ODE:** Euler hiện (đơn giản nhưng dễ mất ổn định), Runge–Kutta bậc 4 (RK4 — công cụ đa năng kinh điển), và **phương pháp ẩn** cho các **hệ cứng (stiff)**.
 - **Rời rạc hóa không gian cho PDE:** sai phân hữu hạn, thể tích hữu hạn, phần tử hữu hạn (FEM), phương pháp phổ — tất cả đưa về hệ đại số tuyến tính cỡ lớn ([Đại số tuyến tính]({{ site.baseurl }}/contents/vi/chapter03/03_03_Linear_Algebra_AI/)).
-- **Điều kiện ổn định CFL (Courant–Friedrichs–Lewy):** với phương trình sóng truyền tốc độ $$c$$ trên lưới không gian $$\Delta x$$ và bước thời gian $$\Delta t$$, sơ đồ hiện bắt buộc thỏa $$\frac{c\,\Delta t}{\Delta x} \le 1$$. Trực giác cực kỳ tự nhiên: *trong một nhịp đồng hồ $$\Delta t$$, sóng vật lý không được phép chạy vọt qua quá một ô lưới $$\Delta x$$*, nếu không thuật toán số sẽ "không kịp nhìn thấy" sóng và nghiệm lập tức nổ tung!
+- **Điều kiện ổn định CFL (Courant–Friedrichs–Lewy):** với phương trình sóng truyền tốc độ $$c$$ trên lưới không gian $$\Delta x$$ và bước thời gian $$\Delta t$$, sơ đồ hiện bắt buộc thỏa $$\frac{c\,\Delta t}{\Delta x} \le 1$$. Trực giác cực kỳ tự nhiên: *trong một nhịp đồng hồ $$\Delta t$$, sóng vật lý không được phép chạy vọt qua quá một ô lưới $$\Delta x$$*, nếu không thuật toán số sẽ "không kịp nhìn thấy" sóng và nghiệm lập tức nổ tung.
 
 ### Ví dụ làm từng bước: Vì sao Euler hiện bị "nổ" còn Euler ẩn lại sống sót?
 
@@ -158,12 +129,12 @@ Xét phương trình phân rã cực đơn giản $$\dot{y} = -10y$$ với $$y(0
 $$
 y_0 = 1 \;\to\; y_1 = -1{,}5 \;\to\; y_2 = +2{,}25 \;\to\; y_3 = -3{,}375 \;\to\; y_4 = +5{,}0625 \;\to\; \pm\infty!
 $$
-Dù nghiệm thật giảm êm về $$0$$, chỉ vì bước $$\Delta t = 0{,}25$$ vượt ngưỡng ổn định ($$\Delta t \le 0{,}2$$), lời giải số dao động trái dấu và **nổ tung ra vô cực**!
+Dù nghiệm thật giảm êm về $$0$$, chỉ vì bước $$\Delta t = 0{,}25$$ vượt ngưỡng ổn định ($$\Delta t \le 0{,}2$$), lời giải số dao động trái dấu và **nổ tung ra vô cực**.
 2. **Phương pháp Euler ẩn** (dùng độ dốc tại điểm mới $$y_{n+1} = y_n + \Delta t(-10y_{n+1}) \implies y_{n+1} = \frac{y_n}{1 + 10\Delta t} = \frac{y_n}{3{,}5}$$):
 $$
 y_0 = 1 \;\to\; y_1 \approx 0{,}286 \;\to\; y_2 \approx 0{,}082 \;\to\; y_3 \approx 0{,}023 \;\to\; 0.
 $$
-Dù dùng đúng bước $$\Delta t = 0{,}25$$ lớn như nhau, Euler ẩn vẫn **ổn định tuyệt đối**, giữ nguyên tính dương và tắt về 0! Đó là lý do mọi phần mềm mô phỏng mạch điện và hóa học (các hệ cứng có thang thời gian chênh nhau $$10^6$$ lần) đều bắt buộc dùng bộ giải ẩn.
+Dù dùng đúng bước $$\Delta t = 0{,}25$$ lớn như nhau, Euler ẩn vẫn **ổn định tuyệt đối**, giữ nguyên tính dương và tắt về 0. Đó là lý do mọi phần mềm mô phỏng mạch điện và hóa học (các hệ cứng có thang thời gian chênh nhau $$10^6$$ lần) đều bắt buộc dùng bộ giải ẩn.
 
 ### Giải thích: Tại sao một mô phỏng PDE trên siêu máy tính vẫn có thể sai?
 
@@ -219,33 +190,7 @@ Lộ trình bậc đại học: [Strang & Moler Learn DE](https://ocw.mit.edu/co
 
 ---
 
-## Nguồn video (gói math-video-researcher)
-
-Dùng video để **định hướng và trực giác**, không thay chứng minh hay tài liệu chuẩn. Chi tiết xếp hạng: `research/video-research/differential-equations-applications/`.
-
-**Thứ tự xem gợi ý**
-
-1. **FOUNDATION** — MIT RES.18-009 — Learn Differential Equations (Strang & Moler): [https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/](https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/).
-2. **FOUNDATION** — MIT Learn DE YouTube playlist: [https://www.youtube.com/playlist?list=PLUl4u3cNGP63oTpyxCMLKt_JmB0WtSZfG](https://www.youtube.com/playlist?list=PLUl4u3cNGP63oTpyxCMLKt_JmB0WtSZfG).
-3. **FOUNDATION** — MIT 18.03 Differential Equations video lectures (Mattuck): [https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/video_galleries/video-lectures/](https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/video_galleries/video-lectures/).
-4. **INTUITION** — 3Blue1Brown — Differential equations series hub: [https://www.3blue1brown.com/topics/differential-equations](https://www.3blue1brown.com/topics/differential-equations).
-5. **ORIENTATION** — 3Blue1Brown — Differential equations, a visual introduction: [https://www.youtube.com/watch?v=p_di4Zn4wz4](https://www.youtube.com/watch?v=p_di4Zn4wz4).
-6. **CORE** — Strang — First-order equations (2.087 sample): [https://www.youtube.com/watch?v=4X0SGGrXDiI](https://www.youtube.com/watch?v=4X0SGGrXDiI).
-
-Danh mục URL đầy đủ: `research/video-research/differential-equations-applications/references.md`.
-
-
-### Transcript & frames (batch extract)
-
-Transcript caption và unit theo thời gian: `research/video-research/differential-equations-applications/transcripts/` · trạng thái: `research/video-research/differential-equations-applications/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Frame mẫu video]({{ site.baseurl }}/img/video_research/nonflagships/differential-equations-applications_p_di4Zn4wz4_thumb.jpg)
-
-*Hình. Frame mẫu từ video chính của gói (xem pack cho timestamp).*
-
 ## Tài liệu
-
-Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): `research/video-research/differential-equations-applications/references.md`.
 
 ### Video (lộ trình chính)
 
@@ -273,16 +218,6 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 
 ### Trong tuyển tập
 
-16. Bài liên quan: [Giải tích]({{ site.baseurl }}/contents/vi/chapter03/03_02_Calculus_Physics_Engineering/), [Fourier]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/), [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/), [Tối ưu]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/). Gói: `research/video-research/differential-equations-applications/`.
-
-## Hướng đi tiếp
-
-- Đọc lại bài [Giải tích]({{ site.baseurl }}/contents/vi/chapter03/03_02_Calculus_Physics_Engineering/) (phần phần tử hữu hạn và biến phân).  
-- Một bài toán còn mở: [Navier–Stokes]({{ site.baseurl }}/contents/vi/chapter01/01_05_Navier_Stokes/).  
-- [Fourier]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/).  
-- Tự viết lại ý chính của bài trong một đoạn văn, và ghi ra một câu hỏi bạn vẫn còn thắc mắc.
-
-
 ## Mô hình, đo đạc và giới hạn của dự báo
 
 Trong ứng dụng, phương trình vi phân hiếm khi "đúng tuyệt đối". Chúng là **mô hình**, kèm theo các giả thiết về ma sát, về tuyến tính hóa, về việc bỏ qua độ trễ, hay về việc xấp xỉ một hệ rời rạc bằng một mô hình liên tục. Khi thảo luận, nên luôn tách ba tầng:
@@ -297,9 +232,8 @@ Khi đọc tin "AI dự báo thời tiết bằng PDE hay bằng neural operator
 
 Chọn một hệ một chiều (dao động có cản, hoặc mô hình logistic có khai thác). Viết ra (i) phương trình, (ii) một giả thiết đã bị bỏ qua, (iii) một đại lượng quan sát được, (iv) một câu phân biệt: điều gì vẫn là định lý toán học thuần túy, và điều gì là kết quả mô phỏng.
 
-
 ## Video tham khảo
 
 - **Xem trước**: [Differential equations, a tourist's guide &#124; DE1](https://www.youtube.com/watch?v=p_di4Zn4wz4) (3Blue1Brown, tiếng Anh). Giới thiệu trực quan phương trình vi phân qua con lắc và không gian pha. Nên xem trước khi đọc §1 và §2.
 - [2. First-Order Equations](https://www.youtube.com/watch?v=4X0SGGrXDiI) (MIT OpenCourseWare, tiếng Anh). Bài giảng về phương trình vi phân bậc nhất trong loạt bài của Gilbert Strang. Hợp với §2.
-- [Logistic Map Explained (Strogatz Ch. 10): Period-Doubling Route to Chaos &#124; Part 1](https://www.youtube.com/watch?v=PVo1mHnU7WU) (Dr. Shane Ross, tiếng Anh). Ánh xạ logistic và con đường nhân đôi chu kỳ dẫn đến hỗn loạn. Lưu ý đây là hệ rời rạc (ánh xạ lặp), không phải ODE; dùng làm góc nhìn bổ sung cho §6.
+- [Logistic Map Explained (Strogatz Ch. 10): Period-Doubling Route to Chaos &#124; Part 1](https://www.youtube.com/watch?v=PVo1mHnU7WU) (Dr. Shane Ross, tiếng Anh). Ánh xạ logistic và con đường nhân đôi chu kỳ dẫn đến hỗn loạn. Lưu ý đây là hệ rời rạc (ánh xạ lặp), không phải ODE; dùng làm cách tiếp cận bổ sung cho §6.

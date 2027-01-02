@@ -8,7 +8,6 @@ categories:
 - chapter03
 lesson_type: required
 ---
-
 Khi bạn gõ một câu hỏi vào một mô hình ngôn ngữ lớn và nhận lại câu trả lời trôi chảy sau một giây, bên trong hàng nghìn con chip GPU đang nóng lên kia thực chất đang diễn ra chuyện gì? Máy tính không "hiểu tiếng Việt" hay "suy nghĩ bằng hình ảnh" theo cách con người tưởng tượng. Thứ duy nhất nó thực hiện hàng nghìn tỷ lần mỗi giây là **nhân các bảng số khổng lồ với nhau**, cộng thêm một số dịch, bẻ cong nhẹ bằng một hàm phi tuyến đơn giản, rồi lặp đi lặp lại.
 
 Từ hệ thống gợi ý phim trên Netflix, nhận diện khuôn mặt trên điện thoại cho đến các mô hình Transformer hàng trăm tỷ tham số, tất cả đều nói chung một thứ ngôn ngữ cổ điển đã có từ thế kỷ XIX: **vector, ma trận và ánh xạ tuyến tính**.
@@ -16,38 +15,6 @@ Từ hệ thống gợi ý phim trên Netflix, nhận diện khuôn mặt trên 
 Bài học này không dừng ở câu khẩu hiệu "AI dùng nhiều toán". Chúng ta sẽ đi thẳng vào từng bánh răng để thấy rõ *chính xác phép toán đại số tuyến tính nào* đứng sau việc biểu diễn dữ liệu, nén thông tin, huấn luyện và suy luận của trí tuệ nhân tạo hiện đại.
 
 **Lộ trình:** bản đồ ngành đại số tuyến tính → dữ liệu nhìn như hình học → lớp tuyến tính và vai trò của phi tuyến → độ sâu và biểu diễn → SVD/PCA → gradient trên không gian tham số → tích chập và attention → cách nhìn phổ → những giới hạn và nhầm lẫn thường gặp.
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Xem mỗi mẫu dữ liệu là một vector và cả tập dữ liệu là một ma trận; đo độ giống nhau bằng tích vô hướng và chuẩn.
-- Giải thích lớp $$x\mapsto Wx+b$$, và vì sao xếp chồng các ánh xạ tuyến tính mà không có phi tuyến thì chỉ thu được một ánh xạ affine.
-- Nêu được SVD/PCA cho ta biết điều gì (các hướng chính, nén dữ liệu, cấu trúc hạng thấp).
-- Nối việc huấn luyện với giải tích nhiều biến: hàm mất mát, gradient, quy tắc dây chuyền (lan truyền ngược).
-- Mô tả tích chập (convolution) và attention như những phép toán tuyến tính (hoặc song tuyến) có cấu trúc.
-- Tránh ba nhầm lẫn: "AI là phép màu", "AI chỉ là thống kê", "mạng càng sâu càng thông minh".
-
-**Kiến thức nền.** Phép nhân ma trận, đạo hàm cơ bản. Sẽ có ích nếu biết giá trị riêng như một hệ số co giãn.
-
-**Liên kết.** [Toán của AI (Ch.6)]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/), [Tối ưu]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/), [Xác suất]({{ site.baseurl }}/contents/vi/chapter03/03_04_Probability_Data_Science/).
-
----
-
-## Kiến thức cần nhớ: Đại số tuyến tính là gì và nghiên cứu những gì?
-
-Ở năm nhất đại học, nhiều sinh viên học đại số tuyến tính như một môn "tính định thức và giải hệ phương trình bằng khử Gauss" rồi quên sạch sau kỳ thi. Thực chất, **đại số tuyến tính (linear algebra)** là ngành toán học nghiên cứu **hình học của các không gian nhiều chiều** và **các phép biến đổi giữ nguyên cấu trúc đường thẳng** (ánh xạ tuyến tính).
-
-Ngành này xoay quanh bốn phần chính lớn gắn chặt với thực tế:
-
-1. **Không gian vector & Hệ tọa độ:** biến mọi đối tượng phức tạp (ảnh, âm thanh, câu văn, hồ sơ người dùng) thành một điểm trong không gian $$\mathbb{R}^d$$ để có thể cộng, nhân tỷ lệ và đo khoảng cách.
-2. **Ma trận như một phép biến đổi hình học:** thay vì xem ma trận $$W$$ là một bảng số tĩnh, hãy xem nó là một cỗ máy *xoay, kéo giãn, chiếu hoặc gập* cả không gian dữ liệu sang một không gian mới nơi dữ liệu dễ phân tách hơn.
-3. **Tích vô hướng & Trực giao:** cung cấp khái niệm *góc* và *độ giống nhau* trong không gian hàng nghìn chiều — nền tảng của tìm kiếm ngữ nghĩa (vector search), cơ chế attention và phép chiếu bình phương tối thiểu.
-4. **Phân tích ma trận (Giá trị riêng, SVD):** tìm ra những "trục chính" quan trọng nhất của một phép biến đổi hoặc một bảng dữ liệu khổng lồ, cho phép nén dữ liệu, khử nhiễu và chẩn đoán sự ổn định của hệ thống.
-
-Nói ngắn gọn: **máy tính chỉ giỏi cộng và nhân song song trên mảng số.** Đại số tuyến tính là cây cầu biến thế giới hỗn độn của ảnh, chữ và hành vi thành những phép biến đổi hình học mà GPU có thể chạy với tốc độ ánh sáng.
 
 ---
 
@@ -59,7 +26,7 @@ Tích vô hướng $$\langle u,v\rangle=u^\top v$$ và độ tương đồng cos
 
 **Ví dụ số trực quan.** Giả sử ta biểu diễn gu xem phim bằng 3 trục `[hành động, tình cảm, khoa học viễn tưởng]`:
 - Người dùng A: $$u = (5, 1, 4)$$
-- Phim 1: $$v_1 = (4, 0, 5)$$ → $$u^\top v_1 = 20 + 0 + 20 = 40$$, $$\cos\theta \approx 0{,}97$$ (gần như trùng hướng → gợi ý ngay!).
+- Phim 1: $$v_1 = (4, 0, 5)$$ → $$u^\top v_1 = 20 + 0 + 20 = 40$$, $$\cos\theta \approx 0{,}97$$ (gần như trùng hướng → gợi ý ngay.).
 - Phim 2: $$v_2 = (0, 5, 1)$$ → $$u^\top v_2 = 0 + 5 + 4 = 9$$, $$\cos\theta \approx 0{,}27$$ (gần như vuông góc → không hợp gu).
 
 Ánh xạ $$x\mapsto Ax$$ có thể xoay, co giãn, làm trượt hoặc chiếu cả đám mây dữ liệu để các nhóm giống nhau xích lại gần nhau hơn.
@@ -87,7 +54,7 @@ $$
 W_2(W_1 x+b_1)+b_2=(W_2W_1)x+(W_2b_1+b_2).
 $$
 
-**Trực giác hình học.** Phép biến đổi affine $$Wx+b$$ chỉ có thể xoay, kéo giãn và tịnh tiến không gian — một đường thẳng vẫn mãi là đường thẳng, nên bạn không bao giờ tách nổi hai cụm dữ liệu lồng vào nhau (như hai vòng tròn đồng tâm). Khi chèn hàm $$\mathrm{ReLU}$$ vào giữa, không gian bị **gấp lại** dọc theo các siêu phẳng (tất cả phần âm bị ép về 0). Xếp nhiều lớp nối tiếp giống như nghệ thuật gấp giấy Origami: gấp không gian nhiều lần rồi cắt một nhát thẳng duy nhất ở lớp cuối, bạn có thể tách được những hình dạng phức tạp tùy ý!
+**Trực giác hình học.** Phép biến đổi affine $$Wx+b$$ chỉ có thể xoay, kéo giãn và tịnh tiến không gian — một đường thẳng vẫn mãi là đường thẳng, nên bạn không bao giờ tách nổi hai cụm dữ liệu lồng vào nhau (như hai vòng tròn đồng tâm). Khi chèn hàm $$\mathrm{ReLU}$$ vào giữa, không gian bị **gấp lại** dọc theo các siêu phẳng (tất cả phần âm bị ép về 0). Xếp nhiều lớp nối tiếp giống như nghệ thuật gấp giấy Origami: gấp không gian nhiều lần rồi cắt một nhát thẳng duy nhất ở lớp cuối, bạn có thể tách được những hình dạng phức tạp tùy ý.
 
 Về mặt phần cứng, quá trình suy luận chỉ là chuỗi phép nhân ma trận xen kẽ các phép phi tuyến cực rẻ, khớp hoàn hảo với kiến trúc song song của GPU và TPU. Vì vậy, "cuộc chạy đua chip AI" về bản chất chính là cuộc chạy đua phần cứng cho phép nhân ma trận.
 
@@ -132,9 +99,9 @@ trong đó $$U,V$$ là các ma trận trực giao (chỉ xoay không gian mà kh
 
 Nếu chỉ giữ lại $$k$$ giá trị kỳ dị lớn nhất và bỏ phần đuôi nhỏ, ta thu được xấp xỉ hạng $$k$$ tốt nhất có thể theo chuẩn Frobenius (và chuẩn phổ) — đó là **định lý Eckart–Young**.
 
-**Ví dụ số về sức mạnh nén của SVD.** Một bức ảnh xám độ phân giải $$1000 \times 1000$$ cần lưu $$1{.}000{.}000$$ con số. Nếu ta dùng SVD và chỉ giữ lại $$k=50$$ thành phần kỳ dị lớn nhất, ta chỉ cần lưu $$50$$ cột của $$U$$, $$50$$ cột của $$V$$ và $$50$$ giá trị $$\sigma_i$$ — tổng cộng $$50 \times (1000 + 1000 + 1) = 100{.}050$$ con số, **giảm dung lượng tới 90%** mà mắt thường gần như không thấy khác biệt!
+**Ví dụ số về sức mạnh nén của SVD.** Một bức ảnh xám độ phân giải $$1000 \times 1000$$ cần lưu $$1{.}000{.}000$$ con số. Nếu ta dùng SVD và chỉ giữ lại $$k=50$$ thành phần kỳ dị lớn nhất, ta chỉ cần lưu $$50$$ cột của $$U$$, $$50$$ cột của $$V$$ và $$50$$ giá trị $$\sigma_i$$ — tổng cộng $$50 \times (1000 + 1000 + 1) = 100{.}050$$ con số, **giảm dung lượng tới 90%** mà mắt thường gần như không thấy khác biệt.
 
-**PCA (phân tích thành phần chính)** chính là ứng dụng của SVD vào bảng dữ liệu đã trừ trung bình: tìm các hướng trực giao mà dữ liệu biến thiên mạnh nhất. Trong hệ gợi ý phim (như bài toán Netflix Prize), ma trận đánh giá người dùng – phim khổng lồ được xấp xỉ bằng tích hạng thấp $$UV^\top$$ (mỗi người dùng và mỗi phim chỉ cần một vector 20–50 "sở thích ẩn"). Ngay cả kỹ thuật tinh chỉnh LLM hiện đại như **LoRA** cũng dựa trực tiếp vào ý tưởng cập nhật trọng số bằng ma trận hạng thấp $$\Delta W = AB$$ để tiết kiệm bộ nhớ GPU!
+**PCA (phân tích thành phần chính)** chính là ứng dụng của SVD vào bảng dữ liệu đã trừ trung bình: tìm các hướng trực giao mà dữ liệu biến thiên mạnh nhất. Trong hệ gợi ý phim (như bài toán Netflix Prize), ma trận đánh giá người dùng – phim khổng lồ được xấp xỉ bằng tích hạng thấp $$UV^\top$$ (mỗi người dùng và mỗi phim chỉ cần một vector 20–50 "sở thích ẩn"). Ngay cả kỹ thuật tinh chỉnh LLM hiện đại như **LoRA** cũng dựa trực tiếp vào ý tưởng cập nhật trọng số bằng ma trận hạng thấp $$\Delta W = AB$$ để tiết kiệm bộ nhớ GPU.
 
 <div class="textbook-statement" markdown="1">
 **Ý chính.**  
@@ -166,7 +133,7 @@ Vì $$L$$ là hàm hợp của các phép nhân ma trận và các hàm phi tuy�
 - **Lượt đi ngược (backward):** $$\frac{\partial L}{\partial y} = y - y^* = -4$$. Theo quy tắc dây chuyền:
   - $$\frac{\partial L}{\partial w_2} = \frac{\partial L}{\partial y}\cdot h = (-4)\cdot 2 = -8$$.
   - $$\frac{\partial L}{\partial w_1} = \frac{\partial L}{\partial y}\cdot w_2 \cdot x = (-4)\cdot 3 \cdot 2 = -24$$.
-- Với tốc độ học $$\eta=0{,}1$$, ta đẩy $$w_2 \leftarrow 3 - 0{,}1(-8)=3{,}8$$ và $$w_1 \leftarrow 1 - 0{,}1(-24)=3{,}4$$ — cả hai trọng số đều tăng lên để kéo dự đoán tiến sát về $$10$$!
+- Với tốc độ học $$\eta=0{,}1$$, ta đẩy $$w_2 \leftarrow 3 - 0{,}1(-8)=3{,}8$$ và $$w_1 \leftarrow 1 - 0{,}1(-24)=3{,}4$$ — cả hai trọng số đều tăng lên để kéo dự đoán tiến sát về $$10$$
 
 Không có phép toán nào mới ngoài giải tích nhiều biến và nhân ma trận. Nhưng *đồ thị tính toán* có hàng tỷ nút, nên các công cụ tự động lấy đạo hàm (auto-diff như PyTorch, JAX) mới trở thành phần chính kỹ thuật. Các lỗi quen thuộc khi huấn luyện (gradient triệt tiêu, gradient bùng nổ, tràn số khi dùng độ chính xác FP16/BF16) thực chất đều là bài toán số điều kiện và thang đo trong đại số tuyến tính số.
 
@@ -219,7 +186,7 @@ $$
 \mathrm{Attention}(Q,K,V) \approx \begin{pmatrix} 0{,}50 & 0{,}50 \\ 0{,}33 & 0{,}67 \end{pmatrix}\begin{pmatrix} 10 & 0 \\ 0 & 20 \end{pmatrix} = \begin{pmatrix} 5{,}0 & 10{,}0 \\ 3{,}3 & 13{,}4 \end{pmatrix}.
 $$
 
-Nhìn kết quả ta thấy ngay cơ chế: token 1 chia đều sự chú ý 50%–50% cho cả hai từ, còn token 2 chú ý 67% vào nội dung của chính nó và chỉ lấy 33% từ token 1. Toàn bộ đột phá Transformer vẫn chỉ là **ba phép chiếu tuyến tính, hai phép nhân ma trận và một hàm softmax**.
+Nhìn kết quả ta thấy ngay cơ chế: token 1 chia đều sự chú ý 50%–50% cho cả hai từ, còn token 2 chú ý 67% vào nội dung của chính nó và chỉ lấy 33% từ token 1. Toàn bộ bước tiến lớn Transformer vẫn chỉ là **ba phép chiếu tuyến tính, hai phép nhân ma trận và một hàm softmax**.
 
 **Cấu trúc thưa và đồ thị.** Mạng nơ-ron đồ thị (GNN) thay ma trận $$W$$ dày đặc bằng việc truyền thông điệp dọc theo các cạnh của đồ thị (tương đương nhân với ma trận kề chuẩn hóa). Đó là liên kết trực tiếp sang [lý thuyết đồ thị]({{ site.baseurl }}/contents/vi/chapter03/03_06_Graph_Theory_Networks/).
 
@@ -292,33 +259,7 @@ Trình tự xem: 3Blue1Brown [mạng nơ-ron](https://www.youtube.com/watch?v=ai
 
 ---
 
-## Nguồn video (gói math-video-researcher)
-
-Dùng video để **định hướng và trực giác**, không thay chứng minh hay tài liệu chuẩn. Chi tiết xếp hạng: `research/video-research/linear-algebra-ai/`.
-
-**Thứ tự xem gợi ý**
-
-1. **ORIENTATION** — 3Blue1Brown — But what is a neural network?: [https://www.youtube.com/watch?v=aircAruvnKk](https://www.youtube.com/watch?v=aircAruvnKk).
-2. **CORE** — 3Blue1Brown — Gradient descent, how neural networks learn: [https://www.youtube.com/watch?v=IHZwWFHWa-w](https://www.youtube.com/watch?v=IHZwWFHWa-w).
-3. **CORE** — 3Blue1Brown — What is backpropagation really doing?: [https://www.youtube.com/watch?v=Ilg3gGewQ5U](https://www.youtube.com/watch?v=Ilg3gGewQ5U).
-4. **FOUNDATION** — 3Blue1Brown — Essence of linear algebra (playlist): [https://www.3blue1brown.com/topics/linear-algebra](https://www.3blue1brown.com/topics/linear-algebra).
-5. **FOUNDATION** — 3Blue1Brown — Essence of linear algebra ch.1 (vectors): [https://www.youtube.com/watch?v=fNk_zzaMoSs](https://www.youtube.com/watch?v=fNk_zzaMoSs).
-6. **FOUNDATION** — MIT OCW 18.06 Strang — Geometry of linear equations: [https://www.youtube.com/watch?v=J7DzL2_Na80](https://www.youtube.com/watch?v=J7DzL2_Na80).
-
-Danh mục URL đầy đủ: `research/video-research/linear-algebra-ai/references.md`.
-
-
-### Transcript & frames (batch extract)
-
-Transcript caption và unit theo thời gian: `research/video-research/linear-algebra-ai/transcripts/` · trạng thái: `research/video-research/linear-algebra-ai/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Frame mẫu video]({{ site.baseurl }}/img/video_research/nonflagships/linear-algebra-ai_aircAruvnKk_thumb.jpg)
-
-*Hình. Frame mẫu từ video chính của gói (xem pack cho timestamp).*
-
 ## Tài liệu
-
-Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): `research/video-research/linear-algebra-ai/references.md`.
 
 ### Video (lộ trình chính)
 
@@ -345,14 +286,6 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 15. 3Blue1Brown linear algebra topic hub: https://www.3blue1brown.com/topics/linear-algebra
 
 ### Trong tuyển tập
-
-16. Bài liên quan: [Tối ưu]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/), [Xác suất]({{ site.baseurl }}/contents/vi/chapter03/03_04_Probability_Data_Science/), [Toán AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/). Gói: `research/video-research/linear-algebra-ai/`.
-
-## Hướng đi tiếp
-
-- [Xác suất → Khoa học dữ liệu]({{ site.baseurl }}/contents/vi/chapter03/03_04_Probability_Data_Science/).  
-- [Tối ưu]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/).  
-- Tự viết lại ý chính của bài trong một đoạn văn, và ghi ra một câu hỏi bạn vẫn còn thắc mắc.
 
 ## Video tham khảo
 

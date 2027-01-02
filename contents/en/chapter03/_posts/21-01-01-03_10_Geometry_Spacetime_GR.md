@@ -7,37 +7,9 @@ lang: en
 categories:
 - chapter03
 ---
-
-Right now, more than 20,000 kilometers above your head, dozens of GPS satellites are orbiting Earth at 14,000 km/h, each carrying a precision atomic clock broadcasting timing pulses down to your phone. Here is a startling fact: if engineers had not programmed **Einstein’s curved spacetime equations** into the GPS system, satellite clocks would tick faster than ground clocks by roughly 38 microseconds every day—and within 24 hours your phone’s map would drift **off target by more than 11 kilometers**!
+Right now, more than 20,000 kilometers above your head, dozens of GPS satellites are orbiting Earth at 14,000 km/h, each carrying a precision atomic clock broadcasting timing pulses down to your phone. Here is a startling fact: if engineers had not programmed **Einstein’s curved spacetime equations** into the GPS system, satellite clocks would tick faster than ground clocks by roughly 38 microseconds every day—and within 24 hours your phone’s map would drift **off target by more than 11 kilometers**.
 
 Before 1915, Isaac Newton viewed gravity as an invisible force pulling instantaneously across flat, absolute space. **General Relativity** replaced that force with pure geometry: matter and energy curve four-dimensional spacetime, and freely falling planets, satellites, and light rays simply follow the straightest possible paths (**geodesics**) through that curved landscape.
-
----
-
-## Key ideas: What Are Differential Geometry and Riemannian Geometry?
-
-In school, Euclidean geometry lives on a flat sheet of paper: triangle angles always sum to $$180^\circ$$, and parallel lines never meet. Yet Earth’s surface is curved—two airplanes flying due north from the Equator start parallel and still collide at the North Pole, forming a spherical triangle whose angles sum to **more than $$180^\circ$$**!
-
-In the nineteenth century, Carl Friedrich Gauss and Bernhard Riemann built **differential geometry** and **Riemannian geometry** to study curved spaces in any dimension via **three foundational ideas**:
-
-1. **Manifolds:** Spaces that look flat like $$\mathbb{R}^n$$ when you zoom in closely around any point (like your backyard on Earth), yet curve and close up globally.
-2. **Metric Tensor $$g_{\mu\nu}$$:** A local “ruler and protractor” placed at every point, measuring arc lengths, angles, and elapsed proper time without needing a global flat grid.
-3. **Intrinsic Curvature:** Gauss’s *Theorema Egregium* proved that a 2D ant living on a sphere can **measure the curvature of its universe from the inside** (via triangle angle excess or circle circumference vs. $$2\pi r$$) without ever stepping into an external 3D space.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- State the **equivalence principle** slogan and how it motivates replacing gravitational force by free-fall geometry.
-- Explain what a **metric** $$g_{\mu\nu}$$ packages (distances, angles, causal structure at slogan level).
-- Distinguish **special relativity** (flat Minkowski spacetime) from **general relativity** (dynamical curved spacetime).
-- Write Einstein’s equation schematically: $$\mathrm{Ric} - \tfrac12 R g = 8\pi T$$ and name what each side represents.
-- Give one **one-step mechanism** from geometry to a prediction (e.g. light deflection, gravitational time dilation) without full tensor calculus.
-- Avoid LO6 traps: “everything is relative,” “GR is only black-hole science fiction,” “curved space = curved embedding you can always see.”
-
-**Prerequisites.** Multivariable calculus; linear algebra (inner products). Optional: [Calculus → Physics]({{ site.baseurl }}/contents/en/chapter03/03_02_Calculus_Physics_Engineering/) for grad/div/curl culture.
 
 ---
 
@@ -105,8 +77,8 @@ In vacuum ($$T=0$$), one studies Ricci-flat metrics; Schwarzschild and Kerr blac
 You do not need ten pages of tensor index gymnastics to verify how curved geometry produces concrete numbers—check both the spherical triangle excess and the GPS timing error right on scratch paper:
 
 1. **Intrinsic curvature on a sphere (no external 3D view needed):** Walk from the Equator at longitude $$0^\circ$$ straight north to the North Pole (turning $$90^\circ$$), south along longitude $$90^\circ\text{E}$$ back to the Equator (turning $$90^\circ$$), and west back to your start (turning $$90^\circ$$).
-   - Angle sum: $$90^\circ + 90^\circ + 90^\circ = 270^\circ$$—an excess of $$90^\circ = \frac{\pi}{2}$$ radians over a flat triangle!
-   - By Gauss–Bonnet, angle excess equals curvature times area: $$K \cdot \text{Area} = \frac{1}{R^2}\cdot \Bigl(\frac{1}{8}\cdot 4\pi R^2\Bigr) = \frac{\pi}{2}$$—exact match!
+   - Angle sum: $$90^\circ + 90^\circ + 90^\circ = 270^\circ$$—an excess of $$90^\circ = \frac{\pi}{2}$$ radians over a flat triangle.
+   - By Gauss–Bonnet, angle excess equals curvature times area: $$K \cdot \text{Area} = \frac{1}{R^2}\cdot \Bigl(\frac{1}{8}\cdot 4\pi R^2\Bigr) = \frac{\pi}{2}$$—exact match.
 2. **Why GPS drifts 11 km/day without relativity:** Two competing relativistic effects shift GPS satellite clocks relative to Earth’s surface:
    - **General Relativity (weaker gravity higher up):** In the Schwarzschild metric $$g_{00} = -(1 - \frac{2GM}{rc^2})$$, higher altitude means faster proper time—about **$$+45\,\mu\text{s/day}$$**.
    - **Special Relativity (orbital speed $$v \approx 3.9\,\text{km/s}$$):** Moving clocks tick slower by $$\frac{v^2}{2c^2}$$—about **$$-7\,\mu\text{s/day}$$**.
@@ -163,4 +135,4 @@ GR is thus a **world-changing application of geometry** and a **generator of pur
 1. Hartle — *Gravity* (physics-first, undergraduate friendly).  
 2. Carroll — *Spacetime and Geometry* (more complete).  
 3. Misner, Thorne, Wheeler — *Gravitation* (classic encyclopedia).  
-4. Related lesson: [Calculus → Physics]({{ site.baseurl }}/contents/en/chapter03/03_02_Calculus_Physics_Engineering/), [DE applications]({{ site.baseurl }}/contents/en/chapter03/03_09_Differential_Equations_Applications/), [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [Gauge as geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/).  
+4. Related lesson: [Calculus → Physics]({{ site.baseurl }}/contents/en/chapter03/03_02_Calculus_Physics_Engineering/), [DE applications]({{ site.baseurl }}/contents/en/chapter03/03_09_Differential_Equations_Applications/), [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/), [Gauge as geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/).

@@ -8,33 +8,9 @@ categories:
 - chapter03
 lesson_type: optional
 ---
-
-Những ý tưởng nền tảng của Chương 3 — số học đồng dư trong RSA, đồ thị trong tìm kiếm, gradient trong tối ưu hóa, và biến đổi Fourier trong xử lý tín hiệu — đều đã có tuổi đời từ vài thập kỷ đến hàng thế kỷ. Vậy liệu chúng đã "đóng khung" thành lịch sử chưa? Hoàn toàn ngược lại! Chỉ trong giai đoạn **2022–2026**, chính trên bốn cơ sở cổ điển ấy đã mọc lên bốn bước ngoặt công nghệ định hình lại hạ tầng Internet, AI khoa học và mô phỏng vật lý: mật mã dựa trên lưới trở thành chuẩn liên bang chính thức của Mỹ, Transformer kết hợp với đồ thị, mạng nơ-ron học trực tiếp toán tử giải PDE trong miền Fourier, và các mô hình tạo ảnh khuếch tán giải ngược phương trình vi phân ngẫu nhiên.
+Những ý tưởng nền tảng của Chương 3 — số học đồng dư trong RSA, đồ thị trong tìm kiếm, gradient trong tối ưu hóa, và biến đổi Fourier trong xử lý tín hiệu — đều đã có tuổi đời từ vài thập kỷ đến hàng thế kỷ. Vậy liệu chúng đã "đóng khung" thành lịch sử chưa? Hoàn toàn ngược lại. Chỉ trong giai đoạn **2022–2026**, chính trên bốn cơ sở cổ điển ấy đã mọc lên bốn bước ngoặt công nghệ định hình lại hạ tầng Internet, AI khoa học và mô phỏng vật lý: mật mã dựa trên lưới trở thành chuẩn liên bang chính thức của Mỹ, Transformer kết hợp với đồ thị, mạng nơ-ron học trực tiếp toán tử giải PDE trong miền Fourier, và các mô hình tạo ảnh khuếch tán giải ngược phương trình vi phân ngẫu nhiên.
 
 Bài cập nhật tùy chọn này không lặp lại các cơ chế nền tảng đã học ở các bài chính; nó nối thẳng từng bài toán cổ điển của Chương 3 với **các chuẩn công nghiệp và công trình cột mốc giai đoạn 2022–2026**.
-
----
-
-## Mục tiêu học tập
-
-Sau bài cập nhật tùy chọn này, bạn có thể gắn một công trình hoặc tiêu chuẩn giai đoạn 2022–2026 với mỗi hướng ứng dụng trong bốn hướng của Chương 3: mật mã khóa công khai, đồ thị, học máy khoa học gần với tối ưu hóa, và các mô hình thay thế (surrogate) cho PDE dựa trên Fourier — đồng thời giải thích chính xác *cái gì mới* và *cái gì vẫn giữ nguyên từ toán học cổ điển*.
-
-## Kiến thức cần có
-
-Các bài bắt buộc của chương, đặc biệt là [lý thuyết số → mật mã]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/), [đồ thị]({{ site.baseurl }}/contents/vi/chapter03/03_06_Graph_Theory_Networks/), [tối ưu]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/), [Fourier]({{ site.baseurl }}/contents/vi/chapter03/03_08_Fourier_Signal_Processing/), và [phương trình vi phân]({{ site.baseurl }}/contents/vi/chapter03/03_09_Differential_Equations_Applications/).
-
----
-
-## Kiến thức cần nhớ: Bốn mũi nhọn 2022–2026 mở rộng toán học cổ điển như thế nào?
-
-Điểm thú vị nhất của làn sóng công nghệ 2022–2026 là nó **không vứt bỏ** toán học Chương 3, mà nâng cấp *hệ tọa độ* hoặc *bài toán nền* thêm một tầng:
-
-| Hướng cổ điển (Chương 3) | Giới hạn khi mở rộng sang 2022–2026 | Bước nhảy mới (2022–2026) |
-|---|---|---|
-| **Mật mã số học** (RSA, ECC) | Bị thuật toán lượng tử Shor đe dọa trong tương lai. | **Chuẩn NIST FIPS 203/204/205:** chuyển sang bài toán hình học lưới (Module-LWE) và hàm băm. |
-| **Đồ thị & GNN truyền thống** | Chỉ truyền tin từng bước sang hàng xóm gần → khó nắm bắt quan hệ tầm xa (over-squashing). | **Graph Transformer (GraphGPS):** ghép truyền tin cục bộ với attention toàn cục tuyến tính $$O(N+E)$$. |
-| **Bộ giải số PDE cổ điển** (FEM, CFD) | Chậm khi phải chạy lại hàng nghìn lần để tối ưu thiết kế hoặc dự báo thời tiết. | **Toán tử nơ-ron (FNO):** học ánh xạ trực tiếp giữa các *không gian hàm*, chạy nhanh gấp hàng trăm đến hàng nghìn lần lúc suy luận. |
-| **Biến đổi Fourier & SDE** | Bộ lọc cổ điển do kỹ sư tự tay thiết kế; sinh ảnh từ nhiễu cần quỹ đạo ổn định. | **Học trực tiếp trong miền tần số** ($$\widehat{K}$$ học được) & **Mô hình khuếch tán (Diffusion)** giải ODE/SDE ngược. |
 
 ---
 
@@ -44,7 +20,7 @@ Một **cơ chế đóng gói khóa (KEM)** tạo ra một khóa bí mật chung
 
 Về phía học trên đồ thị, biểu diễn của một đỉnh $$v$$ cần kết hợp cả **cấu trúc cục bộ** (hàng xóm nối trực tiếp với $$v$$) lẫn **tương tác toàn cục** (hai nguyên tử ở hai đầu một phân tử lớn vẫn tương tác hóa học với nhau).
 
-Còn **Toán tử nơ-ron Fourier (FNO)** giữ nguyên định lý tích chập kinh điển — biến đổi tín hiệu sang miền tần số bằng FFT, nhân với một bộ lọc $$\widehat{K}(k)$$, rồi biến đổi ngược lại — điểm khác biệt duy nhất nhưng cực kỳ lợi hại là thay vì kỹ sư tự viết tay công thức lọc $$\widehat{K}(k)$$, mạng nơ-ron **tự học các hệ số $$\widehat{K}(k)$$ từ dữ liệu mô phỏng PDE**!
+Còn **Toán tử nơ-ron Fourier (FNO)** giữ nguyên định lý tích chập kinh điển — biến đổi tín hiệu sang miền tần số bằng FFT, nhân với một bộ lọc $$\widehat{K}(k)$$, rồi biến đổi ngược lại — điểm khác biệt duy nhất nhưng cực kỳ lợi hại là thay vì kỹ sư tự viết tay công thức lọc $$\widehat{K}(k)$$, mạng nơ-ron **tự học các hệ số $$\widehat{K}(k)$$ từ dữ liệu mô phỏng PDE**.
 
 ### Giải thích: Cách đọc một công trình toán ứng dụng 2022–2026 mà không bị choáng ngợp bởi thuật ngữ
 
@@ -74,12 +50,12 @@ $$
 A = \begin{pmatrix} 2 & 1 \\ 4 & 3 \\ 1 & 6 \end{pmatrix}.
 $$
 
-1. **Khi KHÔNG có nhiễu:** ta tính $$A\mathbf{s} \bmod 17 = \begin{pmatrix} 6+5 \\ 12+15 \\ 3+30 \end{pmatrix} \bmod 17 = \begin{pmatrix} 11 \\ 10 \\ 16 \end{pmatrix}$$. Bất kỳ sinh viên năm nhất nào cũng lấy 2 phương trình đầu khử Gauss và tìm ra ngay $$\mathbf{s} = (3,\ 5)^\top$$ trong một giây!
+1. **Khi KHÔNG có nhiễu:** ta tính $$A\mathbf{s} \bmod 17 = \begin{pmatrix} 6+5 \\ 12+15 \\ 3+30 \end{pmatrix} \bmod 17 = \begin{pmatrix} 11 \\ 10 \\ 16 \end{pmatrix}$$. Bất kỳ sinh viên năm nhất nào cũng lấy 2 phương trình đầu khử Gauss và tìm ra ngay $$\mathbf{s} = (3,\ 5)^\top$$ trong một giây.
 2. **Khi cộng thêm nhiễu bí mật nhỏ $$\mathbf{e} = (+1,\ -1,\ +1)^\top$$:** ta chỉ công bố cặp $$(A, \mathbf{b})$$ với
 $$
 \mathbf{b} = A\mathbf{s} + \mathbf{e} \bmod 17 = \begin{pmatrix} 11+1 \\ 10-1 \\ 16+1 \end{pmatrix} \bmod 17 = \begin{pmatrix} 12 \\ 9 \\ 0 \end{pmatrix}.
 $$
-3. **Thử dùng khử Gauss phá khóa từ 2 phương trình đầu:** giải $$\begin{cases} 2s_1 + s_2 \equiv 12 \\ 4s_1 + 3s_2 \equiv 9 \end{cases} \pmod{17}$$. Nhân phương trình 1 với 2 rồi trừ phương trình 2 ta được $$-s_2 \equiv 15 \implies s_2 \equiv 2 \pmod{17}$$, suy ra $$2s_1 \equiv 10 \implies s_1 \equiv 5$$. Kết quả $$(5,\ 2)$$ **trật hoàn toàn** so với bí mật thật $$(3,\ 5)$$ — vì chỉ một sai lệch $$\pm 1$$ bị phép nhân nghịch đảo modulo $$17$$ khuếch đại thành hỗn loạn! Khi số chiều lên tới $$n = 512\text{–}1024$$ (chuẩn FIPS 203 ML-KEM), việc tìm lại $$\mathbf{s}$$ trở thành bài toán lưới khó ngay cả với máy tính lượng tử!
+3. **Thử dùng khử Gauss phá khóa từ 2 phương trình đầu:** giải $$\begin{cases} 2s_1 + s_2 \equiv 12 \\ 4s_1 + 3s_2 \equiv 9 \end{cases} \pmod{17}$$. Nhân phương trình 1 với 2 rồi trừ phương trình 2 ta được $$-s_2 \equiv 15 \implies s_2 \equiv 2 \pmod{17}$$, suy ra $$2s_1 \equiv 10 \implies s_1 \equiv 5$$. Kết quả $$(5,\ 2)$$ **trật hoàn toàn** so với bí mật thật $$(3,\ 5)$$ — vì chỉ một sai lệch $$\pm 1$$ bị phép nhân nghịch đảo modulo $$17$$ khuếch đại thành hỗn loạn. Khi số chiều lên tới $$n = 512\text{–}1024$$ (chuẩn FIPS 203 ML-KEM), việc tìm lại $$\mathbf{s}$$ trở thành bài toán lưới khó ngay cả với máy tính lượng tử.
 
 Câu chuyện RSA và Diffie–Hellman của Chương 3 không hề sai; chỉ là từ năm 2024 trở đi chúng không còn là danh sách đầy đủ các thành phần khóa công khai *được phê duyệt*. Các trình duyệt lớn (Chrome, Cloudflare, Apple iMessage) hiện triển khai **chế độ lai (hybrid: X25519 + ML-KEM)** — nghĩa là kẻ tấn công phải phá được *cả hai* hệ mật cùng lúc mới đọc trộm được dữ liệu.
 
@@ -93,7 +69,7 @@ Rampášek và cộng sự (2022) đề xuất khung kiến trúc **GraphGPS** d
 
 Hãy phân biệt hai cách dùng AI để giải PDE:
 - **PINN (Physics-Informed Neural Network):** học một *hàm số* nghiệm $$u(x,t)$$ cho **một** điều kiện ban đầu cụ thể — hễ đổi hình dạng cánh máy bay hay đổi điều kiện đầu là phải huấn luyện lại từ đầu.
-- **Toán tử nơ-ron (Neural Operator — Kovachki và cộng sự, 2023):** học cả một **ánh xạ giữa hai không gian hàm** $$\mathcal{G}: a(\cdot) \mapsto u(\cdot)$$ (đưa vào bất kỳ điều kiện đầu hay hệ số độ nhớt nào là trả ra ngay cả trường nghiệm!).
+- **Toán tử nơ-ron (Neural Operator — Kovachki và cộng sự, 2023):** học cả một **ánh xạ giữa hai không gian hàm** $$\mathcal{G}: a(\cdot) \mapsto u(\cdot)$$ (đưa vào bất kỳ điều kiện đầu hay hệ số độ nhớt nào là trả ra ngay cả trường nghiệm.).
 
 Trên các bài toán chuẩn kiểu Navier–Stokes hay dự báo thời tiết toàn cầu (như họ mô hình FourCastNet), sau khi huấn luyện xong, toán tử nơ-ron chạy nhanh hơn bộ giải PDE cổ điển hàng trăm đến hàng nghìn lần và có tính **bất biến theo độ phân giải lưới** (huấn luyện trên lưới thô vẫn dự đoán được trên lưới mịn). Tuy nhiên, nó đứng *bên cạnh* chứ không thay thế lý thuyết đặt chỉnh Hadamard hay điều kiện CFL: một mô hình thay thế chỉ đáng tin trong miền phân phối mà nó đã từng thấy khi huấn luyện.
 
@@ -107,7 +83,7 @@ $$
 
 trong đó $$\mathcal{F}$$ là FFT, $$\mathcal{F}^{-1}$$ là IFFT, còn $$\widehat{K}$$ là ma trận trọng số cắt gọn ở các tần số thấp được tối ưu bằng gradient descent.
 
-Cùng lúc đó, trong lĩnh vực AI tạo sinh (hình ảnh, video), **Karras, Aittala, Aila và Laine (2022)** thống nhất không gian thiết kế của các **mô hình khuếch tán (diffusion models)**: quá trình làm mờ ảnh thành nhiễu trắng Gauss là một phương trình vi phân ngẫu nhiên (SDE) chạy xuôi, còn việc vẽ ra một bức ảnh sắc nét từ nhiễu thuần túy chính là **giải ngược một phương trình vi phân** (ODE dòng xác suất hoặc SDE ngược) bằng các bộ giải số kiểu Runge–Kutta/Heun quen thuộc từ bài [Phương trình vi phân]({{ site.baseurl }}/contents/vi/chapter03/03_09_Differential_Equations_Applications/)! Cả hai đột phá cùng lặp lại một bài học sâu sắc của Chương 3: *khi đã làm chủ phép biến đổi và phương trình nền, bạn có thể gắn học máy trực tiếp lên chính các tọa độ toán học đó.*
+Cùng lúc đó, trong lĩnh vực AI tạo sinh (hình ảnh, video), **Karras, Aittala, Aila và Laine (2022)** thống nhất không gian thiết kế của các **mô hình khuếch tán (diffusion models)**: quá trình làm mờ ảnh thành nhiễu trắng Gauss là một phương trình vi phân ngẫu nhiên (SDE) chạy xuôi, còn việc vẽ ra một bức ảnh sắc nét từ nhiễu thuần túy chính là **giải ngược một phương trình vi phân** (ODE dòng xác suất hoặc SDE ngược) bằng các bộ giải số kiểu Runge–Kutta/Heun quen thuộc từ bài [Phương trình vi phân]({{ site.baseurl }}/contents/vi/chapter03/03_09_Differential_Equations_Applications/). Cả hai bước tiến lớn cùng lặp lại một bài học sâu sắc của Chương 3: *khi đã làm chủ phép biến đổi và phương trình nền, bạn có thể gắn học máy trực tiếp lên chính các tọa độ toán học đó.*
 
 ---
 

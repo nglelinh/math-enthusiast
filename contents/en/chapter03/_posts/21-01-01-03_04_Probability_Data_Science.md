@@ -8,38 +8,9 @@ categories:
 - chapter03
 lesson_type: required
 ---
-
 An engineering team proudly ships a fraud detector scoring 99% accuracy on its test set—only to lock thousands of innocent customers’ cards in its first week live. A product team changes a checkout button color, sees an 8% sales bump over two days of A/B testing, rolls it out globally, and watches revenue stay completely flat. A medical screening test with 99% accuracy returns positive, yet the patient’s actual chance of having the disease is under 20%.
 
 What went wrong in all three stories? The real world is noisy, every sample is finite, and raw human intuition is famously bad at reasoning under randomness. **Probability and statistics** are the disciplined mathematical languages that turn noisy observations into calibrated decisions, confidence intervals, and honest machine learning guarantees.
-
----
-
-## Key ideas: What Are Probability Theory and Mathematical Statistics?
-
-Many students meet probability through dice and urns and mistake it for counting tricks. At the university and data-science level, **probability** and **statistics** are the two opposite directions across the exact same bridge:
-
-- **Forward direction — Probability Theory:** *Given a model, predict the data.* Knowing the random mechanism (distribution of $$X$$), probability asks where averages converge (Law of Large Numbers), what shape fluctuations take (Central Limit Theorem), and how tightly finite samples concentrate (Hoeffding and Bernstein inequalities).
-- **Backward direction — Mathematical Statistics & Learning Theory:** *Given noisy data, infer the model.* Outside textbooks, nobody hands you the true click rate $$p$$ or true decision rule $$f$$. Statistics supplies estimators (MLE, Bayes), uncertainty intervals, hypothesis tests, and generalization guarantees from finite samples to the unseen world.
-
-In short: **linear algebra makes computers calculate fast; probability and statistics tell us whether the resulting numbers can be trusted.**
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Distinguish data as fixed numbers from data as realizations of random variables (the modeling move).
-- State the **law of large numbers (LLN)** and **central limit theorem (CLT)** at slogan-and-formula level and say what they justify in practice.
-- Explain estimation, confidence, and hypothesis testing as *inferences under uncertainty*, not as magical truth certificates.
-- Define **risk** as expected loss and connect empirical risk minimization to “training loss.”
-- Name why correlation is not causation and why deployment shift breaks naive validation.
-- Avoid “probability is only gambling” and “big data eliminates uncertainty.”
-
-**Prerequisites.** Averages, basic counting. Helpful: integrals for continuous densities; the [linear algebra]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/) view of data matrices.
-
-**Related lessons.** LO-style data literacy; pairs with [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [Math of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/).
 
 ---
 
@@ -106,11 +77,9 @@ converges to $$\mu$$ as $$n\to\infty$$ (in probability / almost surely under sta
 
 The exact distribution of the sum of $$n$$ fair dice, rescaled to a common width, for $$n = 1, 2, 3, 5, 10, 30$$. One die is flat; the sum of many hugs the normal bell curve.
 
-
 ### Try it yourself: Add dice and watch the bell
 
 <div class="mex-explainer" data-mex="clt" data-lang="en"></div>
-
 
 ## 4. Central limit theorem: why bells appear
 
@@ -193,12 +162,12 @@ Follow four disciplined steps whenever turning numbers into action—and verify 
 2. **Quantify sampling fluctuation ($$1/\sqrt{n}$$ scaling):** If a 100-user pilot estimates conversion rate $$\hat p = 0.50$$, the standard error is $$\sqrt{0.5(0.5)/100} = 0.05$$ (a $$\pm 10\%$$ 95% margin). Multiplying sample size by $$10\times$$ cuts random error by $$\sqrt{10} \approx 3.16\times$$—but **never** fixes sampling bias or distribution shift.
 3. **Check a 99%-accurate medical test by hand (Bayes’ rule):** Suppose a rare disease affects $$0.2\%$$ of the population ($$P(D)=0.002$$), and a test has $$99\%$$ sensitivity ($$P(+\mid D)=0.99$$) and $$1\%$$ false-positive rate ($$P(+\mid \neg D)=0.01$$). Out of $$100{,}000$$ people:
    - $$200$$ actually have the disease $$\;\Rightarrow\;$$ $$198$$ test positive.
-   - $$99{,}800$$ are healthy $$\;\Rightarrow\;$$ $$998$$ still trigger a false positive!
+   - $$99{,}800$$ are healthy $$\;\Rightarrow\;$$ $$998$$ still trigger a false positive.
    - Therefore, given a positive test:
      $$
      P(D \mid +) = \frac{198}{198 + 998} = \frac{198}{1196} \approx 16.55\%!
      $$
-   Even with a “99% accurate” test, **more than 5 out of 6 positives are false alarms** because the base rate is tiny—the exact same math behind naive fraud detectors!
+   Even with a “99% accurate” test, **more than 5 out of 6 positives are false alarms** because the base rate is tiny—the exact same math behind naive fraud detectors.
 4. **Separate training fit from out-of-sample risk and causality:** Zero empirical risk $$\hat R_n(f)=0$$ never guarantees small true risk $$R(f)$$, and correlation alone never predicts the effect of an intervention.
 
 **Quick check:** More data shrinks random variance, but only careful probability modeling (base rates, shift checks, causal structure) protects you from systematic error.
@@ -242,33 +211,7 @@ Watch [3B1B Bayes](https://www.youtube.com/watch?v=HZGCoVF3YvM) and [Veritasium 
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and geometric/algorithmic intuition**, not as substitutes for proofs or standards documents. Full ranking and Mode B notes: `research/video-research/probability-data-science/`.
-
-**Recommended order**
-
-1. **CORE** — 3Blue1Brown — Bayes theorem (the geometry of Bayesian update): [https://www.youtube.com/watch?v=HZGCoVF3YvM](https://www.youtube.com/watch?v=HZGCoVF3YvM).
-2. **FOUNDATION** — 3Blue1Brown — Binomial distributions &#124; Probabilities of probabilities: [https://www.youtube.com/watch?v=8idr1WZ1A7Q](https://www.youtube.com/watch?v=8idr1WZ1A7Q).
-3. **FOUNDATION** — Harvard Stat 110 (Blitzstein) — course / lecture portal: [https://stat110.net/](https://stat110.net/).
-4. **FOUNDATION** — Harvard Stat 110 YouTube playlist: [https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo](https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo).
-5. **ORIENTATION / hygiene** — Veritasium — The Bayesian trap (base rates): [https://www.youtube.com/watch?v=R13BD8qKeTg](https://www.youtube.com/watch?v=R13BD8qKeTg).
-6. **ORIENTATION** — Khan Academy — Central limit theorem overview: [https://www.youtube.com/watch?v=YAlJCEDH2uY](https://www.youtube.com/watch?v=YAlJCEDH2uY).
-
-Complete URL bibliography: `research/video-research/probability-data-science/references.md`.
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/probability-data-science/transcripts/` · status: `research/video-research/probability-data-science/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/probability-data-science_HZGCoVF3YvM_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
 ## References
-
-Full URL bibliography from video research (including secondary finds): `research/video-research/probability-data-science/references.md`.
 
 ### Videos (primary path)
 
@@ -295,15 +238,7 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### In this collection
 
-15. Related lesson: [Linear Algebra → AI]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/), [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [ML Theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/), [Math of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/). Pack: `research/video-research/probability-data-science/`.
-
-## Further directions
-
-- Next: [Number Theory → Cryptography]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/) (different “hardness” culture) or [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/) (how we minimize empirical risk).  
-- Theory stretch: [ML Theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/).  
-- Restate the core mechanism of this essay in one paragraph; note one precise question you still have.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Bayes theorem, the geometry of changing beliefs](https://www.youtube.com/watch?v=HZGCoVF3YvM) — 3Blue1Brown, English. Watch first. “Bayes theorem, the geometry of changing beliefs” orients the lesson’s aim: Distinguish data as fixed numbers from data as realizations of random variables (the modeling move).
 - [The Bayesian Trap](https://www.youtube.com/watch?v=R13BD8qKeTg) — Veritasium, English. A second pass once the main claim is in view: Distinguish data as fixed numbers from data as realizations of random variables (the modeling move).

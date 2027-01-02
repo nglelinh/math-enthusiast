@@ -8,41 +8,9 @@ categories:
 - chapter03
 lesson_type: required
 ---
-
 When a pianist strikes a C–E–G chord, the speaker cone vibrates along **one single** wiggly pressure curve. Yet your ear—and a smartphone running Shazam—effortlessly pulls the three individual notes back out of that tangled waveform.
 
 That “un-blending a smoothie back into separate fruits” magic is **Fourier Analysis**. Born in the early nineteenth century from Joseph Fourier’s study of heat conduction in a metal bar, the idea of decomposing signals into pure sines and cosines now runs quietly beneath nearly all digital technology: JPEG images, MP3 audio, 4G/5G/Wi-Fi wireless links, and hospital MRI scanners.
-
----
-
-## Key ideas: What Is Fourier Analysis and What Does It Study?
-
-If linear algebra teaches you to rotate coordinate axes in 3D space so a shape looks simpler, **Fourier analysis (harmonic analysis)** does the exact same thing for **spaces of functions and signals**.
-
-Instead of describing a sound clip by air pressure at every millisecond (the time domain), Fourier analysis projects it onto an orthogonal coordinate system of pure frequencies $$e^{i\omega t}$$ (the frequency domain). That single change of basis is extraordinarily powerful for three reasons:
-
-1. **Calculus becomes algebra:** Differentiation and convolution (filtering) in time turn into ordinary **pointwise multiplication** in frequency.
-2. **Natural signals become sparse:** Photos and speech look dense in pixels or time samples, yet pack almost all their energy into a handful of frequency coefficients—making JPEG and MP3 compression possible.
-3. **The Fast Fourier Transform (FFT):** Drops computational cost from $$O(N^2)$$ to $$O(N\log N)$$, fast enough to run in real time inside wireless earbuds.
-
-Depending on the signal domain, the family splits into four tools: **Fourier series** (periodic continuous), **Fourier transform** (non-periodic continuous), **DFT/FFT** (finite digital arrays), and **STFT/Wavelets** (time-varying frequencies like music).
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Explain a signal as a superposition of oscillatory modes (sines/cosines or complex exponentials).
-- State the idea of **Fourier series** on a circle/interval and **Fourier transform** on the line.
-- Describe the **DFT** and why the **FFT** made digital signal processing practical.
-- Give one-step mechanisms for compression (JPEG-style), filtering, and MRI frequency-space acquisition.
-- Relate sampling rate to representable frequencies at slogan level (Nyquist idea).
-- Avoid “Fourier is only music EQ” and “JPEG just deletes random pixels.”
-
-**Prerequisites.** Integrals, complex numbers $$e^{i\theta}=\cos\theta+i\sin\theta$$ helpful. [Calculus]({{ site.baseurl }}/contents/en/chapter03/03_02_Calculus_Physics_Engineering/) continuum intuition.
-
-**Related lessons.** [Wang harmonic analysis]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/), [DEs]({{ site.baseurl }}/contents/en/chapter03/03_09_Differential_Equations_Applications/) (separation of variables).
 
 ---
 
@@ -81,11 +49,9 @@ Coefficients $$\hat f(n)$$ are inner products against pure harmonics. Partial su
 
 Adding odd sine waves with shrinking amplitude builds a square wave. The overshoot at the jump (the Gibbs effect) does not disappear when more waves are added.
 
-
 ### Try it yourself: Add sine waves yourself
 
 <div class="mex-explainer" data-mex="fourier" data-lang="en"></div>
-
 
 ## 3. Fourier transform: non-periodic signals
 
@@ -164,7 +130,7 @@ Every modern signal pipeline (MP3, JPEG, 5G OFDM, MRI) follows four steps—and 
    - $$X_1 = 2(1) + 0(-i) + (-2)(-1) + 0(i) = 4$$,
    - $$X_2 = 2(1) + 0(-1) + (-2)(1) + 0(-1) = 0$$,
    - $$X_3 = 2(1) + 0(i) + (-2)(-1) + 0(-i) = 4$$.
-   All of the signal’s energy collapsed cleanly into just two frequency bins $$X = (0, 4, 0, 4)$$! Check **Parseval’s energy conservation** by hand:
+   All of the signal’s energy collapsed cleanly into just two frequency bins $$X = (0, 4, 0, 4)$$ Check **Parseval’s energy conservation** by hand:
    $$
    \sum_{n=0}^3 \lvert x_n\rvert^2 = 2^2 + 0^2 + (-2)^2 + 0^2 = 8
    \;=\; \frac{1}{4}\bigl(0^2 + 4^2 + 0^2 + 4^2\bigr) = \frac{1}{4}\sum_{k=0}^3 \lvert X_k\rvert^2.
@@ -239,33 +205,7 @@ Primary path: [3B1B Fourier series](https://www.youtube.com/watch?v=r6sGWTCMz2k)
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and geometric/algorithmic intuition**, not as substitutes for proofs or standards documents. Full ranking and Mode B notes: `research/video-research/fourier-signal-processing/`.
-
-**Recommended order**
-
-1. **CORE** — 3Blue1Brown — But what is a Fourier series?: [https://www.youtube.com/watch?v=r6sGWTCMz2k](https://www.youtube.com/watch?v=r6sGWTCMz2k).
-2. **CORE** — 3Blue1Brown — But what is the Fourier Transform?: [https://www.youtube.com/watch?v=spUNpyF58BY](https://www.youtube.com/watch?v=spUNpyF58BY).
-3. **SURVEY** — 3Blue1Brown — Fourier transform / series topic hub: [https://www.3blue1brown.com/topics/fourier-transform](https://www.3blue1brown.com/topics/fourier-transform).
-4. **FOUNDATION** — Stanford EE261 / DSP culture (Oppenheim-style courses): [https://see.stanford.edu/Course/EE261](https://see.stanford.edu/Course/EE261).
-5. **FOUNDATION** — MIT OCW 6.003 Signals and Systems: [https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/](https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/).
-6. **INTUITION** — Veritasium — The Most Underrated Algorithm (FFT): [https://www.youtube.com/watch?v=nmgFG7PUHfo](https://www.youtube.com/watch?v=nmgFG7PUHfo).
-
-Complete URL bibliography: `research/video-research/fourier-signal-processing/references.md`.
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/fourier-signal-processing/transcripts/` · status: `research/video-research/fourier-signal-processing/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/fourier-signal-processing_r6sGWTCMz2k_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
 ## References
-
-Full URL bibliography from video research (including secondary finds): `research/video-research/fourier-signal-processing/references.md`.
 
 ### Videos (primary path)
 
@@ -293,15 +233,7 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### In this collection
 
-16. Related lesson: [Calculus]({{ site.baseurl }}/contents/en/chapter03/03_02_Calculus_Physics_Engineering/), [DEs]({{ site.baseurl }}/contents/en/chapter03/03_09_Differential_Equations_Applications/), [Wang harmonic analysis]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/), [Kakeya]({{ site.baseurl }}/contents/en/chapter01/01_08_Kakeya_Conjecture/). Pack: `research/video-research/fourier-signal-processing/`.
-
-## Further directions
-
-- Next: [Differential Equations → Applications]({{ site.baseurl }}/contents/en/chapter03/03_09_Differential_Equations_Applications/) (modes, numerics, well-posedness).  
-- Pure frontier: [Wang]({{ site.baseurl }}/contents/en/chapter02/02_15_Wang_Harmonic_Analysis/) and [Kakeya]({{ site.baseurl }}/contents/en/chapter01/01_08_Kakeya_Conjecture/).  
-- Restate the core mechanism of this essay in one paragraph; note one precise question you still have.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [But what is a Fourier series? From heat flow to drawing with circles &#124; DE4](https://www.youtube.com/watch?v=r6sGWTCMz2k) — 3Blue1Brown, English. Watch first. “But what is a Fourier series? From heat flow to drawing with circles &#124; DE4” orients the lesson’s aim: Explain a signal as a superposition of oscillatory modes (sines/cosines or complex exponentials).
 - [But what is the Fourier Transform? A visual introduction.](https://www.youtube.com/watch?v=spUNpyF58BY) — 3Blue1Brown, English. A second pass once the main claim is in view: Explain a signal as a superposition of oscillatory modes (sines/cosines or complex exponentials).

@@ -7,37 +7,9 @@ lang: en
 categories:
 - chapter03
 ---
+In 1930, while writing his classic textbook on quantum mechanics, physicist Paul Dirac casually introduced an outrageous “function” $$\delta(x)$$: it equals $$0$$ everywhere except $$x = 0$$, spikes to $$+\infty$$ at $$x = 0$$, and somehow encloses a total area of **exactly $$1$$**.
 
-In 1930, while writing his classic textbook on quantum mechanics, physicist Paul Dirac casually introduced an outrageous “function” $$\delta(x)$$: it equals $$0$$ everywhere except $$x = 0$$, spikes to $$+\infty$$ at $$x = 0$$, and somehow encloses a total area of **exactly $$1$$**!
-
-Classical analysts objected immediately: under rigorous Lebesgue integration, any function equal to $$0$$ everywhere except one point *must* have integral $$0$$, never $$1$$! Yet Dirac’s “illegal function” worked astonishingly well—not only in quantum mechanics, but across electrical engineering, signal processing, and PDE Green’s functions. In the late 1940s, Laurent Schwartz finally gave Dirac’s impulse an airtight home—winning the 1950 Fields Medal for **Distribution Theory (Generalized Functions)**.
-
----
-
-## Key ideas: What Is Distribution Theory and What Does It Study?
-
-Classical calculus defines a function $$f$$ by specifying its **pointwise value** $$x \mapsto f(x)$$ at every individual point. That viewpoint breaks immediately for natural physical ideals: an instantaneous hammer strike (impulse), a point electron charge, or an abrupt on/off switch (jump discontinuity with no classical derivative at $$t = 0$$).
-
-**Distribution theory** solves this by **flipping the definition** to match how real physical sensors work:
-- A real thermometer never measures temperature at a zero-volume mathematical point; it measures a **smooth weighted average** $$\int f(x)\,\varphi(x)\,dx$$ around the probe.
-- Instead of asking *“what is the value of $$T$$ at point $$x$$?”*, we define $$T$$ completely by its **measurement outcomes $$\langle T, \varphi \rangle$$ against every infinitely smooth, compactly supported “probe” (test function $$\varphi$$)**.
-
-Through this dual shift, every discontinuous, kinked, or spiky object can be added, differentiated infinitely many times, and Fourier-transformed with 100% rigor.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Explain why the classical function $$\delta$$ cannot live in $$L^1_{\mathrm{loc}}$$ yet still “acts” on smooth test functions.
-- Define a **distribution** as a continuous linear functional on a space of test functions (slogan: $$T(\varphi)=\langle T,\varphi\rangle$$).
-- Differentiate distributions weakly: $$\langle T',\varphi\rangle = -\langle T,\varphi'\rangle$$.
-- State the Fourier transform slogan for tempered distributions and why it matters for PDE and QFT heuristics.
-- Use a caution table: formal Dirac identities that need hypotheses vs rigorous distribution identities.
-- Place distributions in the Physics–Math Bridge as the honesty layer for continuum QM and field theory notation.
-
-**Prerequisites.** One-variable calculus; integration by parts. Multivariable calculus helps. No measure theory required for the map.
+Classical analysts objected immediately: under rigorous Lebesgue integration, any function equal to $$0$$ everywhere except one point *must* have integral $$0$$, never $$1$$ Yet Dirac’s “illegal function” worked astonishingly well—not only in quantum mechanics, but across electrical engineering, signal processing, and PDE Green’s functions. In the late 1940s, Laurent Schwartz finally gave Dirac’s impulse an airtight home—winning the 1950 Fields Medal for **Distribution Theory (Generalized Functions)**.
 
 ---
 
@@ -101,10 +73,10 @@ How does distribution theory rigorously prove the engineer’s favorite slogan t
    = \varphi(0)
    = \langle \delta_0, \varphi \rangle!
    $$
-   No dividing by zero, no infinite spikes—just the Fundamental Theorem of Calculus proving **$$H' = \delta_0$$** in one line!
+   No dividing by zero, no infinite spikes—just the Fundamental Theorem of Calculus proving **$$H' = \delta_0$$** in one line.
 3. **Differentiate the kinked function $$f(x) = \lvert x \rvert$$ twice by hand:**
    - First derivative: $$f'(x) = \operatorname{sign}(x) = 2H(x) - 1$$ (jumps by $$+2$$ at $$x=0$$).
-   - Second derivative: $$f'' = 2H' - 0 = 2\delta_0$$! You can double-check by testing against $$\varphi(x) = e^{-x^2}$$ (in Schwartz space): $$\langle f'', \varphi \rangle = 2\varphi(0) = 2$$.
+   - Second derivative: $$f'' = 2H' - 0 = 2\delta_0$$ You can double-check by testing against $$\varphi(x) = e^{-x^2}$$ (in Schwartz space): $$\langle f'', \varphi \rangle = 2\varphi(0) = 2$$.
 4. **Know the safe boundary:** Every **linear** operation with smooth coefficients (differentiation, shifts, Fourier transforms in $$\mathcal{S}'$$) is 100% legal; **multiplying two singular distributions** (like $$\delta_0^2$$) is generally undefined without microlocal analysis or renormalization.
 
 **Quick check:** Weak solutions in $$\mathcal{D}'$$ are not “sloppy approximate solutions”—they are the rigorous backbone behind Finite Element engineering software and modern PDE theory.
@@ -163,4 +135,4 @@ In quantum field theory, Wightman distributions and time-ordered products again 
 1. Strichartz — *A Guide to Distribution Theory and Fourier Transforms* (gentle).  
 2. Rudin — *Functional Analysis* (tempered distributions).  
 3. Schwartz — original distribution theory (historical).  
-4. Related lesson: [Fourier]({{ site.baseurl }}/contents/en/chapter03/03_08_Fourier_Signal_Processing/), [Hilbert / QM]({{ site.baseurl }}/contents/en/chapter06/06_18_Hilbert_Spectral_QM/), [Path integrals]({{ site.baseurl }}/contents/en/chapter06/06_20_Path_Integrals_Math_Status/), [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/).  
+4. Related lesson: [Fourier]({{ site.baseurl }}/contents/en/chapter03/03_08_Fourier_Signal_Processing/), [Hilbert / QM]({{ site.baseurl }}/contents/en/chapter06/06_18_Hilbert_Spectral_QM/), [Path integrals]({{ site.baseurl }}/contents/en/chapter06/06_20_Path_Integrals_Math_Status/), [Mathematical physics]({{ site.baseurl }}/contents/en/chapter06/06_11_Mathematical_Physics/).

@@ -8,7 +8,6 @@ categories:
 - chapter03
 lesson_type: required
 ---
-
 Khi một nghệ sĩ bấm cùng lúc ba phím Đô–Mi–Sol trên đàn piano, màng loa chỉ rung theo **một** đường sóng áp suất duy nhất trông cực kỳ ngoằn ngoèo. Vậy mà tai người — và chiếc điện thoại đang chạy ứng dụng nhận diện bài hát Shazam — lại tách ngay ra được ba nốt nhạc riêng biệt ẩn bên trong đường sóng hỗn độn ấy.
 
 Phép màu "tách sinh tố ngược lại thành từng loại trái cây" đó có tên là **Phân tích Fourier**. Ra đời vào đầu thế kỷ XIX từ bài toán nghiên cứu sự truyền nhiệt trong thanh kim loại của Joseph Fourier, ý tưởng tách mọi tín hiệu thành tổng các sóng sin và cosin ngày nay âm thầm vận hành gần như toàn bộ thế giới số: nén ảnh JPEG, nhạc MP3, truyền thông không dây 4G/5G/Wi-Fi và máy chụp cộng hưởng từ MRI trong bệnh viện.
@@ -16,35 +15,6 @@ Phép màu "tách sinh tố ngược lại thành từng loại trái cây" đó
 Bài này nối giải tích điều hòa cổ điển với xử lý tín hiệu trong đời sống. Về các hướng nghiên cứu thuần túy hiện đại (bài toán hạn chế, Kakeya), xem [Hong Wang (Chương 2)]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/); ở đây ta mở nắp máy để xem **cơ chế cụ thể trong công nghệ**.
 
 **Nội dung bài:** bản đồ giải tích Fourier → trực giác về tần số → chuỗi Fourier → biến đổi Fourier → DFT và bước nhảy vọt FFT → lấy mẫu Nyquist → nén JPEG, âm thanh, MRI → nguyên lý bất định và phổ đồ → hiểu lầm thường gặp.
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Giải thích một tín hiệu là tổng chồng chập của các dao động (sin/cos hoặc hàm mũ phức).
-- Nêu ý tưởng của **chuỗi Fourier** trên đường tròn hay một khoảng, và của **biến đổi Fourier** trên đường thẳng.
-- Mô tả **biến đổi Fourier rời rạc (DFT)** và giải thích vì sao **thuật toán FFT** làm cho xử lý tín hiệu số trở nên khả thi.
-- Mô tả cơ chế của từng bước trong nén ảnh (kiểu JPEG), lọc tín hiệu và thu ảnh MRI trong miền tần số.
-- Giải thích ngắn gọn mối liên hệ giữa tốc độ lấy mẫu và các tần số có thể biểu diễn được (ý tưởng Nyquist).
-- Tránh hai hiểu lầm: "Fourier chỉ dùng để chỉnh âm sắc nhạc" và "JPEG xóa ngẫu nhiên các điểm ảnh".
-
-**Kiến thức cần có.** Tích phân; biết công thức $$e^{i\theta}=\cos\theta+i\sin\theta$$ sẽ có ích. Xem bài [Giải tích]({{ site.baseurl }}/contents/vi/chapter03/03_02_Calculus_Physics_Engineering/).
-
----
-
-## Kiến thức cần nhớ: Giải tích Fourier (Giải tích điều hòa) là gì và nghiên cứu những gì?
-
-Nếu đại số tuyến tính dạy ta cách xoay hệ trục tọa độ trong không gian 3D để nhìn một hình khối dễ hơn, thì **giải tích Fourier (Fourier analysis / harmonic analysis)** làm đúng việc đó cho **không gian các hàm số và tín hiệu**.
-
-Thay vì mô tả một đoạn âm thanh bằng giá trị áp suất tại từng phần nghìn giây (miền thời gian), giải tích Fourier chiếu tín hiệu đó lên một "hệ trục tọa độ trực giao" đặc biệt gồm các sóng thuần túy $$e^{i\omega t}$$ ở từng tần số $$\omega$$ (miền tần số). Phép đổi cách nhìn này cực kỳ quyền lực vì ba lý do:
-
-1. **Làm đơn giản hóa phép tính:** phép lấy đạo hàm (vi phân) và phép tích chập (lọc tín hiệu) vốn phức tạp trong miền thời gian bỗng biến thành **phép nhân đại số thông thường** trong miền tần số.
-2. **Nén chặt thông tin:** ảnh chụp tự nhiên và tiếng nói trông dày đặc ở miền điểm ảnh/thời gian, nhưng sang miền tần số thì năng lượng tập trung vào rất ít hệ số quan trọng.
-3. **Tồn tại thuật toán siêu tốc (FFT):** khiến phép đổi hệ tọa độ này đủ rẻ để chạy thời gian thực ngay trong con chip tai nghe Bluetooth.
-
-Tùy loại tín hiệu, ngành này chia thành bốn công cụ cùng một họ: **Chuỗi Fourier** (tín hiệu tuần hoàn liên tục), **Biến đổi Fourier** (tín hiệu không tuần hoàn liên tục), **DFT/FFT** (tín hiệu số hữu hạn trên máy tính), và **STFT/Wavelet** (khi tần số thay đổi theo thời gian, như một bản nhạc).
 
 ---
 
@@ -69,7 +39,7 @@ $$
 
 Tổng riêng là một xấp xỉ chỉ chứa các tần số đến một mức nhất định. Gần điểm gián đoạn (như góc vuông của sóng vuông) xuất hiện **hiện tượng Gibbs**: dù cộng bao nhiêu sóng sin trơn, chỗ gãy vẫn có phần vọt lố khoảng 9%.
 
-**Vì sao Fourier lại phát minh ra chuỗi này từ bài toán truyền nhiệt?** Xét phương trình nhiệt $$\partial_t u=\kappa\partial_{xx}u$$. Khi viết $$u(x,t)$$ thành tổng các sóng $$c_n(t)e^{inx}$$, đạo hàm bậc hai theo $$x$$ chỉ nhân thêm $$-n^2$$, biến PDE khó thành vô số ODE độc lập có nghiệm ngay lập tức: $$c_n(t) = c_n(0)e^{-\kappa n^2 t}$$. Nhìn vào thừa số $$e^{-\kappa n^2 t}$$ ta thấy ngay bản chất vật lý: tần số càng cao ($$n$$ càng lớn, các chỗ nóng-lạnh gồ ghề sắc nhọn) tắt càng nhanh theo bình phương $$n^2$$ — nhiệt độ tự động được làm mịn gần như tức thì! Xem thêm [Phương trình vi phân]({{ site.baseurl }}/contents/vi/chapter03/03_09_Differential_Equations_Applications/).
+**Vì sao Fourier lại phát minh ra chuỗi này từ bài toán truyền nhiệt?** Xét phương trình nhiệt $$\partial_t u=\kappa\partial_{xx}u$$. Khi viết $$u(x,t)$$ thành tổng các sóng $$c_n(t)e^{inx}$$, đạo hàm bậc hai theo $$x$$ chỉ nhân thêm $$-n^2$$, biến PDE khó thành vô số ODE độc lập có nghiệm ngay lập tức: $$c_n(t) = c_n(0)e^{-\kappa n^2 t}$$. Nhìn vào thừa số $$e^{-\kappa n^2 t}$$ ta thấy ngay bản chất vật lý: tần số càng cao ($$n$$ càng lớn, các chỗ nóng-lạnh gồ ghề sắc nhọn) tắt càng nhanh theo bình phương $$n^2$$ — nhiệt độ tự động được làm mịn gần như tức thì. Xem thêm [Phương trình vi phân]({{ site.baseurl }}/contents/vi/chapter03/03_09_Differential_Equations_Applications/).
 
 ---
 
@@ -81,11 +51,9 @@ Tổng riêng là một xấp xỉ chỉ chứa các tần số đến một m�
 
 Cộng các sóng sin có tần số lẻ với biên độ giảm dần, ta dựng được sóng vuông. Phần vọt lên ở chỗ gãy (hiện tượng Gibbs) không biến mất dù thêm bao nhiêu sóng.
 
-
 ### Tự tay thử: Tự cộng các sóng sin
 
 <div class="mex-explainer" data-mex="fourier" data-lang="vi"></div>
-
 
 ## 3. Biến đổi Fourier: tín hiệu không tuần hoàn
 
@@ -98,7 +66,7 @@ $$
 
 (với các giả thiết phù hợp; vị trí của hệ số $$2\pi$$ tùy quy ước). Theo cách nhìn này: lấy đạo hàm biến thành nhân với $$2\pi i \xi$$; tích chập biến thành phép nhân; dịch chuyển thời gian biến thành xoay pha.
 
-**Lọc tín hiệu.** Muốn loại bỏ tiếng ù điện 50 Hz trong một bản thu âm phỏng vấn, ta chỉ cần biến đổi Fourier đoạn thu âm, nhân các hệ số quanh tần số 50 Hz với $$0$$ (lọc chắn dải — notch filter), rồi biến đổi ngược lại! Radio, bộ chỉnh âm (equalizer) và tai nghe chống ồn đều vận hành theo đúng nguyên lý đó.
+**Lọc tín hiệu.** Muốn loại bỏ tiếng ù điện 50 Hz trong một bản thu âm phỏng vấn, ta chỉ cần biến đổi Fourier đoạn thu âm, nhân các hệ số quanh tần số 50 Hz với $$0$$ (lọc chắn dải — notch filter), rồi biến đổi ngược lại. Radio, bộ chỉnh âm (equalizer) và tai nghe chống ồn đều vận hành theo đúng nguyên lý đó.
 
 ---
 
@@ -114,7 +82,7 @@ $$
 
 ### Ví dụ làm từng bước: Tự tay tính Biến đổi Fourier Rời rạc (DFT) 4 điểm bằng ma trận
 
-Xét một tín hiệu rời rạc 4 mẫu $$x = (1,\ 0,\ -1,\ 0)^\top$$ (đúng là một chu kỳ sóng $$\cos(\pi n/2)$$!). Với $$N=4$$, căn bậc 4 của đơn vị là $$\omega = e^{-2\pi i/4} = -i$$. Ma trận DFT $$F_4$$ có phần tử $$(k,n)$$ bằng $$\omega^{kn}$$:
+Xét một tín hiệu rời rạc 4 mẫu $$x = (1,\ 0,\ -1,\ 0)^\top$$ (đúng là một chu kỳ sóng $$\cos(\pi n/2)$$). Với $$N=4$$, căn bậc 4 của đơn vị là $$\omega = e^{-2\pi i/4} = -i$$. Ma trận DFT $$F_4$$ có phần tử $$(k,n)$$ bằng $$\omega^{kn}$$:
 
 $$
 F_4 = \begin{pmatrix}
@@ -144,18 +112,18 @@ $$
 =
 \begin{pmatrix} 0 \\ 2 \\ 0 \\ 2 \end{pmatrix}.
 $$
-2. **Đọc kết quả phổ:** thành phần trung bình $$\hat{x}_0 = 0$$ và tần số cao nhất $$\hat{x}_2 = 0$$; toàn bộ năng lượng tập trung đúng vào cặp tần số đối xứng $$k=1$$ và $$k=3 \equiv -1 \pmod 4$$ với biên độ bằng $$2$$!
+2. **Đọc kết quả phổ:** thành phần trung bình $$\hat{x}_0 = 0$$ và tần số cao nhất $$\hat{x}_2 = 0$$; toàn bộ năng lượng tập trung đúng vào cặp tần số đối xứng $$k=1$$ và $$k=3 \equiv -1 \pmod 4$$ với biên độ bằng $$2$$
 3. **Biến đổi ngược kiểm chứng:**
 $$
 x_n = \frac{1}{4}\bigl(2e^{i\pi n/2} + 2e^{-i\pi n/2}\bigr) = \cos\Bigl(\frac{\pi n}{2}\Bigr) \implies (1,\ 0,\ -1,\ 0).
 $$
-Không hề mất một giọt thông tin nào — DFT chỉ đơn giản là một phép nhân ma trận đổi cơ sở!
+Không hề mất một giọt thông tin nào — DFT chỉ đơn giản là một phép nhân ma trận đổi cơ sở.
 
 Nếu tính trực tiếp theo định nghĩa (nhân ma trận $$N\times N$$ với vector), ta tốn $$O(N^2)$$ phép tính. Năm 1965, Cooley và Tukey công bố thuật toán **Biến đổi Fourier nhanh (FFT)** (vốn đã có mầm mống từ Gauss năm 1805), khai thác tính đối xứng của căn bậc $$N$$ của đơn vị để chia đôi bài toán đệ quy và hạ độ phức tạp xuống còn $$O(N\log N)$$.
 
 **Con số cho thấy bước nhảy vọt kinh khủng của FFT.** Xét một đoạn âm thanh chuẩn CD dài khoảng 24 giây: $$N = 2^{20} \approx 1{.}048{.}576$$ mẫu.
 - Tính DFT trực tiếp: $$N^2 \approx 1{,}1 \times 10^{12}$$ phép tính (hơn **1 nghìn tỷ** phép tính — không thể chạy thời gian thực trên điện thoại).
-- Tính bằng FFT: $$N\log_2 N \approx 2{,}1 \times 10^7$$ phép tính (chỉ **21 triệu** phép tính — **nhanh hơn 50.000 lần**, chạy xong trong vài mili-giây!).
+- Tính bằng FFT: $$N\log_2 N \approx 2{,}1 \times 10^7$$ phép tính (chỉ **21 triệu** phép tính — **nhanh hơn 50.000 lần**, chạy xong trong vài mili-giây.).
 
 ### Giải thích: Từ sóng âm thanh liên tục đến file MP3/JPEG và sóng 5G
 
@@ -166,7 +134,7 @@ Nếu tính trực tiếp theo định nghĩa (nhân ma trận $$N\times N$$ v�
 
 **Kiểm tra nhanh.** FFT không phải là một biến đổi toán học khác với DFT — FFT là **thuật toán chia để trị** tính ra kết quả giống hệt DFT nhưng nhanh hơn hàng chục nghìn lần.
 
-**Ví dụ trong viễn thông (Wi-Fi, 4G, 5G).** Kỹ thuật **OFDM** chia băng thông vô tuyến thành hàng trăm sóng mang con trực giao sát nhau. Thay vì phải lắp hàng trăm bộ dao động tương tự tốn kém, máy phát chỉ cần chạy một phép **IFFT** để ghép dữ liệu lên các sóng mang, và điện thoại của bạn chạy một phép **FFT** để tách dữ liệu ra ở đầu thu!
+**Ví dụ trong viễn thông (Wi-Fi, 4G, 5G).** Kỹ thuật **OFDM** chia băng thông vô tuyến thành hàng trăm sóng mang con trực giao sát nhau. Thay vì phải lắp hàng trăm bộ dao động tương tự tốn kém, máy phát chỉ cần chạy một phép **IFFT** để ghép dữ liệu lên các sóng mang, và điện thoại của bạn chạy một phép **FFT** để tách dữ liệu ra ở đầu thu.
 
 ### Video ngắn: Vẽ bông tuyết Koch bằng vòng tròn quay
 
@@ -190,7 +158,7 @@ Video dài khoảng 2 phút 50 giây, có thuyết minh tiếng Việt. Ta lấy
 
 **Ví dụ số quen thuộc: vì sao nhạc CD lấy mẫu ở 44,1 kHz?** Tai người khỏe mạnh nghe được âm thanh tối đa khoảng $$B = 20\text{ kHz}$$. Theo Nyquist, tốc độ lấy mẫu tối thiểu là $$2 \times 20 = 40\text{ kHz}$$. Kỹ sư âm thanh chọn $$44{,}1\text{ kHz}$$ để có thêm khoảng đệm an toàn cho bộ lọc chống chồng phổ thực tế.
 
-Nếu lấy mẫu chậm hơn $$2B$$, xảy ra hiện tượng **chồng phổ (aliasing)**: tần số cao "đóng giả" thành tần số thấp — đó là lý do bánh xe ô tô trong phim (quay ở 24 khung hình/giây) đôi khi trông như đang quay ngược chiều!
+Nếu lấy mẫu chậm hơn $$2B$$, xảy ra hiện tượng **chồng phổ (aliasing)**: tần số cao "đóng giả" thành tần số thấp — đó là lý do bánh xe ô tô trong phim (quay ở 24 khung hình/giây) đôi khi trông như đang quay ngược chiều.
 
 Cảm biến nén (compressed sensing) hiện đại còn cho phép lấy ít mẫu hơn cả ngưỡng Nyquist nếu ta biết trước tín hiệu *thưa* trong một cơ sở nào đó, kết hợp Fourier với [tối ưu hóa]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/).
 
@@ -203,7 +171,7 @@ Tại sao một bức ảnh chụp điện thoại gốc nặng 15 MB lại có 
 **Cơ chế JPEG từng bước:**
 1. Chia ảnh thành từng ô vuông nhỏ $$8\times 8$$ điểm ảnh (64 con số).
 2. Áp dụng **Biến đổi Cosin Rời rạc (DCT)** — họ hàng gần của Fourier dùng hàm cosin thực — đổi 64 giá trị độ sáng thành 64 hệ số tần số (từ độ sáng trung bình ở góc trên-trái đến các chi tiết sọc cực mịn ở góc dưới-phải).
-3. **Lượng tử hóa:** chia và làm tròn các hệ số. Vì mắt người rất nhạy với sự thay đổi màu sắc chậm nhưng lại rất kém nhạy với dao động tần số siêu cao, hàng loạt hệ số tần số cao ở góc dưới-phải bị làm tròn về **đúng số 0**!
+3. **Lượng tử hóa:** chia và làm tròn các hệ số. Vì mắt người rất nhạy với sự thay đổi màu sắc chậm nhưng lại rất kém nhạy với dao động tần số siêu cao, hàng loạt hệ số tần số cao ở góc dưới-phải bị làm tròn về **đúng số 0**.
 4. Mã hóa nén chuỗi số 0 dài dằng dặc đó (Huffman/RLE).
 
 **Cơ chế trong một câu.**  
@@ -217,11 +185,11 @@ Tại sao một bức ảnh chụp điện thoại gốc nặng 15 MB lại có 
 
 Máy chụp cộng hưởng từ (MRI) không hề "chụp ảnh trực tiếp" bên trong cơ thể như máy ảnh thường. Bằng cách đặt cơ thể trong từ trường mạnh và tạo các dốc từ trường biến thiên theo không gian, tần số cộng hưởng của các hạt nhân hydro sẽ mã hóa đúng vị trí của chúng. Dữ liệu thô mà cuộn dây MRI thu được thực chất chính là các mẫu trong **miền tần số Fourier** của lát cắt cơ thể (y học gọi là **không gian k**).
 
-Để bác sĩ nhìn thấy hình ảnh não hay khớp gối trên màn hình, máy tính thực hiện **biến đổi Fourier ngược 2D bằng FFT**! Các kỹ thuật MRI tăng tốc hiện đại dùng cảm biến nén (lấy mẫu thưa hơn trong không gian k rồi khôi phục bằng tối ưu hóa) giúp rút ngắn thời gian bệnh nhân phải nằm bất động trong lồng máy từ hàng chục phút xuống còn vài phút.
+Để bác sĩ nhìn thấy hình ảnh não hay khớp gối trên màn hình, máy tính thực hiện **biến đổi Fourier ngược 2D bằng FFT**. Các kỹ thuật MRI tăng tốc hiện đại dùng cảm biến nén (lấy mẫu thưa hơn trong không gian k rồi khôi phục bằng tối ưu hóa) giúp rút ngắn thời gian bệnh nhân phải nằm bất động trong lồng máy từ hàng chục phút xuống còn vài phút.
 
 **Cơ chế.** *Vật lý của spin mã hóa không gian thành tần số; giải tích Fourier là điều quan trọng dịch ngược tần số thành hình ảnh giải phẫu.*
 
-Các ứng dụng anh em: chụp cắt lớp CT (biến đổi Radon và chiếu ngược có lọc), radar, và tinh thể học tia X (ảnh nhiễu xạ là biên độ của biến đổi Fourier cấu trúc phân tử — chính là cách khám phá cấu trúc xoắn kép DNA!).
+Các ứng dụng anh em: chụp cắt lớp CT (biến đổi Radon và chiếu ngược có lọc), radar, và tinh thể học tia X (ảnh nhiễu xạ là biên độ của biến đổi Fourier cấu trúc phân tử — chính là cách khám phá cấu trúc xoắn kép DNA.).
 
 ---
 
@@ -253,45 +221,7 @@ Thứ tự xem: [3B1B về chuỗi Fourier](https://www.youtube.com/watch?v=r6sG
 - Lấy mẫu dưới tần số Nyquist làm tần số cao bị chồng thành tần số thấp, và không thể khôi phục lại từ dữ liệu rời rạc.
 - Nén giữ lại các hệ số lớn trong cơ sở Fourier/DCT, nơi năng lượng tập trung.
 
-## Hiểu lầm thường gặp
-
-| Khẳng định | Sửa lại |
-|------------|-----|
-| "Fourier chỉ dùng cho âm nhạc." | Ảnh, MRI, radio, phương trình đạo hàm riêng, phân tích dữ liệu. |
-| "JPEG xóa ngẫu nhiên các điểm ảnh." | JPEG lượng tử hóa hệ số trong một cơ sở kiểu tần số. |
-| "FFT khác DFT." | FFT là thuật toán nhanh để tính DFT. |
-| "Lấy mẫu càng nhanh càng tốt." | Vượt quá nhu cầu Nyquist là tốn kém; vẫn cần chống chồng phổ. |
-| "Lọc thông thấp luôn an toàn." | Nó làm mờ các cạnh và có thể làm mất thông tin tần số cao cần thiết. |
-
----
-
-## Nguồn video (bộ tư liệu nghiên cứu video)
-
-Video dùng để **định hướng và xây dựng trực giác**, không thay thế chứng minh hay tài liệu chuẩn. Đánh giá chi tiết: `research/video-research/fourier-signal-processing/`.
-
-**Thứ tự xem gợi ý**
-
-1. **Ý chính** — 3Blue1Brown — But what is a Fourier series?: [https://www.youtube.com/watch?v=r6sGWTCMz2k](https://www.youtube.com/watch?v=r6sGWTCMz2k).
-2. **Ý chính** — 3Blue1Brown — But what is the Fourier Transform?: [https://www.youtube.com/watch?v=spUNpyF58BY](https://www.youtube.com/watch?v=spUNpyF58BY).
-3. **Tổng quan** — 3Blue1Brown — trang tổng hợp về Fourier: [https://www.3blue1brown.com/topics/fourier-transform](https://www.3blue1brown.com/topics/fourier-transform).
-4. **Nền tảng** — Stanford EE261 (khóa học xử lý tín hiệu): [https://see.stanford.edu/Course/EE261](https://see.stanford.edu/Course/EE261).
-5. **Nền tảng** — MIT OCW 6.003 Signals and Systems: [https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/](https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/).
-6. **Trực giác** — Veritasium — The Most Underrated Algorithm (FFT): [https://www.youtube.com/watch?v=nmgFG7PUHfo](https://www.youtube.com/watch?v=nmgFG7PUHfo).
-
-Danh sách URL đầy đủ: `research/video-research/fourier-signal-processing/references.md`.
-
-
-### Phụ đề và khung hình (trích xuất hàng loạt)
-
-Phụ đề và các đoạn theo thời gian: `research/video-research/fourier-signal-processing/transcripts/` · trạng thái: `research/video-research/fourier-signal-processing/TRANSCRIPT_STATUS.md` · tổng hợp: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Frame mẫu video]({{ site.baseurl }}/img/video_research/nonflagships/fourier-signal-processing_r6sGWTCMz2k_thumb.jpg)
-
-*Hình. Khung hình mẫu từ video chính (xem bộ tư liệu để biết mốc thời gian).*
-
 ## Tài liệu
-
-Danh sách URL đầy đủ (mọi đường dẫn tìm được khi nghiên cứu video): `research/video-research/fourier-signal-processing/references.md`.
 
 ### Video chính
 
@@ -318,14 +248,6 @@ Danh sách URL đầy đủ (mọi đường dẫn tìm được khi nghiên c�
 15. 3Blue1Brown Fourier hub: https://www.3blue1brown.com/topics/fourier-transform
 
 ### Trong tuyển tập
-
-16. Bài liên quan: [Giải tích]({{ site.baseurl }}/contents/vi/chapter03/03_02_Calculus_Physics_Engineering/), [Phương trình vi phân]({{ site.baseurl }}/contents/vi/chapter03/03_09_Differential_Equations_Applications/), [Wang]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/). Bộ tư liệu: `research/video-research/fourier-signal-processing/`.
-
-## Hướng đi tiếp
-
-- [Phương trình vi phân → Ứng dụng]({{ site.baseurl }}/contents/vi/chapter03/03_09_Differential_Equations_Applications/).  
-- Nghiên cứu thuần túy: [Wang]({{ site.baseurl }}/contents/vi/chapter02/02_15_Wang_Harmonic_Analysis/), [Kakeya]({{ site.baseurl }}/contents/vi/chapter01/01_08_Kakeya_Conjecture/).  
-- Viết lại cơ chế chính trong một đoạn; ghi lại một câu hỏi còn mở.
 
 ## Video tham khảo
 

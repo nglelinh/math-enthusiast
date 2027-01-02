@@ -8,38 +8,9 @@ categories:
 - chapter03
 lesson_type: required
 ---
-
 An epidemiologist wants to know whether a flu wave will peak in three weeks or subside if schools close. A meteorologist wants to track a tropical cyclone over the next 72 hours. An electrical engineer wants to verify that a power circuit will not ring and burn out when switched on. None of them owns a crystal ball—yet all three do the exact same thing: **write down the rule stating how the current state determines the rate of change in the very next instant**.
 
 That rule is a **differential equation**. If calculus is the alphabet, differential equations are the complete sentences describing how the physical, biological, and engineered universe evolves in space and time.
-
----
-
-## Key ideas: What Is the Theory of Differential Equations?
-
-Solving an algebraic equation like $$x^2 - 5x + 6 = 0$$ yields a few numbers. Solving a **differential equation** means finding an **entire unknown function** $$x(t)$$ or field $$u(x,y,z,t)$$ describing a system’s whole evolution.
-
-Many students leave undergraduate courses thinking differential equations are a bag of integration tricks for closed-form formulas. In reality, 99% of real-world scientific equations **have no closed-form solution**. Modern differential-equation theory therefore focuses on **four deeper main parts**:
-
-1. **Well-Posedness (Hadamard):** Does a solution exist, is it unique, and does a $$0.1\%$$ measurement error stay small or explode?
-2. **Qualitative Analysis & Dynamical Systems:** Without ever writing a formula, determining whether trajectories settle to stable equilibria, oscillate periodically, or enter chaos.
-3. **Structural Classification (ODEs and Elliptic / Parabolic / Hyperbolic PDEs):** Recognizing the physical character—does the equation smooth information (heat), propagate waves (acoustics), or enforce static equilibrium (Laplace)?
-4. **Numerical Analysis:** Designing discretization schemes that stay stable on computers without letting rounding errors blow up the simulation.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Distinguish ODEs from PDEs and autonomous from non-autonomous systems at a glance.
-- Recognize canonical equations: linear ODE systems, heat, wave, Laplace, transport, reaction–diffusion.
-- State Hadamard’s **well-posedness** slogan (existence, uniqueness, continuous dependence) and why engineers need it.
-- Explain eigenmode / Fourier ideas for linear constant-coefficient problems.
-- Describe finite difference / finite element / time-stepping as the industrial path when closed forms fail.
-- Avoid “if I wrote an equation, it has a unique nice solution” and “numerics is just pressing solve.”
-
-**Prerequisites.** Derivatives and the [calculus infrastructure lecture]({{ site.baseurl }}/contents/en/chapter03/03_02_Calculus_Physics_Engineering/). Helpful: [Fourier]({{ site.baseurl }}/contents/en/chapter03/03_08_Fourier_Signal_Processing/), [Linear Algebra]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/).
 
 ---
 
@@ -182,10 +153,10 @@ Even when your physical model is 100% right, choosing the wrong numerical step c
 
 1. **Explicit (Forward) Euler blows up:** $$y_{n+1} = y_n + \Delta t\,(-10 y_n) = (1 - 10\cdot 0.25)\,y_n = (-1.5)\,y_n$$.
    - $$y_0 = 1,\quad y_1 = -1.5,\quad y_2 = +2.25,\quad y_3 = -3.375,\quad y_4 = +5.0625, \dots$$
-   Because $$\lvert 1 - 10\Delta t \rvert = 1.5 > 1$$, the numerical solution **oscillates wildly to $$\pm\infty$$** even though the true solution vanishes!
+   Because $$\lvert 1 - 10\Delta t \rvert = 1.5 > 1$$, the numerical solution **oscillates wildly to $$\pm\infty$$** even though the true solution vanishes.
 2. **Implicit (Backward) Euler stays rock-solid:** $$y_{n+1} = y_n + \Delta t\,(-10 y_{n+1}) \;\Longrightarrow\; y_{n+1} = \frac{y_n}{1 + 10(0.25)} = \frac{y_n}{3.5}$$.
    - $$y_0 = 1,\quad y_1 \approx 0.286,\quad y_2 \approx 0.082,\quad y_3 \approx 0.023, \dots$$
-   Clean, monotone decay to $$0$$ at the exact same step size!
+   Clean, monotone decay to $$0$$ at the exact same step size.
 3. **Beware ill-posed inverse problems:** Running the heat equation *backward* in time amplifies tiny sensor noise exponentially—refining the mesh actually makes errors worse unless you regularize.
 4. **Separate Verification from Validation:** *Verification* checks “does my code solve the written equations accurately (mesh convergence)?”; *Validation* checks “do those equations match real-world experiments?”
 
@@ -237,33 +208,7 @@ Primary university path: [Strang & Moler Learn DE](https://ocw.mit.edu/courses/r
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and geometric/algorithmic intuition**, not as substitutes for proofs or standards documents. Full ranking and Mode B notes: `research/video-research/differential-equations-applications/`.
-
-**Recommended order**
-
-1. **FOUNDATION** — MIT RES.18-009 — Learn Differential Equations (Strang & Moler): [https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/](https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/).
-2. **FOUNDATION** — MIT Learn DE YouTube playlist: [https://www.youtube.com/playlist?list=PLUl4u3cNGP63oTpyxCMLKt_JmB0WtSZfG](https://www.youtube.com/playlist?list=PLUl4u3cNGP63oTpyxCMLKt_JmB0WtSZfG).
-3. **FOUNDATION** — MIT 18.03 Differential Equations video lectures (Mattuck): [https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/video_galleries/video-lectures/](https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/video_galleries/video-lectures/).
-4. **INTUITION** — 3Blue1Brown — Differential equations series hub: [https://www.3blue1brown.com/topics/differential-equations](https://www.3blue1brown.com/topics/differential-equations).
-5. **ORIENTATION** — 3Blue1Brown — Differential equations, a visual introduction: [https://www.youtube.com/watch?v=p_di4Zn4wz4](https://www.youtube.com/watch?v=p_di4Zn4wz4).
-6. **CORE** — Strang — First-order equations (2.087 sample): [https://www.youtube.com/watch?v=4X0SGGrXDiI](https://www.youtube.com/watch?v=4X0SGGrXDiI).
-
-Complete URL bibliography: `research/video-research/differential-equations-applications/references.md`.
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/differential-equations-applications/transcripts/` · status: `research/video-research/differential-equations-applications/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/differential-equations-applications_p_di4Zn4wz4_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
 ## References
-
-Full URL bibliography from video research (including secondary finds): `research/video-research/differential-equations-applications/references.md`.
 
 ### Videos (primary path)
 
@@ -291,16 +236,7 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### In this collection
 
-16. Related lesson: [Calculus]({{ site.baseurl }}/contents/en/chapter03/03_02_Calculus_Physics_Engineering/), [Fourier]({{ site.baseurl }}/contents/en/chapter03/03_08_Fourier_Signal_Processing/), [Navier–Stokes]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/), [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [Deng PDE (Ch.2)]({{ site.baseurl }}/contents/en/chapter02/02_12_Deng_PDE/) if exploring modern PDE research culture. Pack: `research/video-research/differential-equations-applications/`.
-
-## Further directions
-
-- Re-read [Calculus → Physics & Engineering]({{ site.baseurl }}/contents/en/chapter03/03_02_Calculus_Physics_Engineering/) for FEM variational view.  
-- Pure open problem: [Navier–Stokes]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/).  
-- Signal side: [Fourier]({{ site.baseurl }}/contents/en/chapter03/03_08_Fourier_Signal_Processing/).  
-- Restate the core mechanism of this essay in one paragraph; note one precise question you still have.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Differential equations, a tourist's guide &#124; DE1](https://www.youtube.com/watch?v=p_di4Zn4wz4) — 3Blue1Brown, English. Watch first. “Differential equations, a tourist's guide &#124; DE1” orients the lesson’s aim: Distinguish ODEs from PDEs and autonomous from non-autonomous systems at a glance.
 - [2. First-Order Equations](https://www.youtube.com/watch?v=4X0SGGrXDiI) — MIT OpenCourseWare, English. A second pass once the main claim is in view: Distinguish ODEs from PDEs and autonomous from non-autonomous systems at a glance.

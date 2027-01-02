@@ -9,43 +9,7 @@ categories:
 lesson_type: required
 ---
 
-In 1736, the residents of Königsberg enjoyed a Sunday walking puzzle: their city sat on two islands linked to two riverbanks by seven bridges—could you cross *every bridge exactly once* in a single walk? Leonhard Euler realized something revolutionary: the length of the bridges and the shape of the river did not matter at all. Collapse each landmass into a **dot (vertex)** and each bridge into a **line (edge)**, and the puzzle dissolves in three lines of counting. **Graph theory** was born from that afternoon stroll.
-
-Nearly three centuries later, strip away the physical skin of road maps, web hyperlinks, molecular bonds, circuit layouts, or social ties, and the exact same discrete skeleton appears. This lecture maps how pure connectivity becomes algorithms, spectral geometry, flows, and billion-node network infrastructure.
-
----
-
-## Key ideas: What Is Graph Theory and What Does It Study?
-
-Unlike Euclidean geometry—which cares about lengths, angles, and continuous coordinates—**graph theory** studies **pure connectivity** among discrete objects. A great subway map ignores geographic scale; passengers only need to know *which station connects to which* and *where lines transfer*.
-
-Across university math and modern engineering, graph theory unfolds along **four complementary main parts**:
-
-1. **Algorithmic Graphs & Combinatorial Optimization:** Shortest paths (Dijkstra, A\*), minimum spanning trees (MST), maximum flow / minimum cut, and optimal matching.
-2. **Spectral Graph Theory:** Encoding a graph as an adjacency matrix $$A$$ or Laplacian $$L = D - A$$ so eigenvalues and eigenvectors power PageRank, spectral clustering, and robust expander networks.
-3. **Random Graphs & Network Science:** Probabilistic models explaining “six degrees of separation” (small worlds) and heavy-tailed hubs.
-4. **Graph Neural Networks (GNNs):** Passing learned messages along edges to predict molecular properties, spot financial fraud, and power recommendations.
-
-In short: **whenever relationships between objects matter more than the objects in isolation, graph theory is the native language.**
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Model a real system as a graph $$G=(V,E)$$ (directed/undirected, weighted/unweighted) and state what nodes and edges represent.
-- Explain connectivity, shortest paths, and why BFS/Dijkstra-style algorithms matter for routing and logistics.
-- State the max-flow min-cut idea at slogan level and name one application (transport, matching, reliability).
-- Describe **PageRank** as a random-walk / eigenvector idea on the web graph.
-- Say what an **expander** buys you (connectivity vs few edges) at intuition level.
-- Avoid “graphs are only social networks” and “PageRank is just counting in-links.”
-
-**Prerequisites.** Basic discrete math comfort. Helpful: matrix–vector multiplication from [Linear Algebra → AI]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/).
-
-**Related lessons.** [Network Science (Ch.6)]({{ site.baseurl }}/contents/en/chapter06/06_05_Network_Science/), [Four Color Theorem]({{ site.baseurl }}/contents/en/chapter01/01_09_Four_Color_Theorem/) (planar graphs culture).
-
----
+Represent an $$n$$-node network by its adjacency matrix $$A$$, where $$A_{ij} = 1$$ if nodes $$i$$ and $$j$$ are linked and $$0$$ otherwise: the entry $$(A^k)_{ij}$$ counts the exact number of walks of length $$k$$ from $$i$$ to $$j$$. From this discrete structure, graph theory powers shortest-path routing, network flows, PageRank (the leading eigenvector of a transition matrix), and community detection in modern networks.
 
 ## 1. Graphs as the algebra of connection
 
@@ -157,7 +121,7 @@ How can Google rank billions of webpages without ever inverting a billion-by-bil
    $$
    \pi^{(k+1)} = 0.8\,P^\top \pi^{(k)} + 0.2\,v.
    $$
-   Because $$0.2\,v > 0$$ makes the transition matrix strictly positive, the **Perron–Frobenius theorem** guarantees a *unique* stationary distribution $$\pi^*$$ regardless of starting point!
+   Because $$0.2\,v > 0$$ makes the transition matrix strictly positive, the **Perron–Frobenius theorem** guarantees a *unique* stationary distribution $$\pi^*$$ regardless of starting point.
 3. **Run one step of sparse power iteration by hand** from uniform $$\pi^{(0)} = (\tfrac{1}{3}, \tfrac{1}{3}, \tfrac{1}{3})^\top$$:
    - Multiply $$P^\top \pi^{(0)} = \bigl(\tfrac{1}{3},\, \tfrac{1}{6},\, \tfrac{1}{2}\bigr)^\top$$.
    - Blend with teleportation:
@@ -165,7 +129,7 @@ How can Google rank billions of webpages without ever inverting a billion-by-bil
      \pi^{(1)} = 0.8\begin{pmatrix}1/3 \\ 1/6 \\ 1/2\end{pmatrix} + 0.2\begin{pmatrix}1/3 \\ 1/3 \\ 1/3\end{pmatrix}
      = \begin{pmatrix}0.333 \\ 0.200 \\ 0.467\end{pmatrix}.
      $$
-   Already after **a single iteration**, Page 3 surges to #1 ($$0.467$$) because both Page 1 and Page 2 point to it!
+   Already after **a single iteration**, Page 3 surges to #1 ($$0.467$$) because both Page 1 and Page 2 point to it.
 4. **Why it scales to 10 billion pages:** Each iteration touches only the nonzero edges—costing $$O(\lvert E\rvert)$$ instead of $$O(N^3)$$—and converges in a few dozen multiplications.
 
 **Quick check:** PageRank does not merely count raw backlinks; it computes the **stationary distribution of a damped random walk**—a global eigenvector emerging cleanly from local link structure.
@@ -240,33 +204,7 @@ Graph theory supplies both the poly-time engines and the hardness maps.
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and geometric/algorithmic intuition**, not as substitutes for proofs or standards documents. Full ranking and Mode B notes: `research/video-research/graph-theory-networks/`.
-
-**Recommended order**
-
-1. **FOUNDATION** — MIT 6.042J Mathematics for Computer Science (graphs modules): [https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/).
-2. **FOUNDATION** — MIT 6.006 Introduction to Algorithms (graph algorithms): [https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/).
-3. **ORIENTATION** — Numberphile — Graph theory / networks culture (search: graphs Numberphile): [https://www.youtube.com/watch?v=W18FDEA1jRQ](https://www.youtube.com/watch?v=W18FDEA1jRQ).
-4. **ORIENTATION** — Numberphile — Seven Bridges of Königsberg culture: [https://www.youtube.com/watch?v=W18FDEA1jRQ](https://www.youtube.com/watch?v=W18FDEA1jRQ).
-5. **INTUITION** — 3Blue1Brown — Eigenvectors and eigenvalues (spectral seeds): [https://www.youtube.com/watch?v=PFDu9oVAE-g](https://www.youtube.com/watch?v=PFDu9oVAE-g).
-6. **CORE** — PageRank: A Trillion Dollar Algorithm (popular CS explainer): [https://www.youtube.com/watch?v=JGQe4kiPnrU](https://www.youtube.com/watch?v=JGQe4kiPnrU).
-
-Complete URL bibliography: `research/video-research/graph-theory-networks/references.md`.
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/graph-theory-networks/transcripts/` · status: `research/video-research/graph-theory-networks/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/graph-theory-networks_W18FDEA1jRQ_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
 ## References
-
-Full URL bibliography from video research (including secondary finds): `research/video-research/graph-theory-networks/references.md`.
 
 ### Videos (primary path)
 
@@ -294,16 +232,7 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### In this collection
 
-16. Related lesson: [Network Science]({{ site.baseurl }}/contents/en/chapter06/06_05_Network_Science/), [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/), [Linear Algebra → AI]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/). Pack: `research/video-research/graph-theory-networks/`.
-
-## Further directions
-
-- Next: [Optimization → Operations & AI]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/) (flows as special LP; discrete decisions).  
-- Empirically flavored continuation: [Network Science]({{ site.baseurl }}/contents/en/chapter06/06_05_Network_Science/).  
-- Pure sibling: planarity and coloring culture in [Four Color Theorem]({{ site.baseurl }}/contents/en/chapter01/01_09_Four_Color_Theorem/).  
-- Restate the core mechanism of this essay in one paragraph; note one precise question you still have.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [The Seven Bridges of Königsberg - Numberphile](https://www.youtube.com/watch?v=W18FDEA1jRQ) — Numberphile, English. Watch first. “The Seven Bridges of Königsberg - Numberphile” orients the lesson’s aim: Model a real system as a graph G=(V,E) (directed/undirected, weighted/unweighted) and state what nodes and edges represent.
 - [Eigenvectors and eigenvalues &#124; Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) — 3Blue1Brown, English. A second pass once the main claim is in view: Model a real system as a graph G=(V,E) (directed/undirected, weighted/unweighted) and state what nodes and edges represent.

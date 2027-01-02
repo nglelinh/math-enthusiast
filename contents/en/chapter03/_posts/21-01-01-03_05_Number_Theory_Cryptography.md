@@ -9,38 +9,7 @@ categories:
 lesson_type: required
 ---
 
-In 1940, the eminent British mathematician G. H. Hardy wrote a famous boast in *A Mathematician’s Apology*: he was proud to have spent his life on number theory—a branch of mathematics so “pure and useless” that it would never serve war or commerce. History has a sharp sense of humor. Thirty-six years later, those very theorems about prime numbers and modular remainders became the master lock securing the global internet.
-
-Every time you see the HTTPS padlock in your browser, confirm a bank transfer, or install a signed software update, your phone is quietly running centuries-old number theory. This lecture unpacks how modular arithmetic, primes, discrete logarithms, and elliptic curves power modern public-key cryptography—and why quantum computing is now pushing the frontier toward lattices.
-
----
-
-## Key ideas: What Are Number Theory and Modern Cryptography?
-
-At first glance, **number theory** sounds elementary because it studies the integers $$1, 2, 3, \dots$$ we learned as children. Yet prime numbers hide some of the deepest structures in all of mathematics, intertwining at the university level with **abstract algebra** (groups, rings, finite fields) and **algebraic geometry** (elliptic curves).
-
-**Modern cryptography**, meanwhile, is no longer the art of inventing secret codes and hoping nobody guesses them. It is the rigorous science of **controlled asymmetry**: constructing operations that run in milliseconds in the forward direction on a smartphone yet require billions of years to invert on classical supercomputers—unless you hold a secret **trapdoor**.
-
-Number theory happened to supply an ideal treasury of trapdoors: multiplying two huge primes is instant while factoring their product is brutally hard; modular exponentiation is fast while inverting it (the discrete logarithm) is brutally hard.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Compute and interpret simple **congruences** $$a \equiv b \pmod{n}$$ and explain fast modular exponentiation.
-- Explain the **public-key idea**: separate encryption capability from decryption capability via a trapdoor.
-- State the **RSA mechanism** at the level of moduli $$n=pq$$, exponents $$e,d$$, and the informal factoring assumption.
-- Describe **Diffie–Hellman** as agreement on $$g^{ab}$$ from public $$g^a,g^b$$ and the discrete-log intuition.
-- Name why **elliptic curves** shrink keys and why **post-quantum** systems shift to lattices/codes/hashes.
-- Avoid confusions (RSA is not “just multiply primes”; security is computational hardness plus engineering; PQC ≠ only QKD).
-
-**Prerequisites.** Integers, primes, basic exponents. No prior crypto course.
-
-**Related lessons.** LO4; pairs with [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/) (hardness culture), [Future cryptography]({{ site.baseurl }}/contents/en/chapter06/06_06_Future_Cryptography/), [Riemann]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/) (primes as pure math).
-
----
+Multiplying two primes $$p = 61$$ and $$q = 53$$ to get $$N = 3233$$ takes one step; factoring a 600-digit product $$N$$ back into $$p$$ and $$q$$ has no known polynomial-time classical algorithm. That computational asymmetry, combined with modular arithmetic and Fermat's little theorem, underlies public-key cryptography (RSA, Diffie–Hellman, and elliptic-curve protocols) securing modern internet traffic.
 
 ## 1. Modular arithmetic: the algebra of remainders
 
@@ -110,11 +79,9 @@ The mathematical miracle is a **trapdoor one-way function**: easy to compute, ha
 
 Powers of 5 modulo 23 visit every residue 1 to 22 in a scrambled order. Alice and Bob each publish one power (8 and 19) and still reach the same secret 2, while an eavesdropper has to solve a discrete logarithm. With $$p = 23$$ that is easy; with real sizes it is not.
 
-
 ### Try it yourself: Run a key exchange
 
 <div class="mex-explainer" data-mex="dh" data-lang="en"></div>
-
 
 ### Explanation: Running a Complete Toy RSA Encryption & Decryption by Hand
 
@@ -144,7 +111,7 @@ How can two strangers who have never met exchange a secret in front of an entire
      $$
      9^{27} \equiv 31 \cdot 36 \cdot 26 \cdot 9 \equiv (1116 \bmod 55)\cdot(234 \bmod 55) \equiv 16 \cdot 14 = 224 \equiv 4 \pmod{55}!
      $$
-   - Bob recovers **$$m = 4$$** cleanly!
+   - Bob recovers **$$m = 4$$** cleanly.
 
 4. **Real-world engineering layer:** In production (HTTPS), 2048-bit RSA/ECC only negotiates a 256-bit session key (with randomized padding like OAEP/PSS), then hands bulk traffic over to fast symmetric AES-GCM.
 
@@ -260,36 +227,7 @@ Primary popular path: [Numberphile RSA](https://www.youtube.com/watch?v=M7kEpw1t
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and geometric/algorithmic intuition**, not as substitutes for proofs or standards documents. Full ranking and Mode B notes: `research/video-research/number-theory-cryptography/`.
-
-**Recommended order**
-
-1. **ORIENTATION** — Numberphile — Encryption and HUGE numbers (RSA): [https://www.youtube.com/watch?v=M7kEpw1tn50](https://www.youtube.com/watch?v=M7kEpw1tn50).
-2. **INTUITION / history** — Numberphile — RSA-129: [https://www.youtube.com/watch?v=YQw124CtvO0](https://www.youtube.com/watch?v=YQw124CtvO0).
-3. **FOUNDATION** — Computerphile — Public Key Cryptography: [https://www.youtube.com/watch?v=GSIDS_lvRv4](https://www.youtube.com/watch?v=GSIDS_lvRv4).
-4. **CORE** — Computerphile — Diffie-Hellman Key Exchange: [https://www.youtube.com/watch?v=NmM9HA2MQGI](https://www.youtube.com/watch?v=NmM9HA2MQGI).
-5. **SURVEY** — Numberphile/Computerphile crypto playlist: [https://www.youtube.com/playlist?list=PLt5AfwLFPxWLXe-ZqZyu0kSsaWd4FjXbj](https://www.youtube.com/playlist?list=PLt5AfwLFPxWLXe-ZqZyu0kSsaWd4FjXbj).
-6. **FOUNDATION** — Khan Academy — Journey into cryptography (hub): [https://www.khanacademy.org/computing/computer-science/cryptography](https://www.khanacademy.org/computing/computer-science/cryptography).
-
-Complete URL bibliography: `research/video-research/number-theory-cryptography/references.md`.
-
-
-### Transcript & frames (flagship extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/number-theory-cryptography/transcripts/` · status: `research/video-research/number-theory-cryptography/TRANSCRIPT_STATUS.md` · master list: `research/video-research/FLAGSHIP_TRANSCRIPTS.md`.
-
-Captions are auto-downloaded (yt-dlp); treat as navigation aids, not as a substitute for the lesson text.
-
-
-![Flagship video sample frame]({{ site.baseurl }}/img/video_research/flagships/crypto_rsa_frame01.jpg)
-
-*Figure. Sample still from a primary flagship video (see pack for timestamps).*
-
 ## References
-
-Full URL bibliography from video research (including secondary finds): `research/video-research/number-theory-cryptography/references.md`.
 
 ### Videos (primary path)
 
@@ -317,16 +255,7 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### In this collection
 
-16. Related lesson: [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/), [Future cryptography]({{ site.baseurl }}/contents/en/chapter06/06_06_Future_Cryptography/), [Riemann]({{ site.baseurl }}/contents/en/chapter01/01_02_Riemann_Hypothesis/), [Overview]({{ site.baseurl }}/contents/en/chapter03/03_00_Overview/). Pack: `research/video-research/number-theory-cryptography/`.
-
-## Further directions
-
-- This lesson is a good place to practice explaining one mechanism in writing.  
-- Stretch: implement toy RSA with tiny primes (not secure); then discuss why toy sizes fail and why padding matters.  
-- Continue to [Graph Theory → Networks]({{ site.baseurl }}/contents/en/chapter03/03_06_Graph_Theory_Networks/) or jump to [Future cryptography]({{ site.baseurl }}/contents/en/chapter06/06_06_Future_Cryptography/) for PQC depth.  
-- Restate the core mechanism of this essay in one paragraph; note one precise question you still have.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Encryption and HUGE numbers - Numberphile](https://www.youtube.com/watch?v=M7kEpw1tn50) — Numberphile, English. Watch first. “Encryption and HUGE numbers - Numberphile” orients the lesson’s aim: Compute and interpret simple congruences a \equiv b \pmod{n} and explain fast modular exponentiation.
 - [RSA-129 - Numberphile](https://www.youtube.com/watch?v=YQw124CtvO0) — Numberphile, English. A second pass once the main claim is in view: Compute and interpret simple congruences a \equiv b \pmod{n} and explain fast modular exponentiation.

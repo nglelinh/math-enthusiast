@@ -7,39 +7,9 @@ lang: en
 categories:
 - chapter03
 ---
-
 Picture yourself driving across a kilometer-long cable-stayed bridge in a howling crosswind. Hundreds of thousands of tons of concrete and steel flex subtly beneath your tires as every cable tightens and relaxes with each gust. Why doesn’t the bridge lock into resonance and tear itself apart like Tacoma Narrows in 1940? Not because engineers guessed from a handbook, but because at **every millimeter of steel and every millisecond of time**, local stress and displacement must obey differential balance laws—and engineers integrate those laws long before pouring the first bucket of concrete.
 
 In that sense, calculus does not live on exam sheets; it lives inside jet engines, power grids, medical scanners, and orbital mechanics. This lecture traces how two simple ideas—local linear approximation (derivatives) and infinite accumulation (integrals)—scale all the way up to vector calculus, PDEs, variational principles, and industrial Finite Element software.
-
----
-
-## Key ideas: What Are Calculus and Vector Calculus, and What Do They Study?
-
-Leaving high school, many students remember calculus as a bag of tricks for finding maxima of cubics or areas under parabolas. At the university and engineering level, **calculus (mathematical analysis)** is the mathematics of **continuous change** and **reassembling infinitely many infinitesimal pieces**, built in three natural layers:
-
-1. **Single-Variable Calculus:** Tracks one quantity changing with one variable (such as position in time). Derivatives zoom in until a curve looks straight; integrals chop a whole into tiny slices and sum them back.
-2. **Multivariable & Vector Calculus:** Real physics unfolds in 3D space plus time, where temperature, pressure, velocity, and electric fields vary everywhere. Gradient, divergence, curl, and the integral theorems of Gauss and Stokes connect what happens *inside* a volume to the flux crossing its *boundary*.
-3. **Differential Equations & Variational Calculus:** Instead of solving for an unknown number $$x$$, we solve for an entire unknown *function* $$u(x, t)$$—like the deflected shape of a bridge deck or the temperature field across a turbine blade—satisfying local balance laws or minimizing total energy.
-
-In short: **nature rarely hands us the final answer; nature writes differential laws, and calculus is how we integrate them into reality.**
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Explain differentiation and integration as twin operations linked by the fundamental theorem of calculus.
-- Write Newton’s second law as a differential equation and interpret force, mass, and acceleration in that language.
-- Distinguish ordinary differential equations (ODEs) from partial differential equations (PDEs) and name canonical examples (heat, wave, Laplace).
-- Describe, at slogan level, how the **finite element method** turns continuous balance laws into large linear algebra problems.
-- Name three engineering domains that speak calculus fluently and say *what* is being differentiated or integrated.
-- Avoid the confusions “calculus is only high-school formulas” and “simulation replaces mathematics.”
-
-**Prerequisites.** High-school calculus intuition (slope, area). Comfort with the idea of a function of several variables helps for PDEs; no prior PDE course is required.
-
-**Related lessons.** Pairs with [Differential Equations]({{ site.baseurl }}/contents/en/chapter03/03_09_Differential_Equations_Applications/), [Navier–Stokes (Ch.1)]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/), and Fourier methods later in this chapter.
 
 ---
 
@@ -277,12 +247,12 @@ Engineering software like ANSYS or COMSOL feels magical until you watch how a co
    $$
    \int_0^2 u'(x)\,v'(x)\,dx = \int_0^2 1\cdot v(x)\,dx.
    $$
-   Lowering the derivative order from 2 to 1 is the key breakthrough: now piecewise-linear “hat” functions with sharp corners are completely legal!
+   Lowering the derivative order from 2 to 1 is the key breakthrough: now piecewise-linear “hat” functions with sharp corners are completely legal.
 3. **Discretize onto a 1-node mesh (mid-point $$x_1 = 1$$):** Use a single triangular hat function $$\phi_1(x)$$ that equals $$1$$ at $$x = 1$$ and drops linearly to $$0$$ at $$x = 0$$ and $$x = 2$$. Its slope is $$\phi_1'(x) = +1$$ on $$(0, 1)$$ and $$-1$$ on $$(1, 2)$$, and its area is $$\int_0^2 \phi_1(x)\,dx = \frac{1}{2}(2)(1) = 1$$.
 4. **Assemble and solve $$K U_1 = F_1$$ by hand:** Write $$u_h(x) = U_1 \phi_1(x)$$ and plug $$v = \phi_1$$ into the weak form:
    - Stiffness entry: $$K = \int_0^2 (\phi_1'(x))^2\,dx = \int_0^1 1^2\,dx + \int_1^2 (-1)^2\,dx = 1 + 1 = 2$$.
    - Load entry: $$F_1 = \int_0^2 1\cdot \phi_1(x)\,dx = 1$$.
-   - Solve $$2 U_1 = 1 \;\Longrightarrow\; U_1 = 0.5$$—**matching the exact midpoint deflection $$u(1) = 0.5$$!**
+   - Solve $$2 U_1 = 1 \;\Longrightarrow\; U_1 = 0.5$$—**matching the exact midpoint deflection $$u(1) = 0.5$$**
 
 **Quick check:** Finite Element software does *not* replace calculus with brute-force computing: the weak form and integration by parts are pure calculus, while solving the giant sparse system $$KU = F$$ (often via Conjugate Gradient) is numerical linear algebra.
 
@@ -358,33 +328,7 @@ Primary intuition video: [Brain Station — Gradient, Divergence and Curl](https
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and geometric/algorithmic intuition**, not as substitutes for proofs or standards documents. Full ranking and Mode B notes: `research/video-research/calculus-physics-engineering/`.
-
-**Recommended order**
-
-1. **ORIENTATION** — 3Blue1Brown — Essence of calculus (series / ch.1 derivative): [https://www.youtube.com/watch?v=WUvTyaaNkzM](https://www.youtube.com/watch?v=WUvTyaaNkzM).
-2. **ORIENTATION** — 3Blue1Brown — Essence of calculus playlist hub: [https://www.3blue1brown.com/topics/calculus](https://www.3blue1brown.com/topics/calculus).
-3. **CORE** — Brain Station Advanced — Gradient, Divergence and Curl: [https://www.youtube.com/watch?v=m_Psx7CdvDk](https://www.youtube.com/watch?v=m_Psx7CdvDk).
-4. **FOUNDATION** — Khan Academy / 3B1B style multivariable (divergence theorem culture): [https://www.youtube.com/watch?v=rB83DpBJQsE](https://www.youtube.com/watch?v=rB83DpBJQsE).
-5. **FOUNDATION** — MIT OCW 18.02 Multivariable Calculus (course page): [https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/](https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/).
-6. **FOUNDATION** — MIT OCW 18.03 Differential Equations (video lectures): [https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/video_galleries/video-lectures/](https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/video_galleries/video-lectures/).
-
-Complete URL bibliography: `research/video-research/calculus-physics-engineering/references.md`.
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/calculus-physics-engineering/transcripts/` · status: `research/video-research/calculus-physics-engineering/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/calculus-physics-engineering_WUvTyaaNkzM_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
 ## References
-
-Full URL bibliography from video research (including secondary finds): `research/video-research/calculus-physics-engineering/references.md`.
 
 ### Videos (primary path)
 
@@ -411,17 +355,7 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### In this collection
 
-15. Related lesson: [Overview]({{ site.baseurl }}/contents/en/chapter03/03_00_Overview/), [DEs and applications]({{ site.baseurl }}/contents/en/chapter03/03_09_Differential_Equations_Applications/), [Navier–Stokes]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/), [Fourier]({{ site.baseurl }}/contents/en/chapter03/03_08_Fourier_Signal_Processing/). Pack: `research/video-research/calculus-physics-engineering/`.
-
-## Further directions
-
-- Next in this chapter: [Linear Algebra → AI]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/) (the discrete partner of continuous models) and [DEs]({{ site.baseurl }}/contents/en/chapter03/03_09_Differential_Equations_Applications/) (catalog and numerics).  
-- Deep pure-math sibling: existence questions for continuum mechanics in [Navier–Stokes]({{ site.baseurl }}/contents/en/chapter01/01_05_Navier_Stokes/).  
-- Optional: watch the [grad/div/curl video](https://www.youtube.com/watch?v=m_Psx7CdvDk) once, then re-read §5.  
-- Practice: nondimensionalize the heat equation and identify the single dimensionless time scale.  
-- Restate the core mechanism of this essay in one paragraph; note one precise question you still have.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Best Explanation of Gradient, Divergence and Curl](https://www.youtube.com/watch?v=m_Psx7CdvDk) — Brain Station Advanced, English. Watch first. “Best Explanation of Gradient, Divergence and Curl” orients the lesson’s aim: Explain differentiation and integration as twin operations linked by the fundamental theorem of calculus.
 - [The essence of calculus](https://www.youtube.com/watch?v=WUvTyaaNkzM) — 3Blue1Brown, English. A second pass once the main claim is in view: Explain differentiation and integration as twin operations linked by the fundamental theorem of calculus.

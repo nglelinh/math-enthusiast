@@ -8,7 +8,6 @@ categories:
 - chapter03
 lesson_type: required
 ---
-
 Một đội kỹ sư phấn khởi tung ra mô hình nhận diện gian lận đạt độ chính xác 99% trên dữ liệu thử nghiệm — để rồi chỉ sau một tuần chạy thật, hệ thống khóa nhầm hàng nghìn thẻ của khách hàng vô tội. Một công ty đổi màu nút "Mua hàng" thấy doanh số tăng 8% sau hai ngày chạy thử nghiệm A/B, nhưng khi áp dụng toàn hệ thống thì doanh số lại… đứng yên. Một xét nghiệm y khoa có độ chính xác 99% trả về kết quả dương tính, vậy mà xác suất người đó thực sự mắc bệnh lại chưa tới 20%.
 
 Chuyện gì đã xảy ra trong cả ba tình huống ấy? Thế giới ngoài kia đầy nhiễu, mẫu dữ liệu ta thu được luôn hữu hạn, và trực giác tự nhiên của con người cực kỳ dễ bị đánh lừa bởi sự ngẫu nhiên. **Xác suất** là ngôn ngữ duy nhất giúp ta gọi tên chính xác những cái bẫy đó, đo lường mức độ bất định, và đưa ra quyết định tỉnh táo dù không bao giờ có đủ 100% thông tin.
@@ -16,32 +15,6 @@ Chuyện gì đã xảy ra trong cả ba tình huống ấy? Thế giới ngoài
 Bài học này không phải cả một giáo trình xác suất dày cộp. Nó tập trung giải thích **vì sao xác suất trở thành cơ sở không thể thiếu của khoa học dữ liệu và học máy hiện đại**.
 
 **Lộ trình:** bản đồ ngành xác suất & thống kê → xem sự ngẫu nhiên như một mô hình → kỳ vọng và phương sai → luật số lớn (LLN) và định lý giới hạn trung tâm (CLT) → suy diễn thống kê → rủi ro trong học máy → tư duy Bayes, nhân quả và dịch chuyển phân phối → bất đẳng thức tập trung → nhầm lẫn thường gặp.
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Phân biệt hai cách nhìn dữ liệu: như những con số cố định, và như giá trị quan sát được của các biến ngẫu nhiên.
-- Phát biểu **luật số lớn (LLN)** và **định lý giới hạn trung tâm (CLT)** bằng lời và bằng công thức, và nói được chúng biện minh cho điều gì trong thực tế.
-- Giải thích ước lượng, khoảng tin cậy và kiểm định giả thuyết là cách *suy luận khi có bất định*, không phải bằng chứng cho chân lý.
-- Định nghĩa **rủi ro** là mất mát kỳ vọng, và nối khái niệm cực tiểu hóa rủi ro thực nghiệm (ERM) với "hàm mất mát trên tập huấn luyện".
-- Giải thích vì sao tương quan không phải là nhân quả, và vì sao sự dịch chuyển phân phối làm hỏng cách kiểm định mô hình đơn giản.
-- Tránh hai nhầm lẫn: "xác suất chỉ dùng cho cờ bạc" và "dữ liệu lớn xóa hết bất định".
-
-**Kiến thức nền.** Trung bình cộng, phép đếm. Sẽ có ích nếu biết [đại số tuyến tính]({{ site.baseurl }}/contents/vi/chapter03/03_03_Linear_Algebra_AI/).
-
----
-
-## Kiến thức cần nhớ: Lý thuyết xác suất và thống kê toán học là gì, nghiên cứu những gì?
-
-Nhiều người từng học xác suất qua vài bài toán rút bi trong hộp hay tung xúc xắc và tưởng ngành này chỉ xoay quanh tổ hợp. Ở bậc đại học và trong khoa học dữ liệu, **xác suất (probability)** và **thống kê (statistics)** là hai chiều ngược nhau của cùng một cây cầu:
-
-- **Chiều xuôi — Lý thuyết xác suất:** *Biết quy luật (mô hình), dự đoán dữ liệu.* Nếu ta biết cơ chế sinh ra sự ngẫu nhiên (phân phối của biến ngẫu nhiên $$X$$), xác suất nghiên cứu xem trung bình sẽ hội tụ về đâu (Luật số lớn), dao động có hình dạng gì (Định lý giới hạn trung tâm), và rủi ro xảy ra biến cố cực đoan nhỏ đến mức nào (Bất đẳng thức tập trung).
-- **Chiều ngược — Thống kê toán học & Lý thuyết học:** *Có dữ liệu nhiễu, suy ngược lại quy luật.* Trong đời thật, không ai cho ta biết trước xác suất thật $$p$$ của nút bấm hay hàm thật $$f$$ của thị trường. Thống kê cung cấp công cụ ước lượng tham số (MLE, Bayes), định lượng sai số (khoảng tin cậy), kiểm chứng giả thuyết, và bảo đảm rằng một mô hình học máy học tốt trên mẫu hữu hạn vẫn sẽ chạy tốt trên thế giới thật.
-
-Nói ngắn gọn: **đại số tuyến tính giúp máy tính tính nhanh; xác suất và thống kê giúp ta biết liệu con số máy tính vừa tính ra có đáng tin hay không.**
 
 ---
 
@@ -78,7 +51,7 @@ $$
 $$
 \mathrm{Var}(\bar{X}_n) = \frac{\sigma^2}{n}, \qquad \text{độ lệch chuẩn} = \frac{\sigma}{\sqrt{n}}.
 $$
-**Ví dụ số.** Nếu mỗi cảm biến nhiệt độ có sai số chuẩn $$\sigma = 2^\circ\mathrm{C}$$, lấy trung bình $$100$$ lần đo độc lập sẽ kéo sai số chuẩn xuống còn $$2/\sqrt{100} = 0{,}2^\circ\mathrm{C}$$. Muốn giảm sai số đi một nửa nữa (xuống $$0{,}1^\circ\mathrm{C}$$), bạn không cần gấp đôi dữ liệu mà phải tăng **gấp 4 lần** (lên $$400$$ lần đo). Quy luật $$\sqrt{n}$$ này giải thích vì sao thu thập dữ liệu để tăng độ chính xác càng về sau càng tốn kém!
+**Ví dụ số.** Nếu mỗi cảm biến nhiệt độ có sai số chuẩn $$\sigma = 2^\circ\mathrm{C}$$, lấy trung bình $$100$$ lần đo độc lập sẽ kéo sai số chuẩn xuống còn $$2/\sqrt{100} = 0{,}2^\circ\mathrm{C}$$. Muốn giảm sai số đi một nửa nữa (xuống $$0{,}1^\circ\mathrm{C}$$), bạn không cần gấp đôi dữ liệu mà phải tăng **gấp 4 lần** (lên $$400$$ lần đo). Quy luật $$\sqrt{n}$$ này giải thích vì sao thu thập dữ liệu để tăng độ chính xác càng về sau càng tốn kém.
 
 ---
 
@@ -106,11 +79,9 @@ $$
 
 Phân phối chính xác của tổng $$n$$ xúc xắc đều, co giãn về cùng độ rộng, với $$n = 1, 2, 3, 5, 10, 30$$. Một xúc xắc thì đều; tổng của nhiều xúc xắc bám sát đường chuông chuẩn.
 
-
 ### Tự tay thử: Cộng xúc xắc và xem đường chuông
 
 <div class="mex-explainer" data-mex="clt" data-lang="vi"></div>
-
 
 ## 4. CLT: vì sao xuất hiện hình chuông
 
@@ -127,7 +98,7 @@ $$
 *Dù phân phối gốc của từng quan sát méo mó, rời rạc hay phẳng lì như con xúc xắc, tổng (và trung bình) của nhiều tác động nhỏ, độc lập luôn hội tụ về hình chuông chuẩn (Gauss).*
 </div>
 
-**Ví dụ ứng dụng thực tế (thử nghiệm A/B).** Một trang web đo tỷ lệ mua hàng của giao diện mới trên $$n=1{.}000$$ lượt khách và thấy $$\hat{p} = 10\%$$ ($$0{,}10$$). Độ lệch chuẩn của mỗi lượt Bernoulli là $$\sqrt{0{,}1 \times 0{,}9} = 0{,}3$$, nên sai số chuẩn của trung bình mẫu là $$0{,}3 / \sqrt{1000} \approx 0{,}0095 \approx 1\%$$. Nhờ CLT, ta biết ngay khoảng tin cậy 95% (xấp xỉ $$\pm 2$$ lần sai số chuẩn) nằm quanh $$[8\%, 12\%]$$. Vì thế nếu giao diện cũ đạt $$9{,}5\%$$, mức tăng lên $$10\%$$ hoàn toàn có thể chỉ là nhiễu ngẫu nhiên — chưa đủ bằng chứng để kết luận giao diện mới tốt hơn!
+**Ví dụ ứng dụng thực tế (thử nghiệm A/B).** Một trang web đo tỷ lệ mua hàng của giao diện mới trên $$n=1{.}000$$ lượt khách và thấy $$\hat{p} = 10\%$$ ($$0{,}10$$). Độ lệch chuẩn của mỗi lượt Bernoulli là $$\sqrt{0{,}1 \times 0{,}9} = 0{,}3$$, nên sai số chuẩn của trung bình mẫu là $$0{,}3 / \sqrt{1000} \approx 0{,}0095 \approx 1\%$$. Nhờ CLT, ta biết ngay khoảng tin cậy 95% (xấp xỉ $$\pm 2$$ lần sai số chuẩn) nằm quanh $$[8\%, 12\%]$$. Vì thế nếu giao diện cũ đạt $$9{,}5\%$$, mức tăng lên $$10\%$$ hoàn toàn có thể chỉ là nhiễu ngẫu nhiên — chưa đủ bằng chứng để kết luận giao diện mới tốt hơn.
 
 **Lưu ý.** Khi phân phối có đuôi nặng (như phân phối tài sản hay biến động cực đoan trên thị trường tài chính), khi các quan sát phụ thuộc nhau, hoặc khi $$n$$ quá nhỏ, xấp xỉ chuẩn có thể sai lệch mạnh. Khoa học dữ liệu hiện đại thường kết hợp thêm **bootstrap** (tái lấy mẫu bằng máy tính) và các bất đẳng thức tập trung.
 
@@ -140,7 +111,7 @@ $$
 **Kiểm định giả thuyết** đặt câu hỏi kỷ luật: *"Nếu hiệu ứng thật sự bằng 0 (giả thuyết không $$H_0$$ đúng), xác suất ta tình cờ quan sát được kết quả cực đoan ít nhất bằng kết quả này là bao nhiêu?"* Con số đó chính là **giá trị $$p$$ (p-value)**.
 - **Cảnh báo:** giá trị $$p$$ **không phải** là "xác suất giả thuyết không đúng". Ví dụ $$p = 0{,}04$$ chỉ nói rằng nếu không có hiệu ứng thật, thì cứ 100 lần làm thí nghiệm sẽ có khoảng 4 lần tình cờ ra kết quả "đẹp" như vậy do may rủi.
 
-**Hàm hợp lý (Likelihood).** Với mô hình tham số $$p(x\mid\theta)$$, hàm hợp lý $$L(\theta)=\prod_i p(x_i\mid\theta)$$ đo mức độ khớp giữa tham số $$\theta$$ và dữ liệu quan sát. Tìm $$\theta$$ làm cực đại $$L(\theta)$$ chính là **MLE** (thú vị thay, cực tiểu hóa hàm mất mát cross-entropy khi huấn luyện mạng nơ-ron thực chất chính là MLE!). Còn nhân $$L(\theta)$$ với niềm tin ban đầu $$p(\theta)$$ ta được suy diễn **Bayes**: $$p(\theta\mid \text{data})\propto L(\theta)p(\theta)$$.
+**Hàm hợp lý (Likelihood).** Với mô hình tham số $$p(x\mid\theta)$$, hàm hợp lý $$L(\theta)=\prod_i p(x_i\mid\theta)$$ đo mức độ khớp giữa tham số $$\theta$$ và dữ liệu quan sát. Tìm $$\theta$$ làm cực đại $$L(\theta)$$ chính là **MLE** (thú vị thay, cực tiểu hóa hàm mất mát cross-entropy khi huấn luyện mạng nơ-ron thực chất chính là MLE.). Còn nhân $$L(\theta)$$ với niềm tin ban đầu $$p(\theta)$$ ta được suy diễn **Bayes**: $$p(\theta\mid \text{data})\propto L(\theta)p(\theta)$$.
 
 ### Ví dụ làm từng bước: Tự tính MLE và sửa bẫy mẫu nhỏ bằng Bayes
 
@@ -155,11 +126,11 @@ Lấy đạo hàm theo $$p$$ và cho bằng $$0$$:
 $$
 \ell'(p) = \frac{7}{p} - \frac{3}{1-p} = 0 \implies 7(1-p) = 3p \implies 10p = 7 \implies \hat{p}_{\mathrm{MLE}} = 0{,}70.
 $$
-3. **Bẫy mẫu nhỏ và cứu cánh Bayes:** điều gì xảy ra nếu bạn mới chỉ hiển thị $$n=2$$ lần và tình cờ cả $$k=2$$ người đều bấm? MLE lập tức kết luận $$\hat{p}_{\mathrm{MLE}} = 2/2 = 100\%$$ — cực kỳ hoang tưởng! Nếu áp thêm một niềm tin tiên nghiệm nhẹ kiểu Bayes (phân phối $$\mathrm{Beta}(2,2)$$, tương đương giả định ban đầu có 2 nhấp giả định và 2 không nhấp giả định), ước lượng hậu nghiệm là:
+3. **Bẫy mẫu nhỏ và cứu cánh Bayes:** điều gì xảy ra nếu bạn mới chỉ hiển thị $$n=2$$ lần và tình cờ cả $$k=2$$ người đều bấm? MLE lập tức kết luận $$\hat{p}_{\mathrm{MLE}} = 2/2 = 100\%$$ — cực kỳ hoang tưởng. Nếu áp thêm một niềm tin tiên nghiệm nhẹ kiểu Bayes (phân phối $$\mathrm{Beta}(2,2)$$, tương đương giả định ban đầu có 2 nhấp giả định và 2 không nhấp giả định), ước lượng hậu nghiệm là:
 $$
 \hat{p}_{\mathrm{Bayes}} = \frac{k + 2}{n + 2 + 2} = \frac{2 + 2}{2 + 4} = \frac{4}{6} \approx 66{,}7\%.
 $$
-Khi dữ liệu còn ít, Bayes kéo ước lượng về mức thận trọng; khi dữ liệu lên tới $$n = 10{.}000$$, số $$+2$$ trở nên không đáng kể và Bayes hội tụ về đúng MLE!
+Khi dữ liệu còn ít, Bayes kéo ước lượng về mức thận trọng; khi dữ liệu lên tới $$n = 10{.}000$$, số $$+2$$ trở nên không đáng kể và Bayes hội tụ về đúng MLE.
 
 ### Giải thích: Từ một bảng dữ liệu hữu hạn đến quyết định ngoài đời thật
 
@@ -214,7 +185,7 @@ $$
 
 **Ví dụ số kinh điển (tại sao xét nghiệm chính xác 99% vẫn dễ báo nhầm?).** Giả sử một căn bệnh hiếm gặp có tỷ lệ mắc trong dân số là $$1\%$$ ($$P(H)=0{,}01$$). Một bộ xét nghiệm rất tốt: nếu bị bệnh thì phát hiện đúng $$99\%$$ ($$P(E\mid H)=0{,}99$$), nếu khỏe mạnh thì chỉ báo dương tính giả $$5\%$$ ($$P(E\mid \neg H)=0{,}05$$). Xét trong $$10{.}000$$ người đi kiểm tra:
 - Có $$100$$ người thật sự mắc bệnh → khoảng $$99$$ người ra dương tính thật.
-- Có $$9{.}900$$ người khỏe mạnh → $$5\% \times 9{.}900 = 495$$ người bị báo dương tính giả!
+- Có $$9{.}900$$ người khỏe mạnh → $$5\% \times 9{.}900 = 495$$ người bị báo dương tính giả.
 - Vậy nếu bạn nhận kết quả dương tính, xác suất bạn thật sự mắc bệnh chỉ là:
 $$
 P(H\mid E) = \frac{99}{99 + 495} = \frac{99}{594} \approx 16{,}7\%!
@@ -242,7 +213,7 @@ $$
 P\bigl(\lvert \bar{X}_n - \mu \rvert \ge \varepsilon\bigr) \le 2\exp(-2n\varepsilon^2).
 $$
 
-**Ví dụ số cụ thể.** Bạn muốn thăm dò một tỷ lệ $$p \in [0,1]$$ sao cho sai số không vượt quá $$\varepsilon = 0{,}03$$ (3%) với độ tin cậy ít nhất $$95\%$$ (xác suất sai $$\le 0{,}05$$). Thay vào vế phải: $$2e^{-2n(0{,}03)^2} \le 0{,}05 \implies n \ge \frac{\ln(40)}{2 \times 0{,}0009} \approx 2{.}050$$ mẫu — **điều tuyệt vời là con số 2.050 này hoàn toàn không phụ thuộc vào việc tổng dân số là 100 nghìn hay 100 triệu người!**
+**Ví dụ số cụ thể.** Bạn muốn thăm dò một tỷ lệ $$p \in [0,1]$$ sao cho sai số không vượt quá $$\varepsilon = 0{,}03$$ (3%) với độ tin cậy ít nhất $$95\%$$ (xác suất sai $$\le 0{,}05$$). Thay vào vế phải: $$2e^{-2n(0{,}03)^2} \le 0{,}05 \implies n \ge \frac{\ln(40)}{2 \times 0{,}0009} \approx 2{.}050$$ mẫu — **điều tuyệt vời là con số 2.050 này hoàn toàn không phụ thuộc vào việc tổng dân số là 100 nghìn hay 100 triệu người.**
 
 Một nhà khoa học dữ liệu chín chắn không dừng ở mẹo vặt "$$n=30$$ là đủ". Họ nêu rõ giả thiết, dùng bất đẳng thức tập trung, bootstrap hoặc sai số chuẩn vững, và luôn nhớ rằng "thêm dữ liệu" không tự xóa được sai lệch chọn mẫu hay dịch chuyển phân phối.
 
@@ -252,7 +223,7 @@ Một nhà khoa học dữ liệu chín chắn không dừng ở mẹo vặt "$$
 
 Xem [3B1B Bayes](https://www.youtube.com/watch?v=HZGCoVF3YvM) và [Veritasium — The Bayesian trap](https://www.youtube.com/watch?v=R13BD8qKeTg) trước phần suy diễn.
 
-- **Thói quen Bayes:** luôn ghi ra tỷ lệ nền (base rate); tỉ số odds hậu nghiệm = tỉ số odds tiên nghiệm × tỉ số hợp lý.
+- **Thói quen Bayes:** luôn ghi ra tỷ lệ nền (base rate); tỷ số odds hậu nghiệm = tỷ số odds tiên nghiệm × tỷ số hợp lý.
 - **LLN và CLT:** LLN nói trung bình mẫu ổn định dần; CLT nói *dao động* của nó (sau khi chuẩn hóa) có dạng phân phối chuẩn.
 - **Rủi ro trong học máy** là một kỳ vọng; sai số trên tập huấn luyện chỉ là một giá trị mẫu của kỳ vọng đó.
 
@@ -268,33 +239,7 @@ Xem [3B1B Bayes](https://www.youtube.com/watch?v=HZGCoVF3YvM) và [Veritasium �
 
 ---
 
-## Nguồn video (gói math-video-researcher)
-
-Dùng video để **định hướng và trực giác**, không thay chứng minh hay tài liệu chuẩn. Chi tiết xếp hạng: `research/video-research/probability-data-science/`.
-
-**Thứ tự xem gợi ý**
-
-1. **CORE** — 3Blue1Brown — Bayes theorem (the geometry of Bayesian update): [https://www.youtube.com/watch?v=HZGCoVF3YvM](https://www.youtube.com/watch?v=HZGCoVF3YvM).
-2. **FOUNDATION** — 3Blue1Brown — Binomial distributions &#124; Probabilities of probabilities: [https://www.youtube.com/watch?v=8idr1WZ1A7Q](https://www.youtube.com/watch?v=8idr1WZ1A7Q).
-3. **FOUNDATION** — Harvard Stat 110 (Blitzstein) — course / lecture portal: [https://stat110.net/](https://stat110.net/).
-4. **FOUNDATION** — Harvard Stat 110 YouTube playlist: [https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo](https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo).
-5. **ORIENTATION / hygiene** — Veritasium — The Bayesian trap (base rates): [https://www.youtube.com/watch?v=R13BD8qKeTg](https://www.youtube.com/watch?v=R13BD8qKeTg).
-6. **ORIENTATION** — Khan Academy — Central limit theorem overview: [https://www.youtube.com/watch?v=YAlJCEDH2uY](https://www.youtube.com/watch?v=YAlJCEDH2uY).
-
-Danh mục URL đầy đủ: `research/video-research/probability-data-science/references.md`.
-
-
-### Transcript & frames (batch extract)
-
-Transcript caption và unit theo thời gian: `research/video-research/probability-data-science/transcripts/` · trạng thái: `research/video-research/probability-data-science/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Frame mẫu video]({{ site.baseurl }}/img/video_research/nonflagships/probability-data-science_HZGCoVF3YvM_thumb.jpg)
-
-*Hình. Frame mẫu từ video chính của gói (xem pack cho timestamp).*
-
 ## Tài liệu
-
-Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): `research/video-research/probability-data-science/references.md`.
 
 ### Video (lộ trình chính)
 
@@ -321,15 +266,8 @@ Danh mục URL đầy đủ (mọi link tìm được khi nghiên cứu video): 
 
 ### Trong tuyển tập
 
-15. Bài liên quan: [Đại số tuyến tính]({{ site.baseurl }}/contents/vi/chapter03/03_03_Linear_Algebra_AI/), [Tối ưu]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/), [Lý thuyết ML]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/). Gói: `research/video-research/probability-data-science/`.
-
-## Hướng đi tiếp
-
-- [Lý thuyết số → Mật mã]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/) hoặc [Tối ưu]({{ site.baseurl }}/contents/vi/chapter03/03_07_Optimization_Operations_AI/).  
-- Tự viết lại ý chính của bài trong một đoạn văn, và ghi ra một câu hỏi bạn vẫn còn thắc mắc.
-
 ## Video tham khảo
 
 - **Xem trước**: [Bayes theorem, the geometry of changing beliefs](https://www.youtube.com/watch?v=HZGCoVF3YvM) (3Blue1Brown, tiếng Anh). Giải thích công thức Bayes bằng hình học, với ví dụ về tỷ lệ nền. Nên xem trước khi đọc §5 và §7.
 - [The Bayesian Trap](https://www.youtube.com/watch?v=R13BD8qKeTg) (Veritasium, tiếng Anh). Ví dụ xét nghiệm bệnh cho thấy trực giác dễ sai khi bỏ qua tỷ lệ nền, và cách suy nghĩ theo Bayes. Hợp với §7.
-- [Binomial distributions &#124; Probabilities of probabilities, part 1](https://www.youtube.com/watch?v=8idr1WZ1A7Q) (3Blue1Brown, tiếng Anh). Dùng phân phối nhị thức để so sánh các đánh giá có số lượt khác nhau. Góc nhìn bổ sung cho §1 và §5.
+- [Binomial distributions &#124; Probabilities of probabilities, part 1](https://www.youtube.com/watch?v=8idr1WZ1A7Q) (3Blue1Brown, tiếng Anh). Dùng phân phối nhị thức để so sánh các đánh giá có số lượt khác nhau. Cách tiếp cận bổ sung cho §1 và §5.

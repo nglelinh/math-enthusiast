@@ -8,40 +8,9 @@ categories:
 - chapter03
 lesson_type: required
 ---
-
 When you ask a large language model a question and get a fluent reply one second later, what is actually happening inside those thousands of humming GPU chips? The machine is not “reading English” or “picturing scenes” the way humans imagine. The one operation it executes trillions of times per second is **multiplying huge tables of numbers**, adding a shift vector, bending the result with a simple nonlinearity, and repeating the cycle dozens of times.
 
 From Netflix movie recommendations and smartphone face unlock to hundred-billion-parameter Transformers, every modern AI system speaks the same nineteenth-century mathematical language: **vectors, matrices, and linear maps**. This lecture shows how linear algebra becomes the geometric skeleton of AI—and where calculus, probability, and optimization step in to finish the job.
-
----
-
-## Key ideas: What Is Linear Algebra and What Does It Study?
-
-Many students first meet linear algebra as a mechanical course on determinants and Gaussian elimination, then forget it after finals. At its heart, **linear algebra** is the mathematics of **high-dimensional geometry** and **transformations that preserve straight lines** (linear maps), organized around **four main parts**:
-
-1. **Vector Spaces & Coordinates:** Representing any complex object—an image, an audio clip, a sentence, a user profile—as a point in $$\mathbb{R}^d$$ so we can add, scale, and measure distances.
-2. **Matrices as Geometric Transformations:** Instead of viewing a matrix $$W$$ as a static grid of numbers, view it as a machine that *rotates, stretches, shears, or projects* an entire cloud of data into coordinates where classes become separable.
-3. **Inner Products & Orthogonality:** Defining *angles* and *similarity* in thousands of dimensions—powering vector search, Transformer attention scores, and least-squares projections.
-4. **Matrix Decompositions (Eigenvalues & SVD):** Extracting the dominant “backbone axes” of a transformation or massive dataset to compress information, denoise signals, and diagnose dynamical stability.
-
-In short: **GPUs excel at parallel addition and multiplication on arrays.** Linear algebra is the bridge turning messy sensory data into clean high-dimensional geometry.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Interpret examples as vectors and datasets as matrices; interpret similarity via inner products and norms.
-- Explain a linear layer $$x\mapsto Wx+b$$ and why composition of linear maps collapses without nonlinearities.
-- State what the **singular value decomposition (SVD)** and **PCA** reveal (principal directions, compression, low-rank structure).
-- Connect training to multivariable calculus: loss as a function of parameters, gradients, and chain rule (backprop).
-- Describe convolution and attention as structured linear (or bilinear) operations.
-- Avoid “AI is magic,” “AI is only statistics,” and “deeper always means smarter linear algebra.”
-
-**Prerequisites.** Matrix multiplication, basic derivatives. Helpful: eigenvalues as “stretch factors along special directions.”
-
-**Related lessons.** [Mathematics of AI (Ch.6)]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/), [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [Probability → data science]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/).
 
 ---
 
@@ -112,12 +81,12 @@ Why can a 2-layer neural network separate patterns that no single straight line 
    - $$x = (1,0) \;\mapsto\; W_1 x + b_1 = (1, 0) \;\xrightarrow{\mathrm{ReLU}}\; h = (1, 0)$$.
    - $$x = (0,1) \;\mapsto\; W_1 x + b_1 = (1, 0) \;\xrightarrow{\mathrm{ReLU}}\; h = (1, 0)$$.
    - $$x = (1,1) \;\mapsto\; W_1 x + b_1 = (2, 1) \;\xrightarrow{\mathrm{ReLU}}\; h = (2, 1)$$.
-   Notice the geometric miracle: **ReLU collapsed the two class-1 points $$(1,0)$$ and $$(0,1)$$ onto the exact same point $$(1,0)$$, while lifting $$(1,1)$$ off the horizontal axis to $$(2,1)$$!**
+   Notice the geometric miracle: **ReLU collapsed the two class-1 points $$(1,0)$$ and $$(0,1)$$ onto the exact same point $$(1,0)$$, while lifting $$(1,1)$$ off the horizontal axis to $$(2,1)$$**
 3. **Layer 2 — A single linear readout now solves it cleanly:** Take $$w_2 = (1, -2)$$ (zero bias) and compute $$y = w_2 h$$:
    - At $$(0,0)$$: $$1(0) - 2(0) = 0$$.
    - At $$(1,0)$$ and $$(0,1)$$: $$1(1) - 2(0) = 1$$.
    - At $$(1,1)$$: $$1(2) - 2(1) = 0$$.
-   **100% exact classification on all four points!**
+   **100% exact classification on all four points.**
 
 **Quick check:** A deep network is not memorizing verbal rules; it is learning a **sequence of geometric folds** that warps entangled input data until a simple flat hyperplane $$w^\top h + b = 0$$ can slice the classes apart at the final layer.
 
@@ -259,33 +228,7 @@ Recommended path: 3Blue1Brown [neural network](https://www.youtube.com/watch?v=a
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and geometric/algorithmic intuition**, not as substitutes for proofs or standards documents. Full ranking and Mode B notes: `research/video-research/linear-algebra-ai/`.
-
-**Recommended order**
-
-1. **ORIENTATION** — 3Blue1Brown — But what is a neural network?: [https://www.youtube.com/watch?v=aircAruvnKk](https://www.youtube.com/watch?v=aircAruvnKk).
-2. **CORE** — 3Blue1Brown — Gradient descent, how neural networks learn: [https://www.youtube.com/watch?v=IHZwWFHWa-w](https://www.youtube.com/watch?v=IHZwWFHWa-w).
-3. **CORE** — 3Blue1Brown — What is backpropagation really doing?: [https://www.youtube.com/watch?v=Ilg3gGewQ5U](https://www.youtube.com/watch?v=Ilg3gGewQ5U).
-4. **FOUNDATION** — 3Blue1Brown — Essence of linear algebra (playlist): [https://www.3blue1brown.com/topics/linear-algebra](https://www.3blue1brown.com/topics/linear-algebra).
-5. **FOUNDATION** — 3Blue1Brown — Essence of linear algebra ch.1 (vectors): [https://www.youtube.com/watch?v=fNk_zzaMoSs](https://www.youtube.com/watch?v=fNk_zzaMoSs).
-6. **FOUNDATION** — MIT OCW 18.06 Strang — Geometry of linear equations: [https://www.youtube.com/watch?v=J7DzL2_Na80](https://www.youtube.com/watch?v=J7DzL2_Na80).
-
-Complete URL bibliography: `research/video-research/linear-algebra-ai/references.md`.
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/linear-algebra-ai/transcripts/` · status: `research/video-research/linear-algebra-ai/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/linear-algebra-ai_aircAruvnKk_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
 ## References
-
-Full URL bibliography from video research (including secondary finds): `research/video-research/linear-algebra-ai/references.md`.
 
 ### Videos (primary path)
 
@@ -313,16 +256,7 @@ Full URL bibliography from video research (including secondary finds): `research
 
 ### In this collection
 
-16. Related lesson: [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/), [Probability]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/), [Math of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/), [High-dimensional geometry]({{ site.baseurl }}/contents/en/chapter06/06_08_High_Dimensional_Geometry/). Pack: `research/video-research/linear-algebra-ai/`.
-
-## Further directions
-
-- Continue to [Probability → Data Science]({{ site.baseurl }}/contents/en/chapter03/03_04_Probability_Data_Science/) for risk and generalization language.  
-- Then [Optimization]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/) for why gradient methods work (and fail).  
-- Future-facing theory: [ML Theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/) and [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/).  
-- Restate the core mechanism of this essay in one paragraph; note one precise question you still have.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [But what is a neural network? &#124; Deep learning chapter 1](https://www.youtube.com/watch?v=aircAruvnKk) — 3Blue1Brown, English. Watch first. “But what is a neural network? &#124; Deep learning chapter 1” orients the lesson’s aim: Interpret examples as vectors and datasets as matrices; interpret similarity via inner products and norms.
 - [Gradient descent, how neural networks learn &#124; Deep Learning Chapter 2](https://www.youtube.com/watch?v=IHZwWFHWa-w) — 3Blue1Brown, English. A second pass once the main claim is in view: Interpret examples as vectors and datasets as matrices; interpret similarity via inner products and norms.

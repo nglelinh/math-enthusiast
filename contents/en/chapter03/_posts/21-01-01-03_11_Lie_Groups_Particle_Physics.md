@@ -7,37 +7,9 @@ lang: en
 categories:
 - chapter03
 ---
-
 In the early 1960s, particle accelerators baffled physicists by churning out dozens of new subatomic particles in what looked like an unruly “particle zoo.” Then in 1962, Murray Gell-Mann arranged those particles according to the **representation theory of a continuous symmetry group called $$SU(3)$$**. Drawing a neat ten-slot classification triangle, he saw nine slots filled by known particles—leaving **one lone empty spot at the bottom vertex**. Purely from $$SU(3)$$ symmetry, Gell-Mann predicted the exact mass, charge, and strangeness of the missing particle (the $$\Omega^-$$). Two years later, Brookhaven National Laboratory discovered the $$\Omega^-$$ right where the mathematics pointed.
 
 That triumph revealed a profound truth: at the deepest level of physics, **symmetry is not mere decoration—symmetry dictates what particles and forces can exist**. This lecture introduces Lie groups, Lie algebras, representations, Noether’s theorem, and gauge symmetries as the mathematical grammar of modern particle physics.
-
----
-
-## Key ideas: What Are Lie Groups and Representation Theory?
-
-When we hear “symmetry,” we often picture a snowflake or a square: rotate by $$90^\circ$$ and it matches itself—a **finite (discrete) symmetry group**. Yet a circle or a sphere can rotate smoothly by *any* continuous angle $$\theta \in [0, 2\pi)$$!
-
-In the late nineteenth century, Norwegian mathematician Sophus Lie fused **algebra** (group multiplication) with **calculus/geometry** (smooth manifolds) to create **Lie theory**, built on **three main parts**:
-
-1. **Lie Groups:** Smooth, continuous families of symmetry transformations—such as 3D rotations $$SO(3)$$ or complex unitary matrices $$SU(n)$$.
-2. **Lie Algebras:** Zoom in infinitesimally close to the identity transformation (tiny angle $$\varepsilon$$). The “instantaneous rotation velocities” form a flat vector space—the **Lie algebra**—equipped with the commutator bracket $$[X, Y] = XY - YX$$ recording whether order of transformations matters.
-3. **Representation Theory:** Realizing an abstract group as concrete **matrices** acting on a vector space $$V$$, then decomposing $$V$$ into indivisible “atomic blocks” (**irreducible representations**)—which in quantum mechanics correspond directly to elementary particle families!
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Define a **Lie group** informally (group + smooth manifold; group operations smooth).
-- Explain why physicists care about **representations**: particles live in representation spaces, not only in the abstract group.
-- State **Noether’s principle** slogan: continuous symmetry ↔ conserved current/charge.
-- Name the Standard Model factors $$U(1)$$, $$SU(2)$$, $$SU(3)$$ and what force/charge each is associated with (hypercharge/EM after mixing, weak isospin, color).
-- Distinguish **global symmetry** from **gauge symmetry** at the level of “redundancy vs physical symmetry” without full BRST.
-- Avoid LO6 traps: “SU(3) means three quarks and nothing else,” “symmetry means the equations look pretty,” “gauge symmetry is just a global phase.”
-
-**Prerequisites.** Matrix multiplication; eigenvalues of Hermitian matrices; complex numbers. [Linear algebra → AI]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/) for matrix culture.
 
 ---
 
@@ -109,7 +81,7 @@ This is **representation theory applied at industrial scale**: once the group an
 
 ### Explanation: Computing a Lie Bracket by Hand and Counting the 12 Force Carriers
 
-“Lie algebras encode non-commuting continuous symmetries” sounds abstract until you multiply two $$3\times 3$$ matrices yourself and watch the third axis pop out!
+“Lie algebras encode non-commuting continuous symmetries” sounds abstract until you multiply two $$3\times 3$$ matrices yourself and watch the third axis pop out.
 
 1. **Compute the commutator $$[L_x, L_y]$$ of 3D rotations ($$\mathfrak{so}(3)$$) by hand:** The infinitesimal generators of 3D rotations around the $$x$$- and $$y$$-axes are:
    $$
@@ -125,14 +97,14 @@ This is **representation theory applied at industrial scale**: once the group an
    $$
    [L_x, L_y] = L_x L_y - L_y L_x = \begin{pmatrix} 0 & -1 & 0 \\ 1 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix} = L_z!
    $$
-   Rotating slightly around $$x$$ then $$y$$ minus $$y$$ then $$x$$ produces a **rotation around the $$z$$-axis**—a 2-line matrix proof of why 3D rotations do not commute (and the exact algebraic heart of quantum angular momentum!).
+   Rotating slightly around $$x$$ then $$y$$ minus $$y$$ then $$x$$ produces a **rotation around the $$z$$-axis**—a 2-line matrix proof of why 3D rotations do not commute (and the exact algebraic heart of quantum angular momentum.).
 
 2. **Count the Standard Model’s 12 force-carrying bosons from Lie algebra dimensions:**
    Promoting a global symmetry $$G$$ to a **local gauge symmetry** $$g(x)$$ introduces one force-carrying gauge field for every basis generator (dimension) of its Lie algebra. For the Standard Model group $$U(1) \times SU(2) \times SU(3)$$:
    - $$\dim \mathfrak{u}(1) = 1$$ (1 photon),
    - $$\dim \mathfrak{su}(2) = 2^2 - 1 = 3$$ (3 weak bosons $$W^+, W^-, Z^0$$ after Higgs symmetry breaking),
    - $$\dim \mathfrak{su}(3) = 3^2 - 1 = 8$$ (8 gluons of the strong force).
-   Total: **$$1 + 3 + 8 = 12$$ gauge bosons**, read straight off the dimension formula $$n^2 - 1$$!
+   Total: **$$1 + 3 + 8 = 12$$ gauge bosons**, read straight off the dimension formula $$n^2 - 1$$
 
 **Quick check:** A Lie group is not the “physical shape” of a particle; it is the **rule of symmetry transformations**, and particles live inside the **representation spaces** acted on by that group.
 
@@ -162,4 +134,4 @@ Particle physics did not invent Lie theory, but it **selected and stressed** rep
 
 1. Hall — *Lie Groups, Lie Algebras, and Representations* (math-first).  
 2. Georgi — *Lie Algebras in Particle Physics* (physics-first).  
-3. Related lesson: [Symmetry]({{ site.baseurl }}/contents/en/chapter04/04_04_Symmetry/), [Gauge as geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/), [Yang–Mills mass gap]({{ site.baseurl }}/contents/en/chapter01/01_10_Yang_Mills_Mass_Gap/), [Linear algebra]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/).  
+3. Related lesson: [Symmetry]({{ site.baseurl }}/contents/en/chapter04/04_04_Symmetry/), [Gauge as geometry]({{ site.baseurl }}/contents/en/chapter06/06_19_Gauge_Geometry_YM/), [Yang–Mills mass gap]({{ site.baseurl }}/contents/en/chapter01/01_10_Yang_Mills_Mass_Gap/), [Linear algebra]({{ site.baseurl }}/contents/en/chapter03/03_03_Linear_Algebra_AI/).
