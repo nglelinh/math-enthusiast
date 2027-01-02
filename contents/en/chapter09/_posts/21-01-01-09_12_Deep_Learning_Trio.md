@@ -7,30 +7,11 @@ lang: en
 categories:
 - chapter09
 ---
-
-In the mid-1990s, submitting a paper on multi-layer neural networks to a premier machine-learning conference often earned a brisk rejection: *"Nonconvex loss, no clean convergence theorems like SVMs, and far too heavy to train!"* Throughout that "neural network winter," three scientists—**Yoshua Bengio**, **Geoffrey Hinton**, and **Yann LeCun**—kept alive a contrarian bet: instead of hand-crafting features by human intuition, stack many nonlinear layers so machines **learn hierarchical representations** directly from raw data.
+In the mid-1990s, submitting a paper on multi-layer neural networks to a premier machine-learning conference often earned a brisk rejection: *"Nonconvex loss, no clean convergence theorems like SVMs, and far too heavy to train."* Throughout that "neural network winter," three scientists—**Yoshua Bengio**, **Geoffrey Hinton**, and **Yann LeCun**—kept alive a contrarian bet: instead of hand-crafting features by human intuition, stack many nonlinear layers so machines **learn hierarchical representations** directly from raw data.
 
 Then came 2012: as massive datasets and GPUs finally caught up with their ideas, AlexNet shattered the ImageNet benchmark and ignited the modern AI era. In **2018**, the trio shared the **A.M. Turing Award** for conceptual and engineering breakthroughs that made **deep neural networks** a critical component of computing (official materials: [amturing.acm.org](https://amturing.acm.org/)).
 
 This lecture clears away the marketing fog around AI to examine the **mathematical engine** underneath: composed nonlinear maps, reverse-mode differentiation on computational graphs, inductive biases of convolutions and attention, and the major theoretical puzzles still wide open. Cross-links: [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/) and [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/).
-
----
-
-## Learning objectives
-
-After this lecture you should be able to write a layer map $$x\mapsto\sigma(Wx+b)$$ and describe a deep net as composition; explain training as empirical risk minimization with gradient-based updates and backpropagation as chain rule on a computational graph; name CNN, RNN/sequence, and transformer inductive biases at slogan level; define representation learning as learning features rather than only hand-crafting them; and rewrite popular deep-learning claims into precise statements about benchmarks, assumptions, or open theory.
-
-**Prerequisites / cross-links.** Vectors/matrices; derivatives as local linear approximation; basic probability. Flagship twins: [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/), [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/), [optimization applications]({{ site.baseurl }}/contents/en/chapter03/03_07_Optimization_Operations_AI/). Chapter hub: [Turing overview]({{ site.baseurl }}/contents/en/chapter09/09_00_Overview/).
-
----
-
-## Key ideas: What Are Deep Learning and Representation Learning?
-
-Strip away the "artificial brain" metaphor, and to a university graduate a deep neural network is the marriage of three familiar mathematical subjects: **Linear Algebra**, **Multivariable Calculus**, and **Stochastic Optimization**.
-
-1. **Hierarchical Representation Learning:** rather than jumping from raw pixels straight to the label `"Cat"`, a deep network composes simple layers $$f(x) = f_L(\dots f_2(f_1(x))\dots)$$. Early layers detect light–dark edges; middle layers assemble edges into ears and eyes; top layers assemble parts into faces. Each layer acts as a **nonlinear coordinate warp** stretching space until tangled data becomes linearly separable at the final layer.
-2. **Backpropagation:** simply the **multivariable chain rule** applied systematically from the scalar loss backward through the computational graph, yielding exact partial derivatives with respect to millions of weights at the same computational cost as a single forward pass.
-3. **Architectural Inductive Bias:** feel the parameter savings with one crisp comparison—on a tiny $$28 \times 28 = 784$$-pixel image, a fully connected layer outputting $$784$$ neurons demands $$784 \times 784 \approx 614{,}656$$ weights! A $$3 \times 3$$ convolutional filter sliding across the entire image uses just **9 shared weights** (plus 1 bias)—nearly a **70,000-fold reduction** by encoding one geometric fact about vision: *"a cat's ear in the top-left corner is still a cat's ear in the bottom-right."*
 
 ---
 
@@ -102,7 +83,7 @@ To see firsthand that neural networks contain zero magic, execute both core calc
 3. **Gradient descent update (learning rate $$\eta = 0.1$$):**
    - $$w_2^{\text{new}} = 1.5 - 0.1 \times 0.5 = \mathbf{1.45}$$,
    - $$w_1^{\text{new}} = 0.5 - 0.1 \times 1.5 = \mathbf{0.35}$$.
-4. **Verify the new forward pass:** $$z_1^{\text{new}} = 0.35 \times 2 = 0.7$$, $$\hat{y}^{\text{new}} = 1.45 \times 0.7 = \mathbf{1.015}$$, new loss $$L^{\text{new}} = \tfrac{1}{2}(0.015)^2 = \mathbf{0.0001125}$$ — down by over **1,100×** in a single step!
+4. **Verify the new forward pass:** $$z_1^{\text{new}} = 0.35 \times 2 = 0.7$$, $$\hat{y}^{\text{new}} = 1.45 \times 0.7 = \mathbf{1.015}$$, new loss $$L^{\text{new}} = \tfrac{1}{2}(0.015)^2 = \mathbf{0.0001125}$$ — down by over **1,100×** in a single step.
 
 **Part B — A $$2\times 2$$ vertical-edge convolution (LeCun's LeNet in miniature).** Given a $$3 \times 3$$ image patch (bright left half = 10, dark right half = 0) and a $$2 \times 2$$ edge-detector kernel $$K$$:
 
@@ -112,7 +93,7 @@ $$
 
 Slide $$K$$ across all four $$2 \times 2$$ windows of $$X$$ and sum elementwise products:
 - Top-left: $$10(1)+10(-1)+10(1)+10(-1) = 0$$ (flat region, no edge).
-- Top-right: $$10(1)+0(-1)+10(1)+0(-1) = \mathbf{20}$$ (strong vertical edge!).
+- Top-right: $$10(1)+0(-1)+10(1)+0(-1) = \mathbf{20}$$ (strong vertical edge.).
 - Bottom-left: $$0$$; bottom-right: $$\mathbf{20}$$.
 
 The resulting feature map is $$\begin{pmatrix} 0 & 20 \\ 0 & 20 \end{pmatrix}$$: using just **4 shared weights**, the filter automatically flags the vertical light–dark boundary wherever it appears.
@@ -220,35 +201,9 @@ Next-token prediction and related pretext tasks turn raw sequences into training
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as proof substitutes. Full ranking and notes: `research/video-research/deep-learning-trio/`.
-
-**From the research pack (must-know slogans)**
-
-- Turing 2018: conceptual and engineering foundations of deep neural networks.
-- Backprop culture, CNNs (LeCun), deep belief / representation learning (Hinton), sequence/attention lineage (Bengio school).
-- Not a mathematical completeness theorem for AI; empirical + theoretical research program.
-- Hinton later Nobel Physics 2024 (separate honor).
-
-**Recommended order**
-
-
-**Official / primary written hubs**
-
-- Hinton Turing: https://amturing.acm.org/award_winners/hinton_4791679.cfm  
-- LeCun Turing: https://amturing.acm.org/award_winners/lecun_6017366.cfm  
-- Bengio Turing: https://amturing.acm.org/award_winners/bengio_3406375.cfm  
-- Valiant PAC (learning theory ancestor): https://amturing.acm.org/award_winners/valiant_2612174.cfm  
-
-Complete URL bibliography: `research/video-research/deep-learning-trio/references.md`.
-
 ## References
 
-
 ### Video research pack (all URLs)
-
-Complete list: `research/video-research/deep-learning-trio/references.md`.
 
 1. Hinton Turing — https://amturing.acm.org/award_winners/hinton_4791679.cfm  
 2. LeCun Turing — https://amturing.acm.org/award_winners/lecun_6017366.cfm  
@@ -259,7 +214,6 @@ Complete list: `research/video-research/deep-learning-trio/references.md`.
 7. Wikipedia — Convolutional neural network — https://en.wikipedia.org/wiki/Convolutional_neural_network  
 8. Valiant PAC (learning theory ancestor) — https://amturing.acm.org/award_winners/valiant_2612174.cfm  
 9. Related lessons: Ch.6 Math of AI — contents/en/chapter06/  
-10. Research pack folder: `research/video-research/deep-learning-trio/`.
 
 1. ACM Turing Award 2018 — Bengio, Hinton, LeCun — [amturing.acm.org](https://amturing.acm.org/).  
 2. Canonical surveys/textbooks: Goodfellow–Bengio–Courville *Deep Learning*; historical LeNet papers; modern transformer paper as primary source for attention architecture.  
@@ -267,15 +221,7 @@ Complete list: `research/video-research/deep-learning-trio/references.md`.
 
 ---
 
-## Further directions
-
-- Reproduce a tiny autodiff example by hand (two layers, one loss).  
-- Read one section of Goodfellow et al. on regularization and compare to ML theory bounds.  
-- Track a scaling-law paper and separate fit curves from causal claims about intelligence.  
-- After Pearl: write when a recommender system’s offline accuracy misleads under intervention.  
-- Next: [Wigderson]({{ site.baseurl }}/contents/en/chapter09/09_13_Wigderson_Complexity/)—randomness and proofs, a different Turing mountain.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [ACM A.M. Turing Award 2018: Yoshua Bengio, Yan Lecun and Geoffrey Hinton](https://www.youtube.com/watch?v=HzilDIhWhrE) — Association for Computing Machinery (ACM), English. Watch first. “ACM A.M. Turing Award 2018: Yoshua Bengio, Yan Lecun and Geoffrey Hinton” orients the lesson’s aim: After this lecture you should be able to write a layer map $$x\mapsto\sigma(Wx+b)$$ and describe a deep net as composition; explain training as empirical risk minimization with gradien…
 - [Geoffrey Hinton and Yann LeCun, 2018 ACM A.M. Turing Award Lecture "The Deep Learning Revolution"](https://www.youtube.com/watch?v=VsnQf7exv5I) — Association for Computing Machinery (ACM), English. A second pass once the main claim is in view: After this lecture you should be able to write a layer map $$x\mapsto\sigma(Wx+b)$$ and describe a deep net as composition; explain training as empirical risk minimization with gradien…

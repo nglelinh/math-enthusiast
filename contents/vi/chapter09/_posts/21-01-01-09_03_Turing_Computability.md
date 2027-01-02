@@ -7,37 +7,9 @@ lang: vi
 categories:
 - chapter09
 ---
-
 Năm 1928, nhà toán học vĩ đại David Hilbert đứng trước Đại hội Toán học Quốc tế với một giấc mơ lạc quan: liệu có tồn tại một **thủ tục máy móc** — thứ mà bất kỳ ai làm theo từng bước mù quáng cũng thực hiện được — để nhập vào một phát biểu toán học bất kỳ rồi nhận ra câu trả lời dứt khoát *Đúng* hay *Sai* không? Người Đức gọi đó là **Entscheidungsproblem** (Bài toán Quyết định). Tám năm sau, năm **1936**, khi chưa có chiếc máy tính điện tử hiện đại nào ra đời, chàng trai 23 tuổi **Alan Turing** đã khép lại giấc mơ ấy bằng bài báo kinh điển *On Computable Numbers, with an Application to the Entscheidungsproblem*.
 
 Turing không ngồi chế tạo một chiếc máy tính xách tay. Ông làm một việc toán học táo bạo hơn nhiều: lần đầu tiên **định nghĩa chặt chẽ** thế nào là một "thủ tục tính toán hữu hạn bước" thông qua mô hình chiếc máy dùng băng giấy, xây dựng **máy phổ quát** (hạt nhân của khái niệm phần mềm ngày nay), rồi chứng minh bằng một cú lật đường chéo cực kỳ sắc bén rằng **Bài toán Dừng là không thể giải quyết được bằng bất kỳ thuật toán nào**. Cùng thời điểm đó, Alonzo Church (với phép tính lambda), Kleene và Post cũng đi tới đúng cùng một lớp hàm — hội tụ thành **Luận đề Church–Turing**. Bài học này đi theo dấu chân ý tưởng năm 1936 ấy, nối sang đường chéo Cantor, bất toàn Gödel và ranh giới với P vs NP. Liên kết: [Giải Turing là gì?]({{ site.baseurl }}/contents/vi/chapter09/09_02_What_Is_Turing_Award/), [Định lý bất toàn Gödel]({{ site.baseurl }}/contents/vi/chapter05/05_04_Godel_Incompleteness/), [Đường chéo Cantor]({{ site.baseurl }}/contents/vi/chapter05/05_03_Cantor_Diagonal/), [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/).
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Mô tả máy Turing ở mức thành phần (băng, đầu đọc–ghi, trạng thái hữu hạn, bảng chuyển) và giải thích vì sao mô hình cố ý thô.  
-- Phát biểu ý **máy phổ quát** và liên hệ với “phần mềm chạy trên phần cứng.”  
-- Phát biểu **bài toán dừng** và phác thảo ý tưởng chứng minh bất khả quyết định bằng đường chéo.  
-- Phân biệt **không tính được / không quyết định được** với **khó tính (NP-khó)** và với **bất toàn logic**.  
-- Nêu luận đề Church–Turing như tuyên bố mô hình, không như định lý trong ZFC theo nghĩa thông thường.  
-- Tránh nhầm: “máy Turing chậm nên vô dụng,” “mọi thứ toán học đều quyết định được,” “bất khả quyết định = chưa tìm ra thuật toán.”
-
-**Tiên quyết.** Quen ý thuật toán như quy trình hữu hạn bước; số nguyên và xâu bit; đọc được ký hiệu tập hợp cơ bản. Không cần đã học ôtômat hình thức; ta ở mức ý tưởng. Toán rời rạc ở mức quan hệ và hàm là đủ.
-
----
-
-## Kiến thức cần nhớ: Lý thuyết tính toán được (Computability Theory) là gì và nghiên cứu những gì?
-
-Khi lập trình, bạn có bao giờ tự hỏi: *Tại sao không ai viết nổi một công cụ kiểm tra mã nguồn (linter) có thể đảm bảo 100% rằng bất kỳ chương trình Python nào đưa vào sẽ không bao giờ bị treo vào vòng lặp vô hạn?* Câu trả lời không phải vì lập trình viên chưa đủ giỏi hay máy tính chưa đủ nhanh — mà là một **định luật bất khả thi** của **Lý thuyết tính toán được (Computability Theory / Recursion Theory)**.
-
-Ngành toán học này nghiên cứu một câu hỏi cực kỳ trong sáng: **nếu cho bạn thời gian và bộ nhớ lớn tùy ý (miễn là hữu hạn), bài toán nào có thuật toán giải và bài toán nào tuyệt đối không có?**
-- Để trả lời *"Có"*, bạn chỉ cần viết ra một chương trình.
-- Để trả lời *"Không"*, bạn bắt buộc phải có một **mô hình toán học** định nghĩa thế nào là "mọi chương trình có thể có" — và **máy Turing** chính là mô hình chuẩn mực đó.
-
-Hãy hình dung một ví dụ siêu nhỏ về máy Turing để thấy nó giản dị đến mức nào: muốn kiểm tra xem một chuỗi nhị phân (như `10110`) có chứa số lẻ bit `1` hay không, máy chỉ cần **2 trạng thái** (`Chẵn` và `Lẻ`). Đầu đọc trượt từ trái sang phải từng ô một: cứ gặp `1` thì đổi trạng thái `Chẵn ↔ Lẻ`, gặp `0` thì giữ nguyên; đến ô trống cuối chuỗi, nếu đang ở trạng thái `Lẻ` thì báo *Chấp nhận*, ngược lại báo *Từ chối*. Kỳ diệu ở chỗ, chỉ cần thêm nhiều trạng thái hơn và cho phép đầu đọc quay lại ghi đè lên băng, cỗ máy thô sơ ấy có thể mô phỏng **mọi siêu máy tính trên hành tinh**!
 
 ---
 
@@ -64,7 +36,7 @@ Hãy theo dõi từng nhịp đồng hồ trên dải băng chứa `1011_` (đ�
 1. `TìmCuối` trượt qua hết 4 bit đến ô trống `_`, lùi về bit cuối: `101[1]` (trạng thái `CộngNhớ`).
 2. Đọc `1` → ghi `0`, lùi trái: `10[1]0` (vẫn `CộngNhớ`).
 3. Đọc `1` → ghi `0`, lùi trái: `1[0]00` (vẫn `CộngNhớ`).
-4. Đọc `0` → ghi `1`, dừng: `1100` ($$12_{10}$$) — **chính xác 100%!**
+4. Đọc `0` → ghi `1`, dừng: `1100` ($$12_{10}$$) — **chính xác 100%.**
 
 Mô hình cố ý nghèo nàn về kỹ thuật — không cache, không GPU — nhưng giàu về nguyên lý: mọi thuật toán viết bằng Python hay C++ đều mô phỏng được bằng máy Turing. Đó là điểm mạnh toán học: tính **không quyết định được** là giới hạn bản chất, không phụ thuộc ngôn ngữ lập trình.
 
@@ -107,13 +79,13 @@ Hãy tưởng tượng ta liệt kê tất cả các chương trình hợp lệ 
 Dưới đây là mạch lập luận 4 bước khiến cỗ máy tiên tri $$H$$ không bao giờ có thể tồn tại:
 
 1. **Giả sử phản chứng có tiên tri $$H$$:** giả sử tồn tại chương trình $$H(\langle M\rangle, x)$$ luôn dừng và in `1` nếu $$M(x)$$ dừng, in `0` nếu $$M(x)$$ lặp vô hạn (tức là $$H$$ điền được chính xác toàn bộ bảng trên).
-2. **Dựng máy nghịch đảo $$D$$ lật ngược đường chéo:** nhận đầu vào là mã nguồn $$\langle M\rangle$$, máy $$D$$ gọi $$H(\langle M\rangle, \langle M\rangle)$$ để xem ô trên đường chéo chính, rồi làm **ngược lại hoàn toàn**: nếu $$H$$ báo `Dừng` thì $$D$$ cố tình chạy vòng lặp vô hạn; nếu $$H$$ báo `Lặp` thì $$D$$ lập tức `Dừng`!
+2. **Dựng máy nghịch đảo $$D$$ lật ngược đường chéo:** nhận đầu vào là mã nguồn $$\langle M\rangle$$, máy $$D$$ gọi $$H(\langle M\rangle, \langle M\rangle)$$ để xem ô trên đường chéo chính, rồi làm **ngược lại hoàn toàn**: nếu $$H$$ báo `Dừng` thì $$D$$ cố tình chạy vòng lặp vô hạn; nếu $$H$$ báo `Lặp` thì $$D$$ lập tức `Dừng`.
 3. **Đặt chính $$D$$ vào làm đầu vào cho $$D$$ (ô đường chéo $$D(\langle D\rangle)$$):** vì $$D$$ cũng là một chương trình hợp lệ, nó phải xuất hiện đâu đó ở một hàng trong bảng. Nhưng tại ô $$(D, \langle D\rangle)$$:
-   - Nếu $$D(\langle D\rangle)$$ **dừng**, thì theo định nghĩa, $$H$$ phải báo `Dừng` → buộc $$D$$ phải **lặp vô hạn** (mâu thuẫn!).
-   - Nếu $$D(\langle D\rangle)$$ **lặp vô hạn**, thì $$H$$ phải báo `Lặp` → buộc $$D$$ phải **dừng** (mâu thuẫn!).
+   - Nếu $$D(\langle D\rangle)$$ **dừng**, thì theo định nghĩa, $$H$$ phải báo `Dừng` → buộc $$D$$ phải **lặp vô hạn** (mâu thuẫn.).
+   - Nếu $$D(\langle D\rangle)$$ **lặp vô hạn**, thì $$H$$ phải báo `Lặp` → buộc $$D$$ phải **dừng** (mâu thuẫn.).
 4. **Kết luận:** mâu thuẫn chỉ có thể đến từ giả định ban đầu — chương trình tiên tri $$H$$ **tuyệt đối không tồn tại**.
 
-**Kiểm tra nhanh.** Chú ý sự giống nhau kỳ diệu với **đường chéo Cantor** (chứng minh số thực không đếm được) và **định lý bất toàn Gödel** (câu tự tham chiếu "tôi không chứng minh được"): cả ba đều dùng chung một động tác lật ngược trên đường chéo để thoát khỏi mọi danh sách bao trùm!
+**Kiểm tra nhanh.** Chú ý sự giống nhau đáng chú ý với **đường chéo Cantor** (chứng minh số thực không đếm được) và **định lý bất toàn Gödel** (câu tự tham chiếu "tôi không chứng minh được"): cả ba đều dùng chung một động tác lật ngược trên đường chéo để thoát khỏi mọi danh sách bao trùm.
 
 ---
 
@@ -127,12 +99,12 @@ Video dài khoảng 2 phút 31 giây (có thuyết minh tiếng Việt giọng A
 
 ## 4. Họ hàng bất khả quyết định
 
-Một khi bài toán dừng không quyết định được, hàng loạt bài toán khác **quy về** nó (reduction theo nghĩa tính được): nếu ta quyết định được bài $$A$$ thì ta quyết định được bài dừng—do đó $$A$$ cũng không quyết định được. (Định lý Rice thậm chí còn khái quát hóa mạnh mẽ: *mọi* tính chất không tầm thường về hành vi vào–ra của chương trình đều không quyết định được!)
+Một khi bài toán dừng không quyết định được, hàng loạt bài toán khác **quy về** nó (reduction theo nghĩa tính được): nếu ta quyết định được bài $$A$$ thì ta quyết định được bài dừng—do đó $$A$$ cũng không quyết định được. (Định lý Rice thậm chí còn khái quát hóa hiệu quả: *mọi* tính chất không tầm thường về hành vi vào–ra của chương trình đều không quyết định được.)
 
 Một số ví dụ cổ điển (nêu ở mức ý tưởng):
 
 - **Bài toán trống (emptiness)** cho một số lớp máy/chương trình đủ mạnh: “chương trình có bao giờ chấp nhận input nào không?”  
-- **Bài toán tương đương** chương trình: “hai chương trình có cùng hành vi trên mọi input không?” (đây là lý do không thể có trình tối ưu hóa mã nguồn hoàn hảo tuyệt đối!).  
+- **Bài toán tương đương** chương trình: “hai chương trình có cùng hành vi trên mọi input không?” (đây là lý do không thể có trình tối ưu hóa mã nguồn hoàn hảo tuyệt đối.).  
 - **Bài toán dừng với input rỗng.**  
 - Trong logic: tính thỏa mãn của một số lớp công thức đủ biểu đạt (liên hệ Entscheidungsproblem).  
 - Trong hình học rời rạc: **lát Wang** toàn phẳng—Berger chứng minh bất khả quyết định bằng cách nhúng mô phỏng tính toán vào quy tắc màu cạnh; xem hương vị ở [Lát gạch]({{ site.baseurl }}/contents/vi/chapter04/04_10_Tilings/).
@@ -182,7 +154,6 @@ Gödel và Turing họ hàng đường chéo nhưng **không đồng nhất**. G
 
 Video gợi ý: [https://www.youtube.com/watch?v=macM_MtS_w4](https://www.youtube.com/watch?v=macM_MtS_w4) (Computerphile, về Turing và bài toán dừng). Hãy dùng video để làm quen với bối cảnh, không dùng thay cho chứng minh.
 
-
 ![Frame mẫu video]({{ site.baseurl }}/img/video_research/nonflagships/turing-computability_macM_MtS_w4_thumb.jpg)
 
 *Hình. Khung hình mẫu từ video trên.*
@@ -202,15 +173,7 @@ Video gợi ý: [https://www.youtube.com/watch?v=macM_MtS_w4](https://www.youtub
 1. Turing, A. M. (1936). On computable numbers, with an application to the Entscheidungsproblem. *Proc. London Math. Soc.*  
 2. Sipser, M. *Introduction to the Theory of Computation*: chương về máy Turing và tính không quyết định được.  
 3. [Cantor đường chéo]({{ site.baseurl }}/contents/vi/chapter05/05_03_Cantor_Diagonal/); [Gödel]({{ site.baseurl }}/contents/vi/chapter05/05_04_Godel_Incompleteness/); [Lát gạch]({{ site.baseurl }}/contents/vi/chapter04/04_10_Tilings/).  
-4. Soare, R. *Turing Computability*: góc nhìn hiện đại về lý thuyết đệ quy (đọc thêm).
-
----
-
-## Hướng đi tiếp
-
-- Viết một đoạn nối 1936 với câu hỏi hiệu quả ở [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/): cùng “thuật toán,” khác tầng tài nguyên.  
-- Tiếp: [Cook, Karp và NP-đầy đủ]({{ site.baseurl }}/contents/vi/chapter09/09_04_Cook_Karp_NP/).  
-- Ôn [Giải Turing là gì?]({{ site.baseurl }}/contents/vi/chapter09/09_02_What_Is_Turing_Award/) để nhớ vì sao citation nhấn “nền tảng” hơn “gadget.”
+4. Soare, R. *Turing Computability*: cách tiếp cận hiện đại về lý thuyết đệ quy (đọc thêm).
 
 ---
 

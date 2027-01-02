@@ -7,43 +7,11 @@ lang: en
 categories:
 - chapter09
 ---
-
-In 1962, Addison-Wesley invited a twenty-four-year-old graduate student named **Donald E. Knuth** to write a slim book on compilers. Knuth accepted, sketched an outline—and promptly realized that before explaining compilers, someone needed to build a rigorous mathematical foundation for *counting steps*, *proving correctness*, and *comparing the speed* of fundamental algorithms. That "slim book" grew into the legendary multi-volume encyclopedia **The Art of Computer Programming (TAOCP)**, still in progress more than sixty years later; when galley proofs came back looking ugly, Knuth even paused his books for nearly a decade to invent **TeX**—the mathematical typesetting system academia still relies on every day!
+In 1962, Addison-Wesley invited a twenty-four-year-old graduate student named **Donald E. Knuth** to write a slim book on compilers. Knuth accepted, sketched an outline—and promptly realized that before explaining compilers, someone needed to build a rigorous mathematical foundation for *counting steps*, *proving correctness*, and *comparing the speed* of fundamental algorithms. That "slim book" grew into the legendary multi-volume encyclopedia **The Art of Computer Programming (TAOCP)**, still in progress more than sixty years later; when galley proofs came back looking ugly, Knuth even paused his books for nearly a decade to invent **TeX**—the mathematical typesetting system academia still relies on every day.
 
 Awarded the **ACM A.M. Turing Award in 1974** at age 36 (official materials: [amturing.acm.org](https://amturing.acm.org/)), Knuth elevated programming from ad-hoc craft into **mathematical analysis**. If Cook and Karp taught the world a language for **hardness**, Knuth taught the world a language for **cost**. Programs became objects of recurrences, generating functions, asymptotic expansions, and average-case models—subject to the same proof standards one expects in combinatorics or analytic number theory.
 
 This lecture traces that cultural and mathematical shift: big-$$O$$ discipline, MIX/MMIX as pedagogical machines, combinatorial algorithms as theorem territory, and **literate programming**. The lasting takeaway: **analysis is not code golf**.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Explain what **analysis of algorithms** means beyond “I timed it on my laptop.”
-- Use **big-$$O$$, $$\Theta$$, $$\Omega$$** as statements about asymptotic growth, not fashion labels.
-- Describe Knuth’s role via **TAOCP** and the idea of a rigorous algorithmic encyclopedia.
-- State why a simplified machine model (MIX/MMIX) helps count operations honestly.
-- Distinguish **worst-case**, **average-case**, and empirical benchmarking.
-- Separate constant-factor micro-optimizations from asymptotic understanding.
-- Connect algorithmic analysis to discrete math and to complexity’s coarser P vs NP lens.
-
-**Prerequisites.** Sums and recurrences at calculus/discrete-math level; comfort with loops and arrays as mental models. No prior reading of TAOCP is assumed.
-
-**Cross-links.** [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/); [Cook–Karp NP-completeness]({{ site.baseurl }}/contents/en/chapter09/09_04_Cook_Karp_NP/); [graph theory & networks]({{ site.baseurl }}/contents/en/chapter03/03_06_Graph_Theory_Networks/); [complexity theory]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/).
-
----
-
-## Key ideas: What Is Analysis of Algorithms and What Does It Study?
-
-When you time a script on your laptop and see `0.2 seconds`, that number is entangled with your CPU, compiler, cache, and one specific test input. **Analysis of Algorithms** frees us from hardware accidents by turning runtime into a **mathematical function** $$T(n)$$ of input size $$n$$.
-
-The field draws directly on the sharpest tools of **Combinatorics and Asymptotic Analysis**:
-1. **Recurrence Relations:** breaking a problem of size $$n$$ into smaller subproblems (e.g., Mergesort satisfies $$T(n) = 2T(n/2) + \Theta(n)$$, yielding $$T(n) = \Theta(n\log n)$$).
-2. **Generating Functions & Harmonic Numbers:** in average-case analyses of Quicksort or hash tables, the harmonic number $$H_n = \sum_{k=1}^n \frac{1}{k} = \ln n + \gamma + O(1/n)$$ appears everywhere—Knuth's hallmark *analytic combinatorics* style, pinning down not just $$O(n\log n)$$ but the exact leading constant $$2n\ln n \approx 1.386\, n\log_2 n$$ comparisons!
-3. **Information-Theoretic Lower Bounds:** telling us when an algorithm has hit the *logical speed limit*. Classic example: $$n$$ elements have $$n!$$ possible orderings; each yes/no comparison cuts the remaining possibilities at most in half, so any decision tree needs height at least $$\log_2(n!) \approx n\log_2 n - 1.44n$$. Thus *every* comparison-based sort must take $$\Omega(n\log n)$$.
-
-One concrete comparison shows why asymptotic order beats hardware upgrades: for $$n = 1{,}000{,}000$$ records, Insertion Sort ($$O(n^2)$$) needs roughly $$5 \times 10^{11}$$ comparisons (minutes to hours), while Mergesort ($$O(n\log_2 n)$$) needs about $$2 \times 10^7$$—**25,000 times faster** on the exact same computer!
 
 ---
 
@@ -117,7 +85,7 @@ $$
 2(4+1)\cdot\frac{25}{12} - 4(4) = \frac{250}{12} - \frac{192}{12} = \frac{58}{12} = \frac{29}{6} \approx 4.83!
 $$
 
-An exact fraction-for-fraction match! And since $$H_n \approx \ln n$$, we see immediately that Quicksort averages $$2n\ln n \approx 1.386\, n\log_2 n$$ comparisons—within 39% of the information-theoretic lower bound $$\log_2(n!)$$.
+An exact fraction-for-fraction match. And since $$H_n \approx \ln n$$, we see immediately that Quicksort averages $$2n\ln n \approx 1.386\, n\log_2 n$$ comparisons—within 39% of the information-theoretic lower bound $$\log_2(n!)$$.
 
 ### Explanation: Knuth's Four-Step Method for Analyzing an Algorithm
 
@@ -209,41 +177,9 @@ For Math Enthusiast, Knuth is a bridge character: the same student who loves ele
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as proof substitutes. Full ranking and notes: `research/video-research/knuth-algorithms/`.
-
-**From the research pack (must-know slogans)**
-
-- Knuth Turing 1974: analysis of algorithms; *The Art of Computer Programming*; TeX.
-- Literate programming; rigorous average/worst-case analysis culture.
-- Algorithms as mathematical objects with exact counts, not only asymptotics.
-
-**Recommended order**
-
-1. **Orientation** — YouTube search: Knuth Christmas tree lecture / interviews: [https://www.youtube.com/watch?v=PUJ_XdmSDZw](https://www.youtube.com/watch?v=PUJ_XdmSDZw).  
-
-**Official / primary written hubs**
-
-- Knuth Turing page: https://amturing.acm.org/award_winners/knuth_1013846.cfm  
-
-Complete URL bibliography: `research/video-research/knuth-algorithms/references.md`.
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/knuth-algorithms/transcripts/` · status: `research/video-research/knuth-algorithms/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/knuth-algorithms_PUJ_XdmSDZw_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
 ## References
 
-
 ### Video research pack (all URLs)
-
-Complete list: `research/video-research/knuth-algorithms/references.md`.
 
 1. Knuth Turing page — https://amturing.acm.org/award_winners/knuth_1013846.cfm  
 2. Wikipedia — Donald Knuth — https://en.wikipedia.org/wiki/Donald_Knuth  
@@ -254,7 +190,6 @@ Complete list: `research/video-research/knuth-algorithms/references.md`.
 7. Wikipedia — Literate programming — https://en.wikipedia.org/wiki/Literate_programming  
 8. YouTube search: Knuth Christmas tree lecture / interviews — https://www.youtube.com/watch?v=PUJ_XdmSDZw  
 9. ACM DL Knuth materials — https://dl.acm.org/  
-10. Research pack folder: `research/video-research/knuth-algorithms/`.
 
 1. ACM Turing Award — Donald E. Knuth (1974): [amturing.acm.org](https://amturing.acm.org/).  
 2. D. Knuth, *The Art of Computer Programming*, Vols. 1–4A (and fascicles)—primary monument.  
@@ -265,14 +200,7 @@ Complete list: `research/video-research/knuth-algorithms/references.md`.
 
 ---
 
-## Further directions
-
-- Work through one TAOCP section (e.g. insertion sort analysis or binary tree properties) and rewrite the main theorem in your own notation.  
-- Learn the Master Theorem for divide-and-conquer recurrences and apply it to three algorithms.  
-- Explore Flajolet–Sedgewick analytic combinatorics for average-case generatingfunctionology.  
-- Next: [Public-Key Cryptography: Diffie, Hellman, and RSA]({{ site.baseurl }}/contents/en/chapter09/09_06_Public_Key_Crypto/).
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Stanford Lecture - Dancing Cells, Dr. Donald Knuth I 2023](https://www.youtube.com/watch?v=PUJ_XdmSDZw) — Stanford Online, English. Watch first. “Stanford Lecture - Dancing Cells, Dr. Donald Knuth I 2023” orients the lesson’s aim: Explain what analysis of algorithms means beyond “I timed it on my laptop.”
 - [Donald Knuth: Talk on SAT Solving @ JKU Linz (Recorded with Google Hangouts)](https://www.youtube.com/watch?v=QFMERqvfzlc) — Martina Seidl, English. A second pass once the main claim is in view: Explain what analysis of algorithms means beyond “I timed it on my laptop.”

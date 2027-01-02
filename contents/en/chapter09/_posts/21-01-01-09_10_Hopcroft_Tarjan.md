@@ -7,31 +7,9 @@ lang: en
 categories:
 - chapter09
 ---
-
-In the early 1970s, as electronic circuit boards grew dense with thousands of tangled wires, engineers faced a make-or-break geometric-combinatorial puzzle: *how quickly can you test whether a circuit graph can be drawn flat on a plane with zero crossing wires?* Everyone knew Kuratowski's theorem forbidding $$K_5$$ and $$K_{3,3}$$ subdivisions, yet searching for forbidden subgraphs naively took $$O(n^6)$$ time—completely unusable on real chips. Then **John E. Hopcroft** and **Robert E. Tarjan** pulled off an algorithmic miracle: with a single clever **depth-first search (DFS)** pass, they tested planarity in **linear time $$O(n)$$**—barely slower than reading the input!
+In the early 1970s, as electronic circuit boards grew dense with thousands of tangled wires, engineers faced a make-or-break geometric-combinatorial puzzle: *how quickly can you test whether a circuit graph can be drawn flat on a plane with zero crossing wires?* Everyone knew Kuratowski's theorem forbidding $$K_5$$ and $$K_{3,3}$$ subdivisions, yet searching for forbidden subgraphs naively took $$O(n^6)$$ time—completely unusable on real chips. Then **John E. Hopcroft** and **Robert E. Tarjan** pulled off an algorithmic miracle: with a single clever **depth-first search (DFS)** pass, they tested planarity in **linear time $$O(n)$$**—barely slower than reading the input.
 
 Hopcroft and Tarjan shared the **A.M. Turing Award in 1986** for fundamental achievements in the design and analysis of algorithms and data structures. If complexity and cryptography essays feel like maps of *impossibility*, this essay is about the complementary craft: **making graph problems fast**, with implementations that scale, proofs that certify asymptotic bounds, and data structures that turn mathematical structure into linear or near-linear time. Cross-links: [graph theory & networks]({{ site.baseurl }}/contents/en/chapter03/03_06_Graph_Theory_Networks/), [four color]({{ site.baseurl }}/contents/en/chapter01/01_09_Four_Color_Theorem/), [four-color proof culture]({{ site.baseurl }}/contents/en/chapter05/05_07_Four_Color_Proof/), [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/). Official materials: [amturing.acm.org](https://amturing.acm.org/).
-
----
-
-## Learning objectives
-
-After this lecture you should be able to explain why Hopcroft–Tarjan represent *efficient algorithms and data structures* as a Turing-scale contribution; describe DFS as more than a coding pattern—as a producer of discovery times, low-link values, and structural decompositions; state that planarity testing admits linear-time algorithms (Hopcroft–Tarjan among classical milestones) without reproducing the full algorithm; name union-find / disjoint-set culture as amortized data-structure thinking; and connect algorithmic graph theory to networks, map coloring, and the boundary between polynomial graph algorithms and NP-complete graph problems.
-
-**Prerequisites / cross-links.** Graphs as vertices and edges; adjacency lists; big-O literacy. Recommended: [graphs & networks]({{ site.baseurl }}/contents/en/chapter03/03_06_Graph_Theory_Networks/), [Euler / Königsberg spirit]({{ site.baseurl }}/contents/en/chapter05/05_05_Euler_Konigsberg/), complexity map for hardness contrasts ([Ch.6]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/)). Chapter hub: [Turing overview]({{ site.baseurl }}/contents/en/chapter09/09_00_Overview/).
-
----
-
-## Key ideas: What Are Algorithmic Graph Theory and Amortized Analysis?
-
-To many computer science undergraduates, **depth-first search (DFS)** looks like ten lines of recursion for visiting nodes. In the hands of **Algorithmic Graph Theory**, however, DFS is a **structural X-ray machine**: in a single $$O(n+m)$$ pass touching each vertex and edge once, it exposes every cycle, single point of failure (bridges and articulation points), and mutually reachable cluster (strongly connected components) in a million-node network—work that compilers, package managers (`npm`/`pip`), and routers execute every second.
-
-Running alongside graph algorithms is a razor-sharp analytical tool perfected by Tarjan: **Amortized Analysis**. To feel the difference between *per-step worst-case* and *amortized* cost, picture a dynamic array (`std::vector` in C++ or `list` in Python):
-- Most `append` operations take $$O(1)$$ (drop into the next free slot).
-- Occasionally, when the array fills up, you allocate a new array of double capacity and copy all $$n$$ elements—one single expensive $$O(n)$$ step.
-- Yet summing the entire sequence of $$n$$ appends yields $$n + (1 + 2 + 4 + \dots + n) < 3n$$, so the **amortized cost per operation is still $$O(1)$$**!
-
-Amortized analysis uses a **potential function**—just like stored energy in physics: cheap operations deposit a little potential into the data structure so that when a rare expensive step hits (like compressing a deep path in Union–Find), stored potential pays the bill automatically. Using this lens, Tarjan proved that $$m$$ Union–Find operations on $$n$$ elements cost only $$O(m\,\alpha(n))$$, where the inverse Ackermann function $$\alpha(n) \le 4$$ even if $$n$$ exceeds the atoms in the observable universe!
 
 ---
 
@@ -69,7 +47,7 @@ Take a directed graph on 4 vertices $$\{1, 2, 3, 4\}$$ with 4 edges: $$1\to 2,\ 
 | 3 | From `3`, visit `4`; `4` has no outgoing edges and `low[4]==disc[4]==4` | `4:(4,4)` | `[1, 2, 3]` (pop `4`) | **SCC #1: `{4}`** |
 | 4 | Backtrack `3→2→1`: propagate `low=1` up to `2` and `1`; at `1`, `low[1]==disc[1]==1` | `2:(2,1)`, `1:(1,1)` | `[]` (pop `3,2,1`) | **SCC #2: `{1, 2, 3}`** |
 
-In a single $$O(n+m)$$ pass touching 4 vertices and 4 edges, Tarjan's algorithm cleanly partitions the graph into 2 SCCs and outputs them in reverse topological order!
+In a single $$O(n+m)$$ pass touching 4 vertices and 4 edges, Tarjan's algorithm cleanly partitions the graph into 2 SCCs and outputs them in reverse topological order.
 
 ### Low-link values and articulation points
 
@@ -88,7 +66,6 @@ Many advanced graph algorithms *begin* with a DFS (or BFS) pass that orients edg
 </div>
 
 2 min 09 sec video: SCC definition and (disc, low) update rules, step-by-step DFS and stack trace on a 6-vertex graph, the on_stack[v] pitfall, and the condensation DAG.
-
 
 <div class="interactive-demo" markdown="1">
 <div data-demo="tarjan-explainer" data-preset="sixNode" data-lang="en"></div>
@@ -121,9 +98,9 @@ Efficient graph algorithms depend on **data structures** that support operations
 
 ### Explanation: Why Amortized Analysis Proves Union–Find Is Nearly $$O(1)$$
 
-1. **Separate single-step cost from sequence cost:** a single `Find(x)` climbing a deep branch may take many steps, yet while doing so, **path compression** rewires every node on that path straight to the root—making *every subsequent lookup* virtually free!
+1. **Separate single-step cost from sequence cost:** a single `Find(x)` climbing a deep branch may take many steps, yet while doing so, **path compression** rewires every node on that path straight to the root—making *every subsequent lookup* virtually free.
 2. **Treat a potential function $$\Phi$$ as a savings account:** define amortized cost $$\hat{c}_i = c_i + \Phi(D_i) - \Phi(D_{i-1})$$. Cheap operations slightly raise $$\Phi$$ (depositing savings); rare expensive compressions drop $$\Phi$$ sharply (withdrawing savings to cover the cost).
-3. **Bound the total cost on the worst-case sequence:** summing over $$m$$ operations telescopes the $$\Phi$$ terms, guaranteeing $$\sum c_i \le \sum \hat{c}_i$$ for **every adversarial sequence of calls** (no random-input assumption needed!).
+3. **Bound the total cost on the worst-case sequence:** summing over $$m$$ operations telescopes the $$\Phi$$ terms, guaranteeing $$\sum c_i \le \sum \hat{c}_i$$ for **every adversarial sequence of calls** (no random-input assumption needed.).
 4. **The inverse Ackermann function $$\alpha(n)$$ emerges naturally:** combining *union by rank* and *path compression*, Tarjan proved total cost is $$O(m\,\alpha(n))$$, with $$\alpha(n) \le 4$$ for every practical $$n$$ in the universe.
 
 **Quick check.** *Amortized* analysis is a **worst-case guarantee over an entire sequence of operations**, never an "average over random inputs" (*average-case*).
@@ -179,32 +156,9 @@ The payoff is intellectual honesty about three layers: existence theorems, const
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as proof substitutes. Full ranking and notes: `research/video-research/hopcroft-tarjan/`.
-
-**From the research pack (must-know slogans)**
-
-- Hopcroft (1986) & Tarjan (1986) Turing: fundamental algorithms / data structures for graphs.
-- Planarity testing, connectivity, DFS-based algorithms, amortized analysis culture (Tarjan).
-- Graph algorithms as discrete mathematics + rigorous implementation analysis.
-
-**Recommended order**
-
-
-**Official / primary written hubs**
-
-- Hopcroft Turing: https://amturing.acm.org/award_winners/hopcroft_1053917.cfm  
-- Tarjan Turing: https://amturing.acm.org/award_winners/tarjan_1092048.cfm  
-
-Complete URL bibliography: `research/video-research/hopcroft-tarjan/references.md`.
-
 ## References
 
-
 ### Video research pack (all URLs)
-
-Complete list: `research/video-research/hopcroft-tarjan/references.md`.
 
 1. Hopcroft Turing — https://amturing.acm.org/award_winners/hopcroft_1053917.cfm  
 2. Tarjan Turing — https://amturing.acm.org/award_winners/tarjan_1092048.cfm  
@@ -214,7 +168,6 @@ Complete list: `research/video-research/hopcroft-tarjan/references.md`.
 6. Wikipedia — Depth-first search — https://en.wikipedia.org/wiki/Depth-first_search  
 7. Wikipedia — Union–find / disjoint set (Tarjan) — https://en.wikipedia.org/wiki/Disjoint-set_data_structure  
 8. Hopcroft–Ullman automata book culture — https://en.wikipedia.org/wiki/Introduction_to_Automata_Theory,_Languages,_and_Computation  
-9. Research pack folder: `research/video-research/hopcroft-tarjan/`.
 
 1. ACM Turing Award 1986 — Hopcroft & Tarjan — [amturing.acm.org](https://amturing.acm.org/).  
 2. Classic algorithms texts (CLRS; Aho–Hopcroft–Ullman) for DFS, SCCs, union-find, planarity pointers.  
@@ -223,15 +176,7 @@ Complete list: `research/video-research/hopcroft-tarjan/references.md`.
 
 ---
 
-## Further directions
-
-- Implement DFS timestamps on a small directed graph and compute SCCs by hand.  
-- Read a modern exposition of planarity testing (even a high-level one) after Euler’s formula review.  
-- Compare BFS layering vs DFS nesting as two structural decompositions.  
-- Explore parameterized algorithms for NP-hard graph problems as a sequel to the P-side story.  
-- Next: [Pearl and causality]({{ site.baseurl }}/contents/en/chapter09/09_11_Pearl_Causality/)—from graph algorithms to *causal* graphs.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [5.2 Articulation Point and Biconnected Components](https://www.youtube.com/watch?v=jFZsDDB0-vo) — Abdul Bari, English. Watch first. “5.2 Articulation Point and Biconnected Components” orients the lesson’s aim: After this lecture you should be able to explain why Hopcroft–Tarjan represent efficient algorithms and data structures as a Turing-scale contribution; describe DFS as more than a…
 - [Lecture: Robert Endre Tarjan &#124; September 19](https://www.youtube.com/watch?v=7vpTTH1_OCo) — Heidelberg Laureate Forum, English. A second pass once the main claim is in view: After this lecture you should be able to explain why Hopcroft–Tarjan represent efficient algorithms and data structures as a Turing-scale contribution; describe DFS as more than a…

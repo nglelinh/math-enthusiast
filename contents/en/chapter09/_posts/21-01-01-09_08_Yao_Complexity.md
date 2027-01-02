@@ -7,31 +7,11 @@ lang: en
 categories:
 - chapter09
 ---
-
-Picture two data scientists on opposite continents: Alice holds a massive 1-billion-bit file $$x$$, and Bob holds a 1-billion-bit file $$y$$. They want to answer one simple yes/no question: *are our two files bit-for-bit identical?* If they insist on 100% certainty with zero chance of error, they practically have to transmit all 1 billion bits across the ocean. Yet if they allow a few coin flips and tolerate an error below one in a billion, Alice only needs to send a tiny hash fingerprint a few dozen bits long!
+Picture two data scientists on opposite continents: Alice holds a massive 1-billion-bit file $$x$$, and Bob holds a 1-billion-bit file $$y$$. They want to answer one simple yes/no question: *are our two files bit-for-bit identical?* If they insist on 100% certainty with zero chance of error, they practically have to transmit all 1 billion bits across the ocean. Yet if they allow a few coin flips and tolerate an error below one in a billion, Alice only needs to send a tiny hash fingerprint a few dozen bits long.
 
 That deceptively simple puzzle launched an entire empire of theoretical computer science pioneered by **Andrew Chi-Chih Yao**, winner of the **2000 A.M. Turing Award** for fundamental contributions to the theory of computation—including complexity-based cryptography, communication complexity, and the analysis of randomized algorithms. The citation names a distinctive *style* of mathematics: turn informal computational questions into sharp combinatorial or information-theoretic objects, then prove lower bounds that no clever coding trick can evade.
 
 This lecture unpacks three interlocking ideas: **Yao’s minimax principle**, **communication complexity**, and Yao’s bridge to **pseudorandomness** and early **quantum computing** theory. Official materials: [amturing.acm.org](https://amturing.acm.org/).
-
----
-
-## Learning objectives
-
-After this lecture you should be able to state Yao’s minimax principle in slogan form and explain why it equates average-case deterministic cost under a hard distribution with worst-case randomized cost; define two-party communication complexity of a Boolean function $$f$$ and give the equality and disjointness examples at literacy level; relate communication lower bounds to “why some tasks need many bits no matter the protocol”; name one connection from Yao-style complexity thinking to cryptography or pseudorandomness; and place early quantum complexity (Yao’s quantum circuit model contributions among others) as *foundations awareness* next to [quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/) without claiming a full quantum algorithms course.
-
-**Prerequisites / cross-links.** Comfort with expectation and basic probability; the idea that algorithms may flip coins; decision problems from [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/) and [complexity theory]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/). Cryptography as application culture: [number theory & crypto]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/). Chapter overview: [Turing chapter]({{ site.baseurl }}/contents/en/chapter09/09_00_Overview/).
-
----
-
-## Key ideas: What Are Communication Complexity and Yao's Minimax Principle?
-
-When mathematicians try to prove a problem is *hard* on ordinary Turing machines (like P vs NP), they often hit a wall because CPU steps are wildly tangled to analyze. **Communication Complexity**, introduced by Yao in 1979, made a brilliantly clean move: **grant Alice and Bob unlimited local computing power, and count only the bits they must exchange!**
-
-Why is this seemingly idealized model so potent? Because lower bounds on **information crossing a cut** can be proved with crisp linear algebra (matrix rank), combinatorial rectangles, and information theory—and then **transfer directly** to real-world bottlenecks:
-- **Streaming algorithms:** how much RAM is required to count distinct items in a 10-billion-event stream? Slice the stream into a first half (Alice) and second half (Bob)—the RAM state handed across the midpoint *is* Alice's message to Bob!
-- **VLSI chip design and data structures:** the wires crossing the midline of a silicon chip form a literal communication channel.
-- **Yao's Minimax Principle:** borrowing John von Neumann's minimax theorem from zero-sum game theory (like Rock–Paper–Scissors), Yao recast the battle between *Algorithm Designer* and *Worst-Case Adversary* as a matrix game. To prove that *every* randomized algorithm is slow, you don't have to analyze randomized algorithms one by one—you just construct **one hard input distribution** and prove every *deterministic* algorithm is slow on average under it!
 
 ---
 
@@ -75,9 +55,9 @@ This is von Neumann minimax applied to computational cost. The intellectual gift
 1. **Frame the lower bound as a zero-sum game:** the designer picks an algorithm $$A \in \mathcal{A}$$, the adversary picks an input $$x \in \mathcal{X}$$, and the payoff (penalty) is the cost $$C(A, x)$$.
 2. **View a randomized algorithm as a mixed strategy:** instead of tracking messy internal coin flips, view any randomized algorithm $$R$$ as simply sampling a deterministic algorithm $$A$$ according to a distribution $$R$$.
 3. **Flip min and max via von Neumann's theorem:** the best randomized algorithm's worst-case cost is always at least the best **deterministic** algorithm's average cost on *any* input distribution $$\mu$$ you invent.
-4. **Crush the lower bound with a single hard distribution:** to prove every randomized algorithm needs at least $$L$$ steps, craft one clever distribution $$\mu$$ and prove every deterministic algorithm averages $$\ge L$$ on $$\mu$$!
+4. **Crush the lower bound with a single hard distribution:** to prove every randomized algorithm needs at least $$L$$ steps, craft one clever distribution $$\mu$$ and prove every deterministic algorithm averages $$\ge L$$ on $$\mu$$
 
-**Quick check.** Yao's principle does *not* claim "randomness never helps"—for Equality, randomness slashes communication from $$n$$ bits to $$O(\log n)$$! Rather, Yao gives us the sharpest hammer for proving **unbreakable limits** even for randomized algorithms.
+**Quick check.** Yao's principle does *not* claim "randomness never helps"—for Equality, randomness slashes communication from $$n$$ bits to $$O(\log n)$$ Rather, Yao gives us the sharpest hammer for proving **unbreakable limits** even for randomized algorithms.
 
 ### Why students should care
 
@@ -107,17 +87,17 @@ List all $$n = 2$$ bit strings in order: `00, 01, 10, 11`, and build the $$4 \ti
 $$
 M_{\mathrm{EQ}} = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \end{pmatrix} = I_4 \implies \operatorname{rank}(M_{\mathrm{EQ}}) = 4.
 $$
-Every deterministic $$c$$-bit protocol partitions $$M_f$$ into at most $$2^c$$ monochromatic rectangles (each of rank $$\le 1$$), so $$2^c \ge \operatorname{rank}(M_{\mathrm{EQ}}) = 4 \implies c \ge \log_2 4 = 2$$ bits (in general, $$n$$ bits)!
+Every deterministic $$c$$-bit protocol partitions $$M_f$$ into at most $$2^c$$ monochromatic rectangles (each of rank $$\le 1$$), so $$2^c \ge \operatorname{rank}(M_{\mathrm{EQ}}) = 4 \implies c \ge \log_2 4 = 2$$ bits (in general, $$n$$ bits).
 2. **Randomized fingerprinting for Equality:** suppose Alice holds $$x = 100$$ and Bob holds $$y = 105$$ (difference $$\lvert x - y\rvert = 5$$). Alice picks a random prime $$p \in \{2, 3, 5, 7\}$$ and sends $$(p, x \bmod p)$$ to Bob:
-   - $$p = 2$$: $$100\bmod 2 = 0 \neq 105\bmod 2 = 1$$ → mismatch detected!
-   - $$p = 3$$: $$1 \neq 0$$ → mismatch detected!
-   - $$p = 7$$: $$2 \neq 0$$ → mismatch detected!
-   - Only $$p = 5$$ collides ($$0 = 0$$). For $$n$$-bit files, picking $$p$$ up to $$O(n^2)$$ costs only $$O(\log n)$$ bits while making collisions vanishingly rare!
+   - $$p = 2$$: $$100\bmod 2 = 0 \neq 105\bmod 2 = 1$$ → mismatch detected.
+   - $$p = 3$$: $$1 \neq 0$$ → mismatch detected.
+   - $$p = 7$$: $$2 \neq 0$$ → mismatch detected.
+   - Only $$p = 5$$ collides ($$0 = 0$$). For $$n$$-bit files, picking $$p$$ up to $$O(n^2)$$ costs only $$O(\log n)$$ bits while making collisions vanishingly rare.
 3. **Set Disjointness ($$\mathrm{DISJ}(x,y)=1 \iff$$ no coordinate is 1 in both):**
 $$
 M_{\mathrm{DISJ}} = \begin{pmatrix} 1 & 1 & 1 & 1 \\ 1 & 1 & 0 & 0 \\ 1 & 0 & 1 & 0 \\ 1 & 0 & 0 & 0 \end{pmatrix} \implies \det(M_{\mathrm{DISJ}}) = 1 \neq 0 \implies \operatorname{rank}(M_{\mathrm{DISJ}}) = 4.
 $$
-Remarkably, unlike Equality, even when coin flips are allowed, $$\mathrm{DISJ}$$ stays locked at $$\Theta(n)$$ bits—making it the basis reduction target for proving RAM lower bounds in streaming algorithms!
+Remarkably, unlike Equality, even when coin flips are allowed, $$\mathrm{DISJ}$$ stays locked at $$\Theta(n)$$ bits—making it the basis reduction target for proving RAM lower bounds in streaming algorithms.
 
 ### Rectangles and lower-bound geometry
 
@@ -176,32 +156,9 @@ Do not confuse “Yao worked on quantum foundations” with “Yao invented Shor
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as proof substitutes. Full ranking and notes: `research/video-research/yao-complexity/`.
-
-**From the research pack (must-know slogans)**
-
-- Yao Turing 2000: theory of computation — communication complexity, pseudorandomness, quantum computing foundations culture.
-- **Yao's minimax principle** for randomized algorithms / distributional complexity.
-- Communication complexity as a resource theory (bits exchanged).
-
-**Recommended order**
-
-
-**Official / primary written hubs**
-
-- Yao Turing page: https://amturing.acm.org/award_winners/yao_1611524.cfm  
-- Wigderson randomness (related resource theory): https://amturing.acm.org/award_winners/wigderson_3844537.cfm  
-
-Complete URL bibliography: `research/video-research/yao-complexity/references.md`.
-
 ## References
 
-
 ### Video research pack (all URLs)
-
-Complete list: `research/video-research/yao-complexity/references.md`.
 
 1. Yao Turing page — https://amturing.acm.org/award_winners/yao_1611524.cfm  
 2. Wikipedia — Andrew Yao — https://en.wikipedia.org/wiki/Andrew_Yao  
@@ -211,7 +168,6 @@ Complete list: `research/video-research/yao-complexity/references.md`.
 6. Yao class / IIIS Tsinghua culture — https://iiis.tsinghua.edu.cn/en/  
 7. Wigderson randomness (related resource theory) — https://amturing.acm.org/award_winners/wigderson_3844537.cfm  
 8. Survey entry: Kushilevitz–Nisan book culture — https://en.wikipedia.org/wiki/Communication_complexity  
-9. Research pack folder: `research/video-research/yao-complexity/`.
 
 1. ACM Turing Award page for Andrew C. Yao — [amturing.acm.org](https://amturing.acm.org/).  
 2. Kushilevitz–Nisan, *Communication Complexity*; Rao–Yehudayoff modern notes/books on communication complexity.  
@@ -220,15 +176,7 @@ Complete list: `research/video-research/yao-complexity/references.md`.
 
 ---
 
-## Further directions
-
-- Work a toy decision-tree lower bound via hard distributions (minimax practice).  
-- Read a short survey chapter on disjointness lower bounds and one streaming application.  
-- Compare classical vs quantum communication complexity slogans after the quantum lecture.  
-- Bridge forward to [Valiant / PAC learning]({{ site.baseurl }}/contents/en/chapter09/09_09_Valiant_Learning/) (different Turing story, same “definitions that created a field” pattern).  
-- Next in sequence: Valiant.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Andrew C. Yao - Some Perspectives on Computational and Communication Complexity](https://www.youtube.com/watch?v=g7KzDojwAuM) — IEEE Information Theory Society, English. Watch first. “Andrew C. Yao - Some Perspectives on Computational and Communication Complexity” orients the lesson’s aim: After this lecture you should be able to state Yao’s minimax principle in slogan form and explain why it equates average-case deterministic cost under a hard distribution with wors…
 - [【Kyoto Prize Commemorative Lecture】Andrew Chi-Chih Yao “A Journey Through Computer Science”](https://www.youtube.com/watch?v=9BPksehCgOU) — Kyoto Prize, English. A second pass once the main claim is in view: After this lecture you should be able to state Yao’s minimax principle in slogan form and explain why it equates average-case deterministic cost under a hard distribution with wors…

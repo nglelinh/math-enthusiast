@@ -8,30 +8,9 @@ categories:
 - chapter09
 lesson_type: optional
 ---
-
-Nếu một nhà khoa học máy tính từ năm 2018 — đúng năm bộ ba học sâu nhận Giải Turing — bước vào phòng thí nghiệm năm 2025, họ sẽ bất ngờ trước ba cảnh tượng diễn ra song song. Ở phòng thứ nhất, các kỹ sư không còn đua nhau bơm kích thước mô hình ngôn ngữ lớn nhất có thể, mà tính toán cực kỳ chi li cách chia một ngân sách phép tính (FLOPs) cố định giữa số tham số và lượng dữ liệu theo **quy luật Chinchilla**. Ở phòng thứ hai, một tác nhân học tăng cường mang tên **AlphaProof** ngồi viết chứng minh toán học cho đề thi Olympic Toán Quốc tế (IMO) bằng ngôn ngữ hình thức **Lean** — và từng dòng suy luận đều bị hạt nhân logic kiểm duyệt gắt gao không thể "ảo giác". Ở phòng thứ ba, kiến trúc **Transformer** không chỉ dự đoán từ tiếp theo mà còn đang học cách ước lượng kết quả *phản thực* cho bệnh nhân theo từng ngày điều trị, đưa tinh thần nhân quả của Pearl vào chuỗi thời gian sâu!
+Nếu một nhà khoa học máy tính từ năm 2018 — đúng năm bộ ba học sâu nhận Giải Turing — bước vào phòng thí nghiệm năm 2025, họ sẽ bất ngờ trước ba cảnh tượng diễn ra song song. Ở phòng thứ nhất, các kỹ sư không còn đua nhau bơm kích thước mô hình ngôn ngữ lớn nhất có thể, mà tính toán cực kỳ chi li cách chia một ngân sách phép tính (FLOPs) cố định giữa số tham số và lượng dữ liệu theo **quy luật Chinchilla**. Ở phòng thứ hai, một tác nhân học tăng cường mang tên **AlphaProof** ngồi viết chứng minh toán học cho đề thi Olympic Toán Quốc tế (IMO) bằng ngôn ngữ hình thức **Lean** — và từng dòng suy luận đều bị hạt nhân logic kiểm duyệt gắt gao không thể "ảo giác". Ở phòng thứ ba, kiến trúc **Transformer** không chỉ dự đoán từ tiếp theo mà còn đang học cách ước lượng kết quả *phản thực* cho bệnh nhân theo từng ngày điều trị, đưa tinh thần nhân quả của Pearl vào chuỗi thời gian sâu.
 
 Bài đọc thêm này đóng vai trò một **bản cập nhật giai đoạn 2022–2026** bổ sung trực tiếp vào tấm bản đồ ở bài [Chủ đề hiện đại]({{ site.baseurl }}/contents/vi/chapter09/09_14_Modern_Themes/): không lặp lại các chủ đề về quyền riêng tư vi phân, mã sửa lỗi hay lượng tử, mà soi kính lúp vào chính ba điểm giao cắt mới mẻ ấy giữa tối ưu hóa, kiểm chứng hình thức và suy luận nhân quả.
-
-## Mục tiêu học tập
-
-Sau bài tùy chọn này, bạn có thể:
-
-- Thêm ba ví dụ cụ thể giai đoạn 2022–2026 vào bản đồ vùng biên Toán–CS: huấn luyện tối ưu theo ngân sách tính toán (Chinchilla), tác nhân giải toán Olympic dùng trợ lý chứng minh Lean (AlphaProof), và mô hình chuỗi nhân quả (Causal Transformer).
-- Phân biệt rõ đâu là *quy luật thực nghiệm*, đâu là *kiểm chứng hình thức bằng kernel*, và đâu là *kiến trúc xấp xỉ nguyên lý nhân quả*.
-- Nối cả ba bước tiến hiện đại này về các nền tảng của Chương 9 (Valiant, bộ ba học sâu, Pearl và văn hóa kiểm chứng).
-
-## Kiến thức cần nhớ: Quy luật mở rộng quy mô, Chứng minh hình thức bằng AI và Học máy nhân quả là gì, nghiên cứu những gì?
-
-Ba cập nhật trong bài đại diện cho ba câu hỏi toán–tin sắc bén nhất của giai đoạn 2022–2026:
-
-1. **Tối ưu hóa dưới ràng buộc ngân sách tính toán (Compute-Optimal Scaling):** Huấn luyện một mô hình ngôn ngữ có $$N$$ tham số trên $$D$$ token tốn xấp xỉ $$C \approx 6ND$$ phép tính dấu phẩy động (FLOPs). Thay vì tối ưu không ràng buộc, Hoffmann và cộng sự (2022) giải bài toán tối ưu có ràng buộc: *với ngân sách $$C$$ cố định, chọn cặp $$(N, D)$$ nào để hàm mất mát đạt cực tiểu?* Kết quả thực nghiệm cho thấy $$N$$ và $$D$$ cần tăng theo tỷ lệ cân bằng (khoảng **20 token cho mỗi tham số** — do đó mô hình Chinchilla 70 tỉ tham số huấn luyện trên 1.4 nghìn tỉ token đánh bại hoàn toàn mô hình Gopher 280 tỉ tham số nhưng thiếu dữ liệu!).
-2. **Học tăng cường trong môi trường chứng minh hình thức (Formal Mathematical Reasoning):** Điểm yếu cố hữu của LLM khi làm toán bằng tiếng tự nhiên là khó kiểm soát bước suy luận sai. Khi chuyển sang ngôn ngữ trợ lý chứng minh như **Lean 4**, mỗi bước chứng minh (tactic) là một nước đi trong trò chơi logic, và **kernel** (hạt nhân kiểm chứng nhỏ gọn) trả về tín hiệu Đúng/Sai tuyệt đối chính xác. Học tăng cường (như AlphaProof) tận dụng chính tín hiệu không-ảo-giác này để tìm kiếm chứng minh ở tầm huy chương bạc IMO 2024.
-3. **Học máy nhân quả trên dữ liệu chuỗi thời gian (Sequential Causal Inference):** Trong y khoa (như hồ sơ ICU theo từng giờ), liều thuốc $$A_t$$ tại giờ $$t$$ phụ thuộc vào chỉ số bệnh nhân $$X_t$$ và các liều trước đó — tạo nên mạng lưới biến nhiễu phụ thuộc thời gian (*time-varying confounding*). **Causal Transformer** kết hợp cơ chế tự chú ý với hàm mất mát đối kháng để học biểu diễn ẩn trung hòa biến nhiễu, giúp ước lượng câu hỏi phản thực *"nếu đổi phác đồ điều trị từ giờ thứ 3 thì diễn biến bệnh nhân sẽ ra sao?"*.
-
-## Kiến thức cần có
-
-Bài [Chủ đề hiện đại]({{ site.baseurl }}/contents/vi/chapter09/09_14_Modern_Themes/), cùng các bài về giải thưởng làm điểm xuất phát: [bộ ba học sâu]({{ site.baseurl }}/contents/vi/chapter09/09_12_Deep_Learning_Trio/), [Pearl]({{ site.baseurl }}/contents/vi/chapter09/09_11_Pearl_Causality/), [Valiant]({{ site.baseurl }}/contents/vi/chapter09/09_09_Valiant_Learning/).
 
 ## Phát triển khái niệm
 
@@ -42,7 +21,7 @@ Hoffmann và cộng sự (2022) coi số phép tính (FLOPs) là một ngân sá
 Hãy tự tay thực hiện hai phép tính ngắn để thấy các thuật ngữ hiện đại 2022–2026 bám chặt vào đại số và tối ưu hóa sơ cấp như thế nào:
 
 **Phần A — Chia một ngân sách GPU cố định $$C = 6 \times 10^{23}$$ FLOPs.** Với công thức gần đúng $$C \approx 6ND$$, ngân sách cố định tương đương ràng buộc tích $$N \cdot D = 10^{23}$$. Hãy so sánh hai chiến lược phân bổ trên cùng một hóa đơn tiền điện GPU:
-- **Chiến lược A (kiểu Gopher — bơm to mô hình):** Chọn $$N_A = 280 \times 10^9$$ tham số (280 tỉ). Khi đó lượng dữ liệu tối đa còn lại chỉ là $$D_A = \dfrac{10^{23}}{2{,}8 \times 10^{11}} \approx \mathbf{357 \times 10^9}$$ token — tức chỉ khoảng $$1{,}28$$ token cho mỗi tham số (mô hình "đói dữ liệu" nghiêm trọng!).
+- **Chiến lược A (kiểu Gopher — bơm to mô hình):** Chọn $$N_A = 280 \times 10^9$$ tham số (280 tỉ). Khi đó lượng dữ liệu tối đa còn lại chỉ là $$D_A = \dfrac{10^{23}}{2{,}8 \times 10^{11}} \approx \mathbf{357 \times 10^9}$$ token — tức chỉ khoảng $$1{,}28$$ token cho mỗi tham số (mô hình "đói dữ liệu" nghiêm trọng.).
 - **Chiến lược B (kiểu Chinchilla — giữ tỷ lệ vàng $$D \approx 20N$$):** Thế $$D = 20N$$ vào $$N \cdot D = 10^{23}$$:
 
 $$
@@ -53,7 +32,7 @@ $$
 D_B = 20 N_B \approx \mathbf{1{,}41 \times 10^{12}\text{ token}} \quad (\approx 1{,}4\text{T token}).
 $$
 
-Cùng đúng một ngân sách huấn luyện $$C$$, Chiến lược B vừa đạt hàm mất mát thấp hơn rõ rệt, vừa có kích thước nhỏ hơn **4 lần** nên chi phí chạy suy luận (inference) cho người dùng cuối cũng rẻ hơn 4 lần!
+Cùng đúng một ngân sách huấn luyện $$C$$, Chiến lược B vừa đạt hàm mất mát thấp hơn rõ rệt, vừa có kích thước nhỏ hơn **4 lần** nên chi phí chạy suy luận (inference) cho người dùng cuối cũng rẻ hơn 4 lần.
 
 **Phần B — Ma trận che nhân quả (Causal Attention Mask) trên hồ sơ 3 ngày điều trị.** Giả sử một Causal Transformer theo dõi bệnh nhân qua 3 ngày $$t = 1, 2, 3$$, với ma trận điểm chú ý thô $$S$$ (hàng $$i$$ chú ý tới cột $$j$$). Để mô hình tại ngày $$t=2$$ **tuyệt đối không nhìn trộm** chỉ số hay kết quả của ngày tương lai $$t=3$$, ta cộng thêm ma trận mặt nạ tam giác dưới $$M$$ (ô phía trên đường chéo bằng $$-\infty$$) trước khi tính softmax theo từng hàng:
 

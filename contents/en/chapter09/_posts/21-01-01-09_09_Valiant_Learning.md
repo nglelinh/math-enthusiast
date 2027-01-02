@@ -7,29 +7,11 @@ lang: en
 categories:
 - chapter09
 ---
-
 When a toddler sees a few dozen photos of cats and immediately recognizes a brand-new cat in the park, we call that "learning." Yet for decades, artificial intelligence lacked a crisp mathematical answer to a basic question: **what does it mean for a concept to be *efficiently learnable* by a computer?** In 1984, **Leslie G. Valiant** laid the basis with the **PAC** (*Probably Approximately Correct*) model, turning "learning from finite examples" into a rigorous branch of computational complexity.
 
 Valiant received the **A.M. Turing Award in 2010** for transformative contributions across an astonishing range: **PAC learning**, **counting complexity** (the class **#P**), algebraic computation, and **holographic algorithms**. The award is a reminder that machine learning did not start as a pile of benchmarks; it began as a *mathematical question*: when is learning from examples both statistically and computationally tractable?
 
 This lecture develops PAC learning as a definition that made learning theory a science; states sample-complexity slogans that every student should own; sketches why **counting** is dramatically harder than deciding in Valiant’s #P world; and connects directly to [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/) and [mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/). Official materials: [amturing.acm.org](https://amturing.acm.org/).
-
----
-
-## Learning objectives
-
-After this lecture you should be able to explain the PAC learning slogan—return a hypothesis that is *approximately* correct *with high probability* after seeing finitely many samples—and write true risk versus empirical risk at the level of Chapter 6; state a sample-complexity slogan of the form “order $$(1/\varepsilon)\log(1/\delta)$$ times a complexity measure” without claiming a single universal formula for deep nets; define **#P** as counting accepting witnesses rather than deciding existence; relate Valiant’s learning framework to modern ML theory without equating PAC with “how GPT trains”; and critique popular overstatements about learnability.
-
-**Prerequisites / cross-links.** Probability at the level of expectation and “with probability at least $$1-\delta$$”; algorithms literacy. Strongly recommended twins: [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/), [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/), [complexity theory]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/). Chapter hub: [Turing overview]({{ site.baseurl }}/contents/en/chapter09/09_00_Overview/).
-
----
-
-## Key ideas: What Are Computational Learning Theory (PAC) and Counting Complexity (#P)?
-
-Valiant's two most celebrated breakthroughs sit in seemingly distant corners yet orbit the exact same question: *where does the frontier of efficient computation lie?*
-
-1. **Computational Learning Theory (COLT):** blends probability and complexity theory. To feel **PAC** intuitively, imagine discovering a hidden **interval** $$[a, b]$$ on the real line (say, the ideal temperature window for a chemical reaction) from $$m$$ random labeled examples ("Good" or "Bad"). The simplest learner picks the tightest interval $$[\hat a, \hat b]$$ covering all "Good" points. Because the sample is random, you can never demand 0% error with 100% certainty—what if the endpoints fell in an unsampled gap? Instead, you ask that with probability at least $$1-\delta$$ (*Probably*, e.g. 99%), the error region has probability mass at most $$\varepsilon$$ (*Approximately*, e.g. 1%). With just $$m \ge \frac{2}{\varepsilon}\ln(2/\delta)$$ samples, the learner succeeds in linear time!
-2. **Counting Complexity (#P) and Algebraic Computation:** class NP asks *"Does a perfect matching exist between $$n$$ engineers and $$n$$ projects?"*—a problem cleanly in **P**. Class **#P** asks *"How **many** perfect matchings exist?"* Valiant proved that count equals the **permanent** of the $$0$$-$$1$$ adjacency matrix, and that computing the permanent is **#P-complete**—harder than the entire polynomial hierarchy by Toda's theorem! Dropping a single minus sign ($$\operatorname{sgn}(\sigma)$$) turns a freshman linear-algebra operation ($$\det$$) into an intractable combinatorial wall ($$\mathrm{per}$$).
 
 ---
 
@@ -46,8 +28,8 @@ PAC turned learning into something you can *prove theorems about*: which concept
 ### Explanation: Understanding PAC Learning and Its Boundary with Deep Learning
 
 1. **Accept two unavoidable relaxations ($$\varepsilon, \delta$$):** because training data is a finite random draw, no learner can guarantee 0% error with 100% certainty; we promise error $$\le \varepsilon$$ with confidence $$\ge 1-\delta$$.
-2. **Separate two bottlenecks—samples (statistics) vs. runtime (algorithms):** finite VC dimension guarantees that *enough samples* make empirical risk minimization generalize, yet actually *finding* that empirical minimizer in polynomial time can still be NP-hard!
-3. **Plug in real numbers:** to learn a secret interval $$[a,b]$$ on the real line to within error $$\varepsilon = 0.05$$ (5%) and confidence $$1-\delta = 99\%$$ ($$\delta = 0.01$$), the PAC bound gives $$m \ge \frac{2}{0.05}\ln(200) \approx 40 \times 5.30 = \mathbf{212}$$ samples—**completely independent of the underlying distribution $$\mathcal{D}$$!**
+2. **Separate two bottlenecks—samples (statistics) vs. runtime (algorithms):** finite VC dimension guarantees that *enough samples* make empirical risk minimization generalize, yet actually *finding* that empirical minimizer in polynomial time can still be NP-hard.
+3. **Plug in real numbers:** to learn a secret interval $$[a,b]$$ on the real line to within error $$\varepsilon = 0.05$$ (5%) and confidence $$1-\delta = 99\%$$ ($$\delta = 0.01$$), the PAC bound gives $$m \ge \frac{2}{0.05}\ln(200) \approx 40 \times 5.30 = \mathbf{212}$$ samples—**completely independent of the underlying distribution $$\mathcal{D}$$**
 4. **Recognize the gap with modern Deep Learning:** classical PAC bounds worst-case distributions via the size of the hypothesis class $$\mathcal{H}$$, whereas billion-parameter neural nets still generalize well thanks to SGD's implicit bias and structured real-world data.
 
 **Quick check.** PAC is not "obsolete" in the age of deep learning—it supplies the **exact problem specification** on which every modern generalization framework (PAC-Bayes, Rademacher complexity) builds.
@@ -136,8 +118,8 @@ Out of all $$3! = 6$$ permutations $$\sigma$$ of $$\{1, 2, 3\}$$, exactly **3 pe
 - $$\sigma_3 = (1, 3, 2)$$ (odd permutation, sign $$-1$$): engineer 1→P1, 2→P3, 3→P2.
 
 Now compare the two sums:
-- **Determinant (with signs $$\operatorname{sgn}(\sigma)$$):** $$\det(A) = (+1) + (-1) + (-1) = -1$$. Because swapping rows flips the sign, Gaussian elimination computes $$\det(A)$$ in $$O(n^3)$$ time without enumerating $$n!$$ permutations!
-- **Permanent (dropping minus signs):** $$\mathrm{per}(A) = 1 + 1 + 1 = \mathbf{3}$$ — counting the exact **3 perfect matchings**! Yet removing that single minus sign destroys row-operation invariance, collapsing Gaussian elimination and turning the problem **#P-complete**!
+- **Determinant (with signs $$\operatorname{sgn}(\sigma)$$):** $$\det(A) = (+1) + (-1) + (-1) = -1$$. Because swapping rows flips the sign, Gaussian elimination computes $$\det(A)$$ in $$O(n^3)$$ time without enumerating $$n!$$ permutations.
+- **Permanent (dropping minus signs):** $$\mathrm{per}(A) = 1 + 1 + 1 = \mathbf{3}$$ — counting the exact **3 perfect matchings**. Yet removing that single minus sign destroys row-operation invariance, collapsing Gaussian elimination and turning the problem **#P-complete**.
 
 **Moral.** Counting can be harder than deciding in a precise sense: Toda’s theorem and related results place the power of #P very high in the polynomial hierarchy landscape. Even for problems whose decision version is in **P**, counting versions may be #P-complete (classic examples include counting perfect matchings in bipartite graphs—related to the permanent).
 
@@ -179,32 +161,9 @@ Valiant’s later popular writing on “ecorhythms” and biologically flavored 
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as proof substitutes. Full ranking and notes: `research/video-research/valiant-learning/`.
-
-**From the research pack (must-know slogans)**
-
-- Valiant Turing 2010: **PAC learning** — Probably Approximately Correct framework.
-- Learning as a computational complexity problem (sample + time resources).
-- Bridge to modern ML theory; not a claim that deep learning is “solved.”
-
-**Recommended order**
-
-
-**Official / primary written hubs**
-
-- Valiant Turing page: https://amturing.acm.org/award_winners/valiant_2612174.cfm  
-- Deep Learning Trio Turing 2018: https://amturing.acm.org/award_winners/hinton_4791679.cfm  
-
-Complete URL bibliography: `research/video-research/valiant-learning/references.md`.
-
 ## References
 
-
 ### Video research pack (all URLs)
-
-Complete list: `research/video-research/valiant-learning/references.md`.
 
 1. Valiant Turing page — https://amturing.acm.org/award_winners/valiant_2612174.cfm  
 2. Wikipedia — Leslie Valiant — https://en.wikipedia.org/wiki/Leslie_Valiant  
@@ -214,7 +173,6 @@ Complete list: `research/video-research/valiant-learning/references.md`.
 6. Deep Learning Trio Turing 2018 — https://amturing.acm.org/award_winners/hinton_4791679.cfm  
 7. Wikipedia — VC dimension (related theory) — https://en.wikipedia.org/wiki/Vapnik%E2%80%93Chervonenkis_dimension  
 8. ACM awards page Valiant — https://awards.acm.org/award-recipients/valiant_2612174  
-9. Research pack folder: `research/video-research/valiant-learning/`.
 
 1. ACM Turing Award — Leslie G. Valiant — [amturing.acm.org](https://amturing.acm.org/).  
 2. L. Valiant, “A theory of the learnable,” *CACM* 1984; Kearns–Vazirani, *An Introduction to Computational Learning Theory*.  
@@ -223,15 +181,7 @@ Complete list: `research/video-research/valiant-learning/references.md`.
 
 ---
 
-## Further directions
-
-- Compare agnostic PAC vs realizable PAC after reading ML theory.  
-- Explore Occam algorithms and compression bounds as cousins of sample complexity.  
-- Read a short note on approximate counting and Markov-chain sampling.  
-- Cross-check critical-reading skills on a modern foundation-model press release.  
-- Next: [Hopcroft & Tarjan]({{ site.baseurl }}/contents/en/chapter09/09_10_Hopcroft_Tarjan/)—algorithms as craft, not only classes.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Machine learning: Lecture 12b: PAC learning introduction](https://www.youtube.com/watch?v=XAwUQLYr5ZE) — UofU Data Science, English. Watch first. “Machine learning: Lecture 12b: PAC learning introduction” orients the lesson’s aim: After this lecture you should be able to explain the PAC learning slogan—return a hypothesis that is approximately correct with high probability after seeing finitely many samples—…
 - [The Computational Universe - Leslie Valiant](https://www.youtube.com/watch?v=KHPe7o6jjIU) — Institute for Advanced Study, English. A second pass once the main claim is in view: After this lecture you should be able to explain the PAC learning slogan—return a hypothesis that is approximately correct with high probability after seeing finitely many samples—…

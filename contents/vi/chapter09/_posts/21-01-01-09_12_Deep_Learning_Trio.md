@@ -7,42 +7,16 @@ lang: vi
 categories:
 - chapter09
 ---
-
-Giữa thập niên 1990, nếu bạn nộp một bài báo về mạng nơ-ron nhiều lớp tới các hội nghị học máy hàng đầu, rất có thể nó sẽ bị từ chối thẳng thừng với lời nhận xét: *"Hàm mất mát không lồi, không có định lý hội tụ đẹp như SVM, lại quá nặng để huấn luyện!"* Giữa "mùa đông mạng nơ-ron" ấy, ba nhà khoa học **Yoshua Bengio**, **Geoffrey Hinton** và **Yann LeCun** vẫn bền bỉ giữ lửa cho một niềm tin tưởng chừng ngược dòng: thay vì con người tự thiết kế đặc trưng bằng tay, hãy xếp nhiều lớp biến đổi phi tuyến chồng lên nhau để cỗ máy **tự học biểu diễn phân tầng** từ dữ liệu thô.
+Giữa thập niên 1990, nếu bạn nộp một bài báo về mạng nơ-ron nhiều lớp tới các hội nghị học máy hàng đầu, rất có thể nó sẽ bị từ chối thẳng thừng với lời nhận xét: *"Hàm mất mát không lồi, không có định lý hội tụ đẹp như SVM, lại quá nặng để huấn luyện."* Giữa "mùa đông mạng nơ-ron" ấy, ba nhà khoa học **Yoshua Bengio**, **Geoffrey Hinton** và **Yann LeCun** vẫn bền bỉ giữ lửa cho một niềm tin tưởng chừng ngược dòng: thay vì con người tự thiết kế đặc trưng bằng tay, hãy xếp nhiều lớp biến đổi phi tuyến chồng lên nhau để cỗ máy **tự học biểu diễn phân tầng** từ dữ liệu thô.
 
 Thế rồi năm 2012, khi dữ liệu quy mô lớn và card đồ họa GPU bắt kịp ý tưởng của họ, mạng tích chập sâu AlexNet tạo ra cú nhảy vọt ngoạn mục trên cuộc thi ImageNet và mở màn cuộc cách mạng AI hiện đại. Năm **2018**, bộ ba cùng nhận **Giải A.M. Turing**:
 
 > “for conceptual and engineering breakthroughs that have made deep neural networks a critical component of computing.”  
 > — [ACM Turing Award](https://amturing.acm.org/)
 
-(Tạm dịch: "vì những đột phá về khái niệm lẫn kỹ thuật đã đưa mạng nơ-ron sâu trở thành một thành phần thiết yếu của ngành tính toán.")
+(Tạm dịch: "vì những bước tiến lớn về khái niệm lẫn kỹ thuật đã đưa mạng nơ-ron sâu trở thành một thành phần thiết yếu của ngành tính toán.")
 
 Bài học này gạt bỏ lớp sương mù quảng cáo quanh AI để nhìn thẳng vào **cơ chế toán học** phía dưới: hợp thành ánh xạ phi tuyến, đạo hàm ngược trên đồ thị tính toán, thiên kiến quy nạp của tích chập và cơ chế chú ý, cùng những câu hỏi lý thuyết lớn vẫn còn mở. Liên kết: [toán học của AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/), [lý thuyết học máy]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/), [Valiant]({{ site.baseurl }}/contents/vi/chapter09/09_09_Valiant_Learning/) và [Pearl]({{ site.baseurl }}/contents/vi/chapter09/09_11_Pearl_Causality/).
-
----
-
-## Mục tiêu học tập
-
-Sau bài này, bạn có thể:
-
-- viết một lớp mạng $$x\mapsto \sigma(Wx+b)$$ và nhìn cả mạng như một phép hợp thành các ánh xạ;
-- giải thích thuật toán lan truyền ngược (backpropagation) như quy tắc đạo hàm hàm hợp trên đồ thị tính toán;
-- mô tả mạng nơ-ron tích chập (CNN) với phép tích chập, chia sẻ trọng số và gộp (pooling) như một thiên kiến quy nạp (inductive bias) về tính cục bộ và tính bất biến khi tịnh tiến;
-- nêu những đóng góp tiêu biểu của từng người: Hinton (máy Boltzmann, mạng tin cậy sâu, dropout, câu hỏi về mạng capsule, “tri thức tối” trong chưng cất mô hình), LeCun (mạng tích chập, nhận dạng chữ viết tay, học tự giám sát gần đây), Bengio (học biểu diễn, cơ chế chú ý và mô hình chuỗi sang chuỗi, mô hình sinh);
-- phân biệt thành công thực nghiệm có thể tái lập với định lý tổng quát hóa đã được chứng minh;
-- phê phán những khẩu hiệu như “học sâu giải xong P vs NP” hay “học sâu thay thế khoa học”.
-
-**Kiến thức nền.** Vector và ma trận, đạo hàm, bài toán học có giám sát ở mức cơ bản. Bài [Đại số tuyến tính cho AI]({{ site.baseurl }}/contents/vi/chapter03/03_03_Linear_Algebra_AI/) sẽ giúp ích.
-
----
-
-## Kiến thức cần nhớ: Học sâu (Deep Learning) và Học biểu diễn là gì, nghiên cứu những gì?
-
-Khi tước bỏ ẩn dụ "bộ não nhân tạo", một mạng nơ-ron sâu dưới con mắt của người tốt nghiệp đại học thực chất là sự kết hợp của ba môn toán quen thuộc: **Đại số tuyến tính**, **Giải tích nhiều biến** và **Tối ưu hóa ngẫu nhiên**.
-
-1. **Học biểu diễn phân tầng (Representation Learning):** Thay vì viết một hàm cực phức tạp ngay từ điểm ảnh thô sang nhãn `"Con mèo"`, mạng sâu ghép nối nhiều lớp đơn giản: $$f(x) = f_L(\dots f_2(f_1(x))\dots)$$. Lớp đầu học cách phát hiện cạnh sáng–tối, lớp giữa ghép cạnh thành mắt–tai–mũi, lớp cuối ghép bộ phận thành khuôn mặt. Mỗi lớp đóng vai trò một **phép biến đổi tọa độ phi tuyến** kéo giãn không gian sao cho dữ liệu vốn đan xen phức tạp trở nên tách biệt tuyến tính ở lớp cuối.
-2. **Lan truyền ngược (Backpropagation):** Thực chất là **quy tắc đạo hàm hàm hợp (chain rule)** áp dụng có hệ thống từ cuối đồ thị tính toán ngược về đầu để tính cùng lúc đạo hàm riêng theo hàng triệu tham số mà chỉ tốn chi phí ngang một lượt tính xuôi.
-3. **Thiên kiến quy nạp (Inductive Bias) qua kiến trúc:** Hãy xem một con số cụ thể cho sự khác biệt giữa mạng kết nối đầy đủ và mạng tích chập (CNN): với một ảnh nhỏ cỡ $$28 \times 28 = 784$$ điểm ảnh, một lớp kết nối đầy đủ ra $$784$$ nút cần tới $$784 \times 784 \approx 614.656$$ trọng số! Trong khi đó, một bộ lọc tích chập $$3 \times 3$$ trượt khắp bức ảnh chỉ dùng đúng **9 trọng số** (cộng 1 hệ số lệch) — giảm gần **70.000 lần** số tham số nhờ mã hóa sẵn quy luật hình học của thế giới thực: *"một cái tai mèo ở góc trái hay góc phải bức ảnh vẫn là tai mèo"*.
 
 ---
 
@@ -94,7 +68,7 @@ Các thuật toán SGD và Adam cập nhật $$\theta$$ bằng gradient ước l
 3. **Cập nhật hạ gradient (tốc độ học $$\eta = 0{,}1$$):**
    - $$w_2^{\text{mới}} = 1{,}5 - 0{,}1 \times 0{,}5 = \mathbf{1{,}45}$$,
    - $$w_1^{\text{mới}} = 0{,}5 - 0{,}1 \times 1{,}5 = \mathbf{0{,}35}$$.
-4. **Kiểm tra lại lượt xuôi mới:** $$z_1^{\text{mới}} = 0{,}35 \times 2 = 0{,}7$$, $$\hat{y}^{\text{mới}} = 1{,}45 \times 0{,}7 = \mathbf{1{,}015}$$, mất mát mới $$L^{\text{mới}} = \tfrac{1}{2}(0{,}015)^2 = \mathbf{0{,}0001125}$$ — giảm hơn **1.100 lần** chỉ sau đúng một bước!
+4. **Kiểm tra lại lượt xuôi mới:** $$z_1^{\text{mới}} = 0{,}35 \times 2 = 0{,}7$$, $$\hat{y}^{\text{mới}} = 1{,}45 \times 0{,}7 = \mathbf{1{,}015}$$, mất mát mới $$L^{\text{mới}} = \tfrac{1}{2}(0{,}015)^2 = \mathbf{0{,}0001125}$$ — giảm hơn **1.100 lần** chỉ sau đúng một bước.
 
 **Phần B — Phép tích chập 2×2 phát hiện cạnh đứng (tinh thần LeNet của LeCun).** Cho một mảng điểm ảnh $$3 \times 3$$ có nửa trái sáng (giá trị 10) và nửa phải tối (giá trị 0), cùng bộ lọc phát hiện cạnh đứng $$K$$ kích thước $$2 \times 2$$:
 
@@ -104,7 +78,7 @@ $$
 
 Trượt $$K$$ qua 4 vị trí $$2 \times 2$$ của ảnh $$X$$ rồi nhân từng phần tử cộng lại:
 - Góc trên–trái: $$10(1)+10(-1)+10(1)+10(-1) = 0$$ (vùng phẳng, không có cạnh).
-- Góc trên–phải: $$10(1)+0(-1)+10(1)+0(-1) = \mathbf{20}$$ (phát hiện mạnh cạnh đứng!).
+- Góc trên–phải: $$10(1)+0(-1)+10(1)+0(-1) = \mathbf{20}$$ (phát hiện mạnh cạnh đứng.).
 - Góc dưới–trái: $$0$$; góc dưới–phải: $$\mathbf{20}$$.
 
 Bản đồ đặc trưng thu được là $$\begin{pmatrix} 0 & 20 \\ 0 & 20 \end{pmatrix}$$: chỉ dùng **4 trọng số dùng chung**, bộ lọc đã tự động khoanh đúng ranh giới sáng–tối bất kể nó nằm ở hàng trên hay hàng dưới.
@@ -225,19 +199,6 @@ Giải Turing 2018 nằm ở ranh giới giữa **toán rời rạc, xác suất
 
 ---
 
-## 8. Những nhầm lẫn thường gặp
-
-| Tuyên bố | Chỉnh lại |
-|----------|--------|
-| “Lan truyền ngược nghĩa là AI đã hiểu bộ não.” | Đó là đạo hàm tự động trên đồ thị; chưa có bằng chứng rằng não dùng lan truyền ngược. |
-| “CNN chỉ là nhiều bộ lọc đẹp.” | Chia sẻ trọng số cộng tính cục bộ chính là một thiên kiến quy nạp có nền tảng toán học. |
-| “Có giải 2018 nghĩa là lý thuyết học sâu đã xong.” | Đột phá về kỹ thuật không đồng nghĩa với một lý thuyết đã hoàn chỉnh. |
-| “Tăng quy mô giải được mọi bài toán ngoài phân bố và nhân quả.” | Quy mô lớn có giúp, nhưng không thay được việc xác định mô hình và can thiệp. |
-| “PAC của Valiant đã lỗi thời.” | PAC vẫn là cách đặc tả bài toán học; học sâu bổ sung thêm kiến trúc và vấn đề tối ưu. |
-| “Ba người này phát minh ra mạng nơ-ron từ thập niên 1940.” | McCulloch–Pitts, Rosenblatt, Rumelhart và các cộng sự mới là tiền sử; ba người định hình học *sâu* hiện đại. |
-
----
-
 ## 9. Cách đọc một bài báo về học sâu
 
 Danh sách kiểm tra:
@@ -259,7 +220,6 @@ Các video gợi ý nằm ở phần *Video tham khảo* cuối bài. Hãy dùng
 
 ## Tài liệu tham khảo trực tuyến
 
-
 1. Trang giải Turing của Hinton — https://amturing.acm.org/award_winners/hinton_4791679.cfm  
 2. Trang giải Turing của LeCun — https://amturing.acm.org/award_winners/lecun_6017366.cfm  
 3. Trang giải Turing của Bengio — https://amturing.acm.org/award_winners/bengio_3406375.cfm  
@@ -278,16 +238,8 @@ Các video gợi ý nằm ở phần *Video tham khảo* cuối bài. Hãy dùng
 
 ---
 
-## Hướng đi tiếp
-
-- Độ cứng và tính ngẫu nhiên: [Wigderson]({{ site.baseurl }}/contents/vi/chapter09/09_13_Wigderson_Complexity/).  
-- Nhân quả khi dữ liệu ngoài phân bố: [Pearl]({{ site.baseurl }}/contents/vi/chapter09/09_11_Pearl_Causality/).  
-- Thực hành: huấn luyện một CNN nhỏ trên MNIST; thử bỏ tích chập, thay bằng lớp kết nối đầy đủ; so sánh số tham số và độ chính xác.  
-- Đọc: bài tổng quan trên Nature 2015, rồi một chương sách của Goodfellow, rồi một bài báo về học tự giám sát.  
-- Bài tiếp theo: [Wigderson]({{ site.baseurl }}/contents/vi/chapter09/09_13_Wigderson_Complexity/).
-
 ## Video tham khảo
 
 - **Xem trước** — [ACM A.M. Turing Award 2018: Yoshua Bengio, Yan Lecun and Geoffrey Hinton](https://www.youtube.com/watch?v=HzilDIhWhrE) — Association for Computing Machinery (ACM), tiếng Anh. Xem trước để làm quen với chủ đề.
 - [Geoffrey Hinton and Yann LeCun, 2018 ACM A.M. Turing Award Lecture "The Deep Learning Revolution"](https://www.youtube.com/watch?v=VsnQf7exv5I) — Association for Computing Machinery (ACM), tiếng Anh. Xem sau khi đã nắm ý chính.
-- [AAAI 20 / AAAI 2020 Keynotes Turing Award Winners Event / Geoff Hinton, Yann Le Cunn, Yoshua Bengio](https://www.youtube.com/watch?v=UX8OubxsY8w) — ICML IJCAI ECAI 2018 Conference Videos, tiếng Anh. Góc nhìn bổ sung.
+- [AAAI 20 / AAAI 2020 Keynotes Turing Award Winners Event / Geoff Hinton, Yann Le Cunn, Yoshua Bengio](https://www.youtube.com/watch?v=UX8OubxsY8w) — ICML IJCAI ECAI 2018 Conference Videos, tiếng Anh. Cách tiếp cận bổ sung.

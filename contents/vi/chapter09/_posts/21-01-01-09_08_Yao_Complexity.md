@@ -7,8 +7,7 @@ lang: vi
 categories:
 - chapter09
 ---
-
-Hãy thử tưởng tượng hai nhà khoa học dữ liệu ở hai châu lục khác nhau: Alice giữ một tệp tin khổng lồ gồm $$1$$ tỉ bit $$x$$, Bob giữ một tệp $$1$$ tỉ bit $$y$$. Họ chỉ muốn trả lời đúng một câu hỏi: *hai tệp của chúng ta có giống hệt nhau từng bit một hay không?* Nếu yêu cầu câu trả lời chắc chắn 100% không bao giờ sai, họ gần như buộc phải gửi toàn bộ $$1$$ tỉ bit qua đường truyền. Nhưng nếu cho phép tung vài đồng xu ngẫu nhiên và chấp nhận sai sót nhỏ hơn một phần tỉ, Alice chỉ cần gửi một mã băm ngắn vài chục bit là đủ!
+Hãy thử tưởng tượng hai nhà khoa học dữ liệu ở hai châu lục khác nhau: Alice giữ một tệp tin khổng lồ gồm $$1$$ tỉ bit $$x$$, Bob giữ một tệp $$1$$ tỉ bit $$y$$. Họ chỉ muốn trả lời đúng một câu hỏi: *hai tệp của chúng ta có giống hệt nhau từng bit một hay không?* Nếu yêu cầu câu trả lời chắc chắn 100% không bao giờ sai, họ gần như buộc phải gửi toàn bộ $$1$$ tỉ bit qua đường truyền. Nhưng nếu cho phép tung vài đồng xu ngẫu nhiên và chấp nhận sai sót nhỏ hơn một phần tỉ, Alice chỉ cần gửi một mã băm ngắn vài chục bit là đủ.
 
 Chính câu hỏi tưởng chừng giản dị đó đã khai sinh ra cả một đế chế nghiên cứu trong khoa học máy tính lý thuyết do **Andrew Chi-Chih Yao** khởi xướng. Năm **2000**, ông nhận **Giải A.M. Turing** với lời trích dẫn:
 
@@ -16,25 +15,6 @@ Chính câu hỏi tưởng chừng giản dị đó đã khai sinh ra cả một
 > — [ACM Turing Award](https://amturing.acm.org/)
 
 Bài này không liệt kê lý lịch sự nghiệp của Yao, mà dựng lên **ba ý tưởng lớn** đã trở thành công cụ mặc định của ngành: (1) **Nguyên lý Minimax của Yao** giúp chứng minh chặn dưới cho mọi thuật toán ngẫu nhiên bằng tư duy lý thuyết trò chơi; (2) **Độ phức tạp giao tiếp** coi *số bit trao đổi* là tài nguyên chính thay vì thời gian CPU; và (3) cây cầu **tính giả ngẫu nhiên & tính toán bảo mật đa bên**. Liên kết nền: [độ phức tạp]({{ site.baseurl }}/contents/vi/chapter06/06_07_Complexity_Theory/), [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/), [Wigderson]({{ site.baseurl }}/contents/vi/chapter09/09_13_Wigderson_Complexity/).
-
----
-
-## Mục tiêu học tập
-
-Sau bài, bạn có thể phát biểu **nguyên lý Yao** (minimax) ở mức tóm tắt chính xác: cost tối ưu randomized worst-case bằng cost tối ưu deterministic trung bình theo phân phối khó nhất; định nghĩa **độ phức tạp giao tiếp** hai bên cho hàm $$f:\{0,1\}^n\times\{0,1\}^n\to\{0,1\}$$ và giải thích vì sao nó khác thời gian máy Turing; nêu một chặn dưới giao tiếp kinh điển (ví dụ equality hoặc set disjointness) và ý nghĩa “thông tin phải đi qua kênh”; mô tả vì sao mô hình giao tiếp nuôi streaming, data structure, circuit depth và multiparty; nối Yao với [ngẫu nhiên–derandomization]({{ site.baseurl }}/contents/vi/chapter09/09_13_Wigderson_Complexity/) mà không tuyên bố mọi thuật toán ngẫu nhiên đã bị “giải mã” deterministic.
-
-**Kiến thức nền.** Xác suất cơ bản (kỳ vọng, phân phối); runtime poly vs mũ; ý minimax trong lý thuyết trò chơi (giá trị maximin/minimax). Biết [đồ thị]({{ site.baseurl }}/contents/vi/chapter03/03_06_Graph_Theory_Networks/) giúp ví dụ, không bắt buộc.
-
----
-
-## Kiến thức cần nhớ: Độ phức tạp giao tiếp và Nguyên lý Minimax trong tính toán là gì, nghiên cứu những gì?
-
-Khi chứng minh một bài toán *khó* trong mô hình máy Turing thông thường (như P vs NP), ta thường đâm đầu vào ngõ cụt vì thời gian CPU quá phức tạp để phân tích. **Lý thuyết độ phức tạp giao tiếp (Communication Complexity)** do Yao đề xuất năm 1979 mở ra một cách nhìn thông minh đến bất ngờ: **cho phép Alice và Bob có sức mạnh tính toán vô hạn, chỉ đếm đúng số bit họ phải gửi cho nhau!**
-
-Tại sao mô hình tưởng chừng "phi thực tế" này lại cực kỳ quyền năng? Bởi vì chặn dưới về **lượng thông tin tối thiểu phải đi qua một lát cắt** dễ chứng minh hơn nhiều (dùng đại số tuyến tính như hạng ma trận, tổ hợp hình chữ nhật, hay lý thuyết thông tin), rồi sau đó **lan truyền** sang hàng loạt bài toán thực tế:
-- **Thuật toán luồng dữ liệu (Streaming):** muốn biết bộ nhớ RAM tối thiểu cần dùng để đếm số phần tử phân biệt trong một luồng 10 tỉ bản ghi? Hãy cắt đôi luồng thành nửa đầu (Alice) và nửa sau (Bob) — toàn bộ trạng thái bộ nhớ RAM chuyển giao ở điểm cắt chính là tin nhắn Alice gửi cho Bob!
-- **Thiết kế vi mạch và cấu trúc dữ liệu:** số dây dẫn nối giữa hai nửa con chip chính là kênh giao tiếp.
-- **Nguyên lý Minimax của Yao:** Mượn thẳng định lý Minimax của John von Neumann trong lý thuyết trò chơi tổng bằng 0 (như trò Kéo–Búa–Bao), Yao biến cuộc chiến giữa *Người thiết kế thuật toán* và *Kẻ chọn dữ liệu đầu vào ác ý* thành một ván cờ toán học. Muốn chứng minh *mọi* thuật toán ngẫu nhiên đều chậm, bạn không cần phân tích từng thuật toán ngẫu nhiên một — bạn chỉ cần thiết kế **một phân phối dữ liệu đầu vào khó** rồi chứng minh mọi thuật toán *tất định* đều chậm trên phân phối đó!
 
 ---
 
@@ -76,7 +56,7 @@ Khẩu hiệu đúng: **chi phí tối ưu của thuật toán ngẫu nhiên tro
 1. **Chuyển bài toán chặn dưới thành trò chơi tổng bằng 0:** người thiết kế chọn một thuật toán $$A \in \mathcal{A}$$, đối thủ chọn một đầu vào $$x \in \mathcal{X}$$, tiền phạt là chi phí $$C(A, x)$$.
 2. **Xem thuật toán ngẫu nhiên như một chiến lược hỗn hợp:** thay vì cố phân tích vô số cách gieo đồng xu nội bộ, ta coi một thuật toán ngẫu nhiên $$R$$ đơn giản là chọn ngẫu nhiên một thuật toán tất định $$A$$ theo phân phối $$R$$.
 3. **Đảo thứ tự min–max nhờ định lý von Neumann:** chi phí tốt nhất của thuật toán ngẫu nhiên trước đầu vào ác nhất luôn lớn hơn hoặc bằng chi phí trung bình tốt nhất của thuật toán **tất định** trên *bất kỳ* phân phối đầu vào $$D$$ nào bạn tự thiết kế.
-4. **Hạ gục bài toán bằng 1 phân phối duy nhất:** muốn chứng minh mọi thuật toán ngẫu nhiên đều tốn ít nhất $$L$$ bước, chỉ cần chọn khéo 1 phân phối đầu vào $$D$$ và chứng minh mọi thuật toán tất định đều tốn trung bình $$\ge L$$ trên $$D$$!
+4. **Hạ gục bài toán bằng 1 phân phối duy nhất:** muốn chứng minh mọi thuật toán ngẫu nhiên đều tốn ít nhất $$L$$ bước, chỉ cần chọn khéo 1 phân phối đầu vào $$D$$ và chứng minh mọi thuật toán tất định đều tốn trung bình $$\ge L$$ trên $$D$$
 
 **Kiểm tra nhanh.** Nguyên lý Yao *không* nói "ngẫu nhiên là vô dụng" — ngược lại, với hàm Equality, ngẫu nhiên hạ số bit từ $$n$$ xuống $$O(\log n)$$; Yao là công cụ để **chứng minh giới hạn không thể vượt qua** của cả thuật toán ngẫu nhiên.
 
@@ -102,23 +82,23 @@ Xét các chuỗi $$n = 2$$ bit theo thứ tự `00, 01, 10, 11`. Lập ma trậ
 $$
 M_{\mathrm{EQ}} = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \end{pmatrix} = I_4 \implies \operatorname{rank}(M_{\mathrm{EQ}}) = 4.
 $$
-Mỗi giao thức tất định tốn $$c$$ bit chia ma trận thành tối đa $$2^c$$ hình chữ nhật đơn sắc (mỗi hình chữ nhật có hạng $$\le 1$$), nên $$2^c \ge \operatorname{rank}(M_{\mathrm{EQ}}) = 4 \implies c \ge \log_2 4 = 2$$ bit (tổng quát là $$n$$ bit)!
+Mỗi giao thức tất định tốn $$c$$ bit chia ma trận thành tối đa $$2^c$$ hình chữ nhật đơn sắc (mỗi hình chữ nhật có hạng $$\le 1$$), nên $$2^c \ge \operatorname{rank}(M_{\mathrm{EQ}}) = 4 \implies c \ge \log_2 4 = 2$$ bit (tổng quát là $$n$$ bit).
 2. **Mẹo dấu vân tay ngẫu nhiên (Fingerprinting) cho Equality:** giả sử Alice giữ $$x = 100$$, Bob giữ $$y = 105$$ (hiệu $$\lvert x - y\rvert = 5$$). Alice chọn ngẫu nhiên một số nguyên tố $$p \in \{2, 3, 5, 7\}$$ rồi gửi $$(p, x \bmod p)$$ cho Bob:
-   - Nếu $$p = 2$$: $$100\bmod 2 = 0 \neq 105\bmod 2 = 1$$ → phát hiện khác nhau!
-   - Nếu $$p = 3$$: $$1 \neq 0$$ → phát hiện khác nhau!
-   - Nếu $$p = 7$$: $$2 \neq 0$$ → phát hiện khác nhau!
-   - Chỉ duy nhất $$p = 5$$ bị trùng ($$0 = 0$$). Khi tệp dài $$n$$ bit, chọn $$p$$ trong khoảng $$O(n^2)$$ chỉ tốn $$O(\log n)$$ bit gửi đi mà xác suất trùng nhỏ tùy ý!
+   - Nếu $$p = 2$$: $$100\bmod 2 = 0 \neq 105\bmod 2 = 1$$ → phát hiện khác nhau.
+   - Nếu $$p = 3$$: $$1 \neq 0$$ → phát hiện khác nhau.
+   - Nếu $$p = 7$$: $$2 \neq 0$$ → phát hiện khác nhau.
+   - Chỉ duy nhất $$p = 5$$ bị trùng ($$0 = 0$$). Khi tệp dài $$n$$ bit, chọn $$p$$ trong khoảng $$O(n^2)$$ chỉ tốn $$O(\log n)$$ bit gửi đi mà xác suất trùng nhỏ tùy ý.
 3. **Hàm Set Disjointness ($$\mathrm{DISJ}(x,y)=1 \iff$$ không có vị trí nào cùng bằng 1):**
 $$
 M_{\mathrm{DISJ}} = \begin{pmatrix} 1 & 1 & 1 & 1 \\ 1 & 1 & 0 & 0 \\ 1 & 0 & 1 & 0 \\ 1 & 0 & 0 & 0 \end{pmatrix} \implies \det(M_{\mathrm{DISJ}}) = 1 \neq 0 \implies \operatorname{rank}(M_{\mathrm{DISJ}}) = 4.
 $$
-Đáng kinh ngạc là khác với Equality, ngay cả khi cho phép tung đồng xu ngẫu nhiên, độ phức tạp giao tiếp của $$\mathrm{DISJ}$$ vẫn bị khóa cứng ở $$\Theta(n)$$ bit — trở thành "hòn đá tảng" chứng minh chặn dưới bộ nhớ cho hầu hết thuật toán luồng dữ liệu!
+Đáng kinh ngạc là khác với Equality, ngay cả khi cho phép tung đồng xu ngẫu nhiên, độ phức tạp giao tiếp của $$\mathrm{DISJ}$$ vẫn bị khóa cứng ở $$\Theta(n)$$ bit — trở thành "hòn đá tảng" chứng minh chặn dưới bộ nhớ cho hầu hết thuật toán luồng dữ liệu.
 
 ### Equality và Set Disjointness: hai thái cực
 
 - Với **Equality**: ngẫu nhiên đổi độ phức tạp giao tiếp từ $$\Theta(n)$$ xuống $$O(\log n)$$.
 - Với **Set Disjointness**: ngay cả ngẫu nhiên cũng không thoát nổi $$\Theta(n)$$.
-- **Log-rank conjecture** (còn mở ở dạng đầy đủ) hỏi xem $$D(f)$$ có luôn bị chặn bởi đa thức của $$\log \operatorname{rank}(M_f)$$ hay không — một bài toán đại số tuyến tính – tổ hợp thuần túy sinh ra từ khoa học máy tính!
+- **Log-rank conjecture** (còn mở ở dạng đầy đủ) hỏi xem $$D(f)$$ có luôn bị chặn bởi đa thức của $$\log \operatorname{rank}(M_f)$$ hay không — một bài toán đại số tuyến tính – tổ hợp thuần túy sinh ra từ khoa học máy tính.
 
 ### Video ngắn: Hai chuỗi có bằng nhau? Dấu vân tay modulo số nguyên tố
 
@@ -220,17 +200,8 @@ Các video gợi ý nằm ở phần *Video tham khảo* cuối bài. Hãy dùng
 
 ---
 
-## Hướng đi tiếp
-
-- Ngẫu nhiên như tài nguyên toàn cục: [Wigderson]({{ site.baseurl }}/contents/vi/chapter09/09_13_Wigderson_Complexity/).  
-- Hardness nuôi crypto: [mật mã số học]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/) và [mật mã biên giới]({{ site.baseurl }}/contents/vi/chapter06/06_06_Future_Cryptography/).  
-- Learning rates minimax: [lý thuyết ML]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/).  
-- Thực hành: cài fingerprinting EQ; đo số bit vs xác suất lỗi trên $$n$$ tăng.  
-- Đọc: một chapter Kushilevitz–Nisan về rectangle → một survey information complexity → một paper streaming lower bound.  
-- Tiếp chương: [Valiant và học tính toán]({{ site.baseurl }}/contents/vi/chapter09/09_09_Valiant_Learning/).
-
 ## Video tham khảo
 
 - **Xem trước** — [Andrew C. Yao - Some Perspectives on Computational and Communication Complexity](https://www.youtube.com/watch?v=g7KzDojwAuM) — IEEE Information Theory Society, tiếng Anh. Xem trước để làm quen với chủ đề.
 - [【Kyoto Prize Commemorative Lecture】Andrew Chi-Chih Yao “A Journey Through Computer Science”](https://www.youtube.com/watch?v=9BPksehCgOU) — Kyoto Prize, tiếng Anh. Xem sau khi đã nắm ý chính.
-- [Andrew Chi Chih Yao: Building Up Computer Science by Asking Good Questions #ICBS2024](https://www.youtube.com/watch?v=lRwCImYTLkE) — BIMSA, tiếng Anh. Góc nhìn bổ sung.
+- [Andrew Chi Chih Yao: Building Up Computer Science by Asking Good Questions #ICBS2024](https://www.youtube.com/watch?v=lRwCImYTLkE) — BIMSA, tiếng Anh. Cách tiếp cận bổ sung.

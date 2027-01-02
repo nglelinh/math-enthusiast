@@ -7,37 +7,9 @@ lang: vi
 categories:
 - chapter09
 ---
+Suốt hàng nghìn năm — từ mật mã Caesar của La Mã cổ đại cho tới cỗ máy Enigma thời Thế chiến II — mật mã học luôn vướng phải một nghịch lý tưởng chừng không thể tháo gỡ: muốn gửi thư mật cho nhau, hai người phải **gặp nhau trước** (hoặc cử giao liên xách va-li khóa) để thống nhất một điểm quyết định chung. Thế nhưng trong kỷ nguyên Internet, làm sao trình duyệt của bạn có thể gửi số thẻ tín dụng an toàn tới một cửa hàng ở nửa bên kia Trái Đất mà hai bên **chưa từng gặp mặt**, trong khi mọi gói tin truyền đi đều chạy qua đường dây công cộng có kẻ nghe lén?
 
-Suốt hàng nghìn năm — từ mật mã Caesar của La Mã cổ đại cho tới cỗ máy Enigma thời Thế chiến II — mật mã học luôn vướng phải một nghịch lý tưởng chừng không thể tháo gỡ: muốn gửi thư mật cho nhau, hai người phải **gặp nhau trước** (hoặc cử giao liên xách va-li khóa) để thống nhất một chìa khóa chung. Thế nhưng trong kỷ nguyên Internet, làm sao trình duyệt của bạn có thể gửi số thẻ tín dụng an toàn tới một cửa hàng ở nửa bên kia Trái Đất mà hai bên **chưa từng gặp mặt**, trong khi mọi gói tin truyền đi đều chạy qua đường dây công cộng có kẻ nghe lén?
-
-Giữa thập niên 1970, hai bước ngoặt toán học đã đập tan nghịch lý ấy. Năm 1976, **Whitfield Diffie** và **Martin Hellman** (Giải Turing **2015**) công bố giao thức trao đổi khóa công khai — cho phép hai người hét to các con số qua một căn phòng đầy tai mắt mà cuối cùng vẫn tính ra được một bí mật chỉ riêng hai người biết! Một năm sau, **Ron Rivest, Adi Shamir và Leonard Adleman** (Giải Turing **2002**) dựng nên hệ mật **RSA** biến phép nhân hai số nguyên tố lớn thành một chiếc ổ khóa mở công khai cho cả thế giới khóa lại, nhưng chỉ chủ nhân mới có chìa mở ra. (Lịch sử sau này mới tiết lộ các nhà mật mã ở GCHQ của Anh từng tìm ra ý tưởng tương tự trước đó vài năm nhưng phải giữ bí mật tuyệt đối; Giải Turing tôn vinh những công trình công khai đã thay đổi cả nhân loại.) Bài này bổ sung cho [Lý thuyết số và mật mã]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/) cách nhìn về cơ chế cửa sập và giả định độ khó. Liên kết: [Cook–Karp]({{ site.baseurl }}/contents/vi/chapter09/09_04_Cook_Karp_NP/), [Goldwasser–Micali]({{ site.baseurl }}/contents/vi/chapter09/09_07_Goldwasser_Micali/), [Mật mã tương lai]({{ site.baseurl }}/contents/vi/chapter06/06_06_Future_Cryptography/).
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Giải thích **vấn đề phân phối khóa** và vì sao đối xứng đơn thuần không đủ cho internet mở.  
-- Mô tả **Diffie–Hellman**: từ $$g^a,g^b$$ công khai tới bí mật $$g^{ab}$$; nêu DLP/CDH.  
-- Mô tả **RSA**: $$n=pq$$, số mũ $$e,d$$, mã $$c\equiv m^e\pmod n$$; cửa sập $$\varphi(n)$$.  
-- Phân biệt giả định (factoring, DLP) với NP-đầy đủ worst-case.  
-- Nêu vai trò **padding**, độ dài khóa, và bóng **Shor / hậu lượng tử** ở mức đủ để đọc hiểu.  
-- Tránh nhầm: “RSA = nhân hai nguyên tố là đủ,” “công khai ⇒ ai cũng giải mã được,” “khóa công khai tuyệt đối an toàn.”
-
-**Tiên quyết.** Đồng dư, nguyên tố, lũy thừa; ý nhóm nhân modulo $$p$$. Nếu đã đọc phần mật mã ở ch.03 thì bài này nhắc lại cơ chế có chủ ý để gắn với giải Turing. Euclid gcd và nghịch đảo modulo là bạn đồng hành.
-
----
-
-## Kiến thức cần nhớ: Mật mã học khóa công khai và Lý thuyết số tính toán là gì, nghiên cứu những gì?
-
-Đằng sau biểu tượng ổ khóa màu xanh trên thanh địa chỉ trình duyệt là một sự đảo ngược tư duy ngoạn mục của **Lý thuyết số tính toán (Computational Number Theory)** và **Mật mã học khóa công khai (Public-Key Cryptography)**. Thông thường trong khoa học máy tính, bài toán *khó* là kẻ thù cần tiêu diệt. Nhưng trong mật mã học, **sự bất đối xứng về độ phức tạp** — dễ làm theo chiều xuôi, cực khó làm theo chiều ngược — lại là nguồn tài nguyên quý giá nhất!
-
-Toàn bộ kiến trúc khóa công khai xoay quanh khái niệm **hàm một chiều có cửa sập (trapdoor one-way function)** — giống như việc pha trộn hai thùng sơn hay đập vỡ một chiếc bình gốm: làm xuôi mất một giây, làm ngược gần như bất khả thi *trừ khi* bạn nắm trong tay một "cửa sập bí mật". Có hai mỏ toán học kinh điển tạo nên kỷ nguyên đầu tiên:
-1. **Nhóm nhân modulo số nguyên tố $$p$$ (Diffie–Hellman):** tính lũy thừa $$g^a \bmod p$$ cực nhanh (chỉ tốn $$O(\log a)$$ phép nhân nhờ bình phương lặp), nhưng cho trước $$g^a \bmod p$$ mà tìm ngược lại số mũ $$a$$ (**bài toán logarit rời rạc — DLP**) lại cực kỳ khó khi $$p$$ có vài nghìn bit.
-2. **Phân tích thừa số nguyên tố (RSA):** nhân hai số nguyên tố 1024-bit $$p \times q = n$$ chỉ mất vài micro-giây, nhưng từ $$n$$ tách ngược ra $$p, q$$ đòi hỏi những thuật toán sàng trường số khổng lồ vượt quá khả năng máy tính cổ điển hiện nay.
-
-Hãy xem một **ví dụ đồ chơi bằng số thật** cho Diffie–Hellman để cảm nhận phép màu trong 10 giây: chọn công khai $$p = 23$$, $$g = 5$$. Alice bí mật chọn $$a = 6$$, gửi công khai $$A = 5^6 \bmod 23 = 8$$. Bob bí mật chọn $$b = 15$$, gửi công khai $$B = 5^{15} \bmod 23 = 19$$. Alice tính $$19^6 \bmod 23 = 2$$; Bob tính $$8^{15} \bmod 23 = 2$$. Cả hai cùng thu được bí mật chung $$K = 2$$ mà chưa từng gửi $$a, b$$ hay $$2$$ qua mạng!
+Giữa thập niên 1970, hai bước ngoặt toán học đã đập tan nghịch lý ấy. Năm 1976, **Whitfield Diffie** và **Martin Hellman** (Giải Turing **2015**) công bố giao thức trao đổi khóa công khai — cho phép hai người hét to các con số qua một căn phòng đầy tai mắt mà cuối cùng vẫn tính ra được một bí mật chỉ riêng hai người biết. Một năm sau, **Ron Rivest, Adi Shamir và Leonard Adleman** (Giải Turing **2002**) dựng nên hệ mật **RSA** biến phép nhân hai số nguyên tố lớn thành một chiếc ổ khóa mở công khai cho cả thế giới khóa lại, nhưng chỉ chủ nhân mới có chìa mở ra. (Lịch sử sau này mới tiết lộ các nhà mật mã ở GCHQ của Anh từng tìm ra ý tưởng tương tự trước đó vài năm nhưng phải giữ bí mật tuyệt đối; Giải Turing tôn vinh những công trình công khai đã thay đổi cả nhân loại.) Bài này bổ sung cho [Lý thuyết số và mật mã]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/) cách nhìn về cơ chế cửa sập và giả định độ khó. Liên kết: [Cook–Karp]({{ site.baseurl }}/contents/vi/chapter09/09_04_Cook_Karp_NP/), [Goldwasser–Micali]({{ site.baseurl }}/contents/vi/chapter09/09_07_Goldwasser_Micali/), [Mật mã tương lai]({{ site.baseurl }}/contents/vi/chapter06/06_06_Future_Cryptography/).
 
 ---
 
@@ -95,7 +67,7 @@ $$
    - $$13^4 \equiv 4^2 = 16$$,
    - $$13^8 \equiv 16^2 = 256 = 4\times 55 + 36 \equiv -19$$,
    - $$13^{16} \equiv (-19)^2 = 361 = 6\times 55 + 31 \equiv 31 \pmod{55}$$.
-   Nhân bốn thành phần lại: $$13^{27} \equiv 31 \cdot (-19) \cdot 4 \cdot 13$$. Gom cặp: $$31\cdot 4 = 124 \equiv 14$$ và $$(-19)\cdot 13 = -247 = -5\times 55 + 28 \equiv 28$$. Cuối cùng $$14 \cdot 28 = 392 = 7\times 55 + 7 \equiv 7 \pmod{55}$$ — **trả về chính xác bản gốc $$m = 7$$!**
+   Nhân bốn thành phần lại: $$13^{27} \equiv 31 \cdot (-19) \cdot 4 \cdot 13$$. Gom cặp: $$31\cdot 4 = 124 \equiv 14$$ và $$(-19)\cdot 13 = -247 = -5\times 55 + 28 \equiv 28$$. Cuối cùng $$14 \cdot 28 = 392 = 7\times 55 + 7 \equiv 7 \pmod{55}$$ — **trả về chính xác bản gốc $$m = 7$$**
 
 ### Giải thích: Bốn bước biến số học đồng dư thành ổ khóa HTTPS
 
@@ -173,7 +145,6 @@ Các video gợi ý nằm ở phần *Video tham khảo* cuối bài. Hãy dùng
 
 ## Tài liệu tham khảo trực tuyến
 
-
 1. Trang giải Turing của Diffie — https://amturing.acm.org/award_winners/diffie_8371646.cfm  
 2. Trang giải Turing của Hellman — https://amturing.acm.org/award_winners/hellman_4055781.cfm  
 3. Trang giải Turing của Rivest — https://amturing.acm.org/award_winners/rivest_1562803.cfm  
@@ -191,14 +162,6 @@ Các video gợi ý nằm ở phần *Video tham khảo* cuối bài. Hãy dùng
 
 ---
 
-## Hướng đi tiếp
-
-- Làm lại cơ chế RSA/DH bằng lời của bạn **không nhìn** công thức—rồi đối chiếu.  
-- Tiếp: [Goldwasser, Micali và nền tảng mật mã hiện đại]({{ site.baseurl }}/contents/vi/chapter09/09_07_Goldwasser_Micali/)—semantic security, quadratic residuosity, zero-knowledge.  
-- Đọc một đoạn TLS 1.3 overview (mức sơ đồ) để thấy DH+chữ ký+đối xứng ghép thế nào.
-
----
-
 ## Một mô hình tư duy, không phải một con số cụ thể
 
 Di sản được giải Turing ghi nhận ở đây là một **mô hình tư duy**: công khai hóa khả năng mã hóa/thỏa thuận mà không công khai cửa sập; biến giả định số học thành primitive mạng. Modulus 2048-bit cụ thể sẽ lỗi thời; ý tưởng cặp khóa và trao đổi khóa trên kênh công cộng thì đã viết lại kiến trúc tin cậy toàn cầu.
@@ -213,4 +176,4 @@ Tính $$g^a\bmod p$$ bằng bình phương lặp: $$O(\log a)$$ nhân modulo. Đ
 
 - **Xem trước** — [8.Hệ mật RSA_Định nghĩa và ví dụ](https://www.youtube.com/watch?v=QEoRfrSKciI) — Bùi Thị Thùy _CNTT, tiếng Việt. Xem trước: định nghĩa và ví dụ RSA bằng tiếng Việt, để đối chiếu với phần trapdoor và số học mô-đun trong bài.
 - [Secret Key Exchange (Diffie-Hellman) - Computerphile](https://www.youtube.com/watch?v=NmM9HA2MQGI) — Computerphile, tiếng Anh. Xem sau khi đã nắm ý chính.
-- [Diffie Hellman -the Mathematics bit- Computerphile](https://www.youtube.com/watch?v=Yjrfm_oRO0w) — Computerphile, tiếng Anh. Góc nhìn bổ sung.
+- [Diffie Hellman -the Mathematics bit- Computerphile](https://www.youtube.com/watch?v=Yjrfm_oRO0w) — Computerphile, tiếng Anh. Cách tiếp cận bổ sung.

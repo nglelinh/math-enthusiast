@@ -7,42 +7,11 @@ lang: en
 categories:
 - chapter09
 ---
-
 For thousands of years—from Julius Caesar's shift ciphers to the Enigma machines of World War II—cryptography was trapped by a seemingly unbreakable paradox: to speak privately, two people first had to **meet in advance** (or dispatch a courier with a locked briefcase) to agree on a shared secret key. In the age of the Internet, how could your browser send a credit card number safely to a shop halfway across the planet when you have **never met** and every packet travels across public wires anyone can eavesdrop on?
 
 In the mid-1970s, two mathematical breakthroughs shattered that paradox. **Whitfield Diffie** and **Martin Hellman** (with closely related work by Ralph Merkle) articulated **public-key cryptography** and proposed **Diffie–Hellman key exchange**, allowing two strangers to agree on a shared secret in plain view of eavesdroppers. Soon after, **Ron Rivest, Adi Shamir, and Leonard Adleman** published **RSA**, a public-key encryption and digital signature scheme whose trapdoor rests on the difficulty of factoring large integers.
 
 Rivest, Shamir, and Adleman received the **ACM A.M. Turing Award in 2002**, and Diffie and Hellman received it in **2015** (official materials: [amturing.acm.org](https://amturing.acm.org/)). This lecture is a **mathematics-first** tour of the mechanisms—modular arithmetic, discrete logarithms, factoring trapdoors—not a cookbook for attacking systems, not legal advice, and not a guide to misuse. Security is computational hardness plus careful engineering; we teach the ideas that make that hardness work.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Explain the **public-key idea**: separate capabilities to encrypt/verify from decrypt/sign via key pairs.
-- Describe **Diffie–Hellman** as agreement on $$g^{ab}$$ from public $$g^a$$ and $$g^b$$.
-- State the **discrete logarithm** problem as the hardness intuition behind many DH-style systems.
-- Outline **RSA** at the level of $$n=pq$$, exponents $$e,d$$, and modular exponentiation.
-- Connect these schemes to [number theory → cryptography]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/).
-- Maintain **post-quantum caution**: classical public-key assumptions are threatened by large-scale quantum algorithms; migration is an active standardization story.
-- Keep ethical framing: educational mechanisms, not operational attack instructions for harm.
-
-**Prerequisites.** Congruences $$a \equiv b \pmod n$$; exponents; primes. Chapter 03’s crypto lecture is ideal preparation.
-
-**Cross-links.** [Number theory → cryptography]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/); [Future cryptography]({{ site.baseurl }}/contents/en/chapter06/06_06_Future_Cryptography/); [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/); [Goldwasser–Micali foundations]({{ site.baseurl }}/contents/en/chapter09/09_07_Goldwasser_Micali/).
-
----
-
-## Key ideas: What Are Public-Key Cryptography and Computational Number Theory?
-
-Behind the little padlock icon in your browser sits a striking reversal of mindset from **Computational Number Theory** and **Public-Key Cryptography**. Normally in computer science, a *hard* problem is an enemy to defeat. In cryptography, **computational asymmetry**—easy forward, brutally hard backward—becomes our most valuable raw material!
-
-The entire public-key edifice revolves around a **trapdoor one-way function**—like mixing two buckets of paint or shattering a ceramic vase: doing it takes a second, undoing it is practically impossible *unless* you hold a secret trapdoor. Two classical mathematical mines launched the field:
-1. **The multiplicative group modulo a prime $$p$$ (Diffie–Hellman):** computing $$g^a \bmod p$$ is lightning fast ($$O(\log a)$$ multiplications via repeated squaring), yet recovering the exponent $$a$$ from $$g^a \bmod p$$ (**the discrete logarithm problem — DLP**) appears extraordinarily hard when $$p$$ has thousands of bits.
-2. **Integer factorization (RSA):** multiplying two 1024-bit primes $$p \times q = n$$ takes microseconds, yet factoring $$n$$ back into $$p$$ and $$q$$ demands massive number-field sieve computations far beyond classical hardware.
-
-Watch a **10-second toy Diffie–Hellman exchange with real numbers**: agree publicly on $$p = 23$$, $$g = 5$$. Alice picks secret $$a = 6$$ and broadcasts $$A = 5^6 \bmod 23 = 8$$. Bob picks secret $$b = 15$$ and broadcasts $$B = 5^{15} \bmod 23 = 19$$. Alice computes $$19^6 \bmod 23 = 2$$; Bob computes $$8^{15} \bmod 23 = 2$$. Both now share the secret $$K = 2$$ without ever transmitting $$a$$, $$b$$, or $$2$$!
 
 ---
 
@@ -134,7 +103,7 @@ $$
    - $$13^4 \equiv 4^2 = 16$$,
    - $$13^8 \equiv 16^2 = 256 = 4\times 55 + 36 \equiv -19$$,
    - $$13^{16} \equiv (-19)^2 = 361 = 6\times 55 + 31 \equiv 31 \pmod{55}$$.
-   Multiply the four pieces: $$13^{27} \equiv 31 \cdot (-19) \cdot 4 \cdot 13$$. Pair them up: $$31\cdot 4 = 124 \equiv 14$$ and $$(-19)\cdot 13 = -247 = -5\times 55 + 28 \equiv 28$$. Finally, $$14 \cdot 28 = 392 = 7\times 55 + 7 \equiv 7 \pmod{55}$$ — **recovering the exact original message $$m = 7$$!**
+   Multiply the four pieces: $$13^{27} \equiv 31 \cdot (-19) \cdot 4 \cdot 13$$. Pair them up: $$31\cdot 4 = 124 \equiv 14$$ and $$(-19)\cdot 13 = -247 = -5\times 55 + 28 \equiv 28$$. Finally, $$14 \cdot 28 = 392 = 7\times 55 + 7 \equiv 7 \pmod{55}$$ — **recovering the exact original message $$m = 7$$**
 
 ### Explanation: Four Steps Turning Modular Arithmetic into Your HTTPS Padlock
 
@@ -209,36 +178,9 @@ Public-key mathematics protects hospitals, journalists, and ordinary users; the 
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as proof substitutes. Full ranking and notes: `research/video-research/public-key-crypto/`.
-
-**From the research pack (must-know slogans)**
-
-- Diffie–Hellman (2015 Turing): public-key exchange; discrete log hardness culture.
-- Rivest–Shamir–Adleman (2002 Turing): RSA — factoring-based public-key encryption/signatures.
-- Asymmetry: easy forward operations vs hard inverses without trapdoor knowledge.
-- Cross-link Ch.3 crypto applications.
-
-**Recommended order**
-
-
-**Official / primary written hubs**
-
-- Diffie Turing: https://amturing.acm.org/award_winners/diffie_8371646.cfm  
-- Hellman Turing: https://amturing.acm.org/award_winners/hellman_4055781.cfm  
-- Rivest Turing: https://amturing.acm.org/award_winners/rivest_1562803.cfm  
-- Shamir Turing: https://amturing.acm.org/award_winners/shamir_2327856.cfm  
-- Adleman Turing: https://amturing.acm.org/award_winners/adleman_7308544.cfm  
-
-Complete URL bibliography: `research/video-research/public-key-crypto/references.md`.
-
 ## References
 
-
 ### Video research pack (all URLs)
-
-Complete list: `research/video-research/public-key-crypto/references.md`.
 
 1. Diffie Turing — https://amturing.acm.org/award_winners/diffie_8371646.cfm  
 2. Hellman Turing — https://amturing.acm.org/award_winners/hellman_4055781.cfm  
@@ -249,7 +191,6 @@ Complete list: `research/video-research/public-key-crypto/references.md`.
 7. Wikipedia — Diffie–Hellman key exchange — https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange  
 8. Wikipedia — RSA (cryptosystem) — https://en.wikipedia.org/wiki/RSA_(cryptosystem)  
 9. Original DH paper culture (IEEE) — https://ee.stanford.edu/~hellman/publications/24.pdf  
-10. Research pack folder: `research/video-research/public-key-crypto/`.
 
 1. ACM Turing Award — Rivest, Shamir, Adleman (2002): [amturing.acm.org](https://amturing.acm.org/).  
 2. ACM Turing Award — Diffie & Hellman (2015): [amturing.acm.org](https://amturing.acm.org/).  
@@ -260,14 +201,7 @@ Complete list: `research/video-research/public-key-crypto/references.md`.
 
 ---
 
-## Further directions
-
-- Read a modern treatment of **IND-CPA / IND-CCA** security definitions as preparation for Goldwasser–Micali.  
-- Compare finite-field DH with elliptic-curve DH at the level of group choice and key sizes.  
-- Follow NIST PQC project summaries for lattice-based KEM/signature names and migration vocabulary.  
-- Next: [Goldwasser, Micali, and Foundations of Modern Cryptography]({{ site.baseurl }}/contents/en/chapter09/09_07_Goldwasser_Micali/).
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Secret Key Exchange (Diffie-Hellman) - Computerphile](https://www.youtube.com/watch?v=NmM9HA2MQGI) — Computerphile, English. Watch first. “Secret Key Exchange (Diffie-Hellman) - Computerphile” orients the lesson’s aim: Explain the public-key idea: separate capabilities to encrypt/verify from decrypt/sign via key pairs.
 - [Diffie Hellman -the Mathematics bit- Computerphile](https://www.youtube.com/watch?v=Yjrfm_oRO0w) — Computerphile, English. A second pass once the main claim is in view: Explain the public-key idea: separate capabilities to encrypt/verify from decrypt/sign via key pairs.

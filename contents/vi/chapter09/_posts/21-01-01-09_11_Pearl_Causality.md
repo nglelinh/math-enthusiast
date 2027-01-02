@@ -7,8 +7,7 @@ lang: vi
 categories:
 - chapter09
 ---
-
-Hãy thử đối mặt với một nghịch lý từng khiến cả giới y khoa và thống kê đau đầu (**Nghịch lý Simpson**): một bệnh viện tổng hợp dữ liệu điều trị sỏi thận và thấy Phương pháp A có tỷ lệ khỏi bệnh cao hơn Phương pháp B ở **cả** nhóm bệnh nhân sỏi nhỏ lẫn nhóm bệnh nhân sỏi lớn. Thế nhưng khi gộp chung toàn bộ hồ sơ lại, Phương pháp B lại bất ngờ có tỷ lệ khỏi cao hơn Phương pháp A! Nếu chỉ nhìn vào bảng số liệu thống kê thuần túy, bạn nên chọn phương pháp nào? Câu trả lời hóa ra *không nằm trong bảng dữ liệu* — nó phụ thuộc vào **câu chuyện nhân quả** đằng sau dữ liệu (bác sĩ có xu hướng chỉ định phương pháp mạnh hơn cho ca bệnh nặng hơn).
+Hãy thử đối mặt với một nghịch lý từng khiến cả giới y khoa và thống kê đau đầu (**Nghịch lý Simpson**): một bệnh viện tổng hợp dữ liệu điều trị sỏi thận và thấy Phương pháp A có tỷ lệ khỏi bệnh cao hơn Phương pháp B ở **cả** nhóm bệnh nhân sỏi nhỏ lẫn nhóm bệnh nhân sỏi lớn. Thế nhưng khi gộp chung toàn bộ hồ sơ lại, Phương pháp B lại bất ngờ có tỷ lệ khỏi cao hơn Phương pháp A. Nếu chỉ nhìn vào bảng số liệu thống kê thuần túy, bạn nên chọn phương pháp nào? Câu trả lời hóa ra *không nằm trong bảng dữ liệu* — nó phụ thuộc vào **câu chuyện nhân quả** đằng sau dữ liệu (bác sĩ có xu hướng chỉ định phương pháp mạnh hơn cho ca bệnh nặng hơn).
 
 Suốt một thế kỷ, thống kê cổ điển gần như cấm kỵ chữ "nguyên nhân" và chỉ lặp lại câu thần chú *"tương quan không phải nhân quả"*. **Judea Pearl** (Giải A.M. Turing **2011**) đã phá vỡ sự im lặng ấy bằng cách trao cho quan hệ nhân quả một **ngôn ngữ toán học đầy đủ** gồm đồ thị nhân quả (DAG), toán tử can thiệp $$do(x)$$ và phép tính **do-calculus**:
 
@@ -16,25 +15,6 @@ Suốt một thế kỷ, thống kê cổ điển gần như cấm kỵ chữ "n
 > — [ACM Turing Award](https://amturing.acm.org/)
 
 Bài này dẫn bạn qua cấu trúc toán–logic của nhân quả: mạng Bayes, nấc thang ba tầng (quan sát – can thiệp – phản thực), biến nhiễu (confounder) và những giới hạn không thể vượt qua bằng dữ liệu lớn đơn thuần. Liên kết: [xác suất]({{ site.baseurl }}/contents/vi/chapter03/03_04_Probability_Data_Science/), [toán AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/), [ML theory]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/).
-
----
-
-## Mục tiêu học tập
-
-Sau bài, bạn có thể phân biệt ba nấc **association / intervention / counterfactual**; đọc **Bayesian network** như factorization $$p(x_1,\ldots,x_n)=\prod_i p(x_i\mid \mathrm{pa}(i))$$ trên DAG; giải thích **confounder** và vì sao hồi quy quan sát có thể lệch tác động nhân quả; phát biểu ý toán tử $$do(X=x)$$ và khác conditioning $$p(y\mid x)$$; nêu **backdoor** ở mức khẩu hiệu (chặn mọi đường back-door từ $$X$$ sang $$Y$$ không tạo đường mới); mô tả counterfactual như lớp suy diễn cần mô hình cấu trúc; phê slogan “big data thay nhân quả” và “DAG = sự thật thế giới”.
-
-**Kiến thức nền.** Xác suất có điều kiện; độc lập; đồ thị có hướng cơ bản. Không cần measure theory.
-
----
-
-## Kiến thức cần nhớ: Toán học nhân quả và Mô hình đồ thị xác suất là gì, nghiên cứu những gì?
-
-Người tốt nghiệp đại học ngành khoa học dữ liệu hay học máy thường rất thành thạo việc ước lượng xác suất có điều kiện $$p(y \mid x)$$ — ví dụ *"biết khách hàng vừa mua bỉm, xác suất họ mua bia là bao nhiêu?"*. Nhưng ngay khi bạn bước sang câu hỏi ra quyết định — *"nếu ta chủ động giảm giá thuốc $$X$$ thì tỷ lệ khỏi bệnh $$Y$$ thay đổi thế nào?"* — xác suất quan sát $$p(y \mid x)$$ không còn đủ nữa, bởi vì **nhìn thấy $$X=x$$** (quan sát thụ động) khác hoàn toàn với **ép $$X=x$$** (can thiệp chủ động)!
-
-Đó là sân khấu của **Toán học nhân quả (Causal Inference)** và **Mô hình đồ thị xác suất (Probabilistic Graphical Models)**, đứng trên ba phần chính:
-1. **Đồ thị có hướng không chu trình (DAG) như bản đồ cơ chế:** Thay vì coi mọi biến bình đẳng trong một bảng dữ liệu phẳng, ta vẽ mũi tên $$A \to B$$ để biểu thị $$A$$ là nguyên nhân trực tiếp của $$B$$. Đồ thị đó cho phép phân tích phân phối đồng thời thành tích các xác suất địa phương và đọc ngay quan hệ độc lập có điều kiện bằng tiêu chuẩn **d-separation**.
-2. **Toán tử $$do(x)$$ và Phép tính do-calculus:** Khi can thiệp $$do(X=x)$$, ta thực hiện một ca "phẫu thuật đồ thị": **cắt đứt mọi mũi tên đi vào $$X$$** (vì giờ đây chính ta quyết định giá trị của $$X$$ chứ không phải biến nhiễu nào khác) và tính phân phối mới của $$Y$$. Phép tính **do-calculus** của Pearl cung cấp đúng 3 quy tắc đại số để trả lời câu hỏi: *liệu có thể tính được tác động can thiệp $$p(y \mid do(x))$$ chỉ từ dữ liệu quan sát mà không cần làm thí nghiệm ngẫu nhiên (RCT) tốn kém hay không?*
-3. **Mô hình nhân quả cấu trúc (SCM) và Phản thực (Counterfactual):** Ở tầng sâu nhất, mỗi biến được mô tả bằng một phương trình cơ chế $$X_i := f_i(\mathrm{Pa}_i, U_i)$$ với nhiễu nền $$U_i$$. Nhờ giữ nguyên giá trị nhiễu $$U_i$$ của một cá nhân đã quan sát rồi thay phương trình của $$X$$, ta mới định nghĩa được câu hỏi *"giá như bệnh nhân này đã không dùng thuốc đó thì kết quả ra sao?"* — nền tảng của y học cá thể hóa và đánh giá công bằng thuật toán (algorithmic fairness).
 
 ---
 
@@ -100,9 +80,9 @@ Hãy tự tay kiểm tra chính bộ số liệu điều trị sỏi thận kinh
 |---|---|---|---|
 | Sỏi nhỏ ($$Z=0$$, tổng $$357$$ ca) | $$81 / 87 = 93{,}1\%$$ | $$234 / 270 = 86{,}7\%$$ | **A hơn** ($$+6{,}4\%$$) |
 | Sỏi lớn ($$Z=1$$, tổng $$343$$ ca) | $$192 / 263 = 73{,}0\%$$ | $$55 / 80 = 68{,}8\%$$ | **A hơn** ($$+4{,}2\%$$) |
-| **Gộp thô (quan sát $$p(Y=1 \vert X)$$)** | **$$273 / 350 = 78{,}0\%$$** | **$$289 / 350 = 82{,}6\%$$** | **B lại hơn** ($$+4{,}6\%$$)! |
+| **Gộp thô (quan sát $$p(Y=1 \vert X)$$)** | **$$273 / 350 = 78{,}0\%$$** | **$$289 / 350 = 82{,}6\%$$** | **B lại hơn** ($$+4{,}6\%$$). |
 
-Vì sao phép gộp thô lại đảo chiều? Nhìn vào mẫu số: bác sĩ chỉ định Phương pháp A cho tới $$263/350 = 75{,}1\%$$ ca **sỏi lớn** (vốn khó chữa), trong khi Phương pháp B nhận tới $$270/350 = 77{,}1\%$$ ca **sỏi nhỏ** (vốn dễ chữa)!
+Vì sao phép gộp thô lại đảo chiều? Nhìn vào mẫu số: bác sĩ chỉ định Phương pháp A cho tới $$263/350 = 75{,}1\%$$ ca **sỏi lớn** (vốn khó chữa), trong khi Phương pháp B nhận tới $$270/350 = 77{,}1\%$$ ca **sỏi nhỏ** (vốn dễ chữa).
 
 Bây giờ, ta áp dụng **công thức điều chỉnh back-door** của Pearl để tính xác suất khỏi bệnh nếu *chủ động áp dụng* một phương pháp cho toàn bộ dân số. Tỷ lệ dân số thật theo kích thước sỏi là:
 
@@ -120,7 +100,7 @@ $$
 p(Y=1 \mid do(X=B)) = 0{,}51 \times 0{,}867 + 0{,}49 \times 0{,}688 \approx 0{,}4422 + 0{,}3371 = \mathbf{77{,}93\%}.
 $$
 
-Cú đảo chiều biến mất ngay lập tức: **Phương pháp A thực sự hiệu quả hơn Phương pháp B tới $$+5{,}32$$ điểm phần trăm** ($$83{,}25\%$$ so với $$77{,}93\%$$)!
+Cú đảo chiều biến mất ngay lập tức: **Phương pháp A thực sự hiệu quả hơn Phương pháp B tới $$+5{,}32$$ điểm phần trăm** ($$83{,}25\%$$ so với $$77{,}93\%$$).
 
 ### Giải thích: Vì sao can thiệp là "phẫu thuật đồ thị"
 
@@ -129,7 +109,7 @@ Cú đảo chiều biến mất ngay lập tức: **Phương pháp A thực sự
 1. **Bước 1 — Phân biệt *quan sát* và *can thiệp*:** Khi bạn tính $$p(Y=1 \mid X=A)$$, bạn đang chọn lọc nhóm bệnh nhân *tự nhiên được bác sĩ cho dùng A*. Biết $$X=A$$ vừa cho biết họ dùng A, vừa "rò rỉ" thông tin ngược lên mũi tên $$Z \to X$$ rằng họ nhiều khả năng bị sỏi lớn ($$75{,}1\%$$).
 2. **Bước 2 — Cắt đứt mũi tên đi vào $$X$$:** Khi bạn thực hiện $$do(X=A)$$ (gán cứng phương pháp A cho bệnh nhân bất kỳ), mũi tên $$Z \to X$$ bị **xóa khỏi đồ thị**. Giờ đây kích thước sỏi $$Z$$ không còn quyết định phương pháp điều trị nữa, nên phân phối của $$Z$$ quay về đúng phân phối tự nhiên $$p(Z) = (51\%, 49\%)$$.
 3. **Bước 3 — Giữ nguyên các cơ chế còn lại:** Cơ chế sinh học $$p(Y=1 \mid X, Z)$$ (mũi tên $$X \to Y$$ và $$Z \to Y$$) không đổi sau ca phẫu thuật đồ thị. Do đó bạn chỉ cần lấy trung bình có trọng số các xác suất tầng theo $$p(Z)$$ — chính là công thức back-door.
-4. **Bước 4 — Cảnh giác khi đổi câu chuyện nhân quả:** Giả sử $$Z$$ *không phải* là kích thước sỏi đo trước điều trị, mà là **huyết áp đo sau khi uống thuốc** (một biến trung gian $$X \to Z \to Y$$). Khi đó *không có* đường back-door từ $$Z$$ vào $$X$$ — nếu bạn vẫn đem $$Z$$ đi điều chỉnh, bạn sẽ **chặn mất chính tác động của thuốc**! Cùng một bảng số liệu 700 dòng, hai đồ thị khác nhau cho ra hai quyết định y khoa trái ngược nhau.
+4. **Bước 4 — Cảnh giác khi đổi câu chuyện nhân quả:** Giả sử $$Z$$ *không phải* là kích thước sỏi đo trước điều trị, mà là **huyết áp đo sau khi uống thuốc** (một biến trung gian $$X \to Z \to Y$$). Khi đó *không có* đường back-door từ $$Z$$ vào $$X$$ — nếu bạn vẫn đem $$Z$$ đi điều chỉnh, bạn sẽ **chặn mất chính tác động của thuốc**. Cùng một bảng số liệu 700 dòng, hai đồ thị khác nhau cho ra hai quyết định y khoa trái ngược nhau.
 
 **Kiểm tra nhanh.** Nếu trong ví dụ 700 bệnh nhân trên, tỷ lệ sỏi nhỏ trong toàn thành phố tăng lên $$p(Z=0)=80\%$$ và sỏi lớn giảm còn $$p(Z=1)=20\%$$, hãy nhẩm lại $$p(Y=1 \mid do(X=A))$$: $$0{,}8 \times 93{,}1\% + 0{,}2 \times 73{,}0\% = 74{,}48\% + 14{,}60\% = 89{,}08\%$$. Bạn thấy đấy: tác động can thiệp phụ thuộc trực tiếp vào phân phối quần thể $$p(Z)$$, trong khi hiệu quả từng tầng $$p(Y\mid X,Z)$$ vẫn giữ nguyên.
 
@@ -235,9 +215,9 @@ Không phải mọi graph cho phép back-door. **Front-door** dùng trung gian $
 
 Khi không identify được từ quan sát, trung thực khoa học là nói *partial identification* (bounds) hoặc thiết kế thí nghiệm. Pearl không xóa RCT; ông mở rộng ngôn ngữ khi RCT đắt hoặc bất khả đạo đức. [Valiant PAC]({{ site.baseurl }}/contents/vi/chapter09/09_09_Valiant_Learning/) hỏi học trong i.i.d.; Pearl hỏi *đổi cơ chế*—hai bài toán, đừng gộp.
 
-### Transportability
+### Tính chuyển giao kết quả (Transportability)
 
-Đôi khi ta có RCT ở quần thể A và quan sát ở B. **Transport** công thức nhân quả qua domain shift dưới giả định đồ thị selection—chương trình hiện đại gần OOD ML. Cũng cần hỏi: giả định về selection có kiểm tra được không?
+Đôi khi ta có RCT ở quần thể A và quan sát ở B. **Chuyển giao** công thức nhân quả khi phân bố miền dữ liệu thay đổi (domain shift) dưới giả định đồ thị chọn mẫu—chương trình hiện đại gần OOD ML. Cũng cần hỏi: giả định về selection có kiểm tra được không?
 
 ---
 
@@ -267,14 +247,6 @@ Video gợi ý, dùng để làm quen với bối cảnh chứ không thay cho c
 5. Bài liên quan: [xác suất]({{ site.baseurl }}/contents/vi/chapter03/03_04_Probability_Data_Science/); [toán AI]({{ site.baseurl }}/contents/vi/chapter06/06_02_Mathematics_of_AI/); [Valiant/PAC]({{ site.baseurl }}/contents/vi/chapter09/09_09_Valiant_Learning/); [DL Trio]({{ site.baseurl }}/contents/vi/chapter09/09_12_Deep_Learning_Trio/).
 
 ---
-
-## Hướng đi tiếp
-
-- Supervised i.i.d. foundations: [Valiant]({{ site.baseurl }}/contents/vi/chapter09/09_09_Valiant_Learning/), [ML theory]({{ site.baseurl }}/contents/vi/chapter06/06_10_ML_Theory/).  
-- Biểu diễn sâu: [Bengio–Hinton–LeCun]({{ site.baseurl }}/contents/vi/chapter09/09_12_Deep_Learning_Trio/).  
-- Thực hành: bảng contingency nhỏ; so $$p(y\mid x)$$ vs adjustment formula.  
-- Đọc: *Book of Why* chọn chương → Primer do-calculus → một paper causal ML.  
-- Tiếp: [Deep Learning Trio]({{ site.baseurl }}/contents/vi/chapter09/09_12_Deep_Learning_Trio/).
 
 ## Video tham khảo
 

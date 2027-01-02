@@ -8,37 +8,7 @@ categories:
 - chapter09
 ---
 
-Năm 1966, khi máy tính vẫn còn là những tủ sắt khổng lồ chiếm trọn cả căn phòng ở các trường đại học, Hiệp hội Máy tính ACM quyết định lập ra một giải thưởng thường niên để khẳng định rằng tin học không chỉ là nghề lắp ráp mạch điện hay viết mã thuê — nó đã trở thành một ngành khoa học có nền tảng lý thuyết ngang hàng với vật lý hay toán học. Họ đặt tên giải theo **Alan Mathison Turing** (1912–1954), người qua đời mười hai năm trước đó nhưng đã để lại di sản khái niệm vĩnh cửu qua bài báo *"On Computable Numbers"* (1936). (Vì vậy, cần nhớ một chi tiết lịch sử hay bị nhầm: chính Alan Turing **chưa từng** nhận giải thưởng mang tên mình!)
-
-Ngày nay, **Giải A.M. Turing** được báo chí quen gọi là **"giải Nobel của tin học"**, với hồ sơ chính thức lưu trữ tại [amturing.acm.org](https://amturing.acm.org/). Nhưng bài viết này không nhằm liệt kê danh sách người đoạt giải. Mục đích của chúng ta là học cách **đọc một lời trích dẫn giải Turing bằng con mắt của người làm toán–tin**: hiểu giải này bổ sung gì cho Huy chương Fields và Giải Abel, nhận ra *đối tượng toán học* ẩn sau những câu khen trang trọng, và tránh bị cuốn vào hào quang danh tiếng mà bỏ quên cơ chế.
-
----
-
-## Mục tiêu học tập
-
-Sau bài này bạn có thể:
-
-- mô tả vai trò của giải Turing trong cộng đồng khoa học máy tính;
-- so sánh chính xác giải Turing với Fields, Abel và giải Thiên niên kỷ của Clay về chu kỳ, độ tuổi và kiểu thành tựu;
-- rút ra đối tượng toán–thuật toán từ một câu trích dẫn ngắn;
-- giải thích vì sao một bộ công cụ (độ phức tạp, mật mã, phân tích thuật toán) có thể xứng đáng nhận giải dù không gắn với một định lý nổi tiếng;
-- áp dụng cách đọc của chương (trích dẫn → đối tượng → một ý giải thích được → liên hệ với các bài khác) cho bất kỳ người đoạt giải gần đây nào.
-
-**Kiến thức cần có.** Không cần chuyên sâu. Chỉ cần đọc được một đoạn tiếng Anh kỹ thuật ngắn và nhận ra tên các lĩnh vực lớn (độ phức tạp, thuật toán, mật mã, học máy, đồ thị, logic). [Tổng quan chương]({{ site.baseurl }}/contents/vi/chapter09/09_00_Tong_quan/), [Giải Abel là gì?]({{ site.baseurl }}/contents/vi/chapter08/08_02_Giai_Abel_la_gi/) và [Tổng quan Fields]({{ site.baseurl }}/contents/vi/chapter02/02_00_Tong_quan/) giúp so sánh, nhưng không bắt buộc đọc trước.
-
----
-
-## Kiến thức cần nhớ: Toán học tính toán là gì và các Giải Turing nghiên cứu những gì?
-
-Khi một người tốt nghiệp đại học nhìn vào danh sách Giải Turing gần 60 năm qua, họ thường thấy một bức tranh tưởng chừng rất phân mảnh: người làm trình biên dịch, người làm hệ điều hành UNIX, người làm cơ sở dữ liệu quan hệ, người lại chứng minh định lý về đồ thị giãn hay số nguyên tố. Điểm chung sâu xa của họ là gì?
-
-Khoa học máy tính hiện đại đứng trên **hai chân** bổ sung chặt chẽ cho nhau:
-1. **Chân lý thuyết (Toán học tính toán):** xây dựng mô hình hình thức cho máy tính, định nghĩa lớp độ phức tạp (P, NP, #P, BPP, IP), chứng minh thuật toán đúng và nhanh, thiết kế giao thức mật mã có chứng minh an ninh, và xây dựng cơ sở thống kê–logic cho học máy và suy luận nhân quả.
-2. **Chân hệ thống (Kỹ nghệ tính toán):** hiện thực hóa những ý tưởng đó thành kiến trúc phần cứng (RISC, GPU), mạng Internet (TCP/IP), hệ quản trị dữ liệu, đồ họa máy tính và các thư viện học sâu chạy ở quy mô toàn cầu.
-
-Trong tuyển tập *Math Enthusiast*, Chương 9 cố ý chọn lọc những Giải Turing **giàu cấu trúc toán học nhất** để làm nổi bật sợi dây nối giữa toán thuần túy và khoa học máy tính. Ví dụ rõ nhất là trường hợp **Avi Wigderson**: ông nhận **Giải Abel 2021** (toán thuần túy) và **Giải Turing 2023** (khoa học máy tính) cho cùng một cụm công trình về tính ngẫu nhiên, độ phức tạp và đồ thị giãn — chứng minh rằng khi câu hỏi đủ sâu, ranh giới giữa hai ngành tự khắc tan biến.
-
----
+Từ bài toán dừng không giải được của Alan Turing (1936), các thuật toán đồ thị tuyến tính $$O(V+E)$$, đến lớp $$\mathbf{NP}$$-đầy đủ và chứng minh không tiết lộ thông tin (zero-knowledge), khoa học máy tính lý thuyết phát triển song song với toán học rời rạc, xác suất và lý thuyết số. **Giải Turing** của ACM (trao hằng năm từ 1966) ghi nhận những đóng góp đặt nền tảng cho cả hai phía: lý thuyết tính toán và các hệ thống tính toán thực tế.
 
 ## 1. Vì sao có giải mang tên Turing
 
@@ -67,11 +37,11 @@ Các động từ hay gặp là *mở ra*, *tiên phong*, *định hình*, *đ�
 Khi đọc trích dẫn Giải Turing 2012 của Shafi Goldwasser và Silvio Micali (*"transformative work that laid the complexity-theoretic foundations for the science of cryptography"*), đừng chỉ đọc lướt qua các tính từ khen ngợi. Hãy bóc tách đúng một ý chính bên trong — **mã hóa xác suất** — bằng phép tính số nhỏ modulo $$N = 3 \times 5 = 15$$:
 
 - Giả sử bạn muốn mã hóa một bit bí mật $$b \in \{0, 1\}$$ (ví dụ `0 = Mua`, `1 = Bán`).
-- Nếu dùng hàm tất định (như RSA thuần không phần đệm), lần nào mã hóa `0` cũng ra đúng một số cố định — kẻ nghe lén chỉ cần thấy hai bản mã giống nhau là biết ngay hôm nay bạn lặp lại lệnh hôm qua!
+- Nếu dùng hàm tất định (như RSA thuần không phần đệm), lần nào mã hóa `0` cũng ra đúng một số cố định — kẻ nghe lén chỉ cần thấy hai bản mã giống nhau là biết ngay hôm nay bạn lặp lại lệnh hôm qua.
 - Goldwasser–Micali đảo ngược cách làm bằng **thặng dư bậc hai modulo $$N = 15$$**: chọn ngẫu nhiên một số $$r$$ nguyên tố cùng nhau với 15 (tập $$\{1,2,4,7,8,11,13,14\}$$):
   - Để mã hóa bit `0`, gửi $$c = r^2 \bmod 15$$ (với $$r=2 \implies c=4$$; với $$r=4 \implies c=1$$).
   - Để mã hóa bit `1`, nhân thêm một số không phải bình phương $$z = 2$$: gửi $$c = 2r^2 \bmod 15$$ (với $$r=2 \implies c=8$$; với $$r=4 \implies c=2$$).
-- Kết quả: cùng gửi bit `0` hai lần nhưng bản mã lúc ra `4`, lúc ra `1`! Người biết thừa số $$p=3, q=5$$ kiểm tra bình phương modulo 3 và 5 trong chớp mắt, còn kẻ chỉ biết $$N$$ lớn hàng nghìn bit không thể phân biệt nổi bản mã của `0` và `1`. Từ một câu trích dẫn ngắn của Giải Turing, ta chạm thẳng vào một cơ chế toán học rõ mồn một!
+- Kết quả: cùng gửi bit `0` hai lần nhưng bản mã lúc ra `4`, lúc ra `1`. Người biết thừa số $$p=3, q=5$$ kiểm tra bình phương modulo 3 và 5 trong chớp mắt, còn kẻ chỉ biết $$N$$ lớn hàng nghìn bit không thể phân biệt nổi bản mã của `0` và `1`. Từ một câu trích dẫn ngắn của Giải Turing, ta chạm thẳng vào một cơ chế toán học rõ mồn một.
 
 ### Giải thích: Quy trình 4 bước đọc một Giải Turing bằng con mắt người làm toán–tin
 
@@ -88,7 +58,7 @@ Khi đọc trích dẫn Giải Turing 2012 của Shafi Goldwasser và Silvio Mic
 
 | Giải | Chu kỳ / tuổi | Điểm nhấn thường gặp |
 |------|---------------|----------------------|
-| **Fields** | 4 năm một lần; dưới 40 tuổi | Đột phá của toán thuần túy, thường là một định lý nổi bật |
+| **Fields** | 4 năm một lần; dưới 40 tuổi | Bước tiến lớn của toán thuần túy, thường là một định lý nổi bật |
 | **Abel** | Hằng năm; không giới hạn tuổi | Cả sự nghiệp toán học, định hình một lĩnh vực |
 | **Giải Turing** | Hằng năm (thường lệ); không giới hạn tuổi như Fields | Nền tảng khoa học máy tính; lý thuyết và/hoặc hệ thống |
 | **Clay Millennium** | Dành cho bài toán, không phải cho người | Bảy bài toán mở có tiền thưởng cho lời giải (gồm P vs NP) |
@@ -98,7 +68,7 @@ Có ba điểm khác biệt cần nhớ.
 
 Thứ nhất, **giải Turing không phải "giải Abel của tin học"** theo nghĩa sao chép. Abel và Turing cùng ghi nhận tác động lâu dài, nhưng đối tượng và cộng đồng khác nhau: một bên là giới toán học, một bên là ACM và cộng đồng khoa học máy tính toàn cầu. Một số nhà khoa học (ví dụ Wigderson, Abel 2021 và Turing 2023) được cả hai cộng đồng ghi nhận. Đó là dấu hiệu của sự giao thoa giữa các ngành, không phải sự trùng lặp vô nghĩa.
 
-Thứ hai, **Fields và giải Turing đo hai thứ khác nhau.** Fields bắt lấy những đột phá sớm trong toán thuần túy; giải Turing thường ghi nhận những ý tưởng đã trở thành **ngôn ngữ mặc định** của thuật toán, mật mã hoặc hệ thống, đôi khi sau nhiều thập kỷ lan rộng.
+Thứ hai, **Fields và giải Turing đo hai thứ khác nhau.** Fields bắt lấy những bước tiến lớn sớm trong toán thuần túy; giải Turing thường ghi nhận những ý tưởng đã trở thành **ngôn ngữ mặc định** của thuật toán, mật mã hoặc hệ thống, đôi khi sau nhiều thập kỷ lan rộng.
 
 Thứ ba, **giải của Clay không trao cho người.** P vs NP là một bài toán Thiên niên kỷ; còn Cook–Karp là câu chuyện về **phương pháp và các lớp bài toán** khiến câu hỏi đó trở thành trung tâm. Khi học chương này, bạn cần giữ cả hai: bài toán còn mở và hệ thống khái niệm xung quanh nó.
 
@@ -143,20 +113,6 @@ Năm 1936, Turing định nghĩa **hàm tính được** qua máy với băng v�
 
 ---
 
-## 7. Những nhầm lẫn thường gặp
-
-| Nhận định | Chỉnh lại |
-|-----------|-----------|
-| “Alan Turing nhận giải Turing.” | **Sai.** Ông mất năm 1954; giải được trao từ **1966**. |
-| “Giải Turing là Nobel của tin học.” | Chỉ là cách nói ví von của báo chí. Đây là giải của ACM, không phải hạng mục Nobel. |
-| “Giải Turing chỉ dành cho lý thuyết.” | Nhiều năm giải ghi nhận hệ thống, kiến trúc máy tính, mạng, đồ họa, học máy thực nghiệm. Chương này chỉ chọn những năm giàu toán học. |
-| “Fields hơn / giải Turing hạng hai.” | Hai giải đo những điều khác nhau và thuộc về cộng đồng khác nhau; không có xếp hạng tuyệt đối. |
-| “Lời trích dẫn chứng minh mọi khẩu hiệu báo chí.” | Báo chí nén thông tin. Hãy tách định lý và giao thức khỏi các ẩn dụ. |
-| “Clay giống giải Turing.” | Clay thưởng cho **bài toán**; giải Turing vinh danh **con người và công trình nghiên cứu**. |
-| “Biết tên người đoạt giải là hiểu khoa học.” | Mục tiêu của tuyển tập là hiểu cơ chế: phép quy dẫn, máy Turing, hàm cửa sập, zero-knowledge. |
-
----
-
 ## Video và tài liệu
 
 Hãy dùng video để làm quen với bối cảnh và văn hóa nghiên cứu, không dùng thay cho chứng minh.
@@ -181,17 +137,8 @@ Trang chính thức và tài liệu:
 3. [Tổng quan chương 09]({{ site.baseurl }}/contents/vi/chapter09/09_00_Tong_quan/); [Giải Abel là gì?]({{ site.baseurl }}/contents/vi/chapter08/08_02_Giai_Abel_la_gi/); [Tổng quan Fields]({{ site.baseurl }}/contents/vi/chapter02/02_00_Tong_quan/).  
 4. Sipser, M. *Introduction to the Theory of Computation*: giới thiệu máy Turing và độ phức tạp cho người mới học.
 
-## Hướng đi tiếp
-
-- So sánh bảng trong bài này với [Abel]({{ site.baseurl }}/contents/vi/chapter08/08_02_Giai_Abel_la_gi/) và [Fields]({{ site.baseurl }}/contents/vi/chapter02/02_00_Tong_quan/): nêu ba khác biệt chính xác.  
-- Diễn đạt ý chính của giải Turing trong một đoạn cho người không học tin học.  
-- Ghi một câu hỏi còn mở bên cạnh mỗi lời trích dẫn trong chương (P vs NP, an toàn cụ thể, khử ngẫu nhiên, …).  
-- Bài tiếp theo: [Turing, Tính được và Bất khả quyết định]({{ site.baseurl }}/contents/vi/chapter09/09_03_Turing_Computability/).
-
-Cách đọc một năm trao giải: gạch chân các danh từ, phân loại (tính toán được / độ phức tạp / thuật toán / mật mã / hệ thống / học máy), rồi nối với [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/), [mật mã]({{ site.baseurl }}/contents/vi/chapter03/03_05_Number_Theory_Cryptography/) hoặc [Wigderson]({{ site.baseurl }}/contents/vi/chapter08/08_06_Lovasz_Wigderson/).
-
 ## Video tham khảo
 
 - **Xem trước** — [Celebrating 50 Years of the ACM A.M. Turing Award and Computing's Greatest Achievements](https://www.youtube.com/watch?v=MuTGa_xvCgc) — ACM, tiếng Anh. Giới thiệu về 50 năm giải Turing và những thành tựu lớn của ngành.
 - [“Computer Science as a Major Body of Accumulated Knowledge,” at ACM Turing 50 Celebration](https://www.youtube.com/watch?v=ACsQ4ixtqTc) — ACM, tiếng Anh. Xem sau khi đã nắm ý chính.
-- [Turing the Man](https://www.youtube.com/watch?v=nvwK-11uxSo) — ACM, tiếng Anh. Góc nhìn bổ sung về con người Turing.
+- [Turing the Man](https://www.youtube.com/watch?v=nvwK-11uxSo) — ACM, tiếng Anh. Cách tiếp cận bổ sung về con người Turing.

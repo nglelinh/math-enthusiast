@@ -8,40 +8,7 @@ categories:
 - chapter09
 ---
 
-In **1966**, when computers were still room-sized steel cabinets humming in university basements, the Association for Computing Machinery (ACM) decided to create an annual honor making a bold statement: computing was no longer just wiring circuits or writing payroll scripts—it had matured into a science with conceptual foundations rivaling physics and mathematics. They named the prize after **Alan Mathison Turing** (1912–1954), who had died twelve years earlier yet left an enduring mathematical blueprint in his 1936 paper *On Computable Numbers*. (One common trivia trap worth clearing up immediately: Alan Turing himself **never** received the award named after him!)
-
-Today, the **A.M. Turing Award** is routinely described—sometimes carefully, sometimes as newspaper shorthand—as the **“Nobel Prize of computing.”** Official citations, biographies, lectures, and press materials live at [amturing.acm.org](https://amturing.acm.org/). This lecture is not a hall-of-fame quiz. It is a map of **what the Turing Award is for**, how its citation culture differs from the Fields Medal and the Abel Prize, and why a mathematics enthusiast should treat Turing citations as portals into **mathematical ideas**—computability, complexity, algorithms, cryptography, learning theory—rather than as prestige wallpaper.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- State what the ACM A.M. Turing Award is, when it began, and where to find official materials.
-- Contrast **Turing**, **Fields**, and **Abel** on cadence, age rules, institutional home, and typical emphasis.
-- Explain what a Turing **citation** emphasizes (foundational ideas, systems, theory, or field-shaping influence).
-- Give three reasons a mathematics student should care about Turing-scale computing research.
-- Extract mathematical objects from a short citation phrase and connect them to chapters of this collection.
-- Avoid treating “Nobel of computing” as a literal institutional claim.
-
-**Prerequisites.** No research background in computer science is required. You should be comfortable reading short technical English and recognizing names of broad fields (algorithms, cryptography, logic, networks). Familiarity with the [Fields chapter overview]({{ site.baseurl }}/contents/en/chapter02/02_00_Overview/) and [Abel Prize overview]({{ site.baseurl }}/contents/en/chapter08/08_02_What_Is_Abel_Prize/) will sharpen comparisons.
-
-**Cross-links.** Pair with [Chapter 09 Overview]({{ site.baseurl }}/contents/en/chapter09/09_00_Overview/) and [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/).
-
----
-
-## Key ideas: What Is Computational Mathematics and What Do Turing Awards Study?
-
-When a university graduate scans nearly sixty years of Turing Award winners, the list can look wildly eclectic: compiler builders, UNIX pioneers, relational database architects, and pure theorists proving theorems about expander graphs or prime numbers. What deeper thread unites them?
-
-Modern computer science stands on **two interlocking legs**:
-1. **The Theoretical Leg (Computational Mathematics):** constructing formal models of machines, defining complexity classes (P, NP, #P, BPP, IP), proving algorithms correct and fast, designing cryptographic protocols with mathematical security proofs, and establishing statistical and logical foundations for learning and causality.
-2. **The Systems Leg (Computing Engineering):** turning those abstractions into real silicon architectures (RISC, GPUs), global networking (TCP/IP), database engines, computer graphics, and planetary-scale deep learning infrastructure.
-
-In *Math Enthusiast*, Chapter 9 deliberately selects the **most mathematically rich** Turing Awards to spotlight the link between pure mathematics and computing. The clearest emblem of that unity is **Avi Wigderson**: he received the **2021 Abel Prize** (pure mathematics) and the **2023 Turing Award** (computer science) for the very same body of work on randomness, complexity, and expander graphs—proving that once a question goes deep enough, the border between the two disciplines dissolves.
-
----
+From Alan Turing's undecidable halting problem (1936) and linear-time $$O(V+E)$$ graph algorithms to $$\mathbf{NP}$$-completeness and zero-knowledge proofs, theoretical computer science has grown directly alongside discrete mathematics, probability, and number theory. The ACM **Turing Award** (awarded annually since 1966) recognizes foundational contributions across both computational theory and practical computing systems.
 
 ## 1. Why the prize exists
 
@@ -71,11 +38,11 @@ Turing citations sometimes honor **systems that became ambient** (operating syst
 When you read Shafi Goldwasser and Silvio Micali's 2012 Turing citation (*"transformative work that laid the complexity-theoretic foundations for the science of cryptography"*), don't skim past the adjectives. Peel open one core mechanism inside that sentence—**probabilistic encryption**—using tiny arithmetic modulo $$N = 3 \times 5 = 15$$:
 
 - Suppose you want to encrypt a single secret bit $$b \in \{0, 1\}$$ (say `0 = Buy`, `1 = Sell`).
-- If you use a *deterministic* function (like textbook RSA without random padding), encrypting `0` produces the exact same ciphertext every time—an eavesdropper seeing two identical ciphertexts immediately knows you repeated yesterday's trade!
+- If you use a *deterministic* function (like textbook RSA without random padding), encrypting `0` produces the exact same ciphertext every time—an eavesdropper seeing two identical ciphertexts immediately knows you repeated yesterday's trade.
 - Goldwasser and Micali flipped the script using **quadratic residues modulo $$N = 15$$**: pick a fresh random number $$r$$ coprime to 15 (from $$\{1,2,4,7,8,11,13,14\}$$):
   - To encrypt bit `0`, send a square: $$c = r^2 \bmod 15$$ (choosing $$r=2 \implies c=4$$; choosing $$r=4 \implies c=1$$).
   - To encrypt bit `1`, multiply by a fixed non-square $$z = 2$$: send $$c = 2r^2 \bmod 15$$ (choosing $$r=2 \implies c=8$$; choosing $$r=4 \implies c=2$$).
-- Result: encrypting `0` twice produces `4` the first time and `1` the second time! Anyone holding the secret factors $$p=3, q=5$$ checks whether $$c$$ is a square mod 3 and mod 5 in an instant, whereas an eavesdropper facing a 2048-bit modulus $$N$$ cannot distinguish encryptions of `0` from `1`. One crisp Turing citation just unpacked into a transparent mathematical engine.
+- Result: encrypting `0` twice produces `4` the first time and `1` the second time. Anyone holding the secret factors $$p=3, q=5$$ checks whether $$c$$ is a square mod 3 and mod 5 in an instant, whereas an eavesdropper facing a 2048-bit modulus $$N$$ cannot distinguish encryptions of `0` from `1`. One crisp Turing citation just unpacked into a transparent mathematical engine.
 
 ### Explanation: A Four-Step Routine for Reading Any Turing Award
 
@@ -170,36 +137,9 @@ Avoid two failure modes. The first is **celebrity without content**: listing awa
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as proof substitutes. Full ranking and notes: `research/video-research/what-is-turing-award/`.
-
-**From the research pack (must-know slogans)**
-
-- ACM A.M. Turing Award: highest distinction in computing; often called “Nobel of computing.”
-- Named after Alan Turing; administered by ACM; \$1M prize (Google support historically).
-- Contrast Fields / Abel (math) vs Turing (computing) — overlapping people (e.g. Wigderson Abel+Turing).
-- Official: amturing.acm.org
-
-**Recommended order**
-
-1. **Orientation** — ACM Turing Award lectures playlist: [https://www.youtube.com/playlist?list=PLn0nrSd4xjjYCkOxtYqozyDuwt-4sC2L6](https://www.youtube.com/playlist?list=PLn0nrSd4xjjYCkOxtYqozyDuwt-4sC2L6).  
-
-**Official / primary written hubs**
-
-- ACM A.M. Turing Award home: https://amturing.acm.org/  
-- Winners by year: https://amturing.acm.org/byyear.cfm  
-- Alphabetical listing: https://amturing.acm.org/alphabetical.cfm  
-- Abel Prize (contrast): https://abelprize.no/  
-
-Complete URL bibliography: `research/video-research/what-is-turing-award/references.md`.
-
 ## References
 
-
 ### Video research pack (all URLs)
-
-Complete list: `research/video-research/what-is-turing-award/references.md`.
 
 1. ACM A.M. Turing Award home — https://amturing.acm.org/  
 2. Winners by year — https://amturing.acm.org/byyear.cfm  
@@ -210,7 +150,6 @@ Complete list: `research/video-research/what-is-turing-award/references.md`.
 7. Wikipedia — Association for Computing Machinery — https://en.wikipedia.org/wiki/Association_for_Computing_Machinery  
 8. ACM Turing Award lectures playlist — https://www.youtube.com/playlist?list=PLn0nrSd4xjjYCkOxtYqozyDuwt-4sC2L6  
 9. Abel Prize (contrast) — https://abelprize.no/  
-10. Research pack folder: `research/video-research/what-is-turing-award/`.
 
 1. Official site — citations, biographies, lectures: [ACM A.M. Turing Award](https://amturing.acm.org/).  
 2. ACM — Association for Computing Machinery; award administration and announcements.  
@@ -220,14 +159,7 @@ Complete list: `research/video-research/what-is-turing-award/references.md`.
 
 ---
 
-## Further directions
-
-- Compare this lecture’s table with the Abel comparison table in [08_02]({{ site.baseurl }}/contents/en/chapter08/08_02_What_Is_Abel_Prize/) and write three precise differences, not slogans.  
-- Browse one full Turing Award lecture video or transcript and extract a single definition the laureate treats as central.  
-- Note one open mathematical question still living next to any Turing theme in this chapter (P vs NP; discrete log / factoring vs quantum algorithms; average-case vs worst-case hardness).  
-- Next: [Turing, Computability, and Undecidability]({{ site.baseurl }}/contents/en/chapter09/09_03_Turing_Computability/).
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Celebrating 50 Years of the ACM A.M. Turing Award and Computing's Greatest Achievements](https://www.youtube.com/watch?v=MuTGa_xvCgc) — Association for Computing Machinery (ACM), English. Watch first. “Celebrating 50 Years of the ACM A.M. Turing Award and Computing's Greatest Achievements” orients the lesson’s aim: State what the ACM A.M. Turing Award is, when it began, and where to find official materials.
 - [“Computer Science as a Major Body of Accumulated Knowledge,” at ACM Turing 50 Celebration](https://www.youtube.com/watch?v=ACsQ4ixtqTc) — Association for Computing Machinery (ACM), English. A second pass once the main claim is in view: State what the ACM A.M. Turing Award is, when it began, and where to find official materials.

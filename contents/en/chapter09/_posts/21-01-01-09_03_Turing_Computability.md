@@ -7,40 +7,9 @@ lang: en
 categories:
 - chapter09
 ---
-
 In 1928, the great mathematician David Hilbert stood before the International Congress of Mathematicians and voiced an optimistic dream: could there exist a purely **mechanical procedure**—something anyone could execute blindly step by step—that takes any mathematical statement and outputs a definitive *True* or *False*? In German, this was the **Entscheidungsproblem** (the Decision Problem). Eight years later, in **1936**, before electronic stored-program computers existed as consumer objects, twenty-three-year-old **Alan Turing** closed that dream forever with *On Computable Numbers, with an Application to the Entscheidungsproblem*.
 
 The paper did two things that still structure theoretical computer science: it proposed a precise mathematical model of mechanical calculation—the **Turing machine**—and it proved that some natural decision problems are **undecidable**: no algorithm, running forever if needed, can correctly answer every instance. This lecture is about **what can be computed at all**, not yet about what can be computed *quickly*. Efficiency and NP-completeness come later. Here the drama is absolute: some well-posed questions about programs and formulas lie beyond every possible general method. That limit is a theorem, not a temporary lack of clever code.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to:
-
-- Describe the **Turing machine** model at slogan level (tape, head, finite control, step-by-step transition).
-- Explain what **computable numbers** and computable functions meant in Turing’s 1936 setting.
-- State the **Church–Turing thesis** as a working identification of “effectively calculable” with Turing-computable (a thesis, not a theorem).
-- Sketch why the **halting problem** is undecidable (diagonal / self-reference idea).
-- Connect undecidability to Hilbert’s **Entscheidungsproblem** and to the idea of a **universal machine**.
-- Distinguish mathematical undecidability from “my laptop is slow” or “this app crashes.”
-- Cross-link to [Gödel]({{ site.baseurl }}/contents/en/chapter05/05_04_Godel_Incompleteness/) and [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/) without collapsing the three stories.
-
-**Prerequisites.** Comfort with algorithms as finite descriptions of step-by-step processes; basic logic vocabulary (yes/no questions, proof vs computation). No automata theory course required.
-
-**Cross-links.** [Gödel incompleteness]({{ site.baseurl }}/contents/en/chapter05/05_04_Godel_Incompleteness/); [P vs NP]({{ site.baseurl }}/contents/en/chapter01/01_03_P_vs_NP/); [Complexity theory]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/); [What Is the Turing Award?]({{ site.baseurl }}/contents/en/chapter09/09_02_What_Is_Turing_Award/).
-
----
-
-## Key ideas: What Is Computability Theory and What Does It Study?
-
-Have you ever wondered while coding why nobody has built a static analyzer or linter that guarantees 100% of the time whether an arbitrary Python script will ever hang in an infinite loop? The obstacle isn't a shortage of clever engineers or faster CPUs—it is an **impossibility theorem** at the heart of **Computability Theory (Recursion Theory)**.
-
-This branch of mathematics asks a crystal-clear question: **if you are granted arbitrarily large (but finite) time and memory, which problems have an algorithm and which have none at all?**
-- To answer *"Yes,"* you only need to exhibit one working program.
-- To answer *"No,"* you must first define mathematically what *"every possible program"* means—and the **Turing machine** is that canonical definition.
-
-To feel how austere yet mighty a Turing machine is, imagine checking whether a binary string (like `10110`) contains an odd number of `1`s. You need just **2 states** (`Even` and `Odd`). The head slides left to right one cell at a time: seeing a `1` flips `Even ↔ Odd`, seeing a `0` leaves the state alone; upon hitting the blank at the end, `Odd` accepts and `Even` rejects. The miracle is that merely by adding more states and letting the head move backward and overwrite symbols, this humble paper-tape device can simulate **every supercomputer on Earth**!
 
 ---
 
@@ -75,7 +44,7 @@ Trace each tick of the clock on tape `1011_` (brackets mark the head's current c
 1. `FindEnd` glides past all 4 bits to `_`, steps back to the last bit: `101[1]` (state `AddCarry`).
 2. Reads `1` → writes `0`, moves left: `10[1]0` (still `AddCarry`).
 3. Reads `1` → writes `0`, moves left: `1[0]00` (still `AddCarry`).
-4. Reads `0` → writes `1`, halts: `1100` ($$12_{10}$$) — **exact!**
+4. Reads `0` → writes `1`, halts: `1100` ($$12_{10}$$) — **exact.**
 
 Despite the model’s poverty of hardware, it is astonishingly expressive. With suitable encoding, Turing machines can simulate arithmetic, parse formulas, run any algorithm you can describe carefully, and even simulate other Turing machines. Variants (multi-tape, multi-head, nondeterministic) change constant factors and convenience, not the broad class of computable languages—up to standard equivalences taught in computability courses.
 
@@ -132,13 +101,13 @@ Imagine listing every valid program in existence down the rows $$M_1, M_2, M_3, 
 Follow the four-step chain that destroys any hypothetical halting oracle $$H$$:
 
 1. **Assume an oracle $$H$$ exists:** suppose a program $$H(\langle M\rangle, x)$$ always halts and outputs `1` if $$M(x)$$ halts, and `0` if $$M(x)$$ loops forever—meaning $$H$$ can accurately fill in every cell of the infinite table above.
-2. **Build the diagonal-flipper $$D$$:** given source code $$\langle M\rangle$$, $$D$$ asks $$H(\langle M\rangle, \langle M\rangle)$$ for the diagonal entry and deliberately does the **exact opposite**: if $$H$$ predicts `Halt`, $$D$$ enters an infinite loop; if $$H$$ predicts `Loop`, $$D$$ immediately halts!
+2. **Build the diagonal-flipper $$D$$:** given source code $$\langle M\rangle$$, $$D$$ asks $$H(\langle M\rangle, \langle M\rangle)$$ for the diagonal entry and deliberately does the **exact opposite**: if $$H$$ predicts `Halt`, $$D$$ enters an infinite loop; if $$H$$ predicts `Loop`, $$D$$ immediately halts.
 3. **Feed $$D$$ its own source code (the diagonal cell $$D(\langle D\rangle)$$):** because $$D$$ is a valid program, it must appear somewhere as a row in the table. Look at cell $$(D, \langle D\rangle)$$:
-   - If $$D(\langle D\rangle)$$ **halts**, then $$H$$ must say `Halt` → which forces $$D$$ to **loop forever** (contradiction!).
-   - If $$D(\langle D\rangle)$$ **loops forever**, then $$H$$ must say `Loop` → which forces $$D$$ to **halt** (contradiction!).
+   - If $$D(\langle D\rangle)$$ **halts**, then $$H$$ must say `Halt` → which forces $$D$$ to **loop forever** (contradiction.).
+   - If $$D(\langle D\rangle)$$ **loops forever**, then $$H$$ must say `Loop` → which forces $$D$$ to **halt** (contradiction.).
 4. **Conclusion:** the contradiction can only come from Step 1—no general halting decider $$H$$ can ever exist.
 
-**Quick check.** Notice the uncanny family resemblance to **Cantor's diagonal** (proving the reals are uncountable) and **Gödel's self-referential sentence** (*"this statement has no proof"*): all three flip the diagonal to escape every all-encompassing list!
+**Quick check.** Notice the uncanny family resemblance to **Cantor's diagonal** (proving the reals are uncountable) and **Gödel's self-referential sentence** (*"this statement has no proof"*): all three flip the diagonal to escape every all-encompassing list.
 
 **Consequences.** Many other problems reduce from halting: virus “does this program ever print 5?”, equivalence of arbitrary programs, and—via suitable encodings—various questions about mathematical theories. Undecidability spreads along reductions just as NP-hardness does in complexity theory, but here the resource is **any finite time**, not polynomial time.
 
@@ -199,41 +168,9 @@ A problem can be decidable yet infeasible (try brute-force SAT on huge formulas)
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as proof substitutes. Full ranking and notes: `research/video-research/turing-computability/`.
-
-**From the research pack (must-know slogans)**
-
-- **Turing machine** as a model of effective computation; Church–Turing thesis (informal).
-- **Halting problem** undecidable; Entscheidungsproblem negative solution.
-- Undecidability ≠ “we haven't found an algorithm yet” — proven impossibility within the model.
-
-**Recommended order**
-
-1. **Orientation** — Computerphile / Numberphile culture: search Turing halting: [https://www.youtube.com/watch?v=macM_MtS_w4](https://www.youtube.com/watch?v=macM_MtS_w4).  
-
-**Official / primary written hubs**
-
-- amturing.acm.org (award named for Turing): https://amturing.acm.org/  
-
-Complete URL bibliography: `research/video-research/turing-computability/references.md`.
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/turing-computability/transcripts/` · status: `research/video-research/turing-computability/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/turing-computability_macM_MtS_w4_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
 ## References
 
-
 ### Video research pack (all URLs)
-
-Complete list: `research/video-research/turing-computability/references.md`.
 
 1. Wikipedia — Turing machine — https://en.wikipedia.org/wiki/Turing_machine  
 2. Wikipedia — Halting problem — https://en.wikipedia.org/wiki/Halting_problem  
@@ -244,7 +181,6 @@ Complete list: `research/video-research/turing-computability/references.md`.
 7. Turing's 1936 paper (archive culture) — https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf  
 8. amturing.acm.org (award named for Turing) — https://amturing.acm.org/  
 9. Computerphile / Numberphile culture: search Turing halting — https://www.youtube.com/watch?v=macM_MtS_w4  
-10. Research pack folder: `research/video-research/turing-computability/`.
 
 1. A. M. Turing, “On Computable Numbers, with an Application to the Entscheidungsproblem,” *Proc. London Math. Soc.*, 1936/37.  
 2. ACM Turing Award context and biography materials: [amturing.acm.org](https://amturing.acm.org/) (historical background on Turing).  
@@ -254,13 +190,6 @@ Complete list: `research/video-research/turing-computability/references.md`.
 
 ---
 
-## Further directions
-
-- Read a modern textbook proof of the undecidability of $$\textsc{Halt}$$ end-to-end and rewrite it without symbols for a classmate.  
-- Explore **Rice’s theorem**: nontrivial semantic properties of programs are undecidable—an industrial-strength corollary of the diagonal idea.  
-- Survey how proof assistants and automated theorem provers live *with* undecidability (semi-decision, tactics, bounded search).  
-- Next: [Cook, Karp, and NP-Completeness]({{ site.baseurl }}/contents/en/chapter09/09_04_Cook_Karp_NP/).
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [Turing & The Halting Problem - Computerphile](https://www.youtube.com/watch?v=macM_MtS_w4) — Computerphile, English. Watch first. “Turing & The Halting Problem - Computerphile” orients the lesson’s aim: Describe the Turing machine model at slogan level (tape, head, finite control, step-by-step transition).

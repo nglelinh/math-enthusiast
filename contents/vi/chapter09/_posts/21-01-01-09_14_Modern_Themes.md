@@ -7,34 +7,9 @@ lang: vi
 categories:
 - chapter09
 ---
-
-Mỗi mùa xuân, khi Hội đồng ACM công bố tên người nhận Giải Turing mới, ánh đèn sân khấu thường chiếu rọi vào những ý tưởng đã được kiểm nghiệm suốt 20 hay 30 năm. Nhưng ở ngay ngoài rìa ánh đèn ấy, trong các phòng thí nghiệm và trên arXiv tuần này, biên giới giữa **Toán học** và **Khoa học máy tính** đang dịch chuyển với tốc độ chóng mặt: các nhà mật mã chạy đua chuẩn hóa thuật toán chống máy tính lượng tử; các nhà toán học dùng trợ lý chứng minh Lean để kiểm chứng những chứng minh dài hàng trăm trang; còn các nhà tối ưu hóa đang cố gắng giải mã vì sao mạng nơ-ron hàng trăm tỉ tham số lại không bị quá khớp!
+Mỗi mùa xuân, khi Hội đồng ACM công bố tên người nhận Giải Turing mới, ánh đèn sân khấu thường chiếu rọi vào những ý tưởng đã được kiểm nghiệm suốt 20 hay 30 năm. Nhưng ở ngay ngoài rìa ánh đèn ấy, trong các phòng thí nghiệm và trên arXiv tuần này, biên giới giữa **Toán học** và **Khoa học máy tính** đang dịch chuyển với tốc độ chóng mặt: các nhà mật mã chạy đua chuẩn hóa thuật toán chống máy tính lượng tử; các nhà toán học dùng trợ lý chứng minh Lean để kiểm chứng những chứng minh dài hàng trăm trang; còn các nhà tối ưu hóa đang cố gắng giải mã vì sao mạng nơ-ron hàng trăm tỉ tham số lại không bị quá khớp.
 
 Bài kết Chương 9 này đóng vai trò một **tấm bản đồ hàng hải** cho vùng biên giới thập niên 2020. Sau khi đi qua các cột mốc của Yao, Valiant, Hopcroft–Tarjan, Pearl, bộ ba học sâu và Wigderson, bạn sẽ nhìn thấy những sợi chỉ đó đang đan xen vào đâu hôm nay — cùng một bộ câu hỏi phản biện sắc bén giúp bạn đọc tin tức công nghệ mà không bị cuốn theo các khẩu hiệu giật gân. Liên kết: [Chương 6]({{ site.baseurl }}/contents/vi/chapter06/06_00_Tong_quan/), [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/) và [Abel / Fields]({{ site.baseurl }}/contents/vi/chapter08/08_01_Tong_quan/).
-
----
-
-## Mục tiêu học tập
-
-Sau bài này, bạn có thể:
-
-- liệt kê ít nhất **sáu trục** trong các hướng biên giới hiện đại của toán và khoa học máy tính, và nêu một câu hỏi mở cho mỗi trục. Các trục gồm: độ phức tạp chi tiết (fine-grained complexity), tối ưu hóa và thuật toán liên tục, lý thuyết học máy ở quy mô lớn, mật mã hậu lượng tử, độ phức tạp lượng tử, kiểm chứng hình thức và trợ lý chứng minh, hệ thống phân tán và dữ liệu luồng, học máy nhân quả và học máy bền vững;
-- giải thích độ phức tạp chi tiết khác NP-đầy đủ ở điểm nào (nó xét số mũ *bên trong* lớp P);
-- mô tả vì sao **hệ thống** (trình biên dịch, phần cứng, tính toán phân tán) là nửa còn lại trong câu nói rằng “tính toán” không tách rời khỏi toán học;
-- áp dụng danh sách kiểm tra ở Mục 10 lên các tiêu đề báo kiểu “đột phá về AI/lượng tử”;
-- phác thảo một lộ trình đọc cá nhân trong 3–6 tháng, đi từ chương 09 ra bên ngoài.
-
-**Kiến thức nền.** Các bài 09.08–09.13 hoặc kiến thức tương đương; quen với P/NP, đồ thị, xác suất và gradient.
-
----
-
-## Kiến thức cần nhớ: Vùng biên Toán–Khoa học máy tính hiện đại là gì và nghiên cứu những gì?
-
-Nếu khoa học máy tính thế kỷ XX có ranh giới khá rõ giữa *lý thuyết* (chứng minh trên bảng đen) và *hệ thống* (viết mã chạy trên máy thật), thì ở thế kỷ XXI ranh giới đó đang mờ dần và tạo ra **vùng biên Toán–CS** đầy sức sống. Áp lực từ thực tiễn triển khai ở quy mô tỉ người dùng liên tục sinh ra những bài toán toán học mới tinh, và ngược lại những định lý toán học mới lập tức định hình kiến trúc hệ thống:
-
-- **Từ phân loại thô (P vs NP) sang phân loại tinh (Fine-Grained Complexity):** Với dữ liệu gen dài hàng tỉ ký tự, một thuật toán $$O(n^2)$$ (tính khoảng cách chỉnh sửa giữa hai chuỗi ADN) là *quá chậm* dù nó thuộc lớp P! Độ phức tạp chi tiết chứng minh có điều kiện rằng ta không thể hạ số mũ từ $$n^2$$ xuống $$n^{1.99}$$ trừ khi giả thuyết mạnh về SAT (SETH) bị sụp đổ.
-- **Từ thống kê cổ điển sang tối ưu không lồi và quyền riêng tư toán học:** Làm sao huấn luyện mô hình AI trên dữ liệu bệnh án mà *đảm bảo toán học* rằng không ai có thể lần ngược ra thông tin của một bệnh nhân cụ thể? Đó là **Quyền riêng tư vi phân (Differential Privacy)** — nơi bất đẳng thức tập trung xác suất gặp kỹ nghệ dữ liệu lớn.
-- **Từ chứng minh trên giấy sang "chứng minh như phần mềm":** Các trợ lý chứng minh như **Lean** và **Coq** biến chứng minh toán học thành chương trình được kiểm tra kiểu (type-checking) tự động, mở ra kỷ nguyên cộng tác giữa nhà toán học, phần mềm kiểm chứng và AI.
 
 ---
 
@@ -73,19 +48,19 @@ Câu hỏi mở: các giả thuyết gốc đúng đến mức nào? Có những
 
 **Phép tính 1 — Vì sao $$O(n^2)$$ và $$O(n\log n)$$ cách nhau một trời một vực bên trong P.** Giả sử CPU thực hiện $$10^9$$ phép tính/giây trên hai chuỗi ADN độ dài $$n$$:
 - Với $$n = 10^6$$ (một triệu ký tự): $$n \log_2 n \approx 2 \times 10^7$$ phép tính (chạy trong **$$0{,}02$$ giây**), còn $$n^2 = 10^{12}$$ phép tính (chạy mất **$$1.000$$ giây $$\approx 16{,}7$$ phút**).
-- Tăng lên $$n = 10^7$$: $$n \log_2 n \approx 2{,}3 \times 10^8$$ phép tính (**$$0{,}23$$ giây**), trong khi $$n^2 = 10^{14}$$ phép tính (**$$27{,}8$$ giờ**!).
+- Tăng lên $$n = 10^7$$: $$n \log_2 n \approx 2{,}3 \times 10^8$$ phép tính (**$$0{,}23$$ giây**), trong khi $$n^2 = 10^{14}$$ phép tính (**$$27{,}8$$ giờ**.).
 
 Cả hai đều là "thời gian đa thức" (thuộc P), nhưng trong thực tế kỹ thuật đó là ranh giới giữa *chạy tức thì* và *không thể chạy nổi* — đó là lý do ngành độ phức tạp chi tiết ra đời.
 
-**Phép tính 2 — Quyền riêng tư vi phân (Differential Privacy) qua cơ chế tung xu (Randomized Response).** Bạn muốn khảo sát tỷ lệ sinh viên từng gian lận thi cử mà không ai bị lộ đáp án thật. Mỗi người làm theo quy tắc: tung đồng xu công bằng lần 1 — nếu Ngửa ($$50\%$$) thì trả lời thật; nếu Sấp ($$50\%$$) thì tung đồng xu lần 2 để trả lời Có/Không ngẫu nhiên ($$50\%/50\%$$). Hãy tính tỉ số xác suất đầu ra giữa hai trường hợp thật:
+**Phép tính 2 — Quyền riêng tư vi phân (Differential Privacy) qua cơ chế tung xu (Randomized Response).** Bạn muốn khảo sát tỷ lệ sinh viên từng gian lận thi cử mà không ai bị lộ đáp án thật. Mỗi người làm theo quy tắc: tung đồng xu công bằng lần 1 — nếu Ngửa ($$50\%$$) thì trả lời thật; nếu Sấp ($$50\%$$) thì tung đồng xu lần 2 để trả lời Có/Không ngẫu nhiên ($$50\%/50\%$$). Hãy tính tỷ số xác suất đầu ra giữa hai trường hợp thật:
 
 $$
 \Pr[\text{báo Có} \mid \text{thật = Có}] = 0{,}5 + 0{,}5 \times 0{,}5 = \mathbf{0{,}75}, \qquad \Pr[\text{báo Có} \mid \text{thật = Không}] = 0{,}5 \times 0{,}5 = \mathbf{0{,}25}.
 $$
 
-Tỉ số giữa hai xác suất là $$\dfrac{0{,}75}{0{,}25} = 3 = e^{\ln 3}$$, nên cơ chế này đạt chuẩn **$$\varepsilon$$-Differential Privacy** với $$\varepsilon = \ln 3 \approx \mathbf{1{,}099}$$: kể cả khi kẻ tấn công nhìn thấy câu trả lời "Có", độ tin cậy của họ vẫn bị chặn chặt bởi yếu tố $$e^\varepsilon = 3$$. Trong khi đó, nhà thống kê vẫn khôi phục được tỷ lệ thật $$p$$ của đám đông từ tỷ lệ báo Có quan sát $$\hat{q}$$ nhờ phương trình $$\hat{q} = 0{,}5 p + 0{,}25 \implies \hat{p} = 2\hat{q} - 0{,}5$$ (ví dụ nếu $$40\%$$ người báo Có thì tỷ lệ thật xấp xỉ $$2(0{,}40) - 0{,}5 = \mathbf{30\%}$$)!
+Tỷ số giữa hai xác suất là $$\dfrac{0{,}75}{0{,}25} = 3 = e^{\ln 3}$$, nên cơ chế này đạt chuẩn **$$\varepsilon$$-Differential Privacy** với $$\varepsilon = \ln 3 \approx \mathbf{1{,}099}$$: kể cả khi kẻ tấn công nhìn thấy câu trả lời "Có", độ tin cậy của họ vẫn bị chặn chặt bởi yếu tố $$e^\varepsilon = 3$$. Trong khi đó, nhà thống kê vẫn khôi phục được tỷ lệ thật $$p$$ của đám đông từ tỷ lệ báo Có quan sát $$\hat{q}$$ nhờ phương trình $$\hat{q} = 0{,}5 p + 0{,}25 \implies \hat{p} = 2\hat{q} - 0{,}5$$ (ví dụ nếu $$40\%$$ người báo Có thì tỷ lệ thật xấp xỉ $$2(0{,}40) - 0{,}5 = \mathbf{30\%}$$).
 
-**Phép tính 3 — Lợi thế lượng tử của Grover là căn bậc hai, không phải xóa sổ NP.** Tìm một chìa khóa trong kho $$N = 10^{12}$$ khóa không cấu trúc: tìm cổ điển cần trung bình $$N/2 = 5 \times 10^{11}$$ truy vấn; thuật toán lượng tử Grover cần khoảng $$\dfrac{\pi}{4}\sqrt{N} \approx \mathbf{7{,}85 \times 10^5}$$ truy vấn — nhanh hơn gần một triệu lần, nhưng nếu $$N = 2^{256}$$ (khóa AES-256), $$\sqrt{N} = 2^{128}$$ vẫn là con số bất khả thi về vật lý!
+**Phép tính 3 — Lợi thế lượng tử của Grover là căn bậc hai, không phải xóa sổ NP.** Tìm một điểm quyết định trong kho $$N = 10^{12}$$ khóa không cấu trúc: tìm cổ điển cần trung bình $$N/2 = 5 \times 10^{11}$$ truy vấn; thuật toán lượng tử Grover cần khoảng $$\dfrac{\pi}{4}\sqrt{N} \approx \mathbf{7{,}85 \times 10^5}$$ truy vấn — nhanh hơn gần một triệu lần, nhưng nếu $$N = 2^{256}$$ (khóa AES-256), $$\sqrt{N} = 2^{128}$$ vẫn là con số bất khả thi về vật lý.
 
 ### Giải thích: Cách đọc bản đồ vùng biên Toán–CS như một nhà nghiên cứu
 
@@ -104,7 +79,7 @@ Tỉ số giữa hai xác suất là $$\dfrac{0{,}75}{0{,}25} = 3 = e^{\ln 3}$$,
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#0b1020;" src="{{ site.baseurl }}/public/videos/reels/randomized-response-privacy_vi.mp4"></video>
 </div>
 
-Video dài khoảng 3 phút 10 giây. Nội dung: cơ chế hai đồng xu: $$P(\text{Có}\mid\text{thật})=3/4$$, $$P(\text{Có}\mid\text{không})=1/4$$, tỉ số bằng 3 nên $$\varepsilon=\ln 3$$; mô phỏng 400 sinh viên và ước lượng $$\hat p=2\hat y-\tfrac12$$; sai số giảm theo $$1/\sqrt n$$; định nghĩa của Dwork, McSherry, Nissim, Smith (2006). Câu đố: đồng xu thứ nhất nói thật với xác suất $$3/4$$.
+Video dài khoảng 3 phút 10 giây. Nội dung: cơ chế hai đồng xu: $$P(\text{Có}\mid\text{thật})=3/4$$, $$P(\text{Có}\mid\text{không})=1/4$$, tỷ số bằng 3 nên $$\varepsilon=\ln 3$$; mô phỏng 400 sinh viên và ước lượng $$\hat p=2\hat y-\tfrac12$$; sai số giảm theo $$1/\sqrt n$$; định nghĩa của Dwork, McSherry, Nissim, Smith (2006). Câu đố: đồng xu thứ nhất nói thật với xác suất $$3/4$$.
 
 ---
 
@@ -193,7 +168,7 @@ Câu hỏi mở: phần cứng (hệ thống phân cấp bộ nhớ của TPU/GP
 
 ## 10. Danh sách kiểm tra cho các tin tức về tính toán
 
-Khi gặp một tin kiểu “X đạt đột phá”:
+Khi gặp một tin kiểu “X đạt bước tiến lớn”:
 
 1. **Mô hình nào?** Trường hợp xấu nhất, trường hợp trung bình, hay chỉ là kết quả thực nghiệm trên một bộ đánh giá?  
 2. **Tài nguyên nào?** Thời gian, số mẫu, qubit, giao tiếp, hay nhãn do con người gán?  
@@ -204,19 +179,6 @@ Khi gặp một tin kiểu “X đạt đột phá”:
 7. **Cổ điển đã biết chưa?** Có thuật toán khai thác cấu trúc với thời gian $$O(n+m)$$ mà bài báo bỏ qua không?
 
 Hãy in danh sách này ra. Chương 09 thành công nếu bạn *tự* chạy qua danh sách này trước khi chia sẻ một tin.
-
----
-
-## 11. Những nhầm lẫn thường gặp
-
-| Tuyên bố | Chỉnh lại |
-|----------|--------|
-| “Sau học sâu, lý thuyết độ phức tạp hết việc.” | Độ phức tạp chi tiết, mật mã, lượng tử, hệ chứng minh, ... còn nhiều việc hơn trước. |
-| “Hệ thống không phải là toán.” | Lập lịch, tắc nghẽn, mã hóa, kiểm chứng đều có rất nhiều định lý. |
-| “Lượng tử cộng AI thì P=NP.” | Không có hệ quả nào như vậy. |
-| “Chứng minh hình thức thay thế trực giác.” | Nó bổ sung độ tin cậy, nhưng không thay thế việc khám phá. |
-| “Chỉ cần đọc các bài giảng Turing là đủ.” | Bài giảng là cánh cửa; bài báo và sách mới là nơi ở. |
-| “Một lộ trình phù hợp cho mọi người.” | Hãy chọn trục theo nền tảng của bạn (đồ thị, xác suất, đại số, ...). |
 
 ---
 
@@ -238,7 +200,7 @@ Hãy chọn **một** lộ trình trong 3 tháng; đừng chạy song song cả 
 
 ## 13. Ba giải thưởng, một nền toán học
 
-[Fields]({{ site.baseurl }}/contents/vi/chapter02/02_00_Tong_quan/) tôn vinh các đột phá toán học (theo truyền thống là người dưới 40 tuổi). [Abel]({{ site.baseurl }}/contents/vi/chapter08/08_01_Tong_quan/) tôn vinh sự nghiệp toán học trọn đời. Turing tôn vinh đóng góp cho tính toán, nhưng các bài trong chương 09 cho thấy **nội dung ở đó là định lý, mô hình và thuật toán**, chứ không chỉ là sản phẩm. Việc Wigderson nhận cả Abel lẫn Turing là một biểu tượng: ranh giới giả tạo giữa “toán” và “khoa học máy tính” biến mất khi câu hỏi đủ sâu.
+[Fields]({{ site.baseurl }}/contents/vi/chapter02/02_00_Tong_quan/) tôn vinh các bước tiến lớn toán học (theo truyền thống là người dưới 40 tuổi). [Abel]({{ site.baseurl }}/contents/vi/chapter08/08_01_Tong_quan/) tôn vinh sự nghiệp toán học trọn đời. Turing tôn vinh đóng góp cho tính toán, nhưng các bài trong chương 09 cho thấy **nội dung ở đó là định lý, mô hình và thuật toán**, chứ không chỉ là sản phẩm. Việc Wigderson nhận cả Abel lẫn Turing là một biểu tượng: ranh giới giả tạo giữa “toán” và “khoa học máy tính” biến mất khi câu hỏi đủ sâu.
 
 Khi viết bài so sánh ba giải thưởng, hãy tránh bảng kiểu “Fields là thuần túy, Turing là ứng dụng”. Thuật toán kiểm tra đồ thị phẳng chạy trong $$O(n)$$, học PAC, phép tính do-calculus, khử ngẫu nhiên bằng đồ thị giãn đều là toán học; ứng dụng chỉ là cái bóng của chúng trên tường.
 
@@ -287,19 +249,8 @@ Nên kiểm tra danh sách người nhận giải Turing theo năm tại amturin
 
 ---
 
-## Hướng đi tiếp
-
-- Quay lại [tổng quan chương]({{ site.baseurl }}/contents/vi/chapter09/09_00_Tong_quan/) và vẽ sơ đồ tư duy cá nhân.  
-- Củng cố đỉnh núi còn chưa chinh phục: [P vs NP]({{ site.baseurl }}/contents/vi/chapter01/01_03_P_vs_NP/).  
-- So sánh ba giải Fields, Abel và Turing: ba ánh đèn, một nền toán học.  
-- Thực hành: một dự án nhỏ (hiển thị thành phần liên thông mạnh, mô phỏng PAC, bảng hiệu chỉnh nhân quả, thí nghiệm bỏ thành phần ở CNN, hoặc trộn nhanh trên đồ thị giãn).  
-- Đọc: *một* bài giảng Turing dạng video và *một* bài tổng quan về trục bạn chọn.  
-- Chương kế tiếp hoặc bên ngoài: theo lộ trình A–E; hoặc sang xưởng thực hành của [Chương 7]({{ site.baseurl }}/contents/vi/chapter07/07_00_Tong_quan/) nếu muốn khám phá tự do.
-
-**Kết chương.** Giải thưởng chỉ là ánh đèn. Thuật toán, chứng minh, học máy, nhân quả, tính ngẫu nhiên và hệ thống mới là sân khấu. Hãy ở lại sân khấu.
-
 ## Video tham khảo
 
 - **Xem trước** — [P vs NP Explained: Computer Science's Biggest Puzzle](https://www.youtube.com/watch?v=pQsdygaYcE4) — Quanta Magazine, tiếng Anh. Xem trước để làm quen với chủ đề.
 - [But what is a neural network? &#124; Deep learning chapter 1](https://www.youtube.com/watch?v=aircAruvnKk) — 3Blue1Brown, tiếng Anh. Xem sau khi đã nắm ý chính.
-- [How Does a Quantum Computer Work?](https://www.youtube.com/watch?v=g_IaVepNDT4) — Veritasium, tiếng Anh. Góc nhìn bổ sung.
+- [How Does a Quantum Computer Work?](https://www.youtube.com/watch?v=g_IaVepNDT4) — Veritasium, tiếng Anh. Cách tiếp cận bổ sung.

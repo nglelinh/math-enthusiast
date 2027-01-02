@@ -7,38 +7,9 @@ lang: vi
 categories:
 - chapter09
 ---
-
-Năm 1962, nhà xuất bản Addison-Wesley mời chàng nghiên cứu sinh 24 tuổi **Donald E. Knuth** viết một cuốn sách nhỏ về trình biên dịch. Knuth nhận lời, ngồi phác thảo dàn ý — rồi nhận ra trước khi nói về trình biên dịch, cần có một nền tảng toán học nghiêm túc để *đếm số bước*, *chứng minh tính đúng đắn* và *so sánh tốc độ* của các thuật toán cơ bản. Cuốn sách "nhỏ" ấy dần phình thành bộ bách khoa huyền thoại **The Art of Computer Programming (TAOCP)** vẫn đang được ông viết tiếp suốt hơn 60 năm; thậm chí khi bản in thử bị xấu, ông dừng viết sách gần một thập kỷ để tự tay sáng chế ra **TeX** — hệ thống sắp chữ toán học mà toàn thế giới học thuật vẫn dùng hằng ngày!
+Năm 1962, nhà xuất bản Addison-Wesley mời chàng nghiên cứu sinh 24 tuổi **Donald E. Knuth** viết một cuốn sách nhỏ về trình biên dịch. Knuth nhận lời, ngồi phác thảo dàn ý — rồi nhận ra trước khi nói về trình biên dịch, cần có một nền tảng toán học nghiêm túc để *đếm số bước*, *chứng minh tính đúng đắn* và *so sánh tốc độ* của các thuật toán cơ bản. Cuốn sách "nhỏ" ấy dần phình thành bộ bách khoa huyền thoại **The Art of Computer Programming (TAOCP)** vẫn đang được ông viết tiếp suốt hơn 60 năm; thậm chí khi bản in thử bị xấu, ông dừng viết sách gần một thập kỷ để tự tay sáng chế ra **TeX** — hệ thống sắp chữ toán học mà toàn thế giới học thuật vẫn dùng hằng ngày.
 
 Nhận Giải Turing năm **1974** ở tuổi 36, Knuth là người đã nâng lập trình từ một nghề "mẹo vặt thủ công" lên thành **một nhánh toán học tổ hợp có kỷ luật chặt chẽ**. Bài này không tóm tắt hàng nghìn trang TAOCP, mà vẽ ra bản đồ những công cụ Knuth mang vào tư duy của mọi người làm toán–tin: ký hiệu tiệm cận $$O, \Theta, \Omega$$, phân tích trường hợp trung bình bằng hàm sinh và hệ thức truy hồi, cấu trúc dữ liệu như định lý giao diện, và triết lý "đúng đắn trước, tối ưu sau". Liên kết: [Cook–Karp]({{ site.baseurl }}/contents/vi/chapter09/09_04_Cook_Karp_NP/), [độ phức tạp]({{ site.baseurl }}/contents/vi/chapter06/06_07_Complexity_Theory/), [đồ thị & mạng]({{ site.baseurl }}/contents/vi/chapter03/03_06_Graph_Theory_Networks/).
-
----
-
-## Mục tiêu học tập
-
-Sau bài học, bạn có thể:
-
-- Giải thích **phân tích thuật toán** khác gì với “chạy thử vài input” và khác gì với phân loại NP-đầy đủ.  
-- Đọc và dùng $$O$$, $$\Theta$$, $$\Omega$$ đúng mức cần thiết (chặn trên/dưới/chặt).  
-- Phân tích vài thuật toán cổ điển (tìm kiếm, sắp xếp, duyệt đồ thị) ở mức đếm thao tác theo $$n$$.  
-- Nêu vai trò cấu trúc dữ liệu trong việc đổi số mũ hoặc hệ số của thời gian.  
-- Mô tả tinh thần TAOCP: chứng minh đúng đắn + phân tích chi phí + lịch sử ý tưởng.  
-- Tránh nhầm: “$$O(n^2)$$ luôn chậm hơn $$O(n\log n)$$ trên mọi $$n$$,” “Knuth chỉ viết sách,” “big-O là duy nhất thước đo thực tế.”
-
-**Tiên quyết.** Tổng, tích, logarit; vòng lặp lồng nhau; ý đồ thị (đỉnh, cạnh). Đã thấy P vs NP thì tốt nhưng không bắt buộc: bài này sống chủ yếu **bên trong** thế giới thuật toán hiệu quả và so sánh đa thức.
-
----
-
-## Kiến thức cần nhớ: Phân tích thuật toán và Toán học tổ hợp ứng dụng là gì, nghiên cứu những gì?
-
-Khi bạn chạy thử một đoạn mã trên máy tính và bấm đồng hồ thấy nó mất 0.2 giây, con số đó phụ thuộc vào CPU, ngôn ngữ lập trình, bộ nhớ đệm và đúng một dữ liệu đầu vào cụ thể. **Phân tích thuật toán (Analysis of Algorithms)** giải phóng ta khỏi sự phụ thuộc đó bằng cách biến thời gian chạy thành một **hàm toán học** $$T(n)$$ theo kích thước đầu vào $$n$$.
-
-Ngành này mượn trực tiếp những công cụ sắc bén nhất của **Toán học tổ hợp và Giải tích tiệm cận**:
-1. **Hệ thức truy hồi (Recurrence Relations):** chia bài toán cỡ $$n$$ thành các bài toán con nhỏ hơn (như Mergesort thỏa $$T(n) = 2T(n/2) + \Theta(n)$$, cho ra $$T(n) = \Theta(n\log n)$$).
-2. **Hàm sinh và Số điều hòa (Generating Functions & Harmonic Numbers):** khi phân tích trung bình của Quicksort hay bảng băm, số điều hòa $$H_n = \sum_{k=1}^n \frac{1}{k} = \ln n + \gamma + O(1/n)$$ xuất hiện liên tục — đây là phong cách "giải tích tổ hợp" đặc trưng của Knuth, nơi ta không chỉ biết bậc $$O(n\log n)$$ mà còn tính ra chính xác hệ số $$2n\ln n \approx 1.386\, n\log_2 n$$ phép so sánh!
-3. **Chặn dưới thông tin (Information-Theoretic Lower Bounds):** để biết một thuật toán đã đạt *tới hạn vật lý của logic* chưa. Ví dụ kinh điển: có $$n!$$ hoán vị khác nhau của $$n$$ phần tử; mỗi phép so sánh Đúng/Sai chia đôi số khả năng, nên cây quyết định phải có chiều cao ít nhất $$\log_2(n!) \approx n\log_2 n - 1.44n$$. Vậy bất kỳ thuật toán sắp xếp dựa trên so sánh nào cũng *bắt buộc* tốn $$\Omega(n\log n)$$!
-
-Một con số cụ thể để thấy sức mạnh của việc đổi bậc thuật toán: với $$n = 1.000.000$$ bản ghi, Insertion Sort ($$O(n^2)$$) cần khoảng $$5 \times 10^{11}$$ phép so sánh (mất hàng phút đến hàng giờ), trong khi Mergesort ($$O(n\log_2 n)$$) chỉ cần khoảng $$2 \times 10^7$$ phép — **nhanh hơn 25.000 lần** mà không cần nâng cấp phần cứng!
 
 ---
 
@@ -65,7 +36,7 @@ Cho $$f,g:\mathbb{N}\to\mathbb{R}_{\ge 0}$$.
 
 Ví dụ: $$3n^2+10n= \Theta(n^2)$$; $$\log(n!)=\Theta(n\log n)$$ theo Stirling. Sắp xếp so sánh cần $$\Omega(n\log n)$$ so sánh trong worst-case trên mô hình quyết định tree—chặn dưới thông tin, không chỉ “chưa ai nhanh hơn.”
 
-**Cảnh báo sư phạm.** $$O$$ nuốt hằng số: $$10^{12}n$$ và $$n$$ cùng $$O(n)$$. Trên dữ liệu nhỏ (chẳng hạn $$n \le 20$$), Insertion Sort ($$O(n^2)$$) thực tế lại chạy *nhanh hơn* Mergesort ($$O(n\log n)$$) vì vòng lặp gọn và tận dụng tốt bộ nhớ đệm — đó là lý do các thư viện sắp xếp thực tế như Timsort (Python) hay Introsort (C++) đều chuyển sang Insertion Sort khi mảng con đủ nhỏ! Phân tích Knuth cổ điển quan tâm cả hệ số chính và phân phối trường hợp trung bình—tinh tế hơn nhiều so với khẩu hiệu “$$O(n\log n)$$.”
+**Cảnh báo sư phạm.** $$O$$ nuốt hằng số: $$10^{12}n$$ và $$n$$ cùng $$O(n)$$. Trên dữ liệu nhỏ (chẳng hạn $$n \le 20$$), Insertion Sort ($$O(n^2)$$) thực tế lại chạy *nhanh hơn* Mergesort ($$O(n\log n)$$) vì vòng lặp gọn và tận dụng tốt bộ nhớ đệm — đó là lý do các thư viện sắp xếp thực tế như Timsort (Python) hay Introsort (C++) đều chuyển sang Insertion Sort khi mảng con đủ nhỏ. Phân tích Knuth cổ điển quan tâm cả hệ số chính và phân phối trường hợp trung bình—tinh tế hơn nhiều so với khẩu hiệu “$$O(n\log n)$$.”
 
 ---
 
@@ -73,7 +44,7 @@ Ví dụ: $$3n^2+10n= \Theta(n^2)$$; $$\log(n!)=\Theta(n\log n)$$ theo Stirling.
 
 ### Tìm kiếm
 
-Tìm kiếm tuyến tính trên mảng độ dài $$n$$: $$\Theta(n)$$ worst-case. Tìm kiếm nhị phân trên mảng **đã sắp**: $$\Theta(\log n)$$ so sánh (trên 1 tỉ phần tử chỉ cần tối đa 30 phép so sánh!). Cấu trúc tiên quyết (sắp xếp) đổi logarithm.
+Tìm kiếm tuyến tính trên mảng độ dài $$n$$: $$\Theta(n)$$ worst-case. Tìm kiếm nhị phân trên mảng **đã sắp**: $$\Theta(\log n)$$ so sánh (trên 1 tỉ phần tử chỉ cần tối đa 30 phép so sánh.). Cấu trúc tiên quyết (sắp xếp) đổi logarithm.
 
 ### Sắp xếp
 
@@ -95,7 +66,7 @@ $$
 $$
 2(4+1)\cdot\frac{25}{12} - 4(4) = \frac{250}{12} - \frac{192}{12} = \frac{58}{12} = \frac{29}{6} \approx 4{,}83!
 $$
-Khớp từng phân số một! Và vì $$H_n \approx \ln n$$, ta thấy ngay Quicksort trung bình chỉ tốn khoảng $$2n\ln n \approx 1{,}386\,n\log_2 n$$ phép so sánh — chỉ nhiều hơn chặn dưới lý thuyết $$\log_2(n!)$$ khoảng 39%!
+Khớp từng phân số một. Và vì $$H_n \approx \ln n$$, ta thấy ngay Quicksort trung bình chỉ tốn khoảng $$2n\ln n \approx 1{,}386\,n\log_2 n$$ phép so sánh — chỉ nhiều hơn chặn dưới lý thuyết $$\log_2(n!)$$ khoảng 39%.
 
 ### Giải thích: Nghệ thuật phân tích thuật toán của Knuth gồm 4 bước nào?
 
@@ -209,14 +180,6 @@ Trang giải Turing của Knuth có trong danh sách dưới đây.
 2. ACM Turing Award citation: Donald E. Knuth (1974).  
 3. Cormen, Leiserson, Rivest, Stein. *Introduction to Algorithms* — textbook phân tích hiện đại.  
 4. [Cook–Karp]({{ site.baseurl }}/contents/vi/chapter09/09_04_Cook_Karp_NP/); [Đồ thị]({{ site.baseurl }}/contents/vi/chapter03/03_06_Graph_Theory_Networks/).
-
----
-
-## Hướng đi tiếp
-
-- Lấy một thuật toán trong tuyển tập (Euclid gcd, lũy thừa modulo, BFS) và viết phân tích $$O$$ một trang.  
-- Tiếp: [Mật mã khóa công khai]({{ site.baseurl }}/contents/vi/chapter09/09_06_Public_Key_Crypto/)—nơi chi phí poly-time của lũy thừa modulo là tính năng, không chỉ tối ưu.  
-- Đọc một mục TAOCP (dù vài trang) để cảm chuẩn mực trích dẫn lịch sử + chứng minh + phân tích.
 
 ---
 

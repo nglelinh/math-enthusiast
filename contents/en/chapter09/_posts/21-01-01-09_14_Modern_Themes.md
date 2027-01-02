@@ -7,28 +7,9 @@ lang: en
 categories:
 - chapter09
 ---
-
-Every spring, when the ACM announces a new Turing Award laureate, the spotlight usually shines on ideas battle-tested for twenty or thirty years. Yet just beyond that spotlight—in labs and on arXiv this very week—the border between **mathematics** and **computer science** is shifting at breakneck speed: cryptographers are racing to standardize post-quantum schemes; mathematicians are formalizing hundred-page proofs inside Lean; and theorists are wrestling with why hundred-billion-parameter neural networks refuse to overfit!
+Every spring, when the ACM announces a new Turing Award laureate, the spotlight usually shines on ideas battle-tested for twenty or thirty years. Yet just beyond that spotlight—in labs and on arXiv this very week—the border between **mathematics** and **computer science** is shifting at breakneck speed: cryptographers are racing to standardize post-quantum schemes; mathematicians are formalizing hundred-page proofs inside Lean; and theorists are wrestling with why hundred-billion-parameter neural networks refuse to overfit.
 
 This **survey lecture** acts as a **compass** for those living frontiers: **differential privacy**, **optimization and ML theory**, **coding theory**, **quantum algorithms** (awareness), and **formal verification**. It also gives you a crisp routine for reading citations on [amturing.acm.org](https://amturing.acm.org/) without drowning in résumé noise—and sends you back through the rest of the collection with sharpened critical habits.
-
----
-
-## Learning objectives
-
-After this lecture you should be able to name five modern math–CS themes (privacy, optimization/ML theory, coding, quantum algorithms awareness, verification) with one correct mechanism sentence each; explain differential privacy as a stability property of randomized mechanisms under neighboring datasets; relate optimization and generalization questions to [Mathematics of AI]({{ site.baseurl }}/contents/en/chapter06/06_02_Mathematics_of_AI/) and [ML theory]({{ site.baseurl }}/contents/en/chapter06/06_10_ML_Theory/); describe coding theory as reliable communication under noise with rate–distance tradeoffs; state what formal verification tries to guarantee; and use amturing.acm.org pages to extract *ideas* rather than only award years.
-
-**Prerequisites / cross-links.** The chapter’s prize essays (Yao through Wigderson); [complexity]({{ site.baseurl }}/contents/en/chapter06/06_07_Complexity_Theory/); [cryptography]({{ site.baseurl }}/contents/en/chapter03/03_05_Number_Theory_Cryptography/); [quantum information]({{ site.baseurl }}/contents/en/chapter06/06_03_Quantum_Information/); [networks]({{ site.baseurl }}/contents/en/chapter03/03_06_Graph_Theory_Networks/). Overview: [Turing chapter]({{ site.baseurl }}/contents/en/chapter09/09_00_Overview/).
-
----
-
-## Key ideas: What Is the Modern Math–CS Frontier and What Does It Study?
-
-Whereas twentieth-century computer science kept a visible fence between *theory* (proofs on a chalkboard) and *systems* (code running on metal), the twenty-first century has dissolved that fence into an electric **Math–CS borderland**. Planetary-scale deployment constantly invents brand-new mathematics, and fresh theorems reshape systems overnight:
-
-- **From coarse complexity (P vs NP) to fine-grained exponents:** on billion-base genomic strings, an $$O(n^2)$$ edit-distance algorithm is *impossibly slow* even though it sits inside **P**! **Fine-grained complexity** proves conditional barriers showing you cannot shave $$n^2$$ down to $$n^{1.99}$$ without refuting the Strong Exponential Time Hypothesis (SETH).
-- **From classical statistics to mathematical privacy:** how can you train an AI model on hospital records while *mathematically guaranteeing* no attacker can reverse-engineer a single patient's record? That is **Differential Privacy**—where concentration of measure meets large-scale data engineering.
-- **From paper proofs to "proofs as software":** interactive proof assistants like **Lean** and **Coq** turn mathematical proofs into type-checked programs, inaugurating an era of collaboration among mathematicians, verification kernels, and AI.
 
 ---
 
@@ -70,7 +51,7 @@ To see how concrete and quantitative the 2020s Math–CS border is, verify three
 
 **Calculation 1 — Why $$O(n^2)$$ vs. $$O(n\log n)$$ is life-or-death inside P.** Assume a CPU runs $$10^9$$ operations/sec on two DNA strings of length $$n$$:
 - At $$n = 10^6$$ (one million bases): $$n\log_2 n \approx 2 \times 10^7$$ ops (**$$0.02$$ seconds**), while $$n^2 = 10^{12}$$ ops (**$$1{,}000$$ seconds $$\approx 16.7$$ minutes**).
-- At $$n = 10^7$$: $$n\log_2 n \approx 2.3 \times 10^8$$ ops (**$$0.23$$ seconds**), while $$n^2 = 10^{14}$$ ops (**$$27.8$$ hours**!).
+- At $$n = 10^7$$: $$n\log_2 n \approx 2.3 \times 10^8$$ ops (**$$0.23$$ seconds**), while $$n^2 = 10^{14}$$ ops (**$$27.8$$ hours**.).
 Both sit inside "polynomial time" **P**, yet in practice that exponent gap separates instant answers from unusable software.
 
 **Calculation 2 — Differential Privacy via Randomized Response.** Suppose you survey students on a sensitive yes/no question without exposing anyone's true answer. Each respondent flips a fair coin: if Heads ($$50\%$$), answer truthfully; if Tails ($$50\%$$), flip a second fair coin and report Yes/No randomly ($$50\%/50\%$$). Check the exact output probabilities:
@@ -79,9 +60,9 @@ $$
 \Pr[\text{report Yes} \mid \text{true = Yes}] = 0.5 + 0.5 \times 0.5 = \mathbf{0.75}, \qquad \Pr[\text{report Yes} \mid \text{true = No}] = 0.5 \times 0.5 = \mathbf{0.25}.
 $$
 
-Their ratio is $$\dfrac{0.75}{0.25} = 3 = e^{\ln 3}$$, so the protocol is rigorously **$$\varepsilon$$-differentially private** with $$\varepsilon = \ln 3 \approx \mathbf{1.099}$$! Meanwhile, the statistician still recovers the true population rate $$p$$ from the observed "Yes" fraction $$\hat{q}$$ via $$\hat{q} = 0.5p + 0.25 \implies \hat{p} = 2\hat{q} - 0.5$$ (e.g., if $$40\%$$ report Yes, the true rate is roughly $$2(0.40) - 0.5 = \mathbf{30\%}$$)!
+Their ratio is $$\dfrac{0.75}{0.25} = 3 = e^{\ln 3}$$, so the protocol is rigorously **$$\varepsilon$$-differentially private** with $$\varepsilon = \ln 3 \approx \mathbf{1.099}$$ Meanwhile, the statistician still recovers the true population rate $$p$$ from the observed "Yes" fraction $$\hat{q}$$ via $$\hat{q} = 0.5p + 0.25 \implies \hat{p} = 2\hat{q} - 0.5$$ (e.g., if $$40\%$$ report Yes, the true rate is roughly $$2(0.40) - 0.5 = \mathbf{30\%}$$).
 
-**Calculation 3 — Grover's quantum speedup is quadratic, not an NP collapse.** Searching an unstructured database of $$N = 10^{12}$$ keys takes $$\sim N/2 = 5 \times 10^{11}$$ classical queries versus $$\dfrac{\pi}{4}\sqrt{N} \approx \mathbf{7.85 \times 10^5}$$ quantum queries—nearly a million-fold gain, yet for a 256-bit AES key ($$N = 2^{256}$$), $$\sqrt{N} = 2^{128}$$ remains physically unreachable!
+**Calculation 3 — Grover's quantum speedup is quadratic, not an NP collapse.** Searching an unstructured database of $$N = 10^{12}$$ keys takes $$\sim N/2 = 5 \times 10^{11}$$ classical queries versus $$\dfrac{\pi}{4}\sqrt{N} \approx \mathbf{7.85 \times 10^5}$$ quantum queries—nearly a million-fold gain, yet for a 256-bit AES key ($$N = 2^{256}$$), $$\sqrt{N} = 2^{128}$$ remains physically unreachable.
 
 ### Explanation: How to Read the Math–CS Frontier Like a Researcher
 
@@ -221,46 +202,9 @@ This survey ends the numbered Turing-arc lessons; your map should now be usable 
 
 ---
 
-## Video sources (math-video-researcher pack)
-
-Use videos for **orientation and research culture**, not as proof substitutes. Full ranking and notes: `research/video-research/modern-themes/`.
-
-**From the research pack (must-know slogans)**
-
-- Survey hub: complexity, crypto, learning, causality, randomness, algorithms.
-- Recent Turing themes include quantum information (e.g. 2025 Bennett–Brassard announcement culture).
-- Use official by-year list to update reading lists each year.
-
-**Recommended order**
-
-1. **Orientation** — Quanta P vs NP: [https://www.youtube.com/watch?v=pQsdygaYcE4](https://www.youtube.com/watch?v=pQsdygaYcE4).  
-
-**Official / primary written hubs**
-
-- Turing winners by year: https://amturing.acm.org/byyear.cfm  
-- Turing Award home: https://amturing.acm.org/  
-- Wigderson 2023 (randomness): https://amturing.acm.org/award_winners/wigderson_3844537.cfm  
-- Deep learning 2018 trio hub via Hinton: https://amturing.acm.org/award_winners/hinton_4791679.cfm  
-- Goldwasser 2012: https://amturing.acm.org/award_winners/goldwasser_8627889.cfm  
-- Abel Prize (math lifetime contrast): https://abelprize.no/  
-
-Complete URL bibliography: `research/video-research/modern-themes/references.md`.
-
-
-### Transcript & frames (batch extract)
-
-Caption transcripts and time-chunk units for pack videos: `research/video-research/modern-themes/transcripts/` · status: `research/video-research/modern-themes/TRANSCRIPT_STATUS.md` · master: `research/video-research/NONFLAGSHIP_TRANSCRIPTS.md`.
-
-![Sample video frame]({{ site.baseurl }}/img/video_research/nonflagships/modern-themes_pQsdygaYcE4_thumb.jpg)
-
-*Figure. Sample still from a pack primary video (see pack for timestamps).*
-
 ## References
 
-
 ### Video research pack (all URLs)
-
-Complete list: `research/video-research/modern-themes/references.md`.
 
 1. Turing winners by year — https://amturing.acm.org/byyear.cfm  
 2. Turing Award home — https://amturing.acm.org/  
@@ -272,7 +216,6 @@ Complete list: `research/video-research/modern-themes/references.md`.
 8. Clay Millennium problems — https://www.claymath.org/millennium-problems/  
 9. Wikipedia — Theoretical computer science — https://en.wikipedia.org/wiki/Theoretical_computer_science  
 10. ACM Turing lectures playlist — https://www.youtube.com/playlist?list=PLn0nrSd4xjjYCkOxtYqozyDuwt-4sC2L6  
-11. Research pack folder: `research/video-research/modern-themes/`.
 
 1. ACM Turing Award site — [amturing.acm.org](https://amturing.acm.org/) (citation reading practice).  
 2. Dwork–Roth, *The Algorithmic Foundations of Differential Privacy*; standard coding theory texts (MacWilliams–Sloane; modern lecture notes); Sipser/Arora–Barak for complexity; quantum surveys in Nielsen–Chuang or course notes; model checking / formal methods surveys.  
@@ -280,16 +223,7 @@ Complete list: `research/video-research/modern-themes/references.md`.
 
 ---
 
-## Further directions
-
-- Implement Laplace mechanism on a toy counting query and empirically test distinguishability.  
-- Read one short note on list decoding or polar codes after information-theory curiosity.  
-- Compare DP composition to cryptographic hybrid arguments as “security accounting.”  
-- Try a proof assistant tutorial (Lean or Coq) for a tiny theorem—verification as lived mathematics.  
-- Synthesis: write short paragraphs linking two Turing essays to one modern theme above.  
-- Return to [chapter overview]({{ site.baseurl }}/contents/en/chapter09/09_00_Overview/) and re-read with the five-point citation method.
-
-## Video tham khảo
+## Reference videos
 
 - **xem trước** — [P vs NP Explained: Computer Science's Biggest Puzzle](https://www.youtube.com/watch?v=pQsdygaYcE4) — Quanta Magazine, English. Watch first. “P vs NP Explained: Computer Science's Biggest Puzzle” orients the lesson’s aim: After this lecture you should be able to name five modern math–CS themes (privacy, optimization/ML theory, coding, quantum algorithms awareness, verification) with one correct mech…
 - [But what is a neural network? &#124; Deep learning chapter 1](https://www.youtube.com/watch?v=aircAruvnKk) — 3Blue1Brown, English. A second pass once the main claim is in view: After this lecture you should be able to name five modern math–CS themes (privacy, optimization/ML theory, coding, quantum algorithms awareness, verification) with one correct mech…
